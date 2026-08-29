@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Linda Jones-Laper, DDS",
+    "address": "6865 Deerpath Rd #100, Elkridge, MD 21075",
+    "latitude": 39.1810531,
+    "longitude": -76.74748989999999,
+    "rating": 4.9,
+    "ratingCount": 412,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(410) 796-8555",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "http://www.elkridgesmiles.com/schedule"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9vpP5c4wFtVVWZeOz_N_qA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=206.14014&pitch=0&thumbfov=100",
+    "cid": "10020135689433345095",
+    "fid": "0x89b7e19d782df001:0x8b0eac5211e36c47",
+    "placeId": "ChIJAfAteJ3ht4kRR2zjEVKsDos"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "1283 Broad St, Sumter, SC 29150",
+    "latitude": 33.9600599,
+    "longitude": -80.38947739999999,
+    "rating": 3.8,
+    "ratingCount": 5189,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/511-sumter-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 905-5500",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCxKFufPp5YJD5lwPLAJcGtdWO4DVeyGnkignjKzc0i70-b5o_Uf8kfenWIqXBOyYi-L9UZGeRKU8Qmf7egf7ikzLmPwJbhTZnCxewoZ-kHURZXn_d5X5Ne71vOisMGMAo2RbJ",
+    "cid": "222826789641013151",
+    "fid": "0x88ff66202ffcc5d3:0x317a3c8dafe479f",
+    "placeId": "ChIJ08X8LyBm_4gRn0f-2sijFwM"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 1,
+    "title": "Georgelis Orthodontics PC",
+    "address": "111 E Main St, New Holland, PA 17557",
+    "latitude": 40.1027876,
+    "longitude": -76.0887317,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.georgelisorthodontics.com/",
+    "phoneNumber": "(717) 355-2934",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyhplC0SokMBDQhN1w67NFfoGbjqjce43n4siGr_w2sUDiMXIaB9JH_N53gDeBSn3NBe9yGHOz2VzeiIiI_OBygwTuZNs22r3y0M_2JzrgfAASmh8KjVVluj5ye2zIFz_fy88Ssw",
+    "cid": "4709543553078646932",
+    "fid": "0x89c63ff6f439509b:0x415ba8e8c77bd894",
+    "placeId": "ChIJm1A59PY_xokRlNh7x-ioW0E"
+}

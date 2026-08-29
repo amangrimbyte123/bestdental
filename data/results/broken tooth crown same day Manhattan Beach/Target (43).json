@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "1001 S Sutton Rd, Streamwood, IL 60107",
+    "latitude": 42.0174127,
+    "longitude": -88.20015579999999,
+    "rating": 4.1,
+    "ratingCount": 727,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/streamwood/1950",
+    "phoneNumber": "(630) 372-3330",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTtBrdDYrrvAM1L-Y2ucwOHJY7hi-cMJZgcKdiMtTuEdutoEwnQN82atvyUWjkEYoR4RJeBAUBpS5IBmJDoJC-966TVzl8w_4lZbbtIqk6a2EHZr2zT-itkrmdAVzgxLeB8MtVBQ",
+    "cid": "8679230935663070352",
+    "fid": "0x880f070370f54cf7:0x7872d28d2bc74c90",
+    "placeId": "ChIJ90z1cAMHD4gRkEzHK43Scng"
+}

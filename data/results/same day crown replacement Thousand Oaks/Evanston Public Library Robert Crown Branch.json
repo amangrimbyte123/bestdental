@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Evanston Public Library Robert Crown Branch",
+    "address": "1801 Main St, Evanston, IL 60202",
+    "latitude": 42.0343491,
+    "longitude": -87.6980859,
+    "rating": 4.2,
+    "ratingCount": 11,
+    "type": "Library",
+    "types": [
+        "Library"
+    ],
+    "website": "http://epl.org/",
+    "phoneNumber": "(847) 448-8101",
+    "openingHours": {
+        "Thursday": "10 AM–8 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "12–6 PM",
+        "Monday": "10 AM–8 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtgPfECArYTQ2H-s4Ca0DaX_XYXNz6oCzd1LhR9wBbXYh5-vLfpZNYAJoWOjJN-F77HCdG4LDuO5jgA82SXudkZthHP6wxMkms5Ve6TriNJdMnU_R7jSIA8j6Dsb1urmA6WbyY",
+    "cid": "10220996896189992335",
+    "fid": "0x880fcf4e4da73dfb:0x8dd846861fc64d8f",
+    "placeId": "ChIJ-z2nTU7PD4gRj03GH4ZG2I0"
+}

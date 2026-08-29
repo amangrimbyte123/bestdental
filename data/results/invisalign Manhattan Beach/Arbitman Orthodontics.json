@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Arbitman Orthodontics",
+    "address": "84-39 153rd Ave # Ll, Howard Beach, NY 11414",
+    "latitude": 40.666799,
+    "longitude": -73.848551,
+    "rating": 5,
+    "ratingCount": 188,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.arbitmanortho.com/",
+    "phoneNumber": "(718) 848-6900",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmt7rUQ9bXPBkMfVzGD_FKI14dwzi8zqZGO6JA4R3zIn_W2JUiC5Jl9ufPUwpu_GfLQnaBsUhPG8L8_E0duHleddhA0oQPeA46TA5DMEijBxms9R3MxH5VibhpUiCQahqogJjkS",
+    "cid": "13561788145674035294",
+    "fid": "0x89c25d8593c3bc65:0xbc3526770e01205e",
+    "placeId": "ChIJZbzDk4VdwokRXiABDncmNbw"
+}

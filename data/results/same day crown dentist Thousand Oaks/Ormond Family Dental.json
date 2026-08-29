@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Ormond Family Dental",
+    "address": "1200 W Granada Blvd Suite 2, Ormond Beach, FL 32174",
+    "latitude": 29.2675476,
+    "longitude": -81.101181,
+    "rating": 4.2,
+    "ratingCount": 413,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.ormondfamilydental.com/",
+    "phoneNumber": "(386) 275-1792",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patients.doctor.com/directAppointment?partner=google&practice=7541133"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMbHgosQs4WIf8PUF9Tsm2l32WqRnBQl6PHGJXm52SewJUmPUCOiNfUnBm6TBBrG7Jo78fdn1KcPzsWfxCy1iQ9Qlr3iy5wDMnZT0eX97-WQ4moAgxTTwW0OIpdONKZb6uVspYaQ",
+    "cid": "2474480671938682535",
+    "fid": "0x88e6dcf3a2ba6b59:0x22571f0f8e799ea7",
+    "placeId": "ChIJWWu6ovPc5ogRp555jg8fVyI"
+}

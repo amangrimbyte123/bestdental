@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Oakland Dental",
+    "address": "301 S Tubb St D2, Oakland, FL 34760",
+    "latitude": 28.5526701,
+    "longitude": -81.6276812,
+    "rating": 4.1,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://oaklanddentalfl.com/",
+    "phoneNumber": "(407) 347-2166",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlr6V4c-Kq5bMSEdef_U_CeXilOboqYir3h2SHk-J7_1BqeHF9H8ShJnLQd2Ofy3Rzh5v4xTMPl17TLOB5nhFnc66jYjDUpamz-kUKtSeLevfh0Q64dhUwEouHD9mVKZBuVhq50eU0yxEXL",
+    "cid": "5718686621529006788",
+    "fid": "0x88e78587befb6b39:0x4f5cdb2ef203e2c4",
+    "placeId": "ChIJOWv7voeF54gRxOID8i7bXE8"
+}

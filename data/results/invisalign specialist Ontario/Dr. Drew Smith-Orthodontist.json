@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Dr. Drew Smith-Orthodontist",
+    "address": "235 N Centre Rd, London, ON N5X 4E7, Canada",
+    "latitude": 43.0292375,
+    "longitude": -81.28339009999999,
+    "rating": 4.7,
+    "ratingCount": 83,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.smithorthodontics.ca/",
+    "phoneNumber": "+1 519-433-3701",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVuUf0NAiObKvRLr0GqrYCnpzNHBQkrNy3OD8K-vzy1Nr6Ws0dCPzQ-WzI0VFByukYIOzYEP_3z9QVo5-SwcoeKxF8ERuCl4arthD9EoOa8Xn3ycOeeipoEROykUmH5K_QHGI3",
+    "cid": "8562784547490305401",
+    "fid": "0x882eedf1195ccb9f:0x76d51f2da95d1579",
+    "placeId": "ChIJn8tcGfHtLogReRVdqS0f1XY"
+}

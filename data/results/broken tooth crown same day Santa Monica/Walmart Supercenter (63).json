@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2802 S Center St, Marshalltown, IA 50158",
+    "latitude": 42.0119386,
+    "longitude": -92.90903709999999,
+    "rating": 3.7,
+    "ratingCount": 2462,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/581-marshalltown-ia/?veh=seo_loc",
+    "phoneNumber": "(641) 753-7846",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbb5y-KPoFp3t5rplSqshDCAaNjCt1b6asd9TPNkcOCu3ftlKfascKBIUEhQovlIGO47nmHZBlwCUIyxAKR8AJXlixBrxpiVBTC6m5oCP7o7H2A0QzxwOlq9zu8EwSF5qAfThAew",
+    "cid": "986471385178586049",
+    "fid": "0x87efa5118ad54945:0xdb0a67f8ea83bc1",
+    "placeId": "ChIJRUnVihGl74cRwTuojn-msA0"
+}

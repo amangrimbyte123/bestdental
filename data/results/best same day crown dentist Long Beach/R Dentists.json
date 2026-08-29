@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "R Dentists",
+    "address": "6733 Mississauga Rd Suite102, Mississauga, ON L5N 6J5, Canada",
+    "latitude": 43.602829,
+    "longitude": -79.74055899999999,
+    "rating": 4.9,
+    "ratingCount": 406,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.rdentists.com/",
+    "phoneNumber": "+1 905-567-6757",
+    "openingHours": {
+        "Tuesday": "9 AM–6:30 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWcmYNKs7Syn7UmX9t_X5aArrUy82kMsgX2n1ylFTVlZ2sCHtoeje5O-MQsEF_dYb1qwv5EWBnFFB3dHemt7n5p0uKrCYtQz3BJNb8jI10ymniznZ6Mb8y-DuOpCZ6ZZZE9-LF",
+    "cid": "1853518246800913750",
+    "fid": "0x882b6a82720d9acf:0x19b905066d45f556",
+    "placeId": "ChIJz5oNcoJqK4gRVvVFbQYFuRk"
+}

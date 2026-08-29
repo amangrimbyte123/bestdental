@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "TimberCrest Dental Center",
+    "address": "4082 N Richmond St, Appleton, WI 54913",
+    "latitude": 44.3030666,
+    "longitude": -88.414823,
+    "rating": 4.9,
+    "ratingCount": 363,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://timbercrest.dental/",
+    "phoneNumber": "(920) 734-9148",
+    "openingHours": {
+        "Thursday": "7:30 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.timbercrest.dental/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVi0BdsrT3p-7numD21Etgo7CBMKpKHvzs9OgxkcXAw-w4iRM-YxTOi5mHozbfZm1yXDBsDjVSZnBUGk6wefbOb7BblINo3JSPEIhK1mSQIiyvDeTMezHZIE3sSNcWneIdUmiBkrk934t_",
+    "cid": "6701419193222531374",
+    "fid": "0x8803b131259970df:0x5d0039402703892e",
+    "placeId": "ChIJ33CZJTGxA4gRLokDJ0A5AF0"
+}

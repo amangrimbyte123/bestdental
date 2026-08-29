@@ -1,0 +1,34 @@
+{
+    "position": 14,
+    "title": "Rouses Market",
+    "address": "400 N Carrollton Ave, New Orleans, LA 70119",
+    "latitude": 29.9762986,
+    "longitude": -90.0965009,
+    "rating": 4.3,
+    "ratingCount": 2878,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Butcher shop",
+        "Deli",
+        "Liquor store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.rouses.com/",
+    "phoneNumber": "(504) 488-2129",
+    "description": "Supermarket chain offering produce, meat & seafood, plus grab-&-go dinners & beer.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktZ5NsnUPbPrKtUh50EB0ly7lFd52h_brUCmR3uiaKW64VKGaiT73_mpFcxIfwQ9nueIBeMJA3wV0dXQhqhU2fEh9Y8QdE5c5R6RIYmNThwAiupHjfe42UXbULlvrkFsbeKOdWVQ",
+    "cid": "662182705019391630",
+    "fid": "0x8620af61a1f38b4b:0x9308ba96d168e8e",
+    "placeId": "ChIJS4vzoWGvIIYRjo4WbamLMAk"
+}

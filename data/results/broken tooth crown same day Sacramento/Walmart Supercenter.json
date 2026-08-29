@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1100 Thornton Rd, Lithia Springs, GA 30122",
+    "latitude": 33.7745844,
+    "longitude": -84.6011365,
+    "rating": 3.9,
+    "ratingCount": 8168,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3205-lithia-springs-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 819-1123",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIZeoqBrpdBiUcxJOviPo4QIidjU1TYglGjtf2lF7OxamrjLADP8YGSGGVJiJfX0ATzZshBNkmFodGKUg0Q-4Zet0cBVcRD_5hHHqOQTpKM-HvWcqmSpNIr12e1JQw10NhQjPhDA",
+    "cid": "670555154343775661",
+    "fid": "0x88f523b866583583:0x94e4a5c30f7cdad",
+    "placeId": "ChIJgzVYZrgj9YgRrc33MFxKTgk"
+}

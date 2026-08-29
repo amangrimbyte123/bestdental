@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Kelley L. Winn, DDS",
+    "address": "148 Stuart Rd NE, Cleveland, TN 37312",
+    "latitude": 35.1997996,
+    "longitude": -84.8438627,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.winnsmiles.com/",
+    "phoneNumber": "(423) 472-6482",
+    "openingHours": {
+        "Thursday": "7 AM–6:30 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–2:30 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zxMgYepoLr6XFG1u-sEN2Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=254.8629&pitch=0&thumbfov=100",
+    "cid": "4483174787559249914",
+    "fid": "0x885e2be976103537:0x3e376fb76674d7fa",
+    "placeId": "ChIJNzUQdukrXogR-td0ZrdvNz4"
+}

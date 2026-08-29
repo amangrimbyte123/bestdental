@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Montgomery Orthodontics, P.A.",
+    "address": "83 Tamarack Cir, Skillman, NJ 08558",
+    "latitude": 40.407841499999996,
+    "longitude": -74.6468068,
+    "rating": 5,
+    "ratingCount": 52,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.montgomeryortho.com/",
+    "phoneNumber": "(609) 688-1611",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.montgomeryortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKVrjv-LIt7hJj3_HcMBZ5S41_65kHJ3VRvl_6Zw2uyTj8CS71B4pnZpXCm1gf1Oi0L07KbT5ANzp2xKndYlgnZF6NcyDNY9N_Cr8MNh9GPaRuU9nqZBC4qhStRSeQ7v9VlMn3Zg",
+    "cid": "16542992979078849254",
+    "fid": "0x89c3e628fc2ebca1:0xe594847747c6a2e6",
+    "placeId": "ChIJobwu_Cjmw4kR5qLGR3eElOU"
+}

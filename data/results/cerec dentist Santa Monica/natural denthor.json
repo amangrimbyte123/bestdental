@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "natural denthor",
+    "address": "Av. 9 Nte. #16-09, Santa Monica Residential, Cali, Valle del Cauca, Colombia",
+    "latitude": 3.4606120999999996,
+    "longitude": -76.5334164,
+    "rating": 4,
+    "ratingCount": 2,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Orthodontist"
+    ],
+    "phoneNumber": "+57 318 4042587",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 2–6 PM",
+        "Wednesday": "8 AM–12 PM, 2–6 PM",
+        "Thursday": "8 AM–12 PM, 2–6 PM",
+        "Friday": "8 AM–12 PM, 2–6 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 2–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8KKXAnCLPxnrT5MxWMcPFw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=313.8184&pitch=0&thumbfov=100",
+    "cid": "1422041052044230648",
+    "fid": "0x8e30a66c5b037c01:0x13bc1acd731e7ff8",
+    "placeId": "ChIJAXwDW2ymMI4R-H8ec80avBM"
+}

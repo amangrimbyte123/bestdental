@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "C-BAR Dentistry",
+    "address": "1702 S Dixie Hwy C-1, Lake Worth Beach, FL 33460",
+    "latitude": 26.5947741,
+    "longitude": -80.05344869999999,
+    "rating": 4.7,
+    "ratingCount": 104,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://cbardentistry.com/",
+    "phoneNumber": "(561) 318-8762",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://cbardentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRJaqUYhfTyMXt5bYtmwWcgGhMiobFFQl0_gI95KHFQcW-UVy45QDtpYZHw3pOUlKJu2vcJ-OM_iroEt7M0t-ZTBvVjFy_yi7Zc2FiRNJAqtMhh2bs5CAWP74ZnNFH0eRMfd3T",
+    "cid": "4695742064737193464",
+    "fid": "0x88d8d9ab54afffff:0x412aa0875d850df8",
+    "placeId": "ChIJ__-vVKvZ2IgR-A2FXYegKkE"
+}

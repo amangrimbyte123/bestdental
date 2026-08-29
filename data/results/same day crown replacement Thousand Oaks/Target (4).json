@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "70 Princeton Hightstown Rd, East Windsor, NJ 08520",
+    "latitude": 40.2775198,
+    "longitude": -74.5410186,
+    "rating": 4.1,
+    "ratingCount": 558,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/east-windsor/1345",
+    "phoneNumber": "(609) 371-2273",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntX9kizo4JR_Pf9u5l9wahht9GYHMS0R7N_-dkaqmygPerPPfTWThTS6moYjcaNRIoaezSblXTfxnDZJHC5KBfHRdmz4N3_SLABNdgVKf5i96rSopje7oMdnx2lnjpQse_hAK0sk_6Coc",
+    "cid": "6396189124243399507",
+    "fid": "0x89c3df01dfebfc1d:0x58c3d41ebabea353",
+    "placeId": "ChIJHfzr3wHfw4kRU6O-uh7Uw1g"
+}

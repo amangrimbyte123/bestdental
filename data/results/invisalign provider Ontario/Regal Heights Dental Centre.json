@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Regal Heights Dental Centre",
+    "address": "930 St Clair Ave W Unit 201, York, ON M6C 1C8, Canada",
+    "latitude": 43.6799287,
+    "longitude": -79.4348691,
+    "rating": 4.7,
+    "ratingCount": 239,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Holistic medicine practitioner",
+        "Homeopath",
+        "Naturopathic practitioner",
+        "Osteopath",
+        "Pediatric dentist"
+    ],
+    "website": "https://rhdentalcentre.com/",
+    "phoneNumber": "+1 416-665-1145",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://rhdentalcentre.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuno4aj3f_MpYoQrJsFS5HAkwa-XPO0sqHJuwLTamdV3zcffD0t6iCz6vrR_VNv0VsoH1flRMlt191DHg3F9Ma06aBGdYmXKINzk2LHaRsLOcD7wxTn2wggZHnUrYZ_VbMQmeDHQ",
+    "cid": "5392827033337920601",
+    "fid": "0x882b3479b3f41a29:0x4ad72b9d493afc59",
+    "placeId": "ChIJKRr0s3k0K4gRWfw6SZ0r10o"
+}

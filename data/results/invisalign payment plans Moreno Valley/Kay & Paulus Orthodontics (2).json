@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Kay & Paulus Orthodontics",
+    "address": "5860 W Alexis Rd # B, Sylvania, OH 43560",
+    "latitude": 41.7160283,
+    "longitude": -83.6844905,
+    "rating": 4.9,
+    "ratingCount": 15,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "http://www.kayandpaulus.com/",
+    "phoneNumber": "(567) 455-5076",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=r4XawJgXFkyK9Rm1b_aVIw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=41.704556&pitch=0&thumbfov=100",
+    "cid": "2935766086076453791",
+    "fid": "0x883c7dd09a5d9c57:0x28bdefb37039d39f",
+    "placeId": "ChIJV5xdmtB9PIgRn9M5cLPvvSg"
+}

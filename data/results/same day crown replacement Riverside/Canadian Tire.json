@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "Canadian Tire",
+    "address": "2199 Riverside Dr, Timmins, ON P4R 0A1, Canada",
+    "latitude": 48.4706963,
+    "longitude": -81.40442139999999,
+    "rating": 3.9,
+    "ratingCount": 789,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Auto parts store",
+        "Garden center",
+        "Home goods store",
+        "Home improvement store",
+        "Oil change service",
+        "Party store",
+        "Sporting goods store",
+        "Tire shop"
+    ],
+    "website": "https://www.canadiantire.ca/en/store-details/on/timmins-on-111.html?utm_source=google&utm_medium=lss&utm_content=111",
+    "phoneNumber": "+1 705-268-8591",
+    "openingHours": {
+        "Tuesday": "7 AM–9 PM",
+        "Wednesday": "7 AM–9 PM",
+        "Thursday": "7 AM–9 PM",
+        "Friday": "7 AM–9 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "7 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrDAk8hGOnMe285uUXBpIXfVk2S9vMDLEJ3eCO0QnEGvEXNNAekK4nCAoulXZgxD9odCJO3VSqCMaGCrTtlIfRgwiY84YKTqWUFqr1fHQVpzwfDkI2Q7MiSX9C8Nv9xSlM0c2U",
+    "cid": "9327684587984846637",
+    "fid": "0x4d3ca6a43e695bad:0x817297b66bb8ff2d",
+    "placeId": "ChIJrVtpPqSmPE0RLf-4a7aXcoE"
+}

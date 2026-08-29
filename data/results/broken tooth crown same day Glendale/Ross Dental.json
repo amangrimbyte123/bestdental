@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Ross Dental",
+    "address": "3911 S Moorland Rd, New Berlin, WI 53151",
+    "latitude": 42.9732827,
+    "longitude": -88.1091194,
+    "rating": 4.8,
+    "ratingCount": 198,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.rossdentalwi.com/?=GBPNewBerlin",
+    "phoneNumber": "(262) 784-1711",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–2:30 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.rossdentalnewberlin.com/ContactWIDentistOffice?=GMB"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmasyKS-dZY2MwREIa3U50yHm2diPu_3LHsu4PJiI_EA131AE-ocSHMOn_1287QxmvVd8o7arBP_bj-FVfSbX2tDDxB_gFuxw3uCqWG9V1H7UtUlVbqoDZ6oeW3jpCSCzR7zOeooQ",
+    "cid": "4632563946264039327",
+    "fid": "0x880508dd669e9c45:0x404a2c5d60598f9f",
+    "placeId": "ChIJRZyeZt0IBYgRn49ZYF0sSkA"
+}

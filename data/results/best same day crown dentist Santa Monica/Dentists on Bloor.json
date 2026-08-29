@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Dentists on Bloor",
+    "address": "964 1/2 Bloor St W, Toronto, ON M6H 1L6, Canada",
+    "latitude": 43.6614126,
+    "longitude": -79.4288897,
+    "rating": 4.8,
+    "ratingCount": 267,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://dentistsonbloor.ca/",
+    "phoneNumber": "+1 437-367-0723",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://dentistsonbloor.ca/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvoPxErJGLD13zOhZgkR03M7XIsSwPNIZiM_lwMpZB1vZaYW0qK06sEdMOHXyrlk-us07e0qzrc6hnizj-ATfnAon_or-GBJE3_AoqCeuF2cl_Sz08SXjTTjVcJEx8cud4iB3A",
+    "cid": "9391467001707927453",
+    "fid": "0x882b34ae5f634b85:0x8255317adc9a979d",
+    "placeId": "ChIJhUtjX640K4gRnZea3HoxVYI"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 3,
+    "title": "Jennifer Statler",
+    "address": "7400 W Camino Real Suite 110, Boca Raton, FL 334335513",
+    "latitude": 26.3432167,
+    "longitude": -80.15426699999999,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.bracesandfaces.com/",
+    "phoneNumber": "(561) 368-3688",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=q8n8uB3Zd0pLDEOPrK1Qew&cb_client=search.gws-prod.gps&w=80&h=92&yaw=90.508575&pitch=0&thumbfov=100",
+    "cid": "11595661564788486477",
+    "fid": "0x88d91c39d90bf391:0xa0ec10c1b8de314d",
+    "placeId": "ChIJkfML2Tkc2YgRTTHeuMEQ7KA"
+}

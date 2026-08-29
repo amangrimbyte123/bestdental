@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Juno Beach Smiles",
+    "address": "13700 US-1 #201, Juno Beach, FL 33408",
+    "latitude": 26.877620099999998,
+    "longitude": -80.0548333,
+    "rating": 5,
+    "ratingCount": 480,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.junobeachsmiles.com/",
+    "phoneNumber": "(561) 622-7243",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.junobeachsmiles.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncecpqFmyKGnzo_m-v1MQMdYB4mz37jyXcBYDm4tSb82WmZwu23guzINzwHEhFin5F2rjTaNVosOGMrm-fRdauNVYo5KVMMJu4CwHlXpksupOUvHOvdfLzEea5bjZTArgAkWatkQ",
+    "cid": "16797960911836012035",
+    "fid": "0x88df2a531431bc23:0xe91e58732ce1de03",
+    "placeId": "ChIJI7wxFFMq34gRA97hLHNYHuk"
+}

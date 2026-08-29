@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Benson Orthodontics",
+    "address": "11462 Lebanon Rd, Mt. Juliet, TN 37122",
+    "latitude": 36.2305351,
+    "longitude": -86.5175324,
+    "rating": 4.9,
+    "ratingCount": 455,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.bensonorthodontics.com/",
+    "phoneNumber": "(615) 553-5140",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM",
+        "Tuesday": "7 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.bensonorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDKpuVA_FZ5BncFjp0nPI6yu-b8CkIT3LXE6AvUD76BaFmT9z3Vxawm_z3uLpFV7XkdHNLJwUDMk5zw52YE4jZMTGURGcVlNwN27WB08KYYT2qAkDhl8DT7xkOH6dn434oolCmmQ",
+    "cid": "4974587853973694439",
+    "fid": "0x88643e15b493e255:0x4509494bf41327e7",
+    "placeId": "ChIJVeKTtBU-ZIgR5ycT9EtJCUU"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Dr. Yoel Santiago",
+    "latitude": 25.960485,
+    "longitude": -80.20725589999999,
+    "rating": 5,
+    "ratingCount": 85,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(786) 918-1322",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjYs7zAi_XGIXk7yWYjuKNqDCmYoI6u589qEiFIiT1-xTfYsr9o_aco__W0nCk7BTcpnB7_dGdPp_ARbZaYuvChgKMSzwGEPci8tEi7hUxYq90Rbf-yg1qgyWqoSqR_kjo0l34",
+    "cid": "813619173860976791",
+    "fid": "0x4766eb794b808aa3:0xb4a8e53f06e2897",
+    "placeId": "ChIJo4qAS3nrZkcRlyhu8FOOSgs"
+}

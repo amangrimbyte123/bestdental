@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Davis Dental.",
+    "address": "13576 US-43, Northport, AL 35475",
+    "latitude": 33.306328199999996,
+    "longitude": -87.6023905,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://ddental.com/",
+    "phoneNumber": "(205) 333-3099",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Upbrskx4F2tS9TC4LmtOFQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=4.5565653&pitch=0&thumbfov=100",
+    "cid": "12791491020079868708",
+    "fid": "0x88861dd30bf00207:0xb184814f7f75ab24",
+    "placeId": "ChIJBwLwC9MdhogRJKt1f0-BhLE"
+}

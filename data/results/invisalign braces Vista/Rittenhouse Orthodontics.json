@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Rittenhouse Orthodontics",
+    "address": "1518 Walnut St #500, Philadelphia, PA 19102",
+    "latitude": 39.949574,
+    "longitude": -75.167003,
+    "rating": 4.9,
+    "ratingCount": 101,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://rittenhouseorthodontics.com/",
+    "phoneNumber": "(215) 772-0775",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://rittenhouseorthodontics.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQ1zNL7k1Y0L0ud4nDXCJhJK8GJnpaxPwOoVyuukAN0WxU7ndUPtIPHkY3e-aSivN9KjOJ-wUyGvSeD_XiHUipCZD6nLiJBiRAsmxSfgODVTnsZZMDwe-v4Ila5CTphs3gpm3w",
+    "cid": "12049906037931916027",
+    "fid": "0x89c6c63008078c17:0xa739ddb2c7c43afb",
+    "placeId": "ChIJF4wHCDDGxokR-zrEx7LdOac"
+}

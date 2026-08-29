@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "2551 E Hallandale Beach Blvd, Hallandale Beach, FL 33009",
+    "latitude": 25.987439199999997,
+    "longitude": -80.12421069999999,
+    "rating": 4.2,
+    "ratingCount": 14448,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1996-hallandale-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 455-4700",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4DG-c0jKXy9YN-kAmjjPaDlx-yRqk2oCGphal97SXc4p9_kUuy0zmDG-JISgG_wJEdddKJSbnz7QMVQRbbhkA0Kz8KxyrbFUfxWAPLH8Ow8dO8mFef6KtuoD1a7I-_POfTKGBMfYRvys",
+    "cid": "774734571265316310",
+    "fid": "0x88d9ab61c952c951:0xac068fce37bd5d6",
+    "placeId": "ChIJUclSyWGr2YgR1tV74_xowAo"
+}

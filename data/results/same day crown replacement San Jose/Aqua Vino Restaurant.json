@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Aqua Vino Restaurant",
+    "address": "8655 Clinton St, New Hartford, NY 13413, United States",
+    "latitude": 43.0903473,
+    "longitude": -75.3146096,
+    "rating": 4.4,
+    "ratingCount": 752,
+    "priceLevel": "$20–80",
+    "type": "American restaurant",
+    "types": [
+        "American restaurant",
+        "Banquet hall",
+        "Restaurant",
+        "Seafood restaurant"
+    ],
+    "website": "http://www.aquavinorestaurant.com/",
+    "phoneNumber": "+1 315-732-0116",
+    "description": "American-Italian eatery using beef & produce from its own farm, in a welcoming riverside setting.",
+    "openingHours": {
+        "Tuesday": "11 am–9 pm",
+        "Wednesday": "11 am–9 pm",
+        "Thursday": "11 am–9 pm",
+        "Friday": "11 am–10 pm",
+        "Saturday": "11 am–10 pm",
+        "Sunday": "10 am–8 pm",
+        "Monday": "11 am–9 pm"
+    },
+    "bookingLinks": [
+        "https://resy.com/cities/utica-ny/venues/aqua-vino?rwg_token=AE37R_i0pPVb1udCDvpdVsuuX4w7yexBBYH99hrjivzEYVXZxz2wDCpOyv0Kfy5LgYzBNUEy5aGb1iKD7KjwFqcL5UiFTL80nw%3D%3D",
+        "https://www.google.com/maps/reserve/v/dine/c/BQVkjoEKH88?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjKqcCwtal3F9S3dErlASq2uE5doK2vlt1znu_dnKcBbYAlm8nRnKBhAugsRoRTMmM-iSYr_sUJPiFhW9djEbzK-B8VvOctx-KKFtWqjU3WWAZDC2g9QOZKDS44-xiTOo3evg",
+    "cid": "59599162977821143",
+    "fid": "0x89d94713a95c6821:0xd3bd1f7a3421d7",
+    "placeId": "ChIJIWhcqRNH2YkR1yE0eh-90wA"
+}

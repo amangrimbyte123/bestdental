@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Dentalgarten",
+    "address": "4430 Bathurst St Unit 505, North York, ON M3H 3S3, Canada",
+    "latitude": 43.7569868,
+    "longitude": -79.4393253,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dentalgarten.com/",
+    "phoneNumber": "+1 416-231-9444",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhfPqPPy1Q7_NAUBwZfkmhRVFFXaAbKjR46yA1z8MJGhhgTQ8l9U6_qxvf3z3eRh86-rN_VEWEYsFaoa-RW13Kc999bFak2DYgwrvKEV7ZW0EVpjTiBl6fAmbftkX7VpG8mDtvq-iME3Xb",
+    "cid": "9149543608206860923",
+    "fid": "0x86cca1b83f742ae1:0x7ef9b56f701da27b",
+    "placeId": "ChIJ4Sp0P7ihzIYRe6IdcG-1-X4"
+}

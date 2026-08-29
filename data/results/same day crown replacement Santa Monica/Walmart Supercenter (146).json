@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "171 Burgess Rd, Harrisonburg, VA 22801",
+    "latitude": 38.4348165,
+    "longitude": -78.8528947,
+    "rating": 3.9,
+    "ratingCount": 5181,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1726-harrisonburg-va/?veh=seo_loc",
+    "phoneNumber": "(540) 433-0808",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmn7nWQEVP9rQsSvj7wZmQAD82SgyBl4LQ_kp9Hy0-zWe-pualS52hLr7O9GDKv5gXAKNecyDbaDBapOadEfnbFUVdLwtJRPBhRIKfVToT4ZbgWm9HFK4XK_0jc1L1e_QrxP7urbg",
+    "cid": "4759322615843551910",
+    "fid": "0x89b4929804345665:0x420c82b400d67aa6",
+    "placeId": "ChIJZVY0BJiStIkRpnrWALSCDEI"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "100 Walmart Dr, North Versailles Township, PA 15137",
+    "latitude": 40.3869597,
+    "longitude": -79.8244217,
+    "rating": 3.6,
+    "ratingCount": 6964,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2588-north-versailles-pa/?veh=seo_loc",
+    "phoneNumber": "(412) 816-0301",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqt9Q5G55-OTknJmVkSwRLkCiowoGbAz0XFAPMi1fH0PoKH7FEno0vEFeqgOnTVcohOsM53UjPWCxeB00m6tqaaYWme9ad2AmAjdHXqIxPHz4OYGH_ZwmLVBv04NQLxSKQyYjKPA",
+    "cid": "1408558688591401302",
+    "fid": "0x8834e8dda8582da7:0x138c34aa16c7d156",
+    "placeId": "ChIJpy1YqN3oNIgRVtHHFqo0jBM"
+}

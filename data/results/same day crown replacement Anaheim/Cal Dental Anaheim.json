@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Cal Dental Anaheim",
+    "address": "3006 W Lincoln Ave, Anaheim, CA 92801",
+    "latitude": 33.831386099999996,
+    "longitude": -117.9939802,
+    "rating": 4.8,
+    "ratingCount": 199,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "https://caldentistry.com/",
+    "phoneNumber": "(714) 828-0508",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "9 AM–3 PM",
+        "Monday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://app.squareup.com/appointments/book/oanq76xhboe19b/LC7VWBKR2J3F6/start?rwg_token=AE37R_jEVmLIMEyrhoj8zPwvvAEnBZecXVF3q5rXWiZjRe-COYtPKeWX9YrbhkENtVvGnZ2qC9QUx86VXHgqZEvULcR3ubaEhA%3D%3D",
+        "https://book.squareup.com/appointments/oanq76xhboe19b/location/LC7VWBKR2J3F6/services"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAkvSA79sOzwEfG-HAMiB8NjE94EiisV3sCYoz9JAeUbkLEsBfzPtAUH1is5gWTFbGqx9AAqXRQ_8Gb-hoFoMKQUVPsbAJcEfS7HnMclRvHwsucfZ9Lxt540xsxYWaV96of67EOaccaVPZ",
+    "cid": "15656921672307190871",
+    "fid": "0x80dd296809b11503:0xd9488f4e99fc2c57",
+    "placeId": "ChIJAxWxCWgp3YARVyz8mU6PSNk"
+}

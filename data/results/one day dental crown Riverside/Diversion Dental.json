@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Diversion Dental",
+    "address": "12489 Home Port Dr Ste B, Maurepas, LA 70449",
+    "latitude": 30.2497768,
+    "longitude": -90.7717437,
+    "rating": 4.5,
+    "ratingCount": 16,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.diversiondental.com/",
+    "phoneNumber": "(225) 698-3728",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nyKygDXf59wgoxhBXtMwNQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=244.38855&pitch=0&thumbfov=100",
+    "cid": "17086341732338652766",
+    "fid": "0x8626ce0aa252728d:0xed1ee1473afa565e",
+    "placeId": "ChIJjXJSogrOJoYRXlb6OkfhHu0"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Soliman Amer M DDS",
+    "address": "1432 US-19 ALT, Palm Harbor, FL 34683",
+    "latitude": 28.0810981,
+    "longitude": -82.7666668,
+    "rating": 4.6,
+    "ratingCount": 31,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(727) 771-7117",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Hj_PvIHpE2w9qlZnGYS35Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=357.26984&pitch=0&thumbfov=100",
+    "cid": "16883162273834417770",
+    "fid": "0x88c2f29edca251ad:0xea4d0aa3212d3e6a",
+    "placeId": "ChIJrVGi3J7ywogRaj4tIaMKTeo"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Amesbury Orthodontics",
+    "address": "194R Main St Unit 1, Amesbury, MA 01913",
+    "latitude": 42.852224,
+    "longitude": -70.930623,
+    "rating": 4.9,
+    "ratingCount": 44,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://amesburyorthodontics.com/",
+    "phoneNumber": "(978) 834-6695",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3eoiojiIXos95A3kDinCYRqjmwEmGBXwOomvkVONZzPp3eBxTYwnLsDnwiooeGTVC_35Tfps1WAXcVth25pCibonRtvHNwsFk9BTQooybwhQ509OX0ZciHg49N3Gk2yZSyRpp",
+    "cid": "2009295546006964670",
+    "fid": "0x89e2e3f2d22fb979:0x1be273a7448509be",
+    "placeId": "ChIJebkv0vLj4okRvgmFRKdz4hs"
+}

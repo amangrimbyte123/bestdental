@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Eastern Dental",
+    "address": "1006 Mantua Pike Ste 1, Woodbury Heights, NJ 08097",
+    "latitude": 39.8114659,
+    "longitude": -75.16445709999999,
+    "rating": 4,
+    "ratingCount": 1013,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Oral surgeon",
+        "Dental clinic"
+    ],
+    "website": "http://www.easterndental.com/",
+    "phoneNumber": "(856) 845-7775",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.easterndental.com/offices/woodbury-heights-nj/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQYroCVUmpGkC3mQn9yDvdHGEEdQptMUQQSJz0apRyy6Y7R6Me7sJoBWb5KArHRVRkiLVebi7-mhWE9_uCLU2kWym9nLT1JpRuTJZA01Y4Oplzxf8CsUUiQHbuJv3uskIZfsP5",
+    "cid": "10643664441876305049",
+    "fid": "0x89c6da9a380f9519:0x93b5e46ad67e5499",
+    "placeId": "ChIJGZUPOJraxokRmVR-1mrktZM"
+}

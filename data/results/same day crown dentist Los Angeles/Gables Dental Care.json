@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Gables Dental Care",
+    "address": "3815 SW 8th St, Coral Gables, FL 33134",
+    "latitude": 25.765035899999997,
+    "longitude": -80.2576228,
+    "rating": 4.8,
+    "ratingCount": 94,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://dafd.miami/?utm_gables_location",
+    "phoneNumber": "(305) 443-7501",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/dafd"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrcBuH1AqLNy_XXnQiUrSccThVgjulNK6EKeNyqvLnaBYUxgQ4LxccVmdIbpjBxal5_ih0pUxqua48fsJmLIL6hSvYX3DDtpiWzzPI7GbRt1qi3zGux_gRWI0bIsF7hVoezYrcuw",
+    "cid": "15323529516583659766",
+    "fid": "0x88d9b77453c0a321:0xd4a81ce8652ea8f6",
+    "placeId": "ChIJIaPAU3S32YgR9qguZegcqNQ"
+}

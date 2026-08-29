@@ -1,0 +1,40 @@
+{
+    "position": 19,
+    "title": "NYC Health + Hospitals/Gotham Health, Tremont",
+    "address": "1920 Webster Ave, Bronx, NY 10457",
+    "latitude": 40.847961,
+    "longitude": -73.90028,
+    "rating": 4.1,
+    "ratingCount": 63,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Blood testing service",
+        "Community health center",
+        "Medical billing service",
+        "Medical diagnostic imaging center",
+        "Mental health clinic",
+        "Women's health clinic",
+        "Public medical center",
+        "Radiologist",
+        "STD testing service"
+    ],
+    "website": "https://www.nychealthandhospitals.org/locations/?distance=10&facility_type=168&view-type=list-view",
+    "phoneNumber": "(844) 692-4692",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–7 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "8:30 AM–4:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://epicmychart.nychhc.org/MyChart/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_c6dbUrR3msJEMV2f_8Ob-Ek5Jw5KaLGPkuNCd9cP0LwD5NHC-cge0E_OfMLf6dEYiDlyboJtrU_QHPyMXThDF7ZSXPI4K9blPx10YneK8bECZ-3mr1EUE4LXguTFiv02Id3u",
+    "cid": "4179628026465903094",
+    "fid": "0x89c2f59eccdb3adb:0x3a01058ba2c461f6",
+    "placeId": "ChIJ2zrbzJ71wokR9mHEoosFATo"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Dr. Sky Naslenas Orthodontist",
+    "address": "3029 Bloor St W, Etobicoke, ON M8X 1C5, Canada",
+    "latitude": 43.6470278,
+    "longitude": -79.5119122,
+    "rating": 4.1,
+    "ratingCount": 14,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "+1 416-207-0885",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=kr3uXjJFhbtnkVRFvMRYIg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=168.45204&pitch=0&thumbfov=100",
+    "cid": "2532097507044774071",
+    "fid": "0x882b3654782bf54b:0x2323d1445c0e50b7",
+    "placeId": "ChIJS_UreFQ2K4gRt1AOXETRIyM"
+}

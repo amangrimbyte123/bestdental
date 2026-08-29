@@ -1,0 +1,39 @@
+{
+    "position": 19,
+    "title": "All Smiles Dental",
+    "address": "2017 E Pike St, Clarksburg, WV 26301",
+    "latitude": 39.279051599999995,
+    "longitude": -80.2964421,
+    "rating": 5,
+    "ratingCount": 505,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.allsmilesdentalwv.com/",
+    "phoneNumber": "(304) 623-9188",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.allsmileswv.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqOCjxR90U22tqXH8NoHHp1O8kkUSyaqzUl03p8kRPmpVouZnIZkMs7IF1SnIRYcl_ML974YECsI4C-K465S2irWtXWx13jsdwSVcj0hqhveaZZAq1cz8eZBUhIB3nI6ZTbcv5",
+    "cid": "3897659259975055248",
+    "fid": "0x884a69d2cf4228f9:0x361744723e533790",
+    "placeId": "ChIJ-ShCz9JpSogRkDdTPnJEFzY"
+}

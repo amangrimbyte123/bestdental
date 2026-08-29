@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Vero Beach Dentistry",
+    "address": "963 37th Pl, Vero Beach, FL 32960",
+    "latitude": 27.6609935,
+    "longitude": -80.3918228,
+    "rating": 4.8,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://verobeach-dentistry.com/",
+    "phoneNumber": "(772) 562-5700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/9f210f6b-895b-4ec0-b813-cda0a2a32be2/request-appointment?source=WEBSITE"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvVGSO3wXX7LFfsQEUqz6cZjnXmEw7kHs0ZyGoGSRD7atD-vN9BUssoK6TRexWaSH5PA_WYz4fq_Rwt3MgUU6XVArNTlxGscVnRlNxK3FFH9lpc0sYHxLZK0fIX44rgmeIBRkbLg",
+    "cid": "5437918158568014977",
+    "fid": "0x88de5e94b5058d39:0x4b775dc0ff17c481",
+    "placeId": "ChIJOY0FtZRe3ogRgcQX_8Bdd0s"
+}

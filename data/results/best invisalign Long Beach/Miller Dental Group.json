@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Miller Dental Group",
+    "address": "1235 Alton Rd B, Miami Beach, FL 33139",
+    "latitude": 25.7834051,
+    "longitude": -80.14065599999999,
+    "rating": 4.8,
+    "ratingCount": 57,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.sharamillerdds.com/",
+    "phoneNumber": "(305) 523-9585",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/dentist/shara-miller-dds-29606?LocIdent=159517&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pr_24KiA-aC4k-oGl_WJBFwxx-lo_kbVfl7QqhECsLaz-iZfhTB-entity&rwg_token=AE37R_ghVD0ErDTrqzILCyS5inCPLW31jgyc2N-4QBE7H42S5TwiWzKLcOup7bfiIWyiryEBWzOP1dOUHG0THX966xUsYp9ViFpjHjUvQlj3Gf3ww0DXXw4%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SAQSqsuaRYQD_gb9HGB6Ow&cb_client=search.gws-prod.gps&w=80&h=92&yaw=85.06553&pitch=0&thumbfov=100",
+    "cid": "18066182729180064750",
+    "fid": "0x88d9b5389a8904a7:0xfab7f97934132bee",
+    "placeId": "ChIJpwSJmji12YgR7isTNHn5t_o"
+}

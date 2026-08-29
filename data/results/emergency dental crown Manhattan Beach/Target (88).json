@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "7860 Rea Rd, Charlotte, NC 28277",
+    "latitude": 35.058605899999996,
+    "longitude": -80.8154888,
+    "rating": 4.1,
+    "ratingCount": 571,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/charlotte-stonecrest/1087",
+    "phoneNumber": "(704) 542-1856",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZp5qbaN7t6VKKOka3iJTLco_4GjfNlPbTIudDGQvum5GRFvSI8OiH5ra1EDuAaaGhq4_Q58dSBNODBgJ7SkA5fNeYP2ZTUf9dRzGvTsmFBw5tDJz_LHlwO9TM2nheCqX3t0GeBoCH8UY",
+    "cid": "9186429021676575168",
+    "fid": "0x88569d5c068f5107:0x7f7cc085ff5f19c0",
+    "placeId": "ChIJB1GPBlydVogRwBlf_4XAfH8"
+}

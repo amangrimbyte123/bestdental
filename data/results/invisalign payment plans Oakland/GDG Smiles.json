@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "GDG Smiles",
+    "address": "2701 W Oakland Park Blvd STE 101, Fort Lauderdale, FL 33311",
+    "latitude": 26.1661057,
+    "longitude": -80.1797433,
+    "rating": 4.7,
+    "ratingCount": 56,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.gdgsmiles.com/",
+    "phoneNumber": "(954) 787-4020",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://gdgsmiles.com/get-started/",
+        "https://patientportal-mw.carestack.com/?dn=gentledental/#/online-appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3uGok8EBCUxZM93oUvCCyi9DI6RmM8Dm0OrciPl3Uutug6-c90EX3vz6SVRqOxKAbdYIR7GJDpphVEiMFcsB0qFlfHjH0r_9V6cOV5rXKw_c3mAfn93eg3M-MdA4VrofWpVcL5KqrAEmX",
+    "cid": "1248232284920285279",
+    "fid": "0x88d90184b61da03d:0x11529ca653d9085f",
+    "placeId": "ChIJPaAdtoQB2YgRXwjZU6acUhE"
+}

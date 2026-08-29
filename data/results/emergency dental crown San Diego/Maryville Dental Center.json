@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Maryville Dental Center",
+    "address": "1765 W Broadway Ave, Maryville, TN 37801",
+    "latitude": 35.7338653,
+    "longitude": -83.9949568,
+    "rating": 4.7,
+    "ratingCount": 78,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://maryvilledentalcenter.com/",
+    "phoneNumber": "(865) 980-8036",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQf4mRJdV8yMfCWS18b-t6yPA7ZPKYCx7LbMXasaS3OWwE2yK8MImBQ8t6BwcB2qd73_2NRgJ5ACu2UGOeRV06IFY8WGKQQSe_u1aFQlbvKOXzfJwfW7lg6stZlE1ElxTEjp-F",
+    "cid": "3087084696207576001",
+    "fid": "0x885e9e3199bc8be3:0x2ad7872cd4ff4bc1",
+    "placeId": "ChIJ44u8mTGeXogRwUv_1CyH1yo"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "West Morris Dental, PC",
+    "address": "23 US-46, Hackettstown, NJ 07840",
+    "latitude": 40.8475691,
+    "longitude": -74.8182475,
+    "rating": 5,
+    "ratingCount": 551,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://westmorrisdental.com/",
+    "phoneNumber": "(908) 946-2817",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/your-dental-office?lid=112454&rwg_token=AE37R_g2o729uPgmb-68xccaP4E2A7rBnYyzKxlEOsTdbqtQURLTNMR4BArtpoLx4i_WVb7qd08t14N2Dxez7kd3CWSi_rAQ_g%3D%3D",
+        "https://app.nexhealth.com/appt/your-dental-office?lid=112454"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnOeBeo8qPg_P07ncbxElzxNy9rNc11hfX1nc8pIuMCs5LFg3JsYLPpKRO25Dsi5194_r4PsL_Z7Y0BxdCDmYb9OVJojq8ThxVrkP5X_BJcMlOKwModMr5r3O4bP2zyavjBqN4Y",
+    "cid": "1717796919880828210",
+    "fid": "0x89c3836dc37357f7:0x17d6d73285c1c532",
+    "placeId": "ChIJ91dzw22Dw4kRMsXBhTLX1hc"
+}

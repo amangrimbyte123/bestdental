@@ -1,0 +1,39 @@
+{
+    "position": 17,
+    "title": "Compassionate Dental Care",
+    "address": "261 N Randall Rd #101, Lake in the Hills, IL 60156",
+    "latitude": 42.1794442,
+    "longitude": -88.3346724,
+    "rating": 4.3,
+    "ratingCount": 601,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://www.mycompassionatedentist.com/",
+    "phoneNumber": "(847) 780-9451",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal-cs5.carestack.com/?dn=mycdc&ln=1/#/online-appointments",
+        "https://nexhealth.info/book/appt/compassionate-dentalcare?lid=146745&rwg_token=AE37R_iccog878zzkJNbIyiLHVjhVdHcDv066XI8j9iawejjffsmHaQNuA9dAQkg-nywP6zHHg8VAlsIFUv6XmmHEL07wvO1jA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6LS3EMESTXvTAb4h1DRQCvveDg2mMonjC4B_-hys-3Gw5fdInSop9g7NFv8Hdy0MUvzM1iW-bIAy7TnKJi_xi669B_hkp0tYe2BEkLeBb0AFe63p-L32wDZbIEMPAvXFpgrCK",
+    "cid": "11475170031240681107",
+    "fid": "0x880f0c3559451cbb:0x9f3ffe58694f1693",
+    "placeId": "ChIJuxxFWTUMD4gRkxZPaVj-P58"
+}

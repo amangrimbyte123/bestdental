@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "NÜVA Smile",
+    "address": "915 Elizabeth Ave, Elizabeth, NJ 07201",
+    "latitude": 40.660108,
+    "longitude": -74.205485,
+    "rating": 4.8,
+    "ratingCount": 581,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.nuvasmile.com/locations/elizabeth-office/",
+    "phoneNumber": "(908) 325-9666",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.nuvasmile.com/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2S8PhGu6jSjNMZ0KeHFb9WW7e032ve4mwDvQ5iOpAypkaTBrmfLLRUAFXYgE3dnGerKRi-BM5cZoZSX59TxcSXGvX_zZB-8j3sJ1v_6-fo5OuOXwQlHgX-RiHdr71gq75v9Ok",
+    "cid": "5101505895960460357",
+    "fid": "0x89c24d29461f9ef1:0x46cc30955c48bc45",
+    "placeId": "ChIJ8Z4fRilNwokRRbxIXJUwzEY"
+}

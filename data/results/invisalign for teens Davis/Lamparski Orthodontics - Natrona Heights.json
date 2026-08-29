@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Lamparski Orthodontics - Natrona Heights",
+    "address": "1618 Broadview Blvd, Natrona Heights, PA 15065",
+    "latitude": 40.621666499999996,
+    "longitude": -79.7270832,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://lamparski.com/",
+    "phoneNumber": "(724) 224-8288",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NGBVVC6d2Btvp3v2O_GKDQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=155.2813&pitch=0&thumbfov=100",
+    "cid": "7965367451706868383",
+    "fid": "0x8834bd9d502bc1d1:0x6e8aab7eb872429f",
+    "placeId": "ChIJ0cErUJ29NIgRn0JyuH6rim4"
+}

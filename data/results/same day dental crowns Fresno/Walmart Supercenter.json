@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "29574 W Seven Mile Rd, Livonia, MI 48152",
+    "latitude": 42.4304759,
+    "longitude": -83.3400719,
+    "rating": 3.7,
+    "ratingCount": 7397,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5844-livonia-mi/?veh=seo_loc",
+    "phoneNumber": "(248) 957-0106",
+    "description": "Chain retailer with a vast selection including groceries, apparel, home goods & electronics.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZa7F_fMd4kIpu_q18mRwtEUUwjGTWWCRH4dU_bWNLXZ3-fd9d6mXE1wrJSmQT89uWp4ETbo5qckceYzVoNfFNhUXOLtx5H2XSfcGGgPWaYpod5xYk8imF5ee7N1v7G8S0Kq_VLA",
+    "cid": "5949406323284490572",
+    "fid": "0x8824b3f83de0369b:0x529089879bd5b94c",
+    "placeId": "ChIJmzbgPfizJIgRTLnVm4eJkFI"
+}

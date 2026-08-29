@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "5399 W Genesee St, Camillus, NY 13031",
+    "latitude": 43.0378659,
+    "longitude": -76.27235739999999,
+    "rating": 3.9,
+    "ratingCount": 4631,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2581-camillus-ny/?veh=seo_loc",
+    "phoneNumber": "(315) 487-0121",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllP3Oqghihd4aE-mLSloJsom6XwzTFSAdxIDH9UHnhfhF4XG6996l3Mq08ZQ7WVtpZhwdpS7Ua7rYILGUkX0X0osM7SoxgdEE-73LtEAClEIxlFVBUIwDYnBMhbhik6vLKuWVj-MWrWYq8",
+    "cid": "10641563075200345597",
+    "fid": "0x89d9fa010712f597:0x93ae6d3c483ae5fd",
+    "placeId": "ChIJl_USBwH62YkR_eU6SDxtrpM"
+}

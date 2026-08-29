@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "270 Union St, Lynn, MA 01901",
+    "latitude": 42.4652434,
+    "longitude": -70.9430071,
+    "rating": 4.6,
+    "ratingCount": 736,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/massachusetts/dentist-in-lynn-ma/",
+    "phoneNumber": "(781) 691-3010",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2457&rwg_token=AE37R_jEkhSkul-FIYwUKFXwEh0vfaTXu5pE6RGIwMKLtP1KptS-L9RK6pveiUM8zR-X1rn_rYsF9xXIBqMYrdi0RYeT09AgpoZWUKdS7SlXtfNKihLGpLk%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2457,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXSMFufEIf09_lgPi2Icqz79HSPlNqDbR1UvXEGr57g5DP0CZhYmgTEFxPSjbEJikNG01RDHEHZNAxyyRaqsbwNMsDw4WAnh2pd74aSyJYsAqvMYbPXWZFZhrsDVMtLE4AdQA-",
+    "cid": "1938690234098694270",
+    "fid": "0x89e36ce7fdd864d9:0x1ae79c7f0cf8b87e",
+    "placeId": "ChIJ2WTY_eds44kRfrj4DH-c5xo"
+}

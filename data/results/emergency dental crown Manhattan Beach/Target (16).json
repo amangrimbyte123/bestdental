@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "4466 N Broadway, Chicago, IL 60640",
+    "latitude": 41.9633566,
+    "longitude": -87.6564605,
+    "rating": 4.2,
+    "ratingCount": 1803,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/chicago-wilson-yard/2373",
+    "phoneNumber": "(773) 596-2376",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPOopiJGtdB5aTUSgiRq3iaJKVQf7KjXBgSoD2MbESGR9K_aLZweehrz87Kxo-Ax98-vnKrlL-rmrPQiJqVKF-wygbRxgn0xar1H47ClNtL0JWeoxSKvXzEtFKCE08qAg3SqjO",
+    "cid": "17413434371912794201",
+    "fid": "0x880fd3cd0fcfe9d5:0xf1a8f24d09708059",
+    "placeId": "ChIJ1enPD83TD4gRWYBwCU3yqPE"
+}

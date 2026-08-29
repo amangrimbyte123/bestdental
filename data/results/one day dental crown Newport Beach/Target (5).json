@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "8680 Beechmont Ave, Cincinnati, OH 45255",
+    "latitude": 39.0738008,
+    "longitude": -84.3133325,
+    "rating": 4.3,
+    "ratingCount": 698,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/beechmont-area/1092",
+    "phoneNumber": "(513) 474-6006",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlprWPOW3z23zDr3WtuQRUceC2ldGm8pxhd95W39u7GELXK1XzBP0tDRcq_3cgHQTMfs-S-GoQhZo_SadC8CGetM8WPtCbIzFFj0RgGLmwsCEujbqFJzu70YNIJ9E0BDtAZTfeS",
+    "cid": "7329099068161000182",
+    "fid": "0x8841a9098a72cf5b:0x65b630c5716202f6",
+    "placeId": "ChIJW89yigmpQYgR9gJiccUwtmU"
+}

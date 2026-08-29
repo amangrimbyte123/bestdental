@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "Us Hwy, 441 US-25E, Middlesboro, KY 40965",
+    "latitude": 36.6222831,
+    "longitude": -83.7077915,
+    "rating": 4,
+    "ratingCount": 3067,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/739-middlesboro-ky/?veh=seo_loc",
+    "phoneNumber": "(606) 248-9087",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkWCIBecxTcGz_G_WrIDJllsGAFG_nWaSetdqtJaDtQ3LjLendwK0UKrs0svwra6uE_r-tdir1_GrHjtKBn24O5vSUGKU8smwOD_eE9ZFLG3wnTZ5KIfSOsle-9cPRuTG-SZPJ5Q",
+    "cid": "6695284729165473423",
+    "fid": "0x885c852a4c65c50b:0x5cea6dfcf001668f",
+    "placeId": "ChIJC8VlTCqFXIgRj2YB8Pxt6lw"
+}

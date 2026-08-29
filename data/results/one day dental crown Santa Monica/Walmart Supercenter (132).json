@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1825 Downs Dr, Erie, PA 16509",
+    "latitude": 42.0520698,
+    "longitude": -80.0798135,
+    "rating": 4,
+    "ratingCount": 6295,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2278-erie-pa/?veh=seo_loc",
+    "phoneNumber": "(814) 864-7330",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFBCphQFOeR-l7xsL8LsX3907yfdPJejad83u1z8hS5LVrMfKejJfFab9DN-2Oy1M_wYMHj_TxXfqW0tWV-WmDNmZuv932PShGYXUc-lswzFx6hgQy-exjI_C7zPSV_jfMCmaCgw",
+    "cid": "173311608490579140",
+    "fid": "0x883280b7662ab8b1:0x267b9fd5b8854c4",
+    "placeId": "ChIJsbgqZreAMogRxFSIW_25ZwI"
+}

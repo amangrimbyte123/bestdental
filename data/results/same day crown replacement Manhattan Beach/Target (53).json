@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "525 S Gear Ave, West Burlington, IA 52655",
+    "latitude": 40.8211903,
+    "longitude": -91.1723489,
+    "rating": 4.3,
+    "ratingCount": 366,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/burlington/860",
+    "phoneNumber": "(319) 752-2023",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxDKUeEmi1f1yStippcoyiv4tQLy8Mot5okE-lQlD_dI1aT0NZHS4kCxTt6k4ouRJ9d1iz6aUFeXJM6q3PHz6w7ieLSiRs4lxppS-E5PdbFRnfJm6AOsBaJkQtYGTmCitDNOSd",
+    "cid": "15573393859179680702",
+    "fid": "0x87e132582917a443:0xd81fcf341ba793be",
+    "placeId": "ChIJQ6QXKVgy4YcRvpOnGzTPH9g"
+}

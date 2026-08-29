@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "5588 Little Debbie Pkwy, Collegedale, TN 37363",
+    "latitude": 35.0811317,
+    "longitude": -85.0631219,
+    "rating": 4.1,
+    "ratingCount": 4391,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3835-ooltewah-tn/?veh=seo_loc",
+    "phoneNumber": "(423) 238-1036",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvo9Z1WoznE0FZc0-FV8BO2lzFOFuHmLK_SlpuSaAAUmqdndho8lbJIw5jP0jGkYRpK26AQq4jbYszRPEM_fO4nhzNiyD9A2G22WXkyrw-UjHSfWJucqlC6nl6BK2oRD3BXQBkBQ",
+    "cid": "9507130888574181942",
+    "fid": "0x88607da8127eea47:0x83f01d2c169ba236",
+    "placeId": "ChIJR-p-Eqh9YIgRNqKbFiwd8IM"
+}

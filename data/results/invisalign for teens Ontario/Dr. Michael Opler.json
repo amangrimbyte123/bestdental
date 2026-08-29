@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Dr. Michael Opler",
+    "address": "10168 Yonge St, Richmond Hill, ON L4C 1T6, Canada",
+    "latitude": 43.8754286,
+    "longitude": -79.4383278,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.oplerdental.com/",
+    "phoneNumber": "+1 905-770-9477",
+    "openingHours": {
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "12–7 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JX1HDb9K6U7ALq_IODgC6A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=248.56287&pitch=0&thumbfov=100",
+    "cid": "6343936425940791795",
+    "fid": "0x882b2a4dbc4195eb:0x580a309159dcb1f3",
+    "placeId": "ChIJ65VBvE0qK4gR87HcWZEwClg"
+}

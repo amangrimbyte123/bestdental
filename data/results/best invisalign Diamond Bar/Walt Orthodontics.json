@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Walt Orthodontics",
+    "address": "9630 Dufferin St Ste 201, Vaughan, ON L6A 0T9, Canada",
+    "latitude": 43.8504277,
+    "longitude": -79.4853809,
+    "rating": 5,
+    "ratingCount": 625,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.waltortho.com/",
+    "phoneNumber": "+1 905-553-8666",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://waltortho.com/free-consults/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSqs_fy6k-z2vmk_RftibckAGBmHp2C3F6qfX0lyMGCFzFnSkqZx_j6ZVaG1fiq_q5g1bNP5ebYNBAdY9KwRn2g_PiwFDD7t6QKm58g9cvTFiZ78hbwGRUMBZ1RPIvyitZaFg",
+    "cid": "7405462741375952195",
+    "fid": "0x882b2915407697b5:0x66c57d20a11aa543",
+    "placeId": "ChIJtZd2QBUpK4gRQ6UaoSB9xWY"
+}

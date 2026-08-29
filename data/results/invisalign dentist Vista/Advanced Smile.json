@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Advanced Smile",
+    "address": "22100 Outer Dr W, Dearborn, MI 48124",
+    "latitude": 42.2845107,
+    "longitude": -83.2325508,
+    "rating": 5,
+    "ratingCount": 489,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.advancedsmile.com/",
+    "phoneNumber": "(313) 563-5855",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.advancedsmile.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzKgYWTVp7xy_3smFdLUzLsXF3tvFn1Bkal-NiPVZllgTg56g9i5uFJ8DXCxFFe8XV3lbqVC8S1l5lwNtSu5NccYFKuUMlghSn-0oIm9IrVL-iFG3O3xp2LGpZIQXy7fnmDDo",
+    "cid": "14966919747395596759",
+    "fid": "0x883b35e8e75c078b:0xcfb52e364d4b31d7",
+    "placeId": "ChIJiwdc5-g1O4gR1zFLTTYutc8"
+}

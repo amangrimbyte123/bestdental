@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Smiles at Glenwood",
+    "address": "601 Tucker St, Raleigh, NC 27603",
+    "latitude": 35.7861125,
+    "longitude": -78.647835,
+    "rating": 4.9,
+    "ratingCount": 497,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.smilesatglenwood.com/",
+    "phoneNumber": "(919) 833-8100",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://yapiapp.io/yapisdk/sched/js/yapisdk.js.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQR0IIwydNjsNTxHoACS2HEL4d1vbnloo3c9XvJwwQ00R6IkFZWs7dw9Ka2u2wwZA7xNZlcjvyFy5-mmS57uuVPWMs29LmYlhkWJ4x6Ku6fPKoZaKo_pD29IBtiARjK_Dlqa2ZQg",
+    "cid": "108352167128563664",
+    "fid": "0x89ac5f66505c3933:0x180f1b8d0577fd0",
+    "placeId": "ChIJMzlcUGZfrIkR0H9X0LjxgAE"
+}

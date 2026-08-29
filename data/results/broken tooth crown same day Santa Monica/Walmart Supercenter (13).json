@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "1 Coopertowne Blvd, Somerdale, NJ 08083",
+    "latitude": 39.8547222,
+    "longitude": -75.0236111,
+    "rating": 4,
+    "ratingCount": 6228,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4456-somerdale-nj/?veh=seo_loc",
+    "phoneNumber": "(856) 545-9052",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzgqOtX5frwjuD6qRmuLRCA_Aox4M1LwiXaMjE5_Sjp_1luud4gNkMnzHU_eGtxPMGWtO5zVQV4e84AqeYP0CsV1B-8Tjl6G7e6HbaufaW47sv6qaGdPm-0LOQWyjHfvPmMuJjvLJXnBXB",
+    "cid": "7919809863768078460",
+    "fid": "0x89c6cdae657ead85:0x6de8d11c3287f87c",
+    "placeId": "ChIJha1-Za7NxokRfPiHMhzR6G0"
+}

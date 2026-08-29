@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Waters Edge Dental",
+    "address": "3263 W Park Ave, Long Beach, NY 11561",
+    "latitude": 40.588058,
+    "longitude": -73.6738044,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://watersedgedent.com/",
+    "phoneNumber": "(516) 431-5631",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyo4zVFPHNxdyDQInULq6eKa3yGYQBfca9Kl9rp4ApgntLJf1VEJtdWVvlpiuT3HSEiAfIYGCByTSVb8UaYZE9cbzeXREm5c57Ts9ne3eA-B9tzI6Gh5VN2mQk2xgKAUL5igd_UA",
+    "cid": "6382709619361228404",
+    "fid": "0x89c26ff461357c37:0x5893f094ee7ea674",
+    "placeId": "ChIJN3w1YfRvwokRdKZ-7pTwk1g"
+}

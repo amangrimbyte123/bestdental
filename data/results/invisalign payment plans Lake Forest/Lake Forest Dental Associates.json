@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Lake Forest Dental Associates",
+    "address": "133 E Laurel Ave, Lake Forest, IL 60045",
+    "latitude": 42.2590723,
+    "longitude": -87.8438075,
+    "rating": 4.9,
+    "ratingCount": 313,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Prosthodontist"
+    ],
+    "website": "https://www.lakeforestdentalassociates.com/",
+    "phoneNumber": "(847) 234-6440",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/patient/#/auth/onlineschedule?realm=lakeforestdental&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm40G9ZdDf_mV4EeZ7L4grX2no1th5GZp1wftpwDaHMl0XmEMSCRpHv7u2TyjWcgQXaQp-UTxxse5KAZhdHDMRnnsXNZKFRU0JENO4cHj6JbwlZtjSPoOG-S_vY5sCAUdlKWUgIXyzjHyjV",
+    "cid": "11814137614974252568",
+    "fid": "0x880feb2641325d7d:0xa3f43f911c1ef618",
+    "placeId": "ChIJfV0yQSbrD4gRGPYeHJE_9KM"
+}

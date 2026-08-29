@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Advanced Dental Associates of East Stroudsburg",
+    "address": "528 Independence Rd #447, East Stroudsburg, PA 18301",
+    "latitude": 41.0038676,
+    "longitude": -75.1569715,
+    "rating": 4.9,
+    "ratingCount": 448,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "http://www.advancedpoconos.com/",
+    "phoneNumber": "(570) 424-6560",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bOPIe_GPG9El3c3Kyrz4eQ&cb_client=search.gws-prod.gps&w=360&h=120&yaw=227.62598&pitch=0&thumbfov=100",
+    "cid": "10562468050377883122",
+    "fid": "0x89c488829aa2e9f9:0x92956cbabe2fbdf2",
+    "placeId": "ChIJ-emimoKIxIkR8r0vvrpslZI"
+}

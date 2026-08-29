@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Capitol Dental",
+    "address": "2737 Devonshire Pl NW Ste A, Washington, DC 20008",
+    "latitude": 38.9316599,
+    "longitude": -77.0567885,
+    "rating": 4.8,
+    "ratingCount": 174,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist",
+        "Prosthodontist"
+    ],
+    "website": "http://www.capitoldds.com/",
+    "phoneNumber": "(202) 232-1116",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/h-dLRiGdU/booking/locations/dZEdkKDh6/services?rwg_token=AE37R_h0blz62QQb4O1OtiSfsF15VkxQXz6evMQ9vP3scfKAVu0G4kYpHIXNd38mKc75z_0cDUfauro9CDrAVQGXvpO_W8pTSw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlf64mh6yskUZU6Ajay6GfgQUxXBtC9qwW3_703OWYf2vMrJ3KwBaMRTMNkE1lHElRmDuUg1xViRdcfeldIy_ux8RgRoTSD1NoT5IC8Iue2qt9s3R2frB4FmNPegOILt_pYhzA",
+    "cid": "7889297042428782613",
+    "fid": "0x89b7c9d52bd72139:0x6d7c69dc5d81e815",
+    "placeId": "ChIJOSHXK9XJt4kRFeiBXdxpfG0"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walgreens",
+    "address": "324 Roosevelt Rd, Glen Ellyn, IL 60137",
+    "latitude": 41.8597691,
+    "longitude": -88.0757189,
+    "rating": 2.7,
+    "ratingCount": 185,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-324+roosevelt+rd-glen+ellyn-il-60137/id=5927",
+    "phoneNumber": "(630) 858-2930",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-Ue23wkU2GhbUrizpbTN36GsvL2ZK8FmLlZoZ-Q7rvRieWblVIEqQjuiFkgm0eA4u8uMkq58oF2xWUwp1qyA5fggX1SGg4LHaSgRlTHbvbffeoz09TPdHhCbl6BfaXRlMZAPB",
+    "cid": "15542539595033317008",
+    "fid": "0x880e53a71695b89d:0xd7b23169ed678e90",
+    "placeId": "ChIJnbiVFqdTDogRkI5n7Wkxstc"
+}

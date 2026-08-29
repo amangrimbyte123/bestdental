@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Athens Pediatrics PLLC",
+    "address": "111 Epperson St, Athens, TN 37303",
+    "latitude": 35.440228,
+    "longitude": -84.60566,
+    "rating": 3.8,
+    "ratingCount": 36,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Doctor",
+        "Pediatrician"
+    ],
+    "website": "http://www.athenspeds.com/",
+    "phoneNumber": "(423) 745-5955",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=C8bQMxjrd3jTbBY1s-vm4w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=41.261986&pitch=0&thumbfov=100",
+    "cid": "12943590680337473550",
+    "fid": "0x885e4000ac8e9179:0xb3a0df254b92600e",
+    "placeId": "ChIJeZGOrABAXogRDmCSSyXfoLM"
+}

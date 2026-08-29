@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Santa Monica Pharmacy and Medical Supplies",
+    "address": "4300 Belair Rd E, Baltimore, MD 21206",
+    "latitude": 39.3287744,
+    "longitude": -76.56546349999999,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy"
+    ],
+    "phoneNumber": "(410) 617-0116",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmtGJgiLtlgbp78cCBGthyXuI9Pm395Nw9ztAKD8IGVx_jtQMj1_2cogOp79SVLS-kyaPStZtIyjvpWva1l7upFX1cCfIXAJWBTDyyTfCfHtOi-Q5LGHiiPZ49l6ZM4y3jEog",
+    "cid": "16206589133341458527",
+    "fid": "0x89c805ceb00c014b:0xe0e95ef35986005f",
+    "placeId": "ChIJSwEMsM4FyIkRXwCGWfNe6eA"
+}

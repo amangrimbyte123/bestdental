@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "602 W 181st St, New York, NY 10033",
+    "latitude": 40.8493569,
+    "longitude": -73.9342023,
+    "rating": 3.7,
+    "ratingCount": 209,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/manhattan-washington-heights/3329",
+    "phoneNumber": "(646) 346-7725",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU2KL8G7xwb0JVQrmYoAGctMgHoArCEPwBEgfW-De8BwyoxZe1AcYQi9Mu_aW02pmyZ5aEZ_f2B5LXdrW74R74K9ojJu0K_NIy99KI5DFEoaD8AL488OY5U_ESrqOD45o6ZgA5-DI8HDM",
+    "cid": "16408838099028590295",
+    "fid": "0x89c2f522334d37b7:0xe3b7e750357ebed7",
+    "placeId": "ChIJtzdNMyL1wokR175-NVDnt-M"
+}

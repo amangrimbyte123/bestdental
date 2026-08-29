@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "SmilEra Dental Studio",
+    "address": "130 Albert St, Ottawa, ON K1P 5G4, Canada",
+    "latitude": 45.4210664,
+    "longitude": -75.69738389999999,
+    "rating": 5,
+    "ratingCount": 125,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Dental laboratory",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://smilera.ca/",
+    "phoneNumber": "+1 613-232-3883",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.ca/online-schedule/index.html?realm=smilera&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvAzi2zgcgKvSITTwFB5V15Mf7lsl7hgGIX61OBmJaBWbft6xFZV6LOv4QsQtI7cLxUDvwS858-CF4reSNA03od6GVxZsid1cSn2GNiHDs6mXwbR62GMgDFTj5AmhEMeInaUBV",
+    "cid": "17466718376634547413",
+    "fid": "0x4cce045537a8490f:0xf2663fd22716fcd5",
+    "placeId": "ChIJD0moN1UEzkwR1fwWJ9I_ZvI"
+}

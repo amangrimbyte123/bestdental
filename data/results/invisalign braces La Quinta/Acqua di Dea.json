@@ -1,0 +1,42 @@
+{
+    "position": 20,
+    "title": "Acqua di Dea",
+    "address": "500 W St Clair Ave, Cleveland, OH 44113",
+    "latitude": 41.499853099999996,
+    "longitude": -81.6984516,
+    "rating": 4.3,
+    "ratingCount": 545,
+    "priceLevel": "$50–100",
+    "type": "Seafood restaurant",
+    "types": [
+        "Seafood restaurant",
+        "Brunch restaurant",
+        "Diner",
+        "Fine dining restaurant",
+        "Italian restaurant",
+        "Lunch restaurant",
+        "Mediterranean restaurant",
+        "Restaurant",
+        "Wedding venue",
+        "Wine bar"
+    ],
+    "website": "https://www.acquadidea.com/",
+    "phoneNumber": "(216) 329-0700",
+    "openingHours": {
+        "Thursday": "5–10 PM",
+        "Friday": "5–11 PM",
+        "Saturday": "5–11 PM",
+        "Sunday": "5–9 PM",
+        "Monday": "5–10 PM",
+        "Tuesday": "5–10 PM",
+        "Wednesday": "5–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/1182487?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/iXZM7OK4Fn4?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkV1HRayre7ibqVvvQUn0ry_8Yb2Ooigdy8m_Ls93pmUeCaN3bZ5taI3EY__MZt_06o8-YB8cDVwBF0liH_0bz9UGPaclj7u_E17ddoneyt8EWhnHNZgz1-1T85dqOFK8WHhw5N3u3BaVoc",
+    "cid": "12545687865447812129",
+    "fid": "0x8830f114f5a6be41:0xae1b3ca4caf20c21",
+    "placeId": "ChIJQb6m9RTxMIgRIQzyyqQ8G64"
+}

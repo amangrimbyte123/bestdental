@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Marlboro Dental Care",
+    "address": "65 Fremont St #2, Marlborough, MA 01752",
+    "latitude": 42.3520246,
+    "longitude": -71.555159,
+    "rating": 4.7,
+    "ratingCount": 67,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.marlborodental.com/",
+    "phoneNumber": "(508) 460-8426",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWky3_iq3RwXrZJbBwhL8sYnyF1sVhlcKAa3Bge9oG7_myTDxQo1YHi3Pj4rpqS2tBb9D1iFJrFjLB0_AuJ2hRJmaZ_pIypigDMDUp3CeIBLKI4nZ1yPyM-ICO3jNYyBD3jYXeZNi1zy4mni",
+    "cid": "9762156273288717585",
+    "fid": "0x89e38b5b66c9d8eb:0x877a25688f39a511",
+    "placeId": "ChIJ69jJZluL44kREaU5j2gleoc"
+}

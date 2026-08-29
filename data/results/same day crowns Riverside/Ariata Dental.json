@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Ariata Dental",
+    "address": "495 N Riverside Dr Ste 211, Gurnee, IL 60031",
+    "latitude": 42.367508099999995,
+    "longitude": -87.925146,
+    "rating": 4.8,
+    "ratingCount": 169,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.ariatadental.com/",
+    "phoneNumber": "(847) 336-3770",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://ariatadental.com/book-an-appointment/",
+        "https://nexhealth.info/book/appt/ariata_dental?lid=23615&rwg_token=AE37R_gAwsvDdly5Hi3JiHMfjtDFSOizMjXx4QJi0b0RF8bzHh6ALq9-DwBR6-lv-2plwRdMmeeSKXJ5iLvwQyUTYQXpa9yfcJh5GBwuvAuslFzSVgDH5GM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCXwyWRr9_-VtfONFegPEqgO8PD2UKea0wbr22PLcbsui5q8TQjgm6KCDQARl2vB7Fh4-28tg0RCc0fIU1mR__gKptyYoOgAJ05bIoj8hTATNHGhKJXt_sWX9S2KPkKAJn5hPd",
+    "cid": "4220312873041959999",
+    "fid": "0x880fd26f67c6523d:0x3a919032a6ac9c3f",
+    "placeId": "ChIJPVLGZ2_SD4gRP5yspjKQkTo"
+}

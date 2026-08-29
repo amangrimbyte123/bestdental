@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Coolsmiles Orthodontics",
+    "address": "70 N Country Rd, Port Jefferson, NY 11777",
+    "latitude": 40.9376605,
+    "longitude": -73.0532412,
+    "rating": 5,
+    "ratingCount": 408,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://coolsmiles.com/",
+    "phoneNumber": "(631) 928-9800",
+    "openingHours": {
+        "Thursday": "11 AM–6:30 PM",
+        "Friday": "9:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6:30 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "1:30–6 PM"
+    },
+    "bookingLinks": [
+        "http://coolsmiles.com/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_D2TTfrccfQ8VK61pRsDFk5KorY2v_WlJNsn-bOU7yhTDDhDjeFx808tq2JChCbas80ETKPII8C2-SCWxdd4ws-W6ZFdgTM8c7LBu7_k0gAt_PtDsddecUc0pQMPYfRKDQAXV",
+    "cid": "8042679556915594381",
+    "fid": "0x89e8405e7083e9df:0x6f9d5671f040048d",
+    "placeId": "ChIJ3-mDcF5A6IkRjQRA8HFWnW8"
+}

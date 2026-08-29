@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Luisa Betancur",
+    "address": "1800 SE 17 St Ste 500, Ocala, FL 34471",
+    "latitude": 29.170668499999998,
+    "longitude": -82.1134057,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.betancurortho.com/meet-dr-betancur",
+    "phoneNumber": "(352) 368-9099",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=YmYqrs_IQHnVrROaCjUzUg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=181.20421&pitch=0&thumbfov=100",
+    "cid": "6807880717406536504",
+    "fid": "0x88e7d3444e66c983:0x5e7a73715a3f8338",
+    "placeId": "ChIJg8lmTkTT54gROIM_WnFzel4"
+}

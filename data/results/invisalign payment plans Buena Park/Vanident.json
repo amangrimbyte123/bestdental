@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Vanident",
+    "address": "1600 Mall of Georgia Blvd #1230, Buford, GA 30519",
+    "latitude": 34.0643837,
+    "longitude": -83.9940179,
+    "rating": 4.8,
+    "ratingCount": 197,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://vani-dent.com/",
+    "phoneNumber": "(678) 606-0166",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsDXOuMF0U5mEIkYn-weit87f98Oda7y_eDkWPzZfiSQ9jIUIKQmuHdTgmO7j0LyYgW_WJ8in4soKfCqVdHRDQwWB2DFHLsf4NNe9R3_h8XFctM5wgA5CEm9y4t2o9XyIH54RYkR1lFIg",
+    "cid": "5228499178898658656",
+    "fid": "0x88f59447f4810de7:0x488f5c4d2aad1560",
+    "placeId": "ChIJ5w2B9EeU9YgRYBWtKk1cj0g"
+}

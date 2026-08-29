@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Dr. Eric Sacks",
+    "address": "41 N Livingston Ave, Livingston, NJ 07039",
+    "latitude": 40.7973243,
+    "longitude": -74.31601479999999,
+    "rating": 4.8,
+    "ratingCount": 47,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://sacksortho.com/",
+    "phoneNumber": "(973) 251-2265",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAuEwvPowtoSDJIuA_S-Wyg8opdHKbmudiCInEHiz09OZDSx_V6iY__zlAxADoZoHd9hTt22VKbaFY--ICXQIwAtg2dhy0ZWpzIjUDgeGSBLzBWNHY24mUBKuMgGvIVOIWmzqZ5Q",
+    "cid": "17502297300570585027",
+    "fid": "0x89c3ce5fddae1f6f:0xf2e4a6a9e9c9b7c3",
+    "placeId": "ChIJbx-u3V_Ow4kRw7fJ6amm5PI"
+}

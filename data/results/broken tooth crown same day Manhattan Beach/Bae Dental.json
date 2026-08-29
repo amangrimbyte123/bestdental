@@ -1,0 +1,39 @@
+{
+    "position": 6,
+    "title": "Bae Dental",
+    "address": "123 Chambers St Store Front, New York, NY 10007",
+    "latitude": 40.7154512,
+    "longitude": -74.0086245,
+    "rating": 5,
+    "ratingCount": 92,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.baedental.com/",
+    "phoneNumber": "(212) 257-1234",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/e176f7ac-8f21-488a-8cd7-78974ef0d903?rwg_token=AE37R_g-cJ0myjfJN-HNGOljRtUPXQyGIC0jtvnaN_c2xHca-HPxMDConRO_K1pLalYVjpm6-jHYleXup0NOqUuTLgcdwyj5a7uk06P5e7JE8nmhEPlK14U%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnj4wo7UlHBxQaE-Ia5jlgVfiMWxr4rjHgG7s0DaaosLuDTh-8bHs912Urd6dYN3wnqeNtmNzE_t2u_3Y_fh2LHEOyPoNthiYm0iBHQ1Da5xDC6CQkbd7M1LXmjuawSVz3c3ixxKSmz0d9i",
+    "cid": "8148207001618492845",
+    "fid": "0x89c25ba6d7a423df:0x71143f18cfd22dad",
+    "placeId": "ChIJ3yOk16ZbwokRrS3Szxg_FHE"
+}

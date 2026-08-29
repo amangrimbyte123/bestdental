@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Music City Orthodontics",
+    "address": "412 Harding Pl #201, Nashville, TN 37211",
+    "latitude": 36.0795603,
+    "longitude": -86.7285162,
+    "rating": 5,
+    "ratingCount": 183,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.musiccityorthodontics.com/",
+    "phoneNumber": "(615) 988-2164",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.musiccityorthodontics.com/freeconsult"
+    ],
+    "cid": "14221724052899316209",
+    "fid": "0x88646f690ebd2477:0xc55db6ad1ab141f1",
+    "placeId": "ChIJdyS9DmlvZIgR8UGxGq22XcU"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "33860 Southbound Gratiot Ave, Clinton Township, MI 48035",
+    "latitude": 42.5456643,
+    "longitude": -82.90207819999999,
+    "rating": 4.1,
+    "ratingCount": 938,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/clinton-pointe/819",
+    "phoneNumber": "(586) 791-9900",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhGJOtM1LbtauJDQ7CbaNM6ac4utu5JlsbN8mmrfnfmzQbhb8Vc7tgWYdB4ZQgS-omRua41dJi_uHlcEnjytXXhEddxMCTHSDQ5Zf_-XGTguKuqT_qUeRAOcDjdA2sJ15KJW29",
+    "cid": "11313533926503403426",
+    "fid": "0x88252760863dc639:0x9d01bf2a1b90cfa2",
+    "placeId": "ChIJOcY9hmAnJYgRos-QGyq_AZ0"
+}

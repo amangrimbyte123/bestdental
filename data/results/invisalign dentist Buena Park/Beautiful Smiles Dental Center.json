@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Beautiful Smiles Dental Center",
+    "address": "355 S Greenleaf St Ste E, Park City, IL 60085",
+    "latitude": 42.3542567,
+    "longitude": -87.901451,
+    "rating": 4.4,
+    "ratingCount": 316,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://beautifulsmilesdentalcenter.com/",
+    "phoneNumber": "(847) 249-5700",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://beautifulsmilesdentalcenter.com/services/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmk6K2gIRLWXolnbH_5GUHxiCEotjhxg0Q0_k0WgqnLG3Y2fA1HqmTlUQNJxtqQky0mCb6dILsPwXB5yn85QtiZ42BjdBsBTfNHsv0PnBupC6tE6MB_z51lvUMS6TdFikXZ9fef",
+    "cid": "5406255807511748188",
+    "fid": "0x880f925d6357db03:0x4b06e1036ba15e5c",
+    "placeId": "ChIJA9tXY12SD4gRXF6hawPhBks"
+}

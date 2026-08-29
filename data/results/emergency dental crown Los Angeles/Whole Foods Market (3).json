@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Whole Foods Market",
+    "address": "905 River Rd, Edgewater, NJ 07020",
+    "latitude": 40.8247925,
+    "longitude": -73.9740028,
+    "rating": 4.4,
+    "ratingCount": 1911,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Deli",
+        "Fresh food market",
+        "Grocery delivery service",
+        "Health food store",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.wholefoodsmarket.com/stores/edgewater?utm_source=google&utm_medium=organic&utm_campaign=listings",
+    "phoneNumber": "(201) 941-4000",
+    "description": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmK-BHUZy0hD_BfAvdysk1lPHUv787lxhAanjvin7N5Iu1bML0LtObHGYRZXfWsN_a3st7jVE_TMrsYWhGPUDJs9iHEhG79cIyCXDyGMs2rrbMSmdNTe-wAq8ahgXSQG_RiNg4wESzaBJla",
+    "cid": "16958306967927078967",
+    "fid": "0x89c2f6505393bf83:0xeb5802569f534037",
+    "placeId": "ChIJg7-TU1D2wokRN0BTn1YCWOs"
+}

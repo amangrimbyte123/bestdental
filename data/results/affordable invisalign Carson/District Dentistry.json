@@ -1,0 +1,40 @@
+{
+    "position": 4,
+    "title": "District Dentistry",
+    "address": "328 W Carson Blvd Ste 100, Charlotte, NC 28203",
+    "latitude": 35.2224769,
+    "longitude": -80.8544549,
+    "rating": 4.9,
+    "ratingCount": 414,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://districtdentistryclt.com/",
+    "phoneNumber": "(704) 910-5006",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://districtdentistryclt.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrMQsXU0sLGScR1pJxzg-n4xeoz-Dz-Y7hV3q-McqiAwMaqt9iZX9bsJKvkfyHy-bNJakwF_0f5IxhHkNNhiBOAhLyWgdBemN_sucTFacl8yfsauiV1k5vuejDztd5uzn3EIK5",
+    "cid": "12740434760774585973",
+    "fid": "0x8856a1565e8e16cb:0xb0cf1de9c8020e75",
+    "placeId": "ChIJyxaOXlahVogRdQ4CyOkdz7A"
+}

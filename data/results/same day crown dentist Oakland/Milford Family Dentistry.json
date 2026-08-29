@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Milford Family Dentistry",
+    "address": "402 Union St, Milford, MI 48381",
+    "latitude": 42.5908945,
+    "longitude": -83.5988331,
+    "rating": 4.9,
+    "ratingCount": 122,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.milfordfamilydentistrymi.com/",
+    "phoneNumber": "(248) 684-0042",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkM15GXlt-9F4QvmrdwOicVhAwol7kw9eUhFCJV3zoBRYIxk_OZoiMBWyc-KVSt47r1Xa1sY5wB2ut41mJ64ClpMsEN0qWyqu39y53ogW1mXT4YRmqRu12_S9a0u9uMn4Y-n_A",
+    "cid": "9648091234490252057",
+    "fid": "0x882358a3c169fee3:0x85e4e7dc2859fb19",
+    "placeId": "ChIJ4_5pwaNYI4gRGftZKNzn5IU"
+}

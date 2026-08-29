@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Poulet Rouge",
+    "address": "7077 Newman Blvd entrées 9 et 10, Montreal, Quebec H8N 1X1, Canada",
+    "latitude": 45.4481414,
+    "longitude": -73.6153427,
+    "rating": 4.4,
+    "ratingCount": 704,
+    "priceLevel": "CA$10–20",
+    "type": "Restaurant",
+    "types": [
+        "Restaurant",
+        "Grill",
+        "Chicken restaurant",
+        "Family restaurant",
+        "Fast food restaurant",
+        "Halal restaurant",
+        "Health food restaurant"
+    ],
+    "website": "https://locations.poulet-rouge.ca/en/carrefour-angrignon",
+    "phoneNumber": "+1 438-385-0708",
+    "openingHours": {
+        "Thursday": "10 AM–9 PM",
+        "Friday": "10 AM–9 PM",
+        "Saturday": "10 AM–5:30 PM",
+        "Sunday": "10 AM–5:30 PM",
+        "Monday": "10 AM–6:30 PM",
+        "Tuesday": "10 AM–6:30 PM",
+        "Wednesday": "10 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7oNuylNpMcheMKsxXKo_anX-4iKYDHkXIVe6h00XtP_OEeUnWiQ9TIYGlt6GmmC4UK2-f3DQD2MKzh2JlbqaOA6YECaccFxMfDXoTMzteM34UQl8cX1qrDQCIHKCOghDgzNqB",
+    "cid": "6083893870692854492",
+    "fid": "0x4cc910dee5356a13:0x546e553dd5d2eadc",
+    "placeId": "ChIJE2o15d4QyUwR3OrS1T1VblQ"
+}

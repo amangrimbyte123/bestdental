@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Tarpon Dental",
+    "address": "2611 Keystone Rd STE B7, Tarpon Springs, FL 34688",
+    "latitude": 28.1526796,
+    "longitude": -82.7119586,
+    "rating": 4.8,
+    "ratingCount": 255,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://tarpondental.com/",
+    "phoneNumber": "(727) 937-4285",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://tarpondental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-0c3a0oUULt4Xtnk1B1i2Jn2Vq0gk27r1OsJJpuDUTxEqE58CCew71QJETU79AOVNdFVsW93Grr8IXxUC8kqeXMbxwk79IYKgdCXIIIrDJRF1C330AOWxg84UWAShLnOM-yay",
+    "cid": "4364341098067338767",
+    "fid": "0x88c28d662df73331:0x3c91411afcf1260f",
+    "placeId": "ChIJMTP3LWaNwogRDybx_BpBkTw"
+}

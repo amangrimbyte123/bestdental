@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Glacial Dental",
+    "address": "5500 Broadview Rd Suite 100, Parma, OH 44134",
+    "latitude": 41.4125271,
+    "longitude": -81.6936812,
+    "rating": 4.9,
+    "ratingCount": 589,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://www.glacialdental.com/",
+    "phoneNumber": "(216) 351-5500",
+    "openingHours": {
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–3 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/glacial?rwg_token=AE37R_gwMoR5d8IdfZLZfwfpyy0gkSBfgvgGGFXvBX0F7aeROA6s4CJ666zeRUDrkwKuXmxQdmBGcgIRjiRAJPTcuoOy4XN_JqSjwKSF1TEgxtUnCLCaDFM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_7_KEWYj4WPiRcW4KGZgVfB7Q03aouN9za33xSFEUKMJ1k4HH4LpRo0qN8FKteJ1F9OWrjk1HyrxkQxQUHrnPsT-OmzUySD-a-fup12L3MJUBJmvIZdbvp4IdA9xlQjKtM94",
+    "cid": "15386421972003317921",
+    "fid": "0x8830ef7d1e88f52b:0xd5878d434585e8a1",
+    "placeId": "ChIJK_WIHn3vMIgRoeiFRUONh9U"
+}

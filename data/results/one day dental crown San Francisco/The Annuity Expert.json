@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "The Annuity Expert",
+    "address": "1050 Crown Pointe Pkwy Ste 500, Atlanta, GA 30338",
+    "latitude": 33.9317018,
+    "longitude": -84.3454318,
+    "rating": 4.9,
+    "ratingCount": 123,
+    "type": "Insurance company",
+    "types": [
+        "Insurance company",
+        "Dental insurance agency",
+        "Financial advisor",
+        "Financial consultant",
+        "Financial planner",
+        "Health insurance agency",
+        "Income protection insurance agency",
+        "Insurance agency",
+        "Insurance broker",
+        "Life insurance agency"
+    ],
+    "website": "https://www.annuityexpertadvice.com/",
+    "phoneNumber": "(770) 755-1565",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://calendly.com/tae-consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKt-RhPq1qYs8lwrdzPae0DW9fsd6Nl6P3stn2SJVAlaanxOdCY9YVwFtNPaFklI9VQNMl8ftPrgLXsxv_Dg-8WJ7ffrPvR-6-RcWudQ8mAmK9WUe8m3rdpntaJcjpIUPdNG0A",
+    "cid": "2395961699063833898",
+    "fid": "0x88f53fdefa4b8f01:0x21402a789024252a",
+    "placeId": "ChIJAY9L-t4_9YgRKiUkkHgqQCE"
+}

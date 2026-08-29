@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Simcoe Dental Clinic",
+    "address": "Suite #1, 101 Union St, Simcoe, ON N3Y 2A6, Canada",
+    "latitude": 42.8396439,
+    "longitude": -80.30839379999999,
+    "rating": 4.8,
+    "ratingCount": 64,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.simcoedentalclinic.com/",
+    "phoneNumber": "+1 519-426-9800",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbqxGe-n6QpTH-ymMZMaLgGcB2EDF1mNPtQmEKV4zuxD8TO2F9YNYeLv8ngu9t5aAcRarsWGonczhqK-Eje3Ps8yZXVIuI1RmlY4MlUf7QyUzeFUkGNX8obzH_AsalhF62XwU",
+    "cid": "10960384067123807935",
+    "fid": "0x405beab834579c4d:0x981b1b3d0ac406bf",
+    "placeId": "ChIJTZxXNLjqW0ARvwbECj0bG5g"
+}

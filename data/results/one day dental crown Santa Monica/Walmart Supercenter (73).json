@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "3250 Sardis Church Rd, Buford, GA 30519",
+    "latitude": 34.078382,
+    "longitude": -83.9219861,
+    "rating": 4,
+    "ratingCount": 4893,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3786-buford-ga/?veh=seo_loc",
+    "phoneNumber": "(678) 546-6464",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmia-irMav-WLVbYqJhHKoXkUlt6EpX72t_-L5J_zoTqD8mn17bRRRv3V48aGKtbcNr1Rxpgu5cDRN8ZTItsv0_bpKUsoAMljQpxZTI5asse7Qh-zPuaf-jdl7q3w6uzLg3z3sSjRObudck",
+    "cid": "10429212790930911150",
+    "fid": "0x88f5eb44cc78f31d:0x90bc01c6ea65afae",
+    "placeId": "ChIJHfN4zETr9YgRrq9l6sYBvJA"
+}

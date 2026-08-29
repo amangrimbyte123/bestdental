@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "3064 Columbia Ave, Franklin, TN 37064",
+    "latitude": 35.892717499999996,
+    "longitude": -86.88127279999999,
+    "rating": 4,
+    "ratingCount": 298,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/franklin/1963",
+    "phoneNumber": "(615) 472-2052",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkm2pl1iyi9RxZPzxmTBw1UJGuiBYhbHD2anJP4A6-CbDTcMByRt2dq9_rsVaE39-WvqbLfJI6DLpXlHj8qGqYSwjoQeGrk4k-EeWugJEt1xZ69KOgI5dM37O6BmddKcK9X_EG86g",
+    "cid": "5488118905847432366",
+    "fid": "0x88647f9213f93f6d:0x4c29b7114c2444ae",
+    "placeId": "ChIJbT_5E5J_ZIgRrkQkTBG3KUw"
+}

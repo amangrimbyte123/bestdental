@@ -1,0 +1,34 @@
+{
+    "position": 4,
+    "title": "Chicago Style Smiles",
+    "address": "30 N Michigan Ave #1506, Chicago, IL 60602",
+    "latitude": 41.88299,
+    "longitude": -87.625,
+    "rating": 5,
+    "ratingCount": 632,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://chicagostylesmiles.com/",
+    "phoneNumber": "(312) 372-4845",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/527/index.html#/perspectives/1",
+        "https://chicagostylesmiles.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7Ilpi-QCHpv7bNnEo6wUTsPrTmO-jSVwm8VMDr08CMjhiapPbzsEXYRNhYb3Cb7NIMSGEDzmnzJ35GVq2ld_AH5XROHM_4ujxOge8myOzB7hcql3ENd1ijFxTAkg6qxMF4oBS",
+    "cid": "6962973632859209133",
+    "fid": "0x880e2ca5b44880c3:0x60a173a0aefbfdad",
+    "placeId": "ChIJw4BItKUsDogRrf37rqBzoWA"
+}

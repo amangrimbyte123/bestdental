@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Pasadena Dental Group",
+    "address": "8092 Edwin Raynor Blvd # D, Pasadena, MD 21122",
+    "latitude": 39.127285,
+    "longitude": -76.53173579999999,
+    "rating": 4.9,
+    "ratingCount": 606,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://pasadenadentalgroup.com/",
+    "phoneNumber": "(410) 376-5245",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM",
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://pasadenadentalgroup.com/request-appointmemt/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmAyACpbzJR2Vx8ObmnnrBIQXth77TCV1fXaSQYZ89JD4gTOIwRnyfKn7iTRxB_gTkCvfyERVLio_E6aW6NtR4_YMQZ4U0Vq6S7zad7g9ZNR6awlN7yWKbnrT_SIaG700g_hDlccxpc1V0j",
+    "cid": "17617079660523148279",
+    "fid": "0x89b7feba2c25d75f:0xf47c709ca93dd3f7",
+    "placeId": "ChIJX9clLLr-t4kR99M9qZxwfPQ"
+}

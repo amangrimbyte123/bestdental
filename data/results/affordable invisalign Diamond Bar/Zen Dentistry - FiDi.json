@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Zen Dentistry - FiDi",
+    "address": "217 Broadway #612, New York, NY 10007",
+    "latitude": 40.7117077,
+    "longitude": -74.0086068,
+    "rating": 4.8,
+    "ratingCount": 533,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.zendentistrynyc.com/",
+    "phoneNumber": "(646) 604-5700",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/zen-dentistry/g/google-schedule-link?rwg_token=AE37R_iN_bKGcyp-1IB-plsh3_crCH7B1YSjj7otc2BnvJ2q6Dx3HxH4QIo6nogWT_t9T4pKVsUbpYNxMLm-thm_ruEQMqqODG5RBurqi_-yVq10ktxS0kg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7lOIhJRAqMdVNv5xdgNO-mK-q2hS6wR08dVtFda9r71pzyISHCbwgzO-g6xviFDaMR6gMVmcE7jvCgm3Ej45QaC9JARdfaPUvXWUfl0e6_5Ptmom5uZ2zYi2PAQ8-reOIN8bk",
+    "cid": "12521053358535402404",
+    "fid": "0x89c25b56af724f89:0xadc3b7b0b136e3a4",
+    "placeId": "ChIJiU9yr1ZbwokRpOM2sbC3w60"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Oakland Smile Station",
+    "address": "9 Post Rd, Oakland, NJ 07436",
+    "latitude": 41.0135745,
+    "longitude": -74.2553841,
+    "rating": 4.7,
+    "ratingCount": 168,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://oaklandsmilestation.com/",
+    "phoneNumber": "(201) 337-6135",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–2:30 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnl4uGbb_nj2QHXBBFDzZCbeocaAgv-a_2vKlUdGMci0CTAfZ4Oe_3DDIB6LtELC9DPDuinyZsdfhbz9buS1LWYZAAZMfrGadCjX0Pv8-Yvy4mvvEXn5TddcLLG5mtnd3j2obbD",
+    "cid": "14676330383277323290",
+    "fid": "0x89c31d193c0b05e3:0xcbacccb99d84741a",
+    "placeId": "ChIJ4wULPBkdw4kRGnSEnbnMrMs"
+}

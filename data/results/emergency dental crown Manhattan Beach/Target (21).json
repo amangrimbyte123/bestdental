@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "2621 W Schaumburg Rd, Schaumburg, IL 60194",
+    "latitude": 42.0228977,
+    "longitude": -88.1460652,
+    "rating": 4.3,
+    "ratingCount": 962,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/west-schaumburg/835",
+    "phoneNumber": "(847) 798-0192",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvQMRHwJKIgCgceCwkFLjBRmJ7AbGbEGPYMukA2nCtWYZ7taJ9o_qhaloTikPOe5cXT0APQY8n72gdK7ZYv6RU-nma9p-U8Y2T-lz_PtSgqeJSdEoCGNAtEM-wjfCaV0E5KbM",
+    "cid": "9117336816479047988",
+    "fid": "0x880fa8314dbeb97f:0x7e87498763d31134",
+    "placeId": "ChIJf7m-TTGoD4gRNBHTY4dJh34"
+}

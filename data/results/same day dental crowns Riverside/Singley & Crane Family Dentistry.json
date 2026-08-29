@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Singley & Crane Family Dentistry",
+    "address": "2900 Bluecutt Rd #2, Columbus, MS 39705",
+    "latitude": 33.5321123,
+    "longitude": -88.4222315,
+    "rating": 5,
+    "ratingCount": 875,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://pscdental.com/",
+    "phoneNumber": "(662) 434-4298",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://pscdental.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-FmsP6PbhMCl2FHEiHMG0IEDSaAKGAKboOZCnTxPK_wavB9EPXunpLjpz8v8886J-Q-kB7EHho1FDXvMoWqn1ULmcKAb8NmSZ1UfwUC8Iw-cXmFtNNnegKsW3FACtGkTJoLKNGQ",
+    "cid": "10983190192268436899",
+    "fid": "0x8886e9683657d225:0x986c2149d6b6e5a3",
+    "placeId": "ChIJJdJXNmjphogRo-W21kkhbJg"
+}

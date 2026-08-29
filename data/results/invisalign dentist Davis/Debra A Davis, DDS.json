@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Debra A Davis, DDS",
+    "address": "3772 Shore Dr #4, Virginia Beach, VA 23455",
+    "latitude": 36.9081683,
+    "longitude": -76.1039302,
+    "rating": 3.2,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "phoneNumber": "(757) 464-0723",
+    "openingHours": {
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM",
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yPa6yI_r2xyhk-2UWhnopA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=100.02121&pitch=0&thumbfov=100",
+    "cid": "18359847447885084485",
+    "fid": "0x89ba94564d07491b:0xfecb47faad8d7745",
+    "placeId": "ChIJG0kHTVaUuokRRXeNrfpHy_4"
+}

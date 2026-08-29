@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "Dr. Alvaro Fernandez Carol, DDS",
+    "address": "401 Coral Wy #211, Coral Gables, FL 33134",
+    "latitude": 25.7501271,
+    "longitude": -80.26291959999999,
+    "rating": 5,
+    "ratingCount": 330,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Orthodontist"
+    ],
+    "website": "http://www.smilephysician.com/",
+    "phoneNumber": "(305) 443-2993",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilephysician.com/contact.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmiXxl-EyK3a4HqQDM0eZ1O0xHTdylUz7UbAjv8IwiFeUwdUTR-XShgituZLIKXCKbOFw-B4Tuf6rC6wVVUNSx0stpIomYjPRaWWuJOj4JsZx_uhtNJW-olv0yh7m30Br4q4s",
+    "cid": "13698938953512927327",
+    "fid": "0x88d9b79078d322b5:0xbe1c6865ebe6405f",
+    "placeId": "ChIJtSLTeJC32YgRX0Dm62VoHL4"
+}

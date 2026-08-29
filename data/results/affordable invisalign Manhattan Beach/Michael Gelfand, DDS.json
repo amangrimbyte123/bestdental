@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Michael Gelfand, DDS",
+    "address": "2937 Ave V, Brooklyn, NY 11229",
+    "latitude": 40.5985912,
+    "longitude": -73.9409648,
+    "rating": 4.9,
+    "ratingCount": 65,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.familysmiledentist.com/",
+    "phoneNumber": "(718) 332-4060",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xu2zOq219c55GdH6yM8Hww&cb_client=search.gws-prod.gps&w=80&h=92&yaw=348.1252&pitch=0&thumbfov=100",
+    "cid": "13584678878944748295",
+    "fid": "0x89c24482951a6cd7:0xbc8679773740e307",
+    "placeId": "ChIJ12walYJEwokRB-NAN3d5hrw"
+}

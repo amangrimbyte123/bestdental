@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Redford Dental Group",
+    "address": "15148 Beech Daly, Redford Township, MI 48239",
+    "latitude": 42.398601,
+    "longitude": -83.2956213,
+    "rating": 4.3,
+    "ratingCount": 163,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentistredford.com/",
+    "phoneNumber": "(313) 533-3300",
+    "openingHours": {
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxdHH7HqQ_5-5Boea8MraOMGFzU5QCGa_joaYqNNGpcH6INl-VNl1M7Pz-NhVbNot_XdiNzYz2FN0eByHcebnEydW1P1J9AozvgDmEVP9eRgu7iTu_jbkzkg9bgKu_s447jGU",
+    "cid": "2431779692214329322",
+    "fid": "0x8824b4548fda38d7:0x21bf6abef6719fea",
+    "placeId": "ChIJ1zjaj1S0JIgR6p9x9r5qvyE"
+}

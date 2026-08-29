@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "David W. Yates, DMD",
+    "address": "5520 PGA Blvd #208, Palm Beach Gardens, FL 33418",
+    "latitude": 26.838257799999997,
+    "longitude": -80.1203726,
+    "rating": 3.9,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.gardensdentalcare.com/",
+    "phoneNumber": "(561) 776-6177",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=RoNwhu3ZsGoFItTFFJ9LwQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=304.28345&pitch=0&thumbfov=100",
+    "cid": "12426717925257717782",
+    "fid": "0x88ded54802d8bbb1:0xac74921d0af72816",
+    "placeId": "ChIJsbvYAkjV3ogRFij3Ch2SdKw"
+}

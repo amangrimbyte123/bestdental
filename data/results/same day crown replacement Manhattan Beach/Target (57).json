@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "70-00 Austin St, Forest Hills, NY 11375",
+    "latitude": 40.7210028,
+    "longitude": -73.8472468,
+    "rating": 3.6,
+    "ratingCount": 800,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/forest-hills/3230",
+    "phoneNumber": "(929) 372-7360",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2gMRzZzQ0SZNbhTBz3T2mdI6fExc1skB7ZiBJVV5P5ZJ5bCfkIooTphq5f6cscpyeB7IDufyvBEv3-ApRBFRVU74TYRVW3ZHpvYT0TQXaf_R2Kffg44JxN_2Kencpa-esAoiXv9dRPKql",
+    "cid": "7947484151471100554",
+    "fid": "0x89c25e26aaa8956d:0x6e4b22ba6a7b528a",
+    "placeId": "ChIJbZWoqiZewokRilJ7aroiS24"
+}

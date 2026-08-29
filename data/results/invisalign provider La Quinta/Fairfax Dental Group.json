@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Fairfax Dental Group",
+    "address": "8316 Arlington Blvd #226, Fairfax, VA 22031, United States",
+    "latitude": 38.866375999999995,
+    "longitude": -77.2322777,
+    "rating": 5,
+    "ratingCount": 420,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture Care Centre",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "https://www.fairfaxdentalgroup.com/",
+    "phoneNumber": "+1 703-560-6301",
+    "openingHours": {
+        "Thursday": "8 am–5 pm",
+        "Friday": "8 am–3 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 am–5 pm",
+        "Tuesday": "8 am–5 pm",
+        "Wednesday": "9 am–5 pm"
+    },
+    "bookingLinks": [
+        "https://www.fairfaxdentalgroup.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzny4JuKGKOoo2x4hMqbBf-N8x2ER2PpCLXl_V0F3ueWwBoK1wn45KI3PAY3YfhrOl32okYoqgfPsHG92hpY0l12pVsgrE3cwtZqwkDS6QOWBZ6fqTYODdB_HssPZs8Xe6FHKs-w",
+    "cid": "15831909575678189704",
+    "fid": "0x89b64c827900a5c9:0xdbb63de0c6676088",
+    "placeId": "ChIJyaUAeYJMtokRiGBnxuA9tts"
+}

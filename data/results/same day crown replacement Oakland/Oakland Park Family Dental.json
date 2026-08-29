@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Oakland Park Family Dental",
+    "address": "2901 W Oakland Park Blvd Suite B-21, Oakland Park, FL 33311, United States",
+    "latitude": 26.1661829,
+    "longitude": -80.18147359999999,
+    "rating": 4.9,
+    "ratingCount": 193,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://oaklandparkfamilydental.com/",
+    "phoneNumber": "+1 954-484-4374",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2pDoIPkHBPxXaki9R5R1PQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=312.97208&pitch=0&thumbfov=100",
+    "cid": "15109778264966068786",
+    "fid": "0x88d90151fc288691:0xd1b0b746e6387a32",
+    "placeId": "ChIJkYYo_FEB2YgRMno45ka3sNE"
+}

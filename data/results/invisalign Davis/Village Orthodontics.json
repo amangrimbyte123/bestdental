@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Village Orthodontics",
+    "address": "555 Quince Orchard Rd #230, Gaithersburg, MD 20878",
+    "latitude": 39.143262299999996,
+    "longitude": -77.2199452,
+    "rating": 4.9,
+    "ratingCount": 145,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(301) 515-4300",
+    "openingHours": {
+        "Thursday": "7:50 AM–5 PM",
+        "Friday": "7:50 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:50 AM–5 PM",
+        "Tuesday": "7:50 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.drgbraces.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJ4l0VWOIquGcANcXaIKMt4eLQea5xCF5VbxTrp8tfdsAW7cO-B8niaXctMefKY_Nc3DXn6ApJzeeDlLCVL1H5kU3PAZ4FeXjwjojhl4OkU3txYngUiyHz_YzwpYBxiA7DbqxB-w",
+    "cid": "14699206324267914922",
+    "fid": "0x89b62d18498cc15d:0xcbfe1245ae2a16aa",
+    "placeId": "ChIJXcGMSRgttokRqhYqrkUS_ss"
+}

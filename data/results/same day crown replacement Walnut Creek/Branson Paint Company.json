@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Branson Paint Company",
+    "latitude": 36.885597,
+    "longitude": -93.2759775,
+    "rating": 4.9,
+    "ratingCount": 57,
+    "type": "Contractor",
+    "types": [
+        "Contractor",
+        "Service establishment",
+        "Painter",
+        "Painting"
+    ],
+    "website": "https://bransonpaintco.com/",
+    "phoneNumber": "(417) 231-6751",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "6 AM–6 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "7 AM–6 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnW2ohjXFWtQiYgoAiuyFwV2CWsAQ5iRkDFqY8tkEv9PpkR5ognho4RvL4pJR6Ks4ASi8AnSduC4xCtMw35SDeeqvtFMCGJqY3V04lewL-xZ7Cpp-W_ffy8459u8JIF8w12K6-H",
+    "cid": "4030969466979983339",
+    "fid": "0x87cf03649c81131d:0x37f0e15f8bc99feb",
+    "placeId": "ChIJHROBnGQDz4cR65_Ji1_h8Dc"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Infinity Orthodontics",
+    "address": "1147 20th St NW #200, Washington, DC 20036",
+    "latitude": 38.9051623,
+    "longitude": -77.0445132,
+    "rating": 4.9,
+    "ratingCount": 163,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://infinityorthodc.com/",
+    "phoneNumber": "(202) 223-2000",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.infinityorthodc.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNPwMk8mYIEsRiqoC-Yuq7v9arV8Ly-Xrzxm4kBWpQCaxJ28buRTcu39tjzUJIzigscyUDkU5nH8SPAk3iyiTcg7QOmtY-CN8eFMyDh81NLIMPIzPZfYX44VvxUHw3qsCbbxC9aPQpf7Q",
+    "cid": "10566097181525186251",
+    "fid": "0x89b7b7b82f579719:0x92a25167af1096cb",
+    "placeId": "ChIJGZdXL7i3t4kRy5YQr2dRopI"
+}

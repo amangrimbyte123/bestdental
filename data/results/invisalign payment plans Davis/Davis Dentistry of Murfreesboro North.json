@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Davis Dentistry of Murfreesboro North",
+    "address": "3202 Memorial Blvd Suite A, Murfreesboro, TN 37129",
+    "latitude": 35.9010428,
+    "longitude": -86.38277099999999,
+    "rating": 4.7,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://mydavisdentistry.com/",
+    "phoneNumber": "(615) 956-7041",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://nexhealth.com/appt/davisdentalandassociates"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlR9txlc_IxID3O78WjBOxxigeLY-jbQlMo_8YYEnekwG8oPuw7n3bf-yEyZ5-NS6NMhNUALoupaTDeKjW2uKgCTDQEZQVrywpxuXZ8Mm4Xp6Vb2nuPRcWpX7vmOe7HtaNCEoKdaA",
+    "cid": "7873375144207680061",
+    "fid": "0x8864077342ffcbbb:0x6d43d8fa8de3823d",
+    "placeId": "ChIJu8v_QnMHZIgRPYLjjfrYQ20"
+}

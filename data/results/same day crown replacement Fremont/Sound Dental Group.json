@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Sound Dental Group",
+    "address": "333 Halstead Ave, Mamaroneck, NY 10543",
+    "latitude": 40.9550031,
+    "longitude": -73.7339458,
+    "rating": 5,
+    "ratingCount": 44,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://makingyousmile.com/",
+    "phoneNumber": "(914) 698-0428",
+    "openingHours": {
+        "Tuesday": "12–8 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCbbyEpfeuYdzlJoa9Pg2tdfr0k0W17-T7tnphq-s-OaEPALhnqNQVuVM5FTs09o6LN105xyWlZ0bzd6J2tbCmZ5Rax57A1FOJ3ZzApLMkqIt35qG6pSEpXMOhL2roABfILHYN",
+    "cid": "5099975388395408868",
+    "fid": "0x89c2919ce9a5c687:0x46c6c0984c8b0de4",
+    "placeId": "ChIJh8al6ZyRwokR5A2LTJjAxkY"
+}

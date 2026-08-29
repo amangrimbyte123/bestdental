@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "2189 75th St, Darien, IL 60561",
+    "latitude": 41.7487443,
+    "longitude": -88.0000609,
+    "rating": 3.8,
+    "ratingCount": 4004,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2215-darien-il/?veh=seo_loc",
+    "phoneNumber": "(630) 434-0490",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCHDm69VtsheN31QLUhvgxxV5nnOrt3Klr9u6JL5lIVykNeZmo0RUAU39Vam8ldyRKcw2eLh5x6yBS-8EkL-U8pC0qBH9HQQ15P39nvB91Toq4X2LKGDUYIht242Q2z8qCE3gk4HERKgw",
+    "cid": "14709041785676608265",
+    "fid": "0x880e4ff0c3c11f7f:0xcc2103927da1b309",
+    "placeId": "ChIJfx_Bw_BPDogRCbOhfZIDIcw"
+}

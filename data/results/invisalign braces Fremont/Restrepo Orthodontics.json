@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Restrepo Orthodontics",
+    "address": "6893 Co Rd 113, Bath, NY 14810",
+    "latitude": 42.354194,
+    "longitude": -77.300269,
+    "rating": 5,
+    "ratingCount": 21,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.restrepo-ortho.com/",
+    "phoneNumber": "(585) 213-4030",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkz97KThM16y1LhoEY5t1BPCUrCeywbwnN2hET2kgvGphWojqZ4Hcu_avDBoCX0ibP6HTOa1tIvYaxsk4-2_iQZ7AlXRASD4jxDYKLPxFB4-laPFISJeY73H5ggixszkXBCZIkM",
+    "cid": "1376399108793951635",
+    "fid": "0x89d1adc13964ff47:0x1319f3b26cd3e593",
+    "placeId": "ChIJR_9kOcGt0YkRk-XTbLLzGRM"
+}

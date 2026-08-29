@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "4567 River City Dr, Jacksonville, FL 32246",
+    "latitude": 30.260904999999998,
+    "longitude": -81.524412,
+    "rating": 4.3,
+    "ratingCount": 665,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/jacksonville-st-johns/1974",
+    "phoneNumber": "(904) 596-0020",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyprTvPRxE8XwA5Usv1fKhFaWQi9CW_O5eDoJ_W7c-CWl8usMJGFKvDterznqI9ZHYLsG4IMFRkiI3CFJ2IASRC_zOyFdcsnQ8TXLpm503h89meZSfdiTRVKWqSpym8vhmGAd0KQD2Sxc",
+    "cid": "17370927936033891123",
+    "fid": "0x88e5b5573ff4b825:0xf111eeec3635a333",
+    "placeId": "ChIJJbj0P1e15YgRM6M1NuzuEfE"
+}

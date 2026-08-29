@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "22100 FL-7, Boca Raton, FL 33428",
+    "latitude": 26.3482408,
+    "longitude": -80.20063119999999,
+    "rating": 4.2,
+    "ratingCount": 4511,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3858-boca-raton-fl/?veh=seo_loc",
+    "phoneNumber": "(561) 226-3157",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfDjBzNkml85HW7r4h4Fl2jHblX_fj1TYLKTqW4rAVmjidMqfAj95YULZPS3GkhPJMoQUyefiMhB0ktos9ZqV6mcXcKsH3qgI99aDo5RTv8lFwjSJ8LE4-YJ86v70fkQXB4kQpOkS0ahg",
+    "cid": "13210361817201947301",
+    "fid": "0x88d919580f000001:0xb754a214ccb4b2a5",
+    "placeId": "ChIJAQAAD1gZ2YgRpbK0zBSiVLc"
+}

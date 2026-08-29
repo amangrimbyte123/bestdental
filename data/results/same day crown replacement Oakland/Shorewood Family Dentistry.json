@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "Shorewood Family Dentistry",
+    "address": "3970 N Oakland Ave #702, Shorewood, WI 53211, United States",
+    "latitude": 43.0889175,
+    "longitude": -87.88707269999999,
+    "rating": 4.9,
+    "ratingCount": 228,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.shorewoodfamilydentistry.com/",
+    "phoneNumber": "+1 414-332-8150",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.shorewoodfamilydentistry.com/appointment.html"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=K4bc-4xNbunMbHQ8NK0okA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=282.17676&pitch=0&thumbfov=100",
+    "cid": "17870795582120830501",
+    "fid": "0x88051f25a40ac2d1:0xf801d1e5fdeea625",
+    "placeId": "ChIJ0cIKpCUfBYgRJabu_eXRAfg"
+}

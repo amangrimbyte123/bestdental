@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Advanced Dental Wellness",
+    "address": "4501 N High St, Columbus, OH 43214",
+    "latitude": 40.05394,
+    "longitude": -83.0203634,
+    "rating": 4.9,
+    "ratingCount": 402,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.advanceddentalwellness.com/",
+    "phoneNumber": "(614) 636-4089",
+    "openingHours": {
+        "Thursday": "7 AM–2:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–2:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.advanceddentalwellness.com/request-appointment-form",
+        "https://nexhealth.info/book/appt/advanced_dental_wellness?lid=24446&rwg_token=AE37R_hnollV6VfO6QC7Nb7M-lKmS34E8sa8J2QTlJTYxZe7fDI8qkvptjbRX0vFe7SNFJ8pwX1vwV59lu5fljvdRxaja1q8QA%3D%3D",
+        "https://booking.one.getdeardoc.com/?location_id=d6d92d24-e046-46bc-a275-697b0a0c0daf"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpiUd-0oN93SW0bbkOwukQLvSwgBZArwB7Fx6sHaBrbYyHH2AOOqARwC2K9fTLue-qwu9PN_VGgDyKDoChLPf5tzFagC4ApknsJjxJDlUb2Yf_mvKkivHeD6goZO3kBua77S1DXiRV6OU",
+    "cid": "2567248461667831717",
+    "fid": "0x88388c5c72f21bef:0x23a0b2dfbfe10fa5",
+    "placeId": "ChIJ7xvyclyMOIgRpQ_hv9-yoCM"
+}

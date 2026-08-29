@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1879 E Sherman Blvd, Muskegon, MI 49444",
+    "latitude": 43.2025337,
+    "longitude": -86.1978302,
+    "rating": 3.5,
+    "ratingCount": 5109,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2238-muskegon-mi/?veh=seo_loc",
+    "phoneNumber": "(231) 739-6202",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxnqTEKT2g-8YOC7woGxjmuSjd-i2IKmcuOGcmPu7QIfSJjrci_FId54jzpF5vriIEDiIH91Zf5XhjuPgZLlJYOnILJ-bn6YTE1bszke6x2O3vZfaiWMk9rX_QRTT9HU9h4R94CQ",
+    "cid": "14081804864715314465",
+    "fid": "0x88197c3e2d9e5855:0xc36c9eea75b95521",
+    "placeId": "ChIJVVieLT58GYgRIVW5deqebMM"
+}

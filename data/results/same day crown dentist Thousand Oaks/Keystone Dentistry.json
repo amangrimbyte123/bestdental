@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Keystone Dentistry",
+    "address": "2828 E 96th St, Indianapolis, IN 46240",
+    "latitude": 39.927341299999995,
+    "longitude": -86.1168981,
+    "rating": 4.9,
+    "ratingCount": 252,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.keystonedentistry.com/",
+    "phoneNumber": "(317) 575-1120",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmozl8HhK3vNVwb5uIIWsnehBFQW_2QGGhfGgid1w2oyQQuTk0UtL2ltzR71KYfqp1W5YS4Uhj7kwqVCSWEsBK1d-cZEYwe56ik70csq_n6sG7_v-0VsF06NPUqq7rgI_15Qr1kU5od9nFP",
+    "cid": "16754368832105523219",
+    "fid": "0x8814ad39d4402351:0xe88379af3186a813",
+    "placeId": "ChIJUSNA1DmtFIgRE6iGMa95g-g"
+}

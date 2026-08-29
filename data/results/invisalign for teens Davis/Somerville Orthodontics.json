@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Somerville Orthodontics",
+    "address": "51 Cross St, Somerville, MA 02145",
+    "latitude": 42.386373999999996,
+    "longitude": -71.0875755,
+    "rating": 4.9,
+    "ratingCount": 72,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.somervilleorthodontics.com/",
+    "phoneNumber": "(617) 227-2421",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.somervilleorthodontics.com/schedule-your-smile-assessment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCL3k8olW_fkVZBE_g_VCotMV9FyIEDLmLEUIUrfXs0qT9AImjnZ_XmxYmUYs270DBRHHJpdaxOqJNsdVLyDdJr8GgYSmE1jMIhwY54uIxhLbcnyjVs-Gp2TfNlIN37WmZvPHoSQ",
+    "cid": "2010169755912343173",
+    "fid": "0x89e3710d2001575d:0x1be58ebe1f638e85",
+    "placeId": "ChIJXVcBIA1x44kRhY5jH76O5Rs"
+}

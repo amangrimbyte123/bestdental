@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "5-Star Dental Care, PLLC",
+    "address": "2475 TN-49, Pleasant View, TN 37146",
+    "latitude": 36.3924594,
+    "longitude": -87.0384191,
+    "rating": 4.8,
+    "ratingCount": 357,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.5stardentalcare.com/",
+    "phoneNumber": "(615) 746-2929",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "cid": "16421008629435384378",
+    "fid": "0x8864f0784626b6f9:0xe3e32458a31ec23a",
+    "placeId": "ChIJ-bYmRnjwZIgROsIeo1gk4-M"
+}

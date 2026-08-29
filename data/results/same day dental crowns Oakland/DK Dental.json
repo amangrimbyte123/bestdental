@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "DK Dental",
+    "address": "1010 Livernois, Ferndale, MI 48220",
+    "latitude": 42.455007099999996,
+    "longitude": -83.1426467,
+    "rating": 4.4,
+    "ratingCount": 113,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://dkdentalonline.com/",
+    "phoneNumber": "(248) 398-1900",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKQTk4kfwfiTw9NX93W7cEnow_yRa220LkL0lgGzpPLwKwiEGBmp_m3awKkC3w4e6gX4ti6aGSha8lQbLE1JdKA-PgBdPwV1BVb7JAV9Q61EQa-A7Q8qkqClxQZLQBKVr4N0Nt",
+    "cid": "9731078599302874531",
+    "fid": "0x8824cee7ed35972d:0x870bbc6db8da85a3",
+    "placeId": "ChIJLZc17efOJIgRo4XauG28C4c"
+}

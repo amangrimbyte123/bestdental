@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "North Oakville Dental",
+    "address": "3075 Hospital Gate, Oakville, ON L6M 1M1, Canada",
+    "latitude": 43.4494052,
+    "longitude": -79.7668855,
+    "rating": 4.9,
+    "ratingCount": 237,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://northoakvilledental.ca/",
+    "phoneNumber": "+1 905-825-9000",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "9:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXpKK8OXP5YMwI4cOU7JpwD2eZUSx7PH5G72xK6mwTOLG_pDmSps9X906KqQFJyZeDqcYmq3sJMqeZZ6BAcHqSOYUO5dt-yzatMYF5ipbBg3s7KCYPuq1EMWtjQZ67Og6jaBAvGw",
+    "cid": "5413973792369868880",
+    "fid": "0x882b679f5dcb565d:0x4b224c7acd7b0050",
+    "placeId": "ChIJXVbLXZ9nK4gRUAB7zXpMIks"
+}

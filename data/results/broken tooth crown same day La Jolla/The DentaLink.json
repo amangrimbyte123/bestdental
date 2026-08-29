@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "The DentaLink",
+    "address": "14335 Manchester Rd, Ballwin, MO 63011",
+    "latitude": 38.593687599999996,
+    "longitude": -90.5131998,
+    "rating": 4.9,
+    "ratingCount": 424,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.thedentalink.com/",
+    "phoneNumber": "(636) 496-8584",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/245/index.html?mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkB8S3df800psu34oDnwBhuQsGkE9CEKvSGkXqcL3WYk77gXjfLIaoMMRfdUrnoiFRt2kF-M4CS2OAmx0OWNCkF2FAP9pIW0013Y6fYjOjLpasldTBb-gBpSKtXOXbvPb_3oGo2h3rL0W8",
+    "cid": "12368126561901278604",
+    "fid": "0x87d8d393c7144449:0xaba469943332f58c",
+    "placeId": "ChIJSUQUx5PT2IcRjPUyM5RppKs"
+}

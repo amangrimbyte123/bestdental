@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Quarryville Family Dentistry",
+    "address": "103 Fite Wy # A, Quarryville, PA 17566",
+    "latitude": 39.8920331,
+    "longitude": -76.18348809999999,
+    "rating": 5,
+    "ratingCount": 125,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.qfdentistry.com/",
+    "phoneNumber": "(717) 674-3338",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5FLujRPUbtm-SFgwVYjI1yEcytA8JcXjGFE9M5X-0eqN7WxqUjue4bN1dxCWDsrcv-U9j28V221EiiaUivzC1thkv55PYLu_gP2ssYCAlWx6BOs0eqwSOwSvb1p3Ke262qQ4XGGfJHZg",
+    "cid": "3809371982954727224",
+    "fid": "0x89c63153e5e554af:0x34dd9ba2b5578738",
+    "placeId": "ChIJr1Tl5VMxxokROIdXtaKb3TQ"
+}

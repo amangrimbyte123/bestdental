@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Downtown Braces",
+    "address": "40-10 82nd St, Elmhurst, NY 11373",
+    "latitude": 40.747274999999995,
+    "longitude": -73.884001,
+    "rating": 4.9,
+    "ratingCount": 337,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.mydowntownbraces.com/",
+    "phoneNumber": "(718) 426-3333",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.mydowntownbraces.com/locations/book-orthodontics-queens-elmhurst-ny/",
+        "https://edgebooking.ortho2.com/search?catalog=74470339-bfa0-4f90-9a0a-3e5213ef328a&code=gkxcma"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaXprdo2h_wZZP-b0WEsO6xG6sHWmgz68I--MuKTKTf7XpO130EqlliXVFVDrajQdLQ-jLI8Lr4ToE5FL0vcGDsOHg-vuM6mVaoiVfHUqvsHZ1p3gJXAe7sYZIewhpvj15yJpg",
+    "cid": "5494612398585529040",
+    "fid": "0x89c2f4adb1846d7b:0x4c40c8dd6425c2d0",
+    "placeId": "ChIJe22Esa30wokR0MIlZN3IQEw"
+}

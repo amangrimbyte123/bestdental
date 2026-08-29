@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Target",
+    "address": "900 E Kemper Rd, Springdale, OH 45246",
+    "latitude": 39.288472999999996,
+    "longitude": -84.45435739999999,
+    "rating": 3.9,
+    "ratingCount": 670,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/springdale/1037",
+    "phoneNumber": "(513) 671-8555",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLuVxIMpsDEl6w2Kd6rNm7Axm3MbwS2BLbZNozYfH82O1WmdNRsgjuhDq6nG3yoYV1Wz6E7CXzpWtbtbZ_O_c7sAx8nMo3UOg4yTQEKoTCWygMQbzH_gHXnhG2uUI3QsxDJmapXg",
+    "cid": "17722621964100580132",
+    "fid": "0x88404e1402a24757:0xf5f366c722c03324",
+    "placeId": "ChIJV0eiAhROQIgRJDPAIsdm8_U"
+}

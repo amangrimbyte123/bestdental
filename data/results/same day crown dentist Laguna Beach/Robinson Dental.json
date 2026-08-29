@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Robinson Dental",
+    "address": "502 W Randall St, Coopersville, MI 49404",
+    "latitude": 43.059334,
+    "longitude": -85.9393173,
+    "rating": 4.7,
+    "ratingCount": 1100,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.robinsondental.org/",
+    "phoneNumber": "(616) 384-4129",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_hvmMu32Ay4JR_lYMjDiYUp1Zk5Aumki2DiwIfH2FjGFZw94Id1xgnU_cs6SrKw4H78c2vFxEkXJoQ8b85AZPY4CEyRgoxqPRPX9PJwxkQlgIdGGD_J6MKYDbXPBMmzDFSkxd",
+    "cid": "720651697984412116",
+    "fid": "0x88199f76beafb987:0xa0044e6b12499d4",
+    "placeId": "ChIJh7mvvnafGYgR1JkkseZEAAo"
+}

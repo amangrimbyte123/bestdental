@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Indy Dental Group",
+    "address": "9310 N Meridian St Ste 200, Indianapolis, IN 46260",
+    "latitude": 39.9234042,
+    "longitude": -86.16003189999999,
+    "rating": 4.2,
+    "ratingCount": 35,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.indydentalgroup.com/",
+    "phoneNumber": "(317) 846-6125",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.indydentalgroup.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAiot88O_dLK-vvOzf5WvTTfKbtRP0WD3ZRqa77qHyHUItCBTCLqX5suiz2fht74N0Rj3scsrPoAKiVgMOL30VtxNFJFyWtwtcBX23qhU5i658KIK_W5xojsKAWf_V-w8vkVKY",
+    "cid": "14727787449952942894",
+    "fid": "0x8814acb6ace20c9b:0xcc639ca791e6bb2e",
+    "placeId": "ChIJmwzirLasFIgRLrvmkaecY8w"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "401 W Irving Park Rd, Wood Dale, IL 60191",
+    "latitude": 41.967563899999995,
+    "longitude": -87.992684,
+    "rating": 4.1,
+    "ratingCount": 551,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/wood-dale/893",
+    "phoneNumber": "(630) 594-5510",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_aVbO3Juw2qtwAq8OIBQtrTX8Ru9AK3rPAq77b56lHYg2CBXw5wY0TKS1iG57hNIFzdAcRtcjfAAn1hzKrGRmN1a7HNYq7GpGIrTYG6ALox_agJojqCQ5bNU0PMNTYqWsoEMIwA",
+    "cid": "4275312410065274436",
+    "fid": "0x880fb215ee86a215:0x3b54f5fc41c28644",
+    "placeId": "ChIJFaKG7hWyD4gRRIbCQfz1VDs"
+}

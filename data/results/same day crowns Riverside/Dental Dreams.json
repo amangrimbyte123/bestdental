@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Dental Dreams",
+    "address": "41B State St, Lynn, MA 01901",
+    "latitude": 42.4621488,
+    "longitude": -70.94997,
+    "rating": 4.7,
+    "ratingCount": 640,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.dentaldreams.com/dental-dreams-lynn",
+    "phoneNumber": "(781) 592-3200",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/dental-dreams-lynn"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5YEOLxdNlGi43x1Prak2xS_5ZnSXqKgo-AmY9WptNPQwZHFurl3btaAkMlpXEOD3wdFXGONzrCFjfXmtL5EKXcM2aklVo8Kzkn8JBZ2AhhLB0QbObIWi7xi7D8y29RaHXvSDr",
+    "cid": "1170685155060223320",
+    "fid": "0x89e36ce15c63958d:0x103f1bf22b300d58",
+    "placeId": "ChIJjZVjXOFs44kRWA0wK_IbPxA"
+}

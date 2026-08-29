@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "1840 E US Hwy 36, Urbana, OH 43078",
+    "latitude": 40.1084801,
+    "longitude": -83.7160684,
+    "rating": 3.8,
+    "ratingCount": 1969,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1239-urbana-oh/?veh=seo_loc",
+    "phoneNumber": "(937) 653-5313",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmV3QHf8JAZ1QBxj7wJ1h3cSkQ54utTwc8Kkgh6czA-yNxoTnE2_5kHj9MGoqqsABQ78j3zQbgkt6GQC0WkPlH18JIfgFNzqCb1Mysgi0E5KBFetKzsPRQ_H7uwKJdVa2sseXzP",
+    "cid": "12676383054141330328",
+    "fid": "0x883f49addac51bb7:0xafeb8f39b2e01398",
+    "placeId": "ChIJtxvF2q1JP4gRmBPgsjmP668"
+}

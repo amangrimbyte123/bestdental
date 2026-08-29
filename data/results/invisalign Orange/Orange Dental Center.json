@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Orange Dental Center",
+    "address": "325 Central Ave, City of Orange, NJ 07050",
+    "latitude": 40.7669146,
+    "longitude": -74.2356434,
+    "rating": 4.4,
+    "ratingCount": 920,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://orangedentalcenter.com/",
+    "phoneNumber": "(973) 676-3700",
+    "openingHours": {
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–9 PM",
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl56wd1InDutYi1m7KXI7-zwfCxs11B-jwOvfunUVytV2DrxazcbYchXWHPNrXUapkivQKKE8-arl7sJTo43xwjVDMfndHJzF7B4Dn6HYwf9IGlsnIhjCT8xAhU1d6ZeG5LYeM",
+    "cid": "7549233581389695134",
+    "fid": "0x89c3ab414ca5ace9:0x68c443f1d92ec89e",
+    "placeId": "ChIJ6aylTEGrw4kRnsgu2fFDxGg"
+}

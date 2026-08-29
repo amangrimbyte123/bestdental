@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Middleton Family Dental",
+    "address": "6660 University Ave, Middleton, WI 53562",
+    "latitude": 43.0973082,
+    "longitude": -89.49701209999999,
+    "rating": 4.9,
+    "ratingCount": 918,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.middletondentist.com/",
+    "phoneNumber": "(608) 836-1446",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.middletondentist.com/contact",
+        "https://schedule.jarvisanalytics.com/frame/mercy-dental-group?location_id=7642&rwg_token=AE37R_hGcW_IC9s5lsh75ltpC6fYTizU6CejZ7P0Yzi9M6AzK3UdoXqITRTm2zoPOgpHXQnm6Tg2Fe7E2X9c__g9flBi1zd_sg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmUnCgUGbaN9_rwq11foI2RfnlzqoUzKx15fR7a9ruYPDcB7nYLPKJwMVltWWY21ZWSnK5RjHCO43gp_QJQVgSI-IBvWvWjcKArOZ8JDkU-AU7sNA73MTe_BXtoH8j-CEniLZ6-xQ",
+    "cid": "3413737811256169135",
+    "fid": "0x8807a934a51df5b1:0x2f600873dc3e52af",
+    "placeId": "ChIJsfUdpTSpB4gRr1I-3HMIYC8"
+}

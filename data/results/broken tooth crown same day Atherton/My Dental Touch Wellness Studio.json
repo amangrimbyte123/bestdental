@@ -1,0 +1,39 @@
+{
+    "position": 12,
+    "title": "My Dental Touch Wellness Studio",
+    "address": "918 E Dixie Ave, Leesburg, FL 34748",
+    "latitude": 28.8068495,
+    "longitude": -81.8629749,
+    "rating": 4.9,
+    "ratingCount": 1085,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service",
+        "Wellness center"
+    ],
+    "website": "http://www.mydentaltouch.com/",
+    "phoneNumber": "(352) 728-8300",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/my-wellness-studio?lid=336185&rwg_token=AE37R_jh04qtvYCmEcJNPRZRk2zOuKeHLPwjyaVeXtqyTdyrbWCMvdK46cnDfh1Oa7mqQr9rcs54K0Xc48y82_Dx1ibmE-92xw%3D%3D",
+        "https://mydentaltouch.televox.west.com/office-info/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlo5f8yJ44dwyzdshOwQNuTb5TqFifWnln6cA26IDVGdzU9ulLnvf5DYYScJnbZul4dIdXypkrRQNVBHXYDqMgm1l3joxHdPK-qXAt4TltnLlQIfEzt_Vy-zYm5zfAXw4uHi4T8Ciy8YXyX",
+    "cid": "8102253118042802913",
+    "fid": "0x88e7bff92af95315:0x7070fc48853e0ae1",
+    "placeId": "ChIJFVP5Kvm_54gR4Qo-hUj8cHA"
+}

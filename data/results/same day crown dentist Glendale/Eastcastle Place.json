@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Eastcastle Place",
+    "address": "2505 E Bradford Ave, Milwaukee, WI 53211",
+    "latitude": 43.063206799999996,
+    "longitude": -87.87944759999999,
+    "rating": 4.7,
+    "ratingCount": 79,
+    "type": "Retirement community",
+    "types": [
+        "Retirement community"
+    ],
+    "website": "http://www.eastcastleplace.com/",
+    "phoneNumber": "(414) 963-6151",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://api.talkfurther.com/api/google-appointments/ba044d39-743e-419c-ab1a-cf16063371ee/?rwg_token=AE37R_ji5jfeHWljEa0vsIEI4qvmaF_zucc5Sch6ntHHuJIUzwRI3HNgMI2n3P7M_zOb0GGO6tJ_wTVHl0h8lTXwulRGCLGf9w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXAwpiXTrjfoxFemIhwQxitzM-R2se0UrBF0Cyi4NBdz5xfpOdAYjEOXiDa7zxW1KEhcGcVnEPoIiNPCAE52Ofyypi0XqR14aC3k5PKj-uYWIAbG0oN-ci0-SLv9cWoQZpp4q_KA",
+    "cid": "4692918500345055448",
+    "fid": "0x880518c6a6093977:0x412098830ced08d8",
+    "placeId": "ChIJdzkJpsYYBYgR2AjtDIOYIEE"
+}

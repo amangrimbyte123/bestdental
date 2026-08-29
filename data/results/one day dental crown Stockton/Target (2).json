@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "380 Consumer Square, Mays Landing, NJ 08330",
+    "latitude": 39.4513134,
+    "longitude": -74.6338215,
+    "rating": 4,
+    "ratingCount": 568,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mays-landing/1109",
+    "phoneNumber": "(609) 645-8133",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWny1e_zAEFJ-bMjGtObTqGis93-r1fhPBAeGtRuUWVCwBdGq-J_11rq4zFsQ5ylBhpPWd8qdMvY3ny8HY3fEMoApTlWIEzfBT5hmaw1MK37o_gKRgeGCyRIWjFoQmZIqCJzhxE9pg",
+    "cid": "8857986407242061922",
+    "fid": "0x89c0c4d152585017:0x7aede3b4ace6d862",
+    "placeId": "ChIJF1BYUtHEwIkRYtjmrLTj7Xo"
+}

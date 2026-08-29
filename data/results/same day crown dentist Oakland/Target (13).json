@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "14070 Cedar Rd, University Heights, OH 44118",
+    "latitude": 41.5004196,
+    "longitude": -81.5328598,
+    "rating": 3.9,
+    "ratingCount": 774,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/university-heights/1804",
+    "phoneNumber": "(216) 416-0025",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndGkp3EFeyCTNhdtlVvijOgsDrs1s-bobNCS4IgkcjpPYzvB6m8qpxHU7dRBnpzLIEM1D0I13cz19yJGdnUZQkqOHBreeuz6zb6fR4B4hZM-wgcjzAjaDs0s9CUpmSaqUuzPE",
+    "cid": "18001142474513483902",
+    "fid": "0x8830fd96d481dd05:0xf9d0e7b4d892887e",
+    "placeId": "ChIJBd2B1Jb9MIgRfoiS2LTn0Pk"
+}

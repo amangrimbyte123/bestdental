@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercentre",
+    "address": "1550 Cameron St, Hawkesbury, ON K6A 3R3, Canada",
+    "latitude": 45.5937085,
+    "longitude": -74.60377729999999,
+    "rating": 3.9,
+    "ratingCount": 1256,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/1159?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 613-632-3455",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–8 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTNBMlnWx8_EAYNH4J3qSYbZfZdMhQesLj90ZauDeA9lSRwldLQ1Orlq9Ygi1OHbTg4JxnqLAM110W8HWS-3-8wHFxtEqBX1k3j56IxMQ9K2loL2qij9Apii-SjBKSBw0o9VivvJHiP5U",
+    "cid": "1550435019420594999",
+    "fid": "0x88295d435286ca7d:0x1584406f83e3f337",
+    "placeId": "ChIJfcqGUkNdKYgRN_Pjg29AhBU"
+}

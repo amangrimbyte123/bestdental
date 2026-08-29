@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "1200 S Federal Hwy, Deerfield Beach, FL 33441",
+    "latitude": 26.3016757,
+    "longitude": -80.0927963,
+    "rating": 4.3,
+    "ratingCount": 965,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/deerfield-beach/1337",
+    "phoneNumber": "(954) 428-4970",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnS_vEOHiXz3j86bpatpWLy_osAQ5zdEIeJtSezCIDNkTViYYb8P4VCgW8D-rK-1l0Vj7Hu_2abRkjhwUrH1bR7p5FTycMqSNltX8LbGZvFFqTQSA3elZXp911K-SMXbgw8Y9Ty",
+    "cid": "8092424155949813193",
+    "fid": "0x88d8e2849d7b8357:0x704e10e4f32dcdc9",
+    "placeId": "ChIJV4N7nYTi2IgRyc0t8-QQTnA"
+}

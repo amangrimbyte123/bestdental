@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Dr. Lindsey Hoppe",
+    "address": "12805 US-98 Unit K201, Inlet Beach, FL 32413",
+    "latitude": 30.2817299,
+    "longitude": -86.0092473,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.30asmiles.com/meet-dr-lindsey-hoppe/",
+    "phoneNumber": "(850) 231-0070",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lmK0zVtw66VAEQoSevbKag&cb_client=search.gws-prod.gps&w=80&h=92&yaw=181.63681&pitch=0&thumbfov=100",
+    "cid": "13392616066098054082",
+    "fid": "0x8893f2008c700001:0xb9dc215ae0f6c3c2",
+    "placeId": "ChIJAQBwjADyk4gRwsP24Foh3Lk"
+}

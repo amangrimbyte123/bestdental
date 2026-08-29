@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Essex County Orthodontics",
+    "address": "33 Low St, Newburyport, MA 01950",
+    "latitude": 42.8070862,
+    "longitude": -70.8838312,
+    "rating": 4.4,
+    "ratingCount": 11,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://essexcountyorthodontics.com/",
+    "phoneNumber": "(978) 465-6288",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "6776762686733774667",
+    "fid": "0x89e2e1987e19d4c1:0x5e0be5c23de36f4b",
+    "placeId": "ChIJwdQZfpjh4okRS2_jPcLlC14"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "7083 W 48th St, Fremont, MI 49412",
+    "latitude": 43.4699537,
+    "longitude": -85.9761091,
+    "rating": 3.9,
+    "ratingCount": 3005,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1791-fremont-mi/?veh=seo_loc",
+    "phoneNumber": "(231) 924-5000",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEMHdJrzDCZKkL4eMU4lwJkNXA0CW0s0d4Pc5WEEf8c4tYz7FahKsU_qbwbLs5AGIZYPi2c8pJTnilU39ep-73OX4QL25_NlAVsIo4lN9W7PlIB6LDWRvyWiSDI00UZwAnrRg63Q",
+    "cid": "15440888881793492475",
+    "fid": "0x88194118cffdaadd:0xd6490ea0ef9465fb",
+    "placeId": "ChIJ3ar9zxhBGYgR-2WU76AOSdY"
+}

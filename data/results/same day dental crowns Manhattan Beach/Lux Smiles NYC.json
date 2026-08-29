@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Lux Smiles NYC",
+    "address": "7 Gramercy Park W Ste C1-B, New York, NY 10003",
+    "latitude": 40.738178999999995,
+    "longitude": -73.9869973,
+    "rating": 4.9,
+    "ratingCount": 276,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.luxsmilesnyc.com/",
+    "phoneNumber": "(332) 244-4066",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/patient/#/auth/onlineschedule?realm=luxsmiles&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxQeiMlQyzawda34FSuZ9Vk6J36falU1KXv-HeZuYUnoqT_eKUXSj7erRsH8YgDOHdnEVOnRNZMIUupBS60uh2Qfn5CSdDiOyEONJ7uLZxk_pWkYdnA6Q5hM96IjY3TosJgTiZ",
+    "cid": "11741082736038475297",
+    "fid": "0x89c258f092e10bf7:0xa2f0b48aa00b7621",
+    "placeId": "ChIJ9wvhkvBYwokRIXYLoIq08KI"
+}

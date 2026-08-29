@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Comfort Family Dental",
+    "address": "20 Lake St N #205, Forest Lake, MN 55025",
+    "latitude": 45.2796672,
+    "longitude": -92.985478,
+    "rating": 5,
+    "ratingCount": 33,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://comfortfamilydds.com/",
+    "phoneNumber": "(651) 464-3052",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/f58a6044?rwg_token=AE37R_h3jBXAnOcI-MdMdgbimD4MBm57tOfGW111A1M-XEWtzghxeHiiYchGTmqIC9vO6ZunYXw8MkD_mrZmBbUUTAaL_c-Dww%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuU-Gwkwq5P8J1a8Z6FRiyAQuh5MWK8PPHwqVIhrsPnoue1goYaDxvgifje4tfu91yWxhjPSpfS2ZkpuChASWm66HyUpblvAfRQj3jqDYKssz19-6TSrwaVZYRaTn3upUZ08h5_P_M471y",
+    "cid": "17211028613449772807",
+    "fid": "0x52b2e7c203104475:0xeed9db5603c1ef07",
+    "placeId": "ChIJdUQQA8LnslIRB-_BA1bb2e4"
+}

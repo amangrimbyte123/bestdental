@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Art of Dentistry",
+    "address": "9211 W Auer Ave, Milwaukee, WI 53222",
+    "latitude": 43.0767722,
+    "longitude": -88.0280478,
+    "rating": 5,
+    "ratingCount": 181,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Holistic medicine practitioner",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.artsydentist.com/",
+    "phoneNumber": "(414) 710-1933",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.artsydentist.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqyof6zMi0EenBhA8hThiVDZPh7Gbt6eVrxSUfv_CMdeUPrl8uVlxcFiEl20cPUCckN8eyh5hyZ9g2H2wyia5tlhqYbppBPovtmLQVpumN0Ofr8ysk0hC6P7lnPSs0Fd0E5KZeJ2E7syuI",
+    "cid": "5724867022557216325",
+    "fid": "0x880504a1147eb039:0x4f72d039b1defe45",
+    "placeId": "ChIJObB-FKEEBYgRRf7esTnQck8"
+}

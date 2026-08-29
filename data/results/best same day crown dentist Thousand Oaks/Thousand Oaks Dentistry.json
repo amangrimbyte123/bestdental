@@ -1,0 +1,34 @@
+{
+    "position": 1,
+    "title": "Thousand Oaks Dentistry",
+    "address": "390 S Grand Ave #110, Sun Prairie, WI 53590",
+    "latitude": 43.1719717,
+    "longitude": -89.2658194,
+    "rating": 4.9,
+    "ratingCount": 450,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.thousandoaksdentistry.com/",
+    "phoneNumber": "(608) 237-1920",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/mercy-dental-group?location_id=7647&rwg_token=AE37R_jo4xDPjgkbdjCK5Gw-7m2PWWO7TznSralHR4pkcD_0OXkCTM7o9wHmQ2RkXUQ7WA2kCwMhEzOqzHYXkSdtpU6-LxYxtaA0T0LfKPHsTO747s2tGJ8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRg4nrnlbqrKbi77Fc2Ne_vSrxEM2gAGmXkYGEOupPN1OwbzDjoMd-jFFXXfQe6SDQqj0jZpNieUrIXgsJrJgQMJ7c01c8eGyaXbenoCmF1ZVvfpETjg4dG3Ps0LHab-XwKJH9",
+    "cid": "1422317771699499313",
+    "fid": "0x880657de3b0ae591:0x13bd167a43dfb131",
+    "placeId": "ChIJkeUKO95XBogRMbHfQ3oWvRM"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "Lucas Orthodontic Group - Nashville",
+    "address": "4525 Harding Pike Ste 110, Nashville, TN 37205",
+    "latitude": 36.1230136,
+    "longitude": -86.8490698,
+    "rating": 4.9,
+    "ratingCount": 78,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.lucasorthodonticgroup.com/locations/belle-meade-nashville/",
+    "phoneNumber": "(615) 377-7777",
+    "openingHours": {
+        "Thursday": "6:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "6:30 AM–3:30 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.lucasorthodonticgroup.com/contact-us/"
+    ],
+    "cid": "12524627107668424529",
+    "fid": "0x886463c4d18fef1d:0xadd069ff00cdf751",
+    "placeId": "ChIJHe-P0cRjZIgRUffNAP9p0K0"
+}

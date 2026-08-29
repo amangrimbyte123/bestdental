@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "155 Holt Garrison Pkwy, Danville, VA 24540",
+    "latitude": 36.6022934,
+    "longitude": -79.4195738,
+    "rating": 4.3,
+    "ratingCount": 576,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/danville/2407",
+    "phoneNumber": "(434) 799-9950",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWDgpurRLzAIixkgvzLAFsqnUyu3wD24elKN-BUeqXZeH0QncKxjcUFb96jnkzl0P-MC46N8TbAWxie_l62Xv2N-fbFn10jnbnWr7-S68PvQzczXuqj1NyTGhR7eXHpw9aOyY",
+    "cid": "13541998843494898320",
+    "fid": "0x8852b3099c3fcb77:0xbbeed83317439a90",
+    "placeId": "ChIJd8s_nAmzUogRkJpDFzPY7rs"
+}

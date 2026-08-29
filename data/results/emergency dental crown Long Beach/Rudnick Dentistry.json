@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Rudnick Dentistry",
+    "address": "4274 Northlake Blvd, Palm Beach Gardens, FL 33410",
+    "latitude": 26.807450499999998,
+    "longitude": -80.10052139999999,
+    "rating": 4.9,
+    "ratingCount": 1188,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.rudnickdentistry.com/",
+    "phoneNumber": "(561) 625-1991",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://rudnickdentistry.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkMnxjwbWM7gsif3F803F_nuxjpAzX2rORP_bOA6DjqG8GQ6NbzC-uLcEby0WXmcqads5FIyFC68iY8pmx4W4wygQCHJpXwLEIlM4Hi5Tbttk890S6nis5TLygXSbUCBJrL55z4uDUo6lBr",
+    "cid": "14292086291735419991",
+    "fid": "0x88d92aa6ca46301f:0xc657b0c2761e9c57",
+    "placeId": "ChIJHzBGyqYq2YgRV5wedsKwV8Y"
+}

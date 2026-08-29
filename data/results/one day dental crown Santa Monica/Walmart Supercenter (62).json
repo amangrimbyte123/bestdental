@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "10562 Belleville Rd, Van Buren Township, MI 48111",
+    "latitude": 42.2257946,
+    "longitude": -83.4876912,
+    "rating": 3.8,
+    "ratingCount": 5303,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2872-van-buren-twp-mi/?veh=seo_loc",
+    "phoneNumber": "(734) 697-2078",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHCDnGmYAtUQhr-xhBUhwh7f9thB_olO486-qVMM55fuVBLaRAPlK4sIEhjsMF8ZFa6u233JxbI7SE6JESTO2AVehy5JON2n8HlPrl0PFgS4G6G0UVnKZa97RfwDxlvJjxQV5u",
+    "cid": "5054616744459774126",
+    "fid": "0x883b50be4ee7677d:0x46259b26094428ae",
+    "placeId": "ChIJfWfnTr5QO4gRrihECSabJUY"
+}

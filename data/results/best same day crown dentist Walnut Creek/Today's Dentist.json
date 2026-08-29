@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Today's Dentist",
+    "address": "9699 N Michigan Rd, Carmel, IN 46032",
+    "latitude": 39.9272138,
+    "longitude": -86.2296439,
+    "rating": 4.7,
+    "ratingCount": 14,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.todaysdentist.com/locations/carmel-office/",
+    "phoneNumber": "(317) 875-9531",
+    "openingHours": {
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM",
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.todaysdentist.com/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIaEshYzTcM3Cct3IjVlNR_naMP2mKeBcIw7jZavrJkdJ3G0Un3suO6yAtxK5qpPOfrzupJVze3Wz1Zn2q3-NPHnjZjJsPz-3RMlCdo_5dMQ3OsJWgvoEZOaqruukxfIAbFi5U",
+    "cid": "8935899508101097519",
+    "fid": "0x8814aacee578ed71:0x7c02b14218f4282f",
+    "placeId": "ChIJce145c6qFIgRLyj0GEKxAnw"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 20,
+    "title": "Midtown Smile Center",
+    "address": "999 Peachtree St NE #700, Atlanta, GA 30309",
+    "latitude": 33.7810876,
+    "longitude": -84.38374999999999,
+    "rating": 4.7,
+    "ratingCount": 985,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://midtownsmilecenter.com/",
+    "phoneNumber": "(678) 904-8750",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://midtownsmilecenter.com?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=AppointmentRequest",
+        "https://book.modento.io/midtownsmilecenter/g/google-schedule-link?rwg_token=AE37R_hqmgRdUhEAJIl3PEeE42c3cPw1-AI8rY6G9hf7b2EbzwrkWQWLidEHKYEackMsyPP23kUSjaR9Kzefm2zMgVeB9RosXA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkn0lLtjMmG3VgU2do5YaH4GKOHtA-a-KPbqYgy9lmMO-Grg6wko9qa5f-KDFvnUFPVByx3Ho8ToOPjdOe8PrYJpSKM-NcM6zvb87lXarBFRUZuBB_wDYGHu3egp8929Hi0HNsL",
+    "cid": "13307384801830794542",
+    "fid": "0x88f5044280eca06f:0xb8ad53f8c28e752e",
+    "placeId": "ChIJb6DsgEIE9YgRLnWOwvhTrbg"
+}

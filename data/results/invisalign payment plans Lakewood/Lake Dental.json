@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Lake Dental",
+    "address": "9760 FL-64, Bradenton, FL 34212",
+    "latitude": 27.484746899999998,
+    "longitude": -82.4442596,
+    "rating": 4.9,
+    "ratingCount": 408,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mylakedental.com/",
+    "phoneNumber": "(941) 322-7711",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/mylakedental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwzMC1Ubxwf_NWPMQxpdvhuSkdVBjQz8TWo_m3flp2VRt1T3kBnvbHF8Hs__kuDyuHUel_jRQNRduv5Qlgn5Q5TQeLUUmqIMYgnguXES-21zBVVjQ3Ke7mxeOoP3UGNCYBGhxn7A",
+    "cid": "10979321268203557545",
+    "fid": "0x88c33b2327d07fef:0x985e6285c22a12a9",
+    "placeId": "ChIJ73_QJyM7w4gRqRIqwoViXpg"
+}

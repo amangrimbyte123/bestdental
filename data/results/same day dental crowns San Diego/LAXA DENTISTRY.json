@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "LAXA DENTISTRY",
+    "address": "4540 Princess Anne Rd, Virginia Beach, VA 23462",
+    "latitude": 36.8070218,
+    "longitude": -76.1323537,
+    "rating": 5,
+    "ratingCount": 398,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.laxadentistry.com/",
+    "phoneNumber": "(757) 497-0450",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=1aH1dKTEgEQhGtp-nqAAnw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=63.665386&pitch=0&thumbfov=100",
+    "cid": "628106928822213495",
+    "fid": "0x89babe334c293735:0x8b77bec8568db77",
+    "placeId": "ChIJNTcpTDO-uokRd9tohex7twg"
+}

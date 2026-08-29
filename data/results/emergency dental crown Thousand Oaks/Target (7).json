@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Target",
+    "address": "20877 Hall Rd, Macomb, MI 48044",
+    "latitude": 42.6310982,
+    "longitude": -82.9120464,
+    "rating": 4.1,
+    "ratingCount": 513,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/macomb-twp/2113",
+    "phoneNumber": "(586) 464-1128",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5bjr70VWPYN0uBQ4n347qziBlsOkORLLzZ0JDODJ2t-CqmpSfXT1IcF-nUlkA2xu2SvCajRSgGYPvYWcw8rzCb5bx1RKGEPD1n421uR9QbmOymYJ2Nx0oUuMbyv2Qdp52ud3tnA",
+    "cid": "4941630243861792708",
+    "fid": "0x8824dff6af81d1fd:0x4494328660b587c4",
+    "placeId": "ChIJ_dGBr_bfJIgRxIe1YIYylEQ"
+}

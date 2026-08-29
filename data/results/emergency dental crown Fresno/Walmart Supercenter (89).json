@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "7530 Tidewater Dr, Norfolk, VA 23505",
+    "latitude": 36.9127183,
+    "longitude": -76.2520759,
+    "rating": 3.7,
+    "ratingCount": 7894,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5488-norfolk-va/?veh=seo_loc",
+    "phoneNumber": "(757) 480-0587",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKRIf2JqNV19nyT8-xYbzNAwcp3NwahmUx38h47-bBGOZdi7r62h4ebahWCEYFwg3cILyiM7AgteeqfFXUojWajN-sGzwBXvoVA0xeeS4x7W8K4yvBdRWlZ4m5BgffqznG74C-ULFjqMM",
+    "cid": "9438316645029446261",
+    "fid": "0x89ba974f17dc6ed1:0x82fba2fb78a30275",
+    "placeId": "ChIJ0W7cF0-XuokRdQKjePui-4I"
+}

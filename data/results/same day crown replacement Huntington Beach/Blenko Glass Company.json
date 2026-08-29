@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Blenko Glass Company",
+    "address": "9 Bill Blenko Dr, Milton, WV 25541",
+    "latitude": 38.4285607,
+    "longitude": -82.1375398,
+    "rating": 4.7,
+    "ratingCount": 371,
+    "type": "Glass blower",
+    "types": [
+        "Glass blower",
+        "Glassware manufacturer"
+    ],
+    "website": "https://www.blenko.com/",
+    "phoneNumber": "(304) 743-9081",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "12–5 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHXIgu0cGSIIRA0zbySvjCUe8gnZNlwXG85KKAnE63ISkU2HFw7oiqbxwZCvzXARoC95Mi-Z1YOUK4IyNQlaLJSg0I9L_cwBVqZZ5ASNPsDDjDMzYM6mwcEhsIH4WIm5mpALR49QtzaxQ",
+    "cid": "5594205934311694148",
+    "fid": "0x8848ab820dff8319:0x4da29ca86b07df44",
+    "placeId": "ChIJGYP_DYKrSIgRRN8Ha6icok0"
+}

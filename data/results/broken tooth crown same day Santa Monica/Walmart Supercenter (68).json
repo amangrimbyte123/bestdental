@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "1798 Old Stage Rd, Decorah, IA 52101",
+    "latitude": 43.2915535,
+    "longitude": -91.7537217,
+    "rating": 3.9,
+    "ratingCount": 1723,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/913-decorah-ia/?veh=seo_loc",
+    "phoneNumber": "(563) 382-8737",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAZmq6mvcy6UatK6h-BzbJd9c4ugxR7itSchRYBnOv2Ku4hYELGOBnQOXkHBxmW0vZ8-9JIK1CDWXXmtyPlortvltDCRqVm2eJYpZvn47yERIi2L03_ch_b_cGss7NiXCwDwCD",
+    "cid": "5989355133702718076",
+    "fid": "0x87fbadd8af7c53a1:0x531e76c2da03427c",
+    "placeId": "ChIJoVN8r9it-4cRfEID2sJ2HlM"
+}

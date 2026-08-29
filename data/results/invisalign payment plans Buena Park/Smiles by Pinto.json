@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Smiles by Pinto",
+    "address": "120 State St #3, Hackensack, NJ 07601",
+    "latitude": 40.8822037,
+    "longitude": -74.0453789,
+    "rating": 4.7,
+    "ratingCount": 66,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://pintodentalcare.com/",
+    "phoneNumber": "(201) 343-4483",
+    "openingHours": {
+        "Thursday": "10 AM–3 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/5029/index.html?amp%3Bmode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU5n1ZXZ_ikF5VHykojDqTFTRpUxxOZhH_YjbDdigQKGxetL2u2qaZ0Uav0phsn6puuCx_1_TPO64fGJdcoR3iv_W9uODNUPSQepOLY7ng5X7fev8RRHqvr4S2-ALdW4rCbCyY",
+    "cid": "8121240417301007580",
+    "fid": "0x89c2f951767ee89d:0x70b47121a0c58cdc",
+    "placeId": "ChIJneh-dlH5wokR3IzFoCFxtHA"
+}

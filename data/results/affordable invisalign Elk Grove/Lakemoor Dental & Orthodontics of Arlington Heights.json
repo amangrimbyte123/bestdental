@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Lakemoor Dental & Orthodontics of Arlington Heights",
+    "address": "23 S Vail Ave, Arlington Heights, IL 60005",
+    "latitude": 42.0820645,
+    "longitude": -87.9837872,
+    "rating": 4.8,
+    "ratingCount": 170,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Dentist"
+    ],
+    "website": "https://www.lakemoordental.com/",
+    "phoneNumber": "(847) 749-1780",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/6091/index.html?mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-ef93OvQhxHqTzV1gJxJgLt0G3Yo6W4eKBb7aLI2rQ8dHGTL3lV9GypVBtb61vcWSxlQJmyx2fOU6Q9enDE0q2hcmgaSZBZn698gN_CBjpxegRaOnWcbsEaNCwcjYEuZL6NlDFg",
+    "cid": "12490838396761137058",
+    "fid": "0x880fbb7a9fd1fe75:0xad585f57b1c1dfa2",
+    "placeId": "ChIJdf7Rn3q7D4gRot_BsVdfWK0"
+}

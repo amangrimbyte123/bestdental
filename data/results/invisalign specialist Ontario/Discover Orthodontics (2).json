@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Discover Orthodontics",
+    "address": "1 Conestoga Dr #300, Brampton, ON L6Z 4N5, Canada",
+    "latitude": 43.7297024,
+    "longitude": -79.79639329999999,
+    "rating": 4.8,
+    "ratingCount": 77,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.discoverortho.ca/",
+    "phoneNumber": "+1 905-846-7846",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://discoverortho.televox.west.com/office/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkePKAqY06GZF7iMdzPDWcNO8-hNj1GSoaTE0EHcNVKUovJS-Oj0b8nikjF8F59vSBPIHnkVwuSTJkbpRZSmrzJtMmsQKs9JpKu8jfKNIOO8oUPDYLy01sL4YbUTOqB2Y6R5u9e",
+    "cid": "12701473749311789091",
+    "fid": "0x882b169201a3e213:0xb044b31467ad9823",
+    "placeId": "ChIJE-KjAZIWK4gRI5itZxSzRLA"
+}

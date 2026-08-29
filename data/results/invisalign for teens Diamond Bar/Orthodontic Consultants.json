@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Orthodontic Consultants",
+    "address": "31 The Blvd Saint Louis, St. Louis, MO 63117",
+    "latitude": 38.6342266,
+    "longitude": -90.3454182,
+    "rating": 4.8,
+    "ratingCount": 104,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.orthostlouis.com/",
+    "phoneNumber": "(314) 727-6162",
+    "openingHours": {
+        "Thursday": "7:45 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–5 PM",
+        "Tuesday": "7:45 AM–5 PM",
+        "Wednesday": "7:45 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3wLVT-g07AV5y0kM_fmWPeZOUFr0ZDNFAzFtKNRLaEKrSIY4_xXCghu1BKGcbei-v1dz-g4flv8YxcmEDBL_t4rYdLYvVcamM9wAyeFduYHXf69M3vLGKEuenQZyRn_qb6sA",
+    "cid": "15057689997675326791",
+    "fid": "0x87d8cb231ed2a7b9:0xd0f7a9461963ed47",
+    "placeId": "ChIJuafSHiPL2IcRR-1jGUap99A"
+}

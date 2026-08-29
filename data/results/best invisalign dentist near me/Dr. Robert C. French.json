@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Dr. Robert C. French",
+    "address": "675 Old Ballas Rd #103, Creve Coeur, MO 63141",
+    "latitude": 38.6678682,
+    "longitude": -90.4389326,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(314) 432-5470",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZMpRAPAMtG1-Soktv_Lndw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=159.1238&pitch=0&thumbfov=100",
+    "cid": "6205613062736699627",
+    "fid": "0x87d8cd5a5a82759f:0x561ec433a9f1e0eb",
+    "placeId": "ChIJn3WCWlrN2IcR6-DxqTPEHlY"
+}

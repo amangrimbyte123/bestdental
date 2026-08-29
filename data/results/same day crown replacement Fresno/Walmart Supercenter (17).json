@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "1550 Skibo Rd, Fayetteville, NC 28303",
+    "latitude": 35.081704699999996,
+    "longitude": -78.95676979999999,
+    "rating": 3.9,
+    "ratingCount": 7940,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1238-fayetteville-nc/?veh=seo_loc",
+    "phoneNumber": "(910) 868-6434",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5NcO2myrpNJx7RDX7R7vMpCcUIy5guVFfP3FC2yYFhqNWJM_HXwX6bEZ9a0wRRIbL-ImWwz7WaW0GZGAp8MSj3k44Yet8mHpJVSvb0x1Ucst7ZonJq6fdRUF6vJKskJRYX4tTn1FVICLw",
+    "cid": "14022455736978135516",
+    "fid": "0x89ab6b142d902c5b:0xc299c532d93859dc",
+    "placeId": "ChIJWyyQLRRrq4kR3Fk42TLFmcI"
+}

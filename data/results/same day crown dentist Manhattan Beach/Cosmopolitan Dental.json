@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Cosmopolitan Dental",
+    "address": "30 E 40th St Rm 1001, New York, NY 10016",
+    "latitude": 40.7510877,
+    "longitude": -73.9796238,
+    "rating": 4.9,
+    "ratingCount": 172,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.cosmopolitandental.com/",
+    "phoneNumber": "(212) 843-4310",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://cosmopolitandental.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhOCPs9pGQtIfuIu2nUBFdb65l6dBagFXMtkb-G0m_tnqUszOrH5D60mWKnNN8Hi6MXnbcyDTBZh-8t9xjA8LkBJlmJNT4kKlYHYNlWn3Ro_si-vON6LXbouvmxV2xKoTAxKO9",
+    "cid": "3636278364329868706",
+    "fid": "0x89c259011961dc49:0x3276a7e81251fda2",
+    "placeId": "ChIJSdxhGQFZwokRov1REuindjI"
+}

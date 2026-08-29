@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Orlando Orthodontics",
+    "address": "1525 W Colonial Dr, Orlando, FL 32804",
+    "latitude": 28.5532155,
+    "longitude": -81.40139119999999,
+    "rating": 4.9,
+    "ratingCount": 344,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://jnorthodontics.com/",
+    "phoneNumber": "(407) 990-3111",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnISTEDLN-4YBJjmTWnb-7kr7_mY3_nXm4W3SIgt8aPI2dmBEqDFkUJoc-5V3-uoHWjtxwXo5gu_zAC-PZoqwxmoQm1ZAUkXP5OLe5jDkWC2Mb0sY3Gjf5TyFcu4KNwhnJ8KMkt",
+    "cid": "10519369293566693849",
+    "fid": "0x88e77a4613c0de83:0x91fc4ea37431d1d9",
+    "placeId": "ChIJg97AE0Z654gR2dExdKNO_JE"
+}

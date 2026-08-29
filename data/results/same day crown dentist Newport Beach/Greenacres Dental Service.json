@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Greenacres Dental Service",
+    "address": "3098 S Jog Rd Ste B, Greenacres, FL 33467",
+    "latitude": 26.630202699999998,
+    "longitude": -80.1454416,
+    "rating": 4.8,
+    "ratingCount": 250,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.greenacresdentalservice.com/",
+    "phoneNumber": "(561) 838-7937",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–3 AM"
+    },
+    "bookingLinks": [
+        "http://www.greenacresdentalservice.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2Ltb283khIWrNeBDgy9ZNE5WtdWIJhb1m-FJCS6vEYs9LtjGMqcnsTgCy7ziBJQF0ilBxIasfBC6R7tKTlZWMZclHPp9g6cmix62UL1BKIsG6EvPht_UzIQ1yZLcHTtWTRzBVCg",
+    "cid": "15464104134437874747",
+    "fid": "0x88d92746a92551d1:0xd69b88c726d1ac3b",
+    "placeId": "ChIJ0VElqUYn2YgRO6zRJseIm9Y"
+}

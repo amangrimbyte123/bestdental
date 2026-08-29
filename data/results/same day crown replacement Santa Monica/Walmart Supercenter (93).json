@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "2911 53rd Ave E, Braden River, FL 34203",
+    "latitude": 27.449484899999998,
+    "longitude": -82.5271937,
+    "rating": 3.9,
+    "ratingCount": 6121,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/528-braden-river-fl/?veh=seo_loc",
+    "phoneNumber": "(941) 753-6751",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfwWJxdcR-YvMGXbGMLlxYbEawT7IXJkECNDOArNkycu0UvrJPYZfzEUbAVVbU0w8kMZcX6miztRphr-xEpt16tERIbNbP9nqzO2-NOlIip6aWZcgIjMsvuCHSmCHwjmcPUr3HnYv_tldE",
+    "cid": "12211489861771025231",
+    "fid": "0x88c33dd0c9682643:0xa977ed547d255b4f",
+    "placeId": "ChIJQyZoydA9w4gRT1slfVTtd6k"
+}

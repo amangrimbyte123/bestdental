@@ -1,0 +1,34 @@
+{
+    "position": 2,
+    "title": "Appleton Family Dentistry",
+    "address": "2830 N Mason St, Appleton, WI 54914",
+    "latitude": 44.288551999999996,
+    "longitude": -88.4253001,
+    "rating": 4.9,
+    "ratingCount": 36,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.appletonfamilydentistry.com/",
+    "phoneNumber": "(920) 731-2356",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–12 PM"
+    },
+    "bookingLinks": [
+        "https://www.appletonfamilydentistry.com/patient-information/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1FddcAcHsG8CPFgRoJFaXeaZJnjLOY98f1_Yec1V_FAmRHhxsJzODuh8mHLLgGARYr3jZAMAtCiEpry0DuyWZSO5P_76cwXI7_ikNeTKIrKzRBAcKFhzTqToFI1VUndPDng",
+    "cid": "6778079234516608896",
+    "fid": "0x8803b6e94f8772af:0x5e109326e8d06780",
+    "placeId": "ChIJr3KHT-m2A4gRgGfQ6CaTEF4"
+}

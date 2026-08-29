@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Barksdale Dental",
+    "address": "625 Barksdale Rd #117, Newark, DE 19711",
+    "latitude": 39.678844399999996,
+    "longitude": -75.7658386,
+    "rating": 5,
+    "ratingCount": 210,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Anesthesiologist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.barksdaledental.com/",
+    "phoneNumber": "(302) 731-4907",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=RAf5AcuU-dhM2Ef9sh6d7g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=262.7881&pitch=0&thumbfov=100",
+    "cid": "3265506716311159831",
+    "fid": "0x89c7abd3c2288a39:0x2d51690e9d610417",
+    "placeId": "ChIJOYoowtOrx4kRFwRhnQ5pUS0"
+}

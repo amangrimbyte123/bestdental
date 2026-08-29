@@ -1,0 +1,40 @@
+{
+    "position": 13,
+    "title": "My New Jersey Dentist",
+    "address": "385 Prospect Ave Ste 304, Hackensack, NJ 07601",
+    "latitude": 40.8958314,
+    "longitude": -74.0525487,
+    "rating": 4.6,
+    "ratingCount": 124,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://mynjdentist.com/",
+    "phoneNumber": "(201) 425-9580",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://mynjdentist.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9HvD_ixx0ty3mrd5xUV4qhFlGQTbgbQ0RBaT5ROkEQa3Qqd5I6wWkSWzEJLQvWm7jWXzrm_bVyNO-5C5a9PTC9jhnXHfNs34Ey8HQ4F2Rr6UY2q09oxUXXuSRTRQFpBDCy_I0fQ",
+    "cid": "13068591114599544215",
+    "fid": "0x89c2fb2c72998141:0xb55cf660dc883597",
+    "placeId": "ChIJQYGZciz7wokRlzWI3GD2XLU"
+}

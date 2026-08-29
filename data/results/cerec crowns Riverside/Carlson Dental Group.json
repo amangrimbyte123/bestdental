@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Carlson Dental Group",
+    "address": "501 Riverside Ave Ste 104, Jacksonville, FL 32202",
+    "latitude": 30.320269699999997,
+    "longitude": -81.6745981,
+    "rating": 4.2,
+    "ratingCount": 54,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.carlsondentalriverside.com/",
+    "phoneNumber": "(904) 262-8449",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkavUrmoTRS3f3dfUS7sviiBbxMzxkj9TqV6w-7_DM2uXY8oJSGyt0Bc-GYqvhge3MNu80lBrXBHqbKvxv89pa7uIAyWX4GgyLj_XYg1kvC578c8Zc8R4sE9fXYbk7tG1bplUC7",
+    "cid": "9150817881037714365",
+    "fid": "0x88e5b76df8bb5bc5:0x7efe3c61338bb3bd",
+    "placeId": "ChIJxVu7-G235YgRvbOLM2E8_n4"
+}

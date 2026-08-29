@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Smile Haven",
+    "address": "4961 S Orange Ave, Orlando, FL 32806",
+    "latitude": 28.490057399999998,
+    "longitude": -81.3729157,
+    "rating": 4.9,
+    "ratingCount": 93,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://mysmilehaven.com/",
+    "phoneNumber": "(407) 851-4588",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mysmilehaven.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7vwjcWnHRgJ5RJb-GyaNGg_GAE63VfRByOksUAmMisHXHF8dIvP30jFqRxae4FPeT_zntNhu9iQgrtr_6JgyTryZ5iH0mLPdG0cERrXg0NR7Y12ou1LOeTnTXtvIan48LhbVQe5Z4Cl8",
+    "cid": "14207650231673866933",
+    "fid": "0x88e77d162723f6cb:0xc52bb69c3feacab5",
+    "placeId": "ChIJy_YjJxZ954gRtcrqP5y2K8U"
+}

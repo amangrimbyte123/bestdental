@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Chicago Dental 312",
+    "address": "25 E Washington St #1211, Chicago, IL 60602",
+    "latitude": 41.8829141,
+    "longitude": -87.62646629999999,
+    "rating": 5,
+    "ratingCount": 543,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.chicagodental312.com/",
+    "phoneNumber": "(312) 263-5090",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–5:30 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://chicagodental312.televox.west.com/office/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCOiyupQL3GfPHN139harWnmggCI6TVnrg8lcBuG0wyDSdxg-nCz-6chzOAG_gIyC0biBOHeXbk2pL20IXAbJvVeGO01eurcOE3Crmum0leSRdFn2AVa4Lh7r8yyxINpia0CsDiErDsA_c",
+    "cid": "14246938588300276017",
+    "fid": "0x880e2ca502cc914d:0xc5b74b299c717131",
+    "placeId": "ChIJTZHMAqUsDogRMXFxnClLt8U"
+}

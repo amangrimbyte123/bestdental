@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart",
+    "address": "48 NJ-23, Riverdale, NJ 07457",
+    "latitude": 40.9927864,
+    "longitude": -74.3120193,
+    "rating": 4,
+    "ratingCount": 5226,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3443-riverdale-nj?veh=seo_loc",
+    "phoneNumber": "(973) 835-5812",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkakwa4WQjXvhumAUQHKBnZKH-U_9Z9_IyU3-gfj2BlB_eDv2KSKRdVMt2-OWdlXutoE2FIcWGWGBsgl0kuhaS8tJajj3K3kQjhu8tbLqe2THNjcMgfRL_FmmGxZ5mae1Hd9EI-mi1uaYUq",
+    "cid": "10860205910811534905",
+    "fid": "0x89c3035a4f312aa5:0x96b733bc6d84e639",
+    "placeId": "ChIJpSoxT1oDw4kROeaEbbwzt5Y"
+}

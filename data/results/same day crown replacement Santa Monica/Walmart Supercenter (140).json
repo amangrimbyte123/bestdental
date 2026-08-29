@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "5100 Okeechobee Rd, Fort Pierce, FL 34947",
+    "latitude": 27.421377099999997,
+    "longitude": -80.37804369999999,
+    "rating": 3.9,
+    "ratingCount": 6198,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/973-fort-pierce-fl/?veh=seo_loc",
+    "phoneNumber": "(772) 468-0880",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGDIHUPYo58-05kNSbae1DVb7HZyB2ZKBN1Gm3OloYihjMa12kOxKHj3jgXIUgzaoIXukqFCR9ilCMQoitXHcchGIWM9F5gT8M0FwjtTDrs09uAEAtrhl_ilhcyUgJZVMC-8uQ",
+    "cid": "17447507957555960489",
+    "fid": "0x88def2109fddf415:0xf222000be9ec9aa9",
+    "placeId": "ChIJFfTdnxDy3ogRqZrs6QsAIvI"
+}

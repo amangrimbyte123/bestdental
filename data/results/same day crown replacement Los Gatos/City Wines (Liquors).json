@@ -1,0 +1,29 @@
+{
+    "position": 19,
+    "title": "City Wines (Liquors)",
+    "address": "2880 Nostrand Ave, Brooklyn, NY 11229",
+    "latitude": 40.6140981,
+    "longitude": -73.9447503,
+    "rating": 4.7,
+    "ratingCount": 22,
+    "type": "Liquor store",
+    "types": [
+        "Liquor store",
+        "Wine store"
+    ],
+    "website": "http://citywinesny.com/",
+    "phoneNumber": "(718) 252-2214",
+    "openingHours": {
+        "Thursday": "10:30 AM–9:30 PM",
+        "Friday": "10:30 AM–9:30 PM",
+        "Saturday": "10:30 AM–9:30 PM",
+        "Sunday": "11 AM–7:30 PM",
+        "Monday": "10:30 AM–9:30 PM",
+        "Tuesday": "10:30 AM–9:30 PM",
+        "Wednesday": "10:30 AM–9:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL8xo2fdmdZkS8v1vC6TpOvjJUtXUvISlQcSqa05DTbp9LKq8Ua3GphuV7iJTR1skC8BUWCEto1sX4f0zkoi9MsZBspEcjWkLHYdEKqwEPjsc1Mm1luzjaXEugh4BqkWsVMGJbXw",
+    "cid": "9714912478256752840",
+    "fid": "0x89c2450009474151:0x86d24d6d5a80e8c8",
+    "placeId": "ChIJUUFHCQBFwokRyOiAWm1N0oY"
+}

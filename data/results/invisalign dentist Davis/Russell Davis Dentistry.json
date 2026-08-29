@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Russell Davis Dentistry",
+    "address": "409 N Main St, St Martinville, LA 70582",
+    "latitude": 30.127015099999998,
+    "longitude": -91.82895839999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist"
+    ],
+    "website": "http://www.russelldavisdentistry.com/",
+    "phoneNumber": "(337) 394-3111",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM",
+        "Tuesday": "8 AM–12 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4vjMVPl6J2uCcKWeGcubA5_h53YbH3aZb2bzNreuk3Vz2n_Ih4M7X4IWzfz-KNg2WvhQlXz3-3M-cqpeApzR2u47lJueVy1D3kiEjhEePmDrOV56i-7MXATAKcdG-VBXQrzfa",
+    "cid": "5691684898200094609",
+    "fid": "0x8623801ef1a65f2b:0x4efced4252ac0791",
+    "placeId": "ChIJK1-m8R6AI4YRkQesUkLt_E4"
+}

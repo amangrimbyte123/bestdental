@@ -1,0 +1,39 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "10600 W Layton Ave, Greenfield, WI 53228",
+    "latitude": 42.9601483,
+    "longitude": -88.0441105,
+    "rating": 3.9,
+    "ratingCount": 5357,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1394-greenfield-wi/?veh=seo_loc",
+    "phoneNumber": "(414) 529-0455",
+    "description": "Chain retailer with a vast selection including groceries, apparel, home goods & electronics.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6XT4qFCVkOze4IUfBMsfxvB-1kb_O6c8kxh7_KrM-tsbUHmV_fgGYuK4ZLsRl8N7fNiCd5jvcDA-UXBNcIeVdi0RjpqF0xrwE5yF-ZlToRJ_babYrEHVRve6NZGGJbs0M1cxV2zoOtBk",
+    "cid": "8638708890357141371",
+    "fid": "0x88050e54ccbbfc93:0x77e2dbf747bf0f7b",
+    "placeId": "ChIJk_y7zFQOBYgRew-_R_fb4nc"
+}

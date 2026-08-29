@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "4250 Rusty Rd, St. Louis, MO 63128",
+    "latitude": 38.5063667,
+    "longitude": -90.3397122,
+    "rating": 4.2,
+    "ratingCount": 913,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/south-county/1509",
+    "phoneNumber": "(314) 892-6336",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZ7fhTFN1-YgU8KzZixksN9S98jqksGcDT3q2wvFLScmYQD8R2o9BLSnfaoxrQf8UGSLt0vLStkrLXQXp-MduGgI13v257fKG7IAdPHbWHFMlawNw4-DHRFZURe3ofecnw2e99",
+    "cid": "11209405727678731163",
+    "fid": "0x87d8c8f520a3673b:0x9b8fcf1e8d85139b",
+    "placeId": "ChIJO2ejIPXI2IcRmxOFjR7Pj5s"
+}

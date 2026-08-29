@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Yardley Dental Care",
+    "address": "301 Oxford Valley Rd #404-A, Yardley, PA 19067",
+    "latitude": 40.2064591,
+    "longitude": -74.867998,
+    "rating": 4.9,
+    "ratingCount": 540,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.yardleydentalcare.com/",
+    "phoneNumber": "(215) 493-1616",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfAph2fevTKtUuFgM8ZTnAfIoPr9nxEtSBZEb6vCu1wZYk9DKvienV3KgMwgYUeHOQ5JUdybT63WzWLFHo3lkEWDhlkOwiWarNUH7HhY6MeVFDHjw7ntDMGXzvdw36Tgl4g7dXnw",
+    "cid": "406005538039457413",
+    "fid": "0x89c156a94d5839fd:0x5a26be2bfaee685",
+    "placeId": "ChIJ_TlYTalWwYkRheauv-JrogU"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Dentistry by Dr. Kaplansky, PLLC",
+    "address": "8038 Rochester Rd, Gasport, NY 14067",
+    "latitude": 43.1935143,
+    "longitude": -78.5780151,
+    "rating": 4.9,
+    "ratingCount": 1303,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drkaplansky.com/",
+    "phoneNumber": "(716) 772-7500",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://api.leadconnectorhq.com/widget/group/hpdyGusysBTvJR8dVAGq?rwg_token=AE37R_ipSME5GnRmYP6swCLTMPI40R8ZNdN_SLR2VRVwDA9gk7KqoUEQHxFWUoQuNgASlVRg-1rV5JSHYrTnAFi8LDUBcnwNVQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAykqeNRwvP0mw1Y3JFmOmq2m4dL4PfJFbYkgtyzSirvgCMt8QozmJmENubckfaJ_ef6kPhGnpPCmqKdVEEgVTXVzdsaRaOqjWgJ_atD6H84zeBgOLQ8it0_iUFgoYSE6C3FRmlU-qY1qi",
+    "cid": "1576118615710336313",
+    "fid": "0x89d380c58d693653:0x15df7f87c54b8539",
+    "placeId": "ChIJUzZpjcWA04kROYVLxYd_3xU"
+}

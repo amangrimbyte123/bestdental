@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "The Dental Specialty Center",
+    "address": "1000 Lincoln Dr E Ste 3A, Marlton, NJ 08053",
+    "latitude": 39.909720199999995,
+    "longitude": -74.93715739999999,
+    "rating": 4.4,
+    "ratingCount": 400,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist"
+    ],
+    "website": "https://www.thedentalspecialtycenter.com/",
+    "phoneNumber": "(877) 422-6257",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQElOj3LnAUeFI0sgijIJ6vlod6Rkq8SjkJ90Aofeym-8zCZkz9EG-Hl0fGworP5BdX9L8QbQySMhN8hxoNYosnm0UrCS4-7cZm0FP2eAaBTeOM8NRyZ-lMMsr6msPybDFIVnl",
+    "cid": "4950680059341211965",
+    "fid": "0x89c14c05c9074b07:0x44b45948bda4893d",
+    "placeId": "ChIJB0sHyQVMwYkRPYmkvUhZtEQ"
+}

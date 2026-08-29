@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Teeth and Things",
+    "address": "333 Circle Ave, Forest Park, IL 60130",
+    "latitude": 41.880210299999995,
+    "longitude": -87.8088887,
+    "rating": 4.9,
+    "ratingCount": 355,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.teethandthings333.com/",
+    "phoneNumber": "(708) 771-0330",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/11518/index.html?amp;mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjpaCleawFGjjSIs5R6pGVku1aBtuC-IxLtz_dgCm963Q-hiTh88O_ZlbV2-KLF8t-JtxzSHw39Jm1pwtk0t3km26AsY_QBx8AcMNAUL8zRR0IOGCkDM7ZN9wfVTyy4W7tSBeoOvG3YhYq",
+    "cid": "13909576399299350313",
+    "fid": "0x880e34dda290ef59:0xc108be0a00650f29",
+    "placeId": "ChIJWe-Qot00DogRKQ9lAAq-CME"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Dr. Nicolas Orta",
+    "address": "2518 E Hallandale Beach Blvd, Hallandale Beach, FL 33009",
+    "latitude": 25.985681999999997,
+    "longitude": -80.1241019,
+    "rating": 4.8,
+    "ratingCount": 175,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(954) 454-2504",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLRQrMS9Q0RQm1X4-iIc91s8WUfEiDrY2MCjZC7TcJZzcXqqLsf9YhqqX6eSazSbi5kFyWvktYrjRnDf1TqxzGDUibapHGSRLbq63H7Qxh-o70gS3SJhwms2uSSC6sTxiW50lVmA",
+    "cid": "12616466370368856280",
+    "fid": "0x88d9ac9e3abf812f:0xaf16b151a67f60d8",
+    "placeId": "ChIJL4G_Op6s2YgR2GB_plGxFq8"
+}

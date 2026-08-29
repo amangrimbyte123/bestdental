@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Navarro Orthodontics",
+    "address": "3413 S Kings Ave Ste 200 300, Brandon, FL 33511",
+    "latitude": 27.8925527,
+    "longitude": -82.294322,
+    "rating": 4.2,
+    "ratingCount": 12,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.navarroorthodontics.com/",
+    "phoneNumber": "(813) 321-0084",
+    "openingHours": {
+        "Thursday": "8:10 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-u_0Y9mgMIz1Vdb_dEFs3A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=301.83893&pitch=0&thumbfov=100",
+    "cid": "1765630268903452847",
+    "fid": "0x88c2d3f602ce4c33:0x1880c75ff6aaf0af",
+    "placeId": "ChIJM0zOAvbTwogRr_Cq9l_HgBg"
+}

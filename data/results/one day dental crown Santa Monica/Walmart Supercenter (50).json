@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "230 N Beltline Dr, Florence, SC 29501",
+    "latitude": 34.1933851,
+    "longitude": -79.8208494,
+    "rating": 4.1,
+    "ratingCount": 5566,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/630-florence-sc/?veh=seo_loc",
+    "phoneNumber": "(843) 664-2020",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWno9izMNC1hdPhFlSO_vg6VNniFIVJ3nwFKfZCrRLtPeMQrZtFBW_B1uXMs5g6tI6H3SryJAC08aBYGcfS4zV_L_qTZ3xziglVtLi0KMoIEHqGlc2L-VvCCWa17gttc4Hy4BtwiYQ",
+    "cid": "6323950418518463801",
+    "fid": "0x885566a1651022bd:0x57c32f6660f9d539",
+    "placeId": "ChIJvSIQZaFmVYgROdX5YGYvw1c"
+}

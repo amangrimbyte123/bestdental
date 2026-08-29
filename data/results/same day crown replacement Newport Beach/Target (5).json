@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "3171 Lebanon Pike, Nashville, TN 37214",
+    "latitude": 36.182559999999995,
+    "longitude": -86.63778599999999,
+    "rating": 4.1,
+    "ratingCount": 777,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/nashville-east/1059",
+    "phoneNumber": "(615) 889-4734",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5hcv8WrylXBr2ER2zWZjT4sqyghVzDCX_7eh7AtcTtha8xC5QPkxyqL0tGRna3O6n4QXG0RtTsK1mI7wuFvD6R1UDlPkOvCZ9L8B7nL3Jt0BC9rnd3QjDSwLY1nUFbcFd7tf01Ait3O0",
+    "cid": "10532085153208130762",
+    "fid": "0x88646a489ae34c97:0x92297ba53d22dcca",
+    "placeId": "ChIJl0zjmkhqZIgRytwiPaV7KZI"
+}

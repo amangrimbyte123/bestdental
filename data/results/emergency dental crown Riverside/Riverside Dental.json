@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Riverside Dental",
+    "address": "3400 S Clark St Ste 105, Arlington, VA 22202",
+    "latitude": 38.8442863,
+    "longitude": -77.052255,
+    "rating": 5,
+    "ratingCount": 186,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.riversidedentalva.com/",
+    "phoneNumber": "(703) 263-8009",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://p.adit.com/s5uF0"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktfCFhP6llH35ymJ7aJAHW35HrfXyXScIUo85vATZV7Yq5A8TxcCt4PbIAczFKpRvLOLRYRYoLcAYE2T9uLFBLYJ3HQsxckPlLhU4Tm7u4_zx0L3Cn2a2Xi-GBkT8wRuOY4hNc",
+    "cid": "15277652869482557451",
+    "fid": "0x89b7b1ef72223981:0xd40520571f3c300b",
+    "placeId": "ChIJgTkicu-xt4kRCzA8H1cgBdQ"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Wendell Family Dentistry",
+    "address": "3200 Wendell Blvd, Wendell, NC 27591",
+    "latitude": 35.786198,
+    "longitude": -78.3740144,
+    "rating": 4.9,
+    "ratingCount": 1210,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.brantleydds.com/?utm_campaign=gmb",
+    "phoneNumber": "(919) 355-3008",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.brantleydds.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgokLL7MZIYQvqy9_Ya08i-af_vUPecufo-MpB1rgTSz3YdIxSqVXyXYQ1ThSRMSIiplpaI4zzX1B4tGTdaIHukANu9zhuocxfGCqGqd7XIZyYZ0I4clEjzLwYda4k_VJfJTI",
+    "cid": "10151099572903202913",
+    "fid": "0x89ac46ad409f1485:0x8cdff3475a83d061",
+    "placeId": "ChIJhRSfQK1GrIkRYdCDWkfz34w"
+}

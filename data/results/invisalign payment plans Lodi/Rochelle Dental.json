@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Rochelle Dental",
+    "address": "5 W Passaic St 2 #2, Rochelle Park, NJ 07662",
+    "latitude": 40.9095213,
+    "longitude": -74.0736817,
+    "rating": 5,
+    "ratingCount": 424,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.rochelledental.com/",
+    "phoneNumber": "(201) 831-7665",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "12–6 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/rochelle?rwg_token=AE37R_jneSMI2QqgpLT_ZaQoke5nqrP-JNwInc47webivKcxuU3CRGKkLQ-ZlBIWWRXQ95Lknnb4Kp86taGW6Fr0_iV00am09g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9pRJjVQRLpJwcbI-zSuwCI-F0yksscSAhbFkDt2myOiB4M5b16ynXnfKcQZOaJtQ_Ths1VSf8CX_zsPV_Q-6Bim5n9eii1yDvVBu6J5pkLd_A7RQ-ZVNe3vze48hZjF2UyE8USCtjlnyn",
+    "cid": "14526582665018435736",
+    "fid": "0x89c2fa4ba3f33161:0xc998c9f7fcc56898",
+    "placeId": "ChIJYTHzo0v6wokRmGjF_PfJmMk"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Le Dentiste",
+    "address": "10971 SW 40th St, Miami, FL 33165",
+    "latitude": 25.7329899,
+    "longitude": -80.372694,
+    "rating": 4.8,
+    "ratingCount": 245,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://ledentistemiami.com/",
+    "phoneNumber": "(305) 221-0102",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6:30 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvc3lGLOLapD0IO5vqfZQWXe91hTjZJOtwRylWSnq8IXOPGdXEjEwJPZTXXBKeqAXQ9gAvXG4hlmVe3Cbc8pSEwo-LrgQ0mvuJMcB3ppIjUhId43z9jhCU0y_UCXcU2u61Twwv6Q",
+    "cid": "15407907214318185842",
+    "fid": "0x88d9bf24cafb50eb:0xd5d3e1fa119d2d72",
+    "placeId": "ChIJ61D7yiS_2YgRci2dEfrh09U"
+}

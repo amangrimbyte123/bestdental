@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "T.J. Maxx",
+    "address": "3221 Long Beach Rd, Oceanside, NY 11572",
+    "latitude": 40.6330469,
+    "longitude": -73.6401843,
+    "rating": 4.2,
+    "ratingCount": 622,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Children's clothing store",
+        "Clothing store",
+        "Jewelry store",
+        "Men's clothing store",
+        "Sunglasses store",
+        "Swimwear store",
+        "Women's clothing store"
+    ],
+    "website": "https://tjmaxx.tjx.com/store/index.jsp",
+    "phoneNumber": "(516) 766-8110",
+    "description": "Retail chain featuring stylish brand-name apparel, shoes & accessories, plus housewares.",
+    "openingHours": {
+        "Thursday": "9:30 AM–9:30 PM",
+        "Friday": "9:30 AM–9:30 PM",
+        "Saturday": "9:30 AM–9:30 PM",
+        "Sunday": "9:30 AM–9:30 PM",
+        "Monday": "9:30 AM–9:30 PM",
+        "Tuesday": "9:30 AM–9:30 PM",
+        "Wednesday": "9:30 AM–9:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlecwnfWjoeqEF3lO8FTV8pIdTEy0iEEpXid5QnIE5c62v0tdpMCE4VSD9TDEJAjPZHqfXPRzGXyfl9Thob6w0ufPGxDGN9FLNWghjjdP5LmWMMD-__SZIwYL2qC6cAHEXRbfXk",
+    "cid": "14087709520876053493",
+    "fid": "0x89c27b25a6eeee97:0xc381992b5ab4a3f5",
+    "placeId": "ChIJl-7upiV7wokR9aO0WiuZgcM"
+}

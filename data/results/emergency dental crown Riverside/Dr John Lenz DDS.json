@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Dr John Lenz DDS",
+    "address": "8917 Cermak Rd, North Riverside, IL 60546",
+    "latitude": 41.8494445,
+    "longitude": -87.8458868,
+    "rating": 3.2,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(708) 442-8787",
+    "openingHours": {
+        "Tuesday": "9:15 AM–4:30 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "9:15 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkG4Teoy4l5A_TjVDn-qLDCzVH0xHA5H4kKsAaXzyfTGXeEJcV7mRiD2-NJEUz8oOetiG0jDdsXH7HmkOwNHPpLuMpxqIO7Qt7cDPt94_Ndnacy_Uw7nyIXOBRd2G-8RQOHCEo",
+    "cid": "17249701432289634864",
+    "fid": "0x880e358ff0e0fedf:0xef63400f512baa30",
+    "placeId": "ChIJ3_7g8I81DogRMKorUQ9AY-8"
+}

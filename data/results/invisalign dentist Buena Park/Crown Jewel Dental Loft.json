@@ -1,0 +1,27 @@
+{
+    "position": 18,
+    "title": "Crown Jewel Dental Loft",
+    "address": "840 Irving Park Rd #407, Chicago, IL 60613",
+    "latitude": 41.95464,
+    "longitude": -87.651614,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "phoneNumber": "(773) 248-8580",
+    "openingHours": {
+        "Thursday": "8 AM–2 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–2 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlh-c46d9SJbO6p30FE1dT9-p3d7lLShKsBTjiWqJWCcM-LcuhPyQhqTyg2RQBKmmtYy2PAz5OJhU5AExDbCUAHcVkudI2jP-D86qJbNkMgZa8e7QOIQjuOGBY8lYPDzu6PSg9CMg",
+    "cid": "345784429630450390",
+    "fid": "0x880fd35d22024775:0x4cc791b50fbead6",
+    "placeId": "ChIJdUcCIl3TD4gR1ur7UBt5zAQ"
+}

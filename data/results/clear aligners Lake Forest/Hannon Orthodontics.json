@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Hannon Orthodontics",
+    "address": "4741 Randolph Rd Ste 201, Charlotte, NC 28211",
+    "latitude": 35.1729438,
+    "longitude": -80.79681169999999,
+    "rating": 5,
+    "ratingCount": 57,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://hannonorthodontics.com/",
+    "phoneNumber": "(704) 865-8521",
+    "openingHours": {
+        "Thursday": "8:15 AM–5 PM",
+        "Friday": "8:15 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8:15 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://forms.formlync.com/hannon/register?_gl=1*1115vzd*_ga*MjA0MTE2NjQwMi4xNzI5MDg3ODIz*_ga_BY7S0K8FJP*MTc0MDc1OTk3OS42My4xLjE3NDA3NjAwMTcuMC4wLjA."
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmJsQAA8u3l4P4wjG2R2QGFMaH1RaaiPxYNahKI4oQ2XdyDSyH_5h7NYtV1gT-vUoAiOcdo_ke-eKFWx2apvE9TriIu4G_1QKHBGEN8rQzyLbwrOKxqrHf_gMmzGyTLaNHiT_U",
+    "cid": "18124890603369031734",
+    "fid": "0x8854215f79282acf:0xfb888bf956a06836",
+    "placeId": "ChIJzyooeV8hVIgRNmigVvmLiPs"
+}

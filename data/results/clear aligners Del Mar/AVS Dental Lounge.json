@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "AVS Dental Lounge",
+    "address": "7000 W Palmetto Park Rd #504, Boca Raton, FL 33433",
+    "latitude": 26.3493076,
+    "longitude": -80.1547453,
+    "rating": 4.3,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.avsdentalofboca.com/",
+    "phoneNumber": "(561) 563-8404",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntMumQtGN0Oe2v4W5vkwuTHW1XCYC_ahCHVX-qhX_T72iplBtfDmL_2NedNQNU3h3X0Kr2xVyN5gtdvRtGZ4PgCIjVC7RzWNYsciyf9Y8PLoabxlvsO63JK9EOekJuKeXZXI9Y",
+    "cid": "3204525022185139493",
+    "fid": "0x88d91ddb47778197:0x2c78c28785322d25",
+    "placeId": "ChIJl4F3R9sd2YgRJS0yhYfCeCw"
+}

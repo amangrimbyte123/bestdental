@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "2070 Sam Rittenberg Blvd, Charleston, SC 29407",
+    "latitude": 32.8000355,
+    "longitude": -80.03076519999999,
+    "rating": 3.9,
+    "ratingCount": 579,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/charleston-south/1391",
+    "phoneNumber": "(843) 763-0756",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxJazlHIX5Kp-gDn8FYnlJtuSWxPGGS3X97rXguP3AewSXu9L44mMZo1fsfDJ_-A83YTiWIyHj-kJos3zTsCv2TqQviE1j22N6X_7izvmQMyLWTPtgVz6dXbala1uX19VtLOS_",
+    "cid": "2588538740318273495",
+    "fid": "0x88fe7c155a2ce639:0x23ec56450801ffd7",
+    "placeId": "ChIJOeYsWhV8_ogR1_8BCEVW7CM"
+}

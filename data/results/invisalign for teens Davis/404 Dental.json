@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "404 Dental",
+    "address": "1091 Gorham St #108, Newmarket, ON L3Y 8X7, Canada",
+    "latitude": 44.057803199999995,
+    "longitude": -79.429088,
+    "rating": 4.8,
+    "ratingCount": 215,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.404dental.com/",
+    "phoneNumber": "+1 905-895-2100",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.404dental.com/book-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnu-L3RagiPThRY0-ibcbeCv3x5sbGl6sEML-rFv0mbmUNe5uHXLh1019iVmuMw7Calc42Y56PePIUHCf58KOdx9lA_2mxQJ3XYsWYDRUQFQE1lTB6J4_0QPIfcLKFuy_Gn0mWYUbFk-pP_",
+    "cid": "11929447774209188935",
+    "fid": "0x882ad27ee9c40259:0xa58de98bb4502447",
+    "placeId": "ChIJWQLE6X7SKogRRyRQtIvpjaU"
+}

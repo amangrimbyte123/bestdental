@@ -1,0 +1,40 @@
+{
+    "position": 15,
+    "title": "All Smiles Dentistry Miami",
+    "address": "150 SE 2nd Ave STE 604, Miami, FL 33131",
+    "latitude": 25.7729969,
+    "longitude": -80.1903322,
+    "rating": 4.9,
+    "ratingCount": 404,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "https://miamidental.net/",
+    "phoneNumber": "(305) 371-6064",
+    "openingHours": {
+        "Tuesday": "8:20 AM–5 PM",
+        "Wednesday": "8:20 AM–5 PM",
+        "Thursday": "8:20 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:20 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://miamidental.net/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvnKyWG1D2Ox2M4NfEWxtFjte65Sz7V4m4IMyc4ikNPykGoaisHtCN6oLu2ZrfrivzaDYP0Ar-yHQS0joBVrPtEUnY2mZjxtlpYLqAUecdJNXIt5Qilj3oLz5uXrLVkburP9lmqg",
+    "cid": "4907833033535496357",
+    "fid": "0x88d9c0502890d791:0x441c202424cfa0a5",
+    "placeId": "ChIJkdeQKFDA2YgRpaDPJCQgHEQ"
+}

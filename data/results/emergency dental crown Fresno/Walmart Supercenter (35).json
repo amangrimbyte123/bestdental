@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "2405 Vestal Pkwy E, Vestal, NY 13850",
+    "latitude": 42.0954309,
+    "longitude": -76.013266,
+    "rating": 3.9,
+    "ratingCount": 5167,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1835-vestal-ny/?veh=seo_loc",
+    "phoneNumber": "(607) 798-1011",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkR-iJ1K-Rgb6rR332sDSPeFa4kcIyTrMRHHEY56BSiVyFymmuWlpjv87Cd-g6czoB-K0qUllVov7aNcuDkKp9AWvtftyoXzS6l9zbcHIcbRGM5OTWtTv5j4PwdjbJy338tGQfd",
+    "cid": "5186054733065713558",
+    "fid": "0x89daec13074f55d9:0x47f8914d861d7796",
+    "placeId": "ChIJ2VVPBxPs2okRlncdhk2R-Ec"
+}

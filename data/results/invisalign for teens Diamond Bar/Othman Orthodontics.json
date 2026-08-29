@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Othman Orthodontics",
+    "address": "10709 Winterset Dr, Orland Park, IL 60467, United States",
+    "latitude": 41.5872208,
+    "longitude": -87.8789944,
+    "rating": 5,
+    "ratingCount": 49,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.othmanorthodontics.com/",
+    "phoneNumber": "+1 708-377-0777",
+    "openingHours": {
+        "Thursday": "10 am–6 pm",
+        "Friday": "9 am–12:30 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 am–6 pm",
+        "Tuesday": "9 am–5 pm",
+        "Wednesday": "10 am–6 pm"
+    },
+    "bookingLinks": [
+        "https://othmanorthodontics.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGUuJW05R38V07DCYwmDcdB8_WXq5R_zTbvKVVwf4ROqKPqDoVhfgP8Sv8wSy1_QMA05spdKx3YnURYsSi-FnDvQk03Iqlg2lXcc-45SfWg_GcgbKCrVfePQhKb3_729tBVFXrgg",
+    "cid": "16240867512679550344",
+    "fid": "0x880e40240644209b:0xe16326f479724d88",
+    "placeId": "ChIJmyBEBiRADogRiE1yefQmY-E"
+}

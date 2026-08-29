@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Tampa Dental",
+    "address": "6421 Sheldon Rd, Tampa, FL 33615",
+    "latitude": 28.0083928,
+    "longitude": -82.58278899999999,
+    "rating": 4.9,
+    "ratingCount": 1080,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.tampadental.com/",
+    "phoneNumber": "(813) 888-9004",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.tampadental.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnr6ZdWveXc2C76KT3puQ2j3iCvUOvRitRKj-IEjaWYO2zZLqkvNLJIhK1w1-IN3mGlIIUX0c2tA8MB4fP_hvdFiV8Bz53DziaVr000XGqgoPHIEtqDd4FUPr0zybOyxJ15lu7r6Q",
+    "cid": "1840629550381906186",
+    "fid": "0x88c2ea1f90db68fd:0x198b3ad2f199b90a",
+    "placeId": "ChIJ_WjbkB_qwogRCrmZ8dI6ixk"
+}

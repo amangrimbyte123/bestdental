@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Total Health Dental",
+    "address": "2460 S Eola Rd, Aurora, IL 60503",
+    "latitude": 41.7077299,
+    "longitude": -88.2531369,
+    "rating": 4.9,
+    "ratingCount": 223,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.totalhealthdentalpc.com/",
+    "phoneNumber": "(630) 822-9600",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "11 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.totalhealthdentalpc.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMwGfoPB3U5WEmfqP7g9qKyT_4ZqyxBAA052m0BuUIKUhZPZHEYxCTD0KM_c02oWQFj4YcIodkgMpZ4FLPlNSRZoOTqgtafa9_Q7xLCvyt0t7012RLTXp897w_d3asM8PQJZM",
+    "cid": "8811155741746816526",
+    "fid": "0x880ef0d62ca6ba57:0x7a478376af76660e",
+    "placeId": "ChIJV7qmLNbwDogRDmZ2r3aDR3o"
+}

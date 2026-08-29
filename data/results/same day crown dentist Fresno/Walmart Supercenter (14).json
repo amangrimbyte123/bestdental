@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "3310 NC-87, Sanford, NC 27332",
+    "latitude": 35.4424657,
+    "longitude": -79.1305102,
+    "rating": 3.9,
+    "ratingCount": 4963,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1774-sanford-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 776-9388",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluBOBgVhnSskbYp50lLJgG8RePU8VR1f9kuUl9RP_6DSVINXxoRh1UxTg1wRcvs58n_Z4F7g5SUMVDNDocJxqgEigVnhVHbUDO_vL5OFM2iD7dXVWvHzE-eyNERQYi29PuH98V_gYu_DlI",
+    "cid": "9178063491920321773",
+    "fid": "0x89aca5ed087dc0b5:0x7f5f081e51e45ced",
+    "placeId": "ChIJtcB9CO2lrIkR7VzkUR4IX38"
+}

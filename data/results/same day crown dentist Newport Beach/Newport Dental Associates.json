@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Newport Dental Associates",
+    "address": "11 Catherine St #1, Newport, RI 02840",
+    "latitude": 41.4872711,
+    "longitude": -71.30839,
+    "rating": 4.9,
+    "ratingCount": 282,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mynewportdentist.com/",
+    "phoneNumber": "(401) 251-0917",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=guMxaHUdIyDx2LhavjKfYg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=154.13898&pitch=0&thumbfov=100",
+    "cid": "17151216507948769613",
+    "fid": "0x89e5af424d64e791:0xee055c8afe1a214d",
+    "placeId": "ChIJkedkTUKv5YkRTSEa_opcBe4"
+}

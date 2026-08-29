@@ -1,0 +1,40 @@
+{
+    "position": 3,
+    "title": "Triangle Family Dentistry",
+    "address": "3607 Davis Dr, Morrisville, NC 27560",
+    "latitude": 35.8213109,
+    "longitude": -78.8497943,
+    "rating": 4.5,
+    "ratingCount": 736,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.trianglefamilydentistry.com/locations/morrisville/",
+    "phoneNumber": "(919) 296-4016",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/Za7NobhJp/booking/locations/yc-V5ar2kXM/services?rwg_token=AE37R_itasBDFiA174jVMaBj449XtsvbBROoN1d3rHdZBs0fsTkPIhq6Lyo-95f9QCRe-nuIgEgNj8NpbM2b6uUn3cS0OlREaw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbjMQjk_4BqBuOjNF_DXJE9JtqXLhQIVrubzx_YGt3oMkw2Q8xmRiBJDv_iWQl1rtxiqH4T6UlqbHs4Arb-Nx7wKb55zUqgeNBjVLe820-NORuuW8nx0vx3hfdNSKmTLwcpSTATk8gfM6Y",
+    "cid": "1989812383712661916",
+    "fid": "0x89acede52c518bb3:0x1b9d3bd20cddd19c",
+    "placeId": "ChIJs4tRLOXtrIkRnNHdDNI7nRs"
+}

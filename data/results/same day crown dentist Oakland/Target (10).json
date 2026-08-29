@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Target",
+    "address": "9900 Sowder Village Square, Manassas, VA 20109",
+    "latitude": 38.7394463,
+    "longitude": -77.5324866,
+    "rating": 4,
+    "ratingCount": 588,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/manassas-west/2323",
+    "phoneNumber": "(703) 257-6969",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrukxC4uNmBtPxrEnds2oKG7eIaycQDr1XycgJzhdjBLbF93qfJfu3RKcQGO2Pfp3yECqt8ef0FL3IZuifMXz75sFkk3XPrTuVAI4Pkw_1Dtqb80HXNrygFxopD8ULCIxdEi5Iv8-AXsBI",
+    "cid": "15948117251209895711",
+    "fid": "0x89b65dd9539402e5:0xdd531824aaa51f1f",
+    "placeId": "ChIJ5QKUU9ldtokRHx-lqiQYU90"
+}

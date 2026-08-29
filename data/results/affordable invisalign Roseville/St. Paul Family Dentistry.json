@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "St. Paul Family Dentistry",
+    "address": "1050 Larpenteur Ave W, St Paul, MN 55113",
+    "latitude": 44.991713,
+    "longitude": -93.145051,
+    "rating": 4.8,
+    "ratingCount": 790,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.stpaulfamilydentistry.com/",
+    "phoneNumber": "(651) 488-5522",
+    "openingHours": {
+        "Thursday": "6:30 AM–7 PM",
+        "Friday": "6:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "6:30 AM–5 PM",
+        "Tuesday": "6:30 AM–8 PM",
+        "Wednesday": "6:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/stpaulfd?rwg_token=AE37R_gh35QAmtp4ISACfDIXVG2J5-jPXTjJPW89ysIWee356dhyLtHsgC3GZxCsHtZE065FcCQEjS4lQkajdIO_Y_EdWFDpTw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmJBm0Z-4l8_yNLgJZbgo-o9lAarsvfEKLGYzbUMqGYXc-AnSa0peqEgT1BXpR17HYVW0Ba5ZgPtkl3SoJQdusjUFMl4d3ynnd2CpOkNzcRwmPpsNfQfmJCD_gPGL9bTCGLj_7",
+    "cid": "12441010769333319560",
+    "fid": "0x52b32b00e2bfb0a1:0xaca7596120ebf788",
+    "placeId": "ChIJobC_4gArs1IRiPfrIGFZp6w"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Glamm Dentistry",
+    "address": "2164 Riverside Dr, Columbus, OH 43221",
+    "latitude": 39.998932499999995,
+    "longitude": -83.075099,
+    "rating": 4.9,
+    "ratingCount": 173,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.glammdentistry.com/",
+    "phoneNumber": "(614) 487-0112",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.glammdentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbQQVYJH_FuzTKMpRJLmDNFViMNE1ncUxXGxQ3zPS72apxJQ64CYsdwE-yVLNqyHi1ALaIFkU5oTIgVhmbLAs88Vx50gis77TnI3e0zbA2H-BWLvLX897S5Fmm_vdzdWl0xIJzMQ",
+    "cid": "11593516326605127158",
+    "fid": "0x88388e21c3d81c11:0xa0e471ac88fd7df6",
+    "placeId": "ChIJERzYwyGOOIgR9n39iKxx5KA"
+}

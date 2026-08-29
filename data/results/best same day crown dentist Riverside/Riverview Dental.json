@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Riverview Dental",
+    "address": "611 N Shiawassee St, Corunna, MI 48817",
+    "latitude": 42.9875871,
+    "longitude": -84.1193028,
+    "rating": 4.8,
+    "ratingCount": 152,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "https://www.riverviewsmiles.com/",
+    "phoneNumber": "(989) 743-4851",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.riverviewsmiles.com/contact-us.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmytrwlubf5M4yHWRJFJ2f59apL0l3nQU3Z_qhZMax5MYtam44EsiHK1qHco-OQgAaAsVWcLvmEBh6IuGRXl6U_QJ6mlNlYAmerEhBHXGySswh5ZJRTIO9Vvskcj1PZ1UZ9qSiv",
+    "cid": "4461570622726658376",
+    "fid": "0x882307cb0fdcd5df:0x3deaaed7cbf0d948",
+    "placeId": "ChIJ39XcD8sHI4gRSNnwy9eu6j0"
+}

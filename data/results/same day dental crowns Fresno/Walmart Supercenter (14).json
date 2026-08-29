@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "2001 E 151st St, Carmel, IN 46033",
+    "latitude": 40.0063234,
+    "longitude": -86.1241976,
+    "rating": 3.9,
+    "ratingCount": 3036,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1601-carmel-in/?veh=seo_loc",
+    "phoneNumber": "(317) 844-0096",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNitLz_XPQHgVFxG0CgikPKpIbBpggi5DOxarCTLIfnNOQ21rtKm6ruMbwK_7hJVsjAowwNckuHgo0KwRc8H6kNG7Tbln8zK-o7CUuwkom5W292HHCoN_GqFCurrPQtCGjrHfLWQ",
+    "cid": "11795911719705197339",
+    "fid": "0x8814ae7a870e7e63:0xa3b37f362ee53b1b",
+    "placeId": "ChIJY34Oh3quFIgRGzvlLjZ_s6M"
+}

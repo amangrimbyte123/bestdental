@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Shore Drive Dental, Dr. Leslie Richmond, DDS",
+    "address": "4417A Shore Dr, Virginia Beach, VA 23455",
+    "latitude": 36.9043843,
+    "longitude": -76.1234815,
+    "rating": 4.7,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.shoredrivedentaldds.com/",
+    "phoneNumber": "(757) 460-1939",
+    "openingHours": {
+        "Thursday": "7 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oKCeFRQHlxeC3t8tsiflgw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=155.99118&pitch=0&thumbfov=100",
+    "cid": "1481380400076338342",
+    "fid": "0x89ba9482643bdb6b:0x148eeba00bc6b4a6",
+    "placeId": "ChIJa9s7ZIKUuokRprTGC6DrjhQ"
+}

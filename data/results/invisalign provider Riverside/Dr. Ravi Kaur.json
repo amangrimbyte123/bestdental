@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "Dr. Ravi Kaur",
+    "address": "512 E Randolph Rd Ste a, Silver Spring, MD 20904",
+    "latitude": 39.0759429,
+    "longitude": -77.0002059,
+    "rating": 4.9,
+    "ratingCount": 583,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.dashingsmiles.com/",
+    "phoneNumber": "(301) 384-9800",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8dMzXZ7qIMcjYLZtYpnhcA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=329.99048&pitch=0&thumbfov=100",
+    "cid": "4983730696429227046",
+    "fid": "0x89b7c55abd9e404f:0x4529c4a9d8dfcc26",
+    "placeId": "ChIJT0CevVrFt4kRJszf2KnEKUU"
+}

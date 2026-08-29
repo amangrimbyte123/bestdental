@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Avery Family Dentistry",
+    "address": "3461 Sunset Ave, Waukegan, IL 60087",
+    "latitude": 42.3918726,
+    "longitude": -87.8856228,
+    "rating": 4.9,
+    "ratingCount": 347,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.averyfamilydentistry.com/",
+    "phoneNumber": "(847) 610-6469",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/avery-family-dentistry"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8-q5fSPiZTSy0h0OcKyB5nqKk58H1mu9XzdhNaSVAntDqns7SV_bWEEWZq-oOU7_cv9ZzvGq6P4MkcoXFN-1VavYApbs10B9VGztEXyezu7g2Pj4dxcTdrAuYrRbjmJy6ScIwu0rDjYXL",
+    "cid": "18077291339946105073",
+    "fid": "0x880fed4c854abd1b:0xfadf70b232bb98f1",
+    "placeId": "ChIJG71KhUztD4gR8Zi7MrJw3_o"
+}

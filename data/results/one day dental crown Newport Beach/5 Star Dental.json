@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "5 Star Dental",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Service establishment"
+    ],
+    "phoneNumber": "(516) 405-2210",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleT-r8yJoFWGoRUlJnuecf42JeSIpgCkOeguDeaCV1ZlX4Mz0_Nzi742nw6Rg1Edqoq_zz6uDQwxWjTc-xJzZpkcAa2AjR2K2JxCZA5fO8LXrhkUU5dmeZXO3YgGWJySrmhKgH2w",
+    "cid": "12053783235602053142",
+    "fid": "0x77cc3a3f261e93f:0xa747a3fd359e7816",
+    "placeId": "ChIJP-lh8qPDfAcRFnieNf2jR6c"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "Palm Harbor Smiles",
+    "address": "2702 Tampa Rd, Palm Harbor, FL 34684",
+    "latitude": 28.067017,
+    "longitude": -82.7342725,
+    "rating": 4.8,
+    "ratingCount": 514,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://palmharborsmiles.com/",
+    "phoneNumber": "(727) 498-3666",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://palmharborsmiles.com/book/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdWtoLqcGGiLK185EfFhKlLaZbong1nruW_IOh_--CBW17iKpXv5eQ0aYeSKPFcNH8pcbzkg4rZWnuX7fcDqVTPcYtv4d5na_WrYRFvs19_4Jd4gwoC_bBOHIap1oc35BctaEa",
+    "cid": "14314626082299113444",
+    "fid": "0x88c2ed68dc1bedaf:0xc6a7c49467faefe4",
+    "placeId": "ChIJr-0b3GjtwogR5O_6Z5TEp8Y"
+}

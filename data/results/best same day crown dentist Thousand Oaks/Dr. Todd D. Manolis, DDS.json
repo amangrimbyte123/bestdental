@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Dr. Todd D. Manolis, DDS",
+    "address": "48 E 31st St #1, La Grange Park, IL 60526",
+    "latitude": 41.8341231,
+    "longitude": -87.8731112,
+    "rating": 5,
+    "ratingCount": 191,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.lagrangeparkdentists.com/",
+    "phoneNumber": "(708) 352-6811",
+    "openingHours": {
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "1:30–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GNJ9wtmlceZavkBOYWGnAA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=171.82884&pitch=0&thumbfov=100",
+    "cid": "1552787394366171067",
+    "fid": "0x880e4a1643a3a8bd:0x158c9be87ce667bb",
+    "placeId": "ChIJvaijQxZKDogRu2fmfOibjBU"
+}

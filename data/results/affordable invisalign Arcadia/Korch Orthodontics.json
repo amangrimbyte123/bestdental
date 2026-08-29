@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Korch Orthodontics",
+    "address": "357 W Governor Rd, Hershey, PA 17033",
+    "latitude": 40.272836399999996,
+    "longitude": -76.657997,
+    "rating": 4.7,
+    "ratingCount": 48,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.skorchingsmiles.com/hershey-office",
+    "phoneNumber": "(717) 533-7400",
+    "openingHours": {
+        "Thursday": "9 AM–1 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.skorchingsmiles.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvOrPhi2qZfVLrkcxQ7TGDYOxr4yk6FC_9hMHC3ulBE_jwqgu9Qii_USyQFyIIaJ62tjmDQncZglhzxkv8x3AcyF2V9pfHqLBFC14AUf3bO5EsyvAtqXmJXmmy5j0qcTvHf6lE0MW4Jyb-",
+    "cid": "4469662753836897613",
+    "fid": "0x89c8bb5b6522a935:0x3e076e97e43e154d",
+    "placeId": "ChIJNakiZVu7yIkRTRU-5JduBz4"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "liberty dental group of oceanside",
+    "address": "2940 Lincoln Ave suit 100, Oceanside, NY 11572",
+    "latitude": 40.639765,
+    "longitude": -73.6429051,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(516) 766-4875",
+    "openingHours": {
+        "Thursday": "10 AM–8 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–1 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–1 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gULJY70ftr__nUyhepvlAA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=296.88562&pitch=0&thumbfov=100",
+    "cid": "11343605120109624015",
+    "fid": "0x89c27b3ac803be23:0x9d6c94c1786fbacf",
+    "placeId": "ChIJI74DyDp7wokRz7pveMGUbJ0"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "3929 N Gloster St, Tupelo, MS 38804",
+    "latitude": 34.3090056,
+    "longitude": -88.70904639999999,
+    "rating": 4.1,
+    "ratingCount": 3517,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/258-tupelo-ms/?veh=seo_loc",
+    "phoneNumber": "(662) 840-8401",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmV_EbAL3zIFb6x71yHdHrnn7Ep6z7737YeK3RM3GLw9Gn7h7T_jCHbKSBbucGumth9oWVvHa91QAe0cIPM33bgfjccIU7xLT_cm-bvxzl9SrJ7q2oIHCVfxOBoiMzWzjO5MmiW2I4LCOGC",
+    "cid": "18444886427915258494",
+    "fid": "0x88874d6f777807d9:0xfff9667b22500a7e",
+    "placeId": "ChIJ2Qd4d29Nh4gRfgpQIntm-f8"
+}

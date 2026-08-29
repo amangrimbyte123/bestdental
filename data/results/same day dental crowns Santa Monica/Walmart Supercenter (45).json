@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2345 Happy Valley Rd, Glasgow, KY 42141",
+    "latitude": 37.0211524,
+    "longitude": -85.93751519999999,
+    "rating": 3.9,
+    "ratingCount": 4257,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/711-glasgow-ky/?veh=seo_loc",
+    "phoneNumber": "(270) 678-1003",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAL4XIdJuRVkvER-0iTcWfyaUG_jMLW8EKdZ65AupWg2PKIGh38J7sA9z8B_Uf4hRAasEBZ_hyzTNHnOw9NR-cjAv8mE5TkvgXPraTs2WQEHAcUu42hgVFbmS-EKPMqIRn5-M2rmH2prcO",
+    "cid": "9955995833074076013",
+    "fid": "0x886617db02d4c07d:0x8a2acd7607a6496d",
+    "placeId": "ChIJfcDUAtsXZogRbUmmB3bNKoo"
+}

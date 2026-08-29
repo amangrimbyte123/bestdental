@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Krug Orthodontics: Ari Krug, DMD",
+    "address": "761 River Ave, Lakewood, NJ 08701",
+    "latitude": 40.0686174,
+    "longitude": -74.21786,
+    "rating": 4.7,
+    "ratingCount": 37,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.krugortho.com/",
+    "phoneNumber": "(732) 364-1234",
+    "openingHours": {
+        "Thursday": "12–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–2:30 PM",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0tp8BdmazKpbkDwqJcH6sA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=317.35004&pitch=0&thumbfov=100",
+    "cid": "18052270156476623841",
+    "fid": "0x89c1827f5d5f45b3:0xfa868c0ff22cabe1",
+    "placeId": "ChIJs0VfXX-CwYkR4ass8g-Mhvo"
+}

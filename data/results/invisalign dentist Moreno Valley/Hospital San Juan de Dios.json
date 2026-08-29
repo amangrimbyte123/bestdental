@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Hospital San Juan de Dios",
+    "address": "Bandera de Costa Rica, Paseo Colón y Avenida segunda, calles 14 y 16, distrito Hospital, 10103, San José, Costa Rica",
+    "latitude": 9.9333619,
+    "longitude": -84.08509749999999,
+    "rating": 3.9,
+    "ratingCount": 357,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Government hospital"
+    ],
+    "website": "https://www.hospigen.gob.gt/",
+    "phoneNumber": "+506 2547 8000",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXTlkdH-mdDPuX3h9bYp9X2JLQsnTXp61YJehinC6wRiBz2uM3UB-wQ8alWSM8UgyQvsSkcUD8IISQ9Cm4KSWHbQzfCW2WQXXVclYmmZ6F3dntLMKmhyDdsnlMg11FStlHNk47",
+    "cid": "12719246408861960763",
+    "fid": "0x8fa0e359574bf983:0xb083d7382ae14a3b",
+    "placeId": "ChIJg_lLV1njoI8RO0rhKjjXg7A"
+}

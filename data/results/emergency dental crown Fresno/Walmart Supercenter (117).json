@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "1920 S Stephenson Ave, Iron Mountain, MI 49801",
+    "latitude": 45.807321699999996,
+    "longitude": -88.0378266,
+    "rating": 3.8,
+    "ratingCount": 2305,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2434-iron-mountain-mi/?veh=seo_loc",
+    "phoneNumber": "(906) 779-7180",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlY78xDJfmRLu1yfwPHatr8QmQDpHLnhgXd-tMz5913Mc9Jx-tEzYTLeonKlfvglEuIWCYGDopDhYsxPtUX5h5At-pBTQ8YBggml4nwFvspJ7JtqY1iRIMJAUJy0E5MnYBfwKajqg",
+    "cid": "1692703303350601973",
+    "fid": "0x4d524c00c232a03f:0x177db0afa257c8f5",
+    "placeId": "ChIJP6AywgBMUk0R9chXoq-wfRc"
+}

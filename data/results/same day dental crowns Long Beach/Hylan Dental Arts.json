@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Hylan Dental Arts.",
+    "address": "1975 Hylan Blvd #2, Staten Island, NY 10306",
+    "latitude": 40.5825077,
+    "longitude": -74.09825339999999,
+    "rating": 2.8,
+    "ratingCount": 108,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.hylandentalarts.com/",
+    "phoneNumber": "(844) 204-0234",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "12:01 AM–11:59 PM",
+        "Sunday": "12:01 AM–11:59 PM",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/hylan-dental-arts-31385?LocIdent=52011&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_iQf5N4WoKEKCrlbvCojV8h-lo_RZF3YucXkESb69g1sBNL5h-entity&rwg_token=AE37R_jhpQf-OZUnJlGMt3PvPpLfxj4skEblUuwE3He50aas2k9_ZDHFCACES8BnXxWxeJ06kaFLX69hiSu4UqxVcQFwlacxpA%3D%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BsO5fyCqPZTZZYuLfOCQLQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=49.416557&pitch=0&thumbfov=100",
+    "cid": "6201018776000095847",
+    "fid": "0x89c24ec85c7503fd:0x560e71b8ed036667",
+    "placeId": "ChIJ_QN1XMhOwokRZ2YD7bhxDlY"
+}

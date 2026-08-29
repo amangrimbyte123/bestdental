@@ -1,0 +1,30 @@
+{
+    "position": 17,
+    "title": "Sombrero's Cafe",
+    "address": "112 W Main St #1, Charlottesville, VA 22902",
+    "latitude": 38.0307108,
+    "longitude": -78.48203199999999,
+    "rating": 4.7,
+    "ratingCount": 259,
+    "priceLevel": "$10–20",
+    "type": "Mexican restaurant",
+    "types": [
+        "Mexican restaurant",
+        "Coffee shop"
+    ],
+    "website": "http://sombreroscafe.com/",
+    "phoneNumber": "(434) 320-3696",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "7:30 AM–4 PM",
+        "Sunday": "8:30 AM–3 PM",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkrG7ZatK-TQsiY8Xn5rAdu2ffFCU4uQVmYGZ8bwAzYqDFw45vtMGkWC9tRV7fJIH25yi8_YU7K2bh9sAYT_UF0HJ58vCj_1FAACum_2bJV5u9vAplH-rRmBP6qfKm_pU66JRL",
+    "cid": "12919011294007315606",
+    "fid": "0x89b46f0585410c4f:0xb3498c52f490cc96",
+    "placeId": "ChIJTwxBhQVvtIkRlsyQ9FKMSbM"
+}

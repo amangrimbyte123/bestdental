@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "5815 Norell Ave N, Oak Park Heights, MN 55082",
+    "latitude": 45.0329501,
+    "longitude": -92.8316906,
+    "rating": 3.7,
+    "ratingCount": 3290,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1861-oak-park-heights-mn/?veh=seo_loc",
+    "phoneNumber": "(651) 439-7476",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQkpcWj4HKmX2jBwhzvksBdMo9QoNBQ4etLL1vq89XngAyEQ8ncUuxVGZwbtZJQvDpMS01PmK08n7k90qZ5VWRb8xvxYRA8_h-8KrMpTrYeKEFSaMj6dlXWYGfsbHkFXfTayC9",
+    "cid": "16327077156020940475",
+    "fid": "0x52b2cbd0969b3637:0xe2956e2b3905eebb",
+    "placeId": "ChIJNzabltDLslIRu-4FOStuleI"
+}

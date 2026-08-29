@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Stewart Lantner DDS PC",
+    "address": "200 W 57th St #800, New York, NY 10019",
+    "latitude": 40.7654455,
+    "longitude": -73.9805356,
+    "rating": 5,
+    "ratingCount": 212,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://drlantner.com/",
+    "phoneNumber": "(212) 399-8888",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "8 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lX98DuqisL1XxdC2u3KkEw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=213.44418&pitch=0&thumbfov=100",
+    "cid": "8141661271262142828",
+    "fid": "0x89c258f79e1a55f1:0x70fcfdca3322a16c",
+    "placeId": "ChIJ8VUanvdYwokRbKEiM8r9_HA"
+}

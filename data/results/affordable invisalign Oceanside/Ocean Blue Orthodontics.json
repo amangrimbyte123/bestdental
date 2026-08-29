@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Ocean Blue Orthodontics",
+    "address": "387 E Main St #103, Bay Shore, NY 11706",
+    "latitude": 40.7268982,
+    "longitude": -73.23512,
+    "rating": 5,
+    "ratingCount": 104,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://oceanblueortho.com/",
+    "phoneNumber": "(631) 665-5580",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://edgebooking.ortho2.com/search?catalog=846e0593-14ca-416e-8cf1-33bbf66a78d5&code=avifaq"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbfe8YrOrVDLPfjyCGjpXNkqLjIMgo4ULSVSwDjouE1hu7vg6K8hkRJX4Q4qadwsrGBQADqQnr-Bcl71z2hNOloyALMTwF8x4yChPpIc0i4Rb2nKh7gF4FgEXkYhBG4KIbPg45",
+    "cid": "13153386484317876011",
+    "fid": "0x89e83255d86794f3:0xb68a37515f30ef2b",
+    "placeId": "ChIJ85Rn2FUy6IkRK-8wX1E3irY"
+}

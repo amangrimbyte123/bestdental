@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Ascher Jay a DDS",
+    "address": "422 Waukena Ave, Oceanside, NY 11572",
+    "latitude": 40.6327881,
+    "longitude": -73.6260015,
+    "rating": 3.6,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.jaydental.com/",
+    "phoneNumber": "(516) 766-1648",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NX77mX6_bkwR9loggHh5DQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=121.630424&pitch=0&thumbfov=100",
+    "cid": "5026643928138010463",
+    "fid": "0x89c27b19bb2f1a03:0x45c23a05350a4f5f",
+    "placeId": "ChIJAxovuxl7wokRX08KNQU6wkU"
+}

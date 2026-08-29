@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "The Smilist Management",
+    "address": "40 Cutter Mill Rd, Great Neck, NY 11021",
+    "latitude": 40.7860704,
+    "longitude": -73.72986879999999,
+    "rating": 1.5,
+    "ratingCount": 38,
+    "type": "Corporate office",
+    "types": [
+        "Corporate office"
+    ],
+    "website": "http://www.thesmilist.com/",
+    "phoneNumber": "(516) 439-4756",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lMcBm1RAkUZ4ERFiDPLlow&cb_client=search.gws-prod.gps&w=80&h=92&yaw=164.07208&pitch=0&thumbfov=100",
+    "cid": "181751917027481417",
+    "fid": "0x89c289972de92969:0x285b667d3ab5749",
+    "placeId": "ChIJaSnpLZeJwokRSVer02e2hQI"
+}

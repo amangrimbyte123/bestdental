@@ -1,0 +1,41 @@
+{
+    "position": 3,
+    "title": "Smyl Manatee",
+    "address": "507 50th St W, Bradenton, FL 34209",
+    "latitude": 27.495410099999997,
+    "longitude": -82.6109062,
+    "rating": 4.6,
+    "ratingCount": 371,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.smylmanatee.com/",
+    "phoneNumber": "(941) 792-7777",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.smylmanatee.com/",
+        "https://book.modento.io/manateeadvanceddentistry"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlI2SZuMcdysxEk5JUs9RB55_AXgM99jGs8YrRCt_z-1DLe_WxsTlJ5Q9d0hqaHAsgWNVGB4OAhXVj3wfFezLL2JweZQtandxBfPn3gfIKGqVAH30w8L0jtZPhFl9e35ndtFTWI",
+    "cid": "2529846862178558993",
+    "fid": "0x88c31702196b2a55:0x231bd251444a2411",
+    "placeId": "ChIJVSprGQIXw4gRESRKRFHSGyM"
+}

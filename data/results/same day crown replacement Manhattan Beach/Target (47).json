@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "2929 Watson Blvd, Warner Robins, GA 31093",
+    "latitude": 32.616180799999995,
+    "longitude": -83.6858453,
+    "rating": 3.6,
+    "ratingCount": 537,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/warner-robins/1380",
+    "phoneNumber": "(478) 971-2141",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5Wp0lm9E4oFc_ONNCgOkDElychL-LoYNqwV5kXUR6fcQABOB-KA6R_vQh5Co4qEXbwsgI83O-U-m3UR59UGERLOxrAy7QUhgIPy66k7pK8HfXOzU7HL1PnXFSt1EF0OGS6v4vSOvT-yAA",
+    "cid": "2184149826051013620",
+    "fid": "0x88f3e7ddcec19d51:0x1e4fa8b1d6007bf4",
+    "placeId": "ChIJUZ3Bzt3n84gR9HsA1rGoTx4"
+}

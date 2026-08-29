@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercentre",
+    "address": "1115 Barton St E, Hamilton, ON L8H 4A6, Canada",
+    "latitude": 43.2521461,
+    "longitude": -79.8140907,
+    "rating": 3.6,
+    "ratingCount": 1969,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/1121?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 905-548-6680",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhuas23KOz3Ry68ud_srUzyaFLeUhj42wZj3U_yEDwBj6I2HA2T8TO8qGQ3-2StG71-xmGjWiy5IOjA893rcqNwn9dgG4vyiUOwdL2oQEjfjFE7OazWmdY6qwGLUg8nqwwGzsdYkAhTJ_I",
+    "cid": "6519569060143476845",
+    "fid": "0x882eadc97a7fab5d:0x5a7a29849e7ab06d",
+    "placeId": "ChIJXat_esmtLogRbbB6noQpelo"
+}

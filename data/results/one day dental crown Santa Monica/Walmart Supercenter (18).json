@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "4433 Vanguard Dr, Sheboygan, WI 53083",
+    "latitude": 43.7925708,
+    "longitude": -87.76726219999999,
+    "rating": 3.9,
+    "ratingCount": 2135,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3324-sheboygan-wi/?veh=seo_loc",
+    "phoneNumber": "(920) 459-9410",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjhaDgjUDtklGWbmpgwjCuc8m4g_HpnW_XKXMb39W-93zwjOoeEyCYmQsBZIU2HHRiwctwKlnBUQNnfVfO_LOUSkTvSIHVPw5Xh4WH3kvpcpCGC1VrFq5mcGQOo6HaDeSgstGqKz_THA7i",
+    "cid": "9429263000764443205",
+    "fid": "0x880358cfb8649abb:0x82db78bda64c6a45",
+    "placeId": "ChIJu5pkuM9YA4gRRWpMpr1424I"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Bohle Family Dentistry",
+    "address": "1836 Broadway St, Paducah, KY 42001",
+    "latitude": 37.0778471,
+    "longitude": -88.6192791,
+    "rating": 4.8,
+    "ratingCount": 512,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://bohledental.com/",
+    "phoneNumber": "(270) 442-0256",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://rwl.io/40vjt0H"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVmLDq4DAbPlSUcmdBlQA2ernB9tPLV9hM6uDFsrLAjBypE_k15STYL8amcfF36_VtXT5YnuywKef9v0Bjb9q-CJPC-EpLS-lWfMwqXKioAD0aHZJC2hpS4vG-kWeAcrZd_CXKsQ",
+    "cid": "284935631088541467",
+    "fid": "0x887a1063d5e3e78f:0x3f44b7262e25f1b",
+    "placeId": "ChIJj-fj1WMQeogRG1_iYnJL9AM"
+}

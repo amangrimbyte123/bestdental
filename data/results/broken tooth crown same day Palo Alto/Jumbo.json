@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Jumbo",
+    "address": "Av. Gregorio Luperón, Santo Domingo, Dominican Republic",
+    "latitude": 18.463286399999998,
+    "longitude": -69.968198,
+    "rating": 4.5,
+    "ratingCount": 14251,
+    "type": "Hypermarket",
+    "types": [
+        "Hypermarket",
+        "Supermarket"
+    ],
+    "website": "https://jumbo.com.do/",
+    "phoneNumber": "+1 809-333-2111",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0OXEIKLAkvw15rJfDzMY3XaQGxPyepd81nptYiQBblGWeSx2M3fOqICmEGFkUmNS05G2Pv6wq74EI5q4VVxPCYsPu2Opo4GMl0kz_AOVtZwFb1AB93ij-ybtddj3OiPgU1R0",
+    "cid": "10360268783263834553",
+    "fid": "0x8ea561e34a00ff51:0x8fc711913c0261b9",
+    "placeId": "ChIJUf8ASuNhpY4RuWECPJERx48"
+}

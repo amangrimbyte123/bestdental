@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "4490 Gallia St, New Boston, OH 45662",
+    "latitude": 38.753021,
+    "longitude": -82.9251127,
+    "rating": 3.9,
+    "ratingCount": 3413,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1564-new-boston-oh/?veh=seo_loc",
+    "phoneNumber": "(740) 456-8257",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGP_9tpLnfbg3SMjj_tTom892IpKLKu0RmTRn-WbL2A1iOV-oCH55ksSANfK51MJc7F2iXNdW_i2ZAdyKFRMW5Q9GHS2GY_xYNJYZKl-xXex2IECLL77iCaRaJphuPcTnCj340nA",
+    "cid": "13130446401195264973",
+    "fid": "0x88468abe43a10aa1:0xb638b76f0d8ccbcd",
+    "placeId": "ChIJoQqhQ76KRogRzcuMDW-3OLY"
+}

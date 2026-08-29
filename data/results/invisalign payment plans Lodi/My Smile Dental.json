@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "My Smile Dental",
+    "address": "101 US-46, Saddle Brook, NJ 07663",
+    "latitude": 40.891247,
+    "longitude": -74.099623,
+    "rating": 3.7,
+    "ratingCount": 86,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://mysmiledental.org/",
+    "phoneNumber": "(201) 880-7744",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmX030j4rSwZgwPgTAEUMmKy43VI9HiGvUzs1HRQSeGQrjGZxHnqzuact0Uelo-q_YLYgHQxQpQyK_uOaU9CEwwDtEn1RIgKlN-7SOIQVzgb2i2LrmT5Ouvlo3ASGdHEcZQcV2S0Q",
+    "cid": "7921493563253272065",
+    "fid": "0x89c2fbdfe8278ce5:0x6deecc6d08412e01",
+    "placeId": "ChIJ5Ywn6N_7wokRAS5BCG3M7m0"
+}

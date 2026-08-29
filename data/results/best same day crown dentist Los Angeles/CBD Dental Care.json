@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "CBD Dental Care",
+    "address": "316 Baronne St, New Orleans, LA 70112",
+    "latitude": 29.9520318,
+    "longitude": -90.072385,
+    "rating": 4.9,
+    "ratingCount": 471,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://cbddentalcare.com/",
+    "phoneNumber": "(504) 525-9990",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/cbddental?rwg_token=AE37R_jMUMCVrdn8ZZ9uboBzeL_2l7fJQOoYeyIsO1KHLaXfF3Tt6rUq-KE-YHz4HTq4B0nqlh9FZTNnSt4ZXI1qb5twOl8kJA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmX4OyqfUXsvGnPhBkhwYvmYFPV2zgjNMvREPtUFngvSPBiTJUQg5rf9tyhxnrdOs6tJN4GnArKIdnV0qG5BG2kYO8m83IqLRhzEIIQ9Bu_DZyN6eXtYdrBjzyfwJKbcX5UaKFGew",
+    "cid": "8053358617604021366",
+    "fid": "0x8620a60ad8b5c3f7:0x6fc346fe831e5c76",
+    "placeId": "ChIJ98O12AqmIIYRdlweg_5Gw28"
+}

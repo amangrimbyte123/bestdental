@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "75 N E Plaza, North East, MD 21901",
+    "latitude": 39.6100561,
+    "longitude": -75.9509047,
+    "rating": 3.8,
+    "ratingCount": 3119,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5450-north-east-md/?veh=seo_loc",
+    "phoneNumber": "(410) 287-2915",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzxRMQyDa19pTCQmg-obDrIeALdmY9fjoK-atwBbKZdf40Wxqyma9L28-UbYNqwFX_HVqUbw-j8wjrTuJQj1ObZZhntQMfHLg_XO7xLk10OcXBZY-Ww811D-Hx-9-68ihcoWQj9A",
+    "cid": "644892167508569056",
+    "fid": "0x89c7ba7e9291d18f:0x8f31e0272c7abe0",
+    "placeId": "ChIJj9GRkn66x4kR4KvHcgIe8wg"
+}

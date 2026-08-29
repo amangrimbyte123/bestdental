@@ -1,0 +1,39 @@
+{
+    "position": 17,
+    "title": "CitySpireDental NYC",
+    "address": "156 W 56th St Apt 903, New York, NY 10019",
+    "latitude": 40.764248599999995,
+    "longitude": -73.9797499,
+    "rating": 4.9,
+    "ratingCount": 533,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://cityspiredental.com/",
+    "phoneNumber": "(212) 246-8700",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://cityspiredental.com/request-a-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlj3qduAY86es2x3OGl4Dyw3_ylK6smIP-3LRCKFZ8i9YhkqKNM36fe7-C-k8oB0tfduwL5MehQ5MyOjNkGnN6fjB6AkXF6gnD0VHechDu79NVpf32ksUp-141XF5ZTGqM0Rs0",
+    "cid": "4798256655839358471",
+    "fid": "0x89c258f7039f44db:0x4296d50198756e07",
+    "placeId": "ChIJ20SfA_dYwokRB251mAHVlkI"
+}

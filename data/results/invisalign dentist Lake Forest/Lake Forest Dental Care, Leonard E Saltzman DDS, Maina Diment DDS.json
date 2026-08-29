@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Lake Forest Dental Care, Leonard E Saltzman DDS, Maina Diment DDS",
+    "address": "225 E Deerpath Rd Ste 290, Lake Forest, IL 60045",
+    "latitude": 42.25082,
+    "longitude": -87.8415352,
+    "rating": 4.6,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.lakeforestdentalcare.com/",
+    "phoneNumber": "(847) 295-2555",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Tt3TFjbMKb7opZ-4C5WkEw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=124.78312&pitch=0&thumbfov=100",
+    "cid": "16394232767789994296",
+    "fid": "0x880fead95d7ff955:0xe38403d789311138",
+    "placeId": "ChIJVfl_XdnqD4gROBExidcDhOM"
+}

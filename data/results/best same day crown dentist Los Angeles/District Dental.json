@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "District Dental",
+    "address": "129 Commerce St, West Monroe, LA 71291",
+    "latitude": 32.5015986,
+    "longitude": -92.1236406,
+    "rating": 5,
+    "ratingCount": 124,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.districtdentalsmiles.com/",
+    "phoneNumber": "(318) 350-6873",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnd13YTVQJRS29qGE0UCrljWPP8-aIE5_IcjqcMeN4S8JUeka2LLLO-9OLYASC6h99BXdk-lXX983diN3ePzMD9Yyqb3AcuR8XRG2vIJPC78RUz14ARCuIBlvhPwQ8FPK7LlwXEblNgF1J4",
+    "cid": "10371642403806261478",
+    "fid": "0x862e497f94b83dc9:0x8fef79d0a04030e6",
+    "placeId": "ChIJyT24lH9JLoYR5jBAoNB5748"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "2070 Thundering Herd Dr, Barboursville, WV 25504",
+    "latitude": 38.4202775,
+    "longitude": -82.2849217,
+    "rating": 4.2,
+    "ratingCount": 464,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/barboursville/1478",
+    "phoneNumber": "(304) 736-7767",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbiYzTPC7uEGU-n7_uEyB6H7pdt5k_hI8g26CHASJ8C0AIy5iGg7o1faQfFBMTkYA6fZspokiZ_62-_JL2UMPXj59TICcNvOmqP_0DcYMKgLX82uTc5RgK80LD2jwlg6i2iiiE",
+    "cid": "18417880581108558515",
+    "fid": "0x884600bf58f7ae43:0xff9974ce708a6ab3",
+    "placeId": "ChIJQ673WL8ARogRs2qKcM50mf8"
+}

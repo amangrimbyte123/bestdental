@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "6670 Clinton Hwy, Knoxville, TN 37912",
+    "latitude": 36.008873,
+    "longitude": -84.0216993,
+    "rating": 4.2,
+    "ratingCount": 708,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/knoxville-nw/795",
+    "phoneNumber": "(865) 947-7636",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLklvTvbRgO8tFo23bxSDqQrAV9-B3T2U-k9KbSrv5R6a56la2YcwZARet7Jeyk2L13sjEzZ5OFIGJw6aBPb_j3_Dy6MxKaxmPgRA8YzxpVDACYjF4xRdBCsEmqFI8uvCDNm3l",
+    "cid": "7582584807585238159",
+    "fid": "0x885c3bf48081af0d:0x693ac0b54f644c8f",
+    "placeId": "ChIJDa-BgPQ7XIgRj0xkT7XAOmk"
+}

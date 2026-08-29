@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "1101 State Hwy 32, Salem, MO 65560",
+    "latitude": 37.634346199999996,
+    "longitude": -91.5461002,
+    "rating": 3.9,
+    "ratingCount": 1417,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/27-salem-mo/?veh=seo_loc",
+    "phoneNumber": "(573) 729-6151",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWld7zGYh171lpaFymjqwRqM23v7G6JcSiwDW1ADpaPEsGeD1dh_TxyHdCQ3pSnvkiHeqgSmZ3yDQKSOdzLLaQecwl95mnavRRcj1Q4GtQ-T1MRQapLBaJH_wpFDJev5iZ3z8Nczfw",
+    "cid": "1353585673980916802",
+    "fid": "0x87da4023a49c84ab:0x12c8e6ffb6b0b442",
+    "placeId": "ChIJq4ScpCNA2ocRQrSwtv_myBI"
+}

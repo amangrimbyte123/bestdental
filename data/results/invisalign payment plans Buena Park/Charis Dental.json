@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Charis Dental",
+    "address": "200 Central Park S Apt 214, New York, NY 10019",
+    "latitude": 40.766634599999996,
+    "longitude": -73.9798414,
+    "rating": 5,
+    "ratingCount": 103,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://charisdentalnyc.com/",
+    "phoneNumber": "(646) 868-2010",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/charis-dental-175089?LocIdent=399282&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_1wqQASg-RkOoyH8x23mPnw-lo_TjjmZy55qkaFKcXy6ItjkA-entity&rwg_token=AE37R_gwApMp9FW31ez3wHpZxCwvCukhhj2O_wOLQAOeYG8iUXFUQeTPp_uBAeITCy_NkqO4Cw7aq0AQ9qxqdW3Fh2ZB6AhkT4YMoxOy6QqEYqq0Wm3sMlk%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVQievKPsSndUKA7f8VxKvCi25kbJR2KohKtyLzqr5CHVMfptT5FTQVMpYzENw0ZzkbMNS7uidWDjN_KD9Cz8cUDt2sy-G3JkjTBu2UfASLUxqM8IE-FfDLTBnUOkLHSkqvsn5vdZVruwo",
+    "cid": "3164912188856377610",
+    "fid": "0x89c259e67723f845:0x2bec06de0a16a10a",
+    "placeId": "ChIJRfgjd-ZZwokRCqEWCt4G7Cs"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "Porter Dental Group",
+    "address": "135 S Sharon Amity Rd Ste 200, Charlotte, NC 28211",
+    "latitude": 35.1752031,
+    "longitude": -80.79936339999999,
+    "rating": 5,
+    "ratingCount": 487,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.charlottedentalcare.com/",
+    "phoneNumber": "(803) 746-8222",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "http://charlottedentalcare.com/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTn7LI-aY00u7gFiblmxceIq5AzLhVULf72MVQ2OmBP4RFCkGGS_AvpyIy4eX3NDKd5ojbQd5zTHlOHASr7h9pcCT_l2ch_brmXPYtodrx28BHvYHZWsJ9Ft4WVDpvxAMmQnQH",
+    "cid": "18027720031045492590",
+    "fid": "0x8854207cd26bc6cd:0xfa2f53da70a91f6e",
+    "placeId": "ChIJzcZr0nwgVIgRbh-pcNpTL_o"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "1100 Hansel Ave, Florence, KY 41042",
+    "latitude": 39.020260199999996,
+    "longitude": -84.6337846,
+    "rating": 4.1,
+    "ratingCount": 1041,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/florence/1200",
+    "phoneNumber": "(859) 371-7771",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkC4DJYdSbrgr_r5TMhJRtSueTB6T1T-8zIc1MoYJ_LYa0G4xy4zaVuQHaVsiXx96opWVRrnKIt9Wvg20NZdgaxlJgZkxI2XqqBSXSggNjNN3o3dIWn_kO7v69u6nDBz9hjCd4OzolWWZLm",
+    "cid": "1896830125500380452",
+    "fid": "0x8841c7c49545507f:0x1a52e4f305b5b524",
+    "placeId": "ChIJf1BFlcTHQYgRJLW1BfPkUho"
+}

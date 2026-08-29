@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Windham Orthodontics",
+    "address": "25 Indian Rock Rd Ste 14, Windham, NH 03087",
+    "latitude": 42.8061813,
+    "longitude": -71.2958139,
+    "rating": 4.6,
+    "ratingCount": 31,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.windhamorthodontics.com/",
+    "phoneNumber": "(603) 216-1188",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRhOJ8y0kCwsemsTWHQmI3z_i9nQBO686td5c5rSpCM945YabGFt_FTCtxWAEBblf1mVa5y28IPY31NrfxP9uxS4gWeT_nuPTNz8khE801BzZ9wcBMT0ZRbT5DJNxks8W_zhdYlA",
+    "cid": "4197070065597799873",
+    "fid": "0x89e3ac7cf325aa31:0x3a3efcfcd561ddc1",
+    "placeId": "ChIJMaol83ys44kRwd1h1fz8Pjo"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Severns Dentistry & Orthodontics",
+    "address": "3155 Washington Rd, McMurray, PA 15317",
+    "latitude": 40.290715,
+    "longitude": -80.10803,
+    "rating": 3.8,
+    "ratingCount": 12,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.severnsdentistry.com/",
+    "phoneNumber": "(724) 942-8300",
+    "openingHours": {
+        "Thursday": "8:30 AM–8 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-HVbca_4RfZiO8zPQNdLNJ2PmPA_q4afby5zkfFdh2QCLE61AxH5YY5f1cp60b9UAd3I9hXYiod4PJhl-cbllR_Vh9ex_RhhhBppbVixRJo53XvC-RWJXYFq1J_TJyqL7BNAI",
+    "cid": "16541106805136497511",
+    "fid": "0x883455fd783760a7:0xe58dd1002ff51b67",
+    "placeId": "ChIJp2A3eP1VNIgRZxv1LwDRjeU"
+}

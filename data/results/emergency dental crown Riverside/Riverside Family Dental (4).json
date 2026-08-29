@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Riverside Family Dental",
+    "address": "N84 W15865, Appleton Ave, Menomonee Falls, WI 53051",
+    "latitude": 43.1710681,
+    "longitude": -88.1074197,
+    "rating": 5,
+    "ratingCount": 238,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.riversidefamilydentalcare.com/",
+    "phoneNumber": "(262) 251-6980",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.riversidefamilydentalcare.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmXsjLLAjk4ID0jKz8djILgoEYouzM_DKsmmrqkFpvvHoDECxQ10sWyHHIIPaz1a4JuEg9Of0_JNEb-Ha15ZZ7t1MW8EoSiWWdWPX6h7lbVTqUs4EuQ0YSslny64UUrkOSxJDP",
+    "cid": "2804739538963238845",
+    "fid": "0x8804ffd0986e2467:0x26ec6fc023658fbd",
+    "placeId": "ChIJZyRumND_BIgRvY9lI8Bv7CY"
+}

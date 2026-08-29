@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr. Monica S. Mosley PDS",
+    "address": "4045 Riverside Dr, Danville, VA 24541",
+    "latitude": 36.5797004,
+    "longitude": -79.4342803,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist"
+    ],
+    "website": "http://www.danvillepediatricdental.com/",
+    "phoneNumber": "(434) 791-2142",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=11LpAijQEmuYWbrvyiyTSw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=200.33842&pitch=0&thumbfov=100",
+    "cid": "4004221416701511527",
+    "fid": "0x8852b3ec615ce59f:0x3791da29c8814767",
+    "placeId": "ChIJn-VcYeyzUogRZ0eByCnakTc"
+}

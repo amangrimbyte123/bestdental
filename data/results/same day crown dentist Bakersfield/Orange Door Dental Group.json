@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Orange Door Dental Group",
+    "address": "110 N Nappanee St, Elkhart, IN 46514",
+    "latitude": 41.6863812,
+    "longitude": -86.0031575,
+    "rating": 4.8,
+    "ratingCount": 297,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental laboratory",
+        "Periodontist"
+    ],
+    "website": "https://www.orangedoordental.com/",
+    "phoneNumber": "(574) 293-5216",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmB4mNMNo-h5vu_3xmz8TycY_99DOl5UmXIPbQECcXykazbC8e1p8o0aNV5o77KqVX0N3whVlBQqiO7nQ7wbu-a_yJF7KoojFrCCMtq4wQM4MkQ3V6DuhHBKybWIhogZOl8Oq-NGg",
+    "cid": "15203978703653322990",
+    "fid": "0x8816c3521fce1c53:0xd2ff6213abdc40ee",
+    "placeId": "ChIJUxzOH1LDFogR7kDcqxNi_9I"
+}

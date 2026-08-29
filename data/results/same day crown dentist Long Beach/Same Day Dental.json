@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Same Day Dental",
+    "address": "7225 US-31 g, Indianapolis, IN 46227",
+    "latitude": 39.6600386,
+    "longitude": -86.14352919999999,
+    "rating": 4.1,
+    "ratingCount": 3202,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Denture care center",
+        "Walk-in clinic"
+    ],
+    "website": "https://samedaydental.com/",
+    "phoneNumber": "(317) 854-5309",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://samedaydental.com/dentist",
+        "https://book.modento.io/same-day-dental-indianapolis-south-24-hour/g/google-schedule-link?rwg_token=AE37R_hA_GRKxMap5pwk98WSj-t1DvfaVgtZQu2cGJ0o35rJFxF8a4HIdw9Eeis-ZLJTq0ZxyflVbQVw4P61Uq_QAmmAiKZVKqzRXUlM2raqlQliie9aivg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl10OMljVvDWUt2YuiAXVQ_708ht40Lh2Xh4Oi58NXanwTmlcLFOJuTK00w_-Ez4rENY04Zf9gvmnNwx4StB3c1EdafP7qAmdNoV59FKaDrsxGn3L_kcJvO4l1X0U1_P2P-bZ-t",
+    "cid": "14920138448120602922",
+    "fid": "0x886b5c654b05cf0b:0xcf0efade47e0612a",
+    "placeId": "ChIJC88FS2Vca4gRKmHgR976Ds8"
+}

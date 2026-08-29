@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "46 North-South Rd, North Conway, NH 03860",
+    "latitude": 44.017018,
+    "longitude": -71.1064598,
+    "rating": 3.9,
+    "ratingCount": 3132,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2140-north-conway-nh/?veh=seo_loc",
+    "phoneNumber": "(603) 356-0130",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtjh34RCYLOrxDrJai1tneW95awYeKmjMnN9tl8OjRc8eavv60o8UETo-vSpAq6VVhZPJqNJrryycDbjlzYaXZXs0w1wCsLOJLaboG3rCjj9tn-naWNqe6UriZSLP8urYjVDYmwNHkx1Q1",
+    "cid": "7375191840856170647",
+    "fid": "0x4cb30960cab7cd15:0x6659f1e760976097",
+    "placeId": "ChIJFc23ymAJs0wRl2CXYOfxWWY"
+}

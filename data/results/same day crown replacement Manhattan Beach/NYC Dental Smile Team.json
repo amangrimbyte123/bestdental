@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "NYC Dental Smile Team",
+    "address": "933 5th Ave, New York, NY 10021",
+    "latitude": 40.7739656,
+    "longitude": -73.965665,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://nycdentalsmiles.com/",
+    "phoneNumber": "(212) 319-8787",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UuoKo0XUlVlOZvCHLE9wwA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=77.57697&pitch=0&thumbfov=100",
+    "cid": "11086613954411968732",
+    "fid": "0x89c259d7a41cfde1:0x99db90a6f29d38dc",
+    "placeId": "ChIJ4f0cpNdZwokR3Did8qaQ25k"
+}

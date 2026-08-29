@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "2034 Lincoln Hwy E, Lancaster, PA 17602",
+    "latitude": 40.0295594,
+    "longitude": -76.24121319999999,
+    "rating": 3.7,
+    "ratingCount": 7603,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2334-lancaster-pa/?veh=seo_loc",
+    "phoneNumber": "(717) 390-1738",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKCSztNq1B7tYRHR2ThFCOmd35umwLzweiw6AMVttYU2DbGaMydMOAt1l5BDfBWrudqwuo2S_O3v6mJUffDQD2z4RVLlJ60PlljWygl2GswFdM_we-PhwX0n6Yu6bR6ZRm3Ot72K4xqug5",
+    "cid": "5224248377141893080",
+    "fid": "0x89c63b13edeb9f4d:0x4880423841f417d8",
+    "placeId": "ChIJTZ_r7RM7xokR2Bf0QThCgEg"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1901 Tchoupitoulas St, New Orleans, LA 70130",
+    "latitude": 29.9257682,
+    "longitude": -90.06993659999999,
+    "rating": 3.9,
+    "ratingCount": 8020,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5022-new-orleans-la/?veh=seo_loc",
+    "phoneNumber": "(504) 522-4142",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnK3NQ7rrfO0Nm6UuQhbzo8iY4p7Zs-E5pMYG-yJBoW0fLOk1YI9VDw_VqdWtkm3N7kkA8_ls_aqkAclpP7ekoLBTbFvMV4FdRRCat04JmDYqYmvZE7y8oeJRsHi6-N_xNLNCS8ywDDn-0",
+    "cid": "12717417667345280870",
+    "fid": "0x8620a68708faa053:0xb07d57fd1a646f66",
+    "placeId": "ChIJU6D6CIemIIYRZm9kGv1XfbA"
+}

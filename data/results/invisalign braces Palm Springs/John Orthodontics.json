@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "John Orthodontics",
+    "address": "4651 N State Rd 7 #14, Coral Springs, FL 33073",
+    "latitude": 26.2885802,
+    "longitude": -80.2033572,
+    "rating": 5,
+    "ratingCount": 385,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.johnortho.com/",
+    "phoneNumber": "(954) 575-3313",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://johnortho.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWmwzS-xKcpxDVkrV1Z2_FTxIfjtj3FRr9-sBOF0hw7_67CTzXKeRVzu7oIe4AJkceYYvla1erqqczI1s5ai0vGgBX-lpgMCrpUmzwLq1VLFsebxHuY8IiLTjD0KohcmCDR5Et",
+    "cid": "12647039988293791622",
+    "fid": "0x88d91b4414dfd2ff:0xaf834fdcca696f86",
+    "placeId": "ChIJ_9LfFEQb2YgRhm9pytxPg68"
+}

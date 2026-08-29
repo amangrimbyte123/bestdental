@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "TriMark Dental Clinic",
+    "address": "2130 Kennedy Rd, Janesville, WI 53545",
+    "latitude": 42.7090543,
+    "longitude": -89.0053882,
+    "rating": 3.8,
+    "ratingCount": 36,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.trimarkdental.com/",
+    "phoneNumber": "(608) 752-7452",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:15 AM–6 PM",
+        "Tuesday": "7:15 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNLar0fCWnr4_x3-YS706pn-JDdvdrv1snhnNZh9LcCM_A7WeF0rFU_2jtB0u_koqoMj-JaAimkxFGBzHZTAMZv7weF4Nanb3rwBJQN-QO2uiq_m2QnGTQ_dXC2VKEQGECn559ILHwWGk",
+    "cid": "14534234890482921176",
+    "fid": "0x880610a430c664ad:0xc9b3f9a09152aed8",
+    "placeId": "ChIJrWTGMKQQBogR2K5SkaD5s8k"
+}

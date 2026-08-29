@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Chevy Chase Dental Center",
+    "address": "5406 Connecticut Ave NW Suite 102, Washington, DC 20015",
+    "latitude": 38.9614384,
+    "longitude": -77.0739095,
+    "rating": 4.9,
+    "ratingCount": 402,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.chevychasedentalcenter.net/",
+    "phoneNumber": "(202) 362-3353",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.chevychasedentalcenter.net/",
+        "https://nexhealth.info/book/appt/1-bethesda-dental-center?lid=319140&rwg_token=AE37R_hvmgYoBwyBzaCVF4vZf5iC9Z4I4KSoW9YF30rOKcuCCSm3PL-rvw443xAb6JaNvkcbGECkv3mHuRDhyVine5a-R7BWAw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkx4B4P434u6nq-Wctm0N0J9NFHaVeL8j_br6ZtwJb0aZ8OPbcY1FuTIBP6sBlccrK44KMutS61xc7Oc05FPL24k9nSCXAU6mPZONMeQd_lhvpu5wkpRi_sNgBTEhKAyxbpT86z",
+    "cid": "12213506126974398616",
+    "fid": "0x89b7c9bca98613bf:0xa97f171cd05db098",
+    "placeId": "ChIJvxOGqbzJt4kRmLBd0BwXf6k"
+}

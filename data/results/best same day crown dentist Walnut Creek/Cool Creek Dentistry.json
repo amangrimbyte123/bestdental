@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Cool Creek Dentistry",
+    "address": "1040 N Rangeline Rd Ste B, Carmel, IN 46032",
+    "latitude": 39.9911099,
+    "longitude": -86.1277298,
+    "rating": 4.7,
+    "ratingCount": 563,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Denture care center"
+    ],
+    "website": "https://www.coolcreekdentistry.com/",
+    "phoneNumber": "(317) 846-3436",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=8209&elid=8000000000826&rwg_token=AE37R_gDmtGlPaKttIZySvF522KnU9-6DuBbtx5vPKv8nTcjDzrS3QDx98AtgbTfyuMMEz4vWTZNPTk99lh4j8DONMHQB22oMQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkw35hh00sJOObYBBU_sfHt6kzdeF7oZSon7T0Rclw1jE_gOMVSt_Hh37uplC-OktiVDaAwCiForjmxUOpFtRC85yGcKE1uOMQTw9h-fB6j5YZdlwFz7qBlV9KWVg-0yJXhNTudyeQutF9F",
+    "cid": "12144053362101318244",
+    "fid": "0x8814add1a9cf000f:0xa8885830dd6ff264",
+    "placeId": "ChIJDwDPqdGtFIgRZPJv3TBYiKg"
+}

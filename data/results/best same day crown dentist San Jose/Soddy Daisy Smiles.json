@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Soddy Daisy Smiles",
+    "address": "9759 Dayton Pike, Soddy-Daisy, TN 37379",
+    "latitude": 35.245776899999996,
+    "longitude": -85.18882239999999,
+    "rating": 4.7,
+    "ratingCount": 131,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.soddydaisysmiles.com/",
+    "phoneNumber": "(423) 332-5275",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–3:30 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://d1.patientconnect365.com/Portal/Index/d12d2765417841d8b5cf2f46c2179d39/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLtZN4J6zZoEr-k9KhjQoxYOYWthRukZoZXGkrzpACq5g9055aUuZbX-qphiZ-oLFnqTF0wC5lrkZicQiph4UN7NCs81vCHllOSLWpnokSv9eemfICftpu2vI0VaJLJhn4nsO0ATKxOf0",
+    "cid": "14570956187137507666",
+    "fid": "0x88608c29eba9f85f:0xca366f73b41c8152",
+    "placeId": "ChIJX_ip6ymMYIgRUoEctHNvNso"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart",
+    "address": "161 Centereach Mall, Centereach, NY 11720",
+    "latitude": 40.8630257,
+    "longitude": -73.0812935,
+    "rating": 4,
+    "ratingCount": 5218,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2286-centereach-ny?veh=seo_loc",
+    "phoneNumber": "(631) 467-4825",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRuQhV5NHMC4cP7rBm0veWPAHXY--qeKvpf7Zh3_9_oIGeQw0w5d4z2UBD6ZnSthQI8l1gJIiJsXI_gr4ZxMBPksOPqhIlVByu_4G857FpD9bBx-yy2FbC-cL1obgww83RFRJ9",
+    "cid": "17742719889955928483",
+    "fid": "0x89e8477aaaaaaaeb:0xf63acdbc2614b9a3",
+    "placeId": "ChIJ66qqqnpH6IkRo7kUJrzNOvY"
+}

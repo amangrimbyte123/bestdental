@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Clinica Dental Lam",
+    "address": "C. 3, Provincia de Guanacaste, Liberia, Costa Rica",
+    "latitude": 10.6311106,
+    "longitude": -85.4366091,
+    "rating": 4.9,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "http://www.clinicadentallam.com/",
+    "phoneNumber": "+506 7265 1855",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYwsyf832uhjy5m3BVqk0iMg9wtvllhenjIqQVH7tZ7Og1nQ7QwAroe0IvSHPgh10pG3ZYyYIoXhqs_EaG2NABXm79ubDbGajoPafbyZ53CZUL5HebtJkiuujEX28nkF0u4w2R",
+    "cid": "10814931720347406207",
+    "fid": "0x8f7562d55b9a5b83:0x96165b1985694f7f",
+    "placeId": "ChIJg1uaW9VidY8Rf09phRlbFpY"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Whole Foods Market",
+    "address": "340 River St, Cambridge, MA 02139",
+    "latitude": 42.361007099999995,
+    "longitude": -71.1139362,
+    "rating": 4.4,
+    "ratingCount": 1291,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Deli",
+        "Fresh food market",
+        "Health food store",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Supermarket",
+        "Wine store"
+    ],
+    "website": "https://www.wholefoodsmarket.com/stores/riverstreet?utm_source=google&utm_medium=organic&utm_campaign=listings",
+    "phoneNumber": "(617) 876-6990",
+    "description": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4tgbfWEsmh0q9GwVkZ5-DiwwHRfvfN4Y5e3c5EVw1MJTcM1YgLnYpmdt3A_nGPsgQXbjDGL8A13uJSHKTqI2b3j_qOrbrlQg3F9ytl_xXB0ANIvpqxlhxWdihFmmisDOelUdbfRqQqaCW",
+    "cid": "7700832420368009884",
+    "fid": "0x89e37758a14de289:0x6adeda491ad8ca9c",
+    "placeId": "ChIJieJNoVh344kRnMrYGkna3mo"
+}

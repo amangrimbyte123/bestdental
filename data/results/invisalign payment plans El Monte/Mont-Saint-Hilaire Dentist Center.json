@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Mont-Saint-Hilaire Dentist Center",
+    "address": "77 Bd Sir-Wilfrid-Laurier #100, Mont-Saint-Hilaire, QC J3H 3N3, Canada",
+    "latitude": 45.5634661,
+    "longitude": -73.19670789999999,
+    "rating": 4.8,
+    "ratingCount": 74,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "http://www.cdmsh.ca/",
+    "phoneNumber": "+1 450-464-5535",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "http://cdmsh.ca/nous-joindre"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7M5eR8vksRK4jlKEyLfShQBzvRf-GmzNTJkpKVXu9vbLx0Iiti7j_NotKT8R7dBy52QY-Qi4u5GXcKeBG1wTqdTGAbiUs3INOfd328Oy70-FpfEywUQl-FoFuplcoTgTd_AiCTS0mZ_3q",
+    "cid": "7725930927481389082",
+    "fid": "0x4cc9ab271fb47a55:0x6b38053eabbb801a",
+    "placeId": "ChIJVXq0HyeryUwRGoC7qz4FOGs"
+}

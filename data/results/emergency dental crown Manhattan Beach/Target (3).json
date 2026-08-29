@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "615 10th Ave, New York, NY 10036",
+    "latitude": 40.7610976,
+    "longitude": -73.9946379,
+    "rating": 3.5,
+    "ratingCount": 337,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/manhattan-hells-kitchen/3268",
+    "phoneNumber": "(212) 389-1418",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLoXNXvHW3izoLViXSNptwPNGVDUakcp7rVtefDHy07a-fqbxvVQ-1HSHHFYT1LSuYQR4RW0SbON_7Ms-FqJ_InRZ2WCWuDheJO_iA_ENm4jle9x54gC24bSHQr80MwlT3z7FqDJvKaFJf",
+    "cid": "1247955634258633019",
+    "fid": "0x89c2590b97dd0d3d:0x1151a109936ee13b",
+    "placeId": "ChIJPQ3dlwtZwokRO-FukwmhURE"
+}

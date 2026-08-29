@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Superior Dental Care Inc",
+    "latitude": 39.410213399999996,
+    "longitude": -85.04495399999999,
+    "rating": 2.4,
+    "ratingCount": 47,
+    "type": "Dental insurance agency",
+    "types": [
+        "Dental insurance agency",
+        "Service establishment",
+        "Health insurance agency",
+        "Insurance agency",
+        "Insurance company",
+        "Wellness program"
+    ],
+    "website": "http://www.superiordental.com/",
+    "phoneNumber": "(800) 762-3159",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "cid": "13483243280197954141",
+    "fid": "0x88408fa20f1c635d:0xbb1e1a53785f2a5d",
+    "placeId": "ChIJXWMcD6KPQIgRXSpfeFMaHrs"
+}

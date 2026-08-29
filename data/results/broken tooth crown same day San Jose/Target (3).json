@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "200 Passaic Ave, Kearny, NJ 07032",
+    "latitude": 40.760422,
+    "longitude": -74.1584278,
+    "rating": 3.4,
+    "ratingCount": 229,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/kearny/2881",
+    "phoneNumber": "(201) 428-9610",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxWhikIWfB7sR2zb7tYDK6tmKRNDu9F-57kI1YM3ouBSODqHNwTFRw81C6bpgoHyK0AoA7LqOPklwdq759fe4wN9MF6hXbXLrpFxyqj0toc454nkWbY9_mIEwDU__G1CFBqKfwVTjQQUU",
+    "cid": "10639812696820451555",
+    "fid": "0x89c255eab350e16f:0x93a835468eac88e3",
+    "placeId": "ChIJb-FQs-pVwokR44isjkY1qJM"
+}

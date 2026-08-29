@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "St. Johnsbury Dental Associates",
+    "address": "1 Place Notre Dame, St Johnsbury, VT 05819",
+    "latitude": 44.4197292,
+    "longitude": -72.0183785,
+    "rating": 4.4,
+    "ratingCount": 378,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.stjdental.com/",
+    "phoneNumber": "(802) 748-9357",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/saint-johnsbury-dental-associates?lid=109861&rwg_token=AE37R_iNn-dDIhH2cKOVZeiw_DbBmG37omciyF3MinTbqfjU2E0Hu670bHQEDa9F4NYXBtPPt8WGLuwy-b8_90-V7w6Y2-6F6w%3D%3D",
+        "https://app.nexhealth.com/appt/saint-johnsbury-dental-associates?atid=225227"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnt6SfUtEW61sYE9Rl5Tlqkp9VA57HHyAgufxNgZruPdrWhqiR2wjWuCVFj55Zj99h5lASW9UxAn8srr1-6hVcLqnaU6BIW0ZvBysHf8JQQckSEweqPuOR5INn-ymu6lR1JIuCT",
+    "cid": "5692647166937655718",
+    "fid": "0x4cb446242d31677b:0x4f00586ff8f3e9a6",
+    "placeId": "ChIJe2cxLSRGtEwRpunz-G9YAE8"
+}

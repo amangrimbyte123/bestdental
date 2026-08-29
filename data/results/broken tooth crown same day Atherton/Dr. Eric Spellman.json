@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Dr. Eric Spellman",
+    "address": "16 N Chatsworth Ave, Larchmont, NY 10538",
+    "latitude": 40.9346399,
+    "longitude": -73.76194989999999,
+    "rating": 5,
+    "ratingCount": 16,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://drericspellman.com/",
+    "phoneNumber": "(914) 315-4446",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEStFeQx4aR5nutwleW7xIQHVX1Kn3wunEI9yqzzkIhygFB5-neZH7IpzwKVPRhO9LmcqcprE7WbA_QkOJQCPUh2XOGHaobsTTkCeqcezFxi6PKdDzKiVSP52qDc4_tuoysTBVAA",
+    "cid": "6339409910627119755",
+    "fid": "0x89c29210dde2fb17:0x57fa1bb9e085328b",
+    "placeId": "ChIJF_vi3RCSwokRizKF4Lkb-lc"
+}

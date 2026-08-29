@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Bayside Dentistry",
+    "address": "490 West Street N, Orillia, ON L3V 5E8, Canada",
+    "latitude": 44.6262,
+    "longitude": -79.4337425,
+    "rating": 4.9,
+    "ratingCount": 272,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "https://baysidedentistryorillia.com/",
+    "phoneNumber": "+1 705-242-4675",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnchluI0YjjOmmFwGAin3_UOJcTA79FRlJ1h8BQ9takdCz6j7DkOr-T93lO3ZvltadyoWBTfnWzrzkEMGnZWGLUtPPOreKY8aWXyWPGhjCFSDNNJVhDNMXR45HqddqCLQjqyjQ",
+    "cid": "12345794887872153878",
+    "fid": "0x4d2aa92836eceaa1:0xab55130a29740916",
+    "placeId": "ChIJoersNiipKk0RFgl0KQoTVas"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "John Miller DDS",
+    "address": "399 Tequesta Dr #104, Tequesta, FL 33469",
+    "latitude": 26.9590854,
+    "longitude": -80.0962753,
+    "rating": 4.9,
+    "ratingCount": 322,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://inletdentistry.com/",
+    "phoneNumber": "(561) 746-4004",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBHlkYjZYAAt6b0uOMMMZMpl5HUtkBCwvQCKmu-P5wCQmDceMb1B-zZvhWOt06X_gtj1ERBRYleJcUgLrNppo40Axz7h-WOXSdzg0Ltnh1OT_5Q_5qRmjS8nwVnqkbCX38QVMJ",
+    "cid": "2912069395713200628",
+    "fid": "0x88df29d688884091:0x2869bfafc4c591f4",
+    "placeId": "ChIJkUCIiNYp34gR9JHFxK-_aSg"
+}

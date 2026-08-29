@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Gregson & Associates Dentistry",
+    "address": "3812 Ridgelake Dr #300, Metairie, LA 70002",
+    "latitude": 30.0177192,
+    "longitude": -90.1531906,
+    "rating": 5,
+    "ratingCount": 440,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://gregsondentistry.com/",
+    "phoneNumber": "(504) 849-0190",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmnvHLvn8t9mBDWBS1KZ1rXx2NuHVQAub3A24j4cQtyg32LYUOYei_jFL2b9fRRKt1DOx-gdOjxi7bIo6d69yVnTr64Da11q7Yi4CwVYJ3CGRN8j-jYHOmW4VFJKmQBKQ3TvZU15w",
+    "cid": "3175241868164096677",
+    "fid": "0x8620b02b74731b11:0x2c10b9a7ebde62a5",
+    "placeId": "ChIJERtzdCuwIIYRpWLe66e5ECw"
+}

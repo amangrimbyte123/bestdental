@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1900 Cunningham Dr, Hampton, VA 23666",
+    "latitude": 37.0408875,
+    "longitude": -76.3787577,
+    "rating": 3.7,
+    "ratingCount": 6715,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1631-hampton-va/?veh=seo_loc",
+    "phoneNumber": "(757) 826-6377",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldaEpC7FuHhlNOFO9dXV-G8LvFr7Yw4-xnU_ceEMMjPj0y3iDM3CpwYzRgqxEDWmeVll_5J5aV4NDlxRypPVjhix58vcWCXBnJ22nr1NwAaAGNRDoQfT2fwq5zh5ExsPSU5JQ",
+    "cid": "683635222555348317",
+    "fid": "0x89ba8369f6d134b3:0x97cc29ce45b4d5d",
+    "placeId": "ChIJszTR9mmDuokRXU1b5JzCfAk"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "3706 Diann Marie Rd, Louisville, KY 40241",
+    "latitude": 38.300152499999996,
+    "longitude": -85.5455743,
+    "rating": 3.9,
+    "ratingCount": 4177,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/526-louisville-ky/?veh=seo_loc",
+    "phoneNumber": "(502) 326-9166",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGa98nPOI6sh9W4jXLhO39xooEJXkYyKR44JFH2o2ZaC-BIw49ujpAf57iHMhS9I2vtvZdgQj2tensaOH3dTwaqOGeOWKSzOkYuuFLl6kWdIsCivmdQMQ-mnjRyQ4Hq68stDy00A",
+    "cid": "2597694512736630645",
+    "fid": "0x88699e95cdb78e81:0x240cdd656aa5f775",
+    "placeId": "ChIJgY63zZWeaYgRdfelamXdDCQ"
+}

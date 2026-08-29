@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "5245 Rangeline Service Rd, Mobile, AL 36619",
+    "latitude": 30.5935642,
+    "longitude": -88.1628558,
+    "rating": 3.8,
+    "ratingCount": 6819,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/866-mobile-al/?veh=seo_loc",
+    "phoneNumber": "(251) 666-7972",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIlURN7JWvDx5b9WwEHp51nYdRMag-o2dRRAbldToE5wQKu_UEL_l-6MnA1VbxURmpiLOEeIAJ6Fg_moEug16vYUmTWh2p77B0RN5SK9hB22oh6ePUw0Oky5UK5H57IHoLDV6hZg",
+    "cid": "6484565010780385846",
+    "fid": "0x889a4a5378b04d31:0x59fdcd85467df236",
+    "placeId": "ChIJMU2weFNKmogRNvJ9RoXN_Vk"
+}

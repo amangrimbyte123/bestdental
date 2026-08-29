@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Happy Tails Veterinary Hospital",
+    "address": "4499 Mountain Rd, Pasadena, MD 21122",
+    "latitude": 39.108150099999996,
+    "longitude": -76.4954498,
+    "rating": 4.3,
+    "ratingCount": 210,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.happytailsvethospital.com/",
+    "phoneNumber": "(410) 437-7514",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLs-xrAXHm_oWY5qzdNvTJ2giET-6nf6OYmY2-lFlCOm_KGmFnvqxhOtup-gQXF6BVyIe586192UZjjuXvo0TX1QbneqrPcWMFqr6NWwZdj9TmN19Z-0_pzJvMuaO3v2SokJtd",
+    "cid": "12414041001203554076",
+    "fid": "0x89b7f8d39df0ea93:0xac478884a7df571c",
+    "placeId": "ChIJk-rwndP4t4kRHFffp4SIR6w"
+}

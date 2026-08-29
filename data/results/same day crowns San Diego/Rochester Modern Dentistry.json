@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Rochester Modern Dentistry",
+    "address": "1202 Walton Blvd. Ste. 204, Rochester Hills, MI 48307",
+    "latitude": 42.6825756,
+    "longitude": -83.1507828,
+    "rating": 4.8,
+    "ratingCount": 307,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "https://rochestermoderndentistry.com/",
+    "phoneNumber": "(248) 651-2273",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/smile_partners_usa?lid=71960",
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=71960&rwg_token=AE37R_j0-5EU0Wv3gX_-wlKU3ugjAhFctfAtFSwlNsoQFRMoHfNHTkgU4oHssuwrAgcV3bGEfety_GfyQiaWdQGbrBlSdyfmMA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmN56jC79L8QgnD4GwhKQeXKw_LiS3XtJCI2I1-LiKfzUNm7h0iwoCG39K6hOwSunLf8fPFX3TK2u9Onu4wNUC74Kp4P5JawmcG56h1bma7S3qoA93eo5ZpSEBnuzY0Ggfu3TVE5iOE5iE",
+    "cid": "3612923369443687552",
+    "fid": "0x8824e9ed9775087b:0x3223aea99465fc80",
+    "placeId": "ChIJewh1l-3pJIgRgPxllKmuIzI"
+}

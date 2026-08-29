@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "3450 4th St SW, Mason City, IA 50401",
+    "latitude": 43.1502468,
+    "longitude": -93.25317679999999,
+    "rating": 4.2,
+    "ratingCount": 489,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mason-city/804",
+    "phoneNumber": "(641) 423-8335",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4uGb2nm56GzRP9DVGvZP9AU6tnZnKf1b8rYMmAe4ZU3HT_7gAdXxhM_GROZFtvus9DRdanaiCSReOlDnm4B2Stwod31TxtzbTbp7c7AV_3p8b3ZnJY8xWhj4oyEhWQjcOGpMClg",
+    "cid": "11572618088149449284",
+    "fid": "0x87f107ddc5fd4e4f:0xa09a32d639687a44",
+    "placeId": "ChIJT079xd0H8YcRRHpoOdYymqA"
+}

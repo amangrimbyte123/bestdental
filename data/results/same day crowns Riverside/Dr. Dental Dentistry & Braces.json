@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "241 Lincoln Ave, Haverhill, MA 01830",
+    "latitude": 42.7629398,
+    "longitude": -71.037905,
+    "rating": 4.6,
+    "ratingCount": 543,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/",
+    "phoneNumber": "(978) 469-9200",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/drdental/l,2467,h:y",
+        "https://nexhealth.info/book/appt/drdental?lid=2467&rwg_token=AE37R_igDw9_V5IC6OryO7Mp8HJLOLnHf5sidcpzvWFwsj7mrl8pfWkELhRt3jLVweiLlJcxs7eOgELHTraEXqfd4TcaE9CqOg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXeLVGZyr8tOZkblwbNDMXZdoJC4_3shZK-c-1LzNBnmKBUU8XDbkv55Mwn3F-6ZbllVAgeYeae1WjF_NPYoosdcZ60k7lry8kN0wpLflXvC6wpO-koomrwjFrzbXHbEaAHsen",
+    "cid": "7281550221318641644",
+    "fid": "0x89e30302c3f39edb:0x650d4358d3dd57ec",
+    "placeId": "ChIJ257zwwID44kR7Ffd01hDDWU"
+}

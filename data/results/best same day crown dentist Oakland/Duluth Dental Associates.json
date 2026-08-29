@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Duluth Dental Associates",
+    "address": "3415 Duluth Hwy #120, Duluth, GA 30096",
+    "latitude": 34.0000134,
+    "longitude": -84.14162449999999,
+    "rating": 5,
+    "ratingCount": 83,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://duluthdentalassociates.com/",
+    "phoneNumber": "(678) 417-7709",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "2627084942365706978",
+    "fid": "0x88f5a2885321de23:0x247547d6107c4ae2",
+    "placeId": "ChIJI94hU4ii9YgR4kp8ENZHdSQ"
+}

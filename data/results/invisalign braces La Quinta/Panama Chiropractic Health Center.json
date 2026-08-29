@@ -1,0 +1,39 @@
+{
+    "position": 5,
+    "title": "Panama Chiropractic Health Center",
+    "address": "Plaza Guadalupe, C. 50, Panamá, Provincia de Panamá, Panama",
+    "latitude": 8.991812,
+    "longitude": -79.5100286,
+    "rating": 4.5,
+    "ratingCount": 141,
+    "type": "Chiropractor",
+    "types": [
+        "Chiropractor",
+        "Doctor",
+        "Kinesiotherapist",
+        "Osteopath",
+        "Physical rehabilitation center",
+        "Physical therapist",
+        "Physical therapy clinic",
+        "Specialized clinic",
+        "Wellness center"
+    ],
+    "website": "https://www.panamaquiropractico.com/",
+    "phoneNumber": "+507 6991-1816",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://panamaquiropractico.com/cronograma"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkzAZaxI9Z1mB3f1izAJlQcp35lClbpdxrV1Z_oLKJMBioPpBlKzJMPbedpY9_rR87epZNRNyhyV1vy53WVOgZLFvL8OFW599w4Ww_D3Gqm90Q_vkwq7aKoYwtt8xYNL44ZDTr8Q",
+    "cid": "11275143319913451468",
+    "fid": "0x8faca8e1f73a3e45:0x9c795b1c770f4fcc",
+    "placeId": "ChIJRT469-GorI8RzE8PdxxbeZw"
+}

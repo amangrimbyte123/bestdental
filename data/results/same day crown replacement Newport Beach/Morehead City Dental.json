@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Morehead City Dental",
+    "address": "218 Professional Cir, Morehead City, NC 28557",
+    "latitude": 34.728097999999996,
+    "longitude": -76.75426399999999,
+    "rating": 4.8,
+    "ratingCount": 86,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://moreheadcitydentalnc.com/",
+    "phoneNumber": "(252) 726-2360",
+    "openingHours": {
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–1 PM, 2–5 PM",
+        "Tuesday": "8:30 AM–1 PM, 2–5 PM",
+        "Wednesday": "8:30 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://d1.patientconnect365.com/Portal/Index/8717b10d39f74d2188fb572146248299/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwmSh0kVEU-XvUXqxA5aggBq1LpHCKqozDWJR-87lZoAs5rGaHx0Y1xNIbXdQk9C7_cJreNxV24utrzy-Rd_tyUBDhEtJliPMwLmA8ewmCfnuMPQN-j8PFFOCRRexhauo9N1JTtUj3QEs",
+    "cid": "17452713792022235226",
+    "fid": "0x89a893c049904665:0xf2347eb9b40bc85a",
+    "placeId": "ChIJZUaQScCTqIkRWsgLtLl-NPI"
+}

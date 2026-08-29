@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1710 Apple Glen Blvd, Fort Wayne, IN 46804",
+    "latitude": 41.0700887,
+    "longitude": -85.2030044,
+    "rating": 3.9,
+    "ratingCount": 4615,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1804-fort-wayne-in/?veh=seo_loc",
+    "phoneNumber": "(260) 436-0113",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcWXEjMVIfAIOSuSni55mRkYPkpS9Zu9ajMAaAQ0rn1Fa_qe3EeLa2rvAmRPgvQ9ytikOXXV8tuFb4jtvRKLZz48K1HcwROhJY--oY4bm1FGPxRGOLWsnPlRTTpbcU7nUp-v8x",
+    "cid": "4368943930753644362",
+    "fid": "0x8815e690160c7cb3:0x3ca19b5b7c2b774a",
+    "placeId": "ChIJs3wMFpDmFYgRSncrfFuboTw"
+}

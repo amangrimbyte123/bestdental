@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "Gramercy Dental Center",
+    "address": "118 E 19th St, New York, NY 10003",
+    "latitude": 40.736998,
+    "longitude": -73.986974,
+    "rating": 4.6,
+    "ratingCount": 673,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center"
+    ],
+    "website": "https://gramercydentalcenter.com/",
+    "phoneNumber": "(332) 529-5689",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/underbitedental?lid=23542&rwg_token=AE37R_jhtWiCpnwuwhAxCfwH43NnkfBo1Xr4FBZ_ZiHhTSCtVvAk0mGWGzDIXM_U0qY53VxUS94tdYPQtyoF8Uxy5ry3E-z-k-Au_bjeaiAULoQ7AAmCVs8%3D",
+        "https://app.nexhealth.com/appt/underbitedental?lid=23542"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnm68CxDYuK3PBpqesjg8JU5DwvgzPNbsmoGVhsuq0g7jKePIrPEsw-pHKIvw_HK44-EfhzBrXGIX_Wg88yWcJmuHktEJYdUddqE3aUlNuLuCWcjOKc34aJnBej7ocYpqeu8V2EYWdNSnBu",
+    "cid": "1513444035886883141",
+    "fid": "0x89c259a1c7248823:0x1500d5550278a145",
+    "placeId": "ChIJI4gkx6FZwokRRaF4AlXVABU"
+}

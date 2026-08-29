@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Jonathan K. Davis, DDS",
+    "address": "1901 S Main St, Findlay, OH 45840",
+    "latitude": 41.016959899999996,
+    "longitude": -83.6496805,
+    "rating": 4.9,
+    "ratingCount": 74,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "https://www.findlay.dentist/",
+    "phoneNumber": "(419) 423-4011",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlR_bfbjTUGpXxDAU01NZ_AT5GXlnMbJO5GPmpHAVeZrheOz8tzP_cJwatt8LamP3Dd63KMzh1KD5KH6NchiPPAMHVrQVQXaJ6mzC3ZyH4CMvJ6Kk8AGSPEVZuHR56-Yl34S7k",
+    "cid": "2655378880570360653",
+    "fid": "0x883eac71935229bd:0x24d9cd05e878834d",
+    "placeId": "ChIJvSlSk3GsPogRTYN46AXN2SQ"
+}

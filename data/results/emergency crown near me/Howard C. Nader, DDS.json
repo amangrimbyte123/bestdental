@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Howard C. Nader, DDS",
+    "address": "200 Allegheny River Blvd, Oakmont, PA 15139",
+    "latitude": 40.5141704,
+    "longitude": -79.8428218,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.oakmontfamilydentists.com/",
+    "phoneNumber": "(412) 828-3311",
+    "openingHours": {
+        "Tuesday": "12–8 PM",
+        "Wednesday": "9 AM–4:30 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HUbNFDi5WlaJiDwy9KXwow&cb_client=search.gws-prod.gps&w=80&h=92&yaw=93.42046&pitch=0&thumbfov=100",
+    "cid": "9308711832756048151",
+    "fid": "0x8834934daf78c507:0x812f30179be65117",
+    "placeId": "ChIJB8V4r02TNIgRF1HmmxcwL4E"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Dr. Sameh M. Kassem",
+    "address": "19490 Sandridge Way, Lansdowne, VA 20176",
+    "latitude": 39.0769758,
+    "longitude": -77.48188379999999,
+    "rating": 5,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.riversidefamilydental.com/",
+    "phoneNumber": "(703) 729-7447",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzyWfiHi2XXqWP3qTMY5PGhMUNnpA85vXq4TVSegCv-Cnt8mpQo6JgLZ8iQKJSBoYdKFjuzfTMiO0R5SDey00jhhcdwztpeM-HDWxjvfksVt6-q5G-5RBgUvY9I9pfgOWQgFcYxA",
+    "cid": "2773305700230953310",
+    "fid": "0x89b63c09be22e829:0x267cc2d73bd4f95e",
+    "placeId": "ChIJKegivgk8tokRXvnUO9fCfCY"
+}

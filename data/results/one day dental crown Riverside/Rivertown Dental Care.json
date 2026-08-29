@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Rivertown Dental Care",
+    "address": "2514 Warm Springs Rd, Columbus, GA 31904",
+    "latitude": 32.5006643,
+    "longitude": -84.9541654,
+    "rating": 4.9,
+    "ratingCount": 3116,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.rivertowndentalcare.com/",
+    "phoneNumber": "(706) 229-6081",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGP0Qo-r1m6MjO-WN3guGq5hmW07fLM02WmvIF-Lzm5oyxEoH0Q5L-gnNdmbq_JfJHlKauWDjPidg5PwR6s5q_dmModDAgSYTL1XlIqn0WkQlueum0-1V9TCofCqTukww6JjPxkg",
+    "cid": "2568677555298972147",
+    "fid": "0x888cccc6e67e60e7:0x23a5c6a08a1d31f3",
+    "placeId": "ChIJ52B-5sbMjIgR8zEdiqDGpSM"
+}

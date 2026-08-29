@@ -1,0 +1,26 @@
+{
+    "position": 14,
+    "title": "Paradigm Dental",
+    "address": "3201 Aerial Way, Brooksville, FL 30067",
+    "latitude": 28.4795749,
+    "longitude": -82.47965429999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-B6KOLnmaoio77HuMzaYnw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=258.4371&pitch=0&thumbfov=100",
+    "cid": "11585034086469078628",
+    "fid": "0x88e81e08df281465:0xa0c64f1f1ac80e64",
+    "placeId": "ChIJZRQo3wge6IgRZA7IGh9PxqA"
+}

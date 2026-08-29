@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "8300 E 96th St, Fishers, IN 46037",
+    "latitude": 39.929226799999995,
+    "longitude": -86.0217234,
+    "rating": 3.8,
+    "ratingCount": 5633,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1557-fishers-in/?veh=seo_loc",
+    "phoneNumber": "(317) 578-4336",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLyeQctexcl6cH5HfYvPV6yvidqfUGre4cjxenzndSZNLOo-rnXx7mHV_TGnvL_0bCUq5nQhwdUUkU6bVc-gyYgON4L1-fVX95D_0_Gd5lIK2qJWBYyPl_cd43fcSXNJzFF70h-Efw1Okv",
+    "cid": "15094185505895999561",
+    "fid": "0x8814b35c90723b45:0xd17951bec4c7e849",
+    "placeId": "ChIJRTtykFyzFIgRSejHxL5RedE"
+}

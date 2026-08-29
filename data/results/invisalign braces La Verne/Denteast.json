@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Denteast",
+    "address": "540 N Andrews Ave Ste 101, Fort Lauderdale, FL 33301",
+    "latitude": 26.129223399999997,
+    "longitude": -80.1434471,
+    "rating": 5,
+    "ratingCount": 126,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.thedenteast.com/",
+    "phoneNumber": "(954) 669-1577",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "11:30 AM–6:30 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://thedenteast.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_Eeyx_DlNCh6bt9lfgLwlBRBUCQBPlN1LSDyhgFHZkE2gPbn6pDmbmFu91ZBVaig1Dh4e9RtCM7k3munHzm2xPqjLZg6LB8Mz-uVHuh8wQLLnvsPrEKzv5S2gX2N_42TcYhrRdXOMTbsW",
+    "cid": "13668991681103996609",
+    "fid": "0x88d90129cdd81971:0xbdb2038335f926c1",
+    "placeId": "ChIJcRnYzSkB2YgRwSb5NYMDsr0"
+}

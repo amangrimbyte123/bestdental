@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Dr. Alex Shalman",
+    "address": "44 W 10th St #1A, New York, NY 10011",
+    "latitude": 40.7341015,
+    "longitude": -73.9975798,
+    "rating": 4.8,
+    "ratingCount": 16,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.shalmandentistry.com/dentist-alex-shalman-dds/",
+    "phoneNumber": "(212) 658-1093",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/alex-shalman"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2vhbajOUuoTPsBSkNRUJ6130TUwVDVBfzsNXZ73CarEQuxnR1_IGtRGuJq30yNJSd4EpBv4zX2FMN2muh2vY9zGB0npECh1bQoid5ozx5Xcs58VXoYCqI7MUpzFaxZQexVt1C",
+    "cid": "8391292615175121499",
+    "fid": "0x89c259971dbbffff:0x7473dc2caddf2a5b",
+    "placeId": "ChIJ__-7HZdZwokRWyrfrSzcc3Q"
+}

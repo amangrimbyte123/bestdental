@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Grupo Dental Ayala Del Rio",
+    "address": "M10 Av. el Conquistador Suite 201, Fajardo, 00738, Puerto Rico",
+    "latitude": 18.3349087,
+    "longitude": -65.657429,
+    "rating": 3.7,
+    "ratingCount": 54,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 787-860-4223",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFijALSU_Df_TkVMMxNKsoDRmlsar6s5emwqxzfP_BKqz52qlDKr_9h9h3rDBMW4wPKMzy6CR6V2HMkvJtBSHjceb-WyArZVTN-WfuuDduqiEBG16VY2n294gPJUDIBqlHcqdC4Q",
+    "cid": "5088517138298391665",
+    "fid": "0x8c049785b20b2925:0x469e0b608dc34c71",
+    "placeId": "ChIJJSkLsoWXBIwRcUzDjWALnkY"
+}

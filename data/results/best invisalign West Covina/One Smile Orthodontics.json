@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "One Smile Orthodontics",
+    "address": "6225 Brandon Ave #170, Springfield, VA 22150",
+    "latitude": 38.7836996,
+    "longitude": -77.18074299999999,
+    "rating": 4.9,
+    "ratingCount": 154,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.onesmileortho.com/",
+    "phoneNumber": "(703) 451-3900",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onesmileortho.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQWlchA0xKnsrdPrNZ_9cXWu59aRQnBgs3SCaxfMjnLbXwfWciRRQrb4fixjMJUV_sUJ5iqDtXP9OGnMocjrYSk6-LF8L_8lz1kXWvBGtJTikW1YVWQEaaPQUHmf5VUmgGcb_G_HB6FPk",
+    "cid": "405018614430722244",
+    "fid": "0x89b7b3ea11bde065:0x59eea48b09068c4",
+    "placeId": "ChIJZeC9Eeqzt4kRxGiQsEjqngU"
+}

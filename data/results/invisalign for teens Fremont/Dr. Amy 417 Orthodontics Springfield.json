@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Dr. Amy 417 Orthodontics Springfield",
+    "address": "2800 S Fremont Ave, Springfield, MO 65804",
+    "latitude": 37.163618899999996,
+    "longitude": -93.27136879999999,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "(417) 881-7490",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://westrockortho.com/location/springfield-mo/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5kmfMNfYtn5A0kvA_jPOBUkHSg7sROaDV7IecNc4qZJnULqsDsjgzQRJ5Jo31dBgF6kbJBfixmpKy0zQ_H2-CTWEIYoALjsnQsZ5eV4Kb6wFj-dK4XfHfnp3oX8hZOv4fk1MT",
+    "cid": "8265990058490608972",
+    "fid": "0x87cf650feeb4c5e5:0x72b6b229c13e3d4c",
+    "placeId": "ChIJ5cW07g9lz4cRTD0-wSmytnI"
+}

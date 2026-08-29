@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "12725 W Bluemound Rd, Brookfield, WI 53005",
+    "latitude": 43.0341014,
+    "longitude": -88.0707067,
+    "rating": 4.1,
+    "ratingCount": 681,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/brookfield/2780",
+    "phoneNumber": "(262) 395-1625",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpVdEATfQQP1c6h5Zdnm6h6VMmYvIyzGs408hZosekKQ_YPeA17vF-BEAOvJHyEaI0PgPegcHDJ86ARPLcziC7d3ZcdoD6zAoYlBkYwvYZ23PHqfQ9gi0FhvmhlWow5zmu0eVsi1gv2nzG",
+    "cid": "6916162479061946934",
+    "fid": "0x880505c83a179707:0x5ffb25219d5f5236",
+    "placeId": "ChIJB5cXOsgFBYgRNlJfnSEl-18"
+}

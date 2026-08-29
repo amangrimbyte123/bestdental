@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1700 S 13th St, Decatur, IN 46733",
+    "latitude": 40.808648,
+    "longitude": -84.94106339999999,
+    "rating": 3.9,
+    "ratingCount": 1896,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1647-decatur-in/?veh=seo_loc",
+    "phoneNumber": "(260) 724-9990",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsv81ihL9JJ0VxMxPKeVptgQM5qSY05JvO3yGjLNxcGAahvzDNEbhbcyMU1MjM2wmVW3a5qneLkIBqUTglLTHhxtxlhR0sOWumDgyJG8WFaOi8vHq5ahSSQqlYgf6t2qrFgX_gYQ",
+    "cid": "13180678305361479426",
+    "fid": "0x883e207ff53efc2b:0xb6eb2d15a1c4c702",
+    "placeId": "ChIJK_w-9X8gPogRAsfEoRUt67Y"
+}

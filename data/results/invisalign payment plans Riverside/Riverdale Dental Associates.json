@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Riverdale Dental Associates",
+    "address": "13720 N Cleveland Ave # A, North Fort Myers, FL 33903",
+    "latitude": 26.6648939,
+    "longitude": -81.887067,
+    "rating": 4.7,
+    "ratingCount": 297,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://riverdaledental.com/north-fort-myers/",
+    "phoneNumber": "(239) 995-6200",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/parkview-dental-partners?lid=123979&rwg_token=AE37R_g_qNZuuN39BZv0iddpgs2DaAp73tA_VIBp3foHtWBLvaw9tSB4j1_49FEneHiY00NdjxHdmM_NEoP7qGhFI4RajcgW_g%3D%3D",
+        "https://app.nexhealth.com/appt/parkview-dental-partners?lid=123977,123978,123979,123980,123981"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwd1k8j2d16jmh7olA5aNdZIifn-56btqvsVZi7Q4AgI65k-SdiRd3xtg93mPnu0bBbW3zwVmh5NSEuCXBFylVh5Um4jn_qmto4qc2wDXkteWCWvqMWvyWdkD8A6EHTr3_2ZcXBw",
+    "cid": "10859744382043914053",
+    "fid": "0x88db421f4b0ba5f7:0x96b58ffa63457f45",
+    "placeId": "ChIJ96ULSx9C24gRRX9FY_qPtZY"
+}

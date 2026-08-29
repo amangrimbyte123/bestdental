@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Lexington Park Dentistry",
+    "address": "21875 Three Notch Rd, Lexington Park, MD 20653",
+    "latitude": 38.2676981,
+    "longitude": -76.457657,
+    "rating": 5,
+    "ratingCount": 327,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.lexingtonparkdentist.com/",
+    "phoneNumber": "(301) 863-7077",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlyTRrvfGSlYURF0SsXo4OEPFD7P67k_9ErH9pPcrgjNgduIXPfVaWLmC2GCNoP571GnjsDxZukpOsmaFBn9TRA1x5mHJoiEONRrqaGzOPde4lZtQwVxKfMh4MOffNJJw8H2nZPvQ",
+    "cid": "5666760643564125996",
+    "fid": "0x89b9df5f55363b07:0x4ea460c812cdbf2c",
+    "placeId": "ChIJBzs2VV_fuYkRLL_NEshgpE4"
+}

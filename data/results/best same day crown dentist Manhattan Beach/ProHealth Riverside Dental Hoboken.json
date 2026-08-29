@@ -1,0 +1,25 @@
+{
+    "position": 17,
+    "title": "ProHealth Riverside Dental Hoboken",
+    "latitude": 40.7446875,
+    "longitude": -74.0290606,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://www.phdental.com/",
+    "phoneNumber": "(201) 581-6900",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "8 AM–4 AM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "9 AM–5 AM"
+    },
+    "cid": "4604776422979179824",
+    "fid": "0x2145a74c5024a12f:0x3fe773c271c49530",
+    "placeId": "ChIJL6EkUEynRSERMJXEccJz5z8"
+}

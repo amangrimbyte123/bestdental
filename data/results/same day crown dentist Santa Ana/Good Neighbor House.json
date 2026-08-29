@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Good Neighbor House",
+    "address": "627 E 1st St, Dayton, OH 45402",
+    "latitude": 39.7647846,
+    "longitude": -84.1813447,
+    "rating": 4.3,
+    "ratingCount": 444,
+    "type": "Non-profit organization",
+    "types": [
+        "Non-profit organization",
+        "Dental clinic",
+        "Food bank",
+        "Medical clinic"
+    ],
+    "website": "http://www.goodneighborhouse.org/",
+    "phoneNumber": "(937) 224-3003",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHPsHH8ACciNlaDG-N10U5rCIjcXe5QJReMlYyYe220z0k7q8NGhT0bm3uhmZjevNjmBummxThciWlK62ZAechriyqc9GnimUA4d91bECnCs49G2HSlgjloeESBd_ZhqHbHAD4eg",
+    "cid": "9350757377649069070",
+    "fid": "0x884086a9232ec079:0x81c4904ae3a2cc0e",
+    "placeId": "ChIJecAuI6mGQIgRDsyi40qQxIE"
+}

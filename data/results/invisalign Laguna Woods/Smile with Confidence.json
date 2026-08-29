@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Smile with Confidence",
+    "address": "20823 NW 2nd Ave, Miami Gardens, FL 33169",
+    "latitude": 25.9671193,
+    "longitude": -80.2053876,
+    "rating": 4.8,
+    "ratingCount": 65,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://smileswithconfidence.com/",
+    "phoneNumber": "(786) 520-4667",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://smileswithconfidence.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmunwvmhO7yGjZaD2AtGg1bkiliEC0gnN3O2sBlmGAsJuH1GraliHYX4mnFI2ZZ-nIMH4I63hf2LedBKa3lLTyxlLwB_Lb0gLtRfpnG5tbRZoDKu5j_UnnWu3bzjimhRa7gg5ohKg",
+    "cid": "9768335479376924041",
+    "fid": "0x88d9ae95b9322f09:0x8790195d171b4d89",
+    "placeId": "ChIJCS8yuZWu2YgRiU0bF10ZkIc"
+}

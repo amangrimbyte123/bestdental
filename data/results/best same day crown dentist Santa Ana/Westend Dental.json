@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "Westend Dental",
+    "address": "1535 Prospect St, Indianapolis, IN 46203",
+    "latitude": 39.7520259,
+    "longitude": -86.1325437,
+    "rating": 4.7,
+    "ratingCount": 652,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Walk-in clinic"
+    ],
+    "website": "https://www.mywestenddental.com/",
+    "phoneNumber": "(317) 932-1000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.mywestenddental.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAa4sK4GQw6Dy12g0ttGSQoFK29Y-5IAUxjb1V1TzMtnoN4mfvqWpV_SEbohI_RGf6-OusOUGTORtFcpjhw3fcytc8wTeBRxMtN26rFlyTBWekYmQnst8nF7bNTcjkXv6egt_F",
+    "cid": "17050594909070627566",
+    "fid": "0x886b5a802579c425:0xec9fe1bb5c3d12ee",
+    "placeId": "ChIJJcR5JYBaa4gR7hI9XLvhn-w"
+}

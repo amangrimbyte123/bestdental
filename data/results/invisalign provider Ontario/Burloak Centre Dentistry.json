@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Burloak Centre Dentistry",
+    "address": "3527 Wyecroft Rd Unit K1B, Oakville, ON L6L 0B6, Canada",
+    "latitude": 43.3971896,
+    "longitude": -79.7520499,
+    "rating": 4.8,
+    "ratingCount": 244,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "http://burloakcentredentistry.com/",
+    "phoneNumber": "+1 905-847-6677",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.burloakcentredentistry.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkoeDQMFRNb53QgUZfVQUJTzn9I2S3OnS5wC5IwCThPXHq5Vls8Gwt-9_ggDVPiIT6kgg7taWgt57ns-J-jYYXVXjseV5iWL9pRQwxA2wVyf7NGJs2BmSmtbs3V6DezIGTMhnST1Si82R9",
+    "cid": "14256467235073555164",
+    "fid": "0x882b60a5044c4779:0xc5d9256a928dfadc",
+    "placeId": "ChIJeUdMBKVgK4gR3PqNkmol2cU"
+}

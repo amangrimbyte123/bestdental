@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Southern Dental",
+    "address": "705 Rome St #3045, Carrollton, GA 30117",
+    "latitude": 33.5851591,
+    "longitude": -85.07394359999999,
+    "rating": 4.9,
+    "ratingCount": 341,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://southerndental.net/",
+    "phoneNumber": "(770) 832-2353",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–2 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8EKIOx3qg2Dv6M07_qXD6W2c6IqgLrgbdDsaNEuwCOMgWtmGvUTi3LsZyJ3ZpGCoEbmgOhexfImh9D28DHHBOJrdTPd8eMF47OIlfXj8HOXWEpeYjdAZPBCcT9cSQf2pKqbuNeWH6LvY",
+    "cid": "10111482395438124593",
+    "fid": "0x888b2f1846b624ed:0x8c5333aa6cb48e31",
+    "placeId": "ChIJ7SS2Rhgvi4gRMY60bKozU4w"
+}

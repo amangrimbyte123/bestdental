@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "3601 29th Ave SW, Cedar Rapids, IA 52404",
+    "latitude": 41.946724599999996,
+    "longitude": -91.71853159999999,
+    "rating": 3.7,
+    "ratingCount": 5811,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2716-cedar-rapids-ia/?veh=seo_loc",
+    "phoneNumber": "(319) 390-9922",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWniYE007oviD_ylLPoBnw08EctF7xt_bbsouj84fIzo2I5bzlaVlj90NOREOMVNO5k6ArjqWMgewEAoHdzT2hEVvVlMg114GoymB6BXHiCKl5bSQPjy3pdh8FQY9BZbxtLkGzdeBPqQUTg",
+    "cid": "12714835281101421807",
+    "fid": "0x87e4f901c3f391ff:0xb0742b5273a77cef",
+    "placeId": "ChIJ_5HzwwH55IcR73ync1IrdLA"
+}

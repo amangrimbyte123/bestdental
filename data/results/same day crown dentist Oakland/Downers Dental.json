@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Downers Dental",
+    "address": "407 W Ogden Ave, Westmont, IL 60559",
+    "latitude": 41.8095095,
+    "longitude": -87.9878051,
+    "rating": 4.8,
+    "ratingCount": 340,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Oral surgeon"
+    ],
+    "website": "https://www.downersdental.com/",
+    "phoneNumber": "(630) 241-3737",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC19000000000815&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIRpwVWkIGHK0siv-jb86DcObvpbA_S-wltT0OoMEwFcuhKrQrOkc6QKX4mtYHsGDgLvI5Cr0USiqim5cEKY3M796jNRtONfMH2BNLoQiyw7sm2J8Vh5a3yPr85-gxDOKVGlDYtA",
+    "cid": "1811275804148187572",
+    "fid": "0x880e51d8f15872dd:0x1922f1bf508341b4",
+    "placeId": "ChIJ3XJY8dhRDogRtEGDUL_xIhk"
+}

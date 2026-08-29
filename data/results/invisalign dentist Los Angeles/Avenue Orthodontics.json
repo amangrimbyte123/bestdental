@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Avenue Orthodontics",
+    "address": "150-33 14th Ave #100, Whitestone, NY 11357",
+    "latitude": 40.789428099999995,
+    "longitude": -73.81265189999999,
+    "rating": 5,
+    "ratingCount": 205,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.avenueorthodontics.com/",
+    "phoneNumber": "(718) 767-8400",
+    "openingHours": {
+        "Thursday": "10:30 AM–6:30 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "8:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "10:30 AM–6:30 PM",
+        "Wednesday": "10:30 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.avenueorthodontics.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2toigcvnKAMmTgjsDjqIACaGLVYnuo1OI2UqCZgvO7mGglR0dGnVXme_011EtDGbGRpFMqGP0mB3BFOshEvoOvtTb7YGjnp7eZVPkbAfyQsa3hsaPXPgSfnePPGgT41zQfhJZEwFgZpv5",
+    "cid": "3640337951112028648",
+    "fid": "0x89c28a94a7d0c8e3:0x328514144667e1e8",
+    "placeId": "ChIJ48jQp5SKwokR6OFnRhQUhTI"
+}

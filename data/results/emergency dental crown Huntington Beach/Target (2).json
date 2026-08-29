@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "8931 US-30, North Huntingdon, PA 15642",
+    "latitude": 40.321331,
+    "longitude": -79.6882715,
+    "rating": 4.5,
+    "ratingCount": 360,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/north-huntingdon/2114",
+    "phoneNumber": "(724) 863-5397",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYlIEj9mSzaOnfwi1JrSEvXTU1OLojEPYYWLoM10uebo_U8PNu3Jm8axKKGSQZGlyHlqWJWhdZ7eSaoI9MTPTC1XNSVpIp64uSAA8vx3TIA6EKuQ-YVpXk8_OGBjmWY1pIWXY_A9Vs0L8O",
+    "cid": "14026600809729003512",
+    "fid": "0x8834dcdec6b071df:0xc2a87f1ece1a8ff8",
+    "placeId": "ChIJ33Gwxt7cNIgR-I8azh5_qMI"
+}

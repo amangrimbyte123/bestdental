@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "Cobalt Dental",
+    "address": "225 S Hurstbourne Pkwy Ste 102, Louisville, KY 40222",
+    "latitude": 38.2416555,
+    "longitude": -85.57630189999999,
+    "rating": 4.9,
+    "ratingCount": 312,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.cobaltdentalcare.com/",
+    "phoneNumber": "(502) 429-9400",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQM-9RxDsFOXJ2q7DdY-xlcH_1bkjuPmOlhgLOqfa1u4HNDQYxtAbySLVqLbreXiRts5SoWk89AnklXUzhd2TLHQ99H4pNpLushSGfvsnHZDVikeKq2SRV0OAiHWUXQo0vdd29JQ",
+    "cid": "5309085203901057154",
+    "fid": "0x88699f8e7eed3cd3:0x49ada8dd3cce0882",
+    "placeId": "ChIJ0zztfo6faYgRggjOPN2orUk"
+}

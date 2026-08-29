@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Little River Dental",
+    "address": "1211 Lauzon Rd, Windsor, ON N8S 3M9, Canada",
+    "latitude": 42.325349599999996,
+    "longitude": -82.9393371,
+    "rating": 4.9,
+    "ratingCount": 105,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://www.duroniodentistry.com/",
+    "phoneNumber": "+1 519-944-6161",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXHfKYgqcqULhHFhKXhjH2kkMvm21MSOTVv7PsyB7ufRs82f41oS1XLoJajcG34zHDTr-lblSEMidD0r5foC99AyIqML3cDu-o74cvSvZrRKjDBg-CycvmM9JtWoyxGL31JuTl",
+    "cid": "7267683102528033453",
+    "fid": "0x883b2acfd5e56327:0x64dbff46a24ad2ad",
+    "placeId": "ChIJJ2Pl1c8qO4gRrdJKokb_22Q"
+}

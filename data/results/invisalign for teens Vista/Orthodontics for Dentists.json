@@ -1,0 +1,26 @@
+{
+    "position": 5,
+    "title": "Orthodontics for Dentists",
+    "latitude": 35.1705075,
+    "longitude": -79.86097,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Educational consultant",
+    "types": [
+        "Educational consultant",
+        "Service establishment"
+    ],
+    "phoneNumber": "(919) 704-5036",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "cid": "15556556696160008943",
+    "fid": "0x89ace9567a93e16f:0xd7e3fde49ad77aef",
+    "placeId": "ChIJb-GTelbprIkR73rXmuT949c"
+}

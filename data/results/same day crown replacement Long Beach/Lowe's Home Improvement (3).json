@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Lowe's Home Improvement",
+    "address": "3625 N Commerce Dr, East Point, GA 30344",
+    "latitude": 33.6565748,
+    "longitude": -84.5053456,
+    "rating": 3.8,
+    "ratingCount": 2908,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Building materials supplier",
+        "Flooring store",
+        "Furniture store",
+        "Garden center",
+        "Hardware store",
+        "Outdoor furniture store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.lowes.com/store/GA-East-Point/1715?cm_mmc=lod-_-c-_-lcl-_-awr-_-yxt-_-go-_-1715-_-na-_-0-_-0&y_source=1_MTE4MzI0Ni03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(404) 838-2000",
+    "description": "Home improvement chain for appliances & gardening supplies, plus tools & hardware.",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-vauQL0TUA43PuLGd1BlQgF0ESoYa2zimOhjLMb5qAcMwtij7Q68a1eBa8tvhI-JprOUcQRo0-BI2Z5ne19Vz9_dMGw-kGrS8-P7x7eGnb08P0Y3WbzbcGe1xB4aAEhCpA_5IgrJJRVaK",
+    "cid": "272684935879646796",
+    "fid": "0x88f4e26b58f533d3:0x3c8c58122b4de4c",
+    "placeId": "ChIJ0zP1WGvi9IgRTN60IoHFyAM"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Sunrise Orthodontics",
+    "address": "10580 US-1 Ste 409, Ponte Vedra Beach, FL 32081",
+    "latitude": 30.0808626,
+    "longitude": -81.4535458,
+    "rating": 5,
+    "ratingCount": 30,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://sunrisebraces.com/",
+    "phoneNumber": "(904) 913-0123",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.sunrisebraces.com/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm10IhFFaH7D0GXMAZl7mHsQOaSR99CftdIAVTPPv6FKwjMZuBWm75DoZHOxM2-6dD_qGeiOlc7D6ysoMOS2bGQpU8glwiWiJEZhi827KGmC1cdy3x6MRzrEdHwmQUsAfbzSuZTvWAdI4s",
+    "cid": "14837804678473097146",
+    "fid": "0x88e433794bb70a53:0xcdea78bdb3049fba",
+    "placeId": "ChIJUwq3S3kz5IgRup8Es7146s0"
+}

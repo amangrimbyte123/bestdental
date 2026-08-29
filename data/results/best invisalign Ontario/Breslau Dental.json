@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Breslau Dental",
+    "address": "10 Dolman St #4, Breslau, ON N0B 1M0, Canada",
+    "latitude": 43.478677499999996,
+    "longitude": -80.41534279999999,
+    "rating": 4.9,
+    "ratingCount": 265,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.breslaudentist.com/",
+    "phoneNumber": "+1 519-648-3334",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–2 PM",
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://breslaudentist.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXiUZmsYKUAUJll-YicPGa4KCvsbcSKfJAMZwQ5CdAUDNLnJCWCT7nVdvc8TC8R6xNQR89pp-os2AUAeTlaPXt3FPSIqWJAQ9pXy_7gAruoGv5KsShSFFFfRjskqiiiNg7Rmj6uA",
+    "cid": "7871127198617599817",
+    "fid": "0x882b8c8945672593:0x6d3bdc7bef847f49",
+    "placeId": "ChIJkyVnRYmMK4gRSX-E73vcO20"
+}

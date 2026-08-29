@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "7219 Walton St, Rockford, IL 61108",
+    "latitude": 42.266024099999996,
+    "longitude": -88.9732484,
+    "rating": 3.7,
+    "ratingCount": 6337,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1490-rockford-il/?veh=seo_loc",
+    "phoneNumber": "(815) 399-7143",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKKMmPpYPPoUH0NJ1xNSUz9H4npqYEBfNuGC9hR4JK7QJj2DYdPB_H5w9yxkgftqCcO8ksuGtHTGuhmTjnW4gWHHyvcmEtqJgKYOtLVgbyWinw9n4-VBjsSWQEwv4T1v-4PwUi",
+    "cid": "14972578608159551400",
+    "fid": "0x8808b8517c36670b:0xcfc948ea7ef66fa8",
+    "placeId": "ChIJC2c2fFG4CIgRqG_2fupIyc8"
+}

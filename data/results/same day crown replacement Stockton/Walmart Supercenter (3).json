@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "10000 Bartell Dr, Galena, IL 61036",
+    "latitude": 42.4350045,
+    "longitude": -90.4457831,
+    "rating": 3.8,
+    "ratingCount": 1384,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5044-galena-il/?veh=seo_loc",
+    "phoneNumber": "(815) 777-0507",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3uphtQq19Ovlo5tSDhMW4lpSq7bY4WDZxcqTQLrvse6Gxt1_a-4wYfn1dPLNh9oSevhaMIxJSrGbgg2HlWW5zOInLkr1gs3K6hmYTcbbdR70-Db59nqO9XdPPb_DKyIfwx-_K",
+    "cid": "9296866411049440966",
+    "fid": "0x87e2ce32a8c53277:0x81051abe72dcd6c6",
+    "placeId": "ChIJdzLFqDLO4ocRxtbccr4aBYE"
+}

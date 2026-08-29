@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "St. Lawrence Dentistry",
+    "address": "80 Port St E Ste H, Mississauga, ON L5G 4V6, Canada",
+    "latitude": 43.5546861,
+    "longitude": -79.5813194,
+    "rating": 4.9,
+    "ratingCount": 381,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.stlawrencedentistry.com/",
+    "phoneNumber": "+1 647-558-9928",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlM4LGh9YppdkxIdDhGlevA6fHvQqCDLuS-hU75z5xXBxqQAqNVG-HVI8-QQk1dex0NxpW_o5ZKb-z-7Wgg6vhyFLaAVKsb19YrzGnV8Syg2rVcnCL83YE1v8Kmzqdp3eQGRbYj",
+    "cid": "4272526299414903076",
+    "fid": "0x882b4612920a2f71:0x3b4b10085223b924",
+    "placeId": "ChIJcS8KkhJGK4gRJLkjUggQSzs"
+}

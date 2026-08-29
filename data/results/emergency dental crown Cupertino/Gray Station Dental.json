@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Gray Station Dental",
+    "address": "100 Chapel St, Gray, TN 37615",
+    "latitude": 36.4166094,
+    "longitude": -82.4760946,
+    "rating": 4.7,
+    "ratingCount": 375,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.graystationdental.com/",
+    "phoneNumber": "(423) 926-5000",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvVxpp89c-9_nCG0ACLyzhGnOKnl95WIccWMg4gaiBGo791cbfKDgA7WDoMJDcNd44EpCrSMyIYnn4-HG0e87jC0jk8iPYd9AbDFr0VKCiVXrAlfzubsAfZ4PFuO9XeEqiRMCiRA",
+    "cid": "6597447615285374897",
+    "fid": "0x885a8bd54307de67:0x5b8ed7a6bd552fb1",
+    "placeId": "ChIJZ94HQ9WLWogRsS9VvabXjls"
+}

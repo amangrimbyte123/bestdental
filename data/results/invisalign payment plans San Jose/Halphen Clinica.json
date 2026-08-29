@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Halphen Clinica",
+    "address": "Av. 2a Oeste, David, Provincia de Chiriquí, Panama",
+    "latitude": 8.4360859,
+    "longitude": -82.4263998,
+    "rating": 4.4,
+    "ratingCount": 38,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://halphendental.com/",
+    "phoneNumber": "+507 6071-7500",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://clinicahalphen.com.pa/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMk6FwWc_wE7smDOghUxOtaDZODoEYkn2Q3R1I0iGLBUJbCIaecIY4TH5KEF_E25wSTeZw9i6tomxDHFq-UR63_JwR3shBB_hW7H-u-1Twu4O5drwfRoq-th43cPp22qcN88Byfw",
+    "cid": "2362498093484229909",
+    "fid": "0x8fa59d0c7f24fcfd:0x20c9477fbcaa4515",
+    "placeId": "ChIJ_fwkfwydpY8RFUWqvH9HySA"
+}

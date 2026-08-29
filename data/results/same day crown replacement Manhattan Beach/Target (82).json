@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "999 Corporate Dr, Westbury, NY 11590",
+    "latitude": 40.741667,
+    "longitude": -73.60081819999999,
+    "rating": 4,
+    "ratingCount": 1766,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/westbury/1139",
+    "phoneNumber": "(516) 222-1003",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCvCEhca5uHV8MBJSSgscMhyXdwSx5prlBJJGEAWBqqcwZ_X7um2AwNGQct87BR7JDy2qeum2mqO8BSxUM5GzYes-MlYSrMa5Rxvy5HohuGlyNHHjm0Ad68auLbMpCgY4JXonZyrqvn5M4",
+    "cid": "9399398585604027037",
+    "fid": "0x89c2877dde76ae4d:0x82715f36a53cb29d",
+    "placeId": "ChIJTa523n2HwokRnbI8pTZfcYI"
+}

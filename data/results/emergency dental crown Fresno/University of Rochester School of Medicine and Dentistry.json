@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "University of Rochester School of Medicine and Dentistry",
+    "address": "601 Elmwood Ave, Rochester, NY 14642",
+    "latitude": 43.123050299999996,
+    "longitude": -77.6269403,
+    "rating": 3.5,
+    "ratingCount": 63,
+    "type": "Medical school",
+    "types": [
+        "Medical school",
+        "Graduate school",
+        "Research institute"
+    ],
+    "website": "https://www.urmc.rochester.edu/smd.aspx",
+    "phoneNumber": "(585) 275-2100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYIQ-TCx8_4IiUazg4tCDEkGUzj1cP7qCUvYPyOnBhlXE9tzC48PV1TBUBt8TS1rurOPfzYPaizZGYA6ixS7JufMrg-1OQQ2KfUJ2uwAulxRZtrscSaffzHhJ9r055paMViXKY",
+    "cid": "5237952747214061002",
+    "fid": "0x89d6b4cc1f94ad43:0x48b0f2458ff9bdca",
+    "placeId": "ChIJQ62UH8y01okRyr35j0XysEg"
+}

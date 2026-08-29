@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Delta Dental of Minnesota",
+    "address": "500 Washington Ave S Ste 2060, Minneapolis, MN 55415",
+    "latitude": 44.9790547,
+    "longitude": -93.2600848,
+    "rating": 1.9,
+    "ratingCount": 135,
+    "type": "Dental insurance agency",
+    "types": [
+        "Dental insurance agency"
+    ],
+    "website": "https://www.deltadentalmn.org/",
+    "phoneNumber": "(800) 553-9536",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "cid": "23036947639998455",
+    "fid": "0x52b32d17c4abc7d5:0x51d7fb58ca97f7",
+    "placeId": "ChIJ1cerxBcts1IR95fKWPvXUQA"
+}

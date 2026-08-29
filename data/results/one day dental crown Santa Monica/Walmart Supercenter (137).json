@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1500 Economy Way, Baden, PA 15005",
+    "latitude": 40.658283,
+    "longitude": -80.2271659,
+    "rating": 4,
+    "ratingCount": 2200,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4643-baden-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 390-9016",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZ4Erv3MtV2v-6gKB2iYmsTpW0ygB4o15F4cV5JktEAPDmvCZmbMSRj6vnrVWrrMd506PPZVKXWGHT8MEoNDdGqSbtWwm7QZZNolinaL6ZssmEr1eTnYFkv78yUSWqGj431V9FIA",
+    "cid": "12439396176098883263",
+    "fid": "0x88346453d632d9c3:0xaca19cea58b9f6bf",
+    "placeId": "ChIJw9ky1lNkNIgRv_a5WOqcoaw"
+}

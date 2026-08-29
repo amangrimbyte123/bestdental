@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "201 34th St N, St. Petersburg, FL 33713",
+    "latitude": 27.773052699999997,
+    "longitude": -82.6779866,
+    "rating": 3.8,
+    "ratingCount": 7831,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4690-st-petersburg-fl/?veh=seo_loc",
+    "phoneNumber": "(727) 803-4961",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkG36Yh03sYSQXR6WKeQ8qGHycDCk0hfoOGZ9k3J3PM0Qv7PE803TyJhxzHkBKDfqTNCBBk-Qz1CgHbBzeCxzheaEoV1KFoEvbWIk4vpzb6-xnytWjQeAgFCI9DlfV8Q4jchkmZUXx1k2Kh",
+    "cid": "17731976796392291944",
+    "fid": "0x88c2e24c32da1e7d:0xf614a2f2c26e7e68",
+    "placeId": "ChIJfR7aMkziwogRaH5uwvKiFPY"
+}

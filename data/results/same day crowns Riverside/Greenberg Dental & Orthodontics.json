@@ -1,0 +1,39 @@
+{
+    "position": 16,
+    "title": "Greenberg Dental & Orthodontics",
+    "address": "5149 Normandy Blvd Unit 4, Jacksonville, FL 32205",
+    "latitude": 30.31081,
+    "longitude": -81.73399979999999,
+    "rating": 3.8,
+    "ratingCount": 919,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenbergdental.com/offices/normandy",
+    "phoneNumber": "(904) 781-1201",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenbergdental.com/appointments/?office=Normandy"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPWYt-8I44021jtuFN5wvTdE3J5_vxw-hu8marFi9St1KHaQMU8LYedaH8wMEBXtiy77ffQtEJA-N4zOoLHSIOMNHsVA6fbL3YZxOGkax7YXjTQoEAlP3ZtGLpQLqCSN7O17e3QQ",
+    "cid": "13398455489366294418",
+    "fid": "0x88e5b855682013a3:0xb9f0e0478e8f7f92",
+    "placeId": "ChIJoxMgaFW45YgRkn-Pjkfg8Lk"
+}

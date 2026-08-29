@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "2500 E Lake St, Minneapolis, MN 55406",
+    "latitude": 44.949443099999996,
+    "longitude": -93.2371514,
+    "rating": 3.8,
+    "ratingCount": 909,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/lake-street/52",
+    "phoneNumber": "(612) 721-5701",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNSZ6EDe0rf6D9zS5j_rLVR3GW8ZYKWRBVltJ5dtjQP-7z8kiVmGkraVebRkA5IIMUmpYD5b9shW0CCaHsBM1Vm-Cu5d9TO5Jk3yx7kfjHYG03-K2kfRbra7szOwStFHCWxagQPrJKYehl",
+    "cid": "5136043804642336435",
+    "fid": "0x87f6282228cc3e95:0x4746e4a0de8d5eb3",
+    "placeId": "ChIJlT7MKCIo9ocRs16N3qDkRkc"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Cameron R Woodward DMD",
+    "address": "560 Riverside Dr Ste B205, Salisbury, MD 21801",
+    "latitude": 38.361782399999996,
+    "longitude": -75.6087196,
+    "rating": 4.8,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://drwoodward.org/",
+    "phoneNumber": "(410) 742-0166",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 AM",
+        "Thursday": "8 AM–4:30 AM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8fH59nn0mv-mNivczldFkw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=26.097574&pitch=0&thumbfov=100",
+    "cid": "2679079057903484003",
+    "fid": "0x89b903e8a827e63d:0x252e003573867c63",
+    "placeId": "ChIJPeYnqOgDuYkRY3yGczUALiU"
+}

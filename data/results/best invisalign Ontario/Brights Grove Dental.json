@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "Brights Grove Dental",
+    "address": "2600 Lakeshore Rd, Brights Grove, ON N0N 1C0, Canada",
+    "latitude": 43.028221699999996,
+    "longitude": -82.2567637,
+    "rating": 5,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://brightsgrovedental.net/",
+    "phoneNumber": "+1 519-869-2219",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://can8.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=PqBgeqKHxv2BhCm8803GtJwd_a35tn7niT"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGEwPwZUJdavs9FUdOllfV8n0qK7jR7hNua6SWrWNK5rq2cHk74H-SWAAltZx9pSDceAzQW4FpBYYZuK6q5BG_n-2QrTkX3N8hIgP3SvRciCvYwhq0IghGHkQSozEwv1_yY8Yq",
+    "cid": "7029833895427265576",
+    "fid": "0x405bcea840e56965:0x618efcaea6f15428",
+    "placeId": "ChIJZWnlQKjOW0ARKFTxpq78jmE"
+}

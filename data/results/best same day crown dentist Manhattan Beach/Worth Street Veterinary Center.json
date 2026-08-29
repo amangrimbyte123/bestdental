@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Worth Street Veterinary Center",
+    "address": "77 Worth St, New York, NY 10013",
+    "latitude": 40.716864199999996,
+    "longitude": -74.0055569,
+    "rating": 4.8,
+    "ratingCount": 445,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital"
+    ],
+    "website": "https://worthstreetvet.com/",
+    "phoneNumber": "(212) 257-6900",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjzrNnACw484pmwYweHu_QnH3FCcSnV0Q8uUFp2jJMwtymkb0S8PTHtI0QjJOy3sC-hcYfYf3zeZVaJ8xBlNtFmEC3blz8bwTnbc7l4XUc1McYlJ7KokjFTt-42ZPQllhnAHYe",
+    "cid": "3053250177717924569",
+    "fid": "0x89c25a20308c70b9:0x2a5f52dc1d4672d9",
+    "placeId": "ChIJuXCMMCBawokR2XJGHdxSXyo"
+}

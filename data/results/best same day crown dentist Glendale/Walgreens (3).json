@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walgreens",
+    "address": "5600 W Fullerton Ave, Chicago, IL 60639",
+    "latitude": 41.9244564,
+    "longitude": -87.76668149999999,
+    "rating": 3.1,
+    "ratingCount": 234,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-5600+w+fullerton+ave-chicago-il-60639/id=4233",
+    "phoneNumber": "(773) 745-1640",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkC_x1zS3u9G-dVm5g554KK2Y-fYggAQg8J03OXjbdYIri7zLGtkCd8yYYFtaU8ap7eKfWMriYSU1kGLnP5PmXclSrKhHGXDcUXLAk_Rw_iN9btANov3h4XIBPDEvLKLLGujAYX",
+    "cid": "3907637402798368783",
+    "fid": "0x880fcc90a2647905:0x363ab783a8d3a80f",
+    "placeId": "ChIJBXlkopDMD4gRD6jTqIO3OjY"
+}

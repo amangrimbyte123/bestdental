@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Oxford Orthodontics",
+    "address": "5002 Crossings Cir #200, Mt. Juliet, TN 37122",
+    "latitude": 36.167183,
+    "longitude": -86.5172659,
+    "rating": 4.9,
+    "ratingCount": 166,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.oxfordortho.com/",
+    "phoneNumber": "(615) 553-4054",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.oxfordortho.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlezQEWmDgvo9f4kbkChhn-l3ogiofDiGeigOdweRN4N1a0K8NL9vQ7s-_8dtDgJWvo7eDa5QOUYyeGGJ4EbcKKA-V16VIFRKUlSJD3m_67H7FQwwQVoTgkmcChtNpOjc0VskMTMQ",
+    "cid": "4850334231290330769",
+    "fid": "0x88641434ee4276d9:0x434fd94901fa3e91",
+    "placeId": "ChIJ2XZC7jQUZIgRkT76AUnZT0M"
+}

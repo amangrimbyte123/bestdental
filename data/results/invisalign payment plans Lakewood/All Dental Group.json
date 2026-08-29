@@ -1,0 +1,39 @@
+{
+    "position": 6,
+    "title": "All Dental Group",
+    "address": "7415 Miami Lakes Dr, Miami Lakes, FL 33014",
+    "latitude": 25.9119364,
+    "longitude": -80.31926059999999,
+    "rating": 4.9,
+    "ratingCount": 1135,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "https://alldentalgroup.com/",
+    "phoneNumber": "(305) 512-0066",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://alldentalgroup.com/dentist-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn70Jg0YlHz7eMshzb2L-XaqMa7rrERVc1c3I7B5qjSFjrEL1c6zvdese-mEkIndkRIIP_EEp3J_V8GCNIG_ODGAD16Mu04uUvg_F4nVVHrWxjpV1lbwAgCzWeer2T1IjRIAnPh",
+    "cid": "483064448756156469",
+    "fid": "0x88d9a52a00fbbd45:0x6b4308e87bb0835",
+    "placeId": "ChIJRb37ACql2YgRNQi7h44wtAY"
+}

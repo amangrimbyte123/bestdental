@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "570 Enon Springs Rd E, Smyrna, TN 37167",
+    "latitude": 35.971221899999996,
+    "longitude": -86.4959487,
+    "rating": 3.9,
+    "ratingCount": 4911,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/406-smyrna-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 355-1029",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldt17jmaWVmBZSpxrx48GftlhH-llfPSu6f69S1uvl-6AXFOiVi3lzQ8QZYifnpjoksXSxisn5af8XCt7aV4ydG671VF3JNhrTZrwQqv_BOQ4AS-RVPbBd9k1uD4XXieCALk_S",
+    "cid": "14446614888486625923",
+    "fid": "0x88640ea195b659bd:0xc87cafb31b1d6283",
+    "placeId": "ChIJvVm2laEOZIgRg2IdG7OvfMg"
+}

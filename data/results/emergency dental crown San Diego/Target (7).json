@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "101 Independence Mall Way, Kingston, MA 02364",
+    "latitude": 41.971612,
+    "longitude": -70.71741779999999,
+    "rating": 3.7,
+    "ratingCount": 239,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/kingston/1495",
+    "phoneNumber": "(781) 585-5825",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–9 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2rLGr4X8N_IHVUId0fqw0tLUwOPCvYKLsyAgGbJRu-KfefRcRP40souurAaxWKjmimBuUHze_GyJ8JWsJYGHl081KFuunSs0bj50Z-Iy0Yd3FIRel5YBeQwaDs9qABWf34bji7g",
+    "cid": "2075976892772282037",
+    "fid": "0x89e4bb58e4841925:0x1ccf59fc279c6eb5",
+    "placeId": "ChIJJRmE5Fi75IkRtW6cJ_xZzxw"
+}

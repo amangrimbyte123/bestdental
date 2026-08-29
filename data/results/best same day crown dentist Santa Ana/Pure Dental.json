@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Pure Dental",
+    "address": "3531 Washington St Ste 102, Jamaica Plain, MA 02130",
+    "latitude": 42.305366899999996,
+    "longitude": -71.1088748,
+    "rating": 4.8,
+    "ratingCount": 257,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://puredentaljp.com/",
+    "phoneNumber": "(617) 524-7860",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.puredentaljp.com/contact/#form",
+        "https://book.getweave.com/b92c6e7f-fb02-4996-9977-e0424ef36937/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6PvMEroG1mF4g0Dwlnb748ScW9Sa54naG5HCMtqK3jEaSsg-AslFwKXV90yPTgdEaCC4T1ZkkPQdkcnoL9l3cfl0L0uJanFVv3Y1MI9YY8d8h50pgV6HhnDG7gDZp4PWpOfdl",
+    "cid": "17079888223968696946",
+    "fid": "0x89e3796e65b84c49:0xed07f3d8b9081a72",
+    "placeId": "ChIJSUy4ZW5544kRchoIudjzB-0"
+}

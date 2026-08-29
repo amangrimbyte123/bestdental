@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Cambridge Orthodontics",
+    "address": "1753 Massachusetts Ave, Cambridge, MA 02140",
+    "latitude": 42.3850067,
+    "longitude": -71.1190889,
+    "rating": 4.4,
+    "ratingCount": 34,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://cambridgeorthodontics.net/",
+    "phoneNumber": "(617) 491-6800",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmy2JQeYuIYD2CzCYhq5l7ZgD01IEqxbIdWx6LkwbFzjO4beZKWq-YPIeZymJngdQRnvooUFliIA1p1SC3IKulSniVBrjJR1S-sDYx4nixn4DptfKaCCooNQiFC4g1iC7CMPb39",
+    "cid": "4524868046975072714",
+    "fid": "0x89e3773e443dd6b1:0x3ecb8f83d376f9ca",
+    "placeId": "ChIJsdY9RD5344kRyvl204OPyz4"
+}

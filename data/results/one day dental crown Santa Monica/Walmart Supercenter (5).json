@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "300 Pleasant Grove Rd Ste 600, Mt. Juliet, TN 37122",
+    "latitude": 36.1787681,
+    "longitude": -86.51964559999999,
+    "rating": 4,
+    "ratingCount": 4044,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4482-mount-juliet-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 758-1121",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9mc_OXuBG1w2eeEv3M5zl-xCRL9g1ySHCBeilAdhLNUshguTRPtFE34zKxof4rhmQPkDg_THwgbpFUMJbd3rpCANQyQ22SKorbiz7WqDW0b63f2IIaQfmiY5h4HyN2cE-96Qk",
+    "cid": "68950231628302697",
+    "fid": "0x886415ca1f231333:0xf4f5decf62c969",
+    "placeId": "ChIJMxMjH8oVZIgRacliz9719AA"
+}

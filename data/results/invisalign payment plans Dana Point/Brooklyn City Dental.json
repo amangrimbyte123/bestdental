@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Brooklyn City Dental",
+    "address": "739 Manhattan Ave, Brooklyn, NY 11222",
+    "latitude": 40.7263151,
+    "longitude": -73.9524675,
+    "rating": 4.8,
+    "ratingCount": 767,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.brooklyncitydental.com/",
+    "phoneNumber": "(718) 383-0024",
+    "openingHours": {
+        "Thursday": "9:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "9:30 AM–5:30 PM",
+        "Monday": "9:30 AM–5:30 PM",
+        "Tuesday": "9:30 AM–7 PM",
+        "Wednesday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/1fe35416-8404-4e7e-971f-d6bff4e590e6/request-appointment?source=WEBSITE",
+        "https://www.brooklyncitydental.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmf5MxVmofM65BVbPTUCnizv2spMd5iFxyfkCSOY7UtMEHCZbP7Drx4x5ktzLqPn_dV_iIXnw9wexwn8MAWIgzfXKWSZSTtwZHD_N-C7np_sSkDG8p7veIRUkTokQ_Ekoc8f3k",
+    "cid": "17418220762086443021",
+    "fid": "0x89c2599c6718ceb5:0xf1b9f37f577f080d",
+    "placeId": "ChIJtc4YZ5xZwokRDQh_V3_zufE"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Weinberg Dentistry",
+    "address": "1515 N Flagler Dr #360, West Palm Beach, FL 33401",
+    "latitude": 26.7264566,
+    "longitude": -80.05112,
+    "rating": 5,
+    "ratingCount": 480,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.weinbergdentistry.com/",
+    "phoneNumber": "(561) 659-1688",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.weinbergdentistry.com/request-an-appointment/",
+        "https://www.zocdoc.com/practice/weinberg-dentistry-71350?LocIdent=166152&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_z7a9BX5oxEmDhqSDIIBnVx-lo_oMkGGTNX5EmsVxePgy6Lex-entity&rwg_token=AE37R_gCJWJ5_mQg4_TGGTIhWhL7K6vZKYU7OONHpDitii4-veXZ-GIj8Q8pHeVvca_8xAd7ee7kBXuTAey14T6FvJEDgeVzj03WXs_QMolFtSDycyUHZV8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzX0Dr5UnIWMAd168LEZYqm5THHWBmZX4YkHxDf5v21fOUA4yZFTQURF6jVowwoRIVhLZZV5NaCXJMT_4GNQSzAPfO5mywyvL_CLljqS68520a3NI-7cMABuh5G6t_e13wBzu-EQ",
+    "cid": "11984626327767351561",
+    "fid": "0x88d8d70a9c5e5f97:0xa651f225d85e0109",
+    "placeId": "ChIJl19enArX2IgRCQFe2CXyUaY"
+}

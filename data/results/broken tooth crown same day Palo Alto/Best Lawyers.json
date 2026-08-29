@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Best Lawyers",
+    "address": "801 Broad St #950, Augusta, GA 30901",
+    "latitude": 33.4757177,
+    "longitude": -81.9653581,
+    "rating": 4.8,
+    "ratingCount": 5,
+    "type": "Publisher",
+    "types": [
+        "Publisher"
+    ],
+    "website": "https://www.bestlawyers.com/",
+    "phoneNumber": "(803) 648-0300",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXQtCdu2xFYhP08uOqvtQ7wtkEqOLgh5BhT_KEHcszek0pZtzQl8PYfcGOlt9eX_up_l8fqueAxgdr9O1LJnyDOn6g7PaPgd4a5HJS7tEvOcK1g54s73875hHpIecfpc8NSNCo",
+    "cid": "9420242594354384129",
+    "fid": "0x88f84d08ada25f79:0x82bb6cba9e7f4d01",
+    "placeId": "ChIJeV-irQhN-IgRAU1_nrpsu4I"
+}

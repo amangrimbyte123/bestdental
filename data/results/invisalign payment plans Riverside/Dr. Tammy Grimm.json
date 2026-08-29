@@ -1,0 +1,26 @@
+{
+    "position": 11,
+    "title": "Dr. Tammy Grimm",
+    "address": "1206 E Ave, Kalona, IA 52247",
+    "latitude": 41.4852371,
+    "longitude": -91.6971732,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://drgrimmdental.com/",
+    "phoneNumber": "(319) 656-3264",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPiFzDvSOUehLy25TN4wiJ5BLWZnKt8MRLazhp8a2_9B57_NleaxGZXdpjf1SgiZFaLU8VopSox8gOcQh2KEQQ0JADNX0k_-y_l3HPkSvO2tluZi7ArNXvx4Ua0mbA5saPP6xYGA",
+    "cid": "7774710332167500483",
+    "fid": "0x87e43c447f43aab9:0x6be551dadc6732c3",
+    "placeId": "ChIJuapDf0Q85IcRwzJn3NpR5Ws"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Chatham Orthodontics",
+    "address": "30 Raleigh St, Chatham, ON N7M 2M7, Canada",
+    "latitude": 42.4026395,
+    "longitude": -82.1884802,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.chathamorthodontics.com/",
+    "phoneNumber": "+1 519-351-0811",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wHMVSfASJ3ofq0PVV82-FA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=243.99484&pitch=0&thumbfov=100",
+    "cid": "4704064429785484640",
+    "fid": "0x882ff85f599799b7:0x414831acf9ea0d60",
+    "placeId": "ChIJt5mXWV_4L4gRYA3q-awxSEE"
+}

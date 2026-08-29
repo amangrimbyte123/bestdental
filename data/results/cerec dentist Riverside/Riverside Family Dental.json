@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Riverside Family Dental",
+    "address": "2100 Riverside Pkwy Suite 130, Lawrenceville, GA 30043",
+    "latitude": 33.9646318,
+    "longitude": -84.03467359999999,
+    "rating": 4.7,
+    "ratingCount": 482,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.familydentalriverside.com/",
+    "phoneNumber": "(770) 762-6011",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/riverside-family-dental?lid=312211",
+        "https://nexhealth.info/book/appt/riverside-family-dental?lid=312211&rwg_token=AE37R_gl1L7MYrIUDr1gCKE3mI2zJgcfjB39JnOsv3Ac-htGY8kOdV8LKZLCpz6enDgzrnnVJGG-aF2Q2z9QSA_3cynxPKTXkQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEbwTcMRy0dNlfdCKY4X9QnBdtKXUq9fakkFTCA6g57wx8WMz66N8RyyxMbvSKWyvIv4XdP2Xr40nFyaxm98pLiL9hiocgNXcaW-CM59Y15qTi-tRGpul-UwmrET3-mQCMUwsHm732JUuN",
+    "cid": "18138489362791500461",
+    "fid": "0x88f5bdca2398d96b:0xfbb8dbf93f638aad",
+    "placeId": "ChIJa9mYI8q99YgRrYpjP_nbuPs"
+}

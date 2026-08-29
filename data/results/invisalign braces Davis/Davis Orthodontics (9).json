@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Davis Orthodontics",
+    "address": "1645 E Greenville St, Anderson, SC 29621",
+    "latitude": 34.5310099,
+    "longitude": -82.634383,
+    "rating": 4.9,
+    "ratingCount": 73,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.davisorthodontics.com/location/anderson",
+    "phoneNumber": "(864) 640-8022",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://davisorthodontics.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRDsDKlIl0IHic7ff5u6XXUeg57cH_bTwOmxJ-eNq6S-ouozQ_SMvsILjl0YkEm3IIBMzH2WSNbpIdOBSZyhywVpK0iJzr9rLfeLVe2QWylXys82OR-tOQ7uXAR0fwrPX33TiDcA",
+    "cid": "1109726072101149671",
+    "fid": "0x88586d0783e0e575:0xf6689fba5941be7",
+    "placeId": "ChIJdeXggwdtWIgR5xuUpfuJZg8"
+}

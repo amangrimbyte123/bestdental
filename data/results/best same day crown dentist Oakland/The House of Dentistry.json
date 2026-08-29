@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "The House of Dentistry",
+    "address": "1201 NE 26th St #107, Wilton Manors, FL 33305",
+    "latitude": 26.1597556,
+    "longitude": -80.13024759999999,
+    "rating": 4.9,
+    "ratingCount": 928,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "http://thehouseofdentistry.com/",
+    "phoneNumber": "(954) 870-6970",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://thehouseofdentistry.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNfJA5-ocJea_mcaxZZF35835_RMkBlzh8xtQA5uvDbaiHvC4CHKZsHYUExRMpPYxhb2XZqtDyq0IVQPuTYT6ymXQKhxl4ZbgugZo147sUKat-VoeYOO2gwiikPwfiNQp6dU-u",
+    "cid": "16415218422037509557",
+    "fid": "0x88d901905e105e11:0xe3ce922eebfe75b5",
+    "placeId": "ChIJEV4QXpAB2YgRtXX-6y6SzuM"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "560 W Poplar Ave, Collierville, TN 38017",
+    "latitude": 35.0478837,
+    "longitude": -89.68095,
+    "rating": 3.9,
+    "ratingCount": 2863,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/175-collierville-tn/?veh=seo_loc",
+    "phoneNumber": "(901) 854-5100",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk49URUsLzBLLDoilxE9eazcMQ-YcFi6wXVP16OgC-e0cWvW8b3L_jcvwwkStGycUSqfCrhU3D-MuSNuSJo2zLDdaqmt67DDaS3Vs7TGltI0xd6FhG-DJXJPCUwE-C9FATjKVRNMQHfYgE",
+    "cid": "5278660003042393031",
+    "fid": "0x887fa2c827345099:0x4941914e23677bc7",
+    "placeId": "ChIJmVA0J8iif4gRx3tnI06RQUk"
+}

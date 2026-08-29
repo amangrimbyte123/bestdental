@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Target",
+    "address": "1300 University Ave W, St Paul, MN 55104",
+    "latitude": 44.9527377,
+    "longitude": -93.1556919,
+    "rating": 3.9,
+    "ratingCount": 1590,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/st-paul-midway/2229",
+    "phoneNumber": "(651) 642-1146",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFcmqdHV2SmIy1Ga74-7UfVw3w3EBb-vkZaCBBNQOZPd-VRMbPeIWvQ9FJNBbElYZc25FtX2U093BegfogkZ7rBOQLFxUWt7zBpkHBBWPfdn-Ht5Up7aFjwjElmMjxpkSsjeoKNzqsMcQv",
+    "cid": "10251285532862805598",
+    "fid": "0x87f62a745556a5e7:0x8e43e1e0e563765e",
+    "placeId": "ChIJ56VWVXQq9ocRXnZj5eDhQ44"
+}

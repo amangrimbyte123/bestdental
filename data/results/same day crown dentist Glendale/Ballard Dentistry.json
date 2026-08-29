@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Ballard Dentistry",
+    "address": "60-53 Fresh Pond Rd, Maspeth, NY 11378",
+    "latitude": 40.715605599999996,
+    "longitude": -73.9012702,
+    "rating": 4.9,
+    "ratingCount": 186,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://ballarddentistryny.com/",
+    "phoneNumber": "(718) 417-5383",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "Closed",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkE7tOuHpVv4CO0uBU_Z086NPjsYHUD2qu15BYa3V6SrfPr4PXQt25f_ZwxBcnu1k0AO1ewMP4VbDEKoSjp57gJRht8t_DISSUrJywb7GluUR-uF2Mqipfth-9VBkE2zVlifcs",
+    "cid": "8129142861293166185",
+    "fid": "0x89c25e9025f814bd:0x70d0845cbfc81e69",
+    "placeId": "ChIJvRT4JZBewokRaR7Iv1yE0HA"
+}

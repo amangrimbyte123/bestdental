@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Mon Dentiste Lajoie",
+    "address": "28 Bd du Mont-Bleu suite 200, Gatineau, Quebec J8Z 1J1, Canada",
+    "latitude": 45.4630043,
+    "longitude": -75.74415499999999,
+    "rating": 5,
+    "ratingCount": 83,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.mondentistelajoie.com/",
+    "phoneNumber": "+1 819-303-4070",
+    "openingHours": {
+        "Thursday": "7:30 AM–12 PM, 1–3 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–12 PM, 1–4 PM",
+        "Tuesday": "8:30 AM–12 PM, 1–4 PM",
+        "Wednesday": "10 AM–1 PM, 2–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLdVH9GQttbnuGcGT5sR7Z0UVirYa5SJKhQv1xLZ8amObnCfE6F5sAgP06quCsquz3b1fU6ttceBA9cSs5FizT253AIFUjVaKdD11NKvGnFQh5wA4txcwuOoCHVMUTet2TN83S65-y_lqW",
+    "cid": "7113167298465303407",
+    "fid": "0x4cce039b71ca68b7:0x62b70bf884f30b6f",
+    "placeId": "ChIJt2jKcZsDzkwRbwvzhPgLt2I"
+}

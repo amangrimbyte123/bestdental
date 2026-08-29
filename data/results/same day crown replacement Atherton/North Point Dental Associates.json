@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "North Point Dental Associates",
+    "address": "6425 Old Plank Rd Ste 102, High Point, NC 27265",
+    "latitude": 36.0065612,
+    "longitude": -80.0423965,
+    "rating": 4.7,
+    "ratingCount": 579,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.northpointsmiles.com/",
+    "phoneNumber": "(336) 886-1747",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://northpointsmiles.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLjw6rFH6GOSpFbrj0rfBLAFZpKtaXpfGrl3UlthXUKbamfZ6ZpzdfEy6ZHtXk2lMm98rt7_t2d_oplezhpKHTYkguTf6RrNH8nH911pyGm0K7lq3YUuq4h2U3K6Qi7vR3Thvz_v-rLA5E",
+    "cid": "11792290640913377003",
+    "fid": "0x88530891e3c00c8f:0xa3a6a1dc13ce26eb",
+    "placeId": "ChIJjwzA45EIU4gR6ybOE9yhpqM"
+}

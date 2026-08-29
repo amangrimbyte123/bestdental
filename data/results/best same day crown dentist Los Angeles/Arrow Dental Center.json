@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Arrow Dental Center",
+    "address": "1561 Bienville Dr, Monroe, LA 71201",
+    "latitude": 32.5318087,
+    "longitude": -92.09941959999999,
+    "rating": 4.8,
+    "ratingCount": 1269,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.arrowdentalcenter.com/",
+    "phoneNumber": "(318) 361-0381",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/arrow-dental-center-monroe"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRAtdBuWs1ZP2Py9DXg6z_mgnJf63wyaeizq6vo1N5LOCKDJpvLNG743aArW-nbHQ4yyccDa8Z3bXHqLkCYJQb8DNfWnPaMKMlMvIjy1OwjwG3sAwhC6A7JuwisGaaLLTexAqCAw",
+    "cid": "2596091571656280584",
+    "fid": "0x862e46253b014c03:0x24072b879cf54a08",
+    "placeId": "ChIJA0wBOyVGLoYRCEr1nIcrByQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "North Dover Dental of Toms River",
+    "address": "2114 Lakewood Rd Ste 1, Toms River, NJ 08755",
+    "latitude": 40.0308431,
+    "longitude": -74.22499359999999,
+    "rating": 4.9,
+    "ratingCount": 480,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.northdoverdental.com/",
+    "phoneNumber": "(732) 276-1365",
+    "openingHours": {
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–4 PM",
+        "Monday": "8:30 AM–7 PM",
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://book.allinone.dental/north-dover?rwg_token=AE37R_ipbLFMikCkP4veuI03BDoJ-939NpyZHaLXT2hXRkpNOWCgI-OglCVdmZ6nOgwwYjfLasaQ5g3l1sUrXeocLaRYGByHz0vuCbgbaUXSAEoZgwEkm2k%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4OfIhYaooFcjsZw4R4CyU95VJV2VYQ1_Q55RE4748rEbChb5XiaGDwlrUzJkXNKiwtC02lByt1a92ryVZdzoXoumT04oVF3lehz6huoP0f2ZCG2tBjRaPO0JCDJL3K5v3JAOzpPOm2G0",
+    "cid": "2440447665209315884",
+    "fid": "0x89c1778a07fa0659:0x21de3638b1bb922c",
+    "placeId": "ChIJWQb6B4p3wYkRLJK7sTg23iE"
+}

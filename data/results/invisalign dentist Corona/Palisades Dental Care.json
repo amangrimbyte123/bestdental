@@ -1,0 +1,40 @@
+{
+    "position": 13,
+    "title": "Palisades Dental Care",
+    "address": "47 E Madison Ave, Dumont, NJ 07628",
+    "latitude": 40.9404305,
+    "longitude": -73.9919582,
+    "rating": 4.9,
+    "ratingCount": 1207,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://palisadesdentalcare.com/",
+    "phoneNumber": "(201) 279-0440",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "12–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/palisades?rwg_token=AE37R_j-63RTROfhjif7whKifM3Z03CTbDI8D0k2RS4v-ojuquYGncu5VlXRbUIOI2bJNab_RosFF06VCwQi06S_HqY4C-3jag%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkakxB1TSJatXJYaNjdkAkHpuaNsgCw5ObovKf8y7RazxN_FMJjNz4xbq6YuM-7oYeV3kVg_Au-c0M_7zn7khybLjxz9qvmGAOAd-ZfJwuBHscNMkrT9mIubqZ4I6LNMm6eUgpGAQ",
+    "cid": "14630409654441057408",
+    "fid": "0x89c2f1e7dc1d1973:0xcb09a810c3679c80",
+    "placeId": "ChIJcxkd3OfxwokRgJxnwxCoCcs"
+}

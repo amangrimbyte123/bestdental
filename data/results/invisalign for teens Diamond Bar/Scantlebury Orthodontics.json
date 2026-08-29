@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Scantlebury Orthodontics",
+    "address": "10 Plaza Street East #1h, Brooklyn, NY 11238",
+    "latitude": 40.6755545,
+    "longitude": -73.9709367,
+    "rating": 4.8,
+    "ratingCount": 168,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.scantlebury-orthodontics.com/",
+    "phoneNumber": "(718) 230-5046",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.scantlebury-orthodontics.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6dsNoyjPnX-_ebisQJSCug52jJj1mNU1UlNPJr9k45uaTHGAAw11TuhNBZ8CTsywxAul49nAEnSNeXUCSx5pJIisUx19TVg4E8hffOkWTcOCx0pMLKjC1Q009YLjqOZE862PS",
+    "cid": "883373774638742208",
+    "fid": "0x89c25ba7e760b3a1:0xc425fc4893cfac0",
+    "placeId": "ChIJobNg56dbwokRwPo8icRfQgw"
+}

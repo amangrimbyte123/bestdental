@@ -1,0 +1,36 @@
+{
+    "position": 14,
+    "title": "Cupo Dental | Dr. David Cupo, DMD",
+    "address": "960 Arthur Godfrey Rd #400, Miami Beach, FL 33140",
+    "latitude": 25.8128761,
+    "longitude": -80.1352332,
+    "rating": 5,
+    "ratingCount": 221,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://drcupo.com/",
+    "phoneNumber": "(305) 771-0839",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/patient/#/auth/onlineschedule?realm=drcupo&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkc3cpSLnIkTLFncigO_iiUzLvuynh9svimB42a5C12pGtcs-6-7yEJQQ3s2mdty6njsbtksDzPDuGIdgQq56xXyif9T1yv-liaFPkUvq0cd3jZOpkxLkz_4ibrmqqv1Bw2cF-0uj9qK0qI",
+    "cid": "15613247441891535171",
+    "fid": "0x64745e7bd479d899:0xd8ad65d36c38a943",
+    "placeId": "ChIJmdh51HtedGQRQ6k4bNNlrdg"
+}

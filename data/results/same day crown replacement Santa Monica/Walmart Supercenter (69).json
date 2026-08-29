@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "141 Dorman Centre Dr, Spartanburg, SC 29301",
+    "latitude": 34.9333443,
+    "longitude": -81.9846723,
+    "rating": 3.6,
+    "ratingCount": 7057,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1035-spartanburg-sc/?veh=seo_loc",
+    "phoneNumber": "(864) 574-6452",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlabYZhMpqp32PPHJXGrK7Na6N0pYTPlnQ6Ev9ry4QH_VrEhQ2Bfz9KEJKChMuo6JAVfElho1SqbOwkxau7fzoakmWx-GFMi8M5HG0KBPag1qQ-YNOdcQyBbuwXXcKS6e3kCKD_QAg5g_3p",
+    "cid": "12961624936951985856",
+    "fid": "0x88579d974467ffad:0xb3e0f134dede36c0",
+    "placeId": "ChIJrf9nRJedV4gRwDbe3jTx4LM"
+}

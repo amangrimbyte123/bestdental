@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Niagara Dental Centre",
+    "address": "4056 Dorchester Rd, Niagara Falls, ON L2E 6M9, Canada",
+    "latitude": 43.1140365,
+    "longitude": -79.1113815,
+    "rating": 4.9,
+    "ratingCount": 242,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://niagaradentalcentre.com/",
+    "phoneNumber": "+1 905-356-0222",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://niagaradentalcentre.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5m7WCUys1VnywpAmo_BdeUH94ZPSe0zOsc-zPWQp_NqPThnDqPRvBI8wvtc-zxDebGvVEye5UBBLfgAWcZepkOhJVgVYfYaJ5dF6kmxnAZxo9853itCqnD6LKlSkB8Tu-yKh_",
+    "cid": "1068800907385743942",
+    "fid": "0x89d344aa38320305:0xed524c33457aa46",
+    "placeId": "ChIJBQMyOKpE04kRRqpXNMMk1Q4"
+}

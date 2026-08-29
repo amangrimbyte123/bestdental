@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "315 Furr St, South Hill, VA 23970",
+    "latitude": 36.7119796,
+    "longitude": -78.1048862,
+    "rating": 4,
+    "ratingCount": 3041,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1934-south-hill-va/?veh=seo_loc",
+    "phoneNumber": "(434) 447-3610",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhA7FXd7cJLFcLHswbBML2k7ueOcGKrcnX8IDQ681oo0Z-IL0jN6pUUUBfncBGxm6sdLJbEE9Sw5ozR4FnKOJV2UNxWpmKByFE4YgHJf562PIkB70baD2HU4vD4eAtMHa8ee1a",
+    "cid": "9371904809201296872",
+    "fid": "0x89b207fcb4263aed:0x820fb1c4fd37e5e8",
+    "placeId": "ChIJ7TomtPwHsokR6OU3_cSxD4I"
+}

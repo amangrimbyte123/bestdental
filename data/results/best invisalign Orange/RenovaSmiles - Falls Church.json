@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "RenovaSmiles - Falls Church",
+    "address": "3701 S George Mason Dr Unit C7N, Falls Church, VA 22041",
+    "latitude": 38.843798199999995,
+    "longitude": -77.114403,
+    "rating": 4.7,
+    "ratingCount": 2064,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://renovasmiles.com/",
+    "phoneNumber": "(703) 998-8826",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://renovasmiles.com/contact/"
+    ],
+    "cid": "15237257436960222871",
+    "fid": "0x89b7b3ee35764e23:0xd3759ce891316e97",
+    "placeId": "ChIJI052Ne6zt4kRl24xkeicddM"
+}

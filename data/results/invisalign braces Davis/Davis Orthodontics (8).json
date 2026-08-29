@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Davis Orthodontics",
+    "address": "Main Floor, 1300 Bay Street, Toronto, ON M5R 3K8, Canada",
+    "latitude": 43.6722478,
+    "longitude": -79.39080489999999,
+    "rating": 4.8,
+    "ratingCount": 271,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.davisortho.ca/",
+    "phoneNumber": "+1 647-348-1313",
+    "openingHours": {
+        "Thursday": "8:10 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM",
+        "Tuesday": "8:10 AM–5 PM",
+        "Wednesday": "8:10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://edgebooking.ortho2.com/search?catalog=c4a90922-b2b7-4b71-b3af-fdc3ba6983ba&code=elqkne",
+        "https://www.davisortho.ca/new-patients/request-a-free-exam/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFwY5b8reUNKUrWWNr4WYptSEFCBmJqNODMLj5QTKX-HV1Ey_Ha4WPeG_lgDvConNvEVP3cGFRdvYallEerdwLCeOfc2hBVrJNua5PAdCM28OOX5haCwCVxWWR0rH0inWwqP7E",
+    "cid": "15292784406017121446",
+    "fid": "0x882b34afbc78060d:0xd43ae26483489ca6",
+    "placeId": "ChIJDQZ4vK80K4gRppxIg2TiOtQ"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "Robb Orthodontics",
+    "address": "1770 1st St Ste 460, Highland Park, IL 60035",
+    "latitude": 42.1844672,
+    "longitude": -87.7990561,
+    "rating": 5,
+    "ratingCount": 41,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.robborthodontics.com/",
+    "phoneNumber": "(847) 432-4777",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn83Yt3U-q0lbIQrkmEdZq4GxVUKspUeBVrMdZKFlYbeN6WG9aCWE0Pu6RhYRwQWYFWoe7rerl-ADMD_Jid3HcUlfqXGjnjun8yDeDjurBvz0BSkJQpn4ODqCFj0DjTGm_QH25Trw",
+    "cid": "4622148702818660612",
+    "fid": "0x880fc1a33e79fc4b:0x40252bc18a89f104",
+    "placeId": "ChIJS_x5PqPBD4gRBPGJisErJUA"
+}

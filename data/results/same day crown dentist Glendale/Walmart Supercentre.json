@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercentre",
+    "address": "525 Welland Ave, St. Catharines, ON L2M 6P3, Canada",
+    "latitude": 43.1771009,
+    "longitude": -79.2122454,
+    "rating": 3.8,
+    "ratingCount": 2586,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/3088?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 905-685-4100",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkl_uscKFfqFII2EQ0n-wovgQl0XVVfu9wIfBkJoIeNXZgZIBzTkix295UyQ86bNmMz-Vz2LNOInujkD-be42EY2nXeiq7nGcZxOrwS8BeHiB-sSRGVWyTi4Zh0PH08loCBTu_Wrdh34ow",
+    "cid": "6609489247511538959",
+    "fid": "0x89d3508e3b7c8b41:0x5bb99f73b8b06d0f",
+    "placeId": "ChIJQYt8O45Q04kRD22wuHOfuVs"
+}

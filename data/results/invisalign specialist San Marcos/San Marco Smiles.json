@@ -1,0 +1,34 @@
+{
+    "position": 2,
+    "title": "San Marco Smiles",
+    "address": "1601 San Marco Blvd, Jacksonville, FL 32207",
+    "latitude": 30.308708099999997,
+    "longitude": -81.6603698,
+    "rating": 4.5,
+    "ratingCount": 551,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.sanmarcosmiles.com/",
+    "phoneNumber": "(904) 399-3632",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://www.sanmarcosmiles.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5ANodK00PRVS9QkNzxLYj8hr0vfOpJW3yUjpyrXKeWILe7QfIvCFKFpyrIe1Yn1FPjfYRWyu-jWderXNG0qkdp6eOuWXkxmFYSu81oIauMBzwa4_34KXyOdwsuxYSLSCVptbq",
+    "cid": "7461214519717415213",
+    "fid": "0x88e5b708300a70bd:0x678b8f1310be492d",
+    "placeId": "ChIJvXAKMAi35YgRLUm-EBOPi2c"
+}

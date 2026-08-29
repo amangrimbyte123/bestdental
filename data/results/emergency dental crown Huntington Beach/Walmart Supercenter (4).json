@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "6716 Towne Center Blvd, Huntingdon, PA 16652",
+    "latitude": 40.4906021,
+    "longitude": -78.0441517,
+    "rating": 4,
+    "ratingCount": 2094,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5470-huntingdon-pa/?veh=seo_loc",
+    "phoneNumber": "(814) 644-6910",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3qJVRJGAvJeiwPMBRW9tqLmkWVkLI4ljgVvd5s9UfXCqYzqQOs23w3_9SBYn5DGNTuDeDj37csp3HkZkAl0-1zgbMPql0igxah_R8LDJFvzsP0Os7mDgB-UwZzXkconBKwrpm",
+    "cid": "12476969102326127017",
+    "fid": "0x89cbfdaeaaa7efa9:0xad27194af1ac59a9",
+    "placeId": "ChIJqe-nqq79y4kRqVms8UoZJ60"
+}

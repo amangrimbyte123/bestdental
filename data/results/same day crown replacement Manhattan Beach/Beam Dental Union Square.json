@@ -1,0 +1,40 @@
+{
+    "position": 3,
+    "title": "Beam Dental Union Square",
+    "address": "3 W 13th St Fl 1, New York, NY 10011",
+    "latitude": 40.735724499999996,
+    "longitude": -73.99459569999999,
+    "rating": 4.9,
+    "ratingCount": 428,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Prosthodontist"
+    ],
+    "website": "https://www.mybeamdental.com/locations/union-square",
+    "phoneNumber": "(646) 590-7924",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9:30 AM–6:30 PM",
+        "Wednesday": "9:30 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.mybeamdental.com/locations-book-appointment/union-square",
+        "https://schedule.jarvisanalytics.com/frame/finesse-dental-partners?location_id=9125&rwg_token=AE37R_hfgMltdbTxx6oL9K54moC_5q-GMqzHRl-ALKwiHhXfvI7WwRrbF1buYoQwTQuK8I_8FjC7VU1b-lrAA8eXNdcUdqEDqGX-ouEo-PvfsXrPkzWiSYw%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_KBsvI3b8kr6ep8tTUyJNOhBvudvogd7-_bvkPAIo4-XBXu9s5KfTUymuVlmLxGeNNeVnuSEWMe8G9C-W5OYiI9JP_cCUVRIoa78VStSlCt7negp6cYXGylBfALZf_Wdk4g2qDw",
+    "cid": "10268357304171147066",
+    "fid": "0x89c25922c1910dcf:0x8e80889065e8af3a",
+    "placeId": "ChIJzw2RwSJZwokROq_oZZCIgI4"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Alegre Dentistry",
+    "address": "7301 W Palmetto Park Rd Suite 206 B, Boca Raton, FL 33433",
+    "latitude": 26.3509545,
+    "longitude": -80.1595456,
+    "rating": 4.8,
+    "ratingCount": 85,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://alegredentistry.com/",
+    "phoneNumber": "(561) 347-0105",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://alegredentistry.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdfp5GN27Wd5U4vG7rZVls8j_0s9T908i7RrTVNfsocns1fMRfoNnRdViQy1U5_OFocuJgyv4A7QqFJb35P8n5CusxZBEuaBXrdJsWEKuiJRkCxfk70FdRY48GKttqiMlQoR6LPuDcCxBO",
+    "cid": "3590375903249049649",
+    "fid": "0x88d91c3b50c72d69:0x31d393dc83482831",
+    "placeId": "ChIJaS3HUDsc2YgRMShIg9yT0zE"
+}

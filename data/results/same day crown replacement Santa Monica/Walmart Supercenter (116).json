@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "5815 Rome-Taberg Rd, Rome, NY 13440",
+    "latitude": 43.237302799999995,
+    "longitude": -75.5018281,
+    "rating": 3.9,
+    "ratingCount": 3220,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2234-rome-ny/?veh=seo_loc",
+    "phoneNumber": "(315) 338-7900",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1-5XC1gr9f-Gaai9SB1j83-BMoNdNS8LHFHsmMMjfheBZ-EJt2-YE74YoApBk2Kw4-J980I4xmfdEj6c4RzOfnJ1rQuRRvtxSxobtMezoTOsPUOxiwosJRXEugp6WAWBjHVHg",
+    "cid": "431069240722615059",
+    "fid": "0x89d9123992e4e7fd:0x5fb7730c6de6b13",
+    "placeId": "ChIJ_efkkjkS2YkRE2vexjB3-wU"
+}

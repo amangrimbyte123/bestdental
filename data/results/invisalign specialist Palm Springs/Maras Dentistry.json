@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Maras Dentistry",
+    "address": "2521 Burns Rd, Palm Beach Gardens, FL 33410",
+    "latitude": 26.8324648,
+    "longitude": -80.07385959999999,
+    "rating": 4.9,
+    "ratingCount": 230,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://marasdentistry.com/",
+    "phoneNumber": "(561) 694-0038",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://marasdentistry.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmd-df4ZVdZRU38s7A8hiRuA3HARM9sybQimHERSN5RSvj4hT-ouTbgK_E3hBLBNJZFABcV1onFtF7eClcvglp2IDyjpwjtXl_QjzZF-oynWMSy6m1uxdN1CPJs8xXc3-0I8-9S",
+    "cid": "16666203569913589266",
+    "fid": "0x88df2bf38ad13631:0xe74a3fd8730bee12",
+    "placeId": "ChIJMTbRivMr34gREu4Lc9g_Suc"
+}

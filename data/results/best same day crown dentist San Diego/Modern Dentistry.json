@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Modern Dentistry",
+    "address": "4765 Carmel Mountain Rd Ste 208, San Diego, CA 92130",
+    "latitude": 32.9212434,
+    "longitude": -117.2133597,
+    "rating": 4.9,
+    "ratingCount": 378,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drmojaver.com/?utm_campaign=gmb",
+    "phoneNumber": "(858) 771-8358",
+    "openingHours": {
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "7 AM–3 PM",
+        "Sunday": "Closed"
+    },
+    "bookingLinks": [
+        "https://scheduler.teamcaredental.com/bookonline/step-1",
+        "https://truelark.com/bookonline/#/location?businessId=86509"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmshEDrH6NS3Ogjs5oIm_NVszPwHK-NPIUwZe3SjL6bcuvUEOaeKyBX5Xb0cPGvVlHBc1E3l8mqLn5pRxErrctsI1hJ-T9CNRkl9jO4NjfV35jdGtbm8iRRelC1Nk9aoMRgZV1n",
+    "cid": "11175507203625788221",
+    "fid": "0x80dc07ae1d10c75b:0x9b17609760ef233d",
+    "placeId": "ChIJW8cQHa4H3IARPSPvYJdgF5s"
+}

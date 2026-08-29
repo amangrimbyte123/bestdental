@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "2129 Grand Ave, Yazoo City, MS 39194",
+    "latitude": 32.8767379,
+    "longitude": -90.39676349999999,
+    "rating": 4.1,
+    "ratingCount": 1344,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3060-yazoo-city-ms/?veh=seo_loc",
+    "phoneNumber": "(662) 673-4033",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlE6xitSbg_tHsck2l1z1efzZl-BehcE5zylXrwdkewxNXFQv_y_gc4CJ0exAyyPJwoevN2Dt4_zV8y_TYLfxI4_bmSZIl2ivsEQTCvoAtr1NTYEkchtbYi7sosHgr_HRdPa8yO",
+    "cid": "7936411150861697862",
+    "fid": "0x862991eaa9499f4f:0x6e23cbe48e8f8346",
+    "placeId": "ChIJT59JqeqRKYYRRoOPjuTLI24"
+}

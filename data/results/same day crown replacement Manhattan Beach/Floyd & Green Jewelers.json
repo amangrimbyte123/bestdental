@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Floyd & Green Jewelers",
+    "address": "515 Silver Bluff Rd, Aiken, SC 29803",
+    "latitude": 33.5187239,
+    "longitude": -81.7266685,
+    "rating": 4.9,
+    "ratingCount": 1478,
+    "type": "Jeweler",
+    "types": [
+        "Jeweler",
+        "Bridal shop",
+        "Costume jewelry shop",
+        "Diamond dealer",
+        "Gold dealer",
+        "Jewelry repair service",
+        "Watch store"
+    ],
+    "website": "https://www.floydandgreen.com/",
+    "phoneNumber": "(803) 649-6005",
+    "openingHours": {
+        "Thursday": "10 AM–5:30 PM",
+        "Friday": "10 AM–5:30 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5:30 PM",
+        "Tuesday": "10 AM–5:30 PM",
+        "Wednesday": "10 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.floydandgreen.com/page/book-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXHpPjLXav9LrM7RhRjNiTNNO9j0mu8BWVt86YyNU569CseXepeqf1pBzaqlVVwJV-ghlEhS8HZO5lnJHfLs8b-V23nMB7xi18j6uAfgfUbQND5XzHlOoSL20cl_n6nmfNciD6BiGf_hg",
+    "cid": "3203531704129947741",
+    "fid": "0x88f9b2d32082f78f:0x2c753b1ca35e085d",
+    "placeId": "ChIJj_eCINOy-YgRXQheoxw7dSw"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "4554 Virginia Beach Blvd, Virginia Beach, VA 23462",
+    "latitude": 36.8469194,
+    "longitude": -76.1332637,
+    "rating": 4,
+    "ratingCount": 754,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/pembroke/2770",
+    "phoneNumber": "(757) 451-7660",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSWjQBMT95CQU319DqNUN8PqC3I7t7YoCoiphkASp07DEzDN5qnAuQSCivXk1tS7c8Kns6Wz4Dsb_KCdaV0IXYPLS40s4eiEFk63TTM3M4nMwmWfYvzs4L54hOGg0MOyUtSDCbwg",
+    "cid": "5162963102304560123",
+    "fid": "0x89ba95a04203ed5f:0x47a68796454fe3fb",
+    "placeId": "ChIJX-0DQqCVuokR--NPRZaHpkc"
+}

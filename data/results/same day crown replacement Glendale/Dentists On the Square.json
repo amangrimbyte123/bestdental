@@ -1,0 +1,34 @@
+{
+    "position": 15,
+    "title": "Dentists On the Square",
+    "address": "1845 Walnut St #950, Philadelphia, PA 19103",
+    "latitude": 39.950676699999995,
+    "longitude": -75.1715176,
+    "rating": 4.7,
+    "ratingCount": 287,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "https://www.dentistsonthesquare.com/",
+    "phoneNumber": "(267) 554-2012",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistsonthesquare.com/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnm2JQXNer7DBgrUPaoENVjRebspzAa5YbyyMN3akHWiOt0iglFIJN6hw5NiwwMoA3iTgoHGy2MbgOfTZa9LIC1nqtEVA8Y4MtOGpKw1mjdRdLfsxZ8SdAlBBrxnNeMTamKXLp3qA",
+    "cid": "18260815392338323886",
+    "fid": "0x89c6c630a9a7c22d:0xfd6b72d9714fa9ae",
+    "placeId": "ChIJLcKnqTDGxokRrqlPcdlya_0"
+}

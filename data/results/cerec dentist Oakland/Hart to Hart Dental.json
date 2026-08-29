@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "Hart to Hart Dental",
+    "address": "3425 N Dixie Hwy, Oakland Park, FL 33334",
+    "latitude": 26.1701651,
+    "longitude": -80.132071,
+    "rating": 5,
+    "ratingCount": 631,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://harttohartdental.com/",
+    "phoneNumber": "(954) 376-3676",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://yapiapp.io/sched/mp/?guid=03BDEB72-7E88-47ED-A031-06A3151F476F"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBz64G8IK6C2qGZGKHNRQ0wPiZGarrUNgwcK4Lha-fl3S4OHAY3NwJEMV8TMRs19Zt0uKYTkxgPhk7z3qGEFiBLunBSpweOHValBN5HYXrneRvKJAxkLFPP6Oz3iIL-J55m4-z",
+    "cid": "16587376029089053897",
+    "fid": "0x88d90148ed9db127:0xe632329d61aebcc9",
+    "placeId": "ChIJJ7Gd7UgB2YgRybyuYZ0yMuY"
+}

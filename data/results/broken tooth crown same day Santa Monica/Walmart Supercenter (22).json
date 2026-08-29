@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "9820 Callabridge Ct, Charlotte, NC 28216",
+    "latitude": 35.329383,
+    "longitude": -80.9456853,
+    "rating": 3.9,
+    "ratingCount": 4488,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5481-charlotte-nc/?veh=seo_loc",
+    "phoneNumber": "(704) 392-3338",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9OyghDkwnQlt_DTMg6n3nRGZPg0GHjHrywdh4eis5oKVBiFlhLRoBrgO4y1eNetXLdRXC6eXrWaLyVigleXZ0dKErg5pQ_AO7D8EkIdyXPJktca2hyIgZSF-hzC7buhN4mFnT8A",
+    "cid": "10141959910278039148",
+    "fid": "0x8856a489774e88dd:0x8cbf7acdd260066c",
+    "placeId": "ChIJ3YhOd4mkVogRbAZg0s16v4w"
+}

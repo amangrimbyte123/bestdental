@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "Today's Dentistry",
+    "address": "1872 S Tamiami Trl, Venice, FL 34293",
+    "latitude": 27.0628338,
+    "longitude": -82.41769409999999,
+    "rating": 4.9,
+    "ratingCount": 1107,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://todaysdentistryvenice.net/",
+    "phoneNumber": "(941) 493-4156",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30–11:30 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://todaysdentistryvenice.net/contact-us/?utm_source=NEXT&utm_medium=Google_Appt"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-8qLm7Fu_kICg-RcU5crfMER0VFA3jSvMbPtJQvswOtI-bVOUuPGhUDR5VpShFSSPHzN6QRGrKXAio01L8_n-6C0vk8IBH_zB1Exti5Ca5cxHNOGH4uJR5lScDM0OHOJVFRLr-A",
+    "cid": "17278589174050311247",
+    "fid": "0x88c35a2763558fbb:0xefc9e14ed32dcc4f",
+    "placeId": "ChIJu49VYydaw4gRT8wt007hye8"
+}

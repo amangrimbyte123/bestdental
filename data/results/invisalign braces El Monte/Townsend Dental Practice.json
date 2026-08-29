@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Townsend Dental Practice",
+    "address": "1606 Townsend Ave, Bronx, NY 10452",
+    "latitude": 40.8446363,
+    "longitude": -73.91318869999999,
+    "rating": 3.3,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 299-1724",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZ2xOK5KYV0GjU_ZksJv4Y8CbzB440-3EEpkfwhlcrCFs39jiQROS2VXrlv8v_hCninZ_9mBRfCeLnOPoYL5NxWuj-UPD3COqtc2dm3qGnEKlAuXPSBX9R6OwLhYaelqYRPaTc",
+    "cid": "2867882655641432724",
+    "fid": "0x89c2f4154fb085bf:0x27ccc414a302f294",
+    "placeId": "ChIJv4WwTxX0wokRlPICoxTEzCc"
+}

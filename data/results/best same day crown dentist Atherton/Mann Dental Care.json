@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Mann Dental Care",
+    "address": "1403 S Slappey Blvd, Albany, GA 31701",
+    "latitude": 31.5605412,
+    "longitude": -84.17701009999999,
+    "rating": 4.8,
+    "ratingCount": 709,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.manndentalofalbany.com/",
+    "phoneNumber": "(229) 435-6627",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://manndentalofalbany.com/",
+        "https://flexbook.me/mdc?rwg_token=AE37R_jWKT8YNj5kAN_F0ipE0vS05wKF6CUEK1u0dLibAb8LaQq_va2axop4FrQalncsPPvLwKONWJp5l7tu40QCZ1K5gsUgLA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJo-nrdOT4Ub9mEd-wMBFGCFX27028lfwimjiWQLZAhZdI096sH9ZKKcgFOc97u96RoLaMr5nVD4bIxEfpRJOPDDeH67ra8XJy9CUDvWPtFXsGsERrGcllX4CnV25u30SSVA_4-t8DjpJg",
+    "cid": "13693504151002608180",
+    "fid": "0x88f2794812ad9cf5:0xbe0919795ad8f234",
+    "placeId": "ChIJ9ZytEkh58ogRNPLYWnkZCb4"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "1500 US-62, Princeton, KY 42445",
+    "latitude": 37.1106761,
+    "longitude": -87.9184646,
+    "rating": 4.1,
+    "ratingCount": 2220,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/204-princeton-ky/?veh=seo_loc",
+    "phoneNumber": "(270) 365-7692",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCw403VgQ1nEx92_pqCFXPbka2O6IgsX7ScQkV6M-7AdKimhQEOLlp_NhLpUQJA4Gq5fBGoqAB6CDoZnTfMCrhUbxXtjtjoIFRdZS32hx4fSubF4eY80Sap4DUHZbDKC5_gQ9h",
+    "cid": "14549214129448507720",
+    "fid": "0x887a99e1e266cc61:0xc9e9312a6adf5948",
+    "placeId": "ChIJYcxm4uGZeogRSFnfaiox6ck"
+}

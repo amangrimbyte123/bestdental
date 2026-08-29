@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Family Dental of Bayside",
+    "address": "58-47 Francis Lewis Blvd #106, Bayside, NY 11364",
+    "latitude": 40.7443707,
+    "longitude": -73.7756279,
+    "rating": 4.6,
+    "ratingCount": 109,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.familydentalofbayside.com/",
+    "phoneNumber": "(718) 303-2621",
+    "openingHours": {
+        "Tuesday": "9:30 AM–4 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Pk1Cuw4ctbHu9B1I8nm2Bg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=71.25213&pitch=0&thumbfov=100",
+    "cid": "8615001128648815002",
+    "fid": "0x89c261bf40bebcb5:0x778ea1e1dcb3b19a",
+    "placeId": "ChIJtby-QL9hwokRmrGz3OGhjnc"
+}

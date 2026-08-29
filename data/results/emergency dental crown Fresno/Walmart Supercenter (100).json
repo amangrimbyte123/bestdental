@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "1950 Anderson Hwy, Powhatan, VA 23139",
+    "latitude": 37.5145716,
+    "longitude": -77.7760455,
+    "rating": 4,
+    "ratingCount": 1895,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5847-powhatan-va/?veh=seo_loc",
+    "phoneNumber": "(804) 464-9887",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwGRI5OoeFsu3v7BT0i-5VSc2DPVZtnwaJP0ZtUyAYvjRtEz-lhvvvIjGaIUxvjrDzIyhuR9QkE2085Q7bhKtZO9B4p8Z_3JEK0dtWNZjmRJ-K-v2Hoxi4LWfe-Z-WKtZWxA7MWA",
+    "cid": "8218442031167877499",
+    "fid": "0x89b1652a71d7e201:0x720dc57bf2e6b17b",
+    "placeId": "ChIJAeLXcSplsYkRe7Hm8nvFDXI"
+}

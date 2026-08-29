@@ -1,0 +1,24 @@
+{
+    "position": 11,
+    "title": "Cosmopolitan Dental Care",
+    "latitude": 26.0398425,
+    "longitude": -80.175569,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Service establishment"
+    ],
+    "phoneNumber": "(786) 541-6292",
+    "openingHours": {
+        "Thursday": "12 AM–2 PM",
+        "Friday": "12 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12 AM–2 PM",
+        "Tuesday": "12 AM–2 PM",
+        "Wednesday": "12 AM–2 PM"
+    },
+    "cid": "2927418276563802747",
+    "fid": "0x61b5607fbacb1f23:0x28a0476993925a7b",
+    "placeId": "ChIJIx_Lun9gtWERe1qSk2lHoCg"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 9,
+    "title": "Serene Dental spa",
+    "address": "9100 Belvedere Rd STE 208, Royal Palm Beach, FL 33411",
+    "latitude": 26.6911779,
+    "longitude": -80.19285239999999,
+    "rating": 4.9,
+    "ratingCount": 271,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.serene-dentalspa.com/",
+    "phoneNumber": "(561) 798-4077",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.serene-dentalspa.com/appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9muMTE2sIBWd0o6jVW109r21j7933M23-Ay1rBQtWXoIaN_Tk9083ShevwO2SUbptvS6dgIQJKS8NNLOrwNEDY3WTwXwpEq1O425QMz_RCcIhiOKf4zs1Snj_3T4z7u7p3BJuejtbyyI",
+    "cid": "652252145553652198",
+    "fid": "0x88d92f29eee231b5:0x90d43dedfb639e6",
+    "placeId": "ChIJtTHi7ikv2YgR5jm2395DDQk"
+}

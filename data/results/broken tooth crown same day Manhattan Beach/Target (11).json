@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "100 14th St, Jersey City, NJ 07310",
+    "latitude": 40.732686699999995,
+    "longitude": -74.0362548,
+    "rating": 3.9,
+    "ratingCount": 2391,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/jersey-city/1886",
+    "phoneNumber": "(201) 499-0017",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_PrOQWnahp_lk6pEIO1D5qRwUgoCMGAtgWOOmG7UrnowDWOAEUX5hZnfld8EX6W5FVX6XBk1eBu7A9YDnROXJT6AHtRBc8bDpzVKjZB_G4tyoU1-k8R0LHLAxqALW9xYEVlxYfhLnxooc",
+    "cid": "6218958626687889547",
+    "fid": "0x89c257574c04ad45:0x564e2debe895308b",
+    "placeId": "ChIJRa0ETFdXwokRizCV6OstTlY"
+}

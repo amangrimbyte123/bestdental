@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "6625 E Lloyd Expy, Evansville, IN 47715",
+    "latitude": 37.9755123,
+    "longitude": -87.46999339999999,
+    "rating": 4.3,
+    "ratingCount": 698,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/evansville-lloyd-expressway/1481",
+    "phoneNumber": "(812) 402-8500",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbp7dbGucFgiOV5UrbQszjrXTrAU4oEMB-TCojgYX1AK0RejYkc6wv0t6_vUyw1O1S8xi5Zh95RSjffZoH--_JeLflAoOHKRXPfR3gCKHB7oyEZDeYTBKjKag0NjF3luk_clxR",
+    "cid": "4488139034667207732",
+    "fid": "0x886e2b661ff7ce79:0x3e4912ac3fe74c34",
+    "placeId": "ChIJec73H2YrbogRNEznP6wSST4"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Southeastern Dental Center",
+    "address": "3650 Gurley Dr, Columbus, GA 31904",
+    "latitude": 32.500690399999996,
+    "longitude": -84.9555948,
+    "rating": 4.8,
+    "ratingCount": 903,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://southeasterndentalcenter.com/columbus/",
+    "phoneNumber": "(706) 523-9203",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/southeasterndentalcentercolumbus/g/google-schedule-link?rwg_token=AE37R_j9Z55yiM_m8NL-JBSzZQaMdR2Avs2MUfDeM0ulPwis5mwPWiBHso9WUryQxGLyeCkGkmqW3MAbrRPtXKIWYmuDiUkNhw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7oKxj6LvEV3XjZFuWmzDBVOG5LVm-3Hvir_iP0vwzOQJqOBsJBWT7whQk3nv9ZaelpzXSJPZ--h_Gh2EeNCkCW3UCvroZSQPoOZxX0yXPaZgwoE7Z5bUZntWvMRBbgIoSHdzm",
+    "cid": "11930883942457871899",
+    "fid": "0x888cccc6ccbb45cb:0xa59303bbae9d0e1b",
+    "placeId": "ChIJy0W7zMbMjIgRGw6drrsDk6U"
+}

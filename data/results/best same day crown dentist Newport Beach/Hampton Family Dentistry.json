@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Hampton Family Dentistry",
+    "address": "1817 Todds Ln, Hampton, VA 23666",
+    "latitude": 37.0412789,
+    "longitude": -76.40541689999999,
+    "rating": 4.9,
+    "ratingCount": 796,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.myhamptondentists.com/",
+    "phoneNumber": "(757) 827-7770",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlv1ZTHQlJRa2Y7XGjx7zBH6ihOSfx97xFKIauBiwam-Z-ZBK4oYfnT0VIb-evRCCoM-3MISKpm7fXO4Kc5JceOvKRhUiFqAHJbSHtwJ7WG0Cgz9jqyUA004b8UWyDHe0jjWCt7",
+    "cid": "17213202743753482671",
+    "fid": "0x89ba83217489b865:0xeee194b22c34a1af",
+    "placeId": "ChIJZbiJdCGDuokRr6E0LLKU4e4"
+}

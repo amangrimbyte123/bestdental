@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Dorian Tetelman DDS",
+    "address": "115 E 61st St Suite 8D, New York, NY 10065",
+    "latitude": 40.763931199999995,
+    "longitude": -73.96804039999999,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drtetelman.com/",
+    "phoneNumber": "(212) 319-0090",
+    "openingHours": {
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.drtetelman.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljtzxuR8h4xaSNVyFMvtIYdobSMmZZ_N5DohrHJXHsyn1yuSDM6Q9-y1VdG7qf91r_iHypWReqJVx2iWMIlgoVPM3uu-sL9VXvDhLdb-nx1GF-Wi0wt2mMarWKiCN514yi18pDcA",
+    "cid": "17536027575987478363",
+    "fid": "0x89c258efeddcd459:0xf35c7c2ba6301f5b",
+    "placeId": "ChIJWdTc7e9YwokRWx8wpit8XPM"
+}

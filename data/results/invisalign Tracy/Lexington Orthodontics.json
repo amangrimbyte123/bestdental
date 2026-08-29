@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Lexington Orthodontics",
+    "address": "24 Muzzey St #1, Lexington, MA 02421",
+    "latitude": 42.4464259,
+    "longitude": -71.2295625,
+    "rating": 4.9,
+    "ratingCount": 53,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.lexbraces.com/",
+    "phoneNumber": "(781) 862-2625",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lexbraces.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfOLVCi_JsJSRrXBSTrry5NsfnuG7OVdFCNJnA-tSGImtSy3CoKWInhQZZfaf0PMtNzFhlhqxkyFL9KcRkO_M7zyof7IkaaqP4tWeQeOB_WinlUJR-MuenTikG63OWdgRwn_iHOg",
+    "cid": "14722731098393387217",
+    "fid": "0x89e39dc521093347:0xcc51a5edfb55a0d1",
+    "placeId": "ChIJRzMJIcWd44kR0aBV--2lUcw"
+}

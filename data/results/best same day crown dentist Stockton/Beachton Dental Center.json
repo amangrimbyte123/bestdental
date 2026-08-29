@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Beachton Dental Center",
+    "address": "2515 US-319, Thomasville, GA 31792",
+    "latitude": 30.701909999999998,
+    "longitude": -84.14561599999999,
+    "rating": 4.7,
+    "ratingCount": 438,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://beachtondental.com/",
+    "phoneNumber": "(229) 377-6588",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://patients.doctor.com/directAppointment?partner=google&practice=416065"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnG-HYdWeTE1aNs1U1BjmBhJM_EtdTDL0hCfv6Lt8Lbjh8841kKd-sZ9Tkb_uNKOSw-c4EefL_5rFYiF008JJHWnj0K_gmcJJ_oYVixZWR0PrYgYQaIDG5t8o2qQO59KiesDJt",
+    "cid": "2617062351355311882",
+    "fid": "0x88ec52f33cafaf4d:0x2451ac57bf94f70a",
+    "placeId": "ChIJTa-vPPNS7IgRCveUv1esUSQ"
+}

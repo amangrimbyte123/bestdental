@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Downriver Dental Associates",
+    "address": "3830 Fort St, Lincoln Park, MI 48146",
+    "latitude": 42.2290169,
+    "longitude": -83.18128829999999,
+    "rating": 4.8,
+    "ratingCount": 250,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.downriverdentalassociates.com/",
+    "phoneNumber": "(313) 383-6800",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.downriverdentalassociates.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlWRg_hYu1j85qA50KroMP_UgW-q6nRoGkHqwdqE6lX3sswiqe4YLJGHfzhcsxBYfPvdpKMETQPmATClGtRoFdx2leEw3RaD77kwRkgUXQdngVM54aGU5gvVCB7k2OiPubFgaHD4WFj_q2",
+    "cid": "3186521729461506898",
+    "fid": "0x883b3720c9667e05:0x2c38cca1499dd352",
+    "placeId": "ChIJBX5mySA3O4gRUtOdSaHMOCw"
+}

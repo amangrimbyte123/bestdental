@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "True Dental",
+    "address": "1257 Annapolis Rd, Odenton, MD 21113",
+    "latitude": 39.0855436,
+    "longitude": -76.6967706,
+    "rating": 4.9,
+    "ratingCount": 2006,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist"
+    ],
+    "website": "https://dentistinodenton.com/",
+    "phoneNumber": "(410) 777-5252",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.doctorsnetwork.com/doctors/dentists/odenton-md-21113/jai-shin-dds-25806"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfjPxcwmRpD_x00WmchjvAE-jcm3xFaRVfVfAwDLokUU9XrkbMwHWkZOatJwdOFPiyhPmh8T07VvD_y1APP56rcBB0DWQousyN47S--mtPu3RR3ISsGmymEZGQdFPXLgHVxueJd0ZrYlD4",
+    "cid": "1256715005070197236",
+    "fid": "0x89b7e5ae52957b29:0x1170bfa3851cc1f4",
+    "placeId": "ChIJKXuVUq7lt4kR9MEchaO_cBE"
+}

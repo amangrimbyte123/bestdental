@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Valeriano Orthodontics",
+    "address": "7812 Fairview Rd, Charlotte, NC 28226",
+    "latitude": 35.146572,
+    "longitude": -80.80863,
+    "rating": 4.9,
+    "ratingCount": 437,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://valerianoorthodontics.com/",
+    "phoneNumber": "(704) 364-6544",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.valerianoorthodontics.com/newpatient/office/Charlotte-Fairview?rwg_token=AE37R_gOUYofJA4g6iYFJRWKkObpaSCtlGd8aA7InhJ2LbcCwUQ_cZX8FzIAZIGX2uVo4YtsUoiEX_bCC3hjuKyyNQdkMcHv9Q%3D%3D",
+        "https://valerianoorthodontics.com/complimentary-consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgJzk4OjXDoKfng0vI9lV54g3KjXXxsp8haAi5Hub4GhzpXCDnETgk3DDiPqdPLyZAXrma9SOtGXssG5fNmeE75So9FvMg1tYC8cOANpcAQWInSa5jEeE1OSFxnMM7ZVaR4qPO",
+    "cid": "2252402432264399490",
+    "fid": "0x885420a0c1b19c0d:0x1f42241412586a82",
+    "placeId": "ChIJDZyxwaAgVIgRgmpYEhQkQh8"
+}

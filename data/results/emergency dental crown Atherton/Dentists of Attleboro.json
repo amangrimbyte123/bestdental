@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Dentists of Attleboro",
+    "address": "228 Washington St Ste A-140, Attleboro, MA 02703",
+    "latitude": 41.9244225,
+    "longitude": -71.3557484,
+    "rating": 4.5,
+    "ratingCount": 300,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentistsofattleboro.com/?sc_cid=GBP%3AO%3AGP%3A940%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_OTI2OTkxMS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(774) 206-5592",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistsofattleboro.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A940%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_OTI2OTkxMS03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs",
+        "https://www.DentistsofAttleboro.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:940:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_OTI2OTkxMS03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs&rwg_token=AE37R_jSLGl_rSrnwC41FohuSZevep9sAjoSpu5UDbgl1gYR0MLV3ImF0u__BSc2qPVwAG7d-n1XqvOZ54GNo-mpjFRfVrtrf7TPOLto6wlABL2MdIGHi3s%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnW8bv_tN3jyswB53jLH9XI2sxjOu8QtwdQnRD_FtANtH5us6RpgIN_222fl_nC2VTOoO8OBiMzDFYJsc9lHGpOKEtwmoNxg1VFMuqQyURKA_4zdP7DG4ysUNhr1BOc1lxUufeKkA",
+    "cid": "10589839605768186104",
+    "fid": "0x89e45d151a3a467d:0x92f6ab039a2ce8f8",
+    "placeId": "ChIJfUY6GhVd5IkR-OgsmgOr9pI"
+}

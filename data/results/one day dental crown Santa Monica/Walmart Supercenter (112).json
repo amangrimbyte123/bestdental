@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "60 Airport Rd, Arden, NC 28704",
+    "latitude": 35.4561288,
+    "longitude": -82.5234536,
+    "rating": 3.8,
+    "ratingCount": 4997,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1179-arden-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 684-6864",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8lsVMW7CUM51r8hoE2VImdX0qNUDkTEvqvBAQILLjmitznEXqIY8bEx33-b4z5ars6j-6zfvkuX0CKFbV62Rup6A6qXZdPT5w7qMWR8Z-5AIE0j5_xQe5GeriKs5v-Vw-6QLC",
+    "cid": "6556805746543474548",
+    "fid": "0x8859ecf9bee33d43:0x5afe741647f6b774",
+    "placeId": "ChIJQz3jvvnsWYgRdLf2RxZ0_lo"
+}

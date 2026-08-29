@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "86th Street Dental Center",
+    "address": "115 W 86th St, New York, NY 10024",
+    "latitude": 40.7868357,
+    "longitude": -73.97340129999999,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.kirschdds.com/",
+    "phoneNumber": "(212) 579-0213",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.kirschdds.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTGLs3z73g1kmOgMj6ASeWdvUcOEDjk2BIqUBIiXuBMmkd0qdjOWdXyXEM1rMQ-3RIs1-R9Xf3uQJ2QWn8v0h9HOU5esQ6AeEAaXi_oZr8OgBfsqXWPS6QLtv_5EjTinPRFLo",
+    "cid": "15873539846833349711",
+    "fid": "0x89c25884955c39d7:0xdc4a24639a82a44f",
+    "placeId": "ChIJ1zlclYRYwokRT6SCmmMkStw"
+}

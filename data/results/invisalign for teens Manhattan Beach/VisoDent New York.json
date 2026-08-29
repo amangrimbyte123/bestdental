@@ -1,0 +1,39 @@
+{
+    "position": 11,
+    "title": "VisoDent New York",
+    "address": "101 E 79th St, New York, NY 10075",
+    "latitude": 40.7756547,
+    "longitude": -73.960095,
+    "rating": 5,
+    "ratingCount": 43,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.visodentny.com/",
+    "phoneNumber": "(212) 991-9096",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dm.pcols.com/!MTAwMDQz"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1S-v60FIwlQltZDmfQ7rkaHr_EYcOvuxcnY1aU149VHCr3GL90u2SdrJOJdEg99Vt386M5pVXj6dC1mnkZr4KkhAKPbU_hqDDOqzuOARbjo8JGdTIv2OE5PY-WSK8JBRAOc7v1jBR2LU",
+    "cid": "14062358524931777681",
+    "fid": "0x89c259418f074e0f:0xc3278892a6bea491",
+    "placeId": "ChIJD04Hj0FZwokRkaS-ppKIJ8M"
+}

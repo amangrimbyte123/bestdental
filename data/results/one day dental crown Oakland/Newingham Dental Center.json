@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Newingham Dental Center",
+    "address": "2425 E Lincoln St #110, Birmingham, MI 48009",
+    "latitude": 42.5393416,
+    "longitude": -83.1902875,
+    "rating": 4.9,
+    "ratingCount": 261,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.drnewingham.com/",
+    "phoneNumber": "(248) 972-8720",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://www.drnewingham.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFTLd4rsX8zFpoOUGYCpYgZHyNirZhxUvy928Kb1PRqM3jHFtSyD4MM_xVj7pculddch38tUmjxtOZVuN4XZF7GZox8SbyzFCn3coodiGPxGvPbkbu1R46tISYrIHy1kO6Dtmm",
+    "cid": "14074971206114973352",
+    "fid": "0x8824c710e0438c17:0xc35457bd545596a8",
+    "placeId": "ChIJF4xD4BDHJIgRqJZVVL1XVMM"
+}

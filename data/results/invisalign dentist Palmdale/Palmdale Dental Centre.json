@@ -1,0 +1,26 @@
+{
+    "position": 1,
+    "title": "Palmdale Dental Centre",
+    "address": "11 Bradley St, Nassau, Bahamas",
+    "latitude": 25.067329599999997,
+    "longitude": -77.32664729999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "+1 242-325-0447",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "cid": "5836797748530500361",
+    "fid": "0x892f7da33f8c1efd:0x510078a0aaf5d309",
+    "placeId": "ChIJ_R6MP6N9L4kRCdP1qqB4AFE"
+}

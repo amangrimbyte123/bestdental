@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "Dental Town-Oakbrook Terrace",
+    "address": "17W679 Roosevelt Rd, Oakbrook Terrace, IL 60181",
+    "latitude": 41.858869399999996,
+    "longitude": -87.97436019999999,
+    "rating": 4.5,
+    "ratingCount": 662,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://dentaltownchicago.com/",
+    "phoneNumber": "(630) 932-8400",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/dental-town?lid=318243&rwg_token=AE37R_iT_cmh7GKEiq8H1Dh6RihP7oSLXW8txfOF97jE2tR0Pc5wesi6sDGfjb0yVnLsMjKUsROiMLFWMnqWwuCqOZqLEJ2-0Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8JlX7L8Mswc3g7oCUnO5ltK11gJqZb4B_BkQzufINgwPeGrWXQGeb7tVcod1Q99gpmHb3YiKZgR3OC-Btk4wpNp48WKgaS_1mQ1GENaiJbfjTEtyYhOKesTs73OOqD5SlnqDI",
+    "cid": "4590728513903740930",
+    "fid": "0x880e4dabb47f8ce3:0x3fb58b42bb7d4802",
+    "placeId": "ChIJ44x_tKtNDogRAkh9u0KLtT8"
+}

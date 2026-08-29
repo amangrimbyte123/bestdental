@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Dr. Tracy Salyer",
+    "address": "3415 Duluth Hwy #2, Duluth, GA 30096",
+    "latitude": 34.000099,
+    "longitude": -84.141395,
+    "rating": 4.5,
+    "ratingCount": 15,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://salyersmiles.com/",
+    "phoneNumber": "(770) 623-8520",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGIGOC8xoYMKXVVPkrY94cP00nx80NHIrB8DPri2Tkwdj0LNFwhlVd79WTvaRezieAs65lPbrJ2uY438soTrHD5HgOf-YAqZzeK15YBSJXfUQjV024owK1J8woQQMxOTRsEhsLkHJgLDE",
+    "cid": "4600230506829926349",
+    "fid": "0x88f5a2885321e3d7:0x3fd74d45dc834fcd",
+    "placeId": "ChIJ1-MhU4ii9YgRzU-D3EVN1z8"
+}

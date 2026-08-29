@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Lou Fusz Kia",
+    "address": "3445 Morse Rd, Columbus, OH 43231",
+    "latitude": 40.057627,
+    "longitude": -82.9277978,
+    "rating": 4.4,
+    "ratingCount": 2722,
+    "type": "Kia dealer",
+    "types": [
+        "Kia dealer",
+        "Auto repair shop",
+        "Car dealer",
+        "Car finance and loan company",
+        "Car leasing service",
+        "Car repair and maintenance service",
+        "Electric motor vehicle dealer",
+        "Used car dealer"
+    ],
+    "website": "https://www.loufuszkia.com/",
+    "phoneNumber": "(614) 350-3068",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "12–4 PM",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.loufuszkia.com/service/schedule-service/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkU6Pl8ro-stp4EMqrLQlPhI3ZIr7XAR4zDZPANIovdeS5XgUMBSaaeZ_bv3QPJ1hGUNAcCsdoFkikzClQpDSj0jDFoEUyqITwNQrpLIPylw6XR1yEPuLc0b_kiEjMSouwb-iIg70qzI4sr",
+    "cid": "10635388224840617653",
+    "fid": "0x88388afa4131613f:0x93987d3de5ff4eb5",
+    "placeId": "ChIJP2ExQfqKOIgRtU7_5T19mJM"
+}

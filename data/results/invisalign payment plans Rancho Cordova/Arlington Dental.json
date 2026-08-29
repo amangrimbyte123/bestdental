@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Arlington Dental",
+    "address": "8176 Old Dexter Rd #106, Cordova, TN 38016",
+    "latitude": 35.1725461,
+    "longitude": -89.79031119999999,
+    "rating": 4.9,
+    "ratingCount": 878,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://myarlingtondental.com/",
+    "phoneNumber": "(901) 445-8144",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntGhIW-qlxShizxYeNCXGUBmHCsQn5padf3n6_g3g-pe_Q16RU6iwIWJuZMtRr7xPjszB_aYk35Ex5OUPqSf7qVln2KXVYDTuu9lri1HgXKwBw-GNBumaYSCYbxlD3jW8NqiU",
+    "cid": "11040954766937573813",
+    "fid": "0x887f9dd1b7104435:0x993959dcf07849b5",
+    "placeId": "ChIJNUQQt9Gdf4gRtUl48NxZOZk"
+}

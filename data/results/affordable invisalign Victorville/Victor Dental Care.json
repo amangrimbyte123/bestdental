@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Victor Dental Care",
+    "address": "6536 Anthony Dr Ste a, Victor, NY 14564",
+    "latitude": 42.9754121,
+    "longitude": -77.3876305,
+    "rating": 4.9,
+    "ratingCount": 676,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://victordentalcare.com/?utm_source=Website&utm_medium=GMB",
+    "phoneNumber": "(585) 924-8940",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/1abd80c0baa74955a349de08442e84a1/hygieneappts/patient-details?from_widget=1b2b92d14ce148e0a4fe8f8697876a9d"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL-KGYLLTFoor-39zVRz099SMXekgGvrI3uIeeJK2q67TwxIMH-kHApMpQWoziPSUWB_ESUWzhxkZFmkJPji5PrY3ewVYTJRnr6x-K4I9UYUJZBXdC0ETAiD04qtawOY_-kJsZ",
+    "cid": "11421174799773722223",
+    "fid": "0x89d1302cfdb1ec13:0x9e8029f7ea27e66f",
+    "placeId": "ChIJE-yx_Sww0YkRb-Yn6vcpgJ4"
+}

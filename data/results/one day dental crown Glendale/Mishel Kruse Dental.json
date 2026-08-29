@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Mishel Kruse Dental",
+    "address": "6425 N Keystone Ave, Indianapolis, IN 46220",
+    "latitude": 39.8741632,
+    "longitude": -86.1216218,
+    "rating": 4.8,
+    "ratingCount": 276,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://mishelkrusedental.com/",
+    "phoneNumber": "(317) 255-2941",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dG_O7csfT3o8hXTOw-4qqg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=105.143425&pitch=0&thumbfov=100",
+    "cid": "14507516148717655661",
+    "fid": "0x886b525860863ac3:0xc9550d12b98f166d",
+    "placeId": "ChIJwzqGYFhSa4gRbRaPuRINVck"
+}

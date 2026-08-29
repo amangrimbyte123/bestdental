@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Hamburg Expressions",
+    "address": "3292 Eagle View Ln Ste 110, Lexington, KY 40509",
+    "latitude": 37.999624,
+    "longitude": -84.44306979999999,
+    "rating": 5,
+    "ratingCount": 522,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.hamburgexpressions.com/",
+    "phoneNumber": "(859) 543-9000",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.hamburgexpressions.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWADrPRlkpwaIswgMwJ5q0Up9BtLKcQZr92FwwchZAv7RYs9uq5YhE5NF-gYMUR0_sGdLkdbbA8BooArabuEPuxy1Q2QAqtFDpH-5GC3w0WJItkNH1L6ygi09KQQZhWW3OhZo2bMSVfFlz",
+    "cid": "3169285984224185333",
+    "fid": "0x88424fe8ebeb0361:0x2bfb90cfa14e8bf5",
+    "placeId": "ChIJYQPr6-hPQogR9YtOoc-Q-ys"
+}

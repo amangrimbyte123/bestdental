@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Crown Heights Animal Hospital",
+    "address": "753 Franklin Ave, Brooklyn, NY 11238",
+    "latitude": 40.6729804,
+    "longitude": -73.95697919999999,
+    "rating": 4.4,
+    "ratingCount": 210,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Emergency veterinarian service"
+    ],
+    "website": "http://www.phanimalhospital.com/",
+    "phoneNumber": "(718) 622-0052",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/6908cebcc741b?r=8&rwg_token=AE37R_jFRyfJya4AJZZ2yL6cwgVCGwq6hVo5SboHTofXFGIjDvGHwNOom8qSM0tEmGm_Vd1di_44JyUX3mt96apvWtCO8_olwA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXHqTk8FxGN_4MDKPLflphE_u4Uybuf5X83rLgB6QZD9pI-OCyLkjEQpRrljgNKwi-cQ47kIbfPGyojw9X5ntOsVQYgUnkO6iikg_l1J22sZghDXPE4GMgBgeSIrlY8xy13sMBF4fo3kXQ",
+    "cid": "1815442453534120521",
+    "fid": "0x89c25b9fcdf13d47:0x1931bf4af9109a49",
+    "placeId": "ChIJRz3xzZ9bwokRSZoQ-Uq_MRk"
+}

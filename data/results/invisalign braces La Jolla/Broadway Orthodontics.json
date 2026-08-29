@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Broadway Orthodontics",
+    "address": "45 Ludlow St #410, Yonkers, NY 10705",
+    "latitude": 40.9238989,
+    "longitude": -73.8980059,
+    "rating": 5,
+    "ratingCount": 418,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.broadwayorthodontics.com/",
+    "phoneNumber": "(914) 400-2000",
+    "openingHours": {
+        "Thursday": "10:30 AM–6 PM",
+        "Friday": "11 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "10:30 AM–6 PM",
+        "Wednesday": "10:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbf7Gw87_BSCiTNS3_VW3m_XMkIPgWQteZWvzmx1NU3Xs6dqKE9GTwWb_g6c2j1ULaXyXnnKeJql4-vMVFz7fqgp38qUcV0Kwe1Hk9jGVzyD-AOcsIwSmN6OAl-ZiXDYznC_QdqQ",
+    "cid": "2698433668101712703",
+    "fid": "0x89e9d4b19ca5b4af:0x2572c31fcd282b3f",
+    "placeId": "ChIJr7SlnLHU6YkRPysozR_DciU"
+}

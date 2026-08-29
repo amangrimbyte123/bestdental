@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Riverview Dental Clinic",
+    "address": "108 Walnut St Ste A, Hudson, WI 54016",
+    "latitude": 44.9746825,
+    "longitude": -92.7577245,
+    "rating": 4.9,
+    "ratingCount": 44,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.riverviewdentalclinic.com/",
+    "phoneNumber": "(715) 386-2133",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "1–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientviewer.com/?RSID=3130363731&CID=30&C=1346"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2CsAyEt3tmvRagZRGEkRIFJRxYaTtMhXyxmJRaFhk7ee1cDr96z9xOJs_Fq7JxgWbYbDL5YpFCJqLALY8BDOa6ihonIHA4k7seaoQdCDBPolju9cbwKwafmPhiCOPyOMW-l25",
+    "cid": "16706464378711352840",
+    "fid": "0x52b2b537c34731b9:0xe7d948d679cea608",
+    "placeId": "ChIJuTFHwze1slIRCKbOedZI2ec"
+}

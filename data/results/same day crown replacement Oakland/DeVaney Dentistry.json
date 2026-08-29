@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "DeVaney Dentistry",
+    "address": "2018 New Garden Rd D, Greensboro, NC 27410",
+    "latitude": 36.128389999999996,
+    "longitude": -79.8566385,
+    "rating": 4.9,
+    "ratingCount": 344,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drdevaney.com/",
+    "phoneNumber": "(336) 542-1915",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKi0HgGRrp50dJbvarmzcxXP6U7EX5ML41a7xyzDIHIIDwV-wCtL-mjd7V96jK8PnELIDq3sTSYqc8yzMei4JdUMrHdium5mqPfpFSGYblQPRH5dOAnNS0090J1V_OWCcZluR_ow",
+    "cid": "14405973742035107940",
+    "fid": "0x88531d67812f8e55:0xc7ec4ccad19b8064",
+    "placeId": "ChIJVY4vgWcdU4gRZICb0cpM7Mc"
+}

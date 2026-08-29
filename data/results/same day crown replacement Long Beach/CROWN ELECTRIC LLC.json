@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "CROWN ELECTRIC LLC",
+    "latitude": 38.003432,
+    "longitude": -79.420915,
+    "rating": 4.9,
+    "ratingCount": 101,
+    "type": "Electrician",
+    "types": [
+        "Electrician",
+        "Contractor",
+        "Service establishment"
+    ],
+    "website": "http://www.crownelectric.org/",
+    "phoneNumber": "(757) 522-7074",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWla6JnmmgLy3THA_iOed93qaE1u7oVZ4TwFRqX4E-ktiqpy4m15_C5_iiqpp7OtMN_EnA_23OFv2-5lYgJgp2DTD7Gzw1QxqEKLdnGjeZyh8i68Mr3RGvOrvJENY2iMIAS3stCv",
+    "cid": "2915432214819947311",
+    "fid": "0x89babb3de5e223d5:0x2875b2271b12c32f",
+    "placeId": "ChIJ1SPi5T27uokRL8MSGyeydSg"
+}

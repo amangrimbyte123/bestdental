@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Orthodontic Harmony",
+    "address": "449 N State Rd #101, Briarcliff Manor, NY 10510",
+    "latitude": 41.1596763,
+    "longitude": -73.8242121,
+    "rating": 4.9,
+    "ratingCount": 362,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.orthodonticharmony.com/",
+    "phoneNumber": "(914) 923-5089",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://calendly.com/hello-orthodonticharmony/consultation?month=2024-10"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnfVBWYpaVHXiFDQpQjVxvZ9I633GfNnaOCH1iqBcZ3_CG9yKzscRRo9sjPPV0mFhaDg6-c4PP_BE3b7rAj8aqIwGz3fdewOJ60zzDEFWxmhkj4_G3x0i3y-H3cQomh-_twAew",
+    "cid": "10720512406249273697",
+    "fid": "0x89c2bf4eb354f6e9:0x94c6e93bd8a7f961",
+    "placeId": "ChIJ6fZUs06_wokRYfmn2DvpxpQ"
+}

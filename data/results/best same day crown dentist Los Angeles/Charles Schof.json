@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Charles Schof.",
+    "address": "240 Dalwill Dr, Mandeville, LA 704713372",
+    "latitude": 30.394152499999997,
+    "longitude": -90.09931329999999,
+    "rating": 5,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.charlesschof.com/",
+    "phoneNumber": "(985) 626-4401",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CREiKRIdbAFs1hWzJ7RKNw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=131.0998&pitch=0&thumbfov=100",
+    "cid": "14779594485507887726",
+    "fid": "0x86275bb3c1b18755:0xcd1baae10105126e",
+    "placeId": "ChIJVYexwbNbJ4YRbhIFAeGqG80"
+}

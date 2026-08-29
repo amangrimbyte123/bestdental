@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Levee Dental",
+    "address": "2059 S Houston Levee Rd #126, Germantown, TN 38139",
+    "latitude": 35.0938088,
+    "longitude": -89.7305566,
+    "rating": 4.8,
+    "ratingCount": 247,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://leveedental.com/",
+    "phoneNumber": "(901) 425-0444",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/levee?rwg_token=AE37R_iMvSvJEpL3CSUbcgqvwk8MA-3RhsBvjr2qBHuLV50iCrE8e627rymBtUFX278FnwR8WQSWZ41E1-t_d0k1dN-uLAqb7HePfTxE200QyWsrr-cCyJo%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6i1lKSWRw8nAY0AeYLdBugtAxPzSf0okSBEtZcHZpRZXdg6Zf5SM5pPTfvgUE03xfUpcjW309Lm6bVg3bJ2yGvWDF-DBqgDbC8cdkht1pLaer2jrQ3kj0_-u2wzj2pMNgFnGX",
+    "cid": "15163733160641312673",
+    "fid": "0x887f9934858d2e73:0xd27066f7fcd637a1",
+    "placeId": "ChIJcy6NhTSZf4gRoTfW_PdmcNI"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walgreens",
+    "address": "2745 Long Beach Rd, Oceanside, NY 11572",
+    "latitude": 40.6448879,
+    "longitude": -73.6384653,
+    "rating": 2.5,
+    "ratingCount": 70,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-2745+long+beach+rd-oceanside-ny-11572/id=10728",
+    "phoneNumber": "(516) 594-7024",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuh1vBaRNG0BJ2a9drdoIpjER0lYjRrqp3BCWIU3Z9bzTjt72QGKWHzPuNI3PcYwQ5UW0ku-fWXZVc96BOLIZZx4mXd0PvbC16zx3ig9a3z3nIofhMyDq-fgNwbaiAjCn-NqqK",
+    "cid": "7156266851552871490",
+    "fid": "0x89c27b3858dde37b:0x63502ac934b64442",
+    "placeId": "ChIJe-PdWDh7wokRQkS2NMkqUGM"
+}

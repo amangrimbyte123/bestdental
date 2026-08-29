@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Leyko Orthodontics",
+    "address": "4204 Forge Rd #2, Perry Hall, MD 21128",
+    "latitude": 39.4169968,
+    "longitude": -76.4578336,
+    "rating": 3.9,
+    "ratingCount": 10,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "phoneNumber": "(410) 256-5577",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl92xFbzQLiiHHpmq0c1mriyRZEkHq6hh6uYYOUWkIz4AW6NIcJH0eM3069Ng0Tr0VFiWU50hJTrEr39f5HFNj-s521TyyAmzlt8KHYgOwprqvfBcAsJsTBuqIJdIcdAwahm4BO",
+    "cid": "6341488744114167877",
+    "fid": "0x89c809e1f2da50ab:0x58017e6a04102045",
+    "placeId": "ChIJq1Da8uEJyIkRRSAQBGp-AVg"
+}

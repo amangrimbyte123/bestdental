@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Dental Professionals of Dardenne",
+    "address": "1000 Rondale Ct, Dardenne Prairie, MO 63368",
+    "latitude": 38.765853799999995,
+    "longitude": -90.7311553,
+    "rating": 4.8,
+    "ratingCount": 524,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://dardennedentist.com/",
+    "phoneNumber": "(636) 322-4010",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://dardennedentist.com/new-patients/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmdhjEUxUVhXsVpn18dLe8SiCZnJ5I-iTB9B2Bwp90MZ_JiwZhYr6ofyn__51bbzRU2rrNlVqNT2Z9RJpQ3jKAjFHaIdujTIyEyJzFcFZAxSnpU5hxggzjubsAOuRJAaQxbF12",
+    "cid": "1978605555333195173",
+    "fid": "0x87ded1ec07a9628f:0x1b756b44fc3fe5a5",
+    "placeId": "ChIJj2KpB-zR3ocRpeU__ERrdRs"
+}

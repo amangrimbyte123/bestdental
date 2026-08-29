@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Dental Partners Dawson of Albany",
+    "address": "1725 Dawson Rd, Albany, GA 31707",
+    "latitude": 31.593609299999997,
+    "longitude": -84.1931872,
+    "rating": 4.8,
+    "ratingCount": 1159,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalpartnersdawson.com/",
+    "phoneNumber": "(229) 883-7891",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "3044647639374142386",
+    "fid": "0x88f27c008010a5e1:0x2a40c2e593209bb2",
+    "placeId": "ChIJ4aUQgAB88ogRspsgk-XCQCo"
+}

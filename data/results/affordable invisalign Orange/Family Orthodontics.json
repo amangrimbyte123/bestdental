@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Family Orthodontics",
+    "address": "21 Oakland Ave, Warwick, NY 10990",
+    "latitude": 41.2532506,
+    "longitude": -74.35955179999999,
+    "rating": 5,
+    "ratingCount": 260,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.orthobite.com/",
+    "phoneNumber": "(845) 754-2900",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNZp5AFtvALCdxZhAFsy4YmnwgmEr4iBbPtzQyeapncx_o4wFlfIQr--Bpkku652etzzIFTHyb18_Kqk8vJsMckGdG49-1twjgsvmygCSp7cy4Et57oVa2HJ11w18eP03raPCJ7xew-ds",
+    "cid": "13737898003746726720",
+    "fid": "0x89c3248834ea9e15:0xbea6d172a9df2340",
+    "placeId": "ChIJFZ7qNIgkw4kRQCPfqXLRpr4"
+}

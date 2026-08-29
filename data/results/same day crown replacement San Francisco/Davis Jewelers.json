@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Davis Jewelers",
+    "address": "9901 Forest Green Blvd, Louisville, KY 40223",
+    "latitude": 38.2629583,
+    "longitude": -85.5734002,
+    "rating": 4.9,
+    "ratingCount": 895,
+    "type": "Jewelry store",
+    "types": [
+        "Jewelry store",
+        "Jewelry appraiser",
+        "Jewelry repair service",
+        "Watch repair service",
+        "Watch store"
+    ],
+    "website": "https://www.davisjewelers.com/",
+    "phoneNumber": "(502) 212-0420",
+    "description": "Long-running boutique offering diamonds, engagement jewelry & watches from high-end designers.",
+    "openingHours": {
+        "Tuesday": "10:30 AM–6 PM",
+        "Wednesday": "10:30 AM–6:30 PM",
+        "Thursday": "10:30 AM–6 PM",
+        "Friday": "10:30 AM–5 PM",
+        "Saturday": "10:30 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrb6aOJKVZ9SUwfogBmUbyUZta6yLeZSrHVpR6hRymtsougkohfoS7GmzJ4QIgv4fNOmiDJer-cgpyU5BFpkeW6zH8pJmcd3DkOEq9o_Ys5tPhkqwjXCJw5-7ShtCqQoNToZs_",
+    "cid": "13063020037973590072",
+    "fid": "0x88699fbaf071c9e7:0xb5492b838139c038",
+    "placeId": "ChIJ58lx8LqfaYgROMA5gYMrSbU"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "5501 S Olive St, Pine Bluff, AR 71603",
+    "latitude": 34.174112,
+    "longitude": -92.003142,
+    "rating": 3.8,
+    "ratingCount": 4478,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3331-pine-bluff-ar/?veh=seo_loc",
+    "phoneNumber": "(870) 534-7054",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnagTP4QCQttMnQtCI7MInJ-FeCKSUu_HXihexPe0GbhewtKTNDlj58ZELpvQDmANpUA6UqA77k48k2RKxXotGf2qYFf4872KmIT4hxyYJKYvBdNoJh0qIVVTwH6r3XCTu3WBsF",
+    "cid": "11786889917580488471",
+    "fid": "0x862d3d2392637b11:0xa39371ee3004af17",
+    "placeId": "ChIJEXtjkiM9LYYRF68EMO5xk6M"
+}

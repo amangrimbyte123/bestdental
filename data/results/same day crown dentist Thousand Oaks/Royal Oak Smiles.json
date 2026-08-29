@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Royal Oak Smiles",
+    "address": "1103 N Main St Suite A, Royal Oak, MI 48067",
+    "latitude": 42.4992568,
+    "longitude": -83.14509079999999,
+    "rating": 4.7,
+    "ratingCount": 329,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.royaloaksmiles.com/",
+    "phoneNumber": "(248) 548-1440",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.royaloaksmiles.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLUCJSe-GI0lQSfgidiidiEe4j5et5ybvgodjeC07BRbn1_eV8Y2JXMMuEdvURlQHYQtfn6yStCObeBIULvfQ4gZWnW2iGxH9_om_KVtrQO1JMQ80eiXYN32t0nceknGdLjW4w",
+    "cid": "10844623590506064542",
+    "fid": "0x8824cfd5b17bac5d:0x967fd7b2c2ef6a9e",
+    "placeId": "ChIJXax7sdXPJIgRnmrvwrLXf5Y"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Lakewood Dental Wellness",
+    "address": "14701 Detroit Ave #720, Lakewood, OH 44107",
+    "latitude": 41.4849408,
+    "longitude": -81.7986505,
+    "rating": 5,
+    "ratingCount": 351,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://lakewooddwc.com/",
+    "phoneNumber": "(216) 529-7181",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/55de7246-df2f-46c3-9a0b-b7dda0a87f7d/request-appointment?source=WEBSITE"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1gku6C7Iob5sepRfps4VUslZuyCeVKbLBSbPAV9MZYMHJAOmfmCLg5oarGd26_fX2ESIKYRutmg5mxiCAYFpMRNTD2MKYKA1QwdeHPZd-rZY_UTPJnoOndGIfvLa5R83_0ne48A",
+    "cid": "9995852572046278025",
+    "fid": "0x8830f399386e50dd:0x8ab866f437fe3d89",
+    "placeId": "ChIJ3VBuOJnzMIgRiT3-N_RmuIo"
+}

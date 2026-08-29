@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "West Point Dental",
+    "address": "3392 E West Maple Rd, Commerce Township, MI 48390",
+    "latitude": 42.541934999999995,
+    "longitude": -83.4404,
+    "rating": 4.6,
+    "ratingCount": 240,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://mywestpointdental.com/",
+    "phoneNumber": "(248) 624-5551",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYQQQe9K5hIPzD09PO6Hveml46re9Ijrd9h0l_sNQ-GEG-nm5_Hzulq-CtR7UlvLm3znKFSKfZHqAAeUGdR25G-ODH12BNlT2rzTSmCvgoGTFbfigCdAoIv8njVfiUOZ8dGrR3uRSPdxE",
+    "cid": "7040016436610628115",
+    "fid": "0x8824a53faa89c3d3:0x61b329a645167a13",
+    "placeId": "ChIJ08OJqj-lJIgRE3oWRaYps2E"
+}

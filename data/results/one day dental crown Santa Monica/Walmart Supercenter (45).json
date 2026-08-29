@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "16032 Fifteen Mile Blvd, Abingdon, VA 24211",
+    "latitude": 36.714556,
+    "longitude": -81.92751969999999,
+    "rating": 4.1,
+    "ratingCount": 4627,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/154-abingdon-va/?veh=seo_loc",
+    "phoneNumber": "(276) 619-4843",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKHULoxbV9yV4_Je7lytvag8otkApXwLS0LXGvBpUrsV_mtEE8YJZ9hzr5pOyt7oYmasi1N4xQvMV2dolKT_8pIMNcsaQwO0y9n0vCsc5D5sivIHV51lTe1F-c3HDRkd2CmuuHaw",
+    "cid": "6225002393106934003",
+    "fid": "0x885014f25c884a4d:0x5663a6b1ef1868f3",
+    "placeId": "ChIJTUqIXPIUUIgR82gY77GmY1Y"
+}

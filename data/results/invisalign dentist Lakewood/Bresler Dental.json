@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Bresler Dental",
+    "address": "921 E County Line Rd, Lakewood, NJ 08701",
+    "latitude": 40.1053692,
+    "longitude": -74.19758759999999,
+    "rating": 4.9,
+    "ratingCount": 123,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://breslerdental.com/",
+    "phoneNumber": "(732) 364-3066",
+    "openingHours": {
+        "Thursday": "10 AM–8 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–9 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLs4S0EFi-iR_c3Idr46yuOBZkzTrkUD7O1Rb7rFSbQlsewGYRRaVoeMxDIlhdd-zoFdGUd56C1oiFDrH1yUSjsz2kKu0Ufj24dLYKa4WOwuzA1HXnshvH5aPce64QLGOyzA0",
+    "cid": "12213513938197299150",
+    "fid": "0x89c1821ed91c43df:0xa97f1e3781883fce",
+    "placeId": "ChIJ30Mc2R6CwYkRzj-IgTcef6k"
+}

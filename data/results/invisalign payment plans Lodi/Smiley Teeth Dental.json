@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Smiley Teeth Dental",
+    "address": "202 Market St, Saddle Brook, NJ 07663",
+    "latitude": 40.8958307,
+    "longitude": -74.0877821,
+    "rating": 4.7,
+    "ratingCount": 46,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.smileyteethdental.com/",
+    "phoneNumber": "(201) 843-1848",
+    "openingHours": {
+        "Thursday": "9 AM–2 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "http://www.smileyteethdental.com/book-appointment/",
+        "https://nexhealth.info/book/appt/smiley-teeth-dental?lid=320944&rwg_token=AE37R_iaFvI0P4MhQ6Da3vL2v5IE1jbFworW0sKPzUUC6Z2BXUGGsrcnT-RpYNO-Pcu8wN0hDwIK4M5KYnW6NvwyRnd8YtLLmXQWOr3MVz3__RQ0RLXw0hg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxXhyp6dEPH5FRfBro2ksUSqa8VWAhhi1_EIVEwL8u5zM9ne80GX8lLhFQzMqYdtmI_0AmqjL3vzu43yB6mGm_slGqbYiZr-1fI4Yc6XgNxMSDTnnqmkbXlTd59byYqZAi3af5",
+    "cid": "4597835380622178315",
+    "fid": "0x89c2fbd062739a3f:0x3fcecaeb15b5380b",
+    "placeId": "ChIJP5pzYtD7wokRCzi1FevKzj8"
+}

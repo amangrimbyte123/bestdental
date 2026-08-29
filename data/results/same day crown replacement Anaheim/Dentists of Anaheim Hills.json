@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Dentists of Anaheim Hills",
+    "address": "8162 E Santa Ana Canyon Rd Ste 104, Anaheim, CA 92808",
+    "latitude": 33.8673618,
+    "longitude": -117.7494751,
+    "rating": 4.8,
+    "ratingCount": 475,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentistsofanaheimhills.com/?sc_cid=GBP%3AO%3AGP%3A449%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_ODc1NDg1OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(714) 202-0765",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.DentistsofAnaheimHills.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:449:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_ODc1NDg1OC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs&rwg_token=AE37R_iYfbaSmwTPMPh6sBYiZ3CTHD5QQGpwpmVFNzm7SXz46_sz40VoiPK_S-u_dR5pFb719WHKIN9VpxeUrh_sGxnIeqcomQ%3D%3D",
+        "https://www.dentistsofanaheimhills.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A449%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_ODc1NDg1OC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGaVW1tWOkOjdPCkyUOm8RcKLLRMSan8Uc4TzdNyUO1fxMjQRHQ3lGm_3tbhA8rPAQ1nRZf2eCiNI_XOxON24gwrFgWkMnqaFWKL28sJzAZeiFbh9IiXhugGHO_OrR9ktbBLax_A",
+    "cid": "17240753033269188401",
+    "fid": "0x80dcd1d1d0fcb5fb:0xef437589d03f9731",
+    "placeId": "ChIJ-7X80NHR3IARMZc_0Il1Q-8"
+}

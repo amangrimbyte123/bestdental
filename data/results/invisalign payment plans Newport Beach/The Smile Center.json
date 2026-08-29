@@ -1,0 +1,39 @@
+{
+    "position": 12,
+    "title": "The Smile Center",
+    "address": "200 Grayson Rd Ste 100, Virginia Beach, VA 23462",
+    "latitude": 36.83641,
+    "longitude": -76.1585194,
+    "rating": 4.8,
+    "ratingCount": 129,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Oral and maxillofacial surgeon",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.thesmilecenter.info/",
+    "phoneNumber": "(757) 320-5579",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.thesmilecenter.info/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2QTzA6bNj8HxAtG6X31OtnrqSQ0I6JaWzK8BHC1Qjom64V8omu8oBvZUj90qfuBbwNFas-NEsJn-sjZbzqYJH-rDyH3r_cRBZYhUQMiFSGtq7YTjpWHJVoDNsLY4YvYYGJETq",
+    "cid": "4430205550309865839",
+    "fid": "0x89ba95ed833c8cd3:0x3d7b4079cc2ef96f",
+    "placeId": "ChIJ04w8g-2VuokRb_kuzHlAez0"
+}

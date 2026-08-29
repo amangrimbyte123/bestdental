@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "5825 Brockway Rd, Saginaw, MI 48638",
+    "latitude": 43.4336874,
+    "longitude": -84.0309513,
+    "rating": 3.8,
+    "ratingCount": 3659,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2644-saginaw-mi/?veh=seo_loc",
+    "phoneNumber": "(989) 497-8102",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkfqtgY8tNdxZE2UMMGFO3ci0yoeeCZMLRNklydr5EIZRdHCDv9XmRJcriIhMy1Fmmw1GkGcVeBJRLCNC6O8tFs_eWQ8SOSoG7436maGZC46pChd-Zpc__RDC7zQuLJffFOmOKEg",
+    "cid": "13655126196190207453",
+    "fid": "0x8823c465e8069acd:0xbd80c0ed6f0c5ddd",
+    "placeId": "ChIJzZoG6GXEI4gR3V0Mb-3AgL0"
+}

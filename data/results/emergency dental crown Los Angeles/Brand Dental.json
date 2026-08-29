@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Brand Dental",
+    "address": "401 Market St Ste 102, Kingston, PA 18704",
+    "latitude": 41.257012599999996,
+    "longitude": -75.8920172,
+    "rating": 4.9,
+    "ratingCount": 605,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://branddentistry.com/",
+    "phoneNumber": "(570) 749-3900",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEp0sPVEEcbMjpxTw6072TeTmNrJfSeh3EG5TOioWGPk5x4hFZrBNcw4FLX0cMW3P3rCN3-kD4b2iAKmwcOR02M091ivDA8iT8kbm_zn7UZaqT2ZnYw79q6AvEF-CMIrollhPp",
+    "cid": "2910335703464290615",
+    "fid": "0x89c51bc990915cf1:0x286396e716202937",
+    "placeId": "ChIJ8VyRkMkbxYkRNykgFueWYyg"
+}

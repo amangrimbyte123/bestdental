@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "Forest Manor Dental",
+    "address": "70 Forest Manor Rd Unit 2 3, North York, ON M2J 0A9, Canada",
+    "latitude": 43.775067,
+    "longitude": -79.34613329999999,
+    "rating": 4.9,
+    "ratingCount": 705,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.forestmanordental.com/",
+    "phoneNumber": "+1 647-350-6683",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.forestmanordental.com/services"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTqFzBWSiHFaVzpZqpHqbqupHa30rb0i8EwdHJyyzS5y_1wJ_UkmXH4xL2RNiuhMcK5h_wEx8JwTcDHQOxcQ4dNCyQCtDZcvyUhPG2UJP7hTldKm_7dXk0ZIdYIroRagSWZPjc4QhxYCZt",
+    "cid": "7122421899400656113",
+    "fid": "0x89d4d3b32925a285:0x62d7ecfb363d34f1",
+    "placeId": "ChIJhaIlKbPT1IkR8TQ9Nvvs12I"
+}

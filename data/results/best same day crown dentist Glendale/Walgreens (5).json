@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walgreens",
+    "address": "6800 Ogden Ave, Berwyn, IL 60402",
+    "latitude": 41.8265914,
+    "longitude": -87.79335739999999,
+    "rating": 2.7,
+    "ratingCount": 205,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-6800+ogden+ave-berwyn-il-60402/id=5076",
+    "phoneNumber": "(708) 749-9061",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzj5kmcVZqI7Jo-SSPclpPGjvmhnzSrMqNLCfnQ1J6ieT3eGI7_fpce1FAngPi4nnUOCg5vjWbMFAZg7wshD6Av1v4F_qv8cxM26nfg44rAuD6BoEjuErMNYXRlAPCiYKy5dF_TA",
+    "cid": "648391613361747060",
+    "fid": "0x880e3419a639e2bf:0x8ff8cbcadc4f474",
+    "placeId": "ChIJv-I5phk0DogRdPTErbyM_wg"
+}

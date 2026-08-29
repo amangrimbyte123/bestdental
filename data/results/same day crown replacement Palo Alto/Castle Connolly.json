@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Castle Connolly",
+    "address": "360 Park Ave S 17th floor, New York, NY 10010",
+    "latitude": 40.742101999999996,
+    "longitude": -73.985272,
+    "rating": 3,
+    "ratingCount": 2,
+    "type": "Health consultant",
+    "types": [
+        "Health consultant"
+    ],
+    "website": "https://www.castleconnolly.com/",
+    "phoneNumber": "(212) 367-8400",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=T0XnkRzPcG4wOYN7X3tOYA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=296.22952&pitch=0&thumbfov=100",
+    "cid": "7846378813309818357",
+    "fid": "0x89c259a459974da5:0x6ce3eff5747b95f5",
+    "placeId": "ChIJpU2XWaRZwokR9ZV7dPXv42w"
+}

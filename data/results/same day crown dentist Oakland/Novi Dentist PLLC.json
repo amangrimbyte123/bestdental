@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Novi Dentist PLLC",
+    "address": "40255 Grand River Ave #200, Novi, MI 48375",
+    "latitude": 42.4731108,
+    "longitude": -83.4437451,
+    "rating": 4.9,
+    "ratingCount": 1342,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.novidentists.com/",
+    "phoneNumber": "(248) 442-0400",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.novidentists.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJABEbnRrnXPDll5zPiLoUWKX8C41pnSsZ0NtU9aPa7Q6gNTuJa9SSFZkUa0v6V9Jvss9QNBHv2tT9oEg8i7e2iQB8IxYLZT-ueWGQDPyYR8CRuZr8B91i3dTNit-JqkMVgTdj",
+    "cid": "489469561422940926",
+    "fid": "0x8824af7250fd132d:0x6caf1f908fb0afe",
+    "placeId": "ChIJLRP9UHKvJIgR_gr7CPnxygY"
+}

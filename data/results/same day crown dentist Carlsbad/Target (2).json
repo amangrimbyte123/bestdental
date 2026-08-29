@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "2080 Ford Pkwy, St Paul, MN 55116",
+    "latitude": 44.9175067,
+    "longitude": -93.1882674,
+    "rating": 3.9,
+    "ratingCount": 384,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/st.-paul-highland-park/3204",
+    "phoneNumber": "(651) 605-3633",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdfr9ehLoYy1CMofYC08G3rHKnGtxr10ZyoO0DfMpK3ahMPXkkssDABQXfQs2HCMKV6IhlomC-KOcSHH2ZuuanQVH7zMuJhnbJ-dZo1QMUtu2SD5r3_MjPX_T68CIPAgkvDC9pcYNsJsXM",
+    "cid": "15175224059864152396",
+    "fid": "0x87f62977f69d99cb:0xd29939e17329f94c",
+    "placeId": "ChIJy5md9ncp9ocRTPkpc-E5mdI"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Hall Orthodontics",
+    "address": "5115 Harding Pike Ste 102, Nashville, TN 37205",
+    "latitude": 36.1043623,
+    "longitude": -86.8686182,
+    "rating": 5,
+    "ratingCount": 233,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.mhallortho.com/",
+    "phoneNumber": "(615) 258-6188",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "cid": "12972526532169231633",
+    "fid": "0x886463645c4b1bfb:0xb407ac264d46ed11",
+    "placeId": "ChIJ-xtLXGRjZIgREe1GTSasB7Q"
+}

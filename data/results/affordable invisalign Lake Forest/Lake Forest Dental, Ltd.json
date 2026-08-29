@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Lake Forest Dental, Ltd.",
+    "address": "1025 W Everett Rd Ste 1, Lake Forest, IL 60045",
+    "latitude": 42.221477,
+    "longitude": -87.872129,
+    "rating": 4.1,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drballis.com/",
+    "phoneNumber": "(847) 457-9200",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8POFcWI2HF4RmNL9L1WEzw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=215.57715&pitch=0&thumbfov=100",
+    "cid": "13271038425481198205",
+    "fid": "0x880f955e80050333:0xb82c33228f5dba7d",
+    "placeId": "ChIJMwMFgF6VD4gRfbpdjyIzLLg"
+}

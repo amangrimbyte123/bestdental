@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Clínica Dental Dr. Harleem Rodríguez Andújar",
+    "address": "próximo a, C. 27 de Febrero 103, San Francisco de Macorís 31000, Dominican Republic",
+    "latitude": 19.292471799999998,
+    "longitude": -70.253778,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Denture care center",
+        "Endodontist",
+        "Orthodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://clinicdrharleem.com/",
+    "phoneNumber": "+1 849-474-4000",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7aMntU03fqUd8oQd2hpEnH4gR4VNwhpMYzkoXy9OkMu3gZeZJ3rfaPkxKz5zWJAzcxpo6lj1pw40e7MlGFYYo1MXR9ulLee_Em7Aa8vvTLWUOlBYZLPibZHtHJcIdzwM-qTSSJlWnBS4",
+    "cid": "13634900457342041521",
+    "fid": "0x8eae2de60bf4cdb3:0xbd38e5b9a3aefdb1",
+    "placeId": "ChIJs830C-Ytro4Rsf2uo7nlOL0"
+}

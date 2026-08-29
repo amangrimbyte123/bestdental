@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "SmileyCuse",
+    "address": "3469 Erie Blvd E, Syracuse, NY 13214",
+    "latitude": 43.0455176,
+    "longitude": -76.0670581,
+    "rating": 5,
+    "ratingCount": 775,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://smileycuse.com/",
+    "phoneNumber": "(315) 551-6970",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsbdaUphnO34J1tOKDPV3oLT1ZCBUpAzVhQ97f-ob2rnCuw43KDLoY-k2Dg9QDaYR1NuUuSs1mNOv1XAbmz7YiMCuglSAwjGis1g1lLvgT0Li413mz_d8W5U_UMdHObPfRlfYg",
+    "cid": "10300552737357575086",
+    "fid": "0x89d98d21addba065:0x8ef2ea23d46033ae",
+    "placeId": "ChIJZaDbrSGN2YkRrjNg1CPq8o4"
+}

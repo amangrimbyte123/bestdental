@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Swanton Health Center & Dental Clinic",
+    "address": "26 Canada St, Swanton, VT 05488",
+    "latitude": 44.9196704,
+    "longitude": -73.123158,
+    "rating": 4.2,
+    "ratingCount": 62,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Community health center",
+        "Dental clinic",
+        "Medical clinic",
+        "Family practice physician",
+        "Pediatrician"
+    ],
+    "website": "http://www.notchvt.org/",
+    "phoneNumber": "(802) 868-2454",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkk2PObyOmUPVzsSQQIRPo72Pd71M1O1IAKJxjuFNbPGVwQDtFoVfm5KbaqMMY81BgB4TeEf3-6lFAGLpnOs5qnLXw83AX1Qt3Ok4dSLSh3G2Tc1Fkip85zDWa6EUMSl4izZ58",
+    "cid": "1011221109567627278",
+    "fid": "0x4cca1e66a6ea3151:0xe08943dd127a00e",
+    "placeId": "ChIJUTHqpmYeykwRDqAn0T2UCA4"
+}

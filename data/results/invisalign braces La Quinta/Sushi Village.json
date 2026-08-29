@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Sushi Village",
+    "address": "3535 Severn Ave, Metairie, LA 70002",
+    "latitude": 30.0135132,
+    "longitude": -90.15862659999999,
+    "rating": 4.3,
+    "ratingCount": 424,
+    "priceLevel": "$10–30",
+    "type": "Sushi restaurant",
+    "types": [
+        "Sushi restaurant",
+        "Asian restaurant"
+    ],
+    "website": "https://www.sushivillagemetairie.com/",
+    "phoneNumber": "(504) 885-8678",
+    "description": "Sushi & other Japanese basics like teriyaki & tempura served in a simple shopping-center space.",
+    "openingHours": {
+        "Thursday": "11 AM–8:30 PM",
+        "Friday": "11 AM–9 PM",
+        "Saturday": "11 AM–9 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–8:30 PM",
+        "Tuesday": "11 AM–8:30 PM",
+        "Wednesday": "11 AM–8:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.metairiesushivillage.com/?utm_source=gmb&utm_medium=reservation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwdQnKn8QT7c1gNJzpZxiE7D_9idNA4fOCu_1QwDg6ywRZ8VMdT4EOhvVUjY4SjK3hVwCRxSRb0kcn0uYOnBZuxRmfibOn8XfZvj5zyNfdigV6qt7i83vXkn2gGsEjjiQnB3O-k_NMh9c",
+    "cid": "18098673108566824909",
+    "fid": "0x8620b031e2371b97:0xfb2b674d260a57cd",
+    "placeId": "ChIJlxs34jGwIIYRzVcKJk1nK_s"
+}

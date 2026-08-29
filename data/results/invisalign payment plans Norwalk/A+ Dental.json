@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "A+ Dental",
+    "address": "160 East Ave, Norwalk, CT 06851",
+    "latitude": 41.109947399999996,
+    "longitude": -73.40754129999999,
+    "rating": 5,
+    "ratingCount": 39,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drmadera.com/",
+    "phoneNumber": "(203) 866-9254",
+    "openingHours": {
+        "Thursday": "11 AM–6 PM",
+        "Friday": "11 AM–6 PM",
+        "Saturday": "11 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM",
+        "Tuesday": "11 AM–6 PM",
+        "Wednesday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYaMpSWLZxAlPlZBTFc6IUHTKEvNWB2Y2jz_QV3d7xBKFEA2l31RnrsReEH6o6BAJKKVHnOovyDZjPgJLoQy9x5q_-4OdGbassdmRQLzm8r9F_XamZQOMImenexovBiyH0X2u_Lg",
+    "cid": "5106832484487389722",
+    "fid": "0x89e81c2f4d7d76af:0x46df1d16654be21a",
+    "placeId": "ChIJr3Z9TS8c6IkRGuJLZRYd30Y"
+}

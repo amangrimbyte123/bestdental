@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Centre dentaire du Vieux Longueuil",
+    "address": "350 Rue Guillaume, Longueuil, QC J4H 1S4, Canada",
+    "latitude": 45.535238,
+    "longitude": -73.506331,
+    "rating": 4.8,
+    "ratingCount": 496,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://cddvl.com/",
+    "phoneNumber": "+1 450-442-3700",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.docclik.com/fr/clinic/12276/booking"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQ0uS5lsmzZZ90GaZbvZEFoxUSDL0_xUAG3nxPCCEXkvi6mavsvpDIU6qXjlMhhyQVM52r8fVVc4AiGCzRKjGgUXz8vkfnrfn5XVvwlUu3kpPaTH7Hr9DJd76psNZOwG2jh6E",
+    "cid": "10417176168964725468",
+    "fid": "0x4cc91b66bc44858b:0x90913e8879ce9adc",
+    "placeId": "ChIJi4VEvGYbyUwR3JrOeYg-kZA"
+}

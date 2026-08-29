@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "High Point Dentistry",
+    "address": "111 N Wabash Ave Ste 1921, Chicago, IL 60602",
+    "latitude": 41.883517999999995,
+    "longitude": -87.625873,
+    "rating": 4.9,
+    "ratingCount": 243,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://highpointsmiles.com/about/our-office/chicago/",
+    "phoneNumber": "(312) 332-4424",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientviewer.com/?RSID=3437343331&CID=30&C=1350"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2Q1SdFzF8rkFHL75GbVCZldSPDr5GGqsfHow6BkoPqJ4Vos_Hrm2fVgcvbffxx_UiEhDoUbMPqi7chluTcgwQYlyH5twlqHoSpWociBECS19S-1caSZw_jKbwmCVTzo4d--QXtaJpIbQ",
+    "cid": "4831929337634231980",
+    "fid": "0x880e2ca598944d19:0x430e7621c57a16ac",
+    "placeId": "ChIJGU2UmKUsDogRrBZ6xSF2DkM"
+}

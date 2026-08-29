@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Center for Advanced Dentistry",
+    "address": "105 N Bascom Ave #201, San Jose, CA 95128",
+    "latitude": 37.325848799999996,
+    "longitude": -121.9326703,
+    "rating": 4.8,
+    "ratingCount": 313,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Prosthodontist"
+    ],
+    "website": "https://www.sanjosedentist.com/",
+    "phoneNumber": "(408) 292-2848",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.sanjosedentist.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwuvNe6Nv4wzMT5VXW0hmq3xHenMFxmN5ywJ1RGAqBksBwnyOhIzvhZkwJN5Ova6gLi9ksGu5z-ZsSIWoFKiLLlus4qM-w_tMf7HjrxTQUchTf-yqhJ-Ue8szD0A-O-iluPTU89iGq8l8",
+    "cid": "7694078890986987787",
+    "fid": "0x808fcb3d78900001:0x6ac6dbfc831c610b",
+    "placeId": "ChIJAQCQeD3Lj4ARC2Ecg_zbxmo"
+}

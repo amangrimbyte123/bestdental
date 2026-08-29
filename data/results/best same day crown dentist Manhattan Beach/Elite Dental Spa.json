@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Elite Dental Spa",
+    "address": "45 N Station Plaza Ste 216, Great Neck, NY 11021",
+    "latitude": 40.787957399999996,
+    "longitude": -73.7257657,
+    "rating": 5,
+    "ratingCount": 196,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Prosthodontist"
+    ],
+    "website": "https://www.elitedentalspa.com/",
+    "phoneNumber": "(516) 829-2001",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://elitedentalspa.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkOAnT0f5mcUcVa-lfzIVI8ULoptgmYmofn_vVvovwz3lOriovaO-XJfTgdqaFX8hcKkbf686ODznkuHol2lLkoBLSeOSk_XmV3XRhsWwcQwUib8r9J_N3WtrTTd6YR5T380EV5",
+    "cid": "9705304000274988684",
+    "fid": "0x89c2899822ceff93:0x86b02a913d917e8c",
+    "placeId": "ChIJk__OIpiJwokRjH6RPZEqsIY"
+}

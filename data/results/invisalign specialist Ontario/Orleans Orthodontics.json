@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Orleans Orthodontics",
+    "address": "2020 Tenth Line Rd, Ottawa, ON K4A 4X4, Canada",
+    "latitude": 45.4592284,
+    "longitude": -75.4872668,
+    "rating": 4.1,
+    "ratingCount": 77,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.orleansorthodontics.com/",
+    "phoneNumber": "+1 613-824-3200",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvDVuPV9dBFtvjullxh7nhd90S5TLPl0TTkKcS2I6fOvY04V_9Lbc2w3cUyzrFIlKIAc9lZKa1X3QdTrej3t60Wn3Y1xuMHm4J9dZv9DtOH7eo9X9fXWDuR_8cHPFmObRARg-s",
+    "cid": "4475221516488504593",
+    "fid": "0x4cce1244592c5c1f:0x3e1b2e422d7b7511",
+    "placeId": "ChIJH1wsWUQSzkwREXV7LUIuGz4"
+}

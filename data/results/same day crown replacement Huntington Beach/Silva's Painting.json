@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Silva's Painting",
+    "latitude": 40.7394014,
+    "longitude": -73.7399525,
+    "rating": 5,
+    "ratingCount": 109,
+    "type": "Painter",
+    "types": [
+        "Painter",
+        "Service establishment"
+    ],
+    "phoneNumber": "(718) 709-7000",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "7 AM–7 PM",
+        "Sunday": "10 AM–4 PM",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneeBjkdtgw5lqS8NZyz6XovrfumjmmpquV2KiiL_3IfD1Rr-r5UuVyFLbuulZsBC_FEWb5TQr2k6wl6VEhyCI_mdEY7p4T8irMH-9wepPdlZpbTCFKb0jvoYYX9Gy16UV3NO-liA",
+    "cid": "8642145383895419165",
+    "fid": "0x89e9d5a12c9f0627:0x77ef1170485e491d",
+    "placeId": "ChIJJwafLKHV6YkRHUleSHAR73c"
+}

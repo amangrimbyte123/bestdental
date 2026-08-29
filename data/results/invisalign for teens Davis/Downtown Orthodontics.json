@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Downtown Orthodontics",
+    "address": "1240 Bay St. #706, Toronto, ON M5R 2A7, Canada",
+    "latitude": 43.6702995,
+    "longitude": -79.39016409999999,
+    "rating": 4.7,
+    "ratingCount": 53,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.downtown-orthodontics.ca/",
+    "phoneNumber": "+1 647-260-4400",
+    "openingHours": {
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM",
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.downtown-orthodontics.ca/contact_Downtown_orthodontist.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVklA5lee_QtEViDslRRMTqRnrlNXQEnNfZ4UJRgYYbB_fur9olAJ3pUs_JPBb6M6nMqS7FkxqQ9b-l74OQL4hHQPfTsqSsyZQ4wE0n55WFfKGalk_UMT8ZKc_UsCFX5A2ho7E",
+    "cid": "2665298283802005988",
+    "fid": "0x882b34afbe1861bd:0x24fd0aaaf27a11e4",
+    "placeId": "ChIJvWEYvq80K4gR5BF68qoK_SQ"
+}

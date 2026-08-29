@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1001 N West St, Olney, IL 62450",
+    "latitude": 38.749975899999995,
+    "longitude": -88.0978009,
+    "rating": 4,
+    "ratingCount": 1559,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/254-olney-il/?veh=seo_loc",
+    "phoneNumber": "(618) 395-7317",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmeyqMCRVK_viLdwb1rdeHg8i4mGtie8ERa6pNngGmeL3iYTeM-VBmaMmibTlRL5UEj1YNvIZh0idmoX67K5v0a99Me9HFSWI5GJgpTBzR2mRyMAAWfgp3cvA67XDn1i4KTensY",
+    "cid": "8267513910186351180",
+    "fid": "0x88722c1ed654f0eb:0x72bc1c1920421a4c",
+    "placeId": "ChIJ6_BU1h4scogRTBpCIBkcvHI"
+}

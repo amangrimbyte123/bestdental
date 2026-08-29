@@ -1,0 +1,55 @@
+import type { Metadata } from "next";
+import { Geist, Geist_Mono } from "next/font/google";
+import "./globals.css";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import { getBasicInfo } from "./lib/database";
+import { getSiteUrl } from "./lib/site";
+
+const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
+
+export async function generateMetadata(): Promise<Metadata> {
+  const basicInfo = await getBasicInfo();
+  const siteUrl = await getSiteUrl();
+
+  return {
+    metadataBase: new URL(siteUrl),
+    title: {
+      default: basicInfo?.metaTitle || "BestDental — Find a Trusted Dentist Near You",
+      template: `%s`,
+    },
+    description:
+      basicInfo?.metaDescription ||
+      "BestDental helps you find and compare trusted dentists across the United States — Invisalign, same-day crowns, emergency dental care, implants and more.",
+    keywords: basicInfo?.metaKeywords,
+    applicationName: basicInfo?.siteName || "BestDental",
+    openGraph: {
+      type: "website",
+      siteName: basicInfo?.siteName || "BestDental",
+      title: basicInfo?.ogTitle || "BestDental",
+      description: basicInfo?.ogDescription || "Find and compare trusted dentists near you.",
+      images: basicInfo?.ogImage ? [basicInfo.ogImage] : [],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: basicInfo?.twitterTitle || "BestDental",
+      description: basicInfo?.twitterDescription || "Find and compare trusted dentists near you.",
+      images: basicInfo?.twitterImage ? [basicInfo.twitterImage] : [],
+    },
+  };
+}
+
+export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  const basicInfo = await getBasicInfo();
+
+  return (
+    <html lang="en">
+      <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}>
+        <Header basicInfo={basicInfo || undefined} />
+        <main className="flex-1">{children}</main>
+        <Footer />
+      </body>
+    </html>
+  );
+}

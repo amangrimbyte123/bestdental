@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Dr. Tadeu Szpoganicz",
+    "address": "8894 Royal Palm Blvd, Coral Springs, FL 33065",
+    "latitude": 26.258322999999997,
+    "longitude": -80.2444818,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.clearwavedental.com/meet-the-doctor",
+    "phoneNumber": "(954) 345-5200",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "10 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=z_s4eOLPb1NFtqpoiYAELQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=346.7149&pitch=0&thumbfov=100",
+    "cid": "3071893340254850073",
+    "fid": "0x88d9053b5c315555:0x2aa18eb7a5c74c19",
+    "placeId": "ChIJVVUxXDsF2YgRGUzHpbeOoSo"
+}

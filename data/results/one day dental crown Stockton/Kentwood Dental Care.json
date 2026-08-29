@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Kentwood Dental Care",
+    "address": "1500 44th St SE, Kentwood, MI 49508",
+    "latitude": 42.8834243,
+    "longitude": -85.6283481,
+    "rating": 4.5,
+    "ratingCount": 318,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Denture care center"
+    ],
+    "website": "https://www.kentwooddentalcare.com/",
+    "phoneNumber": "(616) 532-9070",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=8209&elid=8000000000992&rwg_token=AE37R_gemUVelEUFDgQ47v-e6aQhgmEdp3GGJNCCkmwzF2ZlykhuLQYSP6VR55r6TBPyNY_RrjMVeDhBszny_rVJjQGNA5VgEw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBseQJqLbmcG6N8cpDqjNaEMz93DHWuzAepb6ZgIDQDtuQjRZLMRKx7tkPN83gGrNKtsvHMm1TyPeHCs0s1AYBgwq0sEBZMYo-QGN8TgY2aPTMeL3WC4TKwfScvBXGSgvongwZnm6gU95h",
+    "cid": "13634721939800010034",
+    "fid": "0x8819b3114e1d14e9:0xbd38435d49012d32",
+    "placeId": "ChIJ6RQdThGzGYgRMi0BSV1DOL0"
+}

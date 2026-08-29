@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "Royal Jewelers",
+    "address": "58 Main St, Andover, MA 01810",
+    "latitude": 42.6556597,
+    "longitude": -71.1397918,
+    "rating": 4.9,
+    "ratingCount": 159,
+    "type": "Jewelry store",
+    "types": [
+        "Jewelry store",
+        "Jewelry appraiser",
+        "Jewelry designer",
+        "Jewelry repair service",
+        "Watch repair service",
+        "Watch store"
+    ],
+    "website": "https://royaljewelers.com/",
+    "phoneNumber": "(978) 475-3330",
+    "description": "Long-running store featuring designer jewelry & Swiss watches, plus repair services.",
+    "openingHours": {
+        "Tuesday": "10 AM–5:30 PM",
+        "Wednesday": "10 AM–5:30 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–5:30 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkxmDMozIYybsoVO2XFxH8_nxJD-s41mTexAysVzvn0vHQaxV-Tn17eWtDhyVfZbFErnbTApUEyQRxMQZoA8IRN7nkQAavWqrj9EVKbI3k-KiG36126idoNU4oy4-KsKGM6aHPbrBmgtgI",
+    "cid": "4779899404141304326",
+    "fid": "0x89e308895a0f9d23:0x42559d2eddf19a06",
+    "placeId": "ChIJI50PWokI44kRBprx3S6dVUI"
+}

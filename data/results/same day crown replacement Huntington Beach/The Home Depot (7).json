@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "The Home Depot",
+    "address": "475 Commack Rd, Deer Park, NY 11729",
+    "latitude": 40.764997199999996,
+    "longitude": -73.30955039999999,
+    "rating": 4.2,
+    "ratingCount": 1255,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Bathroom supply store",
+        "Flooring store",
+        "Garden center",
+        "Hardware store",
+        "Kitchen supply store",
+        "Lumber store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.homedepot.com/l/Deer-Park/NY/Deer-Park/11729/1285?emt=MSGoogleMaps",
+    "phoneNumber": "(631) 242-0215",
+    "description": "Chain home improvement retailer for tools, appliances & other products (some offer truck rentals).",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZQhZrB31IZCK-rS5sVnBkUzh3bsClWLaYhoLYnU0HIrZhON8_4DOLm3iCc2x95hjsbSuQiQ6DlezvBcuGAtxBNTvGnK4v4d9zr_mbhOjxCT3e6X7DpxpNDkJZsliacjRWQcZw",
+    "cid": "17248097073864446164",
+    "fid": "0x89e82dc53c541b5f:0xef5d8ce7832510d4",
+    "placeId": "ChIJXxtUPMUt6IkR1BAlg-eMXe8"
+}

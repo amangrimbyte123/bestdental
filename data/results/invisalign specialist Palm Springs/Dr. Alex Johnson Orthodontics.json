@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Dr. Alex Johnson Orthodontics",
+    "address": "3840 Tampa Rd, Palm Harbor, FL 34684",
+    "latitude": 28.061703899999998,
+    "longitude": -82.7134562,
+    "rating": 4.8,
+    "ratingCount": 251,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.dralexjohnson.com/",
+    "phoneNumber": "(727) 786-7550",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dralexjohnson.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnivk2q-ztqkti7uvymCn8mgc0TvyP-on20BH-jn03FESbmKNd1zCgT02cpqESfxIFURORlQj0wvI3RpN9aoy4C_hNz1KefFK5gOMrdDHBZTWg17JeCMwbyxbfHOC30uinDZQ",
+    "cid": "6066491001757846789",
+    "fid": "0x88c2ed752fe13941:0x5430816ca8e14d05",
+    "placeId": "ChIJQTnhL3XtwogRBU3hqGyBMFQ"
+}

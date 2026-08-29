@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "200 S Tuttle Rd, Springfield, OH 45505",
+    "latitude": 39.9208918,
+    "longitude": -83.7468063,
+    "rating": 3.9,
+    "ratingCount": 3079,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3641-springfield-oh/?veh=seo_loc",
+    "phoneNumber": "(937) 325-2111",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmR8kUR1sxNs_4rXTxf_aGpAFYyXZx6ApJO9VcLB513WHAshJZ2yWWs0KvslDDio3FzFP5YOfnMTDzuA8WhyvomqBu5vJLXQstSXj0KHuctm_VEklX3-IqAKBalBaV2RNEcHkA0yw",
+    "cid": "1273210993413196837",
+    "fid": "0x883f50902169a02b:0x11ab5aa71a840c25",
+    "placeId": "ChIJK6BpIZBQP4gRJQyEGqdaqxE"
+}

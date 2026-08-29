@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Darling Orthodontics",
+    "address": "8190 Jog Rd Ste 200, Boynton Beach, FL 33472",
+    "latitude": 26.5544428,
+    "longitude": -80.1479949,
+    "rating": 4.9,
+    "ratingCount": 68,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.darlingorthodontics.net/",
+    "phoneNumber": "(561) 737-1980",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.darlingorthodontics.net/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlD5wMOAwCWiaMmYOHQoyKMYYY65bp3WLcr3z3unwRPDXVlKfVWEWLGDG2fNImHJXjrn7ePeP3SdrOzRyqdiKYq2RweMdm-SfxOwjAqYLsdDOeNOAmWFBZ5kbYKW8syszLKvxZA",
+    "cid": "7746709977681075337",
+    "fid": "0x88d926d3e0ba1c17:0x6b81d7ae4da79c89",
+    "placeId": "ChIJFxy64NMm2YgRiZynTa7XgWs"
+}

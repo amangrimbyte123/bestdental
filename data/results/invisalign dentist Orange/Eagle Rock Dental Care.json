@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Eagle Rock Dental Care",
+    "address": "622 Eagle Rock Ave #205, West Orange, NJ 07052",
+    "latitude": 40.8095528,
+    "longitude": -74.25806279999999,
+    "rating": 4.9,
+    "ratingCount": 101,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://erdcdental.com/",
+    "phoneNumber": "(973) 325-1011",
+    "openingHours": {
+        "Thursday": "9 AM–12 PM, 1–5 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12 PM, 1–5 PM",
+        "Tuesday": "9 AM–12 PM, 1–5 PM",
+        "Wednesday": "Closed"
+    },
+    "cid": "7242101788808106064",
+    "fid": "0x89c3ab61b95bb915:0x64811d34e520d050",
+    "placeId": "ChIJFblbuWGrw4kRUNAg5TQdgWQ"
+}

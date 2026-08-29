@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Dr. Mariana Sapir DDS",
+    "address": "3253 Long Beach Rd, Oceanside, NY 11572",
+    "latitude": 40.63193,
+    "longitude": -73.640507,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(516) 874-4378",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6Lxeh-Qfnhu9dyMnXqk_wyfTBtZ3z8P_1oizGE6WxPubEhmL_BgETdhvjze8IINuj0NBh1Im38abZRF5koNKHSaFklTqaKxqcE6lpHQ9bDehCdxDQXXXcv6chIQdQJewMF_4Xig",
+    "cid": "4947695402337923302",
+    "fid": "0x89c27b25e05aed9d:0x44a9bec1212f70e6",
+    "placeId": "ChIJne1a4CV7wokR5nAvIcG-qUQ"
+}

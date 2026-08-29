@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "10 Kimberly Ln, Cranberry, PA 16319",
+    "latitude": 41.3490092,
+    "longitude": -79.7180169,
+    "rating": 3.8,
+    "ratingCount": 2830,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2597-cranberry-pa/?veh=seo_loc",
+    "phoneNumber": "(814) 678-0037",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmY1Xj8PcjVXfwjRgdAfnzuM2dy5ThjgaqtWi12Bw5eTFIgCEn4NzuY_XDQLxfAGp8CzXhxzZIJ4k1UhQuWAu0cg7ZuzeYay9DOjr8Ek2sgfnkbnA7PGvVVBYziTsLlAthnkNjR",
+    "cid": "9922631034029636720",
+    "fid": "0x883324faaaaaaaab:0x89b4445a649a7c70",
+    "placeId": "ChIJq6qqqvokM4gRcHyaZFpEtIk"
+}

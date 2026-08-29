@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Biodental Clínica Odontológica",
+    "address": "Managua, Nicaragua",
+    "latitude": 12.1073615,
+    "longitude": -86.2644725,
+    "rating": 4.9,
+    "ratingCount": 32,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.biodentalnicaragua.com/",
+    "phoneNumber": "+505 2270 7256",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.instagram.com/biodentalnic/"
+    ],
+    "cid": "13416181935845503547",
+    "fid": "0x8f715591c05e4c9d:0xba2fda638015723b",
+    "placeId": "ChIJnUxewJFVcY8RO3IVgGPaL7o"
+}

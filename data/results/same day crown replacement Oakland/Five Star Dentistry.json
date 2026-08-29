@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Five Star Dentistry",
+    "address": "1930 E Carson St, Pittsburgh, PA 15203",
+    "latitude": 40.4283292,
+    "longitude": -79.9778063,
+    "rating": 4.1,
+    "ratingCount": 189,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.fivestardentistrypittsburgh.com/",
+    "phoneNumber": "(412) 381-3373",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmhvmvBsJZBfM5A0NPPxP0eNLlKvq2vpAAyOPV18StjBm-k1A3cIufdUJ6Bbc7k_7wMS1LoHNnPNQjJdupvMgzemA0JWHHgCLsqGMEa_1jsAPOJM2UHhoLU9KZbznNu8V8VO3e",
+    "cid": "378558928709049940",
+    "fid": "0x8834f16e8d19daf7:0x540e95708415e54",
+    "placeId": "ChIJ99oZjW7xNIgRVF5BCFfpQAU"
+}

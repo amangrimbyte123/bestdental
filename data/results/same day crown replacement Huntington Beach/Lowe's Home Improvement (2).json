@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Lowe's Home Improvement",
+    "address": "90 Price Pkwy, Farmingdale, NY 11735",
+    "latitude": 40.7408748,
+    "longitude": -73.42555999999999,
+    "rating": 4.1,
+    "ratingCount": 1502,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Building materials supplier",
+        "Flooring store",
+        "Furniture store",
+        "Garden center",
+        "Hardware store",
+        "Outdoor furniture store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.lowes.com/store/NY-Farmingdale/1917?cm_mmc=lod-_-c-_-lcl-_-awr-_-yxt-_-go-_-1917-_-na-_-0-_-0&y_source=1_MTE4Mzc1NS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(631) 927-3470",
+    "description": "Home improvement chain for appliances & gardening supplies, plus tools & hardware.",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "7 AM–9 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-wa_OMSITIkedmXTxTn2l6vMXU3LfQvVXoNN-f9fLRvx3r5DygFIPnFmfKFBsUpjKcVIGE9bM258LB20Mn4eO5GiAgcObePZCrXtGSDyhNtvJfQ4olTyavZkY_rs5Z5t8B8jraAb3pgA",
+    "cid": "17615395376945933028",
+    "fid": "0x89e82ae48d5af905:0xf47674c3d4ebaae4",
+    "placeId": "ChIJBflajeQq6IkR5Krr1MN0dvQ"
+}

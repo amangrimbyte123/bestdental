@@ -1,0 +1,30 @@
+{
+    "position": 3,
+    "title": "The Downtown Dental Clinic",
+    "address": "99 Metcalfe St #104, Ottawa, ON K1A 1E3, Canada",
+    "latitude": 45.4208809,
+    "longitude": -75.6952365,
+    "rating": 4.8,
+    "ratingCount": 623,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.thedowntowndentalclinic.ca/",
+    "phoneNumber": "+1 613-707-7057",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2V3v34oLqhdcm8qNyte5IOWqi1Pd47KiIeEdIuc1tYfolMjTh3sY1OwAvf5Dt2eI93PxE2Ix2ukTdpPkkAnNBhjqFq__d9IY_-kUW-U9c_9e1R2XVBOsO-oWKrfokPv03tUJSM5XeS3gG",
+    "cid": "2329170828076813864",
+    "fid": "0x4cce05aac30d38f3:0x2052e08714b88e28",
+    "placeId": "ChIJ8zgNw6oFzkwRKI64FIfgUiA"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Shipley's Dental Care",
+    "address": "8601 Veterans Hwy Ste 101, Millersville, MD 21108",
+    "latitude": 39.0936632,
+    "longitude": -76.6225025,
+    "rating": 4.9,
+    "ratingCount": 363,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://shipleysdentalcare.com/",
+    "phoneNumber": "(410) 987-8800",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfyxMOht9YDljRzox7LGnlE3pMHhkxA1aiEdbkxHiWr1Dqoy3FRbMf1b_mSlCrdG_z825r5obecUQ_KozwSvnx6lHXol0LD1TAn3XH0lvsVbLfthg45ANm85tI5HnJPqNWTPD-4X448_4",
+    "cid": "5107646823973244596",
+    "fid": "0x89b7fb23407ec9e3:0x46e201b99513ceb4",
+    "placeId": "ChIJ48l-QCP7t4kRtM4TlbkB4kY"
+}

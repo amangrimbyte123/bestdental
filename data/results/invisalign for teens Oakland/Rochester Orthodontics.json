@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Rochester Orthodontics",
+    "address": "1000 W University Dr Ste 101, Rochester, MI 48307",
+    "latitude": 42.682181299999996,
+    "longitude": -83.14629339999999,
+    "rating": 5,
+    "ratingCount": 190,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.rochester-orthodontics.com/",
+    "phoneNumber": "(248) 656-0040",
+    "openingHours": {
+        "Thursday": "10 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2RUlmJzO4Qs9r6OPNnjHwy1d0gV6cJcQOIQ_XGnfVZiX9Q8adeackcDG8b1WedXc7e1V30D5fBx1M8T8XLRWbKwQPRn9jaexY2uoUK0ZmkM1YW7FobmJbMlTPSlehPakq0ATPfQ",
+    "cid": "16142046557239492939",
+    "fid": "0x8824e9ed9775087b:0xe00411d1d013c14b",
+    "placeId": "ChIJewh1l-3pJIgRS8ET0NERBOA"
+}

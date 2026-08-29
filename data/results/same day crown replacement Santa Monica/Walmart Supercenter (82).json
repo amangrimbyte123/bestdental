@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "2440 W Mason St, Green Bay, WI 54303",
+    "latitude": 44.5266035,
+    "longitude": -88.0907802,
+    "rating": 3.8,
+    "ratingCount": 5620,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1453-green-bay-wi/?veh=seo_loc",
+    "phoneNumber": "(920) 499-9897",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkw6cMjkWxYwy30B2UkS3TZPXKCxU2MGJmzoZ8KuupGrVNxRXJOIvlt5Hzpe5ECs_EqgMW5G5WLENSBnCds_31k2WTnKi5wqhJ8pJPcpyF5x8WyyfY6dCUU9PTG6SRb_I_wQvUXRHWXLGzP",
+    "cid": "4566449178066701176",
+    "fid": "0x8802f9f78f206b79:0x3f5f4955578a4b78",
+    "placeId": "ChIJeWsgj_f5AogReEuKV1VJXz8"
+}

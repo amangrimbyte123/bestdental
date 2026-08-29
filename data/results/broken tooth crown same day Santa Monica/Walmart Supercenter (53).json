@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "13140 S Tamiami Trl, Osprey, FL 34229",
+    "latitude": 27.1930904,
+    "longitude": -82.4864044,
+    "rating": 4.1,
+    "ratingCount": 3891,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5264-osprey-fl/?veh=seo_loc",
+    "phoneNumber": "(941) 918-1247",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxEBYnpPMOrtz8s5wchpbMZdAfCtsiez-Md9TmJf2BFq0x3ZHWxBuVFBtwDpG-ou2Pnk9E0JpikTnkxXh8w6PX60wiOv3ttM4j3k3W_3D10Om22bGfoki6-1CExJ4pIQeftzEF",
+    "cid": "10153661680749105682",
+    "fid": "0x88c3436f9e9553eb:0x8ce90d80928bd212",
+    "placeId": "ChIJ61OVnm9Dw4gREtKLkoAN6Yw"
+}

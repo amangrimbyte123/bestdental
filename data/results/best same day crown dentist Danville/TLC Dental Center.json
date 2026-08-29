@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "TLC Dental Center",
+    "address": "501 Kings Hwy N, Cherry Hill Township, NJ 08034",
+    "latitude": 39.926129499999995,
+    "longitude": -74.9962762,
+    "rating": 4.9,
+    "ratingCount": 269,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.cherryhillsedationdentist.com/",
+    "phoneNumber": "(856) 667-1001",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqQuRXv83SuFKi7Rj-xU6rJfS78cwQWvqePxbtVvJSwJiW0GuBKcoyLkLVfC74f7a9UVc7Z1-rh78D2nzoquA-2lHfsa1DpKynyiWOavVHSmT4rl-8mFgTXCgbqhVMoKQr-G0sjZuNWPxb",
+    "cid": "1423896777415565316",
+    "fid": "0x89c6cb1748524863:0x13c2b2932eada004",
+    "placeId": "ChIJY0hSSBfLxokRBKCtLpOywhM"
+}

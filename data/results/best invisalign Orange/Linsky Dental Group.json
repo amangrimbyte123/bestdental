@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Linsky Dental Group",
+    "address": "900 Northern Blvd #240, Great Neck, NY 11021",
+    "latitude": 40.784684899999995,
+    "longitude": -73.7095992,
+    "rating": 4.9,
+    "ratingCount": 307,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.linskydentalgroup.com/",
+    "phoneNumber": "(516) 482-6677",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4CSi5BbXGO8un5O8rYWhfteG1a7gUQkV-wDuXleuc1cfJMsuGhj6WgZFh6ng9v6ZC3A6F0fgGhq_5OWo-AI7Oxrq6el6ZuqPRIYJxWFISz9gY2TGS8HGLOzGZWYWDNPTNWH8",
+    "cid": "5436406782889231556",
+    "fid": "0x89c28999b151ae6f:0x4b71ff2a6ca304c4",
+    "placeId": "ChIJb65RsZmJwokRxASjbCr_cUs"
+}

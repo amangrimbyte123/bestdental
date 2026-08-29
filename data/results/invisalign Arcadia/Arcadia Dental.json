@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Arcadia Dental",
+    "address": "620 Old West Central St #201, Franklin, MA 02038",
+    "latitude": 42.0910929,
+    "longitude": -71.42299919999999,
+    "rating": 4.9,
+    "ratingCount": 1457,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.arcadiadentalfranklin.com/",
+    "phoneNumber": "(508) 541-7400",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/arcadiadental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6kRZmTzjouQxBswY4Uq3xAHeQh8gcHEd60TIslMZXjDbROiTrsjxdo-jD-ztHOsUlQ7C3dtx6FReWGojmnEizeMY8MKMxR5fdpxHuW8of0NjJN1dzOnJ0vdBbHPkF5nG8wtQP",
+    "cid": "1561148947608160110",
+    "fid": "0x89e46fc98e7145e9:0x15aa50b24fa8c76e",
+    "placeId": "ChIJ6UVxjslv5IkRbseoT7JQqhU"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Van Buren Dental",
+    "address": "3450 S Smithville Rd, Kettering, OH 45420",
+    "latitude": 39.7201461,
+    "longitude": -84.141745,
+    "rating": 4.9,
+    "ratingCount": 2135,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.vanburendental.com/",
+    "phoneNumber": "(937) 253-9115",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://forms.office.com/r/yUqj1n3J2M?rwg_token=AE37R_gLtNVicUd4_L81f8DbpnpjoruLvqiCQwecUufPeVzTGgECunBFU0tNCiRkeIEljyBXeGFMrFB_taiUoRbKmH_ZRB0ViQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqqHK2w5paZv2hYSDI84Q44astmwn5sSf7Ju82zCpUSSNEi3CS2-lvIwupi6U35DNdyWv7DGQmbDV85tftZdGh2L2085WfH-EcMd7vboODSH1SdoDAAC50xyZFlGzzntnHrUE",
+    "cid": "18230563013283554818",
+    "fid": "0x884084f82561ce7b:0xfcfff8788e242602",
+    "placeId": "ChIJe85hJfiEQIgRAiYkjnj4__w"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Pearly White Dental",
+    "address": "2702 W Touhy Ave, Chicago, IL 60645",
+    "latitude": 42.012222799999996,
+    "longitude": -87.69765939999999,
+    "rating": 4.4,
+    "ratingCount": 486,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mypearlywhitedental.com/",
+    "phoneNumber": "(773) 338-7799",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.mypearlywhitedental.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0_JLLvehHwjIoTza6Zb02odCKBQi_aU8DQyJWMKzFjPsxsnRjDNSBIa0y79YUwO-1pKddcacDEXdxOPSk2_RyUS3FxatuJT_PXomSoqIYoTaU-eDiiEpsI72Z1fdG-Sl9Z8rgNg",
+    "cid": "10470507576131370678",
+    "fid": "0x880fce2a761511fd:0x914eb72a5558beb6",
+    "placeId": "ChIJ_REVdirOD4gRtr5YVSq3TpE"
+}

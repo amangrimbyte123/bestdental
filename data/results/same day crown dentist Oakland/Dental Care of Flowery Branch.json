@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Dental Care of Flowery Branch",
+    "address": "4731 Hog Mountain Rd Ste A, Flowery Branch, GA 30542",
+    "latitude": 34.177274,
+    "longitude": -83.908267,
+    "rating": 4.9,
+    "ratingCount": 543,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.flowerybranchdentist.com/",
+    "phoneNumber": "(770) 967-1850",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/dcfbappt?rwg_token=AE37R_iosMQG7wSWYqmFSnkOMx5A8A9-Dz1O9YB8OuEv9M0hptrkOIC7cdMSXO98GZVtpCiPP3gzgMDQ8hjE0anwz3ZpNcDWJA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlflEUAZBYFKIx65jYgFesfthjpxz6qZ9FdDNMakL6UqOUu1m7M75taHdKFhzzNzNhnpz4W48ETz6o_3VwDBWjF7c0SaHBRTPQ75wE5Apw-GMlC8Xik0-MY0CmM2h9FQBSf4BM",
+    "cid": "7861681173969300246",
+    "fid": "0x88f5ed5e3d2805e3:0x6d1a4d5fefd0eb16",
+    "placeId": "ChIJ4wUoPV7t9YgRFuvQ719NGm0"
+}

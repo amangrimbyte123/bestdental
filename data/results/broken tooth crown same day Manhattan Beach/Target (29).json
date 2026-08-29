@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "4300 24th Ave, Fort Gratiot Township, MI 48059",
+    "latitude": 43.034007599999995,
+    "longitude": -82.4530702,
+    "rating": 4.4,
+    "ratingCount": 409,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/port-huron/632",
+    "phoneNumber": "(810) 385-5000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXcq-Phve6YPOVpdxnr9khXYw_pERwSmrHOut13Y0vLPwPRC5CU5eGbYr6SQy9emj2fv1YRoAnz80mAaT3O5FIGIs-38xzXrIfVZcapR-SJuLMIyu3neRSwB2en_laBNf7fSgfWQ",
+    "cid": "3365571397697410480",
+    "fid": "0x88259bb7dc2dd5ff:0x2eb4e95ac9f815b0",
+    "placeId": "ChIJ_9Ut3LebJYgRsBX4yVrptC4"
+}

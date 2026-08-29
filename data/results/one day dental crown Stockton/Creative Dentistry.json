@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Creative Dentistry",
+    "address": "1816 E Centre Ave, Portage, MI 49002",
+    "latitude": 42.2007362,
+    "longitude": -85.5678233,
+    "rating": 4.9,
+    "ratingCount": 879,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://creativedentistryportage.com/",
+    "phoneNumber": "(269) 323-3020",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM",
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "8 AM–1 PM, 2–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://creativedentistryportage.com/contact/",
+        "https://nexhealth.info/book/appt/creative-dentistry?lid=153235&rwg_token=AE37R_ju7FWeXY7FIajCMly0JMiPhG8PU33JKcKB8-TY6g4rIT_4SCkz5ruR69RauunbwXKmDxNATc5L5ChsuaTH4ns_3npI0A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnijrohUnQyLCiAmD8eSdvKA4LurF8kFzaqj98IjQNCO5jzQosVV5b59jlgLu1Ixyx2DzjHH3o8nGYOILS-mDqrTGNB5WGhzOuX-vzURmomBGAUOiZ1iCyk1o_HdyvPBWPODW_dpaSkmA",
+    "cid": "9920977288061988959",
+    "fid": "0x881775b06cfddb15:0x89ae6447a7a7305f",
+    "placeId": "ChIJFdv9bLB1F4gRXzCnp0dkrok"
+}

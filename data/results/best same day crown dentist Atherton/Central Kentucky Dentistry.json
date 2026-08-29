@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Central Kentucky Dentistry",
+    "address": "2020 Alverson Dr, Paris, KY 40361",
+    "latitude": 38.2030296,
+    "longitude": -84.27603909999999,
+    "rating": 4.8,
+    "ratingCount": 155,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.centralkydentistry.com/",
+    "phoneNumber": "(859) 987-4775",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZr79a2Git86Dm0j0hsGcu2nUOgxr0lzgnzEHmXOsDhzm3rMQpy-L_9eSQoCA7StxGAt6FEfrXMheCiNr3B4Fjmi-8JyjV_2tab68VBmStPKxHUteBtzAIVOtJiraWMi9Ha8N2hQE5deE",
+    "cid": "11482523850541200984",
+    "fid": "0x88423536ada3969d:0x9f5a1e9ae4757658",
+    "placeId": "ChIJnZajrTY1QogRWHZ15JoeWp8"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Brockport Dental",
+    "address": "1000 Transit Way Ste 200, Brockport, NY 14420",
+    "latitude": 43.197893199999996,
+    "longitude": -77.9330367,
+    "rating": 4.9,
+    "ratingCount": 581,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.brockportdental.com/",
+    "phoneNumber": "(585) 636-0555",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.brockportdental.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWYG1Ej-uFd_on1KnjO57_tjM13hgPaLM560eiHMxIWy_r6XJmYHC9g9TrSVDLeGWFvAnkjaZ69zhSKJTwLj-2LomZVE3WuEkuD1n_-zrmaXWzP_5LlpwgxrFh32fCYkbRnGnEaw",
+    "cid": "9434370817696525792",
+    "fid": "0x89d401d73a3aeacf:0x82ed9e45f41cede0",
+    "placeId": "ChIJz-o6OtcB1IkR4O0c9EWe7YI"
+}

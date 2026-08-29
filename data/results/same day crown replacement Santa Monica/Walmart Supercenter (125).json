@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "235 Frontage Rd, Picayune, MS 39466",
+    "latitude": 30.5139805,
+    "longitude": -89.6623702,
+    "rating": 4,
+    "ratingCount": 3681,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/970-picayune-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 799-3455",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWln30BGBwosnsSoeqaWtMo22FWiqlTf8j7r6DB8hOMCnFaYN6VEbr3CZxmbAN9FzqgBpWs9L0iu4fPDi9jw90uZn0P8CNdcMa_p_YRAKJvT2E6-9wP6-ZEqDF9a22q7nkQmdvoF",
+    "cid": "1126451034411711125",
+    "fid": "0x889dc0617b68ed11:0xfa1f53f62fb3a95",
+    "placeId": "ChIJEe1oe2HAnYgRlTr7Yj_1oQ8"
+}

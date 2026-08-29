@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "155 Dorset St, South Burlington, VT 05403",
+    "latitude": 44.4657829,
+    "longitude": -73.1825039,
+    "rating": 3.4,
+    "ratingCount": 360,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/south-burlington/3306",
+    "phoneNumber": "(802) 923-4473",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6LhWX1V5F0PplAjLnAR85fp_CAIYvFeJzUFtOqtJQPcONuG4J7PdiGS9BJtCtRMDY2tzBebv6m2iA9f51SEIfWdNqR61_LglCf58bFvPqxJPcSrRa06bvEHFtU1mNa9QekjkbxEYP5XuL",
+    "cid": "8234488912612181008",
+    "fid": "0x4cca7b2f1bcaeeb9:0x7246c809af244410",
+    "placeId": "ChIJue7KGy97ykwREEQkrwnIRnI"
+}

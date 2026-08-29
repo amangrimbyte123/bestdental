@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "GoodDay Dental",
+    "address": "173-31 Jamaica Ave, Jamaica, NY 11432",
+    "latitude": 40.7081796,
+    "longitude": -73.7858569,
+    "rating": 4.9,
+    "ratingCount": 687,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.jamaicaqueensdentist.com/",
+    "phoneNumber": "(718) 526-7000",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patron.solutionreach.com/uipatron/schedule/subscriber/6742c8ecf4964590/welcome?utm_campaign=sr-legacy-link-redirect"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZevDgxWZxgBuE9gnd2ZW6JCgy_j3T5-x4YVABRiYUgk5_hJ9TMP8LT7wCvligup_7FM2d8BQP29s7jto3BM47i5udHu3WmU4wxP7HVhJSWNbXa9f8DAEo-MAyWY5Z0joNHpYK",
+    "cid": "12947620882009148144",
+    "fid": "0x89c2611861755ccf:0xb3af3097be95caf0",
+    "placeId": "ChIJz1x1YRhhwokR8MqVvpcwr7M"
+}

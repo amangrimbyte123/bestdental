@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart",
+    "address": "1320 Altamont Ave, Schenectady, NY 12303",
+    "latitude": 42.7852933,
+    "longitude": -73.9416976,
+    "rating": 3.8,
+    "ratingCount": 3636,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2264-schenectady-ny?veh=seo_loc",
+    "phoneNumber": "(518) 355-2596",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRpWpLnw9GFy9htiA4NFjRlYJE797k2DivWIHvqRiCPOLzTLtXnTEaE5ieEXLVYi5T6Rq-htnJWP5nZfS_mdiEp6sK02CHPAwfC-9JRQHijJih4SUUkmbz_hCabOGsyMEUCA1LJTydQQQy",
+    "cid": "10867224780525914752",
+    "fid": "0x89de718b591ca30f:0x96d0235c6191ca80",
+    "placeId": "ChIJD6McWYtx3okRgMqRYVwj0JY"
+}

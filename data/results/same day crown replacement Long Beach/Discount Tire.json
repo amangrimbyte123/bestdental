@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Discount Tire",
+    "address": "3949 Holland Rd, Virginia Beach, VA 23452",
+    "latitude": 36.8158336,
+    "longitude": -76.1104957,
+    "rating": 4.7,
+    "ratingCount": 898,
+    "type": "Tire shop",
+    "types": [
+        "Tire shop",
+        "Auto parts store",
+        "Used tire shop",
+        "Wheel alignment service",
+        "Wheel store"
+    ],
+    "website": "https://www.discounttire.com/store/va/virginia-beach/s/2066",
+    "phoneNumber": "(757) 216-0010",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.discounttire.com/schedule-appointment?storeCode=2066&utm_source=gmb&utm_medium=button&utm_campaign=schedule_appointment&utm_content=2066&y_source=1_NjI3MzI4LTcxNS1sb2NhdGlvbi5yZXNlcnZhdGlvbl91cmw%3D",
+        "https://automotionapp.com/service.html?id=6db10274-fb9c-4caa-b0ee-8348d46a006d&source=google&rwg_token=AE37R_gmflHGv3MG3PiOAWkE5EkS6ZU7-1sO8BMZXWtfnNyY_yYeDTDZyuA2RUtGEQxLKsXH-n4i4k8dJuWyRx5eM-cbrcB50aU7Svhw7bLnINFE62MRGFI%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmV92avWYoyaKqO3RXfb0sESGjuG31UdhqSQwlo9HlZqNt8LyFQiutvkExG9Gz3n5ZxQTwUu3LJ8omn8g6j6x9vTQw9hZGCw1XNZlasNdzlyOf-AwMXnm2Dz98GDvGepY-qAiPb",
+    "cid": "6283717678473294745",
+    "fid": "0x89babfde5d03412d:0x57343fef9e3e3399",
+    "placeId": "ChIJLUEDXd6_uokRmTM-nu8_NFc"
+}

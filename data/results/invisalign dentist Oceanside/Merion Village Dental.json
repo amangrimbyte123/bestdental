@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Merion Village Dental",
+    "address": "1250 S High St, Columbus, OH 43206",
+    "latitude": 39.9365637,
+    "longitude": -82.99559359999999,
+    "rating": 4.6,
+    "ratingCount": 1093,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.merionvillagedental.com/",
+    "phoneNumber": "(614) 443-4400",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/mvd?rwg_token=AE37R_ghmct9uJEkdp6gKgc67yOfX6vM1ba8B-mRaHjErKQIiQbMx8-3_8N1hDGFfpnRIx-fEv1uMUgMMAHYaCgWpgAdUw6NgA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvmgXYUOFIbqR3Sdwrf2CnPjNB6Ck95SlBpD2lN0iMi7VthM7x2PtFvnefeE8Ul_uffPa39V-r0BKMg7II7xRDmhwg4RRxinRYOc8HhSFPeaJGkYrROz5pomfxfqYycpiKmt1wdw",
+    "cid": "12750297393964803677",
+    "fid": "0x88388f5456091e21:0xb0f227ed03dc665d",
+    "placeId": "ChIJIR4JVlSPOIgRXWbcA-0n8rA"
+}

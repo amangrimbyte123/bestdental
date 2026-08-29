@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "401 N Burkhardt Rd, Evansville, IN 47715",
+    "latitude": 37.9798592,
+    "longitude": -87.4721601,
+    "rating": 3.8,
+    "ratingCount": 5924,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1263-evansville-in/?veh=seo_loc",
+    "phoneNumber": "(812) 473-1815",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmr0MOmfY-a2z-uZVjVme2zwx7KORSv4x1AijGFfHzLDMehNjnvzKWC3FjoCbcK7vlJ-2llGGP7hcOIYi23yQUsoPrQzfEtrLyR0n0Pud8m5BQsd_GTuyJpVoMC6vOH4_bUpWUrC-k4ecQ",
+    "cid": "2026004486608265964",
+    "fid": "0x886e2b6ec7c9b7f5:0x1c1dd058a9a222ec",
+    "placeId": "ChIJ9bfJx24rbogR7CKiqVjQHRw"
+}

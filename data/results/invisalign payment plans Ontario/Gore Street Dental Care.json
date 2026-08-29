@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Gore Street Dental Care",
+    "address": "14 Gore St W, Perth, ON K7H 2L6, Canada",
+    "latitude": 44.9022064,
+    "longitude": -76.25255969999999,
+    "rating": 4.9,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.gorestreetdentalcare.ca/",
+    "phoneNumber": "+1 613-264-0700",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.gorestreetdentalcare.ca/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=o_1H-IbKwYCAuuey4dWRFA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=228.34026&pitch=0&thumbfov=100",
+    "cid": "16347917335905901253",
+    "fid": "0x4cd27b726098cd45:0xe2df7833b81f1ac5",
+    "placeId": "ChIJRc2YYHJ70kwRxRofuDN43-I"
+}

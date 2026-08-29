@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Childress David D DDS",
+    "address": "1108 W Main St, Danville, VA 24541",
+    "latitude": 36.5798187,
+    "longitude": -79.4032592,
+    "rating": 3.9,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(434) 792-9036",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Kt15TUsi99W5-MZyfQvtZw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=325.91547&pitch=0&thumbfov=100",
+    "cid": "18283769344397830604",
+    "fid": "0x8852b3429d78e8b9:0xfdbcff58e00269cc",
+    "placeId": "ChIJueh4nUKzUogRzGkC4Fj_vP0"
+}

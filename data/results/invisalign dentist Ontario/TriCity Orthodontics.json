@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "TriCity Orthodontics",
+    "address": "105 Lexington Rd #15, Waterloo, ON N2J 4R7, Canada",
+    "latitude": 43.4865875,
+    "longitude": -80.5177688,
+    "rating": 4.8,
+    "ratingCount": 163,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.tricityorthodontics.ca/",
+    "phoneNumber": "+1 519-884-2002",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4cyYU4yKYitLgzxk5LljoLPWaT1ZW4lPmX_fVH_gPg5xCpgaRaa-gkhW6XgzH5fpiXmDL9H0ebngz3drkwtAarcOIIP7F7ki7uJYxukZ9u3wsxFlCPBF69BB3EVVDvbuJLFU",
+    "cid": "14371908635413105045",
+    "fid": "0x882bf393c00075e5:0xc77346c21e2ac995",
+    "placeId": "ChIJ5XUAwJPzK4gRlckqHsJGc8c"
+}

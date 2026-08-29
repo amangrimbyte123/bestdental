@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Main Line Dental Club",
+    "address": "10 W Lancaster Ave, Paoli, PA 19301",
+    "latitude": 40.0417316,
+    "longitude": -75.48442419999999,
+    "rating": 5,
+    "ratingCount": 507,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.mainlinedentalclub.com/",
+    "phoneNumber": "(610) 644-5547",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "1–7 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.io/schedule/mainlinedentalclub/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gj1nyo8goq3SvQM8D4OnhdI_O2gelCXW2bsk4aoO2esrUHf-uBTPpOWFNjafTu35Js6WhBOcLc3WNzT0tp0Vcge9r4vw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnF-LX6SSQoHnrJXq120XknQPz3B5jH_j1WIGvT5NUrYtdoW52Y_YxdEkyZaToTi-hTslQUL5bB4YjdZZzp1P7LR3U34EJYKMWKjqxhN2DXVV2jsRA99hmgp70FEL2vDc-5rrhjQg",
+    "cid": "8057692659008617231",
+    "fid": "0x89c6ed2cabd3e4df:0x6fd2acc8297b3b0f",
+    "placeId": "ChIJ3-TTqyztxokRDzt7Kcis0m8"
+}

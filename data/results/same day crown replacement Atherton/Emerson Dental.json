@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Emerson Dental",
+    "address": "133 Littleton Rd #201, Westford, MA 01886",
+    "latitude": 42.5705655,
+    "longitude": -71.4173634,
+    "rating": 4.9,
+    "ratingCount": 675,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.emerson-dental.com/?utm_source=gmb&utm_medium=organic",
+    "phoneNumber": "(978) 399-0017",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.emerson-dental.com/email/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNSKsIKLNmQREEm2KECtw0QkCcls7yO_jji2PvmRJMzK8sJIyno87Tqe9-wWsqBLo1XBdRyEnXbLT1fcRUeFxvt8u63JIf1QpVeopfK6e8gXi3dBuGMgZwjAV1Iq6GXZPyOD0",
+    "cid": "1738574821239148313",
+    "fid": "0x89e3bd64b0c5359f:0x1820a896ab65cf19",
+    "placeId": "ChIJnzXFsGS944kRGc9lq5aoIBg"
+}

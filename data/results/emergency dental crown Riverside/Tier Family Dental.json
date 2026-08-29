@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Tier Family Dental",
+    "address": "37 Riverside Dr, Binghamton, NY 13905",
+    "latitude": 42.0923703,
+    "longitude": -75.9230153,
+    "rating": 3.8,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(607) 778-1400",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=YA2FMAleJwJI_06ADoMHiQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=169.50275&pitch=0&thumbfov=100",
+    "cid": "10748781488824242379",
+    "fid": "0x89daef6c84078b0b:0x952b57d089a9d0cb",
+    "placeId": "ChIJC4sHhGzv2okRy9CpidBXK5U"
+}

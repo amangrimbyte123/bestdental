@@ -1,0 +1,40 @@
+{
+    "position": 12,
+    "title": "Dental Arts of Florida",
+    "address": "7645 Gate Pkwy #103, Jacksonville, FL 32256",
+    "latitude": 30.2415223,
+    "longitude": -81.5183946,
+    "rating": 4.6,
+    "ratingCount": 755,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral and maxillofacial surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalartsfl.com/",
+    "phoneNumber": "(904) 822-9786",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dentalartsfl.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkR9_D21DwsNsSsmj2DCRNySAw0xpEpwencofGed5TQ-qgRLOlxY-iNx2mFhQudwRLeEjGV3e2I0sqUR9hHe5kZvLf1DgTh-BQDqzoo1vGkPDrRdHpEtJ5g94G_njHXXw3nDNZARSvkS_v9",
+    "cid": "9806695614431248787",
+    "fid": "0x88e5cab27ffbff75:0x881861b4068e4193",
+    "placeId": "ChIJdf_7f7LK5YgRk0GOBrRhGIg"
+}

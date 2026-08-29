@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "1015 N Court St, Medina, OH 44256",
+    "latitude": 41.15473,
+    "longitude": -81.8654487,
+    "rating": 4.2,
+    "ratingCount": 587,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/medina/984",
+    "phoneNumber": "(330) 722-7539",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGWsPPzaLO2_y5XxFg0kNDR4HapUWNW7SU-dNjZ2yni8qNDZAoPE_TRxBqJBFvAycSggp7753NprWf0YzZYZDEcH8uVUj5nlzljNFyWDXEXCWFsiitY8mxUtY4MhiGks06QcbT",
+    "cid": "902586189432276577",
+    "fid": "0x8830c7ffe8b24b39:0xc86a15b7048c661",
+    "placeId": "ChIJOUuy6P_HMIgRYcZIcFuhhgw"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Target",
+    "address": "2341 N Hwy 67, Florissant, MO 63033",
+    "latitude": 38.805925099999996,
+    "longitude": -90.3103134,
+    "rating": 4.1,
+    "ratingCount": 964,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/florissant/1101",
+    "phoneNumber": "(314) 831-8000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7e8gS5M7SmbekQ3JhGmCLjPMdnqFZT4kaRHqW6iE9SnwcM7RJHFscldiiIRbiGvtaF_JW674mRA-6UTOXGeBXNIj-NZN2isw6fesHWJS0Sq9smG9jLhLKovq4u25phRVMu1SCGA",
+    "cid": "12644423089831592462",
+    "fid": "0x87df37ef399a50fd:0xaf7a03cea328c20e",
+    "placeId": "ChIJ_VCaOe8334cRDsIoo84Deq8"
+}

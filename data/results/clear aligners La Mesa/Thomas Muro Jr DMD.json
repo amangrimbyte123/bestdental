@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Thomas Muro Jr DMD",
+    "address": "13550 SW 120th St #512, Miami, FL 33186",
+    "latitude": 25.655451799999998,
+    "longitude": -80.4149584,
+    "rating": 4.1,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(305) 380-7000",
+    "openingHours": {
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM",
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xDDQepfrHVdZx6R848rUSw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=88.2313&pitch=0&thumbfov=100",
+    "cid": "17218895350777493984",
+    "fid": "0x88d9c1a1db1a613b:0xeef5ce1787b7b9e0",
+    "placeId": "ChIJO2Ea26HB2YgR4Lm3hxfO9e4"
+}

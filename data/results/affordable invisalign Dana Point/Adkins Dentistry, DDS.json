@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Adkins Dentistry, DDS",
+    "address": "2319 Grace Ave, New Bern, NC 28562",
+    "latitude": 35.10656,
+    "longitude": -77.07851,
+    "rating": 5,
+    "ratingCount": 146,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "http://adkinsdds.com/",
+    "phoneNumber": "(252) 633-2876",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIerVlJplagUS2GvcM18IdI5njpV2rs5ihaFvAxrKtZ67P4lWA8rNiSrZk0NSH-Pn3cyHOep7_dj2vv5XKA-1LtzVymjYsNAqTo7DIiPic0g0hj7IJd899oDINtFkkBDggKeE",
+    "cid": "12533868700936040915",
+    "fid": "0x89a8d115e3b11299:0xadf13f2d1cadf1d3",
+    "placeId": "ChIJmRKx4xXRqIkR0_GtHC0_8a0"
+}

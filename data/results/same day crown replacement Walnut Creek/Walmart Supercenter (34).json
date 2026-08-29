@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "2602 James L Redman Pkwy, Plant City, FL 33566",
+    "latitude": 27.9858571,
+    "longitude": -82.1188557,
+    "rating": 3.7,
+    "ratingCount": 5756,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/547-plant-city-fl/?veh=seo_loc",
+    "phoneNumber": "(813) 752-1188",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneLt4UJ99HY0VryCUb-yBA3SvewdOPkYT8yEYnyoT6L0Mkf_R1kGMaQesgYD8BfKgseE8NYYsBU0_eEB4AKXh4GduuD7aC9cBFutw7MwiSHaGOhVi9lT62FTgTuBBo-FJqRKGLaQ",
+    "cid": "16379593334193179880",
+    "fid": "0x88dd36ae7f32a07b:0xe350015ac9f0cce8",
+    "placeId": "ChIJe6Ayf6423YgR6MzwyVoBUOM"
+}

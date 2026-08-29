@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Dental 360 - Kimball",
+    "address": "4714 N Kimball Ave, Chicago, IL 60625",
+    "latitude": 41.9671033,
+    "longitude": -87.7137882,
+    "rating": 4.4,
+    "ratingCount": 319,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Orthodontist"
+    ],
+    "website": "https://dental360usa.com/",
+    "phoneNumber": "(773) 267-2672",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dental360usa.com/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHlHCLm4lGfICPNg7x0cNhXxHAVof8Rt7DddFjpo7O4rRXTmFSDoHf2FPny3ZL1cPOQ_5TPwmDb_CGt22d5E5xXPQxxUCsV8x8AdYkPmqMwHvNZcW2E-CNsDW08_6X63XE9I6X9w",
+    "cid": "6868994685193143078",
+    "fid": "0x880fcde617170bbd:0x5f539245cefbc326",
+    "placeId": "ChIJvQsXF-bND4gRJsP7zkWSU18"
+}

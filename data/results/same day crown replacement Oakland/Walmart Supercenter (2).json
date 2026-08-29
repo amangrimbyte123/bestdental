@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "13164 Garrett Hwy, Oakland, MD 21550",
+    "latitude": 39.422185999999996,
+    "longitude": -79.3910772,
+    "rating": 3.9,
+    "ratingCount": 2020,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2894-oakland-md/?veh=seo_loc",
+    "phoneNumber": "(301) 334-8400",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmy1AaaVnAeeZRRqxRnZSqc_JKTtIckDd2K0oGse3Bpz5A5uILQT-yuuEWk2Rql0yR4PCv28bfrw4bmuXitotZeyWQjr-MrZ4PmEeV0wWehb4HqC07NhxLj1AbUYxEaICqaWEVB",
+    "cid": "17103393253682338134",
+    "fid": "0x884aab5065bd3517:0xed5b758beb8c5956",
+    "placeId": "ChIJFzW9ZVCrSogRVlmM64t1W-0"
+}

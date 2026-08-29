@@ -1,0 +1,26 @@
+{
+    "position": 10,
+    "title": "The Sanatoga Post",
+    "address": "1747 N Sanatoga Rd, Sanatoga, PA 19464",
+    "latitude": 40.2589994,
+    "longitude": -75.5845518,
+    "type": "News service",
+    "types": [
+        "News service"
+    ],
+    "website": "https://thepost-travelsedition.blogspot.com/",
+    "phoneNumber": "(484) 343-5361",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yNiqo9cJfZWIrxC2jOMjQQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=194.66815&pitch=0&thumbfov=100",
+    "cid": "4297674427328230216",
+    "fid": "0x89c68554cc229685:0x3ba4681f212df348",
+    "placeId": "ChIJhZYizFSFxokRSPMtIR9opDs"
+}

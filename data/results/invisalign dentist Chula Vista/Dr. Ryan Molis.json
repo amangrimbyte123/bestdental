@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Dr. Ryan Molis",
+    "address": "375 83rd St, Burr Ridge, IL 60527",
+    "latitude": 41.7375237,
+    "longitude": -87.943322,
+    "rating": 4.9,
+    "ratingCount": 247,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.molisdental.com/",
+    "phoneNumber": "(630) 920-1990",
+    "openingHours": {
+        "Thursday": "9 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "8 AM–1 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2PD4g-t1wMvOvvkZkHZInvDP8N-f1LsBAjQRg8YpI94JsEFrfXEp4X-5b5TeGOgKDFQqkULhTwB3EELgfsVj1vUeakaxWqvlVBgVNuICcqt7ISURTiwINsS2cItDNecq6sVo",
+    "cid": "2115978974698607004",
+    "fid": "0x880e45f75582a33b:0x1d5d77aaa31b119c",
+    "placeId": "ChIJO6OCVfdFDogRnBEbo6p3XR0"
+}

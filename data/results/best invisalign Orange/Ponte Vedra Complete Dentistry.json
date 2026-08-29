@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Ponte Vedra Complete Dentistry",
+    "address": "105 Solana Rd Ste A, Ponte Vedra Beach, FL 32082",
+    "latitude": 30.227688299999997,
+    "longitude": -81.3867576,
+    "rating": 5,
+    "ratingCount": 277,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.pvcompletedentistry.com/",
+    "phoneNumber": "(904) 285-7711",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.pvcompletedentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFtuE0xIaBE4DUNgAypASL5XaxsJkPsGD3_ni_RMvcCirm5Jzem_nM_kBWbMwEpP0sMfV9sIELTzKuiw3HWVCEPIfotfWpMhakepFyFdYGeQtavDAcn4afnLm2ivy5OFBhxE5mSw",
+    "cid": "3197853578660081486",
+    "fid": "0x88e43633810c0d11:0x2c610ee307beef4e",
+    "placeId": "ChIJEQ0MgTM25IgRTu--B-MOYSw"
+}

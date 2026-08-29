@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "314 W Army Trail Rd, Bloomingdale, IL 60108",
+    "latitude": 41.9366378,
+    "longitude": -88.1025848,
+    "rating": 4,
+    "ratingCount": 5058,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1553-bloomingdale-il/?veh=seo_loc",
+    "phoneNumber": "(630) 893-5000",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFhoPKTdSEp5x-9UrZUaGsWur5NU11M8027D_9VALMaxkdXefFcWsPrl-d-g0bEuQvOP0kNeU67eAVzH0ExNEoPoHoj374VLqL4GTa5_ZGU8RRpJBUhFamniMz_QYmi8oV32llnw",
+    "cid": "8496356424434384400",
+    "fid": "0x880fab711da5b08d:0x75e91f270384fe10",
+    "placeId": "ChIJjbClHXGrD4gREP6EAycf6XU"
+}

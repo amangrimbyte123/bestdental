@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "DiPilla Dentistry of Detroit",
+    "address": "1 Woodward Ave #1625, Detroit, MI 48226",
+    "latitude": 42.328796,
+    "longitude": -83.04532739999999,
+    "rating": 4.9,
+    "ratingCount": 440,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.drdipilla.com/",
+    "phoneNumber": "(313) 246-8288",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://drdipilla.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6A3L9xkCePxhCgoDL24yGh4LWssPmJUhScXhp_CdUYdN9A3Ul_6lhcTdez0hNXUzYl_1UMVRhwF1tlKx0rs60ckd-fNOxB85_Cd0XKoJB79B6SFAs-NiY7D-EUUCZRsaGmDTD",
+    "cid": "6605162261946220576",
+    "fid": "0x883b2d251680756b:0x5baa4014e31ec020",
+    "placeId": "ChIJa3WAFiUtO4gRIMAe4xRAqls"
+}

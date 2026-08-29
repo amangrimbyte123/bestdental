@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Alva Dental Clinic",
+    "address": "457 Hialeah Dr Ste 3, Hialeah, FL 33010",
+    "latitude": 25.823314099999997,
+    "longitude": -80.272162,
+    "rating": 4.9,
+    "ratingCount": 222,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://alvadentalmia.com/",
+    "phoneNumber": "(305) 422-9339",
+    "openingHours": {
+        "Thursday": "10 AM–8 PM",
+        "Friday": "10 AM–8 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmavQp3oQnCUPtddMBUjtH2PTArwSxDPN15vIiBMvCt18GxfoKzvBBqD6HOfHKKlPzUOcFSwn9_9D3z7WiaahCudf3cFitJK4QjtTZmYYHcoK--q2brQjD9OX5MdSCxZzurimOKe8DtpuI",
+    "cid": "15391799370162241045",
+    "fid": "0x88d9b1007cfae305:0xd59aa7fa5899fe15",
+    "placeId": "ChIJBeP6fACx2YgRFf6ZWPqnmtU"
+}

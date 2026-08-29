@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Carrie L. Lintner, DDS",
+    "address": "LINDEN WOODS PROFESSIONAL BUILDING, 200 Turwill Ln #1, Kalamazoo, MI 49006",
+    "latitude": 42.2933076,
+    "longitude": -85.63825179999999,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.lindenwoodsdental.com/our-staff/",
+    "phoneNumber": "(269) 344-9006",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "7:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=USId_lULWXGHae0Ga7d6Aw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=214.2095&pitch=0&thumbfov=100",
+    "cid": "7333215183632062846",
+    "fid": "0x881777992a7e84b3:0x65c4d05b41e3d97e",
+    "placeId": "ChIJs4R-Kpl3F4gRftnjQVvQxGU"
+}

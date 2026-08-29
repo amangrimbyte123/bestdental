@@ -1,0 +1,30 @@
+{
+    "position": 12,
+    "title": "Sullivan Orthodontics",
+    "address": "6 Norton St Apt A, Honeoye Falls, NY 14472",
+    "latitude": 42.951888,
+    "longitude": -77.594146,
+    "rating": 5,
+    "ratingCount": 42,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.smileswithsullivan.com/",
+    "phoneNumber": "(585) 624-4260",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRm08QjEhnx5i_vYkYeclW4Ns-m-ibX87GTk0b-tk5ZAT9Xq8O85QdK6clU2mNujzR0HchAvPsAnAEXFCvhAf0PYXjA7be7IojWJiEMX8668ygx-f3Ml92cYY6h4Pd6N4wCIL4",
+    "cid": "5733434107333952403",
+    "fid": "0x89d147c52bc3610b:0x4f913ff18ebfc393",
+    "placeId": "ChIJC2HDK8VH0YkRk8O_jvE_kU8"
+}

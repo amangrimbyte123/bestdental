@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "17041 Richmond Hwy, Dumfries, VA 22026",
+    "latitude": 38.581212799999996,
+    "longitude": -77.3083965,
+    "rating": 4,
+    "ratingCount": 4526,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3588-dumfries-va/?veh=seo_loc",
+    "phoneNumber": "(703) 221-4116",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbQZhUATaVQUnvR1djrhfLvEs3MYD1doKv2BNbnS0kWQXfaf40of9xRNgpWzd62gzDjmwFTJ7QC-sG-ad278s9d5dbnHjd1FSnrZpQYyPag5Ox_nHC8wSUTPNz83bFC6y_mBdAJQ",
+    "cid": "8449930313121150952",
+    "fid": "0x89b6f921f36f162d:0x75442ed9a26437e8",
+    "placeId": "ChIJLRZv8yH5tokR6DdkotkuRHU"
+}

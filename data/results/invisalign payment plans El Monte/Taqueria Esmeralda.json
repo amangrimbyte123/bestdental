@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Taqueria Esmeralda",
+    "address": "413 State Rd 3015, Morrisville, NC 27560",
+    "latitude": 35.8439293,
+    "longitude": -78.8288989,
+    "rating": 4.7,
+    "ratingCount": 176,
+    "priceLevel": "$1–10",
+    "type": "Mexican restaurant",
+    "types": [
+        "Mexican restaurant"
+    ],
+    "phoneNumber": "(919) 377-2455",
+    "openingHours": {
+        "Thursday": "10:30 AM–2:30 PM",
+        "Friday": "10:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10:30 AM–2:30 PM",
+        "Tuesday": "10:30 AM–2:30 PM",
+        "Wednesday": "10:30 AM–2:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIKCElIDwnrcpx3O5AzyBO7SsE8klUKB-itc2qppBDsJOyfBnhPdI6gCjaDhURHVNPY3XFBxlRK9ytabEm95iRMTFFR4_SthhfAGfEHeVHD83hYbESmftaobbWexS7CzoFC5SX5aFdHBqv",
+    "cid": "11826010019565210461",
+    "fid": "0x89acf21d357aebb5:0xa41e6d74b6650b5d",
+    "placeId": "ChIJtet6NR3yrIkRXQtltnRtHqQ"
+}

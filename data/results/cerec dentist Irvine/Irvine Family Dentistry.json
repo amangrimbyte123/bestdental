@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Irvine Family Dentistry",
+    "address": "118 River Dr, Irvine, KY 40336",
+    "latitude": 37.6954607,
+    "longitude": -83.96885929999999,
+    "rating": 4.1,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(606) 723-1000",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aS5HnfFKesZEIlIrU4UJdg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=229.43279&pitch=0&thumbfov=100",
+    "cid": "14143607327584992965",
+    "fid": "0x88430c3500929a2f:0xc4482fedab50bec5",
+    "placeId": "ChIJL5qSADUMQ4gRxb5Qq-0vSMQ"
+}

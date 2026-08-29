@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Hoagburg Orthodontics",
+    "address": "9409 Illinois Rd, Fort Wayne, IN 46804",
+    "latitude": 41.0737716,
+    "longitude": -85.2652007,
+    "rating": 5,
+    "ratingCount": 468,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://hoagburgortho.com/",
+    "phoneNumber": "(260) 217-7343",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://hoagburgortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvosgtiP3XaVD-6wk9vTLA73NxyDMMUBQDiD6fQn_-hhB50z6NI0-xJfaC2-yEsajIRvuhjo5gsBy4qxoGXlzGHBWKITJHgrRw4PPr7eUKKydfBtRjeJASAFbsDvsLg02TjiBx",
+    "cid": "10524567814780018580",
+    "fid": "0x8815e764d050757b:0x920ec6aa7e78df94",
+    "placeId": "ChIJe3VQ0GTnFYgRlN94fqrGDpI"
+}

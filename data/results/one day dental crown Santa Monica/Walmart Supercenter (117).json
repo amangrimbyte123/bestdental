@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "345 Commonwealth Dr, Wytheville, VA 24382",
+    "latitude": 36.9561853,
+    "longitude": -81.0990387,
+    "rating": 3.9,
+    "ratingCount": 2827,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3270-wytheville-va/?veh=seo_loc",
+    "phoneNumber": "(276) 228-2190",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlF_KRtyXjLKDpw5BYMWrZUrddEZIFXpFjEOk-8LlFDWyjHbDmsx8FnFUXIf02TrYU5BtspJjh7y2Srjk6TwkYcwUZr_3e-TkWpal1RaQdYy68kARVDbdIU0KpOJFf8cAA8js",
+    "cid": "2304125892669539582",
+    "fid": "0x8851e1ddeff6ce3d:0x1ff9e64aa65904fe",
+    "placeId": "ChIJPc72793hUYgR_gRZpkrm-R8"
+}

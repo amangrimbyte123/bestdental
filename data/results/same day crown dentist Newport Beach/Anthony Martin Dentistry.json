@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "Anthony Martin Dentistry",
+    "address": "301 Village Ave, Yorktown, VA 23693",
+    "latitude": 37.1131002,
+    "longitude": -76.4641528,
+    "rating": 4.7,
+    "ratingCount": 99,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "https://anthonymartindentistry.com/",
+    "phoneNumber": "(757) 886-0300",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://anthonymartindentistry.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnds27J8bx7Q58rI3BRBENxAAZO0_HrFBfgOFvxmlU383pZy-hxkywd6mf4-MIBac6sQ5e9wmg2sRQtEb-UoRvShcW_q2pC5eucllvSnodEWfIzo7lbLbkV0A5tGoChALclh73ELw",
+    "cid": "16466529269458530547",
+    "fid": "0x89b07f535c3b2b7b:0xe484dd208da5f0f3",
+    "placeId": "ChIJeys7XFN_sIkR8_CljSDdhOQ"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Sherway Dentistry",
+    "address": "190 Sherway Dr Ste 302, Etobicoke, ON M9C 5N2, Canada",
+    "latitude": 43.6086196,
+    "longitude": -79.56017299999999,
+    "rating": 4.7,
+    "ratingCount": 399,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Dentist",
+        "Periodontist",
+        "Sanitation service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.sherwaydentistry.com/",
+    "phoneNumber": "+1 416-621-4544",
+    "openingHours": {
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–9 PM",
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "http://www.sherwaydentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTGUj4x9s5Mr5cdzx1Ww3w3CuAdpmOSnDeNHig4dU5tJlQI0Cu5DeRSuM3zW311iFaPCAM6WsgYd3MZkg4K7hlUczaHPn1uZDExoE61zQgVlUdbxrPhY2lVJz4n6a25IvroIAkQnrzT41K",
+    "cid": "227888342634415162",
+    "fid": "0x882b4807fff01289:0x3299f3d7f2d443a",
+    "placeId": "ChIJiRLw_wdIK4gROkQtfz2fKQM"
+}

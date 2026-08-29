@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Pittsburgh Orthodontic Group",
+    "address": "5750 Centre Ave, Pittsburgh, PA 15206",
+    "latitude": 40.4574086,
+    "longitude": -79.93247439999999,
+    "rating": 4.9,
+    "ratingCount": 44,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.pittorthogroup.com/",
+    "phoneNumber": "(412) 682-1373",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=hV5lQAt4plVCzczEA2K3Wg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=167.82718&pitch=0&thumbfov=100",
+    "cid": "12384691865213613259",
+    "fid": "0x8834f240c4f8bcbd:0xabdf43a26eba34cb",
+    "placeId": "ChIJvbz4xEDyNIgRyzS6bqJD36s"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "4444 W Vine St, Kissimmee, FL 34746",
+    "latitude": 28.301681199999997,
+    "longitude": -81.4591398,
+    "rating": 4.2,
+    "ratingCount": 17038,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/817-kissimmee-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 397-7000",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnh8WXMuHh40LIq9eRwYqHNjs5BdyjaNlZp4RcsE-3EYOx-BPxuI3DqWzIrP7iIJYusH0etH4wF6tRwbHsgfTz2Um4GZ7WlYzkg6nA3WjiWSYhO_TJgSYgB-z9ZsPIP3E_r8BFI1tqqS_xk",
+    "cid": "785874829724546909",
+    "fid": "0x88dd83dac2683f47:0xae7fcfe6fa6f75d",
+    "placeId": "ChIJRz9owtqD3YgRXfemb_785wo"
+}

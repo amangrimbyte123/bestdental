@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "88-01 Queens Blvd, Elmhurst, NY 11373",
+    "latitude": 40.7357181,
+    "longitude": -73.8744498,
+    "rating": 4,
+    "ratingCount": 1835,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/queens-place/1344",
+    "phoneNumber": "(718) 760-5656",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYvchYx0agno78NfiXUBG5QMO7nWmodbME0fhBBpF9S5P4q8e6fEKfA7ZoMw1b35RKGMjWBHisZbuCTZUGMiwvLdVB0-k1iGg6wHI-MMZZz9Mti3pGAGNPuNmkgJNO6XwsWCziAdo84u4I",
+    "cid": "14821897630723445628",
+    "fid": "0x89c25e4dd01c26a9:0xcdb1f55d8879937c",
+    "placeId": "ChIJqSYc0E1ewokRfJN5iF31sc0"
+}

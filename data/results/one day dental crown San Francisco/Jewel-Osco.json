@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Jewel-Osco",
+    "address": "3124 N Lewis Ave, Waukegan, IL 60087",
+    "latitude": 42.409105,
+    "longitude": -87.8571202,
+    "rating": 4.1,
+    "ratingCount": 1133,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Deli",
+        "E-commerce service",
+        "Florist",
+        "Grocery delivery service",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://local.jewelosco.com/il/waukegan/3124-n-lewis-ave.html",
+    "phoneNumber": "(847) 249-1130",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljkPkrlyNkKSURqPUcxxPbr3xMU2YlPSeUsDLRZT1HdsP2D1zeqkdg68TtioIfbAmZnF2Ldfu08ckbmLMt6DLii2CBeO6hYUWdLLYKSq70okUKYg2nESujbpw0B-N3kf2KDMzE7deG1u3k",
+    "cid": "4826601956469770157",
+    "fid": "0x8657e5013d570781:0x42fb88e82f9607ad",
+    "placeId": "ChIJgQdXPQHlV4YRrQeWL-iI-0I"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "American Dental",
+    "address": "5342 S Archer Ave, Chicago, IL 60632",
+    "latitude": 41.7993041,
+    "longitude": -87.7414477,
+    "rating": 4.5,
+    "ratingCount": 582,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://atooth.com/locations/chicago-midway-archer/",
+    "phoneNumber": "(773) 284-1645",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "7:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://atooth.com/appointment-schedule-midway-airport/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmL7C8MrzU70C91ptt4nYiUZMO5bUZJPLV3LdQPHHD1GLb8HvJiAQqXmnJM71bk_xMt-ubgvFaHwThbfIm64JKWNJIplD0nAOg0IaYk8XaTYMr3Fgb3ingAEfLPrVYuuxSrFgFnzmrAZ1I",
+    "cid": "1538351583130483790",
+    "fid": "0x880e3174a38157ab:0x1559529d4426fc4e",
+    "placeId": "ChIJq1eBo3QxDogRTvwmRJ1SWRU"
+}

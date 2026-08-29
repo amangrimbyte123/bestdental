@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "Hewlett Dental Excellence",
+    "address": "1229 Broadway Suite #204, Hewlett, NY 11557",
+    "latitude": 40.6372749,
+    "longitude": -73.7018817,
+    "rating": 5,
+    "ratingCount": 108,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://hewlettdentalexcellence.com/",
+    "phoneNumber": "(516) 569-5566",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hewlettdentalexcellence.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlE_oiLBEIkXsXMj1Sl0wWIxd__4JT7Ltg4KZ5ybgzzVIaItVmKRhbl9hPgGF-KDiamXT_TAvn2g2WwyPRvZk1N_r07sJpg2DxFIbqKmxxEOVewucMAaGZnZRptYGidx2B9-yd4Mg",
+    "cid": "6497200827328899452",
+    "fid": "0x89c264556bf4bdc7:0x5a2ab1ba9350297c",
+    "placeId": "ChIJx730a1VkwokRfClQk7qxKlo"
+}

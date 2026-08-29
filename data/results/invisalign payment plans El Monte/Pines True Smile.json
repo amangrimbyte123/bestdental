@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Pines True Smile",
+    "address": "11246 Pines Blvd, Pembroke Pines, FL 33026",
+    "latitude": 26.0063072,
+    "longitude": -80.29709009999999,
+    "rating": 4.9,
+    "ratingCount": 282,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://pinestruesmile.com/",
+    "phoneNumber": "(954) 703-2474",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://pinestruesmile.com/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNgAl-IJCgj3wZ56AE86WyMRB4CXmMOEyTYHpfcuANDEwOWvzgpLo7Q6aU3o6eRxXAc8PW3N-dUOB2a8Al6J1WLrWZuxKFuQUSFTMpKHsQqKdKuZMirBVJV4lRSj-qHJs52XsHIHZnPRg",
+    "cid": "7697932601517692988",
+    "fid": "0x88d9a793e6fec4cb:0x6ad48cea6a5c583c",
+    "placeId": "ChIJy8T-5pOn2YgRPFhcauqM1Go"
+}

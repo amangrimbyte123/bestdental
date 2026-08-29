@@ -1,0 +1,39 @@
+{
+    "position": 20,
+    "title": "Able Dental of New Port Richey",
+    "address": "1248 Seven Springs Blvd, New Port Richey, FL 34655",
+    "latitude": 28.178558799999998,
+    "longitude": -82.69830189999999,
+    "rating": 4.9,
+    "ratingCount": 255,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.newportricheydentist.com/",
+    "phoneNumber": "(727) 800-3697",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.newportricheydentist.com/request-appointment/",
+        "https://patient.portal.archy.com/self-booking/279f9cb3-863a-44d8-8376-0e14b7d817d7?rwg_token=AE37R_he5A9kAqthoQxSN0NiD2pS_Mp8_WQbTntIar9JvlgpEekPeSVEAqhrYVi8KCAPXyqOUOV9e0b3R8SIRiyL5R2rxG80eg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkk5X1kdhsMNkOIcwx9Zm_a7PhBADm_HKu25NndCHlg3_dy4ZrkeARFF269ccuueaWJ8whBCpW0ohCbxVBcBALZTJGxw-W8bZIZ3jgw2QL0SQHQ5A2005emgMISu8jihlyBbCHanZ5Ror2p",
+    "cid": "15087521797095046685",
+    "fid": "0x88c29236f643b09b:0xd161a52328d03e1d",
+    "placeId": "ChIJm7BD9jaSwogRHT7QKCOlYdE"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "15050 Harrington Way, Middlefield, OH 44062",
+    "latitude": 41.4589772,
+    "longitude": -81.08552,
+    "rating": 3.8,
+    "ratingCount": 2237,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5387-middlefield-oh/?veh=seo_loc",
+    "phoneNumber": "(440) 632-0383",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKTP7CbKU-1Vjjq5qFhJCdPTKHit1orqBADtlP7bEb1FLLMz9tpuJXPmHo_2hnbi0SEE92pXmo77KGoQnVTBhogJvIw4Jfjlv12T3QJ06owg68gb4whHijk35GJx95H5ZPEIzWLQ",
+    "cid": "10876051205719495600",
+    "fid": "0x883173d21864ed87:0x96ef7ef2a3de93b0",
+    "placeId": "ChIJh-1kGNJzMYgRsJPeo_J-75Y"
+}

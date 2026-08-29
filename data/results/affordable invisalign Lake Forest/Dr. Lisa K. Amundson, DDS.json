@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Dr. Lisa K. Amundson, DDS",
+    "address": "6939 Pine Arbor Dr S #104, Cottage Grove, MN 55016",
+    "latitude": 44.8485727,
+    "longitude": -92.9510602,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.amundsondental.com/",
+    "phoneNumber": "(651) 459-3514",
+    "openingHours": {
+        "Thursday": "7 AM–2 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8aQ3NUusmxh2nsUgGKGi9A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=354.27313&pitch=0&thumbfov=100",
+    "cid": "16336794454851334400",
+    "fid": "0x87f7d0621d6c1155:0xe2b7f40029fc3100",
+    "placeId": "ChIJVRFsHWLQ94cRADH8KQD0t-I"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "R3 Dental Group - HV",
+    "address": "3600 East-West Hwy #400, Hyattsville, MD 20782",
+    "latitude": 38.9670738,
+    "longitude": -76.9535777,
+    "rating": 4,
+    "ratingCount": 224,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.r3dental.com/",
+    "phoneNumber": "(301) 454-0300",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=brD6MGp6lt3pcb_SAVWhXw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=19.409927&pitch=0&thumbfov=100",
+    "cid": "14340794475160834120",
+    "fid": "0x89b7c6fac50c5429:0xc704bc9828d89048",
+    "placeId": "ChIJKVQMxfrGt4kRSJDYKJi8BMc"
+}

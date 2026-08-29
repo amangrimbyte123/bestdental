@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "15901 Ford Rd, Dearborn, MI 48126",
+    "latitude": 42.3278293,
+    "longitude": -83.1995082,
+    "rating": 3.9,
+    "ratingCount": 1067,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/dearborn/279",
+    "phoneNumber": "(313) 336-5000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkG9Mid43nvB9-VA9Dyj3c_JjuqOKFs3b3rasCg5LqEvdxPNVljs0GZD-jTjYGJC106EYBhNIRUM40o0suoxwlIhsGTg97vl2_TdGl6ZPeeQlsTXjKosPBLIoNF1Frv8T3ZMFMW",
+    "cid": "73157559589498434",
+    "fid": "0x883b34e7e552b307:0x103e869aff76e42",
+    "placeId": "ChIJB7NS5ec0O4gRQm73r2noAwE"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "One Fine Smile- Oak Park",
+    "address": "1100 Lake St #140, Oak Park, IL 60301",
+    "latitude": 41.8889831,
+    "longitude": -87.803049,
+    "rating": 4.9,
+    "ratingCount": 757,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://onefinesmile.com/",
+    "phoneNumber": "(708) 666-1234",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/onefinesmile/1",
+        "https://www.onefinesmile.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4u6zT4vKvFvMaXlhAuoMrH9ywxAosiF1hkruGASCF98P_-UBJeWQukTIWuQ10sX2x_GMJoxR1D8mUgL_IrhWJXKnWlBr8Pcc0sIwUTYIrAwxOyvLHLgc4Bnpljj0liJ8sbMlkcxV1E_vT",
+    "cid": "4272731582483062384",
+    "fid": "0x880e34937a7d1add:0x3b4bcabc827ede70",
+    "placeId": "ChIJ3Rp9epM0DogRcN5-grzKSzs"
+}

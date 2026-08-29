@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Levin Orthodontics",
+    "address": "1229 Johnson Ferry Rd Ste 100, Marietta, GA 30068",
+    "latitude": 33.978836,
+    "longitude": -84.4212951,
+    "rating": 5,
+    "ratingCount": 412,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.levinortho.com/",
+    "phoneNumber": "(770) 952-5255",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://levinortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLBn4ySVNqE8RGM02Ff6mJpXtmICHRSAXqYIJIb3EVa-8L9QPf0rTpiga5hxgt7a6m8bw60FZzE9bBtVMSQD1yCMzlwF6sS-66hYSo6CjsoKuZBj9FqNWpmRKdfEbBvTXowXlp",
+    "cid": "8461937481424838733",
+    "fid": "0x88f50d9e93195f75:0x756ed74e5be4204d",
+    "placeId": "ChIJdV8Zk54N9YgRTSDkW07XbnU"
+}

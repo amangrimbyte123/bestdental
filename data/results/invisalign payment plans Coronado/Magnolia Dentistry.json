@@ -1,0 +1,35 @@
+{
+    "position": 11,
+    "title": "Magnolia Dentistry",
+    "address": "111 Bethel Harvest Dr, Nicholasville, KY 40356",
+    "latitude": 37.949445,
+    "longitude": -84.5413323,
+    "rating": 5,
+    "ratingCount": 576,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.magnoliadentistryky.com/",
+    "phoneNumber": "(859) 800-8090",
+    "openingHours": {
+        "Thursday": "8:30 AM–1 PM, 2–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–1 PM, 2–4:30 PM",
+        "Tuesday": "8:30 AM–1 PM, 2–4:30 PM",
+        "Wednesday": "8:30 AM–1 PM, 2–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.magnoliadentistryky.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldyljnCe_r6o-bsNt1O4bHBOuWA2mw3xGL1EHVkuoQamGgm7MMLrAK1ihORhfBhwY3W9i0nRLF1tPnXByqhRR_xgjfpijO7dYg3OYFSFRmPEK4KEL5d_78uRz33UwhF-nn_Os",
+    "cid": "4470876043461056130",
+    "fid": "0x8842fdda25320e61:0x3e0bbe12e54cd682",
+    "placeId": "ChIJYQ4yJdr9QogRgtZM5RK-Cz4"
+}

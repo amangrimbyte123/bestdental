@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Meister Dental Group",
+    "address": "10067 Harrison Ave Ste a, Harrison, OH 45030",
+    "latitude": 39.241718,
+    "longitude": -84.7769785,
+    "rating": 3.5,
+    "ratingCount": 34,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.meisterdentalgroup.com/",
+    "phoneNumber": "(513) 829-1100",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3:30 PM",
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "7:30 AM–1 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5f9HmCAPl8zaubFvIz6yeN7wq2g6FISkzURREA4B3Hb6fEH3HOBjWSh_byycfkR2WdIe28kBUbjG5pY3zaXyrVS5hhykYfrAheulmp-Sdt0HZqbMdKkHAdRq8x85NGcZr6s78ow",
+    "cid": "14140158529120043655",
+    "fid": "0x88402d7ee8ab09b9:0xc43bef43b3e90287",
+    "placeId": "ChIJuQmr6H4tQIgRhwLps0PvO8Q"
+}

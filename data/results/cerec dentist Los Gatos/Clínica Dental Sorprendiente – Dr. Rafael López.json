@@ -1,0 +1,34 @@
+{
+    "position": 1,
+    "title": "Clínica Dental Sorprendiente – Dr. Rafael López",
+    "address": "Torre Humana, Avenida La Capilla, San Salvador 1101, El Salvador",
+    "latitude": 13.692628,
+    "longitude": -89.2397211,
+    "rating": 5,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://wa.me/50372439920",
+    "phoneNumber": "+503 7243 9920",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://3f8940f0e3f5f5a6b76be72fcde604e476df24f6.agenda.softwaredentalink.com/agendas/agendamiento"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMBeybgmtmdyKK5qXcjDt63xNXNudqAM78DpCybPyeX-gblHS73fDOPwi87qznDX-RA2YE3ljX_IV4KFt2S8Fw5c2RnX3dChlr2J1zfroROY3ZNrgYfa8dttHTMG4VmFsqeLCnb6g4vNfA",
+    "cid": "9614419602344776167",
+    "fid": "0x8f6331518421c9bb:0x856d47b05f5011e7",
+    "placeId": "ChIJu8khhFExY48R5xFQX7BHbYU"
+}

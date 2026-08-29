@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Yoon Orthodontics",
+    "address": "575 Madison Ave Ste 1500, New York, NY 10022",
+    "latitude": 40.7619542,
+    "longitude": -73.9723058,
+    "rating": 5,
+    "ratingCount": 179,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://yoonortho.com/",
+    "phoneNumber": "(646) 536-7711",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.yoonortho.com/booking"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHFwkXpCcKRiw9ww72DS-MvHtRm2lErBKkoZtkczrk4woOddXiAGkHUjVhhRkl95Z0gR78tEognctA3I7823d6LZv0d-2sxt6L_Grs0ZzbXjbNxD5WG7z_jEtSu9jDSShnhu8hW6f-Lr8h",
+    "cid": "2100067408953825115",
+    "fid": "0x89c2599fc76ffafb:0x1d24f02e8b11575b",
+    "placeId": "ChIJ-_pvx59ZwokRW1cRiy7wJB0"
+}

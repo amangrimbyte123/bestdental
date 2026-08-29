@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Meridian Health",
+    "address": "300 S Riverside Plaza Ste 5000, Chicago, IL 60606",
+    "latitude": 41.8775797,
+    "longitude": -87.6385711,
+    "rating": 1.5,
+    "ratingCount": 186,
+    "type": "Health insurance agency",
+    "types": [
+        "Health insurance agency"
+    ],
+    "website": "http://www.ilmeridian.com/",
+    "phoneNumber": "(888) 867-1129",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dPO0gPKezyVJ-h4p0LYbXA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=204.90831&pitch=0&thumbfov=100",
+    "cid": "10714744512841414543",
+    "fid": "0x880e2ca250f86fe7:0x94b26b5d82fa778f",
+    "placeId": "ChIJ52_4UKIsDogRj3f6gl1rspQ"
+}

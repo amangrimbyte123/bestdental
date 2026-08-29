@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Bristol Circle Dental",
+    "address": "2640 Bristol Cir #400, Oakville, ON L6H 6Z7, Canada",
+    "latitude": 43.5129921,
+    "longitude": -79.6876018,
+    "rating": 5,
+    "ratingCount": 152,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://bristolcircledental.com/",
+    "phoneNumber": "+1 905-829-1181",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "12–8 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://bristolcircle.akituone.cloud/online-booking/Bristol-Circle-Dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhQplEZaoSnVq6o1ftYmYjwzYDuROg4e0V2XquD9MreoRYPscaNk92iWKh9gUqLjgWBZnkS_U4epzUEbqNYy1nw1qiuqpFlMuAP7OVqXi0_i73JhQwl3mdXe0-14Tvn9kRY3x4FGOD1EU",
+    "cid": "1971644083314053569",
+    "fid": "0x882b4312e3b48a6d:0x1b5cafd8f96f51c1",
+    "placeId": "ChIJbYq04xJDK4gRwVFv-divXBs"
+}

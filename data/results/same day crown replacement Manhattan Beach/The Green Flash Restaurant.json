@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "The Green Flash Restaurant",
+    "address": "15183 Captiva Dr, Captiva, FL 33924",
+    "latitude": 26.518086,
+    "longitude": -82.1900533,
+    "rating": 4.4,
+    "ratingCount": 2505,
+    "type": "Seafood restaurant",
+    "types": [
+        "Seafood restaurant",
+        "Restaurant"
+    ],
+    "website": "http://www.greenflashcaptiva.com/",
+    "phoneNumber": "(239) 472-3337",
+    "description": "Island destination prepares an elevated seafood menu in a handsome setting overlooking the water.",
+    "openingHours": {
+        "Thursday": "11 AM–9:30 PM",
+        "Friday": "11 AM–9:30 PM",
+        "Saturday": "8 AM–9:30 PM",
+        "Sunday": "8 AM–9:30 PM",
+        "Monday": "11 AM–9:30 PM",
+        "Tuesday": "11 AM–9:30 PM",
+        "Wednesday": "11 AM–9:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/280294?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/RV1fShx7R-E?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYv8Mn7nCPfcjwrKh31Had-hGxr7BY-E09US-_bQ-miWgxkS_uTWgKSQpCKxsW0Om2NKMl0lO7KRDFjT94fMlgE9aqH1hWggXThbNa8K2F-giLgFqkOPu2HbKiwwSUC11qGjwVHw",
+    "cid": "13373117648673059589",
+    "fid": "0x88db34ebd5ba7789:0xb996dba5ccaa3305",
+    "placeId": "ChIJiXe61es024gRBTOqzKXblrk"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "6231 Penn Ave, Pittsburgh, PA 15206",
+    "latitude": 40.4609075,
+    "longitude": -79.92120899999999,
+    "rating": 4.1,
+    "ratingCount": 1793,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/east-liberty/2757",
+    "phoneNumber": "(412) 626-3258",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvatXAwrB4fKxq-1MkzaScAGXCbqEoeWJ6FPuUPPAT8bB4goNeIu2bHDtnzfH1WzXAqad164EcVI0mrtJfu4K6nYDzrJXFwFJZ9SvuPQTncMvcXl3rx0kLclaXUI3HraEQngfFlzzFi1Cr",
+    "cid": "3497183562385837152",
+    "fid": "0x8834f27453cfbbb7:0x30887debce57cc60",
+    "placeId": "ChIJt7vPU3TyNIgRYMxXzut9iDA"
+}

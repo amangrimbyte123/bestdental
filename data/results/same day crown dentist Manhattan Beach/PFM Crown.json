@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "PFM Crown",
+    "latitude": 40.7454526,
+    "longitude": -73.9361703,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://www.citidental.com/",
+    "phoneNumber": "(718) 306-6696",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnBJconBsq7RwP5HpjktCvmjGj81hFJzxcl2MxniLJcXVQvQ37SwsqGLV4D43FZNJhq4BfbuctMWxwDKX4Kd1YNWDaOwDez1XSAHgDyMdrzP3yyeiJ07yK4VWcN5TwstPfWGaT",
+    "cid": "8145993358622275947",
+    "fid": "0x89c2f52541c02153:0x710c61cce35f396b",
+    "placeId": "ChIJUyHAQSX1wokRazlf48xhDHE"
+}

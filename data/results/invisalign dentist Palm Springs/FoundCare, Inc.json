@@ -1,0 +1,40 @@
+{
+    "position": 7,
+    "title": "FoundCare, Inc.",
+    "address": "2330 S Congress Ave, Palm Springs, FL 33406",
+    "latitude": 26.6417941,
+    "longitude": -80.0876016,
+    "rating": 3.5,
+    "ratingCount": 435,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Community health center",
+        "Corporate office",
+        "Medical clinic",
+        "Medical diagnostic imaging center",
+        "Non-profit organization",
+        "Women's health clinic",
+        "Pediatrician",
+        "Pharmacy",
+        "Social services organization"
+    ],
+    "website": "http://www.foundcare.org/",
+    "phoneNumber": "(561) 432-5849",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://foundcare.org/appointment/new-patient"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllVTk0JRuO5WeBgzIybQUk0KBHtUUjdkkYqwVN29t7yFV6ovrh6LDBCcseFj_r4mzV1upVa5Wh3CPKDQbuQulhu00s55TzaKQG4CTTUorQCj9LcrjcQKnVAnL-3Xx-OKztRJEdvA",
+    "cid": "4164381319970271826",
+    "fid": "0x88d8d7f9d211df7d:0x39cadabf2619b252",
+    "placeId": "ChIJfd8R0vnX2IgRUrIZJr_ayjk"
+}

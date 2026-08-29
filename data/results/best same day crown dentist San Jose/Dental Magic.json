@@ -1,0 +1,29 @@
+{
+    "position": 19,
+    "title": "Dental Magic",
+    "address": "5622 W Touhy Ave, Niles, IL 60714",
+    "latitude": 42.0131267,
+    "longitude": -87.7682296,
+    "rating": 2.8,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "phoneNumber": "(847) 983-4202",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIOPOOCOZKOSyDzROHA5zf1VQ4sZxGI1iyO-p_eK-gE0sGg0LkjILBChGglSLHRPuG2IPFm5rUhC3StvYbrEGQKJm89kogfHnocUfVJt6hn-kT6GEhMsgqAnxlGEV3tFKXj3uM",
+    "cid": "12410205672006451195",
+    "fid": "0x880fced732ca611b:0xac39e84e7d7b7ffb",
+    "placeId": "ChIJG2HKMtfOD4gR-397fU7oOaw"
+}

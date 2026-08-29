@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Centre Wellington Dental",
+    "address": "71-D James St, Elora, ON N0B 1S0, Canada",
+    "latitude": 43.682756999999995,
+    "longitude": -80.43112599999999,
+    "rating": 5,
+    "ratingCount": 135,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.centrewellingtondental.com/",
+    "phoneNumber": "+1 519-846-5331",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid",
+    "cid": "14212408352742764265",
+    "fid": "0x882b9569b6d70e11:0xc53c9e18a406eee9",
+    "placeId": "ChIJEQ7XtmmVK4gR6e4GpBiePMU"
+}

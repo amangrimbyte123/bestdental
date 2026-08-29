@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Dr. Donald S. Bland",
+    "address": "20 Orange St, Wilmington, NC 28401",
+    "latitude": 34.232624,
+    "longitude": -77.9487838,
+    "rating": 4.8,
+    "ratingCount": 183,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.donaldbland.com/",
+    "phoneNumber": "(910) 762-2811",
+    "openingHours": {
+        "Tuesday": "8:30 AM–3 PM",
+        "Wednesday": "8:30 AM–2 PM",
+        "Thursday": "8:30 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–3 PM"
+    },
+    "bookingLinks": [
+        "http://www.donaldbland.com/request-appt-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDeHsYgLOwdQ5_JQhNcB4UjRRzGNpLh1tx2sDZxs7OGT1kpS8Cqn-Kd1N0in17sbK3ne9Hct8jtnwp6reIZoqVOOzdcH6OERC-KvJliKQmCs4joz6sMvx2m9IyiuZ9Oj6ckvtC",
+    "cid": "5967718047354890108",
+    "fid": "0x89aa1fc63fe7e75f:0x52d197f21c46a77c",
+    "placeId": "ChIJX-fnP8YfqokRfKdGHPKX0VI"
+}

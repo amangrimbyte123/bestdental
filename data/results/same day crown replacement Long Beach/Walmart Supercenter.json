@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "2427 Gresham Rd S E, Atlanta, GA 30316",
+    "latitude": 33.7190179,
+    "longitude": -84.31294849999999,
+    "rating": 3.8,
+    "ratingCount": 5636,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3709-atlanta-ga/?veh=seo_loc",
+    "phoneNumber": "(404) 244-3034",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkiHL_TXe-iqA11rix-ki6Vyc81royo-log0MGcs2V9PPo79IvhoSgNZea066FZ1Elw2_ad3lbpSfrb5SwbZM5D70BB1bK5VrG84G18qUGwaNZxpVhrg-nopxqUiveRj8oYzHGz6tfUkwXS",
+    "cid": "13975659547486778537",
+    "fid": "0x88f5010288c104a3:0xc1f3844fedbef4a9",
+    "placeId": "ChIJowTBiAIB9YgRqfS-7U-E88E"
+}

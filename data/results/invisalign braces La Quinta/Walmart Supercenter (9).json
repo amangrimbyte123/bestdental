@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "4740 Mall Dr, Hermantown, MN 55811",
+    "latitude": 46.8176389,
+    "longitude": -92.1840034,
+    "rating": 3.8,
+    "ratingCount": 4343,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1757-hermantown-mn/?veh=seo_loc",
+    "phoneNumber": "(218) 727-1310",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4cPwk9V5QM2p-2D1FUQv-qr8sW6UwqbfLxkWvN3K2KnMD1TZxbP0EkWAqY0i6INFy20sa5ljMyLJOgcKip3LKh_8xFBQVVn_trrRBWNAIijK_8s8HUMPVKqT0HOldvz0j0eDl",
+    "cid": "5260584346399947667",
+    "fid": "0x52afb3476c3e5d81:0x490159975e263b93",
+    "placeId": "ChIJgV0-bEezr1IRkzsmXpdZAUk"
+}

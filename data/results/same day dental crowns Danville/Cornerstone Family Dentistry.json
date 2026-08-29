@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Cornerstone Family Dentistry",
+    "address": "8602 E 10th St, Indianapolis, IN 46219",
+    "latitude": 39.7823621,
+    "longitude": -86.01594329999999,
+    "rating": 5,
+    "ratingCount": 483,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.cornerstonefamilydentistry.com/",
+    "phoneNumber": "(317) 897-8970",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.cornerstonefamilydentistry.com/appointment",
+        "https://book.modento.io/cornerstoneeast/g/google-schedule-link?rwg_token=AE37R_gzGgbU_5QuDD4eaL4qT6nYmV99E-bC7yAvWCs9GAUFl3fwya5LW3hvWv_i8GFi5lrMBSrdg7lQAPTMhspCIBGm_mwVaA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlt8Gm5znfNUxYYqTJEjvWcAeULRb4vQsuJkY-KZB2dzIDfRtIMYlKnHGCDKLelZ3mmOstoOB7npB09E1Yv3T56uzP3e-Z3nXnozG9h8U-zOoH5r2a6jw8fWbwZzgG5Muy3UIGNsg",
+    "cid": "7268641997372405492",
+    "fid": "0x886b48d47486e777:0x64df6762bcde36f4",
+    "placeId": "ChIJd-eGdNRIa4gR9DbevGJn32Q"
+}

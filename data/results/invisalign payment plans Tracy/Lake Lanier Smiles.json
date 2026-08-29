@@ -1,0 +1,39 @@
+{
+    "position": 5,
+    "title": "Lake Lanier Smiles",
+    "address": "4965 Lanier Islands Pkwy #105, Buford, GA 30518",
+    "latitude": 34.1448111,
+    "longitude": -83.9554757,
+    "rating": 4.9,
+    "ratingCount": 900,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.lakelaniersmiles.com/",
+    "phoneNumber": "(770) 831-0559",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/lakelaniersmiles/g/google-schedule-link?rwg_token=AE37R_gmBmQtqJPZJZXfjhlmsx0DAr3ZPFYrBqMhbzbSRPvMcxLCu-uKUToFG1FN7zGBD53eCvay7L0zdvMvHs_QjoHdasEflA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAKCKQs8QSYnCMw5RkUqu5S2p5ElJB0VuW8BuYu90ryvVhHZmwbpejjjZ3VwsE9wG_DPAZWsIZnr9jkvo16Be8nY9vxLEzzbWHVqtRAuJDhnQ-jXQwujICI-C59pdo2niwAcNs",
+    "cid": "1473463488052583564",
+    "fid": "0x88f592de097615fb:0x1472cb3c52e1dc8c",
+    "placeId": "ChIJ-xV2Cd6S9YgRjNzhUjzLchQ"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 14,
+    "title": "Boston Medical Center",
+    "address": "1 Boston Medical Center Pl, Boston, MA 02118",
+    "latitude": 42.3347657,
+    "longitude": -71.0734619,
+    "rating": 3.1,
+    "ratingCount": 850,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Adult day care center",
+        "Hospital",
+        "Hospital department",
+        "Medical Center",
+        "Pharmacy"
+    ],
+    "website": "http://www.bmc.org/?utm_campaign=yextbuilding&utm_source=building_listing&utm_medium=yext",
+    "phoneNumber": "(617) 638-8000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://www.bmc.org/make-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkE2Mps7ZS3SuhMj2w5HCbe96MUgPjca9Ddzo1uV8sFT5X9ad5VRhnJ9Wjlu5lCrjt-7meFGvI0yVdUoDzW0ZvCbQxZZQ07ivgFNO5soOYqfio0NlZoFllGUvfbLFtr-05aPskmA",
+    "cid": "7816361754218664337",
+    "fid": "0x89e37a3ff51e2b8d:0x6c794b9a44271191",
+    "placeId": "ChIJjSse9T9644kRkREnRJpLeWw"
+}

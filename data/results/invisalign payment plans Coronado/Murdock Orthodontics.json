@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Murdock Orthodontics",
+    "address": "5420 N Bend Rd, Cincinnati, OH 45247",
+    "latitude": 39.188438399999995,
+    "longitude": -84.600914,
+    "rating": 5,
+    "ratingCount": 60,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://murdockorthodontics.com/",
+    "phoneNumber": "(513) 662-2100",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.murdockorthodontics.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_EaZjleSz1-RnIVyIULR_4oisNM8LUcx9t-uc9-XYdL6L8LM0NaSSDY1q-gbSphz1k8wIL2bnrmbD1MI_9sDqqLCTZhMqkydF-mB_wXlhizrjp5BWfoJE7jc_0xVc2mLbA6o0Na3m_wQ",
+    "cid": "13100350631739783325",
+    "fid": "0x8841b556d0c3421d:0xb5cdcb7dade9f89d",
+    "placeId": "ChIJHULD0Fa1QYgRnfjprX3LzbU"
+}

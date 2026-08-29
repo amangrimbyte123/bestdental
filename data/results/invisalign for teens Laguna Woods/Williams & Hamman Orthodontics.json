@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Williams & Hamman Orthodontics",
+    "address": "7115 Getwell Rd, Southaven, MS 38672",
+    "latitude": 34.9638898,
+    "longitude": -89.9372503,
+    "rating": 5,
+    "ratingCount": 903,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://whortho.com/",
+    "phoneNumber": "(662) 349-2196",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8YPoY_B1Fu-0qnpcpslhemMf3lsgZKMFCN4k7_4zhU3xuQ6munj5fvrEkgvmyfXmnVEUm1Ik7tfksHxT9ROaumKB9EWHjMFXEmishfilkWEpGD-9q-fF_r_C_cH51UJY9trUT",
+    "cid": "11835072408575758680",
+    "fid": "0x887f89e13ca7631b:0xa43e9fa6942f5158",
+    "placeId": "ChIJG2OnPOGJf4gRWFEvlKafPqQ"
+}

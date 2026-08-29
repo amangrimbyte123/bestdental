@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Innovative Orthodontics",
+    "address": "613 Towne Park Dr W Ste 201, Rincon, GA 31326",
+    "latitude": 32.2681566,
+    "longitude": -81.227398,
+    "rating": 4.9,
+    "ratingCount": 325,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.mysmileteam.com/",
+    "phoneNumber": "(912) 354-3474",
+    "openingHours": {
+        "Thursday": "7:20 AM–5 PM",
+        "Friday": "7:20 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:20 AM–12:10 PM, 1:10–5 PM",
+        "Tuesday": "8:20 AM–12:10 PM, 1:10–5 PM",
+        "Wednesday": "8:20 AM–12:10 PM, 1:10–5 PM"
+    },
+    "bookingLinks": [
+        "https://mysmileteam.com/free-consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn07MlbSSOGz5jzIzyDd7lInuXtNmyg8xTucGZyFTTuiAOJOOgmMYU7xDJFee6hcmio3dzI-pMYz7xzJtrT6fEicjcxLbgcRAoOyyY5S2_oqlrnZFchAKMiNpL0-xspL4I1wuOBwBAS7TA2",
+    "cid": "2570798462184690610",
+    "fid": "0x88fbbc0d2f42c51b:0x23ad4f94a7a393b2",
+    "placeId": "ChIJG8VCLw28-4gRspOjp5RPrSM"
+}

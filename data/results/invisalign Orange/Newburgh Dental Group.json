@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Newburgh Dental Group",
+    "address": "31 S Plank Rd, Newburgh, NY 12550",
+    "latitude": 41.5115741,
+    "longitude": -74.0484321,
+    "rating": 4.4,
+    "ratingCount": 289,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon"
+    ],
+    "website": "http://www.illustradent.com/",
+    "phoneNumber": "(845) 565-2140",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.illustradent.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnOl4HYFCX9MvnH8kvE_IeA_6yYEV3rBwMML7Bbi4jySkkBxudG_sxvzXNYp2cnm54kDPqza8Tz90C-AItX3r3YXpMdf_1ajL5dDf3FpossCO4C9A3LnJQKjeu6LLUaNZxQErdQ",
+    "cid": "7377403941735627043",
+    "fid": "0x89dd2e0a3cbdd02f:0x6661cdcc3fb7f923",
+    "placeId": "ChIJL9C9PAou3YkRI_m3P8zNYWY"
+}

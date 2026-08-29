@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Lumos Dental Studio",
+    "address": "7810 Providence Rd Suite 106, Charlotte, NC 28226",
+    "latitude": 35.100715,
+    "longitude": -80.7805913,
+    "rating": 4.9,
+    "ratingCount": 107,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lumosclt.com/",
+    "phoneNumber": "(704) 540-1212",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lumosclt.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaLNYst7dud-1v_Zci_eSZAjHtRPUoIkpHqHtx7km5J-IcfIItLiohl9XYBiTBXXIhW-n3jfwUvNhbq-yEqTXb-UEKvZshFcWIYcu1ja2rcvk7Rhr7BmQ9hcjaM48QC5liCFiX",
+    "cid": "16652735138157659614",
+    "fid": "0x8854271734076335:0xe71a6660d08d85de",
+    "placeId": "ChIJNWMHNBcnVIgR3oWN0GBmGuc"
+}

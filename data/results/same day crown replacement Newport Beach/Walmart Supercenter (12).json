@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1098 Frederick Blvd, Portsmouth, VA 23707",
+    "latitude": 36.8294151,
+    "longitude": -76.34238239999999,
+    "rating": 3.6,
+    "ratingCount": 5058,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3831-portsmouth-va/?veh=seo_loc",
+    "phoneNumber": "(757) 399-1795",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6qHXHwWeCsQANb95nKtg_D5zXt9b2SWWatRzi9wdxQ9baY0AZPBepWJmt204yGKwS6cpeP_83oNxIqgvAd16IEGVLSGR8bIR_tv-k8Tu3hSPJocLFtM9e7uMlxTXoh1ZkHwaM7Avxrrip",
+    "cid": "503306640491530530",
+    "fid": "0x89baa214c52feddd:0x6fc1ab90f97c922",
+    "placeId": "ChIJ3e0vxRSiuokRIsmXD7ka_AY"
+}

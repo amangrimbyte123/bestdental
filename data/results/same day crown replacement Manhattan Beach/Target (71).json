@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "3369 Princeton Rd, Hamilton, OH 45011",
+    "latitude": 39.3878194,
+    "longitude": -84.50468529999999,
+    "rating": 4,
+    "ratingCount": 461,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/fairfield-township/1946",
+    "phoneNumber": "(513) 714-0016",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvrHOSWzoJEyQp6bz9GxSD6jdVuAPnaEZR3-oZDjjEa4SGwEuA_B3m6fcbdmtpqahalJ7USV2IiybTWOUfjwdrbeHhnsm6XdqklHmRedM5bVB5AtL6Rd9g7zpPr7m3Q89vXntfPPYA-iqn",
+    "cid": "12025767054644064315",
+    "fid": "0x884045c62bbb5971:0xa6e41b6bc3a7b03b",
+    "placeId": "ChIJcVm7K8ZFQIgRO7Cnw2sb5KY"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "David A Grossman DDS FAGD PC",
+    "address": "131 Main St Ste 10, East Rockaway, NY 11518",
+    "latitude": 40.641523899999996,
+    "longitude": -73.6660655,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.drdavidg.com/",
+    "phoneNumber": "(516) 223-0726",
+    "openingHours": {
+        "Thursday": "10 AM–8 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–12 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zqOQ7jtToQuWeDJgOkNt5A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=249.9381&pitch=0&thumbfov=100",
+    "cid": "13915153930063757856",
+    "fid": "0x89c27b77395146b1:0xc11c8ec61454c220",
+    "placeId": "ChIJsUZROXd7wokRIMJUFMaOHME"
+}

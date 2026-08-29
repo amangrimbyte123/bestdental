@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Premier Dental Noda",
+    "address": "2100 N Davidson St Ste b, Charlotte, NC 28205",
+    "latitude": 35.2384482,
+    "longitude": -80.81619479999999,
+    "rating": 4.7,
+    "ratingCount": 584,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://premierdentalnc.com/",
+    "phoneNumber": "(704) 688-7120",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8dnHXRFy7IVO_riIPYp4nj_ML_2rlbIgngnVWhrvfg92FazugUhbEhcrr2wxcJfMX6isfoC4VQb0u11avGZI77OAfsGqka3JxEzt5zrTdIjtac1mpNJi462j9JkP13LYGZII",
+    "cid": "16641680098631622095",
+    "fid": "0x8856a1a5be6cabfd:0xe6f31fe0d8a01dcf",
+    "placeId": "ChIJ_atsvqWhVogRzx2g2OAf8-Y"
+}

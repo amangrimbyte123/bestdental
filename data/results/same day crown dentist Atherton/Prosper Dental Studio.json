@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "Prosper Dental Studio",
+    "address": "9623 Bailey Rd Ste 200, Cornelius, NC 28031",
+    "latitude": 35.459290599999996,
+    "longitude": -80.8686405,
+    "rating": 5,
+    "ratingCount": 95,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://prosperdentalstudio.com/",
+    "phoneNumber": "(980) 434-6172",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/prosper-dental-studio/g/google-schedule-link?rwg_token=AE37R_iEkXb43NEynQFzI0iZx5boi_Df_Nz-EF-35AMgkoz90n38UYDYgGCOog6zi748T7fegWW0qvX264y9edpVNK2GoHAsIZUQ_XdnFqWsaPHFizlj9cU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmm7WIn39_KdSJU677PmZjRHiHGbaAqilbsxFQoWuxOZYOq_7Qdzbr_1-1_rpkZXBxQ9xRyht3Dkatfy2UBNpWJ2LOHm1IkA3ed-tSOCs8unfiqmFEPueFcXAVxDBXug05Skfgd-g",
+    "cid": "17675607371762390629",
+    "fid": "0x8856a975bfee6627:0xf54c5f41572c5665",
+    "placeId": "ChIJJ2buv3WpVogRZVYsV0FfTPU"
+}

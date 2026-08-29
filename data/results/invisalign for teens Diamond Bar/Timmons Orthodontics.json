@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Timmons Orthodontics",
+    "address": "10319 W Markham St Ste 200, Little Rock, AR 72205",
+    "latitude": 34.7533258,
+    "longitude": -92.38844309999999,
+    "rating": 5,
+    "ratingCount": 149,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.timmonsortho.com/",
+    "phoneNumber": "(501) 223-3758",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.timmonsortho.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwuW1xUsoc5gHBMyDaXfk3Ksna2XMY5OOYJRLJEzwPleDnHe6yKJxTpaKYCEPxTkOHoRfKIJrfbaNunUBjMdx2oDFyUum5K1t6nF0NUqzcdZnHes1FhuKOtKhLcPYzPcB6RW1q7w",
+    "cid": "5421491491423456189",
+    "fid": "0x87d2a153068ad613:0x4b3d01c983190bbd",
+    "placeId": "ChIJE9aKBlOh0ocRvQsZg8kBPUs"
+}

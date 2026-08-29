@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Brien S. Douglas D.D.S.",
+    "address": "2212 Malvern Ave, Hot Springs National Park, AR 71901",
+    "latitude": 34.474187799999996,
+    "longitude": -93.0245794,
+    "rating": 4.8,
+    "ratingCount": 51,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(501) 623-9882",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "cid": "18127272837786684481",
+    "fid": "0x87cd2b53c91ba525:0xfb91029a82dccc41",
+    "placeId": "ChIJJaUbyVMrzYcRQczcgpoCkfs"
+}

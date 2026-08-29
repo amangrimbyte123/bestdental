@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "916 Loganville Hwy Ste 400, Bethlehem, GA 30620",
+    "latitude": 33.9432851,
+    "longitude": -83.7526149,
+    "rating": 4.1,
+    "ratingCount": 550,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/winder/2493",
+    "phoneNumber": "(678) 975-3060",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8J-9xdzuQJ2GVMlU75xXuPtt16U6KTXfQNMC0go1oGgwTcsHnnP733dil7zRw4nhJyNbh7FiH9iIk-AvAdmHKOGF_F1X8ovdDW4X7nptl3AsaJiUxKuUa06tW8Qs93c0vYqw",
+    "cid": "6833727735060433662",
+    "fid": "0x88f5dcd15020e85d:0x5ed6472b1c030afe",
+    "placeId": "ChIJXeggUNHc9YgR_goDHCtH1l4"
+}

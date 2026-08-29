@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Bluebird Orthodontics",
+    "address": "5036 Jericho Tpke #201, Commack, NY 11725",
+    "latitude": 40.84019,
+    "longitude": -73.311669,
+    "rating": 4.9,
+    "ratingCount": 212,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://bluebirdbraces.com/",
+    "phoneNumber": "(631) 499-7614",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bluebirdbraces.com/schedule-a-free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWViKI3QCRUsfmucSmHw0ZjxaAoTfKCuXv6-fnzFWtIy_BX-twSFSF4KcMjAXFtclsrWT_V10cL4b820KLa-4p4aLzAUxXawh3wVWJeeq6R1y8z9UrtFS553BOj6Blt9vYsXgA",
+    "cid": "1172561746851861668",
+    "fid": "0x89e82fccf36a160d:0x1045c6b23e5114a4",
+    "placeId": "ChIJDRZq88wv6IkRpBRRPrLGRRA"
+}

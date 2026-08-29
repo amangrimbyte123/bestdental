@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Dr. Justin Bonaventure",
+    "address": "13431 Tiger Bend Rd, Baton Rouge, LA 70817",
+    "latitude": 30.392848299999997,
+    "longitude": -91.0354923,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://bonaventuredental.com/",
+    "phoneNumber": "(225) 753-0123",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "7091878714584298742",
+    "fid": "0x8626bb194216aaab:0x626b6a1dd4f374f6",
+    "placeId": "ChIJq6oWQhm7JoYR9nTz1B1qa2I"
+}

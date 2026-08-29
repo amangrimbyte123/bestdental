@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Lippitz Orthodontics",
+    "address": "7070 N Western Ave, Chicago, IL 60645",
+    "latitude": 42.0106216,
+    "longitude": -87.690553,
+    "rating": 4.8,
+    "ratingCount": 135,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://lippitzsmiles.com/contact-us/",
+    "phoneNumber": "(773) 508-5588",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lippitzsmiles.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfvqsJri7gPnqvBNVS35bGR3l5GdCCYjpkPXlEGRuUycf8twr_jq6yKsnJtvPFvf49OK80dTAcnkPW4TkH9ewadD4td4kSFAv9CjbI8TY74r61BmK5B1zX33o_xLvFhjvqj0R7qA",
+    "cid": "324962993841055972",
+    "fid": "0x880fd1d3d5cfd04b:0x482801f050b28e4",
+    "placeId": "ChIJS9DP1dPRD4gR5CgLBR-AggQ"
+}

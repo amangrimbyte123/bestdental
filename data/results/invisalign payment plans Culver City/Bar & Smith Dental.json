@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Bar & Smith Dental",
+    "address": "200 E 24th St Ste 101, New York, NY 10010",
+    "latitude": 40.739121999999995,
+    "longitude": -73.9824903,
+    "rating": 4.4,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.barandsmithdental.com/",
+    "phoneNumber": "(212) 679-0808",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=YOVOkjWmSjNeFXOWVlq0Wg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=189.98915&pitch=0&thumbfov=100",
+    "cid": "1676957846514722999",
+    "fid": "0x89c2590a0de9a8d5:0x1745c046c8d068b7",
+    "placeId": "ChIJ1ajpDQpZwokRt2jQyEbARRc"
+}

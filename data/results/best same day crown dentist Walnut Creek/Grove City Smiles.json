@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Grove City Smiles",
+    "address": "5775 Hoover Rd Ste A, Grove City, OH 43123",
+    "latitude": 39.844268899999996,
+    "longitude": -83.0729647,
+    "rating": 4.9,
+    "ratingCount": 1344,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.smilegrovecity.com/",
+    "phoneNumber": "(614) 350-5300",
+    "openingHours": {
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM",
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/gcsmiles?rwg_token=AE37R_glkTy4C0E9TUhHjd9uVgPU4NaOj0tAHEfVh62hmOgB5sGSHUH1lGp5k4iPKA4aQ9fHY4gvD_hFzX-7wE-BAor930W5FpgoHjSuuvDkgLo1rP-VIhg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmj1e3Q2fv8qx7zSs89uPCYiifpPyHPZ2t5XxZiNIQC_PSFIV0FUtweuEkKlARiqTZ08lsrjZxI9mAg_20eLPQweNYqHpAu0a3LAM6WoRY36-GUSJqQqBh_nilbKxWbZXXiiB0g",
+    "cid": "8069070678236646625",
+    "fid": "0x8838832f9b2540f5:0x6ffb1907b3d0cce1",
+    "placeId": "ChIJ9UAlmy-DOIgR4czQswcZ-28"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "IKEA",
+    "address": "41640 Ford Rd, Canton Township, MI 48187",
+    "latitude": 42.3251989,
+    "longitude": -83.4516288,
+    "rating": 4.3,
+    "ratingCount": 15155,
+    "type": "Furniture store",
+    "types": [
+        "Furniture store",
+        "Appliance store",
+        "Bedroom furniture store",
+        "Kitchen furniture store",
+        "Kitchen remodeler",
+        "Kitchen supply store",
+        "Lighting store",
+        "Office furniture store",
+        "Outdoor furniture store",
+        "Showroom"
+    ],
+    "website": "https://www.ikea.com/us/en/stores/canton/?utm_source=google&utm_medium=organic&utm_campaign=map&utm_content=canton",
+    "phoneNumber": "(888) 888-4532",
+    "description": "Furniture pick-up location for IKEA products, including ready-to-assemble items.",
+    "openingHours": {
+        "Tuesday": "10 AM–9 PM",
+        "Wednesday": "10 AM–9 PM",
+        "Thursday": "10 AM–9 PM",
+        "Friday": "10 AM–9 PM",
+        "Saturday": "10 AM–9 PM",
+        "Sunday": "10 AM–8 PM",
+        "Monday": "10 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3GyIXYyEpSRVKrNJFymAdmlEo_1PB9fsCNnexdiKXW2eTR9fe9uLZM8aZCiVnj79yfr4KE_jvV7hfdankLgFyLp2qZDtKUtj36jqKT300szRuWcwEAV5hxs0EQRkGly7Unlup_4EaoIgA",
+    "cid": "10500776413463021046",
+    "fid": "0x883b52f7d715a4cb:0x91ba4083364385f6",
+    "placeId": "ChIJy6QV1_dSO4gR9oVDNoNAupE"
+}

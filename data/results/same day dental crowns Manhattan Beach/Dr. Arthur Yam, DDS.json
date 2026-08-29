@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Dr. Arthur Yam, DDS",
+    "address": "224 W 35th St #16, New York, NY 10001",
+    "latitude": 40.7518694,
+    "longitude": -73.9912926,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.heraldsquarecosmeticdental.com/",
+    "phoneNumber": "(212) 689-0024",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qYMFF9S0o6KL4K-6I1GCtQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=202.07726&pitch=0&thumbfov=100",
+    "cid": "5804980340456747867",
+    "fid": "0x89c259ac30613c9b:0x508f6edd110cf35b",
+    "placeId": "ChIJmzxhMKxZwokRW_MMEd1uj1A"
+}

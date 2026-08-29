@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "1824 E Ridge Pike, Royersford, PA 19468",
+    "latitude": 40.210767499999996,
+    "longitude": -75.4983701,
+    "rating": 4.2,
+    "ratingCount": 541,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/royersford/2131",
+    "phoneNumber": "(610) 226-2151",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHK1co_Qt9u9hdmxhE93das8xk8N5ERdpfNtsr-k_uAD5RvOtCh5Vo78ft-TQk6km-L36vV3HuBLjswoYbAgdNRXTs3IqH02MqII1CHUADl0nWJdKwx-G0dz3xZVblXlyMRHnE",
+    "cid": "6700071056477056628",
+    "fid": "0x89c69a9a7845f8b7:0x5cfb6f209b30ee74",
+    "placeId": "ChIJt_hFeJqaxokRdO4wmyBv-1w"
+}

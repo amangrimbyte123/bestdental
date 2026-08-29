@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Dr. Efrain Coronado, DDS",
+    "address": "13889 Wellington Trace, Wellington, FL 33414",
+    "latitude": 26.664069599999998,
+    "longitude": -80.26864259999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://mysagedental.com/dentists/efrain-coronado-dmd/",
+    "phoneNumber": "(561) 795-8900",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=agNutqoZWSTP2dwfTOjOGQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=68.01076&pitch=0&thumbfov=100",
+    "cid": "5612490502304141990",
+    "fid": "0x88d92ffad7fccc8f:0x4de39260271792a6",
+    "placeId": "ChIJj8z81_ov2YgRppIXJ2CS400"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Dr. Florin (Nick) Cicortas",
+    "address": "9101 Lakeridge Blvd, Boca Raton, FL 33496",
+    "latitude": 26.3951414,
+    "longitude": -80.19142959999999,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Practitioner service location"
+    ],
+    "website": "http://www.lifewaydentalboca.com/",
+    "phoneNumber": "(561) 852-7700",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZoPjX0RR_vhm5MEwZnFlGQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=27.505304&pitch=0&thumbfov=100",
+    "cid": "344353240858061701",
+    "fid": "0x88d9ab004596a9e7:0x4c76372b6996b85",
+    "placeId": "ChIJ56mWRQCr2YgRhWuZtnJjxwQ"
+}

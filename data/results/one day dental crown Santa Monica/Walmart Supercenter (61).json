@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "201 73rd St, South Haven, MI 49090",
+    "latitude": 42.406050199999996,
+    "longitude": -86.24812639999999,
+    "rating": 3.7,
+    "ratingCount": 3257,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1540-south-haven-mi/?veh=seo_loc",
+    "phoneNumber": "(269) 639-2260",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5xD5ccUZJw-PMI-jOwu1-Jam2IaeW7QiHEOI4UQkbLpub3LxHWxikQdIn9jHf6q_txtrBHJDRaM0B_jbkO-f7a_GrtkgWDnScFWwDJSKojftNRgf-RMcXM2Lwzdqn8pI57o4m7oCCc28",
+    "cid": "7107799102569547888",
+    "fid": "0x881753516ad1f397:0x62a3f9a0037f8870",
+    "placeId": "ChIJl_PRalFTF4gRcIh_A6D5o2I"
+}

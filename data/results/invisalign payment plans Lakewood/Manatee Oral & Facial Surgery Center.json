@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Manatee Oral & Facial Surgery Center",
+    "address": "5460 Lena Rd Unit 102, Bradenton, FL 34211",
+    "latitude": 27.442878699999998,
+    "longitude": -82.456398,
+    "rating": 4.6,
+    "ratingCount": 177,
+    "type": "Surgical center",
+    "types": [
+        "Surgical center",
+        "Facial spa",
+        "Oral surgeon"
+    ],
+    "website": "http://www.manateeoralsurgery.com/",
+    "phoneNumber": "(941) 755-6637",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Hyc151mlGAYfSUAMsoIbzQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=200.92212&pitch=0&thumbfov=100",
+    "cid": "16633791514704904352",
+    "fid": "0x88c33be0e49b88a3:0xe6d71940c5e480a0",
+    "placeId": "ChIJo4ib5OA7w4gRoIDkxUAZ1-Y"
+}

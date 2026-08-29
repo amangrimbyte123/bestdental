@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "22 Bowen's",
+    "address": "22 Bowens Wharf, Newport, RI 02840",
+    "latitude": 41.4866744,
+    "longitude": -71.3164693,
+    "rating": 4.5,
+    "ratingCount": 1739,
+    "priceLevel": "$50–100",
+    "type": "Restaurant",
+    "types": [
+        "Restaurant",
+        "Fine dining restaurant"
+    ],
+    "website": "https://www.22bowens.com/",
+    "phoneNumber": "(401) 841-8884",
+    "description": "Steak and fresh, local seafood in a classy nautical-themed dining room with waterfront views.",
+    "openingHours": {
+        "Thursday": "11:30 AM–3:30 PM, 5–10 PM",
+        "Friday": "11:30 AM–3:30 PM, 5–10 PM",
+        "Saturday": "11:30 AM–3:30 PM, 5–10 PM",
+        "Sunday": "11:30 AM–3:30 PM, 5–10 PM",
+        "Monday": "11:30 AM–3:30 PM, 5–10 PM",
+        "Tuesday": "11:30 AM–3:30 PM, 5–10 PM",
+        "Wednesday": "11:30 AM–3:30 PM, 5–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.22bowens.com/#reservations",
+        "https://party-request.tripleseat.com/venues/HGfWUVmj/?rwg_token=AE37R_hnfUVsU0m22nYPg5Z2PN6fXcudn3epMm3tEERJwggNtn08gWD02w9e_wSTfOpbz5CSUknP_VmO98kaYlGkvTbQm7l8xg%3D%3D",
+        "https://www.opentable.com/restaurant/profile/6273?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/dCZ1QyhvSak?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3wnQ4Y4LSfM7qAUS0EKoDBjz0kM1YU-1cwPmh8LR3Cu0Tz3nOh4WmDSmMjhDxWRsK6fB-huT812nwdc6T_PEb2HJf3G49s33f6iDNQRlcnhGXLlU9s_GVFyNM9SsuHtzht3Nrsqyi2GM",
+    "cid": "403067009787145104",
+    "fid": "0x89e5af68b7eb42f7:0x597fb4f530aab90",
+    "placeId": "ChIJ90Lrt2iv5YkRkKsKU0_7lwU"
+}

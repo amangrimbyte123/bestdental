@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Gumucio Dental",
+    "address": "13005 Southern Blvd Ste 143, Loxahatchee, FL 33470",
+    "latitude": 26.684428,
+    "longitude": -80.251693,
+    "rating": 5,
+    "ratingCount": 137,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(561) 220-1694",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNfbwnCN9dCZD4Cw36yAt_y-NK_lQ8ekhKM8RdDVfBKplK08pV7JcfeHEIA1HKf2cg9ScPDezlMQMf3buSvikwoAGzU8pOns4d8GPm8mUu1N-oUfUjDqhkLip8igqG8_f3Nl34WQ",
+    "cid": "11657590792654762322",
+    "fid": "0x88d92fb78689ceab:0xa1c8150fb50d3152",
+    "placeId": "ChIJq86Jhrcv2YgRUjENtQ8VyKE"
+}

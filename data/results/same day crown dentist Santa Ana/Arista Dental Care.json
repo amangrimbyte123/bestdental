@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Arista Dental Care",
+    "address": "30-27 30th St 1st Fl, Astoria, NY 11102",
+    "latitude": 40.766414,
+    "longitude": -73.92251,
+    "rating": 3.5,
+    "ratingCount": 317,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://belldentalcare.com/",
+    "phoneNumber": "(718) 721-0330",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn22ONIMZG3SVzVjvOWiUJU0WRqYFEIX4yVXhWr07SHugKSdWJkI2bQo_MhE_HungDaH2ReSyUBUku04d5Dbt4oXxxuxBOXi_87zWdLUzsKv0MH_D-gbv-4thb8LmfS_recYgrQ",
+    "cid": "17790900567794391419",
+    "fid": "0x89c25f478bb3a3f7:0xf6e5f9ce61ae197b",
+    "placeId": "ChIJ96Ozi0dfwokRexmuYc755fY"
+}

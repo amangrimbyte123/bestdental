@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "Mayfield Smiles",
+    "address": "6593 Wilson Mills Rd, Mayfield, OH 44143",
+    "latitude": 41.539544,
+    "longitude": -81.4409084,
+    "rating": 4.9,
+    "ratingCount": 451,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mayfieldsmiles.com/",
+    "phoneNumber": "(440) 461-5482",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.mayfieldsmiles.com/schedule-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5ZX_-OmrQaAMYc3TdGrV-hhDmz--OFYUzxM5u9a9rVVUEGLN7ypNm7EphpngkwUyqg7ZCJvs2Qo2zUm0wqEGuwllCM2M16ZKAzQg3lo2_6FjOPJvoX6MJEhAWZlo8MzblJg6G",
+    "cid": "4176253516087825223",
+    "fid": "0x88310147b1dcc18d:0x39f5087236641347",
+    "placeId": "ChIJjcHcsUcBMYgRRxNkNnII9Tk"
+}

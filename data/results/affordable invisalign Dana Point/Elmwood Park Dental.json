@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Elmwood Park Dental",
+    "address": "29 Elm St, Toronto, ON M5G 1H1, Canada",
+    "latitude": 43.6574038,
+    "longitude": -79.3831069,
+    "rating": 4.8,
+    "ratingCount": 386,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalclinictoronto.dentist/",
+    "phoneNumber": "+1 416-971-8181",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–4 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://dentalclinictoronto.dentist/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRXe06GhLwtho03kub5fcEolLR2iZ0S3Dnak1FJZKu8UHowwIwURMrqtBxI7Pg6gyf6WDLJb1k7HbGk6WqbOD2VGOqYxwFBKVpoiA2RhZPKcbRsYTNz4hHl504_quXgxu9tQ1q",
+    "cid": "3784527894969661097",
+    "fid": "0x882b34caf59d7d85:0x34855811b63936a9",
+    "placeId": "ChIJhX2d9co0K4gRqTY5thFYhTQ"
+}

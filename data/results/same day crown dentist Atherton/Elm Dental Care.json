@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Elm Dental Care",
+    "address": "3820 Elm St, St Charles, MO 63301",
+    "latitude": 38.822018299999996,
+    "longitude": -90.5153528,
+    "rating": 4.6,
+    "ratingCount": 369,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.elmdentalcare.com/",
+    "phoneNumber": "(636) 916-4848",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWks6kiiLmdfsdJQ8xTGNI_y2PsFjIpr7pfGJOgHy-RQxtKqAwy7Atzq-3yOfDROtHz3jD45rivwGGiQGov5VVwDHmncFeKXBgXDsbhjP85Szn_VUoZBOSrGvKfZ2R-M6m2f8vRK",
+    "cid": "13355455576276245122",
+    "fid": "0x87df25e526616183:0xb9581c161d749a82",
+    "placeId": "ChIJg2FhJuUl34cRgpp0HRYcWLk"
+}

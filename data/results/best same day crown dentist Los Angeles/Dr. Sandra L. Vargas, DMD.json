@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Dr. Sandra L. Vargas, DMD",
+    "address": "5805 State Bridge Rd L, Johns Creek, GA 30097",
+    "latitude": 34.018493,
+    "longitude": -84.188153,
+    "rating": 3.9,
+    "ratingCount": 30,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.smilegeorgia.com/",
+    "phoneNumber": "(678) 474-4917",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KMSf4M-7a--qmcMXuhVXaw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=122.453926&pitch=0&thumbfov=100",
+    "cid": "11830222119104053270",
+    "fid": "0x88f59f554968b4e3:0xa42d64568f2a8016",
+    "placeId": "ChIJ47RoSVWf9YgRFoAqj1ZkLaQ"
+}

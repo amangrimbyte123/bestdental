@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Walmart Pharmacy",
+    "address": "6850 Gulfport Blvd S, South Pasadena, FL 33707",
+    "latitude": 27.7572309,
+    "longitude": -82.7342359,
+    "rating": 3.5,
+    "ratingCount": 29,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Herbal medicine store",
+        "Medical supply store",
+        "Parapharmacy",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walmart.com/store/3161-pasadena-fl/pharmacy/?veh=seo_loc",
+    "phoneNumber": "(727) 202-3877",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–7 PM",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPdG1dOhxiUlarS_KQBZKKqVo53V0r5Z9_QLavQM7q237Axq0EVRCVyXlBXwXiXG8eovs1A7be3AUD1OFXVda278ksLcz65bO_XvKU6eXz7HtrE29IeLIyYKfqTuS-9ZsyGOKh",
+    "cid": "15729944498856064200",
+    "fid": "0x88c2e2cab14f9759:0xda4bfd2e4eecf4c8",
+    "placeId": "ChIJWZdPscriwogRyPTsTi79S9o"
+}

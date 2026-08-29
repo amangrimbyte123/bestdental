@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "605 Boston Post Rd E, Marlborough, MA 01752",
+    "latitude": 42.3482554,
+    "longitude": -71.5054394,
+    "rating": 4.1,
+    "ratingCount": 421,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/marlborough-east/2570",
+    "phoneNumber": "(508) 251-6957",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhslvXa-vz2mxisS2jCWKS5t_BAzD1WYt37nsPem2wQEz4dVUEgn3DKvQIjVj1Aof3b139GrGRHP_qYWzS-5LUKccBy_f2-i-YuMGjYn37fGDTrl-iqE6Bu8dfK5_52fl6PdQy",
+    "cid": "16268007870206177785",
+    "fid": "0x89e38b8bd1fe3e1d:0xe1c392f762e5f1f9",
+    "placeId": "ChIJHT7-0YuL44kR-fHlYveSw-E"
+}

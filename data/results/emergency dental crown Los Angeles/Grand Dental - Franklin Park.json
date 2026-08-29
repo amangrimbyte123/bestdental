@@ -1,0 +1,40 @@
+{
+    "position": 17,
+    "title": "Grand Dental - Franklin Park",
+    "address": "10020 W Grand Ave, Franklin Park, IL 60131",
+    "latitude": 41.9302883,
+    "longitude": -87.8758975,
+    "rating": 4.9,
+    "ratingCount": 1097,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.granddentalfranklinpark.com/",
+    "phoneNumber": "(847) 455-8383",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/grand_dental_group?lid=24051",
+        "https://nexhealth.info/book/appt/grand_dental_group?lid=24051&rwg_token=AE37R_gRDZb12ChPe4Hvj_l2Yw1tEASGWQ1Hp0nCzwmeDGVxjfBdidyVw5FDmiRCRbSpPuJzq8IsJfyCMlv3f-SpWVIpKck5TA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4jvfhxVYNUCz-zJ9zDPc_oAX7HB-1UfNuljN20ql89XddacsBkmVJrTBU865mJ4_qJyIK1Carc3J8LF-0LSRE9-ZDuomyJn3BLPEgVMM_maUsshClnUP0Ly_5Wmbl5Rr4mnJMFA",
+    "cid": "14789859458172345908",
+    "fid": "0x880fb50d6742103d:0xcd4022d132505e34",
+    "placeId": "ChIJPRBCZw21D4gRNF5QMtEiQM0"
+}

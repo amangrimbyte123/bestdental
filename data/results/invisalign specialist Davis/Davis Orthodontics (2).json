@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Davis Orthodontics",
+    "address": "143 Medical Cir, West Columbia, SC 29169",
+    "latitude": 34.0022923,
+    "longitude": -81.11308869999999,
+    "rating": 5,
+    "ratingCount": 590,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://dobraces.com/",
+    "phoneNumber": "(803) 739-1600",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://dobraces.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0EyibiSVaKBeiHOYmgo2xH7KewESjNgVTKLodetUs_8hS17mPI9TVplswbnunv3gGjrf3yhd-S1hky-czmCZkkUZcsmjVIMmvZjwCY-JimifgRURpkUL71eaj21wfQFJBQrInzA07rUb-",
+    "cid": "10971518229888595900",
+    "fid": "0x88f8bcd5f53ce0eb:0x9842a9b3533b77bc",
+    "placeId": "ChIJ6-A89dW8-IgRvHc7U7OpQpg"
+}

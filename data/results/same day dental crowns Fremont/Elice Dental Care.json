@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Elice Dental Care",
+    "address": "226 Middle Rd, Hazlet, NJ 07730",
+    "latitude": 40.427019699999995,
+    "longitude": -74.17849509999999,
+    "rating": 4.9,
+    "ratingCount": 1156,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.myhazletdentist.com/",
+    "phoneNumber": "(732) 264-7615",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjnpQuXltUTSQq9ZWjITb3EV97h8eC2sw4IgG3hPCES0pX13m3EnnWiNpZiRw53lpmql5fODkHeX5tBaKPd_nb6U72BSfAOK_JQmLADvmuoKh3K-PkKOxCK6Ay5OI_3UxHYN8",
+    "cid": "8162238437755976957",
+    "fid": "0x89c234826a162261:0x7146189d1e7bfcfd",
+    "placeId": "ChIJYSIWaoI0wokR_fx7Hp0YRnE"
+}

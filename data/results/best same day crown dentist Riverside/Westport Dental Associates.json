@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Westport Dental Associates",
+    "address": "329 Riverside Ave, Westport, CT 06880",
+    "latitude": 41.1283879,
+    "longitude": -73.3693074,
+    "rating": 4.9,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "General practitioner",
+        "Orthodontist"
+    ],
+    "website": "https://www.westportdental.com/",
+    "phoneNumber": "(203) 227-3709",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "7 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlcWZeMtUnOAv7mEWdyKYa7NYLTlAZVRHa4iKEBUmRuNt6dx5Kct_Ki-nW4wW-uYMWXPE7-yCCAtWM3JPuMRuxhDyFJcAWLowehYesGyIcgoqB48xwIr349n3fJFzCFlqv1bcZB",
+    "cid": "4518553391289979098",
+    "fid": "0x89e81b776f497745:0x3eb5205e7a79d0da",
+    "placeId": "ChIJRXdJb3cb6IkR2tB5el4gtT4"
+}

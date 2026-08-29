@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Fall Creek Dentistry",
+    "address": "10106 Brooks School Rd #500, Fishers, IN 46037",
+    "latitude": 39.9348672,
+    "longitude": -85.9481672,
+    "rating": 4.8,
+    "ratingCount": 365,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.fallcreekdentistry.com/",
+    "phoneNumber": "(317) 596-8000",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmikIsQZIt0FMjxUxXFSnUqMvPG8P0-ptBQpWXn0MaW2s01jMA-WkwXq6El45t25MtZs6P23K1wl-icaGsY85rIFrF2Zm8XFFhWGw_tl4YLP-Avbr-rQVaZaiEKrF2QrfQPt3ElXA",
+    "cid": "10415388900976419707",
+    "fid": "0x8814b56ba05573f1:0x908ae505b83ee37b",
+    "placeId": "ChIJ8XNVoGu1FIgRe-M-uAXlipA"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "6101 N Keystone Ave Suite 200, Indianapolis, IN 46220",
+    "latitude": 39.8661157,
+    "longitude": -86.1196643,
+    "rating": 4.1,
+    "ratingCount": 593,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/indy-glendale/2391",
+    "phoneNumber": "(317) 454-7504",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWTE1yxM-9Z8ZmOGDlbAOe4t4x9dEsd0pXV8evxpGxAKQolQSXIb--zjAeXIsbG1x4-NN1EPxvYaZfJyzFiTMgG3lBCC9Jmpsv4MoYNVNjZ_9X1J8oQiRNTm_q6r9mPKAVBV1n",
+    "cid": "16983665465858300763",
+    "fid": "0x886b525b665edff1:0xebb219c2048d9b5b",
+    "placeId": "ChIJ8d9eZltSa4gRW5uNBMIZsus"
+}

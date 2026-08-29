@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Oakland Premier Dental",
+    "address": "410 Ramapo Valley Rd Ste 101, Oakland, NJ 07436",
+    "latitude": 41.026572,
+    "longitude": -74.2392656,
+    "rating": 5,
+    "ratingCount": 147,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.oaklandpremierdental.com/",
+    "phoneNumber": "(201) 337-4800",
+    "openingHours": {
+        "Thursday": "12–7 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "7:45 AM–7 PM",
+        "Wednesday": "7:45 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://api.leadconnectorhq.com/widget/group/0faIWEggs7dmVTnWmq28?rwg_token=AE37R_i9RptfNduIbfA7HB1Hj1uHIHeGpD000UNEVXpVMvbQY-bcw_cWjSTSHza2f9SChcyGS2EcLZz29Dp3G23_4Z9ykDboYw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmROeqEpAhScLeWYr_1RRIlOxpn4HjULJC9abhYqGQtl1k1ScIIHNzW3icMStgfspoFXewLV2OwMSuUp0bn5-mw0EhvU3s3sjwVuR_fjiE963jH3eH9rh-PY7a1LTRcaOza00cHPxSGJ0E",
+    "cid": "106652471702107275",
+    "fid": "0x89c31d750ca551fd:0x17ae7dba238b48b",
+    "placeId": "ChIJ_VGlDHUdw4kRi7Q4otvnegE"
+}

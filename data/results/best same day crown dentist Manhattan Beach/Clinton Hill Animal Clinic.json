@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Clinton Hill Animal Clinic",
+    "address": "476 Myrtle Ave, Brooklyn, NY 11205",
+    "latitude": 40.693238099999995,
+    "longitude": -73.9662807,
+    "rating": 3.5,
+    "ratingCount": 112,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.vetinbrooklyn.com/",
+    "phoneNumber": "(718) 623-3999",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "10:30 AM–5:30 PM",
+        "Saturday": "10:30 AM–5:30 PM",
+        "Sunday": "Closed",
+        "Monday": "10:30 AM–5:30 PM",
+        "Tuesday": "10:30 AM–5:30 PM",
+        "Wednesday": "10:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.vetinbrooklyn.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkR6oRVISF1NLdH3C3l4oa6POizcMiAswNKPp7iR6SnUdxGUH_olcWIjx5tW0Q81HRtCTIVfTyTsAf-TV2qdz2xJYH47CPoTCc7ZM1J9q_VhUl_mEPiNqO2u6T_cFF69l7r8k1d",
+    "cid": "7939187789492441107",
+    "fid": "0x89c25bb992e84269:0x6e2da93b1dd0d013",
+    "placeId": "ChIJaULokrlbwokRE9DQHTupLW4"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Access Point Dental",
+    "address": "1590 S Robert St, West St Paul, MN 55118",
+    "latitude": 44.8982831,
+    "longitude": -93.080348,
+    "rating": 4.3,
+    "ratingCount": 161,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.accesspointdental.com/",
+    "phoneNumber": "(651) 300-0949",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0SAm7H79770FOUOGlUYbyLOnLZtrCBJmxKX7hVS9xOTljNggg1PFk1jurHJlsJ43L9qK0ErFxzrpvYYZ5KoXvUfFCkCV-eNmFezy9SuRu0W9X4Kopw1uCUrBoB73YPhnwEAj-",
+    "cid": "3067758436256266111",
+    "fid": "0x87f7d4be7bf1e4df:0x2a92de0b49c3377f",
+    "placeId": "ChIJ3-Txe77U94cRfzfDSQvekio"
+}

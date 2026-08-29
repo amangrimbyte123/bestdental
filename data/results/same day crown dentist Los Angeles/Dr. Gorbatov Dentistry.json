@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Dr. Gorbatov Dentistry",
+    "address": "3800 S Ocean Dr Apt 210, Hollywood, FL 33019",
+    "latitude": 25.989395299999998,
+    "longitude": -80.1197598,
+    "rating": 4.8,
+    "ratingCount": 292,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://gorbatovdentistry.com/",
+    "phoneNumber": "(954) 458-9999",
+    "openingHours": {
+        "Tuesday": "10 AM–4 PM",
+        "Wednesday": "10 AM–4 PM",
+        "Thursday": "10 AM–4 PM",
+        "Friday": "10 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://gorbatovdentistry.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknOzldRgfwkMAdJuRKRayIlYdg_c6laO0UrrSkQY_WyLfegx0s7V0KgyWC01j1kKIsFau41wdgV6vfHca8zyZ_gRBeFkdTNQ6MBuolaFCCD8MB3VDcIuItU5u9gyh08z6Hn_o",
+    "cid": "15857069853558232945",
+    "fid": "0x88d9ab5e33479d2d:0xdc0fa10477e4d771",
+    "placeId": "ChIJLZ1HM16r2YgRcdfkdwShD9w"
+}

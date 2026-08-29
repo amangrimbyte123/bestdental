@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Peekskill Dental Associates",
+    "address": "901 Main St Apt 200, Peekskill, NY 10566",
+    "latitude": 41.2913655,
+    "longitude": -73.921966,
+    "rating": 4.2,
+    "ratingCount": 415,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://nycdent.com/",
+    "phoneNumber": "(914) 739-9400",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjeU6Pxj0t42KL9LidvxCr0QkMilo3cMSPoHxTC2CIByYtDU9ASMXCt03YTxMrs2Kh3bvI9dP5Uz5VqyPMIvQ9G0ebpfcadP1w4NGM5M5GhPjBZbUGekEHZs-W_bihA5ulKhS05g",
+    "cid": "2166449260370093115",
+    "fid": "0x89c2c8da3aee6e89:0x1e10c61fbc44643b",
+    "placeId": "ChIJiW7uOtrIwokRO2REvB_GEB4"
+}

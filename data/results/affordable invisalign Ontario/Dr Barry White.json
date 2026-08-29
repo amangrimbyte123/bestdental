@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Dr Barry White",
+    "address": "435 StoneW, Guelph, ON N1G 2X6, Canada",
+    "latitude": 43.518606899999995,
+    "longitude": -80.2374078,
+    "rating": 4.6,
+    "ratingCount": 47,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.barrywhitebraces.com/",
+    "phoneNumber": "+1 519-763-3252",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=guSrazJt1R9knKTLWAkRLQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=18.302483&pitch=0&thumbfov=100",
+    "cid": "9061153712325717123",
+    "fid": "0x882b855b6b4cb9c5:0x7dbfaf4b1662ec83",
+    "placeId": "ChIJxblMa1uFK4gRg-xiFkuvv30"
+}

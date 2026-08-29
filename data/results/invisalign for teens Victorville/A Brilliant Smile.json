@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "A Brilliant Smile",
+    "address": "1002 North Blvd, Oak Park, IL 60301",
+    "latitude": 41.887684,
+    "longitude": -87.80091399999999,
+    "rating": 4.9,
+    "ratingCount": 250,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://abrilliantsmileoakpark.com/",
+    "phoneNumber": "(708) 383-9651",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJiGSbSIqTg3CwFf0_L7JpqdcEzpOZqxxOZcO3xFoll6xQvlzJyAnOTsZOC5n639mF0xPBIPquznolPuKUFeRc9YikSO3o5-9BQ6D6Kb-MMBMiMkHHlaI9yLx4XugQUQUTGP9Q",
+    "cid": "6176256669620979635",
+    "fid": "0x880e34c675f4defb:0x55b678b7c26547b3",
+    "placeId": "ChIJ-970dcY0DogRs0dlwrd4tlU"
+}

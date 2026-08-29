@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Greentree Dental Group",
+    "address": "2027 W Henderson Rd, Columbus, OH 43220",
+    "latitude": 40.055608299999996,
+    "longitude": -83.0738341,
+    "rating": 5,
+    "ratingCount": 847,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.greentreedentalgroup.com/",
+    "phoneNumber": "(614) 459-5511",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/greentree_dental_group?lid=39147&rwg_token=AE37R_hyh-WaNw6cWIwrJEnjA0eH_TkRO1IgNCSMisIShHzow4jQT3JaekUA_YyG-N7HaVT1AYHlAV4DsOBxH6fO2w9uvet-uw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6Fa8kUoywhfnVGSSg_i2QsV7dntSzXrYQiUVYBC8BOb7AldE-pmh34T7ZL_3fu0yZ8HjB8Cwbq1EjgLZn6univ5urgibnkwtdbCoRTXyo10TjTexKI9xc7K3P9USDqJZXPqqOy309aSo",
+    "cid": "15797509813996896669",
+    "fid": "0x88388d841e1764b7:0xdb3c077a1f08419d",
+    "placeId": "ChIJt2QXHoSNOIgRnUEIH3oHPNs"
+}

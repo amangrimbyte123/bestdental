@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Brunswick Station Dental",
+    "address": "8755 Chaffee Rd #103, Brunswick, TN 38014",
+    "latitude": 35.266695899999995,
+    "longitude": -89.7711116,
+    "rating": 5,
+    "ratingCount": 985,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.brunswickstationdentalcenter.com/",
+    "phoneNumber": "(901) 235-5575",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.com/appt/gpsdental/l,2923,h:y",
+        "https://nexhealth.info/book/appt/gpsdental?lid=2923&rwg_token=AE37R_hNjGEb8V8hWGVa4VjDdVoqoerTUvZZ4KPuCo5XRvpERIMH_BzPGJaSXNkNJ34CAn4JoGRnUd7XzWUTDUdLgVA8IAwtKg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuojX5zpdYt-mBEyd6u6O3gkuREvPwHFDci0RlFQQkpTXDZ4ayWkTe8rWBwPCwxF2B9lkRULHZAZQLgiXYcFJ3MzM3SmYOK1C1M2TA6A4x3or6cQ_Zt-lLBbL93QPrV8A4AaEa",
+    "cid": "17886998180366226819",
+    "fid": "0x887f742927aac5c5:0xf83b62135ec99583",
+    "placeId": "ChIJxcWqJyl0f4gRg5XJXhNiO_g"
+}

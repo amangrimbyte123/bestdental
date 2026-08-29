@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Westgate Dental Care",
+    "address": "2900 W Euclid Ave, Arlington Heights, IL 60005",
+    "latitude": 42.089095,
+    "longitude": -88.01890999999999,
+    "rating": 4.8,
+    "ratingCount": 1804,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Dentist"
+    ],
+    "website": "https://www.westgatedentalcare.net/",
+    "phoneNumber": "(847) 577-7171",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.westgatedentalcare.net/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-E7Nhz9yV4ygTgjZIg-4Le1_TGXpokpnOTRVw4ZplgERQkhc1tWmaztv06E29rCEKirQ6C6mdXO2ytBbJxkgK5iHBu8emQ_rZedTk6QLYy5Ewku8CKVaw9Bz8SOVFzGYGEdjo",
+    "cid": "6167396312089256074",
+    "fid": "0x880fa53253a49619:0x5596fe450322608a",
+    "placeId": "ChIJGZakUzKlD4gRimAiA0X-llU"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 6,
+    "title": "SmilePro Dental",
+    "address": "25147 W Warren Ave, Dearborn Heights, MI 48127",
+    "latitude": 42.340887699999996,
+    "longitude": -83.2851755,
+    "rating": 4.8,
+    "ratingCount": 659,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://smileprodentist.com/",
+    "phoneNumber": "(313) 277-3000",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://smileprodentist.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwdPyU5ULnfyzup-FD7ayKA629sud9iqGgFxK9e_Znyzy0nGKi2KpOsFHWqfhDBtgX6yripi-VOGIPtFLBckB5hDQ2TdFCim3luFvd7w7Pxzsq8zsNUrEwu0DkkL678yXPtrGKo9MLtOfR",
+    "cid": "9065328309346257001",
+    "fid": "0x883b4b70419b95db:0x7dce841132e04869",
+    "placeId": "ChIJ25WbQXBLO4gRaUjgMhGEzn0"
+}

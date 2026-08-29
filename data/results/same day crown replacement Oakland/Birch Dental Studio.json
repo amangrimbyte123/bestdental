@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Birch Dental Studio",
+    "address": "136 Oakland Ave, Closter, NJ 07624",
+    "latitude": 40.9730217,
+    "longitude": -73.96027169999999,
+    "rating": 5,
+    "ratingCount": 75,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://birchdental.co/",
+    "phoneNumber": "(201) 343-8900",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "10 AM–2 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=afmr&ln=1#/home",
+        "https://www.zocdoc.com/practice/birch-dental-studio-143118?LocIdent=346101&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_IS4fl1vJhUqMs22cYpbcdA-lo_DAtyDeRPZUCRbfNQY6sMBg-entity&rwg_token=AE37R_iXCdht6jHu-vi5ILtXjcfeYzRlmzJx_wjwTsXRJsnkP9OI1vW7DV10VEZfTOLNYnNgnUcthC0PUDMrAieF1QprIcLCvusFRP3j6Cdy0PHP1ZtRimg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-cVSf1KZFCe429kFlAPxtnk04NxGzltfGbtPEZQ5IXE8wYaswnWPCQVtHwqxpCX5WjdhCrphkbhUulo9h_q7aWujmBpD8yTtmz82RukoDlHWbfj3t7wRNUqvRGHaYtVrjats0ffYDuPI",
+    "cid": "17288783600255510462",
+    "fid": "0x89c2ef5a139605f9:0xefee1915a3d427be",
+    "placeId": "ChIJ-QWWE1rvwokRvifUoxUZ7u8"
+}

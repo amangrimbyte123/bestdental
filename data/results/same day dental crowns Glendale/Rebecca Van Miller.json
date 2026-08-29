@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Rebecca Van Miller",
+    "address": "2550 Glendale Ave, Green Bay, WI 54313",
+    "latitude": 44.5653022,
+    "longitude": -88.08295269999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist"
+    ],
+    "website": "https://www.smileseasttowest.com/",
+    "phoneNumber": "(888) 639-3431",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smileseasttowest.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=kjO1LGj0yRz4vnMQl9xkew&cb_client=search.gws-prod.gps&w=80&h=92&yaw=2.6291146&pitch=0&thumbfov=100",
+    "cid": "7972065541160781162",
+    "fid": "0x8802f0d102c80f77:0x6ea2775f3305456a",
+    "placeId": "ChIJdw_IAtHwAogRakUFM193om4"
+}

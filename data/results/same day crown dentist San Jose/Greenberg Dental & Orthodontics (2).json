@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Greenberg Dental & Orthodontics",
+    "address": "540 State Road 13 North, Ste 101, Fruit Cove, FL 32259",
+    "latitude": 30.116328099999997,
+    "longitude": -81.6268066,
+    "rating": 4.2,
+    "ratingCount": 389,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenbergdental.com/offices/fruit-cove",
+    "phoneNumber": "(904) 217-4019",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenbergdental.com/appointments/?office=Fruit%20Cove"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7aaVsj4eEWkRt7FJV_WaiX_T4M-qxWaTJ-teqExrRIBSlId9A0vYHenrOvNTJGLy5RpNGx7YgWyp_EefHV0-lz2g9C4pyXiH3CScSs5_sZJhmIZcpN4Jn9Oot1WqF9C3j1zjx",
+    "cid": "17323176402747443752",
+    "fid": "0x88e5ce5de6da9105:0xf0684927fb30ca28",
+    "placeId": "ChIJBZHa5l3O5YgRKMow-ydJaPA"
+}

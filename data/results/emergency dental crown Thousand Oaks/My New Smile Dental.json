@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "My New Smile Dental",
+    "address": "4003 Charlotte Ave, Nashville, TN 37209",
+    "latitude": 36.1522399,
+    "longitude": -86.8342461,
+    "rating": 5,
+    "ratingCount": 302,
+    "type": "Dental implants provider",
+    "types": [
+        "Dental implants provider",
+        "Dental implants periodontist",
+        "Dentist"
+    ],
+    "website": "https://www.mynewsmiledental.com/",
+    "phoneNumber": "(615) 266-5000",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://mynewsmiledental.com/appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWFHomfdl_ts5jsSfd2q26o5MLByYFHWZ6fFN6x_35w2vGaLmXK3lffCAVekuzt9uHb1P6PcnsIuRaDA58IQr89Y38tAf0QdjMbP9U9gdbeoee7Stk6UuIFIkAYcFdNTJ1XGa8sA",
+    "cid": "6974303671198704245",
+    "fid": "0x8864695e336b9929:0x60c9b43ccd806275",
+    "placeId": "ChIJKZlrM15pZIgRdWKAzTy0yWA"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "State Dental Arts",
+    "address": "67-15 Roosevelt Ave, Woodside, NY 11377",
+    "latitude": 40.7463662,
+    "longitude": -73.89747609999999,
+    "rating": 4.3,
+    "ratingCount": 174,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(347) 617-1777",
+    "openingHours": {
+        "Tuesday": "10 AM–5:30 PM",
+        "Wednesday": "10 AM–5:30 PM",
+        "Thursday": "10 AM–5:30 PM",
+        "Friday": "10 AM–5:30 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.statedentalarts.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzef-2xIPaAbxkgx7-eVg0MRxEbJLgFXnOQXDxBHnXFkIfjaLlDxz-JOh5k7hc9wEtIXUMTAnpDEvVMTpPEcHSWA2NKNQ62cj_sD4RfYDD5ntPM5WWI2s2hr9FESigdxl5SPOUXg",
+    "cid": "3243492843201605383",
+    "fid": "0x89c25f03a1457273:0x2d03338e5e8daf07",
+    "placeId": "ChIJc3JFoQNfwokRB6-NXo4zAy0"
+}

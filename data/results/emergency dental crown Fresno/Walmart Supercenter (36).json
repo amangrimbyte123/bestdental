@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "720 E, US-74, Rockingham, NC 28379",
+    "latitude": 34.9132333,
+    "longitude": -79.73894109999999,
+    "rating": 3.9,
+    "ratingCount": 3125,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1010-rockingham-nc/?veh=seo_loc",
+    "phoneNumber": "(910) 582-3996",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnA-YXLoLumpUUjMibDX9gy-HPon5lc8LG50mHW1ev_jmHzn8biJkSgeJ8FrNzGBXxgJMiIsxvA41D9sp3_wb83yGX-NRUhA_RurqzPOzmiHYsyxUN5qf3zKxUU63N-pbUN5j_XLA",
+    "cid": "17959698041927888335",
+    "fid": "0x8856e0ba2034599d:0xf93daa36ee63edcf",
+    "placeId": "ChIJnVk0ILrgVogRz-1j7jaqPfk"
+}

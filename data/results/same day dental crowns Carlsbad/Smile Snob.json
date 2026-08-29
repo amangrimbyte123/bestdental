@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Smile Snob",
+    "address": "1750 St Charles Ave UNIT CU1, New Orleans, LA 70130",
+    "latitude": 29.936594799999998,
+    "longitude": -90.0771183,
+    "rating": 5,
+    "ratingCount": 430,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://smilesnobnola.com/",
+    "phoneNumber": "(504) 688-3799",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/online-schedule/index.html?realm=smilesnob&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwnVzBxdlfLSkoJdsaGheCxNzaBl25Kll1MpZxlbILuGoGmJLghRIkKuIsFF22bhcfgADfqSY1jrmDqQYKy7tgqLzHXFDC14sRDT9dv2duB9m6LMdAV_CqEfFjB681irTKEIULy5ehrKTw",
+    "cid": "422886477893464198",
+    "fid": "0x8620a568116e046b:0x5de6502d727f086",
+    "placeId": "ChIJawRuEWilIIYRhvAn1wJl3gU"
+}

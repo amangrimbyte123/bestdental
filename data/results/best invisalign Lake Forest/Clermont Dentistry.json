@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Clermont Dentistry",
+    "address": "1580 Hooks St U 102, Clermont, FL 34711",
+    "latitude": 28.543241499999997,
+    "longitude": -81.72813409999999,
+    "rating": 4.9,
+    "ratingCount": 863,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalclermont.com/?src=ocgbp",
+    "phoneNumber": "(352) 703-4242",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dentalclermont.com/schedule-your-appointment/?src=ocgbp"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8cjwze4yjic0u4gvNHWAsGsyR4yQXJVbQvZgOhDnrGBU7V5OuAy3rJyRjgnR51kMZjvErOjtQAVyyYBKwWZDLueHeCoZepYv4vE3H9hWFChXO4ARj2qo4bnkJRG8iwEdS2hERMefp5PnL",
+    "cid": "14986599652886000810",
+    "fid": "0x88e78f5ba25be923:0xcffb18fb5d4334aa",
+    "placeId": "ChIJI-lboluP54gRqjRDXfsY-88"
+}

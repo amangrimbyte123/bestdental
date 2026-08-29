@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "Maple Drive Dentistry",
+    "address": "2915 Piedmont Rd NE # C, Atlanta, GA 30305",
+    "latitude": 33.8348331,
+    "longitude": -84.3670571,
+    "rating": 5,
+    "ratingCount": 211,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental laboratory",
+        "Emergency dental service",
+        "Prosthodontist"
+    ],
+    "website": "https://www.mapledrivedentistry.com/",
+    "phoneNumber": "(404) 237-0497",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "8:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1ijkepASYbtJ-UcBaiJ7GPOZz-gn0yX6pEm0UxEQr-O9byQYpXaOuG4-DmAF_SQNXeKN3AphhjJ8qX-rEznulMP9i5velbejHVgLKy0mjHbPgI_g3vE-ED9jX5-3CgVN90G5tUg",
+    "cid": "5802323902650283952",
+    "fid": "0x88f505f38e538547:0x5085fed8f13a77b0",
+    "placeId": "ChIJR4VTjvMF9YgRsHc68dj-hVA"
+}

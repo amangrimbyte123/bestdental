@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Reinheimer Orthodontics",
+    "address": "101 St Claire Pl #104, Stevensville, MD 21666",
+    "latitude": 38.981864,
+    "longitude": -76.318124,
+    "rating": 5,
+    "ratingCount": 235,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.marylandbraces.com/",
+    "phoneNumber": "(410) 643-6636",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.marylandbraces.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_OEbLkswNST3AAfPXsa7KtKL5dkDwgv6mkilBsrnwZ53PI1u54rfKtu75Ve-D4-_ul0jixZeQL1BAOG5hHs7nXdUKU9zJPTroKUqPIb0s3bODEAzZK_a99PMlx2GzjFH8BdRx",
+    "cid": "7990927063447368254",
+    "fid": "0x89b81b1dff519ca1:0x6ee579d392d5f23e",
+    "placeId": "ChIJoZxR_x0buIkRPvLVktN55W4"
+}

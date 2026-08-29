@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Oakland Park Dental",
+    "address": "3047 N Federal Hwy, Fort Lauderdale, FL 33306, United States",
+    "latitude": 26.166735799999998,
+    "longitude": -80.1170573,
+    "rating": 4.7,
+    "ratingCount": 190,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.oaklandparkdental.com/",
+    "phoneNumber": "+1 954-566-9812",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.oaklandparkdental.com/your-appointment/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2J4vtlPEZUuVkEeZ5x7UCQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=79.658714&pitch=0&thumbfov=100",
+    "cid": "2347268808647256794",
+    "fid": "0x88d901f6aa3474df:0x20932c8b8bc62ada",
+    "placeId": "ChIJ33Q0qvYB2YgR2irGi4sskyA"
+}

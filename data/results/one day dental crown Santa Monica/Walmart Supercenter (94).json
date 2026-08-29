@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "3200 Fort Henry Dr, Kingsport, TN 37664",
+    "latitude": 36.5089857,
+    "longitude": -82.5187784,
+    "rating": 3.9,
+    "ratingCount": 5295,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/599-kingsport-tn/?veh=seo_loc",
+    "phoneNumber": "(423) 392-0600",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3_VjgdpJPM7qMQnyzLq8ZFJUZF4cIWxJHNQrmHyZeLh_bDKOQOlUu52CKiLRbCZZZ8FXGlPOGdlkVLr5yaqeAO54SaBNX2NZEWMI12V2R5e9jnHOJIsGU_In6EhXtQlDtfDJJhg",
+    "cid": "4828883151815546044",
+    "fid": "0x885a8d00a334c8df:0x4303a3a45dd594bc",
+    "placeId": "ChIJ38g0owCNWogRvJTVXaSjA0M"
+}

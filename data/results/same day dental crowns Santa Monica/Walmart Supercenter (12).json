@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "3636 Monroe Hwy, Pineville, LA 71360",
+    "latitude": 31.3670585,
+    "longitude": -92.40665659999999,
+    "rating": 4,
+    "ratingCount": 3599,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/75-pineville-la/?veh=seo_loc",
+    "phoneNumber": "(318) 640-6900",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkuYvj3YKaWrkD_pUmxr1SnRFa_aJPj57LSAXHmn26dupBWtnLppHec_P9eY6ENCggvSHu3wxKrwWzMpUVhlfI6SIxMBDMgjPQOoVQ6761d7-vfmwU5yON2m6AQ716OBbdpL1zRFrcs9Vo",
+    "cid": "16762386947974276556",
+    "fid": "0x86254c4f5cb239cb:0xe89ff61e45a6a5cc",
+    "placeId": "ChIJyzmyXE9MJYYRzKWmRR72n-g"
+}

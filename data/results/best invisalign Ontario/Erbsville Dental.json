@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Erbsville Dental",
+    "address": "668 Erb St. W, Waterloo, ON N2T 2Z7, Canada",
+    "latitude": 43.4464451,
+    "longitude": -80.5748778,
+    "rating": 4.9,
+    "ratingCount": 74,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.erbsvilledental.ca/",
+    "phoneNumber": "+1 519-342-1166",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "http://www.erbsvilledental.ca/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLX4dViGNAE3PU6HArxwMAQ-WmlYDWTUKbWabEpVAn21UUdD3k_wa5mfhlVb9J9cJPb8ZIcywElvIOAOGAdZ0Lt6m4lotnoEP_Si8eLlMhFGYfQcIcFzw-gl38kZzgMTHHMbmy",
+    "cid": "10889869229871257543",
+    "fid": "0x882bf6f13bd6de3f:0x9720965e18eed7c7",
+    "placeId": "ChIJP97WO_H2K4gRx9fuGF6WIJc"
+}

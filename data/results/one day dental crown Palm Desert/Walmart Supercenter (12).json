@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "3950 Austin Peay Hwy, Memphis, TN 38128",
+    "latitude": 35.2321429,
+    "longitude": -89.8939216,
+    "rating": 3.9,
+    "ratingCount": 6226,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1561-memphis-tn/?veh=seo_loc",
+    "phoneNumber": "(901) 377-1211",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXwq-U3EhD89tiFlXCex1Ao423QzWedAARyGB7KnTasK63wlFLCVeV5pQHGMEpNc-xOGFOWkOWJ2guPJ3Ab2rznE9PsvtryUXvR25FBK00U3GD8VSaEtqfKISN1agJ4xchLzY3RA",
+    "cid": "10235198861648599769",
+    "fid": "0x887f788d84f7d29d:0x8e0abb22e20c1ad9",
+    "placeId": "ChIJndL3hI14f4gR2RoM4iK7Co4"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Weaver Orthodontics",
+    "address": "230 Salem St, Swampscott, MA 01907",
+    "latitude": 42.483286899999996,
+    "longitude": -70.8988775,
+    "rating": 5,
+    "ratingCount": 210,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.weaverortho.com/",
+    "phoneNumber": "(781) 581-1550",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://edgebooking.ortho2.com/search?catalog=ac0a5c6f-a8bb-49b7-bf2a-c44a26f9eaf9&code=iiwmxx"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvpXSSSnjjQVEL5KjILzW7ZOdXmMDF31PiP_rSeVDhuH7d5R2Wh7eBkU1RHf5iiHggr4XvrkXpR_Nm7dUvgY0kDI6y7Q5qYVfcWa3ZvxK1Gwy_Poq3MclxzIoD_VJeQnuhOtugCA",
+    "cid": "11796989116146317895",
+    "fid": "0x89e314aef0202c25:0xa3b75319170cfa47",
+    "placeId": "ChIJJSwg8K4U44kRR_oMFxlTt6M"
+}

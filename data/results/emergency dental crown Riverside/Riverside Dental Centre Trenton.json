@@ -1,0 +1,40 @@
+{
+    "position": 13,
+    "title": "Riverside Dental Centre Trenton",
+    "address": "136 Trenton Frankford Rd Unit 1, Trenton, ON K8V 5P6, Canada",
+    "latitude": 44.1214942,
+    "longitude": -77.592987,
+    "rating": 4.5,
+    "ratingCount": 45,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pain management physician",
+        "Sleep clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://riversidedentalcentre.com/",
+    "phoneNumber": "+1 613-392-2732",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://riversidedentalcentre.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5kXKeQ-ALMojOm0rHUgsduxOlyKQmQK-kkkRwISvQA8jz9JvRpgsrIc_VAF7y2sUV47Dl3Mgl1wdOqvU8vOTaXbjezFIeBZe338T0qPMPtlWM5_KwjKo8aip1PnsX0o-R6y_ymA",
+    "cid": "17544241646619888549",
+    "fid": "0x89d617c623c8c3cd:0xf379aad300648ba5",
+    "placeId": "ChIJzcPII8YX1okRpYtkANOqefM"
+}

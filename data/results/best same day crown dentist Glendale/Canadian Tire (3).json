@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Canadian Tire",
+    "address": "Lincoln Mall, 459 Welland Ave, St. Catharines, ON L2M 5V2, Canada",
+    "latitude": 43.176467099999996,
+    "longitude": -79.2164462,
+    "rating": 4.2,
+    "ratingCount": 1910,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Auto parts store",
+        "Garden center",
+        "Home goods store",
+        "Home improvement store",
+        "Oil change service",
+        "Party store",
+        "Sporting goods store",
+        "Tire shop"
+    ],
+    "website": "https://www.canadiantire.ca/en/store-details/on/st-catharines-n-on-162.html?utm_source=google&utm_medium=lss&utm_content=162",
+    "phoneNumber": "+1 905-688-0488",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–7 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWqmRelOVWtkEBKw9Zlp7_OM5C7EYYjINGqFjhviLt5NtwPRR8dSOOQCAOmrynzhaNCPb7Zn24xt6pqemW4wQR14PeJ61hN5PmzZmE9TO995hCHUoF4Uwiz5ZILQ8lKmMC_5dMZy1Sey6o",
+    "cid": "18159293104338621680",
+    "fid": "0x89d3508dd1742a27:0xfc02c4ddc84dd4f0",
+    "placeId": "ChIJJyp00Y1Q04kR8NRNyN3EAvw"
+}

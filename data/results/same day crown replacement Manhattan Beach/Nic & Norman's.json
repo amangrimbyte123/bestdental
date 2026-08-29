@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Nic & Norman's",
+    "address": "20 Main St, Senoia, GA 30276",
+    "latitude": 33.300509399999996,
+    "longitude": -84.55440089999999,
+    "rating": 4.7,
+    "ratingCount": 5309,
+    "type": "Bar & grill",
+    "types": [
+        "Bar & grill"
+    ],
+    "website": "https://www.nicandnormans.com/",
+    "phoneNumber": "(770) 727-9432",
+    "description": "Laid-back, brick-lined standby with a classic pub menu & long wood bar for draft beer & cocktails.",
+    "openingHours": {
+        "Thursday": "11 AM–9 PM",
+        "Friday": "11 AM–10 PM",
+        "Saturday": "11 AM–10 PM",
+        "Sunday": "10 AM–9 PM",
+        "Monday": "11 AM–9 PM",
+        "Tuesday": "11 AM–9 PM",
+        "Wednesday": "11 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/1074313?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/JL3xpCrd4G0?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTeCb-fiRNzmvA1LFgfeEWesleClNQ12eGDBYsNcxuHdNWKP9qsj8--RawiMRuJajSTLZJKa_zNbocbxDIy-rwU0alk9eQbyisVK9eO_SMQEtr8NsEMWFgy0GDMsSv5dU-Dnuz",
+    "cid": "18302622282885778168",
+    "fid": "0x88f494dcc4c17717:0xfdfff9fead8e4af8",
+    "placeId": "ChIJF3fBxNyU9IgR-EqOrf75__0"
+}

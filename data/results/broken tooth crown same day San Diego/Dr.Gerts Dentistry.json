@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Dr.Gerts Dentistry",
+    "address": "681 Bay St, Staten Island, NY 10304",
+    "latitude": 40.6254415,
+    "longitude": -74.07471869999999,
+    "rating": 4.2,
+    "ratingCount": 94,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Orthodontist"
+    ],
+    "website": "http://gertsdental.com/",
+    "phoneNumber": "(718) 727-3333",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://gertsdental.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneP9ZcCkpKLkSelIKdwsX1nmR2pPlOka3bK-2kvOAQdvDXmbDNMUZYktDXmKeDm0pUgYJiINfDWQAhqv615ztdhd7nMERzeS95evnc2E3Zv0rpzWmL5N6S_EfuTERiZk-mFhTbxg",
+    "cid": "18169186639275487585",
+    "fid": "0x89c24fb4991404ff:0xfc25eafbe3c9f161",
+    "placeId": "ChIJ_wQUmbRPwokRYfHJ4_vqJfw"
+}

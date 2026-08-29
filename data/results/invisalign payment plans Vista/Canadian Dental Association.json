@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Canadian Dental Association",
+    "address": "1815 Alta Vista Dr #101, Ottawa, ON K1G 3Y6, Canada",
+    "latitude": 45.400872799999995,
+    "longitude": -75.6619097,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.cda-adc.ca/",
+    "phoneNumber": "+1 613-523-1770",
+    "openingHours": {
+        "Thursday": "9 AM–12 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12 PM",
+        "Tuesday": "9 AM–12 PM",
+        "Wednesday": "9 AM–12 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=LEGmOfC03TnvVhRuXe-FoA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=98.23938&pitch=0&thumbfov=100",
+    "cid": "4769242310159813554",
+    "fid": "0x4cce058c7db6ee7f:0x422fc09cd0d6cbb2",
+    "placeId": "ChIJf-62fYwFzkwRssvW0JzAL0I"
+}

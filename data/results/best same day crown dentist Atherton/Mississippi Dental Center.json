@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Mississippi Dental Center",
+    "address": "4500 Interstate 55 North Frontage Rd Ste 235, Jackson, MS 39211",
+    "latitude": 32.3538086,
+    "longitude": -90.151107,
+    "rating": 4.9,
+    "ratingCount": 213,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mississippidentalcenter.com/",
+    "phoneNumber": "(601) 706-5658",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "7:30 AM–3 PM",
+        "Wednesday": "7:30 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.mississippidentalcenter.com/consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSUHu1RrTPledHaoI81Fx1peqglkwyMtqG_KwweKPqe9lfgbyFrNUT4ICdy7yWany-xKx6zPKTpxRfp9DGu95IBbEY1ayZYxCMy-kENqlcRTnGBUz_oprPHNLUTkbza2gIfv3kug",
+    "cid": "15038771836891204750",
+    "fid": "0x862832aaf1d5c7e9:0xd0b4734e8c0c8c8e",
+    "placeId": "ChIJ6cfV8aoyKIYRjowMjE5ztNA"
+}

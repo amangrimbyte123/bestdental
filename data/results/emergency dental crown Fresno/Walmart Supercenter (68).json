@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "2855 N Old Lake Wilson Rd, Kissimmee, FL 34747",
+    "latitude": 28.3300095,
+    "longitude": -81.5880883,
+    "rating": 4.2,
+    "ratingCount": 23158,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5214-kissimmee-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 606-0109",
+    "openingHours": {
+        "Tuesday": "6 AM–1 AM",
+        "Wednesday": "6 AM–1 AM",
+        "Thursday": "6 AM–1 AM",
+        "Friday": "6 AM–1 AM",
+        "Saturday": "6 AM–1 AM",
+        "Sunday": "6 AM–1 AM",
+        "Monday": "6 AM–1 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMptbIKiDMktGEhYAa6azRTbWcfgcZCVJFBLeoZywlhMdCoJ5a-owYZrE9bwp3Ol_yv9V0kKnSJ3IaOlkNNDP43L43yAfMEFPhajcId-mvyt-i1upHxpouAIMt4WaPlYWC2FpuhO0O-d2O",
+    "cid": "15494659693098409643",
+    "fid": "0x88dd7eb0c2bfe907:0xd70816e58ab19eab",
+    "placeId": "ChIJB-m_wrB-3YgRq56xiuUWCNc"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Dr. Stephen Grussmark",
+    "address": "40 SW 13th St Ste 103, Miami, FL 33130",
+    "latitude": 25.7613341,
+    "longitude": -80.194206,
+    "rating": 4.8,
+    "ratingCount": 22,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.centreforinvisiblebraces.com/",
+    "phoneNumber": "(305) 441-1200",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:37 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Hef6KvpgjdlsXMHvEvL3Nw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=173.81514&pitch=0&thumbfov=100",
+    "cid": "2418974555570410872",
+    "fid": "0x88d9b686c12104ed:0x2191ec8ac17b9578",
+    "placeId": "ChIJ7QQhwYa22YgReJV7wYrskSE"
+}

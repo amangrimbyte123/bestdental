@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Grand Rapids dentists",
+    "address": "2017 Eastcastle Dr SE suite b, Grand Rapids, MI 49508",
+    "latitude": 42.8858633,
+    "longitude": -85.61662779999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(616) 281-0220",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "7 AM–2:30 PM",
+        "Thursday": "7 AM–2:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7JbKlHyvPO2r8noPZRCVdw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=316.65143&pitch=0&thumbfov=100",
+    "cid": "2223641542793742808",
+    "fid": "0x8819b33b6f14b0eb:0x1edbf633aa05c9d8",
+    "placeId": "ChIJ67AUbzuzGYgR2MkFqjP22x4"
+}

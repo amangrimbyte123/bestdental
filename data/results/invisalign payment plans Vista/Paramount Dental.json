@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Paramount Dental",
+    "address": "1449 Kimber Ln SUITE 103-A, Evansville, IN 47715",
+    "latitude": 37.9899657,
+    "longitude": -87.47687409999999,
+    "rating": 1.7,
+    "ratingCount": 17,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.insuringsmiles.com/",
+    "phoneNumber": "(800) 727-1444",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jzUUfD4I4qCqR7a1P1M8_A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=88.999466&pitch=0&thumbfov=100",
+    "cid": "12145335607267976621",
+    "fid": "0x8871d525b469a481:0xa88ce662d51c65ad",
+    "placeId": "ChIJgaRptCXVcYgRrWUc1WLmjKg"
+}

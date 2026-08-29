@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Zeik Dental",
+    "address": "33 N Main St, Marlboro Township, NJ 07746",
+    "latitude": 40.3174911,
+    "longitude": -74.24706549999999,
+    "rating": 4.5,
+    "ratingCount": 53,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.zeikdental.com/",
+    "phoneNumber": "(732) 863-8040",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "8:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlh5etS4Lq18x2d6PZBP864xJ55k9qQUl92JIByjFVZ9ztiwWTkZo8gFZna5jFdmdvjrDxEOhI-VvplUXJgzcSW23QPK6MEixkLxXgZEtD5p_F9eDLwWiDgJINsyQLhL1OAPqPX",
+    "cid": "14595992648624596582",
+    "fid": "0x89c3d2e18bc790dd:0xca8f61fb257b6666",
+    "placeId": "ChIJ3ZDHi-HSw4kRZmZ7Jfthj8o"
+}

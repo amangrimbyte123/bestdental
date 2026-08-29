@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "3005 Charity St, Abbeville, LA 70510",
+    "latitude": 29.9730071,
+    "longitude": -92.09502309999999,
+    "rating": 4.1,
+    "ratingCount": 2047,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/309-abbeville-la/?veh=seo_loc",
+    "phoneNumber": "(337) 893-6485",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxJX2Ad_yDcmk5dOzueD0OQY2DGiTXmC26CkL71bpiGBvDbJTb6Y3z8ubET6DdH6pluLm0BhkiRqB1lGejfhPEbW9U_bXpehbIMJlqSkgQPHxnmq6dlzF3TETptCBkouz031VXWg",
+    "cid": "12980272120450824252",
+    "fid": "0x862366300b685b7b:0xb42330b89b60b83c",
+    "placeId": "ChIJe1toCzBmI4YRPLhgm7gwI7Q"
+}

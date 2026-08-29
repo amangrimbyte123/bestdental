@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Wesley Chapel Dentistry",
+    "address": "28965 Wesley Chapel Blvd, Wesley Chapel, FL 33543",
+    "latitude": 28.240738,
+    "longitude": -82.33685299999999,
+    "rating": 4.9,
+    "ratingCount": 203,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.wesleychapeldentistry.com/",
+    "phoneNumber": "(813) 991-5100",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.wesleychapeldentistry.com/contact-us.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE5Ljkbt-p8LAWQWH6Z73Z8qvLIm8i6LEFnrK0EL3DGQdnBjH067ve-ak3GI7QanZIMtA-bVOWLg3td35ZhUOp9Hhwqbo8kr4YWM4FqATXrDehVb2YuS0ASroIdYy_WGp2Re-UJpPgshyL",
+    "cid": "8986123000983407127",
+    "fid": "0x88c2b1b0fb8ee121:0x7cb51f4245954a17",
+    "placeId": "ChIJIeGO-7CxwogRF0qVRUIftXw"
+}

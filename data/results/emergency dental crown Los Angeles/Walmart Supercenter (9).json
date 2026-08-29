@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "8915 N Allen Rd, Peoria, IL 61615",
+    "latitude": 40.7960287,
+    "longitude": -89.63437739999999,
+    "rating": 3.8,
+    "ratingCount": 4382,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3460-peoria-il/?veh=seo_loc",
+    "phoneNumber": "(309) 693-0525",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0MoiF6K_Gq7x0jSVAEQx8hdMHVYj7WB-rwcP8l7qfwmn3gwqKAFqgEqIVMMbX7hx-21CSkiip7lvdRw2GPSesapAFrrthERxvqrd_iSFR4BpyyW64kIdiR8e4rY-UuHFzgGo",
+    "cid": "16490732899107961811",
+    "fid": "0x880a5cad4d994cf1:0xe4dada33392d7bd3",
+    "placeId": "ChIJ8UyZTa1cCogR03stOTPa2uQ"
+}

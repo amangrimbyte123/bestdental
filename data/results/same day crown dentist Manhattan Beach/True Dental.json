@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "True Dental",
+    "address": "220 Madison Ave B, New York, NY 10016",
+    "latitude": 40.749595,
+    "longitude": -73.981996,
+    "rating": 4.9,
+    "ratingCount": 113,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.truedentalnyc.com/",
+    "phoneNumber": "(917) 525-5833",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.truedentalnyc.com/appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-rgiGotjrMvQMv6-VxE3WrSalTbgvoTRltLI8jtNsYMMdea7040AFXN6BihC2NB1zxe-yUwd0vUkW0KrnTXUEN52gxjeqjQILRkZFzG4PYoRffqB4IAzZgFOt9VPQniG6Q4to",
+    "cid": "1009257028085747175",
+    "fid": "0x89c259812dce536b:0xe0199eb761e0de7",
+    "placeId": "ChIJa1POLYFZwokR5w0eduuZAQ4"
+}

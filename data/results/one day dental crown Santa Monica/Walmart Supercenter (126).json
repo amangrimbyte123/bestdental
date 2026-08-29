@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "1800 Carl D Silver Pkwy, Fredericksburg, VA 22401",
+    "latitude": 38.3065646,
+    "longitude": -77.5137493,
+    "rating": 4,
+    "ratingCount": 4611,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1833-fredericksburg-va/?veh=seo_loc",
+    "phoneNumber": "(540) 786-2090",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjA10XjEogrF1VsxYDyxjLtNV1bvfQFVcBXSVAjj8FNtbjyPulUw-I5fwB-b9zn_B1Qs24OqQ9w7E2skWI2qOY4t_wlCjPMuSS2hyt0QffbVmXcQXZ-aJJTu8aeHJPQjc8w2qPUw",
+    "cid": "18401243366080281247",
+    "fid": "0x89b6c1cd8c921069:0xff5e5958f4ba7a9f",
+    "placeId": "ChIJaRCSjM3BtokRn3q69FhZXv8"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Razi Orthodontics",
+    "address": "2212 N Main St, Wheaton, IL 60187",
+    "latitude": 41.888748799999995,
+    "longitude": -88.1072681,
+    "rating": 5,
+    "ratingCount": 542,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.raziortho.com/",
+    "phoneNumber": "(630) 614-1162",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://raziortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVTnBKsQMXXKWGC-QhNi0VrmAQpjK8T0_ERW8RIwODnfDKV7dSiedTWJg0oMbDQA63Fpyae80kyPXY97Rh_Apw0KxCO3yR716BY8wIlqmfW-QRnrUgpGcCf9z3Mw0YCam3ibM",
+    "cid": "4836085007995750338",
+    "fid": "0x880e54bed6a9876b:0x431d39b12d2dc7c2",
+    "placeId": "ChIJa4ep1r5UDogRwsctLbE5HUM"
+}

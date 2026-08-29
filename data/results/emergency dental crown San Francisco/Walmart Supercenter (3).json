@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "701 Av. Roberto H. Todd, San Juan, 00907, Puerto Rico",
+    "latitude": 18.447843,
+    "longitude": -66.07576399999999,
+    "rating": 4.2,
+    "ratingCount": 12332,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Discount supermarket",
+        "Toy store"
+    ],
+    "website": "http://www.walmartpr.com/",
+    "phoneNumber": "+1 787-641-5600",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKFyEYlmKPqCEnNjjJArMhB5sHMYHttU1d_CmPOu5vWScR2TWTE0xEcCot8vDio3Mgo4l-lX2K9qFKzZdh8LY29bS80QFOvupXKmguiz383DUOpQDXl2vWomLYpCtZym4MNKTHtopDbhA",
+    "cid": "4381144639929604413",
+    "fid": "0x8c036f3381fb8fe3:0x3cccf3d6749c593d",
+    "placeId": "ChIJ44_7gTNvA4wRPVmcdNbzzDw"
+}

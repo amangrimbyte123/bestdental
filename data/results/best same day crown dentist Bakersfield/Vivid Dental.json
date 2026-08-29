@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Vivid Dental",
+    "address": "4290 William Flinn Hwy #202, Allison Park, PA 15101",
+    "latitude": 40.576059199999996,
+    "longitude": -79.9541126,
+    "rating": 4.9,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.vividdentalpgh.com/",
+    "phoneNumber": "(412) 213-0075",
+    "openingHours": {
+        "Tuesday": "9 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKXt41sNqtPz6iwRpBkFMyRyh8M0t9wf7RpxYtVAECJXQ6zbiJNQ2zYPgYp7x32XxV1TL0HIApO8c_mYwx6un-p71Io7ZCegueUxALurII4MWKM3X2yYbKpTSYvRr8WZqEX7U",
+    "cid": "10644728104205884849",
+    "fid": "0x88348df74efeade9:0x93b9abd005cf1db1",
+    "placeId": "ChIJ6a3-TveNNIgRsR3PBdCruZM"
+}

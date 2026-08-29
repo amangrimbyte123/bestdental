@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Dentist Pittsburgh PA",
+    "address": "355 Fifth Ave, Pittsburgh, PA 15222",
+    "latitude": 40.4403572,
+    "longitude": -79.9988355,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(412) 200-7977",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CSTUk95vUu1bCT6Sybyozw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=15.487085&pitch=0&thumbfov=100",
+    "cid": "4934250667809681365",
+    "fid": "0x8834ee4e52490001:0x4479fad6ef87afd5",
+    "placeId": "ChIJAQBJUk7uNIgR1a-H79b6eUQ"
+}

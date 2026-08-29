@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Brooklyn Heights Dental",
+    "address": "44 Court St 8th Flr, Ste 808, Brooklyn, NY 11201",
+    "latitude": 40.6926676,
+    "longitude": -73.99115479999999,
+    "rating": 4.9,
+    "ratingCount": 540,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.brooklynheightsdental.com/",
+    "phoneNumber": "(718) 857-6639",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://booking.one.getdeardoc.com/?care_credit_merchant_id=5348120283164341&rwg_token=AE37R_iDwYxnnCv0mJT7kA_6bCHIC1u63nWn1Y927xeusmvOh55OMBybi1rcBf6xopmwdcLhhLoUUlLKUtO5LYS3Dj3oAkHddw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSeAap3MwtzF0YlWjsSmr3BWcnnqQpdPGlYPY93b7afTJJeo6eNsnbs7axai7ED0zhQH7LB09GU_Ot-JQ9kRhUVKDsx74VyUeL4i3yZBlrYY8xgVwFWX-J_ykQ9j72k5XNpswwEA",
+    "cid": "15457015309461084493",
+    "fid": "0x89c25a49020ec76f:0xd68259877833d94d",
+    "placeId": "ChIJb8cOAklawokRTdkzeIdZgtY"
+}

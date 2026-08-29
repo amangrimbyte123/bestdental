@@ -1,0 +1,34 @@
+{
+    "position": 4,
+    "title": "Northern Westchester Dental Care",
+    "address": "3505 Hill Blvd F, Yorktown Heights, NY 10598",
+    "latitude": 41.3267416,
+    "longitude": -73.80285769999999,
+    "rating": 4.9,
+    "ratingCount": 645,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "https://www.nwdentist.com/",
+    "phoneNumber": "(914) 245-3103",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/northernwestchesterdental/l,2612,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-RpCust3MCNCdqvnvYmLaVsMVFVhg0JzMeymu7zOiXophyTd1loIIq3G9_kQ7zdKnWSg9JDPjfKMUJy0iKMsQFod7GkqB31ANpQLD7Wd85FRXX9x1InDRltcpW5yDiiGykrRfkJ6Zzxjo",
+    "cid": "11479944506133934982",
+    "fid": "0x89c2b5d1a7c94ee7:0x9f50f4b4794f7386",
+    "placeId": "ChIJ507Jp9G1wokRhnNPebT0UJ8"
+}

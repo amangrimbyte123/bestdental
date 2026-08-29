@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart",
+    "address": "1220 Old Country Rd, Westbury, NY 11590",
+    "latitude": 40.7436213,
+    "longitude": -73.6007924,
+    "rating": 4.1,
+    "ratingCount": 10460,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3420-westbury-ny?veh=seo_loc",
+    "phoneNumber": "(516) 794-7280",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5mmMs2PGGUz2Efzc-Fu6dcF8-WssNMVWlrEyrQyVjhd5xwQ_lnV_RhI735ZrIWAW-yCJEMXysu6HvUpSSg-hLzLRFGjtFtNajhs9kfRswF61MR3x_iAxGwuBY0OG8EfdHa1xaEupytPSk",
+    "cid": "9794326967785176459",
+    "fid": "0x89c2874400000071:0x87ec707c10dd3d8b",
+    "placeId": "ChIJcQAAAESHwokRiz3dEHxw7Ic"
+}

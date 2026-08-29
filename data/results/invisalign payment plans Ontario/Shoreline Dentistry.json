@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Shoreline Dentistry",
+    "address": "11 Bronte Rd Unit 30, Oakville, ON L6L 0E1, Canada",
+    "latitude": 43.393976099999996,
+    "longitude": -79.7090134,
+    "rating": 4.9,
+    "ratingCount": 171,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "https://shoreline-dentistry.ca/",
+    "phoneNumber": "+1 905-827-6453",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "10 AM–4 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmidTXXLG5CToAzli0AsMm1OYun3K5qmHC1L97GH6S_8CO-f9ubzKnytCaoPv_73GvcUhdYaAiEP3srf4Up0nAYIfngIQuHDij4jJ2_CG55nLFSc_tvgPGLxo3hc0ZrZQV2mQr9",
+    "cid": "16758802648160257727",
+    "fid": "0x882b5e702faac58b:0xe8933a377077c6bf",
+    "placeId": "ChIJi8WqL3BeK4gRv8Z3cDc6k-g"
+}

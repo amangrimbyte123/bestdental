@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "8350 Shaver Rd, Portage, MI 49024",
+    "latitude": 42.1949882,
+    "longitude": -85.599327,
+    "rating": 3.7,
+    "ratingCount": 4351,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5280-portage-mi/?veh=seo_loc",
+    "phoneNumber": "(269) 323-2460",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrRuojeYlaJ5iWLsUJSNT2Of1v_mLgV8OjGl1jLPTu2spf8TUCeouuP0fCYnfq78c_08jiW_Yzi41QYQm7MetrmKeo3WQhAyfQppEVhz70siYSqm1ezou8cnYoHqzcNHUHu2immFzzr_sM",
+    "cid": "11022797934136551461",
+    "fid": "0x88179e2c135dda61:0x98f8d851df1e6825",
+    "placeId": "ChIJYdpdEyyeF4gRJWge31HY-Jg"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Liberty Dental",
+    "address": "2380 Sean St, Fremont, OH 43420",
+    "latitude": 41.3793617,
+    "longitude": -83.1192731,
+    "rating": 4.2,
+    "ratingCount": 21,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "phoneNumber": "(844) 595-1321",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbfzj-QsM5XUJahNPSx6txgapcsHnr6v3qMloMnBBxAx8Eh5lTqHtCuwFiOg-hpf7A5UMGp6zUTEntLsT_bLCEkBr082_vRcn3TvJh2mYovciGTfxrkRwY5JvHWF-M88fUh4dk",
+    "cid": "16350751604220728749",
+    "fid": "0x883bc79ee92d0faf:0xe2e989f43c3995ad",
+    "placeId": "ChIJrw8t6Z7HO4gRrZU5PPSJ6eI"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Krause Comprehensive Dental Care",
+    "address": "150 River Rd Suite J-2, Montville, NJ 07045",
+    "latitude": 40.8913715,
+    "longitude": -74.3700203,
+    "rating": 5,
+    "ratingCount": 174,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.kcdcmontville.com/",
+    "phoneNumber": "(973) 784-8979",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://yapiapp.io/sched/mp/?guid=9273BDA1-592A-42B5-B368-4C3647AC9E15"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKM2SNaGt7zseZmBYssDbpJEmfkaUi0Lmyviy02bu_jlWJnaLvpIcvnJLMR2u1vis2cuhyp_t_dpqUY_lnW4gSWcq-MctGKO-joWj0RCk6WKpMBmlFo7vqK3KJiVLheBMhNSfYtA",
+    "cid": "17509613847319296983",
+    "fid": "0x89c3064d7e1cbb8b:0xf2fea50633ba3bd7",
+    "placeId": "ChIJi7scfk0Gw4kR1zu6Mwal_vI"
+}

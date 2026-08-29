@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Emu Health",
+    "address": "83-40 Woodhaven Blvd, Glendale, NY 11385",
+    "latitude": 40.7021383,
+    "longitude": -73.8560234,
+    "rating": 4.3,
+    "ratingCount": 456,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "http://www.emuhealth.com/",
+    "phoneNumber": "(718) 850-4368",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://healow.com/apps/practice/test-facility-18825?v=2&locale=en",
+        "https://www.zocdoc.com/practice/emu-health-55022?LocIdent=96667&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_bQYs2q4orEGQrw6znmqTQR-lo_NAjfCTRZN0mSH94dcSbzyB-entity&rwg_token=AE37R_i3E8ZRykdbCnUFp_mTI0Hn2uAnk5nL3OpNL2n2xei7lsV33ZYEsksqRro9NlBWdY5MvMW7zHKqCMvRnoTvyfG8GUQpSA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlw8AStTq_qaWX6lOgLRqVOwrLW_mCI-f-tFDNEliEuha5XvmsHDfxDdsY7inaW-aY162_zA2U5urus6pEd_hhyINcgckqoFrbhRcEKQ34FkgWR7rlk-MkYx7BhrEKoL-SrFjnF",
+    "cid": "10353788962540196817",
+    "fid": "0x89c25e08d22a3d33:0x8fb00c34679193d1",
+    "placeId": "ChIJMz0q0ghewokR0ZORZzQMsI8"
+}

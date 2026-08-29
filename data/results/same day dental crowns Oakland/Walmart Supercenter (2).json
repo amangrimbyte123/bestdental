@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "1450 Johns Lake Rd, Clermont, FL 34711",
+    "latitude": 28.529973599999998,
+    "longitude": -81.7313511,
+    "rating": 3.9,
+    "ratingCount": 7503,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2695-clermont-fl/?veh=seo_loc",
+    "phoneNumber": "(352) 243-6151",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXBrnRIZEnZR95o44zzkNF6nrqeXYzpMpHl-iNFLAUxf_D-auG79mX8fFNFZ8idwUT_y216h0muwtuvo7qzaeXJ0KxBpPkHmt-fk8Y_8u-NVXySunkt08DjjGXsTGK7qGPRnOj",
+    "cid": "354118886407159727",
+    "fid": "0x88e78f2725bb9a01:0x4ea1540408e3faf",
+    "placeId": "ChIJAZq7JSeP54gRrz-OQEAV6gQ"
+}

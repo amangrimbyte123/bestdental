@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Happy Smiles",
+    "address": "Mar 9-4, 77506 Cancún, Q.R., Mexico",
+    "latitude": 21.1506524,
+    "longitude": -86.8240682,
+    "rating": 4.8,
+    "ratingCount": 73,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "+52 998 361 7767",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkj4qOjua7vdntivSiM8oPqQuBObih_V3mrY_28opdxTT_il4JrPK7g_u9h_4HQVdsGz-8JtlaT5pWA65Ef-RyL80AfpffVh0GtvmBZz1RuOz1KPfzUCTn4fpnF6VrzcnsyIylVzA",
+    "cid": "4425140855950072655",
+    "fid": "0x8f4c2b8da332efc9:0x3d694229bff8db4f",
+    "placeId": "ChIJye8yo40rTI8RT9v4vylCaT0"
+}

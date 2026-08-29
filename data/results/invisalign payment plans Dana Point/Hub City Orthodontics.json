@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Hub City Orthodontics",
+    "address": "1118 Klick Way, Hagerstown, MD 21742",
+    "latitude": 39.6534444,
+    "longitude": -77.6901859,
+    "rating": 4.9,
+    "ratingCount": 272,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://wilsonortho.net/",
+    "phoneNumber": "(301) 733-5230",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjtj8Dir2YxwJMt0CtZXtIAWZNsJguHUqzo34wixGEn8sVFGbAZvBo0lrLGlB8jX-wV1fSUlmACff0zE7yZpnIEA7rpfCqbI-i2tC-N2rFvDZgyHFPKfabedNeAVp-qOXlke5l",
+    "cid": "949370847450831928",
+    "fid": "0x89c9932d25413a25:0xd2cd7c17a6b1c38",
+    "placeId": "ChIJJTpBJS2TyYkROBxresHXLA0"
+}

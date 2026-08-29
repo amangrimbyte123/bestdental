@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Midtowne Dentistry and Sleep",
+    "address": "555 Mid Towne St Ste 104, Grand Rapids, MI 49503",
+    "latitude": 42.971638,
+    "longitude": -85.654285,
+    "rating": 4.9,
+    "ratingCount": 176,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Sleep clinic"
+    ],
+    "website": "https://midtownedentistry.com/",
+    "phoneNumber": "(616) 784-9150",
+    "openingHours": {
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hello.chatnow.live/MidtowneSmilesPC"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpnaiU4P8yn0C_VesDAKlB_S0TdT7pGeahKVnGLx7L6sulU2vAgp2ckFDXnM3aR8_Lj_Iark8dLZ9hDnHpYw_0NIyXImTcZxd55BNCLnGTdz5YtyIDezNkFRmPXu2pB-Dwx8Y_",
+    "cid": "17816873186135610622",
+    "fid": "0x8819aeacf75fdd4b:0xf7423fc3d3cb94fe",
+    "placeId": "ChIJS91f96yuGYgR_pTL08M_Qvc"
+}

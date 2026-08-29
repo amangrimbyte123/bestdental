@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Taylor Dental Care",
+    "address": "2 Victory Blvd, Poquoson, VA 23662",
+    "latitude": 37.1247253,
+    "longitude": -76.3926209,
+    "rating": 4.9,
+    "ratingCount": 907,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.taylordentalcare.net/",
+    "phoneNumber": "(757) 868-9334",
+    "openingHours": {
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBLLQFJOZXYCeeMqQ4LnMhIHDceEG7NjvvPURDvgXP-BgY2CLIOeTDOuABG6KbmX7NN9Xo7Ax34aXHq5Xco2wdWk2PC1HpOrIZEjj3VZUaAqHnjXaHE2zaRqiXODyTuYmEgjA",
+    "cid": "14482406264795238687",
+    "fid": "0x89ba811468e16f35:0xc8fbd7c44a03111f",
+    "placeId": "ChIJNW_haBSBuokRHxEDSsTX-8g"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Riversbend Dental",
+    "address": "6270 Rivers Bend Dr, Maineville, OH 45039",
+    "latitude": 39.343700399999996,
+    "longitude": -84.219865,
+    "rating": 4.8,
+    "ratingCount": 868,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.riversbenddental.com/",
+    "phoneNumber": "(513) 494-0333",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXtpLrRGCkYU2OS_ilEoCyzfLKbrw_i3pbox1kPc5GkPE6ofp7oq8u6f9MtwaTNJuVTy91OnZpx1ucK200236eyvDELenW3JfXTiXfCSyipiXHIKL8M14_gj69_PGA_IO0dECZ3BDB-tcv",
+    "cid": "9224422030426846709",
+    "fid": "0x8840f77d1ea743ed:0x8003baf6ade135f5",
+    "placeId": "ChIJ7UOnHn33QIgR9TXhrfa6A4A"
+}

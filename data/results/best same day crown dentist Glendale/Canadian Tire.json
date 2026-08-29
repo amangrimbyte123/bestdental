@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Canadian Tire",
+    "address": "300 Glendale Ave, St. Catharines, ON L2T 2L5, Canada",
+    "latitude": 43.1347792,
+    "longitude": -79.2177203,
+    "rating": 4,
+    "ratingCount": 1452,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Auto parts store",
+        "Garden center",
+        "Home goods store",
+        "Home improvement store",
+        "Oil change service",
+        "Party store",
+        "Sporting goods store",
+        "Tire shop"
+    ],
+    "website": "https://www.canadiantire.ca/en/store-details/on/st-catharines-s-on-145.html?utm_source=google&utm_medium=lss&utm_content=145",
+    "phoneNumber": "+1 905-227-7481",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–7 PM",
+        "Sunday": "8 AM–7 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1ajc1aNmFpWTIuBBpimvUG971qZSLgeLSiDwvdqQo0qyCCS4HHi0Ve3PtMYgv8th2BpJ1kaX9Alq0OIf1Oj5ZZx6bCmmea1AQB7_xs-UGW9FY8FEJ0URAiDjG39OEwLKmPgbKq8kOo31u",
+    "cid": "2151256369735839934",
+    "fid": "0x89d3501979410dd5:0x1ddacc453ae6b0be",
+    "placeId": "ChIJ1Q1BeRlQ04kRvrDmOkXM2h0"
+}

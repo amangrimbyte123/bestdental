@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Jack and Jill of America, Inc.",
+    "address": "1930 17th St NW, Washington, DC 20009",
+    "latitude": 38.9167424,
+    "longitude": -77.0387142,
+    "rating": 4,
+    "ratingCount": 2,
+    "type": "Corporate office",
+    "types": [
+        "Corporate office",
+        "Non-profit organization"
+    ],
+    "website": "https://www.jackandjillinc.org/",
+    "phoneNumber": "(202) 667-7010",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9nWCK66nVA1OW105IuejvZB3zgL4YllHleJYH9xE7WDJeRAj76dmkcZy4HhPKmhlzQtIYtW7wG-ExUDWy_c8zYSEAePT3JlQgjbrvC6JJFquA8PaSO6hyO6B-Xl4vwrwA-Lzrig",
+    "cid": "11197920457480731474",
+    "fid": "0x89b7b7c35313a2d7:0x9b670153b337fb52",
+    "placeId": "ChIJ16ITU8O3t4kRUvs3s1MBZ5s"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "University Avenue Dental",
+    "address": "800 W University Ave, Muncie, IN 47303",
+    "latitude": 40.197813599999996,
+    "longitude": -85.3947685,
+    "rating": 5,
+    "ratingCount": 319,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drgregpyle.com/",
+    "phoneNumber": "(765) 288-6121",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/drgregpyle"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGYWwmRob0PXaHX6cv3h7uA_KxbpUN-VslVa8I_VzAzC-DSP6qUpE1YM2yrs3X2sYt3zfM9aum45SraaqJOjQzToXhlN2XV07oDUd4IkwcZprVMaghbl_q7-34wE7ygxY6_pcqVQ",
+    "cid": "13866884777145918712",
+    "fid": "0x88153d9f8ef7a78b:0xc071123c230de4f8",
+    "placeId": "ChIJi6f3jp89FYgR-OQNIzwSccA"
+}

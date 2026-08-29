@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "2555 W 79th St, Bloomington, MN 55431",
+    "latitude": 44.859513799999995,
+    "longitude": -93.31136289999999,
+    "rating": 4.1,
+    "ratingCount": 953,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bloomington-79th-and-penn/5",
+    "phoneNumber": "(952) 888-7701",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1XQZ5Ke-_TM_7rubfZIumzKFp1C-_ihd5V5YQm7AIMS1rnQfbiTrhHqBukXevjLCaNHBVOPOobZjKo25saLTVPUfdsfsUTmWzmRPGvy1Ort_bs2JfX_WidumsqziqXbblWh29",
+    "cid": "2820580094994725596",
+    "fid": "0x87f6243924412969:0x2724b6a6feb2badc",
+    "placeId": "ChIJaSlBJDkk9ocR3Lqy_qa2JCc"
+}

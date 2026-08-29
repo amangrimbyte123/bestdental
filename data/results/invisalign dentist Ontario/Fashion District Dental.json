@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Fashion District Dental",
+    "address": "396 Richmond St W, Toronto, ON M5V 1X6, Canada",
+    "latitude": 43.6481,
+    "longitude": -79.3953772,
+    "rating": 5,
+    "ratingCount": 235,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.fashiondistrict.dental/",
+    "phoneNumber": "+1 416-477-7760",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.fashiondistrict.dental/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrurwuetVmVQ-CqcDRTRhH102Ab3ifTZVtx9HFgUdMSH5kadc3sTndDEGs71DjnaUlthkGtyRw6SDBRBpOOuHcXOltCNxG747kFhr7RlOMVe27W12fir59tXE1S6xGINHRQ5RBTkPbXg5E",
+    "cid": "15402636282529862597",
+    "fid": "0x882b35cc6724758d:0xd5c12817a0bc53c5",
+    "placeId": "ChIJjXUkZ8w1K4gRxVO8oBcowdU"
+}

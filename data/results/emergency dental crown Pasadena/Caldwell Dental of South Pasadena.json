@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Caldwell Dental of South Pasadena",
+    "address": "933 Oleander Way S Ste 6, St. Petersburg, FL 33707",
+    "latitude": 27.7591486,
+    "longitude": -82.7330429,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://rachelcaldwelldental.com/",
+    "phoneNumber": "(727) 343-9134",
+    "openingHours": {
+        "Thursday": "9 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=1jcJQ5Ka_GfJZF0frVl2Lg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=307.856&pitch=0&thumbfov=100",
+    "cid": "15884758728307283171",
+    "fid": "0x88c2e3775f303f1b:0xdc71ffe6ff8a94e3",
+    "placeId": "ChIJGz8wX3fjwogR45SK_-b_cdw"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "1st Family Dental of Addison",
+    "address": "120 E Lake St, Addison, IL 60101",
+    "latitude": 41.9313454,
+    "longitude": -87.9853373,
+    "rating": 4.4,
+    "ratingCount": 283,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://1stfamilydental.com/locations",
+    "phoneNumber": "(630) 833-8888",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal.carestack.com/?dn=1fd&ln=4015/#/online-appointments",
+        "https://onlineappointment.carestack.com/?dn=1fd&ln=4015&rwg_token=AE37R_iGe-KeI8fFv3waICDSnNmGQ_nSvf-tysRBkAU5M26B68i9IHuULVfJgQzPTziKqHxipA-B4eC8n27DAOE7iKPfCixKWszBHEHuoys8elGkJvLzLLs%3D#/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7E2B0t0Dtq20NTCNy-g3b7DvKjw18jmdCO_8ezfDcsGUtdqG25eVTE1n3bxmvyMUdaTVG_ko7cqTWZECBf9_2cwcHNsu9cjOMKHqrksyxYuVqtGohmSexb-yfKL6VgTWtHE87KA",
+    "cid": "8267520101655226372",
+    "fid": "0x880fb2ee2ea6dcc7:0x72bc21bab08fa804",
+    "placeId": "ChIJx9ymLu6yD4gRBKiPsLohvHI"
+}

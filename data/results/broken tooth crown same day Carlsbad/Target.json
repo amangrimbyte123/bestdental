@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "3800 Lexington Ave N, Shoreview, MN 55126",
+    "latitude": 45.056359099999995,
+    "longitude": -93.14406389999999,
+    "rating": 4.2,
+    "ratingCount": 999,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/shoreview/619",
+    "phoneNumber": "(651) 486-0048",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbYQyMsMv3xTApRv8T6pAzESi-hP6-nNt1fJnJ61kEmPs4c34c9_WWxVcAn8WylH__ytdSmVFNlfnpEhp1eYZ-_azNo-Z2vuHvj6vhGjVBP_Z3kkqIfSD3bDxv4OrogpF1VrEk",
+    "cid": "2222971678956820000",
+    "fid": "0x52b329a6ed18d465:0x1ed994f6d5f99620",
+    "placeId": "ChIJZdQY7aYps1IRIJb51faU2R4"
+}

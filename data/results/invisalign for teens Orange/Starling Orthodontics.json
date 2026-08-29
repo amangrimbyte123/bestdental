@@ -1,0 +1,34 @@
+{
+    "position": 4,
+    "title": "Starling Orthodontics",
+    "address": "1177 Old Hickory Blvd Ste 201, Brentwood, TN 37027",
+    "latitude": 36.0390549,
+    "longitude": -86.8141603,
+    "rating": 5,
+    "ratingCount": 348,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "https://www.starlingorthodontics.com/",
+    "phoneNumber": "(615) 507-1660",
+    "openingHours": {
+        "Thursday": "7 AM–4:30 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM",
+        "Tuesday": "7 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.starlingorthodontics.com/contact"
+    ],
+    "cid": "12690922344692995293",
+    "fid": "0x88647b51ad1b9c51:0xb01f36a2137e54dd",
+    "placeId": "ChIJUZwbrVF7ZIgR3VR-E6I2H7A"
+}

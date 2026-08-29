@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Orthodontistes Lemay",
+    "address": "91 Rue Peel bureau 100, Sherbrooke, Quebec J1H 4J9, Canada",
+    "latitude": 45.400951,
+    "longitude": -71.8947985,
+    "rating": 3.4,
+    "ratingCount": 24,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.ortholemay.com/",
+    "phoneNumber": "+1 819-822-4434",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxhx_iqHHrgv-wKiLS8f_eImM16zT55kJbcO4zRfOYf67c0oklIRRp81Thx0e2dbOYUNv8muucu2ZpZdoERs49oJnN0OpRE5rb2UzPmWyRVlST3iIWoTVQR6hLKfhdiNxe7Xd2Xg",
+    "cid": "17450113077027797269",
+    "fid": "0x4cb7b30e1efaaf3d:0xf22b41638ea3f915",
+    "placeId": "ChIJPa_6Hg6zt0wRFfmjjmNBK_I"
+}

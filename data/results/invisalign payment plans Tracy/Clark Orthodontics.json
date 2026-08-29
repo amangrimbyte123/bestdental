@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "Clark Orthodontics",
+    "address": "5555 Roanoke Trail, Tallahassee, FL 32312",
+    "latitude": 30.5469343,
+    "longitude": -84.2273601,
+    "rating": 4.8,
+    "ratingCount": 250,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://clarkorthotally.com/",
+    "phoneNumber": "(850) 385-2822",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJh1pej_pxPhmiJyopKTHIK1wsM8SahEM4f96En5sBKXr6HDA3tcrLCg4a0PCYian_vluliLAcPSChowOOjM22-W29wuQ6yljzvU9P8TWVCTN_yQC83Ywo_96UWG9iFrBtk8OhO9e5Fx5j",
+    "cid": "8064479739382391373",
+    "fid": "0x88ec58b45fc18d25:0x6feac9987438e24d",
+    "placeId": "ChIJJY3BX7RY7IgRTeI4dJjJ6m8"
+}

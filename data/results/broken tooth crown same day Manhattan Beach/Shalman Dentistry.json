@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Shalman Dentistry",
+    "address": "44 W 10th St #1A, New York, NY 10011",
+    "latitude": 40.734107099999996,
+    "longitude": -73.9975225,
+    "rating": 5,
+    "ratingCount": 321,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.shalmandentistry.com/",
+    "phoneNumber": "(212) 658-1093",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/e2089b66-1c1e-4c03-9d10-dc59bf078a29/request-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnO-mQ3wRKGAr2sHLYajZ66fH0ri1xBkF7dOmJd3Xd3tYKkDHpmFAlyiqUJYM22YiaWpwx9wxnOeilEwPsXRmbpg1tiGpBCGcJccI9-MCqdbS_KlQI2uXLH12INsDUt9lw_4FnM",
+    "cid": "3907808564209914174",
+    "fid": "0x89c259971db0b4d3:0x363b532f47f6113e",
+    "placeId": "ChIJ07SwHZdZwokRPhH2Ry9TOzY"
+}

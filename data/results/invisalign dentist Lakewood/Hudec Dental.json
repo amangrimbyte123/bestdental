@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "Hudec Dental",
+    "address": "12409 Lorain Ave, Cleveland, OH 44111",
+    "latitude": 41.4599663,
+    "longitude": -81.7743169,
+    "rating": 4.6,
+    "ratingCount": 751,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hudecdental.com/",
+    "phoneNumber": "(216) 252-6622",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/hudec-dental-lorain/g/google-schedule-link?rwg_token=AE37R_hP18DvCTAIJuQwddZpIpIFMN1qEvFyHGwP6ehpejyzBYZEzU2f-HMp1qZdkTJrUqkcB3lwO3-fPJrd9YsyarRydbr-kw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPhrXMGWdhHuCJ7ppFJXzu2ypx0oV0NXsIiBCmwxGjzNfhwf83jvf7Fly_k8xX4T_GYea6HPVqg9OV5_YDaz0oP6_4CrbR4qcb7BpCY4M8Drwgs_8mvZpjkfKPnOnejFiGSVY",
+    "cid": "16898509777704474619",
+    "fid": "0x8830ee06940cdbb9:0xea83911c558a57fb",
+    "placeId": "ChIJudsMlAbuMIgR-1eKVRyRg-o"
+}

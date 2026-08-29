@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Better Living through Dentistry",
+    "address": "125-10 Queens Blvd STE 219, Kew Gardens, NY 11415",
+    "latitude": 40.7120769,
+    "longitude": -73.8264327,
+    "rating": 4.9,
+    "ratingCount": 365,
+    "type": "Periodontist",
+    "types": [
+        "Periodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.betterlivingdentistry.com/",
+    "phoneNumber": "(718) 263-5991",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.nexhealth.com/appt/BLTdentistry/",
+        "https://nexhealth.info/book/appt/BLTdentistry?lid=224&rwg_token=AE37R_ij920Lmy6rU5zcpRwaAg2Rdpylj-HNzFk_-kTG_VbzRqe_zLMkMGO3jpsIGn1UCvtKZu8C4QYOSFTNjf4RkNHxWfttOA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkq-T6yhdyO78PSKDPlW2vexH2IKdPecp1lbJCJr7Lv5PFEyuJLsTW93LM0mQCJYsgJJQZL0vWmcl44YW8AJk5XWWbHuD3t9McKTvmXv5v_gLEawCaJslXot1DLqm5xpzG6DDzNcAtrfb3p",
+    "cid": "15539793537294082461",
+    "fid": "0x89c260bd9c0e5b85:0xd7a86fe38953219d",
+    "placeId": "ChIJhVsOnL1gwokRnSFTieNvqNc"
+}

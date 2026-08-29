@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "1180 Carl D Silver Pkwy, Fredericksburg, VA 22401",
+    "latitude": 38.2999624,
+    "longitude": -77.5132679,
+    "rating": 4.1,
+    "ratingCount": 361,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/fredericksburg/772",
+    "phoneNumber": "(540) 786-6800",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-wShPvT1U_8T1dMOq3B9YgiLMGsRdhG7gVeYOR63rmqw2wamu9HCbUjQvuXuPkMsLtiLnR9B-RNy-GH1y0BU_zXOaYnBB6LlH3vFN0YNykfC3WCSxMblW4VhgHSNGPHPDuChoy9ZXdGFC",
+    "cid": "5334793629920624463",
+    "fid": "0x89b6c1ca6aaa99a5:0x4a08fe8a9d6f7f4f",
+    "placeId": "ChIJpZmqasrBtokRT39vnYr-CEo"
+}

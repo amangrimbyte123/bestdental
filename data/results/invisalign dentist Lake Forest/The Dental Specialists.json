@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "The Dental Specialists",
+    "address": "25 Lake St N Ste 110, Forest Lake, MN 55025",
+    "latitude": 45.2796263,
+    "longitude": -92.98464659999999,
+    "rating": 4.2,
+    "ratingCount": 10,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.thedentalspecialists.com/location/forest-lake/",
+    "phoneNumber": "(763) 767-9119",
+    "openingHours": {
+        "Thursday": "7 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3:30 PM",
+        "Tuesday": "7 AM–3:30 PM",
+        "Wednesday": "7 AM–3:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HZA3sWJeXWLspA6QUxinXQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=277.48135&pitch=0&thumbfov=100",
+    "cid": "12685062518862725574",
+    "fid": "0x52b2e724b2876f67:0xb00a65270e6f41c6",
+    "placeId": "ChIJZ2-HsiTnslIRxkFvDidlCrA"
+}

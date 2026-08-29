@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Blue Dental Studio",
+    "address": "9251 W Flagler St B107, Miami, FL 33174",
+    "latitude": 25.7702715,
+    "longitude": -80.3462654,
+    "rating": 4.9,
+    "ratingCount": 620,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.bluedentalstudio.com/",
+    "phoneNumber": "(786) 634-1072",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bluedentalstudio.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbBNd3FfUm_-OIObtWN5Etb4F0cn8hjGGdAnwkSb-LwYLy8zphtb2cddtj7p5Ib9hWPwUKUDkZgjYklP5Gl2QNBrYhPt_qG89h6oevX3duIyq2jW3QwBCMaGp1UNyKloe_5-5T",
+    "cid": "7559333946587014471",
+    "fid": "0x88d9b9721447a46d:0x68e8262c60dee547",
+    "placeId": "ChIJbaRHFHK52YgRR-XeYCwm6Gg"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "790 Schillinger Rd S, Mobile, AL 36695",
+    "latitude": 30.674212899999997,
+    "longitude": -88.2287109,
+    "rating": 4.3,
+    "ratingCount": 833,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mobile-west/1376",
+    "phoneNumber": "(251) 607-0265",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKXwkuTII0t9fVoqa5rxYM6jzwS3Y_cPXTNseRnFgtBWQzn0H-jWG7bGzyFDOp13USzf5XipCFcG39uDehHBk9Oy2SsAfVFmYNkB5_IHLY2-1dGPLcpmgk0B9Q7u4jyBORpKZt",
+    "cid": "12423513405476848520",
+    "fid": "0x889bb23fa99dea5b:0xac692f9ea3c04388",
+    "placeId": "ChIJW-qdqT-ym4gRiEPAo54vaaw"
+}

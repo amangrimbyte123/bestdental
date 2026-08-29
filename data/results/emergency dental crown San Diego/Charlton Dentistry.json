@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Charlton Dentistry",
+    "address": "230 James St S, Hamilton, ON L8P 3B3, Canada",
+    "latitude": 43.249683399999995,
+    "longitude": -79.8724323,
+    "rating": 4.8,
+    "ratingCount": 212,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://charltondentistry.com/",
+    "phoneNumber": "+1 289-389-9199",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://charltondentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQMkZp7TDq3jtxjLFVzVu2NAspycBDxdmxoYfqysV6FCbkIQ4iC78aaR1VOPZ-6698XJGU1DfbZ0XW9SJq_QZT3kGCIqA73zAFWkaE8de86nA0we9vA1X2Jk0KIDhIX4ypCJdnYIMG-FNW",
+    "cid": "3269133856280831722",
+    "fid": "0x882c9b9e68a32c67:0x2d5e4bebf2d266ea",
+    "placeId": "ChIJZyyjaJ6bLIgR6mbS8utLXi0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Riverside Dental",
+    "address": "8636 US-27, Butler, KY 41006",
+    "latitude": 38.770357499999996,
+    "longitude": -84.3517813,
+    "rating": 5,
+    "ratingCount": 187,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.riversidedentalky.com/",
+    "phoneNumber": "(859) 472-3395",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlc6lwfoBOYlgbGRR3sj2E09k472RigALf4q00dfn9P6QSPADCauvWPe1j_do2pFqua4l-hqeG2YYBHY17wQlXAJ0trNt9d-zdqEkPgPKFtI5jjgkyRbbYhdN5rM38LIFZl3fU1",
+    "cid": "10651828035574334688",
+    "fid": "0x49b8774c9dd54271:0x93d2e5299cf484e0",
+    "placeId": "ChIJcULVnUx3uEkR4IT0nCnl0pM"
+}

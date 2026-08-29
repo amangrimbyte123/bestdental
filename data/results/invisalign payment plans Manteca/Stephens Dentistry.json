@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Stephens Dentistry",
+    "address": "1560 Sherman Ave #902, Evanston, IL 60201",
+    "latitude": 42.0459327,
+    "longitude": -87.6822306,
+    "rating": 4.9,
+    "ratingCount": 306,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://stephensdentistry.com/",
+    "phoneNumber": "(847) 396-9838",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.stephensdentistry.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYLa_yPMBL391vapKbnaIkhp6Q5Qk12q0FTPTduIt7kcf54Xx31X2vYFtlAGzuN7ait197nFFJU7ycXV15e9ysuAUZ9-s7AThZfbYgpGkhsq5TvvRQ_6BJVq0_lzuvNTI9evI",
+    "cid": "3325703450264844261",
+    "fid": "0x880fd00dee443525:0x2e2745aaed53b7e5",
+    "placeId": "ChIJJTVE7g3QD4gR5bdT7apFJy4"
+}

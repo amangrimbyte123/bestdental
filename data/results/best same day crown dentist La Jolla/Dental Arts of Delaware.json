@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "Dental Arts of Delaware",
+    "address": "1 Centurian Dr Ste 213, Newark, DE 19713",
+    "latitude": 39.695902,
+    "longitude": -75.65692229999999,
+    "rating": 4.9,
+    "ratingCount": 1000,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "http://dentalartsofdelaware.com/",
+    "phoneNumber": "(302) 998-6300",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://dentalartsofdelaware.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpkIpy2mTEwT25ayj2-AozXpGmPw8WRkiohrFb_LJhnQhgU6XQSyoW88t3_LTffsd359v_jAIBVKH-5AothHax0nGOEWKOPjxBCuYNE2kZ3hHOYE6Rlxsr0znsG9HxCH5qZobQ",
+    "cid": "14823467419175013758",
+    "fid": "0x89c7010624645dfd:0xcdb789146380cd7e",
+    "placeId": "ChIJ_V1kJAYBx4kRfs2AYxSJt80"
+}

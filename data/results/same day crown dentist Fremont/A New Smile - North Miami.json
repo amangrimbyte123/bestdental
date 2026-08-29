@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "A New Smile - North Miami",
+    "address": "12535 W Dixie Hwy, North Miami, FL 33161",
+    "latitude": 25.8908809,
+    "longitude": -80.1858572,
+    "rating": 5,
+    "ratingCount": 329,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.anewsmiledentalcenter.com/",
+    "phoneNumber": "(305) 531-1633",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/a-new-smile-dentistry?location_id=7457&rwg_token=AE37R_jCo_JuKh17sKmujABXGg095GjnSDBkZ7lffRCflSZVpVaXt0zGts6-mZgyKhLlZ_RcjQgVcelnQ2awIcKFoO_X3Jgmdg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGYfE6c8wuTbHX-2Orolz_t4Ic-xCeVqjzCkQ0Xhy-TlL52CvhejT8GI5sVzlQbNBONgeD6cjgDaGhbcH4beJz_vqxkrPvRuMZf1-M7g5B1k70b0zg8dbT-DfZpETfAx_f0slY",
+    "cid": "7550191556769663047",
+    "fid": "0x88d9b36f1f27b49b:0x68c7ab37df68c847",
+    "placeId": "ChIJm7QnH2-z2YgRR8ho3zerx2g"
+}

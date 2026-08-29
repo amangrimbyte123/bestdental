@@ -1,0 +1,40 @@
+{
+    "position": 14,
+    "title": "Anderson Family Dental",
+    "address": "7215 W Rawson Ave, Franklin, WI 53132",
+    "latitude": 42.9155315,
+    "longitude": -88.0046662,
+    "rating": 4.6,
+    "ratingCount": 436,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.andersondds.com/",
+    "phoneNumber": "(414) 425-2900",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/AndersonFamilyDental?lid=11287&rwg_token=AE37R_g8nt1NbdiJftfw37V3DkStohBvi5J7Pk_OUJRZaQ0bYaO0DsOBVK90WpvYzyLbiLhhuphQ0EuVggRdcHyzLGu2bscZ6g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnOoy3yHqPukYP-JoWTNnEe_A1gZeKcgAEtAOtCsFxjyOYxsdadd1jIYcPotXf9Fo_ntoopV31o7449Mz_QjAGsD0rkdenI3ZYDr-h9bWil1oy7GM7HtWOJCaRJFPuyIppMBEJI",
+    "cid": "6215347471423826955",
+    "fid": "0x88051208f40ec0a7:0x564159984dd6ec0b",
+    "placeId": "ChIJp8AO9AgSBYgRC-zWTZhZQVY"
+}

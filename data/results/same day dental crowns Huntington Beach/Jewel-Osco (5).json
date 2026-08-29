@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Jewel-Osco",
+    "address": "1655 E 95th St, Chicago, IL 60617",
+    "latitude": 41.7203069,
+    "longitude": -87.5828702,
+    "rating": 4.1,
+    "ratingCount": 2734,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Deli",
+        "E-commerce service",
+        "Florist",
+        "Grocery delivery service",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://local.jewelosco.com/il/chicago/1655-e-95th-st.html",
+    "phoneNumber": "(773) 731-9086",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkc88c1_duxZFshvaj6imHKGR6tHnPbImk17MRi8TPCYfw6slh0oSp9KNTUzquc3F4Rcz05aBe2CUaXI1z34UAyAQ303OHzYG3aeeRelFn5ImYqQrUwpLWy4AVkrZ-3ZNMJRr7YYb39ZHeV",
+    "cid": "4756435625774562359",
+    "fid": "0x880e2633c59e0221:0x420241003f4e3c37",
+    "placeId": "ChIJIQKexTMmDogRNzxOPwBBAkI"
+}

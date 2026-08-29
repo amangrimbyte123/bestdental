@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "1785 Cobb Pkwy SE, Marietta, GA 30060",
+    "latitude": 33.909960999999996,
+    "longitude": -84.4886219,
+    "rating": 3.9,
+    "ratingCount": 7626,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1181-marietta-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 955-0626",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLgU7SEjc0Ya1Y_P28OpmKOC-F7uoWh60u-bDz5a2t2PpAvIbwO4GO6sID-OfxNySgfvGpNMKvuFvkuUcWoQpd7P1tgcNb_4RNXTm_YLsYEi4B5bs_wYjx3jAhhnziG74MXG8KhA",
+    "cid": "3743842124350121479",
+    "fid": "0x88f51110657e70e9:0x33f4cc938d086607",
+    "placeId": "ChIJ6XB-ZRAR9YgRB2YIjZPM9DM"
+}

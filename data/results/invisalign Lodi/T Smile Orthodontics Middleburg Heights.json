@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "T Smile Orthodontics Middleburg Heights",
+    "address": "19053 Bagley Rd Suite1, Middleburg Heights, OH 44130",
+    "latitude": 41.3716211,
+    "longitude": -81.8351021,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.tsmileorthodontics.com/",
+    "phoneNumber": "(440) 243-9575",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "cid": "16673473782297475084",
+    "fid": "0x8830eb7192f40997:0xe7641410ada1380c",
+    "placeId": "ChIJlwn0knHrMIgRDDihrRAUZOc"
+}

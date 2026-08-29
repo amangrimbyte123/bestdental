@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Davidson Orthodontics",
+    "address": "401 N Great Neck Rd #122, Virginia Beach, VA 23454",
+    "latitude": 36.8462323,
+    "longitude": -76.0494185,
+    "rating": 5,
+    "ratingCount": 1343,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.davidsonorthodontics.com/",
+    "phoneNumber": "(757) 962-2499",
+    "openingHours": {
+        "Thursday": "8 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3:30 PM",
+        "Tuesday": "8 AM–3:30 PM",
+        "Wednesday": "8 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://davidsonorthodontics.com/request-a-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNZHMKIFeYVtlIRnvuk2rgWeyqG9YRcPxO8HxPGuLc2OXGyaeoRhc20pQWJMokjMSA5IbYjNY7mXpavpsFdK5YHLjMVb31sGTDDse0E3lP0FAcoVDcCTwV8DqsonACRORbGSpKWA",
+    "cid": "10334111942975209297",
+    "fid": "0x89baeafaf29d1dfd:0x8f6a240f4628bf51",
+    "placeId": "ChIJ_R2d8vrquokRUb8oRg8kao8"
+}

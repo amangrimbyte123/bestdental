@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "300 6th Ave W, Monroe, WI 53566",
+    "latitude": 42.609493099999995,
+    "longitude": -89.6635343,
+    "rating": 3.8,
+    "ratingCount": 1910,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/802-monroe-wi/?veh=seo_loc",
+    "phoneNumber": "(608) 325-7701",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlL4mXN5_vIkv7CnM2CBRqcqQ1MHww5s60JPVluZpRtGhek0Nyd-fZdcBw7509k2Lm6927O6J5yjpwVUQL1EBueXHm-MxcrjKuZNNMEwn8PFKtHWXot1xCOzUuPqytomGwgC38uzg",
+    "cid": "9075537083892164735",
+    "fid": "0x8807de600c6d37dd:0x7df2c8e4bf46e87f",
+    "placeId": "ChIJ3TdtDGDeB4gRf-hGv-TI8n0"
+}

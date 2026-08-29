@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "6600 Springfield Mall, Springfield, VA 22150",
+    "latitude": 38.7758123,
+    "longitude": -77.17399329999999,
+    "rating": 3.7,
+    "ratingCount": 785,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/springfield/1416",
+    "phoneNumber": "(703) 921-0220",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsTw4KEWIPnMsf80X3ZTyIPXKCBm7dMh-0q7oyyv73FHRLzw7PolZDPuL8cZcIQrrWpcw_baMkzKE-ivBgNZGrEfU0z_TDHW-JL3DjOZVnzHyfaYgKhpKiZ3H5c06fyD56fOk",
+    "cid": "11354607193886728881",
+    "fid": "0x89b7ad5f96d5932f:0x9d93ab1563b6a2b1",
+    "placeId": "ChIJL5PVll-tt4kRsaK2YxWrk50"
+}

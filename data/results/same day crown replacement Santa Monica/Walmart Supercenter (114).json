@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "13245 Lee Hwy, Bristol, VA 24202",
+    "latitude": 36.6348939,
+    "longitude": -82.12430069999999,
+    "rating": 4.1,
+    "ratingCount": 5292,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2089-bristol-va/?veh=seo_loc",
+    "phoneNumber": "(276) 466-0290",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnoEkqEXm722R_21EDKiFvd5fHEeRJgSqj8e7ni6pgYMW9G-ch-msPPchWofw1eRFMQ29Vl5y_GLDUSf88CHQ3gV_KdpTYbqayI07qUmoChpKeyZtNLnt9aNi6nES_Ya_-HP3Y7Q",
+    "cid": "5902002616138602121",
+    "fid": "0x8850738bd5907679:0x51e8201bf65e1689",
+    "placeId": "ChIJeXaQ1YtzUIgRiRZe9hsg6FE"
+}

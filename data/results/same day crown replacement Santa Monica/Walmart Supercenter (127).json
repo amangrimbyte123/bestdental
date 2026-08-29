@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "200 Dutch Meadows Ln, Glenville, NY 12302",
+    "latitude": 42.8417369,
+    "longitude": -73.94443199999999,
+    "rating": 3.8,
+    "ratingCount": 4472,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2874-glenville-ny/?veh=seo_loc",
+    "phoneNumber": "(518) 344-7035",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYYOOLgD5g45PD9vmznYFj0_30lnIEYKya_Zl-JNJz-PELzW1LCpkxHPy5icd1APNKeqjsS2IsbwMzfHvvLBg4DnMYMhegpIOqaN8cUsjlGZbsCoUCcjsl21mlGSJrMtbwGaY",
+    "cid": "18300589014329769707",
+    "fid": "0x89de6e7da4b8ce9f:0xfdf8c0bf738abeeb",
+    "placeId": "ChIJn864pH1u3okR676Kc7_A-P0"
+}

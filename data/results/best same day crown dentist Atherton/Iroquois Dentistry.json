@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Iroquois Dentistry",
+    "address": "5115 Harding Pike Ste 101, Nashville, TN 37205",
+    "latitude": 36.104315299999996,
+    "longitude": -86.8687329,
+    "rating": 4.9,
+    "ratingCount": 1414,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Endodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.ifdnashville.com/",
+    "phoneNumber": "(615) 298-2040",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/offices/ef00cda9-dbf9-4fdf-a846-68db6fba8855/widget/?chrome=&hidePartnerLogo=true&partnerId=&referringWidgetId=4541c708-442b-4c62-8c49-072624037156&scheduling=&utm_campaign=modal_widget&utm_content=Website&utm_medium=widget&utm_source=www.ifdnashville.com&patientStatusId=&reasonForVisitId=&after=2025-05-15&minDate=2025-05-15",
+        "https://www.ifdnashville.com/?code=FIa84y&svc=exam-cleaning&rwg_token=AE37R_gF0aUWrrcLxVgRNIg3YyeI02MTqLKVIfqmEKi6bc3f7sVxP0jaJZjgUSXwAGkQlGDwmdc7DCVeZKYVviTOuSOIJtD9GWuQ-zcAFYtSxBWjTvHHPuA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk77QWuILD6MuPqUIXnN_S-QKHENL-RrmsHJb-nyaLCHbeagXiuFfPR7IvdkXIosFRqmZgnNEYCxyG3WL8DKTKrQXBHLbsQllZquwYzoMpHNuZMHTdp4C7peJl0ZOiaz3VsV70U",
+    "cid": "12814975568490629030",
+    "fid": "0x886463dcdd493741:0xb1d7f062053187a6",
+    "placeId": "ChIJQTdJ3dxjZIgRpocxBWLw17E"
+}

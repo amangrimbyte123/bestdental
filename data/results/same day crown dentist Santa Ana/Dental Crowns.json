@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Dental Crowns",
+    "address": "100-02 Rockaway Blvd 2nd Floor, Jamaica, NY 11417",
+    "latitude": 40.6798548,
+    "longitude": -73.8397126,
+    "rating": 5,
+    "ratingCount": 19,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://dentalcrowns.net/?",
+    "phoneNumber": "(844) 578-3136",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=M9L1YdDplQXm_vi43qEN9A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=214.61726&pitch=0&thumbfov=100",
+    "cid": "12297188720943410099",
+    "fid": "0x89c2e480de1ef73f:0xaaa863fd07c5abb3",
+    "placeId": "ChIJP_ce3oDkwokRs6vFB_1jqKo"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "4600 Mobile Hwy #122, Pensacola, FL 32506",
+    "latitude": 30.438184699999997,
+    "longitude": -87.2774276,
+    "rating": 3.8,
+    "ratingCount": 6786,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1605-pensacola-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 455-4320",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1OZs_QN_x7r0D9-bMgb0j9lEZb44riu4rLczLMORaRfz9-O4ji9Nv6otIRk2dajKUxSEPJSt0mzfWu6eY5wgXxDJoGdOBq3cqSaS29bvvmwul-YpGKp-uKuBW2rN0th9Loq29wf_GIuM",
+    "cid": "14421832709284919502",
+    "fid": "0x8890beec1226afc5:0xc824a4705f0978ce",
+    "placeId": "ChIJxa8mEuy-kIgRzngJX3CkJMg"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "TriBeCa Dental Associates | Greene",
+    "address": "335 Greene Ave, Brooklyn, NY 11238",
+    "latitude": 40.6877974,
+    "longitude": -73.9578757,
+    "rating": 4.9,
+    "ratingCount": 406,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.tribeca.dental/",
+    "phoneNumber": "(718) 618-9698",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/tribeca-dental-associates-ny?gei=9MM-aaySD8SlptQP9ub2mAo&hl=en-US&lid=331306&rwg_token=ACgRB3f3EWbx9ryVWr-ojf0neOxTywJEsv1-0V7_Jzllv6TZViiyoX7K9BKnGEiv3o3Ow_INbQZdDessehodfo16sJvr_Rju7Q%3D%3D",
+        "https://nexhealth.info/book/appt/tribeca-dental-associates-ny?lid=331306&rwg_token=AE37R_gWrBg4X1hrp6JL4C4l-9JJq4BKlyUIaP-isAKJF-4te8ZRpGumkRkmVaa9vvoVBrkTCqNt7AlGY5k0W2uPqzLXEHg6dZSHSe8dZ9S2u-VrGiwz51Q%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5h_V52R33VeqUmfZ2N4XSfRDP60KA3LXcs3HQRz4SrY1TUWRWayA-SQEqVEj1-SNc8Q5G5PBi34auKNWV-sMZrCqvY2uL6UEQAhSKh7kdCeoXWRM8a5VbgaqzrBl4fha_haJlIw",
+    "cid": "14542604792446369984",
+    "fid": "0x89c25bea50b6eced:0xc9d1b6023aa8c0c0",
+    "placeId": "ChIJ7ey2UOpbwokRwMCoOgK20ck"
+}

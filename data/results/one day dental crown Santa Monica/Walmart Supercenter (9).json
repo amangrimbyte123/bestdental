@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "750 Academy Dr, Bessemer, AL 35022",
+    "latitude": 33.3616623,
+    "longitude": -87.001909,
+    "rating": 3.8,
+    "ratingCount": 5548,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/764-bessemer-al/?veh=seo_loc",
+    "phoneNumber": "(205) 424-5890",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkOOpv8FSjbwfQCAj8TlIV06HvpvTgwEYTvqxayh4ls6-vllfDyctUxkZ_KpzMuXHTr--YZxvYc2G8EGN1zYU-TE1L1QmcWiwgHb5ZSX-_Y0HxYjavlAHT7GGO3BKOxfbTxIVsWcA",
+    "cid": "11199323111935468647",
+    "fid": "0x8888ddcbbc3bd5db:0x9b6bfd08a3bc6467",
+    "placeId": "ChIJ29U7vMvdiIgRZ2S8owj9a5s"
+}

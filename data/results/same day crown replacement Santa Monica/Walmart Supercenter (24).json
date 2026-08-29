@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "25 Northridge Commons Pkwy, Weaverville, NC 28787",
+    "latitude": 35.7034016,
+    "longitude": -82.57960849999999,
+    "rating": 3.7,
+    "ratingCount": 4035,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4334-weaverville-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 645-5028",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGhTSx0LHDpZIipg7N2NmCqGNnSYe1ADmiEnL80VU0dhaMdppmWfJGv0L_CyY1XO4YOIyB6I1mLuDm1FlEtXEjW51E7umh7n9poTA_7BoRITuHMZIv-fqx13eBE_Cb1DxoQls0ib8DuRA",
+    "cid": "458477467899009993",
+    "fid": "0x885a20168b8a0901:0x65cd6d3f3a41bc9",
+    "placeId": "ChIJAQmKixYgWogRyRuk89PWXAY"
+}

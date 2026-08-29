@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "202 Siemers Dr, Cape Girardeau, MO 63701",
+    "latitude": 37.2993812,
+    "longitude": -89.5800247,
+    "rating": 4.3,
+    "ratingCount": 502,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/cape-girardeau/992",
+    "phoneNumber": "(573) 339-1778",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmivTdUf-3Tcq05Dx8G1lGOoFTDKEQkbYg99HCeCjhjEodZJevgUWCE8jhW5JmgMiH0m635zxHJLh8zpINBaHiEiWot5fETYxBYot_VsT4PWnqyHt5FSwRUPueJCemvwL23JUPC",
+    "cid": "8061371162105567248",
+    "fid": "0x88778828fef5627d:0x6fdfbe5c67e15810",
+    "placeId": "ChIJfWL1_iiId4gREFjhZ1y-328"
+}

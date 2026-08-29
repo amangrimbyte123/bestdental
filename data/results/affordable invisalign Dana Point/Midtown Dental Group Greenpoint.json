@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Midtown Dental Group Greenpoint",
+    "address": "98 Norman Ave, Brooklyn, NY 11222",
+    "latitude": 40.725412999999996,
+    "longitude": -73.951075,
+    "rating": 4.9,
+    "ratingCount": 494,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "https://midtowndentalgroup.com/locations/greenpoint/",
+    "phoneNumber": "(718) 389-6666",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/midtowndentalgroup?lid=327547&rwg_token=AE37R_hxh3QLjQwbTiukSaK2uGs4ijAHqA1jsjj5Ea-zlrZAlQzHd3oZ7bQiS2o24Y_EwWBt1sGSE8r_9CTpI_3pP_8YepordQ%3D%3D",
+        "https://app.nexhealth.com/appts/midtowndentalgroup/appt-slot?lid=151098"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvkIea3k99jMSm3va9ncsOA73voLuukLY1L13pDRDEP6QbGwcB92pfS_mZxVaGNN-9qbhK3gAn_GRdoBXb2gpOzEHJYCWl_7wewPwLpcLFuQY5zyJEW8Nli6-dLD_7B43xkbwDtl49nubf",
+    "cid": "14471324532703043087",
+    "fid": "0x89c259442e8426a9:0xc8d478fd79291e0f",
+    "placeId": "ChIJqSaELkRZwokRDx4pef141Mg"
+}

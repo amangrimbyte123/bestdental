@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "LRK Dental",
+    "address": "543 N Shipley St # E, Seaford, DE 19973",
+    "latitude": 38.6448325,
+    "longitude": -75.6222703,
+    "rating": 4.9,
+    "ratingCount": 2071,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.lrkdental.com/",
+    "phoneNumber": "(302) 629-7115",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9-jdcsD-CQhW_3pS5fR7iohhhpL5IKudrjnVJPteMSMWqj_x7z7PvpnhTkf4lZocOoUH4SIYyhJzOyXqnw882Ink_KFaVA1dbfxggO79ryF9u-ggKjDO7v9Vgj2-hdzH4FiMI2QASZHDe",
+    "cid": "7420728311163402278",
+    "fid": "0x89b8f6d2f1ec54d1:0x66fbb91511943826",
+    "placeId": "ChIJ0VTs8dL2uIkRJjiUERW5-2Y"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "500 N Congress Ave, Lake Park, FL 33403",
+    "latitude": 26.8054784,
+    "longitude": -80.0826512,
+    "rating": 4,
+    "ratingCount": 941,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/lake-park-palm-beach-gardens/1941",
+    "phoneNumber": "(561) 352-2098",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNxcDw2lpOTCiRgOt51X2HMBO3SgfhvdW2KvHydhk5CZS3gZ-CGakjOn9y2axVdt4qXGMA9lvBX3j1Yf2tgI_a0HsZXDZ3buWPJ_Cg7BwxXnFMJukodlYU3PjYQ-5xLyp_GHavnA",
+    "cid": "7503197974884972267",
+    "fid": "0x88d92b431cca4619:0x6820b6cdf472f6eb",
+    "placeId": "ChIJGUbKHEMr2YgR6_Zy9M22IGg"
+}

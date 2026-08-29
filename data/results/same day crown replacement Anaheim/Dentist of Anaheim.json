@@ -1,0 +1,40 @@
+{
+    "position": 4,
+    "title": "Dentist of Anaheim",
+    "address": "927 N Euclid St, Anaheim, CA 92801",
+    "latitude": 33.8449296,
+    "longitude": -117.94217599999999,
+    "rating": 4.6,
+    "ratingCount": 207,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://anaheimdentist.com/",
+    "phoneNumber": "(657) 567-7872",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://anaheimdentist.com/contact-us-anaheim/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkurCW2FP9Cvq71for2_Xm3_b0n_K-sE6cjlke63tGIr_ODhdIb4MxjbMYNXQTe4JccfZs4UuxniofhhJkf1ndJJAmvDNxHmRTjxoz6t58zdHpEM7-ZDpdM-8Qlt68WI4gFhe7TrX3mUk--",
+    "cid": "7868409528828845223",
+    "fid": "0x80dd2998e4f93a27:0x6d3234c721245ca7",
+    "placeId": "ChIJJzr55Jgp3YARp1wkIcc0Mm0"
+}

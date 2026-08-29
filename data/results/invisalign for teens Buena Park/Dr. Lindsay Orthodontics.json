@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Dr. Lindsay Orthodontics",
+    "address": "85 Weston Rd Suite 102, Weston, FL 33326",
+    "latitude": 26.1218084,
+    "longitude": -80.3621064,
+    "rating": 5,
+    "ratingCount": 59,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://drlindsay.com/",
+    "phoneNumber": "(954) 300-3255",
+    "openingHours": {
+        "Thursday": "8:15 AM–5:15 PM",
+        "Friday": "8:15 AM–5:15 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–5:15 PM",
+        "Tuesday": "8:15 AM–5:15 PM",
+        "Wednesday": "8:15 AM–5:15 PM"
+    },
+    "bookingLinks": [
+        "http://drlindsay.com/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4vXez4U5VqYOw95Wxt6d9nVpym_JY6YIxy3yZ_gLyIOQivHB61Zn1W3YPyro2cosvNYEpezAuCEr7NWMuN7kfUDL_RkQ0-PccVJgE9kgpP6NvAanEt-zbHrPqSS1PtoDaQsLw",
+    "cid": "5050499376829155249",
+    "fid": "0x88d909ef9585041d:0x4616fa6cae3bc7b1",
+    "placeId": "ChIJHQSFle8J2YgRscc7rmz6FkY"
+}

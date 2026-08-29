@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "La Plata Dental",
+    "address": "105 Centennial St Ste c, La Plata, MD 20646",
+    "latitude": 38.5274734,
+    "longitude": -76.9792556,
+    "rating": 5,
+    "ratingCount": 360,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.laplatadental.com/",
+    "phoneNumber": "(240) 349-2439",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–3:30 PM",
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.laplatadental.com/appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzWqBvOpDMiakRgPowW7Lr2f-ddEOzqOAKhIsutfXgKzja8AUtzoLhMARb5YWt6B1qex2HPPSnkHMFzF-McUNuUkieAoD9v7zcKILRzX-Rl5U-zOdFMCK7inHitZOpK-0Li0S2Lg",
+    "cid": "6809113117507771233",
+    "fid": "0x89b708c244ae0245:0x5e7ed44ddc80db61",
+    "placeId": "ChIJRQKuRMIIt4kRYduA3E3Ufl4"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "1501 Miller Park Way, West Milwaukee, WI 53214",
+    "latitude": 43.015065,
+    "longitude": -87.970385,
+    "rating": 4.2,
+    "ratingCount": 1174,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/west-milwaukee/1895",
+    "phoneNumber": "(414) 203-0106",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlitlLoF9sczmOu6D2Rw-dp6cv8XM4rRR0boFPO6OaTFfRBMztkDAdBb0f0oh3HY59Csed0noem0XjAnCSvKI9FvUwghOUiT_bLGTKYBSgn8iyG3XDK7rTuCevlqeQEW9tYHC5yGw",
+    "cid": "7098088089504779887",
+    "fid": "0x88051a6389b5a0ed:0x62817982975d0e6f",
+    "placeId": "ChIJ7aC1iWMaBYgRbw5dl4J5gWI"
+}

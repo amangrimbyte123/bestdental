@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Sam's Club",
+    "address": "3134 E 79th Ave, Merrillville, IN 46410",
+    "latitude": 41.4734723,
+    "longitude": -87.2978765,
+    "rating": 4.3,
+    "ratingCount": 2175,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/8174-merrillville-in",
+    "phoneNumber": "(219) 942-3711",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkOhXrmC3Tvj958D_S8ZUoGU2-leE4Eq6cYTo-lEdBs4mXN2-44yzver5O8JlHvoa-_1e_h1Km58Y_r-xdQDAmxPscPdUWo7JLNfjhbIbATQAzIb36VPh-YwokpJsoRSe9hBih8-rYBjhIW",
+    "cid": "18103774726069564910",
+    "fid": "0x8811eea2e08e5f25:0xfb3d8732091235ee",
+    "placeId": "ChIJJV-O4KLuEYgR7jUSCTKHPfs"
+}

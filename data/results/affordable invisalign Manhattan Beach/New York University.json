@@ -1,0 +1,30 @@
+{
+    "position": 3,
+    "title": "New York University",
+    "address": "New York, NY 10012",
+    "latitude": 40.729513399999995,
+    "longitude": -73.9964609,
+    "rating": 4.4,
+    "ratingCount": 1966,
+    "type": "University",
+    "types": [
+        "University",
+        "College"
+    ],
+    "website": "https://www.nyu.edu/",
+    "phoneNumber": "(212) 998-1212",
+    "description": "Greenwich Village-based private school known for its liberal arts, law, business & medical programs.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFZuuuiv6dCVcPoeb4PUAvht6q8WzMtJxXSQ5pAYmp6spQhHKmOWgfHMdbg9xykZ0Ehg6f_wmkvbXZ2qbw4ywKEU-QvrSj2z7u-Qb9BvOcbgSAnmaG1xXn5GpgyGZeHRWIPtg",
+    "cid": "15722194054860370693",
+    "fid": "0x89c2599af55395c1:0xda30743171b5f305",
+    "placeId": "ChIJwZVT9ZpZwokRBfO1cTF0MNo"
+}

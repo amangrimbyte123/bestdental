@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "490 Marsh Landing Pkwy, Jacksonville Beach, FL 32250",
+    "latitude": 30.253692599999997,
+    "longitude": -81.39063259999999,
+    "rating": 4.2,
+    "ratingCount": 520,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/jacksonville-beach/967",
+    "phoneNumber": "(904) 273-5581",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYTduWgb5CZu_6G34SjGKUngxmkxSBk73JTm0Z65vcfZjOAzeOvmOBhI4JEQKWG32kNT07boItxzQqq8fJUM2td33ZG2rEC5Pn60wA1fmcqBbOzAZJNQDhqaC37n0XfEgTSUvF3g",
+    "cid": "9903408544169705992",
+    "fid": "0x88e449d19a3f58e5:0x896ff999b4cdc208",
+    "placeId": "ChIJ5Vg_mtFJ5IgRCMLNtJn5b4k"
+}

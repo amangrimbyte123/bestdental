@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Riverside Dental",
+    "address": "401 Main St, Savanna, IL 61074",
+    "latitude": 42.094451899999996,
+    "longitude": -90.1569976,
+    "rating": 4.9,
+    "ratingCount": 222,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.riversidedentalpc.com/",
+    "phoneNumber": "(815) 273-2212",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC2000000000453&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmreltu-ImBMGs_U5IgW9UthTzXzXm3QiZXBZeEiF0bZqRJGs3L-U4rcS4N769uopjxhK0hoYCSq8I_6j3dla2X8VKhU9gyqBB5KrZlk4l3i7eTXNwQHXotkYPr_dLcCJlQzTzc",
+    "cid": "18272582541760515692",
+    "fid": "0x87e2900db46b85f1:0xfd9541026aa3ce6c",
+    "placeId": "ChIJ8YVrtA2Q4ocRbM6jagJBlf0"
+}

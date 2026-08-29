@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "577 N Germantown Pkwy, Cordova, TN 38018",
+    "latitude": 35.1408056,
+    "longitude": -89.7980978,
+    "rating": 3.9,
+    "ratingCount": 5909,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2322-cordova-tn/?veh=seo_loc",
+    "phoneNumber": "(901) 758-1591",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmzFHwjRsMen1HAg31s_mZqcZLm2JIq_EspaJ9xpPT4otN_Eu8onyl4l9HazgnHBevH-s_wosR98oRPxkZHdU7HYTSiffl8Xl-wUvyszut_ODMPL9tsI4cvXHKd9HFVNDnG9TkYR_MRQmh",
+    "cid": "4621228465252693660",
+    "fid": "0x887f9c6c4bd0b8f9:0x4021e6ce094f769c",
+    "placeId": "ChIJ-bjQS2ycf4gRnHZPCc7mIUA"
+}

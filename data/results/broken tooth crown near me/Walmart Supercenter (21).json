@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "3604 N Hwy 7, Hot Springs Village, AR 71909",
+    "latitude": 34.632480699999995,
+    "longitude": -93.05589839999999,
+    "rating": 4.2,
+    "ratingCount": 1868,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5433-hot-springs-village-ar/?veh=seo_loc",
+    "phoneNumber": "(501) 318-0185",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbBKH7cMDE8yTIAR4BmqqdTww97uK5uFxP09nokDWeHiYcxsfTq-gJChNJ6FbDF_JYxiodK2DWOiTZZQERHM0gahDzqPsJ32xxGzyqX73iF1bdiXOPIFLODdVjDsKOSekAVWDn1g",
+    "cid": "3010439374890294053",
+    "fid": "0x87cd28623d1cf957:0x29c73aa9562f5b25",
+    "placeId": "ChIJV_kcPWIozYcRJVsvVqk6xyk"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "3465 York Commons Blvd, Dayton, OH 45414",
+    "latitude": 39.8460099,
+    "longitude": -84.19602909999999,
+    "rating": 3.7,
+    "ratingCount": 8169,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3783-dayton-oh/?veh=seo_loc",
+    "phoneNumber": "(937) 454-6240",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrRSfHNdul4T4o-3cisR6_8hozgaHSpUmi8eJKkHsVsNwymw8CtVkEN4Lh92DBKjHxNq0H6ENZ2s5qVuxIQ5Zz8s2uM4ctKEUQl_N6aXCLNR0bvkh4eSkyulQHigpDMLOMdaHx",
+    "cid": "6332648257377579797",
+    "fid": "0x883f7e055abd21e3:0x57e21609cc7cb315",
+    "placeId": "ChIJ4yG9WgV-P4gRFbN8zAkW4lc"
+}

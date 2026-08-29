@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Goodness Dental Costa Rica",
+    "address": "San José Province, Escazu, Costa Rica",
+    "latitude": 9.932183,
+    "longitude": -84.1502869,
+    "rating": 4.7,
+    "ratingCount": 492,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Prosthodontist"
+    ],
+    "website": "http://www.goodnessdental.com/",
+    "phoneNumber": "+1 866-218-1036",
+    "openingHours": {
+        "Tuesday": "8 am–6 pm",
+        "Wednesday": "8 am–6 pm",
+        "Thursday": "8 am–6 pm",
+        "Friday": "8 am–6 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–6 pm"
+    },
+    "bookingLinks": [
+        "https://goodnessdental.com/contact-us/free-dental-quote/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9Gd4xKtbtC6tdDWbv6M9qKFFcu441C-wzu5z_5QU7SG_3JzMVmGtRj_BHb2sxBcf0Bsn-KDH5bfTsNW2LKaswLhbg681sVfM-qNNjGKhqXSB6Ey8qb4quLG9JYgs8L7xnNFsK",
+    "cid": "13990573221189103678",
+    "fid": "0x8fa0fc6100000003:0xc22880382d11b03e",
+    "placeId": "ChIJAwAAAGH8oI8RPrARLTiAKMI"
+}

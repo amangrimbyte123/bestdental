@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Riverside Dental Office",
+    "address": "8474 Wyandotte St E, Windsor, ON N8S 1T6, Canada",
+    "latitude": 42.334717399999995,
+    "longitude": -82.9374313,
+    "rating": 4.9,
+    "ratingCount": 158,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://riversidedentaloffice.ca/",
+    "phoneNumber": "+1 519-974-6601",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3BSNQA1_If6c7v4CNzqUXVhcdORQYzsDo48nmOfWVjeJlbGCRzW_KeOMc2dE25lvjQov5h8yHSVly0mtyCOFF-PDHc7Tn__cHaSaZWaSj31eSlU1OwpWgHAAO7XmDeOI3NhmUaID6_Io",
+    "cid": "11560836252458779742",
+    "fid": "0x883b2acd4ba0f001:0xa0705751d643845e",
+    "placeId": "ChIJAfCgS80qO4gRXoRD1lFXcKA"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 3,
+    "title": "Essentials Dental",
+    "address": "2161 Bloomingdale Rd, Glendale Heights, IL 60139",
+    "latitude": 41.938169699999996,
+    "longitude": -88.07957669999999,
+    "rating": 4.8,
+    "ratingCount": 312,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://essentialsdental.com/",
+    "phoneNumber": "(630) 893-1300",
+    "openingHours": {
+        "Tuesday": "7 AM–1 PM",
+        "Wednesday": "7 AM–1 PM",
+        "Thursday": "7 AM–7:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/esdgh?rwg_token=AE37R_jqGpXS0O1k7MKLCaVwhQgjhnO4wRkDflFuvONiuwQFxDms75-3uWki9mXxlQ10yfSi_66fG-AfKH3DixuIJaXa3a3O7g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlmwoU0XrbwuiDn_9pNqHR24qp9Y83Vbj2XmZo3WST-EjvbOZ4ajT0rEonYiXD_ipGI2vabmCk7zgXzZvagvtko659Uhagx6Qhhzxwiu9WBuGqex8gAYDBTfSS9k1Ae2HWFry54DI5xTI",
+    "cid": "17832643693335329286",
+    "fid": "0x880fac64db13fdb7:0xf77a46f52b5cba06",
+    "placeId": "ChIJt_0T22SsD4gRBrpcK_VGevc"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Nevins Dental Center",
+    "address": "3 Center Plz Ste 310, Boston, MA 02108",
+    "latitude": 42.360475199999996,
+    "longitude": -71.0609174,
+    "rating": 4.9,
+    "ratingCount": 73,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral surgeon",
+        "Dental implants periodontist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://www.marcnevinsdmd.com/",
+    "phoneNumber": "(617) 720-0285",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://marcnevinsdmd.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmB6zp-MOmm3_TeQ6oHCEcEfhj4qk4CelUW4BmAT20puAutaxSOb4RXMdi3DXWBUSI3GFolCJRXqpt3KGuIwfhzz4sgWJEFTDmEeaFAyeCO09DzHHC1K0MIidw5UIq893js8KOuPa8CO3g",
+    "cid": "13514503308647831071",
+    "fid": "0x89e3709a45d20189:0xbb8d292803cb961f",
+    "placeId": "ChIJiQHSRZpw44kRH5bLAygpjbs"
+}

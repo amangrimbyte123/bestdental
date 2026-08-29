@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "4400 13th St, St Cloud, FL 34769",
+    "latitude": 28.2554551,
+    "longitude": -81.3157011,
+    "rating": 4,
+    "ratingCount": 8635,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1086-saint-cloud-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 957-1300",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnym7HRaCuD9T4nNmuQmuiGhlLBNuBLqCh6aXaysGj0jN4ijCmhbX8jJWcvycJwFIzIzwGCw0BTM61DYt_X_1KDYCps5g-gcwjJaeds2LHamJ5SEYHFH2MpK8uhVOzM_vWpudRpkQ",
+    "cid": "2319836481867123222",
+    "fid": "0x88dd8fa02d8b10f1:0x2031b6fd3eae8a16",
+    "placeId": "ChIJ8RCLLaCP3YgRFoquPv22MSA"
+}

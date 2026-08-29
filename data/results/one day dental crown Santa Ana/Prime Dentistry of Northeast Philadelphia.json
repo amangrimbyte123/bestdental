@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Prime Dentistry of Northeast Philadelphia",
+    "address": "6818 Castor Ave, Philadelphia, PA 19149",
+    "latitude": 40.045089999999995,
+    "longitude": -75.072413,
+    "rating": 4.9,
+    "ratingCount": 450,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.primedentistry.net/",
+    "phoneNumber": "(215) 742-1200",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/prime?rwg_token=AE37R_hXx8HeAk7GB07H8RmUYZ73p6t8uc_dKsna96dDjopZFMK5kanZHEaIv1rlEDHtxsoYg8Cv9YKHPf9AB6NWHMXO1ReWkw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEM0KJLPJ-eYKerikFY5oMhZktqFAI4mluW9zA4MHlQt46wxu4672Vh4k34QBhyASqYMs2aUchNeSfKuGkEoafySAfTImoocuv1Ru8CoEWbNLmMXwkrJEPx39AjBPKv3kvhsWlaw",
+    "cid": "8418632530781538105",
+    "fid": "0x89c6b699d49d8f2b:0x74d4fdaed3c80739",
+    "placeId": "ChIJK4-d1Jm2xokROQfI06791HQ"
+}

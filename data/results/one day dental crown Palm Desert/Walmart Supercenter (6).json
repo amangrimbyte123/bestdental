@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "567 Ivy Tech Dr, Madison, IN 47250",
+    "latitude": 38.783943,
+    "longitude": -85.3778841,
+    "rating": 3.7,
+    "ratingCount": 3126,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1327-madison-in/?veh=seo_loc",
+    "phoneNumber": "(812) 273-4993",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMxI4ugCzh5EFYTi96oK-w3QDL474pv5tt0Z2uqIYGv6E_n99OqYrCiun-2gOVNohAiwMOM3FSrHWqHCPECnocnK2L-DylBJkaB7896bNGf0UD_HZobL-wpFuuH6KTcGb_LDawEpoVNQDd",
+    "cid": "6753928365758691955",
+    "fid": "0x886a3bbd1aa928a1:0x5dbac610977b3a73",
+    "placeId": "ChIJoSipGr07aogRczp7lxDGul0"
+}

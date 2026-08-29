@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "CarolinasDentist",
+    "address": "545 US-70, Garner, NC 27529",
+    "latitude": 35.698940199999996,
+    "longitude": -78.5908279,
+    "rating": 4.8,
+    "ratingCount": 1049,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.carolinasdentist.com/",
+    "phoneNumber": "(984) 389-1620",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.carolinasdentist.com/garner-dentist/?utm_source=directory&utm_medium=axle&utm_campaign=garner",
+        "https://app.meetaxle.com/onlinescheduling.aspx?practice=Carolinas+Dentist+Garner&marketingtype=Google&rwg_token=AE37R_jECHpJFkIcsDJnDHHwl4GLRT9BkITKO10JiWKFdAgfduV2l-ktRcFrqLE1ZgRJ0mEK_h1iYfj_UnwP7Dhw9HD6B1ZH7NW39RF3Kxggd2IFjkUpDPc%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-SOXdSZRAnFYK9291SY3ibNU8jbGLS0B5gAycim2Z86tbfWk8bIbeiqd4EotpGx-wCS_e8cR_T4TtcWFkMzhP4tDhyud2neczlPn6lgj9HkEJC8SBlaqOVph060adiYUZ5Q",
+    "cid": "11015013936760488387",
+    "fid": "0x89ac61b05a74074b:0x98dd30d0c09601c3",
+    "placeId": "ChIJSwd0WrBhrIkRwwGWwNAw3Zg"
+}

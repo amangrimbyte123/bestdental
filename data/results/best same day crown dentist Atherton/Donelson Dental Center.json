@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Donelson Dental Center",
+    "address": "120 Donelson Pike Ste 103, Nashville, TN 37214",
+    "latitude": 36.165027099999996,
+    "longitude": -86.66409329999999,
+    "rating": 4.9,
+    "ratingCount": 281,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.donelsondentalcenter.com/",
+    "phoneNumber": "(615) 885-1695",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/donelson-dental-center/g/google-schedule-link?rwg_token=AE37R_j2mHRs0TKcPBNJKB3K3Q2NqzM0SQL2692swmv-tgcllvYhLCRATcPH926drMgxJICoVZhxylefryv4KZ1Jh-ZXZGlRJ1JJnpWB-PArQyqQI77BtKE%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncDewwgGFzJVNV9mv52E0Azm22aIOL7SWLmiNP2A0sLdXhfewPlMQIE0z1mlR-6hHixXeNEOH5PRqhoGlddL1v8sy24cGmDkYnktO0nqJWVnjQfbq08uvjgTQE7plxFHVhNU85",
+    "cid": "3564266509841435688",
+    "fid": "0x8864691e2caf575b:0x3176d181a3eb8c28",
+    "placeId": "ChIJW1evLB5pZIgRKIzro4HRdjE"
+}

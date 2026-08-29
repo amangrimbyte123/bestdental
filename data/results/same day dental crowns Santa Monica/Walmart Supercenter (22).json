@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "3225 US-41, Marquette, MI 49855",
+    "latitude": 46.5477462,
+    "longitude": -87.4599483,
+    "rating": 3.8,
+    "ratingCount": 2660,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2079-marquette-mi/?veh=seo_loc",
+    "phoneNumber": "(906) 226-7982",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKaZD1rTmNAqY0LTNUO0amwD0cWV3YSp1kuXvdbTTwIx5a75hKORxEiXYRon1TjT-CRikcvDJJ70xk7Ag0PLfPls6FmZT7M8WnLncM-XLbJwBDZHVfK9qXDXQ59o8FddIfx54Y",
+    "cid": "18262773124914697865",
+    "fid": "0x4d51dec1114e67cd:0xfd72676594175689",
+    "placeId": "ChIJzWdOEcHeUU0RiVYXlGVncv0"
+}

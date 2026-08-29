@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Roderick Lucente DMD",
+    "address": "525 E 12th St, New York, NY 10009",
+    "latitude": 40.728772,
+    "longitude": -73.97999999999999,
+    "rating": 4.9,
+    "ratingCount": 412,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.doctorlucente.com/",
+    "phoneNumber": "(212) 777-1969",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/1415/index.html?mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzxq6I6fHzqbLLwXUuvsKyF_ZPdDLvthUduyqfFncBq5vbT1-PnvXIG4pMrb_rchDYg9UJtEbz4DbJrMn1lxPh1atlYM__xVBEeTHBTXjkd_bYT8au71449wVPiMjKUzp8yJM",
+    "cid": "2652428698729447246",
+    "fid": "0x89c259786234b95f:0x24cf51d92bd1ff4e",
+    "placeId": "ChIJX7k0YnhZwokRTv_RK9lRzyQ"
+}

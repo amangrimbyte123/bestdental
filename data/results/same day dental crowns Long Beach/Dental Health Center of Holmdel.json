@@ -1,0 +1,35 @@
+{
+    "position": 11,
+    "title": "Dental Health Center of Holmdel",
+    "address": "146 NJ-34 #200, Holmdel, NJ 07733",
+    "latitude": 40.3650703,
+    "longitude": -74.1969891,
+    "rating": 5,
+    "ratingCount": 483,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dhcnjny.com/locations/holmdel",
+    "phoneNumber": "(732) 946-4244",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://dhcholmdel.com/",
+        "https://flexbook.me/dhcholmdel?rwg_token=AE37R_ifi9NF_kAcjF4mxxJSwXdTDKjw6ruDDcWO8i5M4NCcUnlHuiGNFEyrdkPz7v9mkpqQ8cW29XXnPZ2ERxZUFnUUbm4zgA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE4Z8-tKG1HCK4_Pib__rjz7ua1sKPIVC-kH6iUlxeROL-nzQKt2bAe5i5srmJiFJbluPjIrXkqFs6wM8alMf_sZCANEOVuorn_TYF8FBa_0Vmmt50-xWY2YeptLLPaCYqFi56B0xtsC1S",
+    "cid": "3350200074747650985",
+    "fid": "0x89c232be69ee0d8f:0x2e7e4d37c5d223a9",
+    "placeId": "ChIJjw3uab4ywokRqSPSxTdNfi4"
+}

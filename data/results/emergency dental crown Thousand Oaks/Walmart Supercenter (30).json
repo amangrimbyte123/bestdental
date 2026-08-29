@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "41 Anawana Lake Rd, Monticello, NY 12701",
+    "latitude": 41.6669425,
+    "longitude": -74.6795425,
+    "rating": 3.8,
+    "ratingCount": 4485,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2547-monticello-ny/?veh=seo_loc",
+    "phoneNumber": "(845) 796-7202",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBsA4GWzGyPNcpgZruK0-quRO1jfQUmc6uBaw8xbCApOj2YrG5WyCJ852JuIJ5quI2HDS69-zgEO_oniUZmOWXcr2-TYwat8vCPXfyzSZ3YlDhoVAce_AlbkDGzDLnOmXVAFcNZzPSYQg9",
+    "cid": "1231381447637164019",
+    "fid": "0x89dcb751c50b4367:0x1116bee7096b5ff3",
+    "placeId": "ChIJZ0MLxVG33IkR819rCee-FhE"
+}

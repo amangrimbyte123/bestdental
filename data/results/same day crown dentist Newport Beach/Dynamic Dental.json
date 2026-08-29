@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Dynamic Dental",
+    "address": "306 Dolphin Dr #1, Jacksonville, NC 28546",
+    "latitude": 34.7925149,
+    "longitude": -77.4093893,
+    "rating": 4.8,
+    "ratingCount": 711,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.dynamicdentalnc.com/",
+    "phoneNumber": "(910) 455-3686",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.dynamicdentalnc.com/contact#request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluhpOBbyblCSqNtj0MVmTr6T6n0FiZMAR6ixfyLYgh8o-JawNnbk8xsw5-9aaaHYw3OaacRLTfGkNxTW6FPUq8YHTQ6bVwEFX49SkoWQ0kauibToJJySB-iVgY1AoJ4vXXPh3SRw",
+    "cid": "12248047497748360222",
+    "fid": "0x89a9104eec1952f3:0xa9f9ce4e67672c1e",
+    "placeId": "ChIJ81IZ7E4QqYkRHixnZ07O-ak"
+}

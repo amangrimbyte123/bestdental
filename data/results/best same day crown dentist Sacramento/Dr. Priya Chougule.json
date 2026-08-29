@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Dr. Priya Chougule",
+    "address": "1741 Gold Hill Rd #2010, Fort Mill, SC 29708",
+    "latitude": 35.0603784,
+    "longitude": -80.9931989,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.southlakedentistry.com/cosmetic-dentistry.html",
+    "phoneNumber": "(803) 548-3342",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.southlakedentistry.com/schedule-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xetdGNTuEmmEqCbXExNdVQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=176.25307&pitch=0&thumbfov=100",
+    "cid": "3147426145350280961",
+    "fid": "0x88569003facdf7db:0x2bade76746616701",
+    "placeId": "ChIJ2_fN-gOQVogRAWdhRmfnrSs"
+}

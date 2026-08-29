@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "FOOD BAZAAR",
+    "address": "21 Manhattan Ave, Brooklyn, NY 11206",
+    "latitude": 40.7031456,
+    "longitude": -73.9450749,
+    "rating": 4.4,
+    "ratingCount": 8054,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Asian grocery store",
+        "Filipino grocery store",
+        "Grocery store",
+        "Indian grocery store",
+        "Italian grocery store",
+        "Japanese grocery store",
+        "Korean grocery store",
+        "Kosher grocery store",
+        "Mexican grocery store"
+    ],
+    "website": "https://www.foodbazaar.com/find-your-store/",
+    "phoneNumber": "(718) 532-0530",
+    "description": "Supermarket chain offering traditional groceries & produce, along with international items.",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmm07PbZFMNY7NAyrd8l8XHP56vA5_lBBbyvswlhUeAgm4-aklaG_P5tNd8HlnpoX3-yBVh7pq3yNO4VSLe3tp8Df1pHezu49hyiAZZDT1fK2D33UlmyCifiXppd7jhc4h3rCc8QeDEFE8m",
+    "cid": "4836650491658391245",
+    "fid": "0x89c25bfbadda3b6f:0x431f3bff1a044ecd",
+    "placeId": "ChIJbzvarftbwokRzU4EGv87H0M"
+}

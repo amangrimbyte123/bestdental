@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Sarah Palmer DDS",
+    "address": "3484 44th St SW, Grandville, MI 49418",
+    "latitude": 42.8842861,
+    "longitude": -85.7503806,
+    "rating": 4.9,
+    "ratingCount": 701,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://sarahpalmerdds.com/",
+    "phoneNumber": "(616) 534-0080",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWV-c11EHEyzSd8lvU9Wy91xAFPFEzI_HeeFYeUOeM9Y--cmo0gWmRQqFKqskRG21UH9r4QfxGeD2wIm4xN8tCdNL00uUnycdMnmhmraRQ2LBDZOVTttm0ROqMfGJr9BowX4hc",
+    "cid": "11878434723248990004",
+    "fid": "0x8819b1287c8ac16d:0xa4d8ad7236ebe734",
+    "placeId": "ChIJbcGKfCixGYgRNOfrNnKt2KQ"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Delray Medical & Dental",
+    "address": "4765 W Atlantic Ave, Delray Beach, FL 33445",
+    "latitude": 26.459026599999998,
+    "longitude": -80.1191643,
+    "rating": 4.9,
+    "ratingCount": 1517,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Medical clinic",
+        "Dentist",
+        "Doctor",
+        "Family practice physician",
+        "Physical examination center",
+        "Podiatrist",
+        "Psychologist"
+    ],
+    "website": "https://hgdoctors.com/delray-medical-dental/",
+    "phoneNumber": "(561) 453-2273",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/hgdoctors/l,2556,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJ5QNy_rx3FcD5xPS9Gd3kH14MQ9-htPXN01YzH7z3IBmrcVeRXm1RMWWWxTNgEHBFxiQZM5Ei--HDl3tU19wdyvwZegkF6BGi2GxNHZPg2_cx0kvZJZPKxHAr05yb0u72pOcUMw",
+    "cid": "16185338157751655126",
+    "fid": "0x88d9211efcf4e307:0xe09ddf4d065cdad6",
+    "placeId": "ChIJB-P0_B4h2YgR1tpcBk3fneA"
+}

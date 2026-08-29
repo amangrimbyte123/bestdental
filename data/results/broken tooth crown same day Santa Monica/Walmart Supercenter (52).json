@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "151 SW 184th Ave, Pembroke Pines, FL 33029",
+    "latitude": 26.005741399999998,
+    "longitude": -80.38969879999999,
+    "rating": 4.3,
+    "ratingCount": 5100,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2591-pembroke-pines-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 442-5822",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksgZ4yQsJRHFVq90fKCjBtU0ObIoHSoc94iYSi1XaAUKGri1iP-ZM6DTeDkk3jJ0seVdnpbChUfiEVYbrw58-u822RGBG-Ae46VXQzJfXMkdH638LAEvMukuAFfhwAEYU9_CGYpqSfY5o",
+    "cid": "1756228883370203028",
+    "fid": "0x88d9a16014b13a59:0x185f60dd518fd794",
+    "placeId": "ChIJWTqxFGCh2YgRlNePUd1gXxg"
+}

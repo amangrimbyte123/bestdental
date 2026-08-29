@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Hive Orthodontics",
+    "address": "4161 N Oakland Ave, Shorewood, WI 53211",
+    "latitude": 43.0930995,
+    "longitude": -87.8876172,
+    "rating": 5,
+    "ratingCount": 17,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.hiveorthodontics.com/",
+    "phoneNumber": "(414) 244-9080",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm13LPizetxDPdk0gx0-vKBmVgsXNAMERVQBM2_EL4QodtWVpZcCeQYZeE6eXy0OF1cPcWIoCpmjhzx2NpdDRIgxFG3-89Jfd4XY0-tajfMZNlbbj4gRZ7e4rfuWABV7fmxTPXN",
+    "cid": "3600774848253317438",
+    "fid": "0x88051f560885a149:0x31f885a5924cd13e",
+    "placeId": "ChIJSaGFCFYfBYgRPtFMkqWF-DE"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Lake Norman Dentistry",
+    "address": "9615 Northcross Center Ct Ste a, Huntersville, NC 28078",
+    "latitude": 35.4478187,
+    "longitude": -80.8656158,
+    "rating": 4.8,
+    "ratingCount": 109,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Pediatric dentist"
+    ],
+    "website": "https://lakenormandentistry.com/",
+    "phoneNumber": "(704) 895-3858",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://scheduling.simplifeye.co/#key=I1Em1gCzpYsGksNyBkMWvgS7Ukzh7jJ&gaID=null"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxz3ah8_zw2-K2uuE9khR_jom5vd57Mil5fkxk419x5CKqV3GYjCeSmvivbodi2AhH9zP5f6iphz30PcyF_mcMsbInrEDf9pt1vypNE0zTPJRzYyUfOfI9JL50KEQhxeiHDFpsyw",
+    "cid": "6562358092575958223",
+    "fid": "0x8856a91ab5e72699:0x5b122dea94e664cf",
+    "placeId": "ChIJmSbntRqpVogRz2TmlOotEls"
+}

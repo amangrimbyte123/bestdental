@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "eurodental - Odontología Integral",
+    "address": "Cancun - Chetumal 34, La Veleta, 77760 Tulum, Q.R., Mexico",
+    "latitude": 20.2049177,
+    "longitude": -87.47950519999999,
+    "rating": 4.6,
+    "ratingCount": 203,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://eurodental.mx/",
+    "phoneNumber": "+52 222 791 5868",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7:30 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=522227915868&text=Welcome%20to%20eurodental%20tulum"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrGepB9W5h9QAyw69-CR9ubsHYc38eTWSQBK2ef3hlpxdyYkXi3ztFrfm-K0GITMe0i1Z1yfWniic5C8lXjGChqHaGuCsqo8XrKAAypeT8XkE_xmgXOfyPtTRYt5bcgB-1oYE7vw",
+    "cid": "329214713359148528",
+    "fid": "0x8f4fd3fe41c0c80f:0x4919b099c9aa5f0",
+    "placeId": "ChIJD8jAQf7TT48R8KWanAmbkQQ"
+}

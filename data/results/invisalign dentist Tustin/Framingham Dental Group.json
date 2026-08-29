@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Framingham Dental Group",
+    "address": "1671 Worcester Rd #103, Framingham, MA 01701",
+    "latitude": 42.2975111,
+    "longitude": -71.4826827,
+    "rating": 5,
+    "ratingCount": 294,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.framinghamdentalgroup.com/",
+    "phoneNumber": "(508) 872-0041",
+    "openingHours": {
+        "Thursday": "8:30 AM–6:30 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–6:30 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYHtFrrQUCFVTB75ONvYaREmbLcYHhSmZhL7OXIrZO_X50R-NMZvh2fu0tgWPWyHVsbm05tnD5VlGE3JNES1GaR-srNM8vbtGw-GuGY3fUBuNLK6gvlFodCASwjv_gLhnshgqK",
+    "cid": "17004135870510075691",
+    "fid": "0x89e38a2689a7627b:0xebfad37b823b0f2b",
+    "placeId": "ChIJe2KniSaK44kRKw87gnvT-us"
+}

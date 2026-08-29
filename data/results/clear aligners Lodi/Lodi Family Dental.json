@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Lodi Family Dental",
+    "address": "204 Pond St, Lodi, WI 53555",
+    "latitude": 43.3188958,
+    "longitude": -89.5283647,
+    "rating": 4.9,
+    "ratingCount": 219,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.lodifamilysmiles.com/",
+    "phoneNumber": "(608) 592-4135",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/mercy-dental-group?location_id=7645&rwg_token=AE37R_i0tCwFuBNo_igMKSOpHRhRhutMt6eMrGTbfZ3DktP2LYjn9WNxKYc5mROuxqZaX3JzwlNxgQ_tfh_Jecg0xelDAFmPkQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8iNv22qIUjTmIlUA7vS5h5L0aNc6bv8X0WiaV6IIR13Ul9GcOdoaOSf444dl_SdTxYLT2rfg37YfmdlEzezUq_vVd2CEmGgUqKT-jHcXV1OExIu4qIvd_-Vi5NULB9wyC-j5Z",
+    "cid": "18080501831183222786",
+    "fid": "0x880705377e2f9b0f:0xfaead89ef079c802",
+    "placeId": "ChIJD5svfjcFB4gRAsh58J7Y6vo"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Cheng Orthodontics",
+    "address": "425 Roxbury Rd, Rockford, IL 61107",
+    "latitude": 42.2695217,
+    "longitude": -89.0104501,
+    "rating": 5,
+    "ratingCount": 1243,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.chengortho.com/",
+    "phoneNumber": "(815) 398-9888",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKoYKtGC2hCZuSnPBydoTeJ_K9U234u8By6Xm289kZWFhPfsYlj7auwxkP-pLtVHRWHZOdBLNjmOw3dHCrO-s7NJOvfAFDi-cY6qmIrzS1l2sBs0dvg1mb_ETsG1gDZnOK17U",
+    "cid": "9083531713480039371",
+    "fid": "0x8808bf2db9ae9029:0x7e0f2ff77ff91bcb",
+    "placeId": "ChIJKZCuuS2_CIgRyxv5f_cvD34"
+}

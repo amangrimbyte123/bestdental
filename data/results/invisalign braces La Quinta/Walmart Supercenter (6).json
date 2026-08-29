@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "700 American Blvd E, Bloomington, MN 55420",
+    "latitude": 44.860788299999996,
+    "longitude": -93.2657377,
+    "rating": 3.6,
+    "ratingCount": 9332,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2198-bloomington-mn/?veh=seo_loc",
+    "phoneNumber": "(952) 854-5600",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQ3pqzp-upVKVtAE5JzJLlbig_VIdoM_FpdHAa7vN2dYhZZeXMKsDz3eUQm8pq2R4PGXp_UZOFPG-wNUdYx1nVGBJ9LPkRcTstQfrEAiKcY5EP6yAa4ebMbFVT4z3oPVTzcG5JWDGArFE",
+    "cid": "11784684626412839317",
+    "fid": "0x87f625f30fc85435:0xa38b9c3ad3582195",
+    "placeId": "ChIJNVTID_Ml9ocRlSFY0zqci6M"
+}

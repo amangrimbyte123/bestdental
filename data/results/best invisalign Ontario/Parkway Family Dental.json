@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Parkway Family Dental",
+    "address": "2825 Lauzon Pkwy, Windsor, ON N8T 3H5, Canada",
+    "latitude": 42.3057709,
+    "longitude": -82.9346664,
+    "rating": 4.9,
+    "ratingCount": 313,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "http://parkwayfamilydental.ca/",
+    "phoneNumber": "+1 519-948-0101",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://parkwayfamilydental.ca/index.php/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYq4AoocGIHhlWUiO_vdayWww2kjwYq5LuoLTs42aMyyJc9ofFTIdQlS6fM1K21M3HeU5z98wSdHZrQ3Dom9RUHGOyDD8EG0gWM2BRDeaEtuTIpnWSaUnB9FYGDY0P-5xv0bpfhTGAUMoV",
+    "cid": "4410359537120683078",
+    "fid": "0x883b2aedd5f271a1:0x3d34bea1c5d5a446",
+    "placeId": "ChIJoXHy1e0qO4gRRqTVxaG-ND0"
+}

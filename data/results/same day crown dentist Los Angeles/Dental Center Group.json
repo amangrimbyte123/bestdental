@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Dental Center Group",
+    "address": "901 Eastern Avenue, 2005 Fleet St, Baltimore, MD 21202",
+    "latitude": 39.2851169,
+    "longitude": -76.6014706,
+    "rating": 4.5,
+    "ratingCount": 253,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentalcentergroup.com/",
+    "phoneNumber": "(410) 685-1008",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-SOzoN1utteG3M_wkN49A7MiOgPJz7RqC-z9VxK0aKVV9xZK0-S13Vr22zgXinK0-ZmJUxecSBErf9yy0Pe1C4wrchtEo3sKppYlbcZ0FP7I6eZ22EcXByvG8M2LMoYuqtDe1",
+    "cid": "4769273511994032873",
+    "fid": "0x89c8037de817f1e3:0x422fdcfd8f1582e9",
+    "placeId": "ChIJ4_EX6H0DyIkR6YIVj_3cL0I"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "River Stone Dental Center",
+    "address": "19505 Doctors Dr, Germantown, MD 20874",
+    "latitude": 39.1749922,
+    "longitude": -77.2689667,
+    "rating": 5,
+    "ratingCount": 222,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://riverstonedentalcenter.com/",
+    "phoneNumber": "(301) 799-7138",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://instant-scheduling.com/sch.php?kn=2652392"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMKZ6BVBVlP1OcJfcQlk4OPhdqBg2gMyk_Y_i3hniXgDjTT3iqoVydg_9l7MwR_TJk1jiUGzGmAJYRkSCSkuvy_B01Wx_5K1lLbptpgsmd-ywoD-5lb1dU6_Tm41yd3NTIiyR2",
+    "cid": "14632621099957571834",
+    "fid": "0x89b62c3e835c359b:0xcb11835d0bdb50fa",
+    "placeId": "ChIJmzVcgz4stokR-lDbC12DEcs"
+}

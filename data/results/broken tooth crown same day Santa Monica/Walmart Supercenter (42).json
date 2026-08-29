@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "6149 Old National Hwy, College Park, GA 30349",
+    "latitude": 33.5870111,
+    "longitude": -84.4720621,
+    "rating": 3.9,
+    "ratingCount": 7000,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3401-college-park-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 994-9440",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnO2K7EuwNJyEW7RYYrjVZ2kRRxP870mAXSb5X7tewDxtS1knG-JZOULftws64goeheyg0roJOy_fV2MHCMTiJsYru7vA23d9gGtWKPiQVi-vU7TDNphlREU2hedL1QULQJnXkr",
+    "cid": "10220788193238000480",
+    "fid": "0x88f4e37d20b9bedf:0x8dd788b5ae752360",
+    "placeId": "ChIJ3765IH3j9IgRYCN1rrWI140"
+}

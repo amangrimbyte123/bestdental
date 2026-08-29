@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "107 Pavilion Pkwy, Fayetteville, GA 30214",
+    "latitude": 33.4820797,
+    "longitude": -84.4390925,
+    "rating": 4,
+    "ratingCount": 662,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/fayetteville/778",
+    "phoneNumber": "(770) 719-9766",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyE-_5HsId1OZfmX_f5TSFVMUU7T47uSPInk6jIOgoeuKeBxknTI-Tl8GCDM3LoN4xsfX4YH-RzIwvH9w8lBQ2xqKZgbfqUrkW41wSnivdc7azs8WBuPBvClyQVV-LcTaW1AFU",
+    "cid": "222582850841447296",
+    "fid": "0x88f4efe378b87467:0x316c5ec6d7f8b80",
+    "placeId": "ChIJZ3S4eOPv9IgRgIt_bezFFgM"
+}

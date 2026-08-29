@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Academy Dental",
+    "address": "134 Evergreen Pl #101, East Orange, NJ 07018",
+    "latitude": 40.7613268,
+    "longitude": -74.22218699999999,
+    "rating": 4.8,
+    "ratingCount": 1675,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.academydentalnj.com/",
+    "phoneNumber": "(973) 968-6700",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "http://www.academydentalnj.com/schedule?utm_source=google_apt&ao=Google&&utm_medium=organic&utm_content=appointment&utm_campaign=gmb-appt",
+        "https://www.tebra.com/care/practice/academy-dental-870751?lid=4245403422&rwg_token=AE37R_g3xX2DjyDEbi5Osh_0_FyH0lzfiukwP3tRtivmT9rRH3zSuO4Tt4ntAjkdp4yY6ult_ZLGA6ikHhrEE0EwmPbWJiCM7VtqPsVTwh147uMSNI8QMuQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTIUFIKj6CfoAyFbJWuroD0Z2IbRlsq6uSauNJekf9qsdYHSeov2Qxs83mPnQF95IMl8rslKs7qNbKjwSLWAOkIUAVUKlEC7XYyYiMqmc7hYewSTAm4DmoA4gQPTyzAhSDLNxx",
+    "cid": "13138932735078144792",
+    "fid": "0x89c3ab4db5d0ff2d:0xb656ddb5a2159b18",
+    "placeId": "ChIJLf_QtU2rw4kRGJsVorXdVrY"
+}

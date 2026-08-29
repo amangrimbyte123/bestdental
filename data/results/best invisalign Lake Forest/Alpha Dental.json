@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Alpha Dental",
+    "address": "9897 Lake Worth Rd Ste 108, Wellington, FL 33467",
+    "latitude": 26.6192696,
+    "longitude": -80.2030027,
+    "rating": 4.9,
+    "ratingCount": 293,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.alphadentists.com/",
+    "phoneNumber": "(561) 855-4914",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.tebra.com/care/practice/alpha-dental-530202?lid=1050897672&rwg_token=AE37R_i6iWpCo3KNDHXA7v7WziYFwKgLqzOVC6R5We78yUP5ML9dXj7xcWP5PuTa4JDYS1LjRK-0CcDoLt57ugFp30L_M7bR2OXMGcsEwROzpeT7nMBiCmk%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYUsihY4MyDKDgw26B9ukdKUJlXTxUSHVHbw7OatrashghCKOZZ4m6nm_qPJ_ou1hOjkxBOJFsfM6f03pF_cVNWU04_rCiKhyDzBjYBI9m5e4F8RHhUZAqIvk_kodtwLh5QaS53A",
+    "cid": "11888284728908519030",
+    "fid": "0x88d925c3c8a2975d:0xa4fbabf95f4b1676",
+    "placeId": "ChIJXZeiyMMl2YgRdhZLX_mr-6Q"
+}

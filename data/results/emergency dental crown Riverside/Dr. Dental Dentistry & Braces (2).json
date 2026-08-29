@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "714 Massachusetts Ave, Cambridge, MA 02139",
+    "latitude": 42.365962499999995,
+    "longitude": -71.1049783,
+    "rating": 4.6,
+    "ratingCount": 710,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/massachusetts/cambridge/",
+    "phoneNumber": "(617) 868-9400",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/drdental/l,2462,h:y",
+        "https://nexhealth.info/book/appt/drdental?lid=2462&rwg_token=AE37R_gJfPgUMkxcltw75HNjT4dxhUd0cAE61AFIbmIOmd6bnKAUyDiyiZZrB313udxDGI99zP4V1wiDd3Ui5SmYvU9Xjgm7bA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHmdOvikvakyJhk0DWwDNj4nGziDNE_I0S9i5e29vfbkLOhFO5wVEr4vPGhofn3sgxf7mZQbDrZpWkaI1jFO_xo5NWZxkwGCyJcuddRQvF71sM2Y_S63Cx0TJkEw9cCo-QV_9xVQ",
+    "cid": "15488401213894224527",
+    "fid": "0x89e377513f0a452d:0xd6f1dad7cce4ea8f",
+    "placeId": "ChIJLUUKP1F344kRj-rkzNfa8dY"
+}

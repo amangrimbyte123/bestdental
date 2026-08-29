@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Saad Dentistry",
+    "address": "1345 Tecumseh Rd W, Windsor, ON N9B 1T5, Canada",
+    "latitude": 42.2966096,
+    "longitude": -83.0442783,
+    "rating": 4.6,
+    "ratingCount": 269,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.reason2smile.ca/",
+    "phoneNumber": "+1 519-258-1985",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWks7nZ9FjRxLUJxfmV0SA7vhp060YzqHn-pBb_vNnlx7XpITR3QaLHHm3nftNvPPHzVe3_P6Nx7wNolY2cEO28Bc-IO23TFVc-W9XpjcEMEA6dc2I32i9HDLzb6sRIS22UEbBLgiw",
+    "cid": "16802849091406396636",
+    "fid": "0x883b2da8c8ad4a07:0xe92fb6392bc5fcdc",
+    "placeId": "ChIJB0qtyKgtO4gR3PzFKzm2L-k"
+}

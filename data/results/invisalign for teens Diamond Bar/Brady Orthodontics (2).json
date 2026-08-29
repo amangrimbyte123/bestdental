@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Brady Orthodontics",
+    "address": "2935 Central St, Evanston, IL 60201",
+    "latitude": 42.0647343,
+    "longitude": -87.716261,
+    "rating": 4.9,
+    "ratingCount": 56,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://bradyortho.com/",
+    "phoneNumber": "(847) 866-7755",
+    "openingHours": {
+        "Thursday": "12–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bradyortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsD3_Bo9SNG3TJIKi8Tx7Oevh_zwog66HTBm2Z77GGaV5UnZkw1M5Lx8IvvFd4IL1-RMjK6J79uDAkyt_3m16ALsgfUXaQpWOdPVkZe1YWnEdVwCqd4qygOk3kKTAqx5OGmZt3",
+    "cid": "16583427767637327388",
+    "fid": "0x880fc530250ae4a7:0xe6242bb1205f3e1c",
+    "placeId": "ChIJp-QKJTDFD4gRHD5fILErJOY"
+}

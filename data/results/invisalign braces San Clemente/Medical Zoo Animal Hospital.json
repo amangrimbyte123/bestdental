@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "Medical Zoo Animal Hospital",
+    "address": "Avenida Roberto Clemente bloq.24 #61, Carolina, 00985, Puerto Rico",
+    "latitude": 18.3853837,
+    "longitude": -65.9644859,
+    "rating": 4.4,
+    "ratingCount": 88,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Laboratory",
+        "Pet boarding service",
+        "Pet sitter",
+        "Veterinary pharmacy"
+    ],
+    "website": "http://www.medicalzooanimalhospital.com/",
+    "phoneNumber": "+1 787-701-2816",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.instagram.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_CC5t-Bw75bm2s7nJAIMm_x9lTjsiYMcLX4D3cpKX9MgQmmNXayr4I2b4wXQd8DSdA6oFvWRFxz8n-97NdZ0p440GVJWwc856HBumorONnJZ_VG7EpRoSUtT9gtJAsYCarR6CY8qYDSBv",
+    "cid": "4319503044307456513",
+    "fid": "0x8c0366da5a0b4d4f:0x3bf1f522122a1201",
+    "placeId": "ChIJT00LWtpmA4wRARIqEiL18Ts"
+}

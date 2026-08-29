@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Chacon Orthodontics",
+    "address": "13019 W Linebaugh Ave #102, Westchase, FL 33626",
+    "latitude": 28.057267699999997,
+    "longitude": -82.6419006,
+    "rating": 5,
+    "ratingCount": 210,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.chaconsmiles.com/",
+    "phoneNumber": "(813) 730-8890",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.chaconsmiles.com/free-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5huFuoJ4z9dILbe4FDBk259bWb1n1WEeUiuh_3XWr0HOf9iEJ64Roea1Ne8di0LoPfV-MnMZzSYLpa2oCsBQoAk2l0bgAcZScHNTNS6q6obh5Qf5Jdkt1sMnHP9f0g0qpFbJvjffIDzGo",
+    "cid": "822467486711585618",
+    "fid": "0x88c2eb7d6260d87d:0xb69fdd250c09b52",
+    "placeId": "ChIJfdhgYn3rwogRUpvAUNL9aQs"
+}

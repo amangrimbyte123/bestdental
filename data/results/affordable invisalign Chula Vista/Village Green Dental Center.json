@@ -1,0 +1,40 @@
+{
+    "position": 3,
+    "title": "Village Green Dental Center",
+    "address": "2853 E New York St, Aurora, IL 60502",
+    "latitude": 41.7580928,
+    "longitude": -88.2446732,
+    "rating": 4.8,
+    "ratingCount": 1665,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://villagegreendental.net/",
+    "phoneNumber": "(630) 449-3079",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/villagegreendental/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBjGqYiCG_6R4Flw2R5o5h1DoMENcdIxbGtSBgLS7XqNt0yBzbgrs3-mC-FQbwbBDH3wlD-dEKzjM5GFAA1OB27SqKEypZC_yaP8eQ_NXputCLjx-78RBUXORFQgVaNebbxpPABw",
+    "cid": "12745058174760058358",
+    "fid": "0x880ef9f792c5e23d:0xb0df8ae23c42fdf6",
+    "placeId": "ChIJPeLFkvf5DogR9v1CPOKK37A"
+}

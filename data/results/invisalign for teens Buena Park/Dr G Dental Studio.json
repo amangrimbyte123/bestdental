@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Dr G Dental Studio",
+    "address": "2500 SW 107th Ave, Miami, FL 33165",
+    "latitude": 25.7458396,
+    "longitude": -80.3686737,
+    "rating": 4.9,
+    "ratingCount": 288,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.drgdentalstudio.com/",
+    "phoneNumber": "(305) 217-6453",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–3 AM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "1 AM–7 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnndHJBAEBdo3z-Kh6z0U4BeNRgoyQji16qE-hWTSlGAWqOxCOcIePDEbLajhPZcLbWNFuydeou_924FDeAH79fSAT659yKuh4b99SB0wjjdzO-4d1dQc4AswAIyCQdZNvrJ8NgCA",
+    "cid": "2272921474675337847",
+    "fid": "0x88d9bf357bff64bf:0x1f8b0a09ec616a77",
+    "placeId": "ChIJv2T_ezW_2YgRd2ph7AkKix8"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "225 Wilkinson Ln, White House, TN 37188",
+    "latitude": 36.472965699999996,
+    "longitude": -86.6777362,
+    "rating": 4,
+    "ratingCount": 2987,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4483-white-house-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 672-6773",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNHrpqzOm2CvDXv5eKV4nB8fdi6vJTYD9m2UicEoGbf-pjyibjfyG2hmIAnPeYJLUTayhyqMNNvHrDJGZAJEW5xu0M8pmwBzVjU3edkpdzq4q3FE3N9MM-73mRatvHiM7fxrXhrQ",
+    "cid": "17891960058334143195",
+    "fid": "0x88644ea6de345e39:0xf84d02e09c7be2db",
+    "placeId": "ChIJOV403qZOZIgR2-J7nOACTfg"
+}

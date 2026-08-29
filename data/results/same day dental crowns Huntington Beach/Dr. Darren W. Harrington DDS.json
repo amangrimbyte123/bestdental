@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Dr. Darren W. Harrington DDS",
+    "address": "3071 Southport-Supply Rd SE Hwy. 211, Bolivia, NC 28422, United States",
+    "latitude": 33.973942799999996,
+    "longitude": -78.1421039,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.coastalcosmeticdentistry.com/",
+    "phoneNumber": "+1 910-253-0000",
+    "openingHours": {
+        "Tuesday": "8 am–5 pm",
+        "Wednesday": "8 am–5 pm",
+        "Thursday": "8 am–5 pm",
+        "Friday": "8 am–5 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–5 pm"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HJBo8oILzj81_jQngjh1hw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=250.53596&pitch=0&thumbfov=100",
+    "cid": "18416722485680251101",
+    "fid": "0x8900a83ed4a91efd:0xff95578655eba0dd",
+    "placeId": "ChIJ_R6p1D6oAIkR3aDrVYZXlf8"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "8801 Baseline Rd, Little Rock, AR 72209",
+    "latitude": 34.6675423,
+    "longitude": -92.37706589999999,
+    "rating": 3.8,
+    "ratingCount": 5174,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/124-little-rock-ar/?veh=seo_loc",
+    "phoneNumber": "(501) 565-0274",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9pIkb31k59p7qfrecxv1ti65TOWQRS6qYTNW37Kjk8C2Ao3rBiqrFd-GurtPDpf2-cnBx1lGwvcOVuGr5aDSS3fP3f21M9r8IxX9aDCg1jWkeZwz7_6NS35PJahz2tC4iceqyWcdhWisX",
+    "cid": "11225080254528167038",
+    "fid": "0x87d2a5fea66d9b45:0x9bc77f04ba671c7e",
+    "placeId": "ChIJRZttpv6l0ocRfhxnugR_x5s"
+}

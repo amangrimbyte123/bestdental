@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Main Street Dental",
+    "address": "5205 Office Park Blvd, Bradenton, FL 34203",
+    "latitude": 27.4495106,
+    "longitude": -82.512343,
+    "rating": 4.8,
+    "ratingCount": 157,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://mainstreetdent.com/",
+    "phoneNumber": "(941) 216-5965",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mainstreetdent.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCYvtJ2-FNkDum1M7wUS41jzQHJtEOKOPXnQAPXN4mBA8ZH78VdTgHzgeYLsmenkxDtF_28VMBCWb-JkqYjtUPVSNFhh5t8R8I6NIaYfyLwPY5TfLYht8ktoCvbN7GbUjZoYMqpA",
+    "cid": "13171829947833043751",
+    "fid": "0x88c33d279efa7615:0xb6cbbd8cda70cb27",
+    "placeId": "ChIJFXb6nic9w4gRJ8tw2oy9y7Y"
+}

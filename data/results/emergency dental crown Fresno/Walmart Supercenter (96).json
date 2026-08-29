@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "116 Lucy Ln, Waynesboro, VA 22980",
+    "latitude": 38.067958999999995,
+    "longitude": -78.9332439,
+    "rating": 3.9,
+    "ratingCount": 3909,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5117-waynesboro-va/?veh=seo_loc",
+    "phoneNumber": "(540) 932-2500",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYsiR5YofAc4k_ExLGqmq1IYlorKHWOoQBPAndBJni3gEjh27tuRxGZJqVRaGZ7l35sWWhPA8Z6rYLhpufvFT-RCHLPsdasNg-5VxrDFnaUUSoNjgLagBWO4lwziAiOl6L79_w_9yo1w3m",
+    "cid": "3271664948904790097",
+    "fid": "0x89b36160bb39a87f:0x2d6749efdf910851",
+    "placeId": "ChIJf6g5u2Bhs4kRUQiR3-9JZy0"
+}

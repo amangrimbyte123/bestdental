@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "4928 FL-674, Wimauma, FL 33598",
+    "latitude": 27.7148284,
+    "longitude": -82.33258049999999,
+    "rating": 3.7,
+    "ratingCount": 6706,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1203-wimauma-fl/?veh=seo_loc",
+    "phoneNumber": "(813) 633-1467",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6xa46FT8Rq2zSMCuy_6N9oliG7oypkbZKHppY8t2RJVeabAF3sRm-6C3FJcCbFAcFt6TgX0ECDVsvSEaWtDKfF8T0jEQozQflgs-ir8JOXtfcl3l14oZy3Ho-V0M4dyGk1wENlCI4MAtB",
+    "cid": "11402462110187099277",
+    "fid": "0x88c329d809c7437b:0x9e3daee05a8d948d",
+    "placeId": "ChIJe0PHCdgpw4gRjZSNWuCuPZ4"
+}

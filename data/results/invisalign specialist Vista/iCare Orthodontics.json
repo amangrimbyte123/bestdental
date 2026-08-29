@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "iCare Orthodontics",
+    "address": "150 Islip Ave Ste 3, Islip, NY 11751",
+    "latitude": 40.735209,
+    "longitude": -73.209054,
+    "rating": 4.9,
+    "ratingCount": 50,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.icareorthodonticsny.com/",
+    "phoneNumber": "(631) 581-6565",
+    "openingHours": {
+        "Thursday": "8 AM–5:15 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "1–7:15 PM",
+        "Tuesday": "9 AM–5:15 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqSmPO4FHcfkVaamWDIq6DlZvbAePRDF7AgncpeBmOIJ-7WGBl-DV-Xv9doC3WkHj05fsaTxb51ymAQN0GhA7V424R99gQ_0jFh6e5h-ME7UafK3wbrWM19YQecr9BbG2jFyGQ",
+    "cid": "4022220716235022874",
+    "fid": "0x89e833bc34129d3b:0x37d1cc6e4767e21a",
+    "placeId": "ChIJO50SNLwz6IkRGuJnR27M0Tc"
+}

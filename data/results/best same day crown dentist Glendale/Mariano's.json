@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Mariano's",
+    "address": "678 N York St, Elmhurst, IL 60126",
+    "latitude": 41.9205946,
+    "longitude": -87.9406052,
+    "rating": 4.2,
+    "ratingCount": 1179,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Liquor store",
+        "Seafood market"
+    ],
+    "website": "https://www.marianos.com/stores/grocery/il/elmhurst/marianos-elmhurst/531/00511?cid=loc_53100511_gmb",
+    "phoneNumber": "(630) 782-0017",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2cWILbMUnQSJATot_qQfroY3I4X5Uhj8lrGZAIRiv2Wp137MpU-p-tAGzkhhnRaB3YzP2QnhCP2QWnerjvaJnMlUKBuu0O1XM9aDoY-t1UrK-joZlZR3E8Iy7L7gos6L7ZwEY",
+    "cid": "5516294212902094399",
+    "fid": "0x880fb35d80e16e63:0x4c8dd05c2c92863f",
+    "placeId": "ChIJY27hgF2zD4gRP4aSLFzQjUw"
+}

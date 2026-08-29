@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Wang Orthodontics",
+    "address": "525 NJ-70 #1d, Brick Township, NJ 08723",
+    "latitude": 40.0563687,
+    "longitude": -74.1521509,
+    "rating": 5,
+    "ratingCount": 1252,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.wangorthodontics.com/",
+    "phoneNumber": "(732) 477-0080",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.wangorthodontics.com/newpatient/office/Brick-Route70?rwg_token=AE37R_gQB-otyQNhVvjW-zT9KSqJMtck_EPcFzPd9eseug0CYVxW3I9L27itbwZqkSDhlhcwp2eVgWSW1NSsTUWsVhGaW0NbIw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkByFXM0DevXhPSJI_VDKPwZXle1-Giq8lxblnJRy8QtREU46BINSUOec2UylfwkJXQNFMp6taORLiJDaSEo1xb1r3L-fvZwoZZrWO5uk_CQKnRtbFelqnLlOc1qomcwpAuOPDl7g",
+    "cid": "3161189944090693441",
+    "fid": "0x89c1830dcac0c8df:0x2bdecd8165100f41",
+    "placeId": "ChIJ38jAyg2DwYkRQQ8QZYHN3is"
+}

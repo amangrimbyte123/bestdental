@@ -1,0 +1,29 @@
+{
+    "position": 19,
+    "title": "Javier Estrada Dentist DDS",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 4.7,
+    "ratingCount": 15,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Dental hygienist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(954) 824-2354",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsq6kl8LiG_aLlpO6UNDVivf-xoYPolc37A7WgaT3z2iGdT7lN_hHFq0dsgzvAbQUhKjogmMOrHkxXP58rS67rWiDebDxDqIBCqZ7EmerpZvMus9Afbi6jBN26CpsK8bZFTFWA",
+    "cid": "16832457903040328813",
+    "fid": "0x88d9bfb819753811:0xe998e747d76f746d",
+    "placeId": "ChIJETh1Gbi_2YgRbXRv10fnmOk"
+}

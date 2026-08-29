@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart",
+    "address": "Av. Los Veteranos Km 134.7, Guayama, 00784, Puerto Rico",
+    "latitude": 17.9805212,
+    "longitude": -66.0951959,
+    "rating": 4.4,
+    "ratingCount": 3566,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2072-guayama-pr?veh=seo_loc",
+    "phoneNumber": "+1 787-864-2039",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWno323a8j4TfOJlNZZA_e5iYW8m4gJXW9D3ODioXfYmgi57FLHGzSSykiUH8V-CDhME_Z7hkMoyFgX0KBr6wGeBH9Z7Y5dXRwZFQCFpYUlkXeBFAlljbOD7gnN1WcMBUhhPNz3R",
+    "cid": "3174423101037905387",
+    "fid": "0x8c1cd52c61e44ea3:0x2c0dd0fdd82885eb",
+    "placeId": "ChIJo07kYSzVHIwR64Uo2P3QDSw"
+}

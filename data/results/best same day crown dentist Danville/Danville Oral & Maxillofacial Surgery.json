@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Danville Oral & Maxillofacial Surgery",
+    "address": "400 S 4th St, Danville, KY 40422",
+    "latitude": 37.6417212,
+    "longitude": -84.7741889,
+    "rating": 3.7,
+    "ratingCount": 50,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Oral and maxillofacial surgeon"
+    ],
+    "website": "http://danvilleoms.com/",
+    "phoneNumber": "(859) 236-1130",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=96HbhOdjxnQvbxbFfv5m8g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=149.89084&pitch=0&thumbfov=100",
+    "cid": "16069228430470649846",
+    "fid": "0x88429a786c5e16b9:0xdf015e1e7ccf97f6",
+    "placeId": "ChIJuRZebHiaQogR9pfPfB5eAd8"
+}

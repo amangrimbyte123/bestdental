@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Dr. K Dental: Dr. Kuznetsov",
+    "address": "65 Oriental Blvd, Brooklyn, NY 11235",
+    "latitude": 40.5770532,
+    "longitude": -73.95328889999999,
+    "rating": 4.9,
+    "ratingCount": 119,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Denture care center",
+        "Orthodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://dentistry.nyc/",
+    "phoneNumber": "(718) 769-6777",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "10 AM–4 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/drkdentalclinic",
+        "https://nexhealth.info/book/appt/drkdentalclinic?lid=1450&rwg_token=AE37R_jD2VVVVCXWW8i2lflreudVnUhacofX2f6_RCCNMqdWEBDoaXhUzApT0JuNtyPM-xoLfdkA1IrMZKIr3ezB9Vm8dFES0A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLF-wdp1qJcm2unIoGnrTGzEZZ7-ME1epIcXDXLYqGHHizzK3__9aUnJyzB1tKE_N9XzpF5O755OMzNfmLGAkkXxDp2uLwqdH1q__v-NBjmUuXFaIIEbwxMJWFR-7B0OWfxzC2avGR3YOf",
+    "cid": "16046542784115655877",
+    "fid": "0x89c2446c092931e7:0xdeb0c5a4d85244c5",
+    "placeId": "ChIJ5zEpCWxEwokRxURS2KTFsN4"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "895 S State Rd 135, Greenwood, IN 46143",
+    "latitude": 39.6036157,
+    "longitude": -86.1570529,
+    "rating": 4.4,
+    "ratingCount": 740,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/greenwood-south/1364",
+    "phoneNumber": "(317) 883-5200",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlH1DbhDZHYzblDkCFXGVMo1J-wzfMJUzHs6pPVbpKsIthI2GyS16DDfgqFqxpzcHATzK7k2zXqEKRWslgR-_gFruGA7KaC9fANcla__VOVsLuiZREO2kvoKtWssYWWweSs2CZi",
+    "cid": "7840016867122162203",
+    "fid": "0x886b5dec62a51f61:0x6ccd55cd6de32a1b",
+    "placeId": "ChIJYR-lYuxda4gRGyrjbc1VzWw"
+}

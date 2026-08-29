@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "10420 Maysville Rd, Fort Wayne, IN 46835",
+    "latitude": 41.128510399999996,
+    "longitude": -85.0069662,
+    "rating": 3.9,
+    "ratingCount": 3677,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5025-fort-wayne-in/?veh=seo_loc",
+    "phoneNumber": "(260) 492-5845",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGJLd-cPdX9MXWIFeFynvvimNJ855HIkp95HdG6yqLo0BFjRrV_FZi4bQRHj0X9lxdJ5-dHHsvNJT7M_OFl3UHSoWRg19zu2WH0r_c2Eax7P6hR72G1jg7xecIPaBI-hYPX0g",
+    "cid": "9948205328692469751",
+    "fid": "0x8815fe61f934b115:0x8a0f2009e15cdff7",
+    "placeId": "ChIJFbE0-WH-FYgR999c4QkgD4o"
+}

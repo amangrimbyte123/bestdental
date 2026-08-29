@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Star Medica Hospital",
+    "address": "C. 26 199, Col. Altabrisa, 97130 Mérida, Yuc., Mexico",
+    "latitude": 21.0162107,
+    "longitude": -89.5850164,
+    "rating": 3.7,
+    "ratingCount": 734,
+    "type": "Private hospital",
+    "types": [
+        "Private hospital",
+        "Emergency room",
+        "Hospital",
+        "Medical Center",
+        "Medical laboratory",
+        "MRI center"
+    ],
+    "website": "http://www.starmedica.com/",
+    "phoneNumber": "+52 999 930 2880",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3SR4y4hlgdLjqrs-484x6IISSDxJrFNnNpQ6EY9u1Ahbel5OJ8AnlmdGNa_ZszPktsamqXlq0l-uyZduWQliB0S_KZ1oQRFC9v1e9pVS0ruGZhZgKmGXgRzNT-sEEuEXoGsHV",
+    "cid": "13950104860544963506",
+    "fid": "0x8f567720d53dd8cd:0xc198ba75b83b93b2",
+    "placeId": "ChIJzdg91SB3Vo8RspM7uHW6mME"
+}

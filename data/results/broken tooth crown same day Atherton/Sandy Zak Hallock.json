@@ -1,0 +1,25 @@
+{
+    "position": 1,
+    "title": "Sandy Zak Hallock",
+    "address": "3716 Wilmington Pike, Kettering, OH 45429",
+    "latitude": 39.6932773,
+    "longitude": -84.1362546,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(937) 296-9672",
+    "openingHours": {
+        "Thursday": "7:30 AM–2:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "7:30 AM–2:30 PM",
+        "Wednesday": "7:30 AM–4:30 AM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bOGLOP1umINZmL3zt5z2cQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=21.057251&pitch=0&thumbfov=100",
+    "cid": "909729639774505670",
+    "fid": "0x884084ff95100001:0xca0024994674ac6",
+    "placeId": "ChIJAQAQlf-EQIgRxkpnlEkCoAw"
+}

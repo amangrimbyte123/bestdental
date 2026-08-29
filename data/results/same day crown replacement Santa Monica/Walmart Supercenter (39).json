@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1980 Freedom Pkwy, Washington, IL 61571",
+    "latitude": 40.7068211,
+    "longitude": -89.45693419999999,
+    "rating": 3.8,
+    "ratingCount": 2401,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1421-washington-il/?veh=seo_loc",
+    "phoneNumber": "(309) 745-3339",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlR_U9gMeaz6VLQnO3ys8MGK6O-KytQXdV0WeEoRK2KTtSN9nYQFcQJCxJEOJiZ5QBuhFWjprpPk0L9HDaCQuo0_pCVqZRZDfJyC_zbrPFNipXHXyi3Jr74_7dQme_3-pO5XaHIpA",
+    "cid": "9699585367824473464",
+    "fid": "0x880a540c3bfb3f13:0x869bd9805dc11d78",
+    "placeId": "ChIJEz_7OwxUCogReB3BXYDZm4Y"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "10050 Glenwood Ave, Raleigh, NC 27617",
+    "latitude": 35.9125997,
+    "longitude": -78.7779687,
+    "rating": 3.8,
+    "ratingCount": 5021,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5118-raleigh-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 596-5790",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkU2lm1qHth6DxQ7bgl8qKpmuQMo6qx5ZhM6nf6oLIzSGWbWTxivHPsGcN6D4ENPxNvzXaZ8NgHdU3lpNOgZh2xYkQDfQD7skk7eOSgKbXOpKnrkNYS5l7eybeqt48FisNE5bmhqGxRnYZT",
+    "cid": "12116119755961021059",
+    "fid": "0x89acfa76ca374cd9:0xa8251ab95e263283",
+    "placeId": "ChIJ2Uw3ynb6rIkRgzImXrkaJag"
+}

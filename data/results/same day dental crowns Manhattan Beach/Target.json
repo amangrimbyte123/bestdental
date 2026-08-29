@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "1652 Beecher Rd, Yorkville, IL 60560",
+    "latitude": 41.6625328,
+    "longitude": -88.4649658,
+    "rating": 4.3,
+    "ratingCount": 464,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/yorkville/2378",
+    "phoneNumber": "(630) 385-3200",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGI6N6EJg4dgFbDc0QkYpZC73paqPUv-lLRx1rWPenVkwbAhwvEU6HeqY2V55O75g4y1sww_S1mxiIQ-4X5RboSvvoV6JjpZUmGhrukMHjGIt2GqFzkp3dOwbCY4cFRQ_bdce79Y_RapM",
+    "cid": "1551710347550518018",
+    "fid": "0x880eea1a3a34e6d3:0x1588c856fc0beb02",
+    "placeId": "ChIJ0-Y0OhrqDogRAusL_FbIiBU"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "M.Y. Dental Spa",
+    "address": "575 Madison Ave Ste 1503, New York, NY 10022",
+    "latitude": 40.761781,
+    "longitude": -73.9723693,
+    "rating": 4.9,
+    "ratingCount": 116,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.mydentalspa.net/",
+    "phoneNumber": "(646) 405-3509",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.mydentalspa.net/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=AppointmentRequest/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIcJ4aJqExn_z_wKU4K06KfwcelykZuzygggKEBu7lPiaeND06PRxnmwdPW3FzyLJYKQdrVgS3vUBgCnZZZ7tD4LVUxQ4ik-Ijg9jXU6gjcuEDP3fKUDVr05jeY1UdvoU1FrDWiaZwCis",
+    "cid": "14696273150423179711",
+    "fid": "0x89c289f8cdf83379:0xcbf3a690ed15a1bf",
+    "placeId": "ChIJeTP4zfiJwokRv6EV7ZCm88s"
+}

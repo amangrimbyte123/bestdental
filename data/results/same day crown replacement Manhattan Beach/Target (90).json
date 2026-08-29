@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "119 Crossing Way, Augusta, ME 04330",
+    "latitude": 44.3120944,
+    "longitude": -69.8057331,
+    "rating": 4.2,
+    "ratingCount": 612,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/augusta/2315",
+    "phoneNumber": "(207) 622-8000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–9 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWle4sFk4Xvmg4nZThVv2R0QbEzwzqqvOI7DMc4rxsdAHyODfW-lNSBWC_VIznDM9CggAMIQuRnzUOAPYLoIMrMnTa3v5ILnWPpuRCjFbqNcXxiyuJrPx4IKjFDi61ZIfmj_LMi-YA",
+    "cid": "8451431662156465475",
+    "fid": "0x4cb206a9f9491475:0x75498451b2534543",
+    "placeId": "ChIJdRRJ-akGskwRQ0VTslGESXU"
+}

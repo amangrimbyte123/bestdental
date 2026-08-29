@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "FiDi Dental",
+    "address": "125 Maiden Ln #17b, New York, NY 10038",
+    "latitude": 40.7067249,
+    "longitude": -74.00646309999999,
+    "rating": 4.9,
+    "ratingCount": 362,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.fididentalnyc.com/",
+    "phoneNumber": "(212) 742-2070",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.fididentalnyc.com/schedule?utm_source=google_apt&ao=Google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6UQHTA5IVWT1EC_nWu_7EXlHjP0JJIEXHQJMcKUaM2H-FLy3vqqXbsCgh3BT0UE2B9Kyew_WBBa6qw91VN57I7vewm7C6u0iEY-G_tJ49BnZsDwaOcYIYYhUhPL9YeDoSOvEO",
+    "cid": "14007656954972661690",
+    "fid": "0x89c25a163e812f7b:0xc26531c8e8ace7ba",
+    "placeId": "ChIJey-BPhZawokRuues6MgxZcI"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Core Smiles",
+    "address": "1182 Broadway 4th floor, New York, NY 10001",
+    "latitude": 40.7455135,
+    "longitude": -73.9884488,
+    "rating": 4.8,
+    "ratingCount": 161,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://coresmiles.com/",
+    "phoneNumber": "(212) 251-0044",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.coresmiles.com/",
+        "https://nexhealth.info/book/appt/core-smiles?lid=322985&rwg_token=AE37R_i018AsV6zXYhwJw1o-l3TFQ01KawMbZDJI1Br9C83mhSp0MtYicD91rk5enic9e3H_XefiHXpJDRvprTLeHm9YXaVS2g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6Rc_oYTT40z3ZdDX3pUVxYVYCHrxJZZcm0aP1_W8laDFFaM99kmmPIoKw3NRS-rUOnQE4W5dU63ALc6J_41Zh7pS78zOIeM0KTWuu6abHihff07idChMvGq3Fu98OnT6pNxP-ng",
+    "cid": "12906639037068733800",
+    "fid": "0x89c259011961dc49:0xb31d97d268abed68",
+    "placeId": "ChIJSdxhGQFZwokRaO2raNKXHbM"
+}

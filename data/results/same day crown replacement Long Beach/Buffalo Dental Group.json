@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Buffalo Dental Group",
+    "address": "6600 Main St, Williamsville, NY 14221",
+    "latitude": 42.9661712,
+    "longitude": -78.7074203,
+    "rating": 4.8,
+    "ratingCount": 1059,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.thebuffalodentalgroup.com/",
+    "phoneNumber": "(716) 634-1234",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.thebuffalodentalgroup.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgNiObSe14sU6pGwlU_zMn2Y0y8kT3sWIJh-KfMvKEOhoboilb78xERf_xeQHEWlq2KJ596ProL0i2dzU-PDS81Xt1ujD-SZwH3L9niKNMT58m-gqAbfq0GIQDV3ATxj0gAE1JgD2HTZaI",
+    "cid": "7583926887562961194",
+    "fid": "0x89d37488635f436b:0x693f8552a7b9612a",
+    "placeId": "ChIJa0NfY4h004kRKmG5p1KFP2k"
+}

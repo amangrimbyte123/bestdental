@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Durham Orthodontics",
+    "address": "3100 Brock St N, Whitby, ON L1R 3J7, Canada",
+    "latitude": 43.899882,
+    "longitude": -78.9515727,
+    "rating": 5,
+    "ratingCount": 275,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.durhamorthodontics.ca/",
+    "phoneNumber": "+1 905-665-4747",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkhxdC6nLrLEE71rPmy1q9C-gwVupDLdssuiRx69hszMM74YrN_JiTp05LyZrHG179IHVdPJSBBASVHB67RG9BnFxZde-Iupc6XvBfmmXaV5XlY3G_UNK-dppBCc0mVZG5SGzWeA",
+    "cid": "7730613583281580363",
+    "fid": "0x89d51e600b074de9:0x6b48a8186f4ee94b",
+    "placeId": "ChIJ6U0HC2Ae1YkRS-lObxioSGs"
+}

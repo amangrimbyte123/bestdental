@@ -1,0 +1,33 @@
+{
+    "position": 15,
+    "title": "Nickel City Dentistry",
+    "address": "4498 Main St #2, Buffalo, NY 14226",
+    "latitude": 42.9638023,
+    "longitude": -78.78371419999999,
+    "rating": 4.8,
+    "ratingCount": 585,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist"
+    ],
+    "website": "http://www.nickelcitydentistry.com/",
+    "phoneNumber": "(716) 839-1546",
+    "openingHours": {
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "7 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3:30 PM",
+        "Tuesday": "7 AM–3:30 PM",
+        "Wednesday": "7 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://nickelcitydentistry.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsMrWFbpdYriJMetafEsFfiJcM6-3IqmzWsrP7BjgVJ6Pc73haxhpYsVdeG4TsNFFLh4qZF4EMopyt2tiktHCPEjSdPMtyPrknsnawSmlhItyZTbYTCj0DUECl7qhZXZdjYSggtA",
+    "cid": "10825768911746757105",
+    "fid": "0x89d37305a5887103:0x963cdb77c521f1f1",
+    "placeId": "ChIJA3GIpQVz04kR8fEhxXfbPJY"
+}

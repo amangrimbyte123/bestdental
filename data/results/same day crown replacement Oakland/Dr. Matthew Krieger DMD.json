@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Dr. Matthew Krieger DMD",
+    "address": "795 Franklin Ave #3, Franklin Lakes, NJ 07417",
+    "latitude": 41.0228099,
+    "longitude": -74.20555829999999,
+    "rating": 4.9,
+    "ratingCount": 238,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.mkdmd.com/",
+    "phoneNumber": "(201) 560-0606",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–4 PM",
+        "Wednesday": "11 AM–2 PM, 3–7 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–2 PM, 3–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.mkdmd.com/consultation-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzcuK4RrbFBKBxVakN0LwO68I2S1XICiXGAdf-bXtXA1vL7zAkrecsLowYRyMvTdcTCccMg9n-zDUL6iUM-U4_ytK0LoJiDTh8uoLpeJWRaVmgb3NS4kecQCNxpTFtBqwvrDXje5-xK_1f",
+    "cid": "5850693482584647474",
+    "fid": "0x89c2e2881c07ec97:0x5131d6b95f26a732",
+    "placeId": "ChIJl-wHHIjiwokRMqcmX7nWMVE"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Local Orthodontics",
+    "address": "2333 Knob Creek Rd #10, Johnson City, TN 37604",
+    "latitude": 36.3380941,
+    "longitude": -82.3971693,
+    "rating": 5,
+    "ratingCount": 1784,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://localorthodontics.com/",
+    "phoneNumber": "(423) 524-9202",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.localorthodontics.com/NewPatient/Office/JohnsonCity-KnobCreek?rwg_token=AE37R_jff9joXHYyGmimbYT2T2gdyHRuvPt0s_uyvAnVz1tWbsgh9_drVOaOAzpLJ1BSe8PiZgHOZgPyBcygKIdhHtGeEbSp4w%3D%3D",
+        "https://localorthodontics.com/request-your-orthodontic-exam/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWni7PIMMKIpD-sIRMEqW5KKVSrd2EEvzBNQxvWXG6f4h9NE-5PPZ7q51NyWxm-6bwmg059HaACMGg7_fG8owSUFldweOV4n7DfOYSMKAQIWkHkJxSYWrSVTik2fURG23E3QVl6A0Q",
+    "cid": "2757669614477968285",
+    "fid": "0x885a62c8b8258843:0x264535e752d9039d",
+    "placeId": "ChIJQ4gluMhiWogRnQPZUuc1RSY"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "140 Joe B Jackson Pkwy, Murfreesboro, TN 37127",
+    "latitude": 35.7751509,
+    "longitude": -86.3999035,
+    "rating": 4.1,
+    "ratingCount": 3457,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/416-murfreesboro-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 867-7512",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxAW3RWRiZoxAix4zd-6FOXQS1braEU112nfDRnh06DWFkAFBAKq_SdmMBFiGkb-gtjiikcIoQ60DMnt2w6qJC5E5kXCC66YVPWZComywt4Fp710sf9LEEAfVzXPk36lXX6JFcLw",
+    "cid": "5274180032121217534",
+    "fid": "0x8863f9f4e17f38cf:0x4931a6cba00b21fe",
+    "placeId": "ChIJzzh_4fT5Y4gR_iELoMumMUk"
+}

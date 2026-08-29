@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Massoumi Mehran DDS",
+    "address": "80 Shunpike Rd, Cromwell, CT 06416",
+    "latitude": 41.6094344,
+    "longitude": -72.6752078,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.smiledrs.com/",
+    "phoneNumber": "(860) 635-4666",
+    "openingHours": {
+        "Thursday": "8 AM–8:30 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8:30 PM",
+        "Tuesday": "8 AM–8:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "5482039046183394831",
+    "fid": "0x89e64b6d18e0bf91:0x4c141d77a8951e0f",
+    "placeId": "ChIJkb_gGG1L5okRDx6VqHcdFEw"
+}

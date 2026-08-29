@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Harbor Dental",
+    "address": "2905 Davis Blvd, Naples, FL 34104",
+    "latitude": 26.1388604,
+    "longitude": -81.7703049,
+    "rating": 5,
+    "ratingCount": 222,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist"
+    ],
+    "website": "http://harbordentalfl.com/",
+    "phoneNumber": "(239) 331-5660",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/harborfl?rwg_token=AE37R_hUX6i7DvmgUjkWWp_MJEiHJddhxVIWRP4Y2vHVsqnk_HcA3fksz7mnpE9_3sb8AslKdfwlury7GBDTneKSgDTQB7nXP47vnF5FGjj5hNhXFaMRW1U%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzzVNZIjrqnftZw_RiGoHDNDygh_wLpKxKGWfrIcZ2z9Qn8leNFyuOxsbJYUsOr1iJJRtug-NtqZGV5nwBrxIoKCGUAt7lQzD3n8ujTV3aKA3kCys8eaBromcWHYFijIAy5Yw",
+    "cid": "3014916825827555481",
+    "fid": "0x88dae3318f97736f:0x29d722e11eccb899",
+    "placeId": "ChIJb3OXjzHj2ogRmbjMHuEi1yk"
+}

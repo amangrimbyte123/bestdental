@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "BraVaz Dental",
+    "address": "4700 Sheridan St Suite A1, Hollywood, FL 33021",
+    "latitude": 26.0323913,
+    "longitude": -80.1916291,
+    "rating": 5,
+    "ratingCount": 838,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://bravazdental.com/",
+    "phoneNumber": "(954) 966-1166",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://bravazdental.com/services/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7T2_c89NEQIopRWxBQOxUr_oD4UR_zYPCNJyntAz5DnKRpcDcMiJVGOxMPquTk_naNFE8ayF245VU3k2gPMk8fhQHjnSmFBgHTsTsYS1oX05Z-vCZc71a2Mt25R0NxZ3IQSp-1RdC-TzT",
+    "cid": "17013027665718249283",
+    "fid": "0x88d9a97e9f4f5267:0xec1a6a85e9078743",
+    "placeId": "ChIJZ1JPn36p2YgRQ4cH6YVqGuw"
+}

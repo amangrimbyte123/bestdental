@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Simcoe Family Dentistry",
+    "address": "11 Ferris Ln, Barrie, ON L4M 5N6, Canada",
+    "latitude": 44.4028786,
+    "longitude": -79.700248,
+    "rating": 4.9,
+    "ratingCount": 293,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://simcoefamilydentistry.com/",
+    "phoneNumber": "+1 705-792-0079",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://simcoefamilydentistry.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCY3xeH2RaupEU3O3E1UurqSxKeTTfpybCbo2yTHgF4tUKJjUKSWE8iSXXfX61_y_mtVrgPqjKHpc7Z4GBYOZz_NHmU9TwrV6S-DsIa1NubWQAgKk6bFTTOYRZIoHg49Foz6dW",
+    "cid": "3927122374289747155",
+    "fid": "0x882aa312d3c7b6b1:0x367ff0fe1d076cd3",
+    "placeId": "ChIJsbbH0xKjKogR02wHHf7wfzY"
+}

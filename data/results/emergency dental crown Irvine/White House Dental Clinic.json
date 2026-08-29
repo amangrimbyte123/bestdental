@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "White House Dental Clinic",
+    "address": "305 Estill St, Berea, KY 40403",
+    "latitude": 37.5766815,
+    "longitude": -84.28667659999999,
+    "rating": 3.7,
+    "ratingCount": 20,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://whitehouseclinics.com/our-services/dental/",
+    "phoneNumber": "(859) 986-2019",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "cid": "3464217911337698590",
+    "fid": "0x8842e3c99e1f6e8d:0x30135fd60dd4451e",
+    "placeId": "ChIJjW4fnsnjQogRHkXUDdZfEzA"
+}

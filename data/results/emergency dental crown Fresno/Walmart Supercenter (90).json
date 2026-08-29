@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "125 Clarion Rd, Altavista, VA 24517",
+    "latitude": 37.1432591,
+    "longitude": -79.26995699999999,
+    "rating": 4,
+    "ratingCount": 1912,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3768-altavista-va/?veh=seo_loc",
+    "phoneNumber": "(434) 309-2245",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaLq-RKrlhSUXZEfM2uSXtMd8SW2TNI3nVEZcs0z8BfQl4hxJILQ88-u35Rfn6_1VUKZa0qXN40T3lJbsgdEh39OFwgoO12vcmehDJqNfIPFnjWJAKPCLQZ5HDBQT1rN3-kMw",
+    "cid": "12576842615833771480",
+    "fid": "0x89b2b618582bdb6b:0xae89ebb960c43dd8",
+    "placeId": "ChIJa9srWBi2sokR2D3EYLnria4"
+}

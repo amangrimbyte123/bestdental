@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Heckman Dental",
+    "address": "117 Bryant Dr, Nicholasville, KY 40356",
+    "latitude": 37.9383771,
+    "longitude": -84.54890189999999,
+    "rating": 4.9,
+    "ratingCount": 254,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.heckmandental.com/",
+    "phoneNumber": "(859) 885-0100",
+    "openingHours": {
+        "Tuesday": "9 AM–1 PM, 2–5 PM",
+        "Wednesday": "9 AM–1 PM, 2–5 PM",
+        "Thursday": "9 AM–1 PM, 2–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.com/schedule/Heckman-Dental/patient_types/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluvS8ChGvyCKjJtR_AqvEJvOnEdpVblVWaZveShKD8nu4SiFiF2V51-v4KMO0DV9gvEL59CI3lyYgpKSWabhQNmZLbpmH-a0KrdKk8kqwg2nc1_65n_6cbu94Z9-kMA_Zg9UAUfg",
+    "cid": "5447758185375485317",
+    "fid": "0x88425c20cb9d3451:0x4b9a5334c5884d85",
+    "placeId": "ChIJUTSdyyBcQogRhU2IxTRTmks"
+}

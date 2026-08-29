@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "7437 Watson Rd, St. Louis, MO 63119",
+    "latitude": 38.5802312,
+    "longitude": -90.32792979999999,
+    "rating": 3.7,
+    "ratingCount": 6461,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3061-shrewsbury-mo/?veh=seo_loc",
+    "phoneNumber": "(314) 687-1216",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDNNfhxPC3__2EUruOVfmZlQMe_i4D_fWBWdIIZZ9DUOyPvfCmcMEFDijNHd-sqYpG7BLEePtorogcwic2JQSJG3Thg7_4uiUa9vgafEESPxv31QJHEoGillY9DAIJ4Z-JOMtYeA",
+    "cid": "9273393710829331029",
+    "fid": "0x87d8ca301f225e9d:0x80b1b6728c52e255",
+    "placeId": "ChIJnV4iHzDK2IcRVeJSjHK2sYA"
+}

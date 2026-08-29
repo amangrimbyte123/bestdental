@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Boston Orthodontics",
+    "address": "396 Commonwealth Ave Fl 2, Boston, MA 02215",
+    "latitude": 42.348665499999996,
+    "longitude": -71.0904192,
+    "rating": 4.5,
+    "ratingCount": 50,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.orthodonticsbostonma.com/",
+    "phoneNumber": "(617) 437-7333",
+    "openingHours": {
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3yzc-jb1PFjQNmLMFBrv4p69cYw5IFAQduVqmb9wgwTvSb1oEmkXvu8myMtpQ1D5kk7XERq8gwjtc6FA4Ts1oszWuUM66K2LowMnCHxEvckbcgIzRnyQrFJY_7ryYI1gVtqTc",
+    "cid": "4267028288765532463",
+    "fid": "0x89e37a04b82b1b4f:0x3b37879ef669992f",
+    "placeId": "ChIJTxsruAR644kRL5lp9p6HNzs"
+}

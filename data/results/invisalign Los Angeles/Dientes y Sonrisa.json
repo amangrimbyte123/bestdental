@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Dientes y Sonrisa",
+    "address": "Frente a Unilago, Ak 15 #77 - 90 Cons. 408, Bogotá, Colombia",
+    "latitude": 4.6644996,
+    "longitude": -74.0579377,
+    "rating": 4.9,
+    "ratingCount": 334,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://dientesysonrisa.com/",
+    "phoneNumber": "+57 300 5516067",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "7 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=573005516067&text=Bienvenidos%20al%20Whastapp%20de%20DIENTES%20Y%20SONRISA"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZ1p_H_EG7xQvNVqX7Ekfqky9MebevYgS2s1gqHoGFAPFspGdfMJiWk8gJvxWAhIcqRN6XowUBZ_mVKc6pHZinfTdWrgjSjwZKVTPUQKpAer47yO-r9ZVDp6ysa4-URHzt5Phq",
+    "cid": "14299826836617566669",
+    "fid": "0x8e3f9b4856de593b:0xc67330be823019cd",
+    "placeId": "ChIJO1neVkibP44RzRkwgr4wc8Y"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "8000 Town Dr, Raleigh, NC 27616",
+    "latitude": 35.870019299999996,
+    "longitude": -78.565046,
+    "rating": 3.9,
+    "ratingCount": 4984,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4484-raleigh-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 424-6235",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngQF7w_j2nBhCPljdZ3FW6fEdevQ4oDVUEc0GjqJlYlgY6v_O7BKJsqsznfMcMBNm6HvUWRUMyMKpRXb_DJn5lGgqXZBAOYZD7kMmhk1MofUzBJGRRXOSnUg6AO5oIMn-cOG3H84pSLf53",
+    "cid": "3246295662415672686",
+    "fid": "0x89ac59f291b451e7:0x2d0d28b4922d756e",
+    "placeId": "ChIJ51G0kfJZrIkRbnUtkrQoDS0"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Best Buy",
+    "address": "531 5th Ave, New York, NY 10017",
+    "latitude": 40.7548416,
+    "longitude": -73.9796849,
+    "rating": 4.1,
+    "ratingCount": 17236,
+    "type": "Electronics store",
+    "types": [
+        "Electronics store",
+        "Appliance store",
+        "Computer store",
+        "Home theater store",
+        "Music store",
+        "Video game store",
+        "Video store"
+    ],
+    "website": "https://stores.bestbuy.com/ny/new-york/531-5th-ave-1028.html/?ref=NS&loc=ns100",
+    "phoneNumber": "(212) 808-0309",
+    "description": "Chain retailer with a large array of brand-name electronics, computers, appliances & more.",
+    "openingHours": {
+        "Thursday": "10 AM–9 PM",
+        "Friday": "10 AM–9 PM",
+        "Saturday": "10 AM–9 PM",
+        "Sunday": "10 AM–8 PM",
+        "Monday": "10 AM–9 PM",
+        "Tuesday": "10 AM–9 PM",
+        "Wednesday": "10 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlp-_6ruWIOTfOKEsuceGz5FKkNrmhr1ytAWf0LQ9GhGUsN44ikcZ5JukaAJPJ0jMlkW_nGApFCPAyGnnuAQdonItYiZ5Epevh5UzAJzK6r-0ccDyk6-RnCXjuNZcbKHS2gsuDodIGocE4",
+    "cid": "4675204875206232998",
+    "fid": "0x89c258fe2b9f4ce7:0x40e1aa104ed78ba6",
+    "placeId": "ChIJ50yfK_5YwokRpovXThCq4UA"
+}

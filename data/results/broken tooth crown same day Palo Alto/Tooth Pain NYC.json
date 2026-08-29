@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Tooth Pain NYC",
+    "address": "20 E 46th St #401, New York, NY 10017",
+    "latitude": 40.7552841,
+    "longitude": -73.9779295,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.nycdentistrycenter.com/common-conditions/tooth-pain/",
+    "phoneNumber": "(646) 693-0179",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJXh1RLwg6XyEo-VBUs1Lk27SdWINWrXwNa1lUzhFaYmmWI24vU-BJfU_UDwNPLDHPRSPE3iqRun8TqX6b0-NZt7yzcDMyIZB_eXOA2Gc9cbZ2LpJY51Vxm8Ygl1hfqaF7sNm2PrOnGb8K",
+    "cid": "7936283623793824176",
+    "fid": "0x89c259539449ce59:0x6e2357e858fb11b0",
+    "placeId": "ChIJWc5JlFNZwokRsBH7WOhXI24"
+}

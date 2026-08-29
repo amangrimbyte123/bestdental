@@ -1,0 +1,24 @@
+{
+    "position": 15,
+    "title": "Castellon Dental",
+    "latitude": 25.782414,
+    "longitude": -80.2253934,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(305) 854-1721",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "6002429499954692049",
+    "fid": "0x87c3df4b3040da95:0x534ce9d3f61fffd1",
+    "placeId": "ChIJldpAMEvfw4cR0f8f9tPpTFM"
+}

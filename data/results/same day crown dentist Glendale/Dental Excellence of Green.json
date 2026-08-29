@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Dental Excellence of Green",
+    "address": "1575 Corporate Woods Pkwy #170, Uniontown, OH 44685",
+    "latitude": 40.9640312,
+    "longitude": -81.4670562,
+    "rating": 4.7,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://dentistofgreen.com/",
+    "phoneNumber": "(330) 896-5770",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlV4g9ifoG61tjGekMIEtkQgBGJqjO_mymCIHyztHBRUZXrbDuUp3GyxwVNOMnwd3rV8beWRwso-zWgoId6OdE58R5oogRu9fpmA-DTY_i61PGcublpnw8i-4H4C3GUGis2rt7_",
+    "cid": "12947371842996456739",
+    "fid": "0x8830d62ff03d8071:0xb3ae4e17d4b2cd23",
+    "placeId": "ChIJcYA98C_WMIgRI82y1BdOrrM"
+}

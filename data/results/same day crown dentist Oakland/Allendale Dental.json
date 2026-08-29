@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Allendale Dental",
+    "address": "42 W Allendale Ave, Allendale, NJ 07401",
+    "latitude": 41.0303523,
+    "longitude": -74.1270802,
+    "rating": 5,
+    "ratingCount": 1178,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.allendaledental.net/",
+    "phoneNumber": "(201) 760-1116",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_y2J1IHCpPGQYclE7NnC6BJco26RVMS76dbOJl65lzpESwab320VwGOri1aKt8N1Irme8NlTfcSmsj79J2FepNWFcxmJR6G_3EwaG84cmh5UXUnsJ29osypgpk0T3tIAQnXNm",
+    "cid": "11909299766878470064",
+    "fid": "0x89c2e38adfd4d5db:0xa546550a306effb0",
+    "placeId": "ChIJ29XU34rjwokRsP9uMApVRqU"
+}

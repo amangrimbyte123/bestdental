@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Stonebridge Dentistry",
+    "address": "1 Market Ln #9, Wasaga Beach, ON L9Z 0B6, Canada",
+    "latitude": 44.5243263,
+    "longitude": -80.0066375,
+    "rating": 4.9,
+    "ratingCount": 111,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.stonebridgedentistry.ca/",
+    "phoneNumber": "+1 705-422-2490",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlM1WbNCXPhv9WDyxVW0p8ioaqiHmxdQrdTctaI9ekTTHSoWkQ0OcjtQqloLwVaQ-phEw3UmbSGE78bz7PF4iWQdYXYu5EKmsCrL6XDKxX6J0ShoJ9SK-REuN-dWtotZFE-OjT",
+    "cid": "18411748375876418102",
+    "fid": "0x882a83d53bb6efef:0xff83ab9925fd3a36",
+    "placeId": "ChIJ7--2O9WDKogRNjr9JZmrg_8"
+}

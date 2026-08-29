@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Seaport Smiles",
+    "address": "268 Summer St 2nd Floor, Boston, MA 02210",
+    "latitude": 42.3506259,
+    "longitude": -71.0508162,
+    "rating": 4.9,
+    "ratingCount": 157,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.seaportsmiles.com/",
+    "phoneNumber": "(617) 752-2220",
+    "openingHours": {
+        "Thursday": "8 AM–1 PM, 2–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–4 PM",
+        "Tuesday": "10 AM–1 PM, 2–6 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://seaportsmiles.com/in-office-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmz7P04LNFt1bDprgZpI3MtEWSUitgGyOgCjAkV8-WgZEAyf6Xn0E9JNb6Mae-3Puj1i5DJ11iYk5mRliQ8yEWLaqtUbONlsDnFSdkwmpQbisD89iuvUEWFo8CQx5bmVTbbU1FuIw",
+    "cid": "17918692181061415291",
+    "fid": "0x89e371094a3c7535:0xf8abfb99f3bc317b",
+    "placeId": "ChIJNXU8Sglx44kRezG885n7q_g"
+}

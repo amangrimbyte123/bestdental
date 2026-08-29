@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Bottle 'N Brew",
+    "address": "5050 Sunbeam Rd Ste 1, Jacksonville, FL 32257",
+    "latitude": 30.2056988,
+    "longitude": -81.58280769999999,
+    "rating": 4.8,
+    "ratingCount": 133,
+    "type": "Liquor store",
+    "types": [
+        "Liquor store",
+        "Beer store",
+        "Cigar shop",
+        "Wine store"
+    ],
+    "website": "https://bottlenbrew.com/",
+    "phoneNumber": "(904) 379-1088",
+    "openingHours": {
+        "Tuesday": "9:45 AM–2 AM",
+        "Wednesday": "9:45 AM–2 AM",
+        "Thursday": "9:45 AM–2 AM",
+        "Friday": "9:45 AM–2 AM",
+        "Saturday": "9:45 AM–2 AM",
+        "Sunday": "9:45 AM–2 AM",
+        "Monday": "9:45 AM–2 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvURrIARf9bxDJ6REuTUS5C-QTfFTPxwVySWxxo_5BAJLuB3ByJVHdEVUuFGcVNfZjnSmYX5ta7w7V0Ni2y5QJSzuo8CI8bQKR2ZRmmMcBj1p0mnEvJa8UjnGrzm4ngmkxNIMr_liwL6oR",
+    "cid": "6957188192493813889",
+    "fid": "0x88e5cbd7de4a0229:0x608ce5cce122c081",
+    "placeId": "ChIJKQJK3tfL5YgRgcAi4czljGA"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Yelena Lange, DDS",
+    "address": "2937 Ave V, Brooklyn, NY 11229",
+    "latitude": 40.5985912,
+    "longitude": -73.9409648,
+    "rating": 4.6,
+    "ratingCount": 10,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist"
+    ],
+    "website": "http://www.familysmiledentist.com/",
+    "phoneNumber": "(718) 332-4060",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xu2zOq219c55GdH6yM8Hww&cb_client=search.gws-prod.gps&w=80&h=92&yaw=348.1252&pitch=0&thumbfov=100",
+    "cid": "2744426300588638410",
+    "fid": "0x89c245ef83a3ac47:0x2616292e06d340ca",
+    "placeId": "ChIJR6yjg-9FwokRykDTBi4pFiY"
+}

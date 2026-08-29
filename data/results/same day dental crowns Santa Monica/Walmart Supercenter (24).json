@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "4900 US-9, Howell Township, NJ 07731",
+    "latitude": 40.131344999999996,
+    "longitude": -74.2263698,
+    "rating": 4,
+    "ratingCount": 4702,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2195-howell-nj/?veh=seo_loc",
+    "phoneNumber": "(732) 886-9100",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5dXCBtq8aDdwnis4-52SyCBHrbaDcDCuHQ6x34f-8HL3yncBBoeTWhtu9dup9-NQFJBk4Yqt806XA461kacpIJJtrgtDBzIjgYRqsob3ysETLHY_as4WGsgDVhYLHKBnaYAxUcn8VlSYi",
+    "cid": "2827767922356338358",
+    "fid": "0x89c17f5dab38e091:0x273e3ff1774b3eb6",
+    "placeId": "ChIJkeA4q11_wYkRtj5Ld_E_Pic"
+}

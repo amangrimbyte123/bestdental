@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Zadeh Dental",
+    "address": "225 N 6th St, Ponchatoula, LA 70454",
+    "latitude": 30.440275999999997,
+    "longitude": -90.44391069999999,
+    "rating": 4.7,
+    "ratingCount": 24,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.zadehsmiles.com/",
+    "phoneNumber": "(985) 386-7778",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmg0cjjk_5CQls1f-ilYY19II4YhuU9d1Zh_hkttVBcYX_O77RW2h6y7-Pmqapj3yMoX78YmNc6hGImrG5e3_-7CATDSkiWcoVc62pK3A8J11YhsmdKYlSg_llutdQ1PFTxcs4dew",
+    "cid": "11911707734418049181",
+    "fid": "0x86273ca926f259d7:0xa54ee312d242c89d",
+    "placeId": "ChIJ11nyJqk8J4YRnchC0hLjTqU"
+}

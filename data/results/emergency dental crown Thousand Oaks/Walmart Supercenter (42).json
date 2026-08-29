@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "724 Brattleboro Rd, Hinsdale, NH 03451",
+    "latitude": 42.8136206,
+    "longitude": -72.5307278,
+    "rating": 3.9,
+    "ratingCount": 2305,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1907-hinsdale-nh/?veh=seo_loc",
+    "phoneNumber": "(603) 336-5538",
+    "openingHours": {
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM",
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlebLZ9gnfPknHwJ4e2zySpvpye_H5INolayaI_3FRMFOZDGHai-OJsfka3CQzDf495cvkprpro-ivMSBUKcrdhLgWdtjHjjqJ3AtHdf1lphXKouPKeX98QUB6DKh3KPcEWI3rX",
+    "cid": "7721255782886944602",
+    "fid": "0x89e119ef80ba3f17:0x6b276939bee82f5a",
+    "placeId": "ChIJFz-6gO8Z4YkRWi_ovjlpJ2s"
+}

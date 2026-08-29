@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "City Tap House Logan Square",
+    "address": "100 N 18th St, Philadelphia, PA 19103",
+    "latitude": 39.955742,
+    "longitude": -75.1697923,
+    "rating": 4.2,
+    "ratingCount": 1912,
+    "priceLevel": "$20–30",
+    "type": "Sports bar",
+    "types": [
+        "Sports bar",
+        "Bar",
+        "Gastropub",
+        "Restaurant"
+    ],
+    "website": "https://www.citytap.com/menus-logan-square-philadelphia/",
+    "phoneNumber": "(215) 587-9040",
+    "description": "New American pub fare & craft beers in a big, woodsy space with a huge video wall screening games.",
+    "openingHours": {
+        "Tuesday": "11:30 AM–11 PM",
+        "Wednesday": "11:30 AM–12 AM",
+        "Thursday": "11:30 AM–12 AM",
+        "Friday": "11:30 AM–2 AM",
+        "Saturday": "11 AM–2 AM",
+        "Sunday": "11 AM–8 PM",
+        "Monday": "11:30 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://resy.com/cities/philadelphia-pa/venues/city-tap-house?rwg_token=AE37R_iiIyhdW3HWJ-Fn92lTQwsT7Bx2HEgZCc2tlS5DsvHtklRsxhglSuLe9eNu8rEokKEDZKC3lYG2JG7TjiMWbwqV9NAL0Q%3D%3D",
+        "https://www.google.com/maps/reserve/v/dine/c/ZkzyrKpkjos?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzwQ1fVQm3hikdXGxl0rKK-V90pTl5rwHbPftoAdEExl8dSyUp_0qprnqVQ1-mgblGzBQftO_teHpzhn20TFHRdeUncI8q0bf1YFWtAqC67EtBk22P5S9xibYFrZSEXGpLmoSN",
+    "cid": "3127074650516401932",
+    "fid": "0x89c6c633d6eb3d15:0x2b6599d3a228af0c",
+    "placeId": "ChIJFT3r1jPGxokRDK8ootOZZSs"
+}

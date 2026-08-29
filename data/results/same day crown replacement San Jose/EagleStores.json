@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "EagleStores",
+    "address": "750 E Xenia Dr, Fairborn, OH 45324",
+    "latitude": 39.8181489,
+    "longitude": -84.0063526,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Convenience store",
+    "types": [
+        "Convenience store"
+    ],
+    "website": "https://eaglestores.shop/",
+    "phoneNumber": "(937) 318-8143",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-proxy/ALd4DhFrlVWJ5r-hdoU8Wx5iKY7Fi6aiXXMfmga2PxAzSrgMpKfDCbvYt0ETklkqjINwJGKwm2kOJ9nq2N-C6zVhQyoKOMialfyOFqmdagFj-nWptCT1wsI4kfQN0nEZPmGEVDyMaKcr0CMCyNGJSY7NFiD-qQOK9bDCAQIyMLMbItoiT_IwJ8ETA8FblA",
+    "cid": "4546265491096839441",
+    "fid": "0x88409ff3a283f001:0x3f1794608371a511",
+    "placeId": "ChIJAfCDovOfQIgREaVxg2CUFz8"
+}

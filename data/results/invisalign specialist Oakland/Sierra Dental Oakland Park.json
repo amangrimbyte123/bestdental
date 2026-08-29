@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Sierra Dental Oakland Park",
+    "address": "3101 N Federal Hwy Ste 501, Oakland Park, FL 33306",
+    "latitude": 26.167496699999997,
+    "longitude": -80.11775449999999,
+    "rating": 4.9,
+    "ratingCount": 365,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://sierrasmile.com/",
+    "phoneNumber": "(954) 351-7929",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://booking.one.getdeardoc.com/?location_id=b4487c42-58e2-41d5-86a9-f6c4fc8af9c9"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksoElz9RqqLJ-wwg206pnHiu3zifOwJfPYk5SnyN_qvgpPP51sg42OILoLNc0O_elWtBAzn8ZifYjAx5kH1VDQfaBNJbtAT3pLCizxJjBqFUFIpZ0NWqB6v0THHUHT1blTrxZn",
+    "cid": "4676845384991240868",
+    "fid": "0x88d8fdf80eea3983:0x40e77e1941d3f2a4",
+    "placeId": "ChIJgznqDvj92IgRpPLTQRl-50A"
+}

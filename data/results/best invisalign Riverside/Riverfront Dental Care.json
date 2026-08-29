@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Riverfront Dental Care",
+    "address": "117 E Water St, Toms River, NJ 08753",
+    "latitude": 39.949947699999996,
+    "longitude": -74.1902757,
+    "rating": 5,
+    "ratingCount": 401,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.riverfrontdentists.com/",
+    "phoneNumber": "(732) 349-1295",
+    "openingHours": {
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWU6UUkTdjPvUQPCXcmTpF6mQTdEA0dJIP3CRJKShaABZz5Hj3VWQbDVZKcZHOpqXlZQTAabZlhDbsNfKaXeGCwRpSkAic7TIpHrM1zp7wJ3-iSUlonx6RK7sTsopfSyK64YE1",
+    "cid": "13633888350638463012",
+    "fid": "0x89c19ddf16feaf4f:0xbd354d382f245824",
+    "placeId": "ChIJT6_-Ft-dwYkRJFgkLzhNNb0"
+}

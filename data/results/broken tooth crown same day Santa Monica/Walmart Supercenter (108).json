@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "1521 Sam's Cir, Chesapeake, VA 23320",
+    "latitude": 36.7728271,
+    "longitude": -76.2490997,
+    "rating": 3.9,
+    "ratingCount": 7300,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1841-chesapeake-va/?veh=seo_loc",
+    "phoneNumber": "(757) 436-6055",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlY-nks3MwQob9yDmhTiNqAaPbjOqi6fdxTXXYaJsBYkv8S2NxA97fQrkwITzBauJNFTuFEBE4OALR67xIUuHho7e02IK8Cl2ZtVjfzJGo1ygBAS0zkPMgGvCB4wFAlsFpm_n1f",
+    "cid": "1984229664791933710",
+    "fid": "0x89babcc0759b6b81:0x1b89665e02b7330e",
+    "placeId": "ChIJgWubdcC8uokRDjO3Al5miRs"
+}

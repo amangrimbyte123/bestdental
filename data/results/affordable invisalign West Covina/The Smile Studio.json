@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "The Smile Studio",
+    "address": "684 S Lapeer Rd, Lake Orion, MI 48362",
+    "latitude": 42.7732765,
+    "longitude": -83.2402717,
+    "rating": 4.8,
+    "ratingCount": 393,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://thedavidsonsmilestudio.com/",
+    "phoneNumber": "(248) 929-8096",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUu4gl8Rw3SAAiEQU4YEiiSPP01KiSQmj0h7-L1rVBwDAhIm3lDPrijJ2LIA5e13qcTX1zkqcTPVbnQ6YVzFue4_goY_yJifj1l5lNzpAZUuk-Tjpx-gffct7yFQ3ufj3YOWcB",
+    "cid": "12330745342544736095",
+    "fid": "0x8824ed23badea063:0xab1f9b8ed62e6f5f",
+    "placeId": "ChIJY6DeuiPtJIgRX28u1o6bH6s"
+}

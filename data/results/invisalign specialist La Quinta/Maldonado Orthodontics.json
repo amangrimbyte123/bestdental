@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Maldonado Orthodontics",
+    "address": "10900 LA-3125 Ste c, Lutcher, LA 70071",
+    "latitude": 30.061442,
+    "longitude": -90.70433299999999,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.maldonadoortho.com/",
+    "phoneNumber": "(225) 869-3753",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.maldonadoortho.com/schedule-free-consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNB8Pv2wtzq723GlIsTYAtCU1YK4-RAswP4rgCUzqEaUlu8ujPaxLdE_F7V67MF_2Z4bGeOAgruhngtJvH4kJL51HaEIBElISxY7Z7eo1vlY-nMJ0N2WUeGe694z8AtCaCb4r4MQ",
+    "cid": "14538050040183447466",
+    "fid": "0x86212e848115d063:0xc9c1877c53fcdfaa",
+    "placeId": "ChIJY9AVgYQuIYYRqt_8U3yHwck"
+}

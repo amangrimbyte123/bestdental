@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Richmond West Dental",
+    "address": "500 Richmond St W Ste 128, Toronto, ON M5V 3N4, Canada",
+    "latitude": 43.6475139,
+    "longitude": -79.3991193,
+    "rating": 5,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Periodontist"
+    ],
+    "website": "http://www.richmondwestdental.com/",
+    "phoneNumber": "+1 416-366-0777",
+    "openingHours": {
+        "Thursday": "9 AM–12 PM, 1–5 PM",
+        "Friday": "9 AM–12 PM, 1–5 PM",
+        "Saturday": "10 AM–1 PM, 2–6 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–1 PM, 2–6 PM",
+        "Tuesday": "10 AM–1 PM, 2–6 PM",
+        "Wednesday": "10 AM–1 PM, 2–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFOteuUXUuoPEp8rulzU0xT_le0sJzM44MwNB7RyI2XMLi29r8Jk1g5UzT3h8Egdw2T-LxbD6teZXbuxmHhE80YZ96Crof4ORWucV5U3FCDJMEnQL38Mr8QrOaLWgw5Bj3iP0LVQ",
+    "cid": "251181395533993339",
+    "fid": "0x882b356c1c552071:0x37c6025fefd957b",
+    "placeId": "ChIJcSBVHGw1K4gRe5X9_iVgfAM"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 6,
+    "title": "212 Dental Care",
+    "address": "286 Madison Ave 10th Floor, New York, NY 10017",
+    "latitude": 40.751692999999996,
+    "longitude": -73.9803106,
+    "rating": 4.7,
+    "ratingCount": 3393,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://212dentalcare.com/",
+    "phoneNumber": "(888) 506-9583",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8:30 AM–8 PM",
+        "Saturday": "9 AM–4:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://212dentalcare.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-zZy8JkzWcS3zymEux2HLagd22uRo1jzT1HCZoeHGSJQX3WkMV6TEp0EIL4DSuX_zpK76i0VspQSsnZ9L1Phdydba5GQRVfYEx_EH2lLe6g_MtopXp7GUZekAI1hm7IiaCCQo",
+    "cid": "5162250320389732765",
+    "fid": "0x89c25900fd6f726b:0x47a3ff50cc79f99d",
+    "placeId": "ChIJa3Jv_QBZwokRnfl5zFD_o0c"
+}

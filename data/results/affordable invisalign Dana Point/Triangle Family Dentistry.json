@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Triangle Family Dentistry",
+    "address": "1625 N Main St, Fuquay-Varina, NC 27526",
+    "latitude": 35.5966186,
+    "longitude": -78.76122149999999,
+    "rating": 4.7,
+    "ratingCount": 535,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.trianglefamilydentistry.com/locations/fuquay-varina/",
+    "phoneNumber": "(919) 396-5802",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/Za7NobhJp/booking/locations/XfcSGTfZFdJ/services?rwg_token=AE37R_h53L4Yq3hbPNvSCdXyMZ_TjBFwaTZqiK0UuSEXQTwN_F3s7WcTGHa_mDmZtFvyCSTMoHVMuFgNLm0zGsigAX1XgiSMdg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmY7giV8KP6g2OzSQGN0XUJIdH0qEPr7ifYvW1r-kSpOGPVwuWzg22oQlSuEMQrThHA1bfv71Sll0xxicbAN8876mCjddN121PeOVqb3RQmZaBoubg1IiJsMQgMO89EF0zki5RMlpi0Y9s",
+    "cid": "11865082272941299309",
+    "fid": "0x89ac8f253ec45b05:0xa4a93d769d73566d",
+    "placeId": "ChIJBVvEPiWPrIkRbVZznXY9qaQ"
+}

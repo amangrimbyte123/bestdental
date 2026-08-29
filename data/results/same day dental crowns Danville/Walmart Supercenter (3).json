@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "4101 N Vermilion St A, Danville, IL 61834",
+    "latitude": 40.2017318,
+    "longitude": -87.627864,
+    "rating": 3.7,
+    "ratingCount": 3137,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2491-danville-il/?veh=seo_loc",
+    "phoneNumber": "(217) 443-9520",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkTdbi_40bZfumgdlCkt0lNyfs9RxgqhJjbT9e-ri5d3mIPxPtTMNngWI2xZEGu3sx1hLxFFO-206efFdRvDSFslMKFbA7NvlEeln4iG5mpxkhCb_Jx-K9LPcT1Fqngd5gdAtO",
+    "cid": "5897253826671089205",
+    "fid": "0x880d5bf7c70c4ea3:0x51d7411c410b1635",
+    "placeId": "ChIJo04Mx_dbDYgRNRYLQRxB11E"
+}

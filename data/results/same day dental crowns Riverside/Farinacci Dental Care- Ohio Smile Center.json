@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Farinacci Dental Care- Ohio Smile Center",
+    "address": "1225 S Main St, North Canton, OH 44720",
+    "latitude": 40.865559,
+    "longitude": -81.3980095,
+    "rating": 4.8,
+    "ratingCount": 336,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.ohiosmilecenter.com/",
+    "phoneNumber": "(330) 497-7302",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bcwQkOMnqe_3sgF5JbEc7g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=230.3111&pitch=0&thumbfov=100",
+    "cid": "3182350436847956579",
+    "fid": "0x8836d16e8b7e5395:0x2c29fadc8b21b263",
+    "placeId": "ChIJlVN-i27RNogRY7Ihi9z6KSw"
+}

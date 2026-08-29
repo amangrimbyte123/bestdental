@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "Cohen Dentistry",
+    "address": "816 Old Rte 17, Harris, NY 12742",
+    "latitude": 41.7082641,
+    "longitude": -74.7284659,
+    "rating": 4.8,
+    "ratingCount": 163,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.cohendentistry.com/",
+    "phoneNumber": "(845) 794-4545",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.cohendentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNrlRchbAeXReItyOxRK2LvP_l-0gMwJEijSdXAy8rC2gAtuRQ46E28OpuMxJgljALXCvViW0isd_iinpYUyR2uwFCJymUqAPsPGsrFH8MLOO4-XyZV7NAMa3SDRGPlrcEaJV79A",
+    "cid": "6492479094658541739",
+    "fid": "0x89dcba593da9774f:0x5a19eb5684c5a8ab",
+    "placeId": "ChIJT3epPVm63IkRq6jFhFbrGVo"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Centre Dentaire Familial Du Richelieu",
+    "address": "1300 Chemin des Patriotes, Richelieu, Quebec J3L 4S6, Canada",
+    "latitude": 45.4398169,
+    "longitude": -73.2450489,
+    "rating": 4.9,
+    "ratingCount": 541,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Dentist",
+        "Dental clinic",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://centredentairerichelieu.com/",
+    "phoneNumber": "+1 450-447-7776",
+    "openingHours": {
+        "Thursday": "8:30 AM–8:30 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8:30 PM",
+        "Tuesday": "8:30 AM–8:30 PM",
+        "Wednesday": "8 AM–8:30 PM"
+    },
+    "bookingLinks": [
+        "https://centredentairerichelieu.com/rendez-vous-en-ligne/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKQo5-C7cL0rcO8pfFABWGmiA9coQyRU6ysnxZl_pNqSO5JENnqvZlThfkNT1o8TuxwrjLW6vFzvyMpEYYXrD4xCw4oTzmMHSValmKcjNnIaJRe6BJ1IFdPsxNJvKkNQS8AolxwLaIvFWp",
+    "cid": "5365442412743815404",
+    "fid": "0x4cc9a89133737907:0x4a75e1727268f0ec",
+    "placeId": "ChIJB3lzM5GoyUwR7PBocnLhdUo"
+}

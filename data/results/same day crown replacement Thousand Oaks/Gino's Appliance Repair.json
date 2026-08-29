@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Gino's Appliance Repair",
+    "latitude": 41.6953165,
+    "longitude": -73.79330449999999,
+    "rating": 5,
+    "ratingCount": 457,
+    "type": "Appliance repair service",
+    "types": [
+        "Appliance repair service",
+        "Service establishment"
+    ],
+    "phoneNumber": "(845) 844-0222",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkinsJkiJvyXccRM8AVA7jJ3A03-LmmV1tw_L7f9jvEhYSaMGc0fLpwQoKnKtcfZY1hOK5Zi6yfQRkwU1un__u48esqRfsNO_YVF9b-xy9SQv0A46OT8ZfSkJFAS-GG__TfB8Pbw",
+    "cid": "6216816187252932928",
+    "fid": "0x86d13fbaa9d2f289:0x564691625b1c0140",
+    "placeId": "ChIJifLSqbo_0YYRQAEcW2KRRlY"
+}

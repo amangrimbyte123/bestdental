@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Dr. War",
+    "address": "Edificio Domani, Blvd. Vista Hermosa II Zona 15, Cdad. de Guatemala 01015, Guatemala",
+    "latitude": 14.583226699999999,
+    "longitude": -90.4866728,
+    "rating": 5,
+    "ratingCount": 100,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://doctorwar.com/",
+    "phoneNumber": "+502 2301 5400",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=50256917429&text=Hola%20%F0%9F%91%8B.%20Estoy%20en%20el%20sitio%20web%20de%20Dr.%20War%20y%20me%20gustar%C3%ADa%20chatear%20con%20alguien.%20%C2%BFEstas%20disponible%3F%0A(Simplemente%20env%C3%ADe%20este%20mensaje%20para%20iniciar%20una%20conversaci%C3%B3n).%20%F0%9F%92%AC"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDz736OLgPq3HasWhXXq6A4SwDx-tp2SbT0zvQO9ET6Hs_jp2Eqz_CPE8qeVYUv5ICcdNyzZjDL1fZpKUK4OE4Ni2sYvkF5_K805E4wCzPn-ugDV3Slomuoiolc-GBsCLBhEhLR5uEg9Q",
+    "cid": "7687173144525454424",
+    "fid": "0x8589a35a5d3e7cd7:0x6aae533f1e5cbc58",
+    "placeId": "ChIJ13w-XVqjiYURWLxcHj9Trmo"
+}

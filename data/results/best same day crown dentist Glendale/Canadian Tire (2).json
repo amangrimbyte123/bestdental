@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Canadian Tire",
+    "address": "431 Louth St, St. Catharines, ON L2S 4A2, Canada",
+    "latitude": 43.151139099999995,
+    "longitude": -79.26571849999999,
+    "rating": 4.2,
+    "ratingCount": 1823,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Auto parts store",
+        "Garden center",
+        "Home goods store",
+        "Home improvement store",
+        "Oil change service",
+        "Party store",
+        "Sporting goods store",
+        "Tire shop"
+    ],
+    "website": "https://www.canadiantire.ca/en/store-details/on/st-catharines-on-90.html?utm_source=google&utm_medium=lss&utm_content=90",
+    "phoneNumber": "+1 905-682-9275",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–6 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNeBd-5GjTjEH4IF7U8xfa5h0hpNayP4tQACcRK4hQP6xiBqNSQqni91cYZaBG82QSDwAxQu5lkPDTwjKqk5le_TUiJAIbUpaIJB30jMxbuNhsGXPFGgrCf4_So-kUxkflm-qUqjMxb232",
+    "cid": "6532649194353239554",
+    "fid": "0x89d3508dd1742a27:0x5aa8a1d4afaaa602",
+    "placeId": "ChIJJyp00Y1Q04kRAqaqr9ShqFo"
+}

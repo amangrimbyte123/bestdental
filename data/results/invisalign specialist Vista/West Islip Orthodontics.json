@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "West Islip Orthodontics",
+    "address": "725 Montauk Hwy, West Islip, NY 11795",
+    "latitude": 40.6957519,
+    "longitude": -73.2987922,
+    "rating": 5,
+    "ratingCount": 20,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://westisliportho.com/",
+    "phoneNumber": "(631) 661-6202",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "8:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yewQ9JuudUirPbIXLRVdBw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=337.0104&pitch=0&thumbfov=100",
+    "cid": "14538237789849351542",
+    "fid": "0x89e82d4ab6528229:0xc9c2323e34217576",
+    "placeId": "ChIJKYJStkot6IkRdnUhND4ywsk"
+}

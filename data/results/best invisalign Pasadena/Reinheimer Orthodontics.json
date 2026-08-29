@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Reinheimer Orthodontics",
+    "address": "802 Bestgate Rd Ste b, Annapolis, MD 21401",
+    "latitude": 38.9949065,
+    "longitude": -76.5363082,
+    "rating": 4.9,
+    "ratingCount": 220,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.marylandbraces.com/",
+    "phoneNumber": "(410) 263-5600",
+    "openingHours": {
+        "Thursday": "8 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3:30 PM",
+        "Tuesday": "8 AM–3:30 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmsGjFeD3ZqAPv0KeECoTXo40m8GvFFe-99Fb1_gRrriIfywWnTE_UHJex4FeTmIb5PHYCiLC41kAsqy5Fhoa-LM6tlSoyyZr-_ffaGbxUfHEfdCOCTFrcJvSaXY_z855RCUMk",
+    "cid": "9666392040024039710",
+    "fid": "0x89b7f72639df2c05:0x8625ec587d4be11e",
+    "placeId": "ChIJBSzfOSb3t4kRHuFLfVjsJYY"
+}

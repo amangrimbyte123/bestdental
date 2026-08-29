@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "2000 SW College Rd, Ocala, FL 34471",
+    "latitude": 29.173743599999998,
+    "longitude": -82.156837,
+    "rating": 4,
+    "ratingCount": 1229,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/ocala/873",
+    "phoneNumber": "(352) 629-1333",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFLYjQNYCxqWTmTYIFGW46nN3_as5B6OzO12QC_1RG5ekt_eo8I0qRQp2AThDfuGqOUqtKSSu9eT4Pgh0Jb0CW08oQQed55tj272ylKIIg2_NMomSkE646RBETFNDGYOfYu2N6jM_k7fVP",
+    "cid": "9956485534625947673",
+    "fid": "0x88e7d4c5adb3afc3:0x8a2c8ad78eb1e019",
+    "placeId": "ChIJw6-zrcXU54gRGeCxjteKLIo"
+}

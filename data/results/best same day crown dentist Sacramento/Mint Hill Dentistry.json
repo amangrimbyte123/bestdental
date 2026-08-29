@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Mint Hill Dentistry",
+    "address": "5833 Phyliss Ln, Mint Hill, NC 28227",
+    "latitude": 35.1676882,
+    "longitude": -80.6649386,
+    "rating": 5,
+    "ratingCount": 2966,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.minthilldentistry.com/",
+    "phoneNumber": "(704) 568-8010",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.modento.io/minthilldentistry/consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbGciBWZnK-WvRraD18qQM3D5MyizX3j1pCI4403-N0IxiDq4L3F6vcRGGRltcRA-HrMUjKvXUE3YMt0cg6kWcwjocrh2_l1KD28TPlLx8sESvypOgOqImbuiYt1RBdiOMclHRXQ",
+    "cid": "9367683116134263199",
+    "fid": "0x885422e35807fdb1:0x8200b229799b699f",
+    "placeId": "ChIJsf0HWOMiVIgRn2mbeSmyAII"
+}

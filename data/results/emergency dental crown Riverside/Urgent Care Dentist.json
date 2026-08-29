@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Urgent Care Dentist",
+    "address": "7933 S Essex Ave, Chicago, IL 60617",
+    "latitude": 41.750804699999996,
+    "longitude": -87.5634846,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(833) 300-4867",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5RlK6U6pt3k2berD0jGiReWEx5DP0D9GYNt9GFNHN0jrsZ8wnDazGVNNB7P4EeCsxHYcbw2EdwjBwMYK6NJTyeLfXG-tr-7XwVVn1ZVlb1DJLYSMj8BcHW-_T17epfAmCNV25O6QP_bxz",
+    "cid": "6688297576029474230",
+    "fid": "0x880e295f9c74948f:0x5cd19b359357cdb6",
+    "placeId": "ChIJj5R0nF8pDogRts1XkzWb0Vw"
+}

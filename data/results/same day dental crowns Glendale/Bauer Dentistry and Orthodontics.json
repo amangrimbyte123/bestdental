@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Bauer Dentistry and Orthodontics",
+    "address": "623 S Naperville Rd, Wheaton, IL 60187",
+    "latitude": 41.8592194,
+    "longitude": -88.10200379999999,
+    "rating": 5,
+    "ratingCount": 1374,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.bauersmiles.com/",
+    "phoneNumber": "(630) 665-5550",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/bauer-dentistry-orthodontics?lid=21574",
+        "https://nexhealth.info/book/appt/bauer-dentistry-orthodontics?lid=21574&rwg_token=AE37R_hh7WMs9G3XM_RcAx6I-QqgbiM3C7_BHzb1Az1faJHvzg7ImNv1NuC-b8VnOlWPVwhJFbdPT-P8rMRTxUnlHnYLXEewdw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlRD9S0hT4TdByXl0xbACKfxI35fltGvf5unmh0nNcesWuzbZE8MIZBgU6LHUuBVsTHPOVeTOFGbDZy3D2Arp_z5q_nXOjmdXlea3TqqELoqi-jnzyo3eMtAdRWiwV33uAOfaC",
+    "cid": "12152463022204086730",
+    "fid": "0x880e547b622cd697:0xa8a638bb708b69ca",
+    "placeId": "ChIJl9YsYntUDogRymmLcLs4pqg"
+}

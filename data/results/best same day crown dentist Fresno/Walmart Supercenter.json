@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "6777 Clinton Hwy, Knoxville, TN 37912",
+    "latitude": 36.005275399999995,
+    "longitude": -84.0263457,
+    "rating": 3.8,
+    "ratingCount": 7255,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1318-knoxville-tn/?veh=seo_loc",
+    "phoneNumber": "(865) 938-6760",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmEuqzjnlf1vylSMQtD0_JEupnw9orAr3aTKdR1tfU3sSh4m8FEHZnBWTEddrvZc7FuuinCJ3MijJj794Sy4thKc7K-7N5SUoWIvoBNQ7ccZ905qzsPbYGQ-lYqHRFl9XlXNQ7iw",
+    "cid": "7432193954872476097",
+    "fid": "0x885c3bf2a4f24a69:0x6724750645fac1c1",
+    "placeId": "ChIJaUrypPI7XIgRwcH6RQZ1JGc"
+}

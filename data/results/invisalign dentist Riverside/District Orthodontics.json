@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "District Orthodontics",
+    "address": "700 Pennsylvania Ave. SE #370, Washington, DC 20003",
+    "latitude": 38.8850669,
+    "longitude": -76.99573509999999,
+    "rating": 5,
+    "ratingCount": 24,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.district-ortho.com/",
+    "phoneNumber": "(202) 899-5529",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.district-ortho.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHa5U5iexGcBKPT9yry3SpC_mmDm3UCv2DbFxJoZF-wgKL8DxPJ5y13STDOXeUCqQgOZRIbpjEaOf_7Ou3cwxvbjoJRb7U1LYVxkN7TcR6Rywuuyq_jgbQJfAXKntrwwBqzPQu",
+    "cid": "7160624027066695299",
+    "fid": "0x89b7b98f239448f3:0x635fa59d2f6ffe83",
+    "placeId": "ChIJ80iUI4-5t4kRg_5vL52lX2M"
+}

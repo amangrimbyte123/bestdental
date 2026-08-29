@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Young Dental",
+    "address": "13705 Shoreline Ct E, Earth City, MO 63045",
+    "latitude": 38.769242,
+    "longitude": -90.463335,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Manufacturer",
+    "types": [
+        "Manufacturer"
+    ],
+    "website": "http://www.youngdental.com/",
+    "phoneNumber": "(800) 325-1881",
+    "openingHours": {
+        "Thursday": "7 AM–3:30 PM",
+        "Friday": "7 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3:30 PM",
+        "Tuesday": "7 AM–3:30 PM",
+        "Wednesday": "7 AM–3:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_lkR6n3SF-h9rBKEShJYfQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=312.07922&pitch=0&thumbfov=100",
+    "cid": "6585958167771507854",
+    "fid": "0x87df2e30c2d0ea41:0x5b66060f479a6c8e",
+    "placeId": "ChIJQerQwjAu34cRjmyaRw8GZls"
+}

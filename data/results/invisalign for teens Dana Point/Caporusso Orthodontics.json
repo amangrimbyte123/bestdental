@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Caporusso Orthodontics",
+    "address": "1 Golden Hill St, Milford, CT 06460",
+    "latitude": 41.2191644,
+    "longitude": -73.0645583,
+    "rating": 5,
+    "ratingCount": 93,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.drcaportho.com/",
+    "phoneNumber": "(203) 874-5400",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGglLYbbdZGoFESw1AM-pxXtUbA7NT-m4vBeIdWNIrt_ytQ9AlewC7LzEvO2RfB7F7REhzbpA0822BY3DVuVovVCrAaG1ZY52Y0GUeGdb4OTf5HIVYjQIgo1Sw1e55O7bsNTc3KA",
+    "cid": "13578955095632967924",
+    "fid": "0x89e874a2a5b5feb1:0xbc7223b7102ef8f4",
+    "placeId": "ChIJsf61paJ06IkR9PguELcjcrw"
+}

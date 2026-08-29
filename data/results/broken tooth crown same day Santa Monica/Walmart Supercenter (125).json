@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "1309 MS-35, Forest, MS 39074",
+    "latitude": 32.3385938,
+    "longitude": -89.48620299999999,
+    "rating": 4.1,
+    "ratingCount": 2318,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1059-forest-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 469-2122",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhGLnGHtfUsZXXqBKOKXk4Yrsypps43zLmQ_KkOT5lEvNZiwYw8RlGZo187hv3pLOojO4tXSomv9BifrxbluC3qjkVg_Pe5DLG5RYy68ix-r-nWZsvj2BAhi4iAo4gBJyHMLtd",
+    "cid": "3838661458413151832",
+    "fid": "0x8882f8ba23ba902f:0x3545aa4221b2e658",
+    "placeId": "ChIJL5C6I7r4gogRWOayIUKqRTU"
+}

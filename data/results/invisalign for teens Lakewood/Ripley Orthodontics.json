@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Ripley Orthodontics",
+    "address": "8849 Shelby St C-2, Indianapolis, IN 46227",
+    "latitude": 39.636278,
+    "longitude": -86.13890599999999,
+    "rating": 4.9,
+    "ratingCount": 89,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.ripleyortho.com/",
+    "phoneNumber": "(317) 881-3997",
+    "openingHours": {
+        "Thursday": "8 AM–12:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.ripleyortho.com/appointment-request-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsn2hQHCiuDfyRTaKVG9k7Rk9ove9P4aGg2Yy3bTfAWdCodrle__oJYYGSwVRxoBQIm492OSsVa4GXsJednGsaTt9yTi7fFEpWh64ivQkFR9jgNM9fYVWWSenR1_RzOzxMtXHN",
+    "cid": "9686168920246218069",
+    "fid": "0x886b5c56daa179f9:0x866c2f503db46d55",
+    "placeId": "ChIJ-Xmh2lZca4gRVW20PVAvbIY"
+}

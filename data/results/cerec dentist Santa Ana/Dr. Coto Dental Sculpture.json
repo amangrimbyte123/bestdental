@@ -1,0 +1,22 @@
+{
+    "position": 5,
+    "title": "Dr. Coto Dental Sculpture",
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "+503 6201 6806",
+    "openingHours": {
+        "Tuesday": "8 am–5 pm",
+        "Wednesday": "8 am–5 pm",
+        "Thursday": "8 am–5 pm",
+        "Friday": "8 am–5 pm",
+        "Saturday": "8 am–12 pm",
+        "Sunday": "Closed",
+        "Monday": "8 am–5 pm"
+    },
+    "cid": "8359629004485900836",
+    "fid": "0xa74b5f1fb8d3f63:0x74035e49d26f3a24",
+    "placeId": "ChIJYz-N-_G1dAoRJDpv0kleA3Q"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Gables Dental Clinic",
+    "address": "5500 SW 8th St, Coral Gables, FL 33134",
+    "latitude": 25.7634038,
+    "longitude": -80.2841016,
+    "rating": 4.8,
+    "ratingCount": 133,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.gablesdentalclinic.com/",
+    "phoneNumber": "(305) 444-9951",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/gables-dental-clinic-185556?LocIdent=426476&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_kIX8GPDr-0KzPNRMq2nK3g-lo_ydBD6m4e20C4SAYzXLWZhg-entity&rwg_token=AE37R_jyfEyfIOjMphXT5q-SYOiWcn7EbDrgntBeR6g1tJptaZgBpDqz7vzrS1tQ2_aKSHisyARi65k3ZPJzffiBZwD2eMErPg%3D%3D",
+        "https://api.whatsapp.com/send?phone=17868109324&text=Hello!"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmByACQTDMgftFgNzQYcFY04eMlKx8hhyFDB6ZyflJrZ2wHXS3swq8AyKm2qpyd-UHhcrJToGwBRwmcbPkBm3TnftbB1DV3dJnJ_bBdQ7L7CCNaVhaLd1ZlYg3PzyloqEJe0V5FAwHdPqus",
+    "cid": "3772571315279194170",
+    "fid": "0x88d9b9d34974783b:0x345add9f910b683a",
+    "placeId": "ChIJO3h0SdO52YgROmgLkZ_dWjQ"
+}

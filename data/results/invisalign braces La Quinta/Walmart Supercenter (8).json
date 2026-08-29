@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "4250 Philips Hwy, Jacksonville, FL 32207",
+    "latitude": 30.2797606,
+    "longitude": -81.6290769,
+    "rating": 3.9,
+    "ratingCount": 7978,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3309-jacksonville-fl/?veh=seo_loc",
+    "phoneNumber": "(904) 737-7007",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqu2OdQVze3RsuUg1KnKvEfTPeZmtb2AlFJGL_M2ZNRFgORWjGCoFt5g3xdPTkibRL_OVoPArpQ_ye2yfA8SziB4yK6LO_oMS9Ip-HcHm8rBTyGsg1yoHv8wRTg-O2MyktwieSxGvQvZhj",
+    "cid": "1888502352991856843",
+    "fid": "0x88e5b63f208c485d:0x1a354ee26391a8cb",
+    "placeId": "ChIJXUiMID-25YgRy6iRY-JONRo"
+}

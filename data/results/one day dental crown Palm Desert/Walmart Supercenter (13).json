@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "200 Watauga Village Dr, Boone, NC 28607",
+    "latitude": 36.1971682,
+    "longitude": -81.6595148,
+    "rating": 4,
+    "ratingCount": 3071,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2496-boone-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 262-0254",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxbt7JpApQoRrVZ2PHkeNQjjE8KOSPoNh5o8EvnNuhIHakBIvjiyAQhYLOJRH6Z0ba2HwUj_lQrvoag5iKPndZzEPV_sgalaAmn_mChiNdd0-_j2r4UlT0gLqE1gY5zy9SAcZ0rflcZG6M",
+    "cid": "8033881835008356973",
+    "fid": "0x8850fa5078bed02f:0x6f7e14f6af22f26d",
+    "placeId": "ChIJL9C-eFD6UIgRbfIir_YUfm8"
+}

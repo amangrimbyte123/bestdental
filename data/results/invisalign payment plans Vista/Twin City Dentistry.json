@@ -1,0 +1,34 @@
+{
+    "position": 11,
+    "title": "Twin City Dentistry",
+    "address": "230 Oakwood Dr, Winston-Salem, NC 27103",
+    "latitude": 36.0883822,
+    "longitude": -80.2809664,
+    "rating": 4.5,
+    "ratingCount": 39,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://twincitydentistry.com/",
+    "phoneNumber": "(336) 722-7534",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–3:30 PM",
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://twincitydentistry.com/appointments/?y_source=1_NTM2NjI4NzctNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTVdPI13dow01bkSjx1SdYjxzpp7Y-wNurWv2Upqg4rFHUc_-mj-eZH-cf7oZ0Q_YyJw7qjGo2830WSTVT8iaFUi3ymZ7Dkf0pMa_ZB6FlDVIh_Mm4q86qi876CLH3_7y8n4T8Uw",
+    "cid": "11778402578561174459",
+    "fid": "0x8853ae31c9e465c3:0xa3754abd94af0bbb",
+    "placeId": "ChIJw2XkyTGuU4gRuwuvlL1KdaM"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Lowe's Home Improvement",
+    "address": "727 NJ-440, Jersey City, NJ 07304",
+    "latitude": 40.722685,
+    "longitude": -74.093502,
+    "rating": 3.9,
+    "ratingCount": 1809,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Building materials supplier",
+        "Flooring store",
+        "Furniture store",
+        "Garden center",
+        "Hardware store",
+        "Outdoor furniture store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.lowes.com/store/NJ-Jersey-City/1937?cm_mmc=lod-_-c-_-lcl-_-awr-_-yxt-_-go-_-1937-_-na-_-0-_-0&y_source=1_MTE4Mjc5NC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(201) 234-3170",
+    "description": "Home improvement chain for appliances & gardening supplies, plus tools & hardware.",
+    "openingHours": {
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "6 AM–10 PM",
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlq4oQt3POwiepV_uKPkLy_qbv1TfVEpzqmbE4h1lJaarELXrlfM5XKaA0S8YHvnrVryiSHFuBzrr84ekXmeRhngg9_F3zugQ2C4wC-SIW8qTv7pThOzj_4kJvKOmmpzZfK8acjKHrU1jh5",
+    "cid": "4493430561640503172",
+    "fid": "0x89c25130c0d66125:0x3e5bdf49e1775784",
+    "placeId": "ChIJJWHWwDBRwokRhFd34UnfWz4"
+}

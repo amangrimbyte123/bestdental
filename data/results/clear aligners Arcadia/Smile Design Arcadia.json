@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Smile Design Arcadia",
+    "address": "1020 N Mills Ave, Arcadia, FL 34266",
+    "latitude": 27.2283525,
+    "longitude": -81.85247059999999,
+    "rating": 4.4,
+    "ratingCount": 255,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://thesmiledesignarcadia.com/",
+    "phoneNumber": "(863) 546-4070",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://thesmiledesignarcadia.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuHHkLrOCmryvBEH9RtxBCNeEzqio4y-lhF3fKq0LJ57CqEyFmOA1DzQ1cb0Lh7KXfmeCr0RDLD42wb5zymo9_n7q_tLIJiIgeo0O_07dO2_-WPg1SFXLM_SqE4_hOO68rf1zk-w",
+    "cid": "427337825259295909",
+    "fid": "0x88dc95e50a09575d:0x5ee357ce9ab14a5",
+    "placeId": "ChIJXVcJCuWV3IgRpRSr6Xw17gU"
+}

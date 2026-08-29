@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "10820 Kings Rd, Myrtle Beach, SC 29572",
+    "latitude": 33.7869987,
+    "longitude": -78.7686691,
+    "rating": 4.1,
+    "ratingCount": 7971,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/643-myrtle-beach-sc/?veh=seo_loc",
+    "phoneNumber": "(843) 449-0502",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHkAHwQVSMkmzupsumK8m4gguSPNlQbUiDeoVyeWAJehtWkqpKLTqa0FLTQZNBIcwHBNMb7FBUaR4xna2N0KKvI5tMqnbdQQNj6lJ5ZFLhHaJE5hBCHhjNWz5JgLbAvK14Rzq3",
+    "cid": "5608412200601178598",
+    "fid": "0x8900635edf75a09f:0x4dd5152e8accd1e6",
+    "placeId": "ChIJn6B1315jAIkR5tHMii4V1U0"
+}

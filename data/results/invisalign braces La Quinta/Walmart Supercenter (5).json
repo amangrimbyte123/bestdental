@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "1231 Folly Rd, Charleston, SC 29412",
+    "latitude": 32.7206295,
+    "longitude": -79.96765839999999,
+    "rating": 3.8,
+    "ratingCount": 3622,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2348-charleston-sc/?veh=seo_loc",
+    "phoneNumber": "(843) 762-9034",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQChNY38y07HmNMwQ2BYXrNXMwGGzS7_16ji7ooWDowroibIqoWZ5YvBQI3Yi4GQOTXp6RyDfi4rZh5l7XBG1pvTbQgGsaQjg3xzuTE7_FxP8EEWUKpdajrviGbgouUr1DJVBOaw",
+    "cid": "15776897033390516405",
+    "fid": "0x88fe78fe195db65b:0xdaf2cc432527e8b5",
+    "placeId": "ChIJW7ZdGf54_ogRtegnJUPM8to"
+}

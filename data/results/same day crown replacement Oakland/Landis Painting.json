@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Landis Painting",
+    "address": "137 Page Dr, Oakland, NJ 07436",
+    "latitude": 41.012765099999996,
+    "longitude": -74.2408753,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Painter",
+    "types": [
+        "Painter"
+    ],
+    "website": "https://www.landis-painting.com/",
+    "phoneNumber": "(201) 337-5559",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncqqevodVO6aDr9w_JfWhJnW0vdYdCt8V127CY0xA2trCEiOcQX5tOSDanD21lj6h4lfW768XOfEksEF_KP_2Bce5oXpCfWTJ8PEUhtwTh6MDYNUchfznN0J6pvYRlwk9ybzxpTw",
+    "cid": "10653990802209675695",
+    "fid": "0x89c31d6b4fd4d441:0x93da942ff5fc99af",
+    "placeId": "ChIJQdTUT2sdw4kRr5n89S-U2pM"
+}

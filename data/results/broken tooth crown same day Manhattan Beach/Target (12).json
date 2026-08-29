@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "140 Woodstock Square Ave, Woodstock, GA 30189",
+    "latitude": 34.085361899999995,
+    "longitude": -84.5465887,
+    "rating": 4.2,
+    "ratingCount": 670,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/woodstock/1780",
+    "phoneNumber": "(678) 494-5307",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2MeO8L0OhR1TSXxpoHX0yg3BWPNS755WNoihe9atPEVZ1Pp6Qr28KxjqYpgwtOCMnGRT6YkcsN3HKKOLp_z4Wt2qsvzbDat7fZir8JZxkZhoJb8hF2MmFhxSzKvlYqw6kxsJJ",
+    "cid": "3643233003284278144",
+    "fid": "0x88f56ba308555555:0x328f5d1d22bd2b80",
+    "placeId": "ChIJVVVVCKNr9YgRgCu9Ih1djzI"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Five Star Liquor & Wine",
+    "address": "149-11 Union Tpke, Kew Gardens Hills, NY 11367",
+    "latitude": 40.718936,
+    "longitude": -73.813418,
+    "rating": 4.4,
+    "ratingCount": 150,
+    "type": "Liquor store",
+    "types": [
+        "Liquor store",
+        "Wine store"
+    ],
+    "website": "https://fivestarliquorwine.com/",
+    "phoneNumber": "(718) 380-3437",
+    "openingHours": {
+        "Tuesday": "8 AM–12 AM",
+        "Wednesday": "8 AM–12 AM",
+        "Thursday": "8 AM–12 AM",
+        "Friday": "8 AM–12 AM",
+        "Saturday": "8 AM–12 AM",
+        "Sunday": "10 AM–10 PM",
+        "Monday": "8 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTRVctZJ0VIkx0nHp1Q_PzyoZjriokFeSumtEdcBt7ew5wDHpKlPNE6JQ9cyzk1HjPMxFL5Ril1SVPoJkkjpXAzBh5_xR5taKVBD67PSdeX56Tngim9jx275B3rhElcle_KAtF",
+    "cid": "11536524248017879171",
+    "fid": "0x89c260edcde0dc47:0xa019f7ae31c94083",
+    "placeId": "ChIJR9zgze1gwokRg0DJMa73GaA"
+}

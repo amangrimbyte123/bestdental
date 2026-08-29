@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "The Orthodontic Spot",
+    "address": "7560 Fredle Dr, Concord, OH 44077",
+    "latitude": 41.6648649,
+    "longitude": -81.241486,
+    "rating": 5,
+    "ratingCount": 99,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://theorthodonticspot.com/",
+    "phoneNumber": "(440) 352-8195",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://theorthodonticspot.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknr6JIQdyU1bE1qht-EU0m1SPKECuqfIZPhRCSimm-I6fYf531reVP4Dis9heUwfXV16ShGyLR2nec9RSwn4xKcryNEHCqlUsFllmXPHi8b7F2z6rodXVvQwnmfdrC3dCyy0Il",
+    "cid": "16191197285646182505",
+    "fid": "0x8831a1580f903a45:0xe0b2b0258b35a869",
+    "placeId": "ChIJRTqQD1ihMYgRaag1iyWwsuA"
+}

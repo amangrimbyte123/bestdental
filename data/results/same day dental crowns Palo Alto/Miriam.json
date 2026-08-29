@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Miriam",
+    "address": "79 5th Ave, Brooklyn, NY 11217",
+    "latitude": 40.680158,
+    "longitude": -73.9777381,
+    "rating": 4.4,
+    "ratingCount": 2328,
+    "priceLevel": "$20–60",
+    "type": "Mediterranean restaurant",
+    "types": [
+        "Mediterranean restaurant",
+        "Brunch restaurant",
+        "Israeli restaurant",
+        "Middle Eastern restaurant",
+        "Restaurant"
+    ],
+    "website": "http://parkslope.miriamrestaurant.com/",
+    "phoneNumber": "(718) 622-2250",
+    "description": "Tel Aviv's Mediterranean flavors come to Park Slope via this Israeli eatery with a popular brunch.",
+    "openingHours": {
+        "Thursday": "10 AM–10 PM",
+        "Friday": "10 AM–10 PM",
+        "Saturday": "9 AM–10 PM",
+        "Sunday": "9 AM–10 PM",
+        "Monday": "10 AM–10 PM",
+        "Tuesday": "10 AM–10 PM",
+        "Wednesday": "10 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.fooddiscoveryapp.com/brooklyn/miriam",
+        "https://www.google.com/maps/reserve/v/dine/c/n_U1-bdZpfo?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUTGxxDTJG9rowdjJFlbTtUD22fZOBHcTYjmJpdqHW-uzsog-kkzDksTHOlGG5FhlFexhGRSeylwZk8zcSC-EV3OdxQbBf9rNsh8G9wYbbjvKyUU19Moyizabr7McBshUE2Vosc-qoiwI",
+    "cid": "10864398179322480334",
+    "fid": "0x89c25bac078226ff:0x96c6189500eac6ce",
+    "placeId": "ChIJ_yaCB6xbwokRzsbqAJUYxpY"
+}

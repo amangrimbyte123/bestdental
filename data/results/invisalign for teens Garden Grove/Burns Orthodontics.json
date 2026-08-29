@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Burns Orthodontics",
+    "address": "4050 Washington Rd, McMurray, PA 15317",
+    "latitude": 40.2672847,
+    "longitude": -80.1293499,
+    "rating": 4.9,
+    "ratingCount": 161,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "http://www.burnsorthodontics.com/",
+    "phoneNumber": "(724) 941-2420",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8–11 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://burnsorthodontics.com/locations/",
+        "https://chatnow.getdeardoc.com/?t=ad59a266-3b76-4a87-9c55-7815f9ab6c69"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjShCEomxzIcTYaPx_mzNH2U0xR1O-IdSOTxuKTcCQt6zcQPPq2cNzrPfLctA83pvwKnwzzVL5X9IyHYk6F3HDpPbaQZ-qQjiXMwDeZ_2k3aUx-iKk8y4u4V5vjhhhBY3h4DYVyA",
+    "cid": "18049365705788634184",
+    "fid": "0x883455ba484a471d:0xfa7c3a7ad2a63448",
+    "placeId": "ChIJHUdKSLpVNIgRSDSm0no6fPo"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1425 NE 163rd St, North Miami Beach, FL 33162",
+    "latitude": 25.927837399999998,
+    "longitude": -80.17115299999999,
+    "rating": 4.1,
+    "ratingCount": 13338,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3235-north-miami-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(305) 949-5881",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4ynP4sqlzhAfKOqOF8F_8ME4yQwmDG8W2HuR-OC6sfp2_XXV_3ZcbxKG9Lb4Ixp1K-MsPP-hBYQclXgar9M7cD8npY7uSw3DMjyECRxL7PO9751hE-NK8HFx5gFnjiq_boNba",
+    "cid": "6605270676004442351",
+    "fid": "0x88d9adc4746e8471:0x5baaa2af008c90ef",
+    "placeId": "ChIJcYRudMSt2YgR75CMAK-iqls"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Eric Heim Dental",
+    "address": "5545 N Colony Dr, Saginaw, MI 48638",
+    "latitude": 43.4167209,
+    "longitude": -84.0257886,
+    "rating": 4.9,
+    "ratingCount": 30,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.ericheimdental.com/",
+    "phoneNumber": "(989) 790-5811",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlq2FMdOlfEpBqaNDcPSskkTiAJRIIOJ7hbHQLoVC_qfci__gUmCm35_XHr1Ofgvd9PYd0LLVQWd1ifGrFxcf7Id9TZUPousO7Nqw4RR-bevSkwAgCHNLQlS0TZKNGubqC2COzs_Q",
+    "cid": "1898079593686305758",
+    "fid": "0x8823c5e282857457:0x1a57555581170bde",
+    "placeId": "ChIJV3SFguLFI4gR3gsXgVVVVxo"
+}

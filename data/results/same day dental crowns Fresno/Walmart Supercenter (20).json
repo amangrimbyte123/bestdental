@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "210 Cobb Pkwy SE, Marietta, GA 30060",
+    "latitude": 33.9460525,
+    "longitude": -84.5213241,
+    "rating": 3.9,
+    "ratingCount": 6545,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5390-marietta-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 429-9029",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR78V7IO2E8rg34e9mer3rRoFg590axsK77AaX5vSRBzHMLWhFP9IXgKNvYqZ0OuD7sYMPRcPL6ulDm95UuJXdaUBQwZRKB6eH446Gg1bAoc5IFU2H13A4Lz7Cx6J8uBmnFpVTgyAST6St",
+    "cid": "11648348180123661654",
+    "fid": "0x88f51110657e70e9:0xa1a73ef44856b556",
+    "placeId": "ChIJ6XB-ZRAR9YgRVrVWSPQ-p6E"
+}

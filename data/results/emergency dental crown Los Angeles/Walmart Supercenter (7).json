@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1001 Shiloh Glenn Dr, Morrisville, NC 27560",
+    "latitude": 35.867179799999995,
+    "longitude": -78.8464965,
+    "rating": 3.9,
+    "ratingCount": 7299,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4250-morrisville-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 474-2285",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk997AONEiJyHEjn7ejwslm9V9Ywk2dvMLedrA6MYyp8Au6g5v6u49fV3lVsg51QV39erZiS7siI377Fl4XR0Ykt-Gr2KibxyZLv0yT7NwAW-p0LEmLL3TcJGlAzlHe-JECjoUKBpPKZDo4",
+    "cid": "2622388615686985550",
+    "fid": "0x89acee2e624aaef1:0x2464988d4d0d174e",
+    "placeId": "ChIJ8a5KYi7urIkRThcNTY2YZCQ"
+}

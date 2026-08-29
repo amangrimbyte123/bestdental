@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Oakdale Dental Associates PC",
+    "address": "1820 Northampton St, Holyoke, MA 01040",
+    "latitude": 42.2007623,
+    "longitude": -72.6306711,
+    "rating": 4.5,
+    "ratingCount": 31,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.oakdaledental.com/?utm_source=gmb&utm_medium=organic",
+    "phoneNumber": "(413) 536-1782",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "6507528841307800281",
+    "fid": "0x89e6de91a61a033b:0x5a4f6300b7c2c2d9",
+    "placeId": "ChIJOwMappHe5okR2cLCtwBjT1o"
+}

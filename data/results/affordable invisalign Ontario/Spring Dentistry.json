@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "Spring Dentistry",
+    "address": "460 Springbank Dr #102, London, ON N6J 0A8, Canada",
+    "latitude": 42.966717599999996,
+    "longitude": -81.28556449999999,
+    "rating": 4.9,
+    "ratingCount": 288,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.springdentistry.ca/",
+    "phoneNumber": "+1 519-601-8801",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://springdentistry.akituone.cloud/online-booking/Spring-Dentistry"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlj611jjQaZAEIdDar-dsvOEdLQg3DDfcbh9pHSR-uedr7ZthvOBg4ck3imVHaG9Ea01Xu2hlQ7mBk1Tn0PCwFLjn-IgBLd1Tbl_LDBQlSnYDd4kmDQofNcM6Nu4rHB9BJecIeJ",
+    "cid": "6245334087014662835",
+    "fid": "0x882ef190a977abe1:0x56abe2435025c2b3",
+    "placeId": "ChIJ4at3qZDxLogRs8IlUEPiq1Y"
+}

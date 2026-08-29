@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "100 McCord Rd, Pontotoc, MS 38863",
+    "latitude": 34.2856698,
+    "longitude": -89.0213685,
+    "rating": 4.2,
+    "ratingCount": 2412,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/164-pontotoc-ms/?veh=seo_loc",
+    "phoneNumber": "(662) 489-7451",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrm5vgh74xoNRPKNG9cJAOMIcObste381UzyOmaIM-X-AduGg8oW2YovUn0mrWJQ5sSZC5z7zcgFB8jb3S1HZO9pkf9SwitXH80zJTIypstCcn0lVV_jjaU7gQhSp46KwUsB-3pDQXRz3O",
+    "cid": "9500003992150027726",
+    "fid": "0x8880bc87bb1e248b:0x83d6cb4c34e52dce",
+    "placeId": "ChIJiyQeu4e8gIgRzi3lNEzL1oM"
+}

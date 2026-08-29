@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "The Dental Boutique Fort Myers",
+    "address": "5100 S Cleveland Ave, Fort Myers, FL 33907",
+    "latitude": 26.586763899999998,
+    "longitude": -81.8731839,
+    "rating": 4.7,
+    "ratingCount": 705,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://ftmyersdentalboutique.com/",
+    "phoneNumber": "(239) 327-0862",
+    "openingHours": {
+        "Tuesday": "7 AM–7:30 PM",
+        "Wednesday": "7 AM–7:30 PM",
+        "Thursday": "7 AM–7:30 PM",
+        "Friday": "7 AM–7:30 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/ftmyers?rwg_token=AE37R_ieJD-JTrAq9LsJD68pzuKb3YPclysLacidc96ZnBjCkIfLJPCwSwlVD-0GnCZ8ZZn8v1Bo3uJNhUcAfQLzDE1KkaPyyNDXRw4c-qo9-UrgN3CK-rA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpVuoYOhrO5evHHOIkoj3P3d20pbiRLgz9oOu6002Pd4gqof_LE6sEktdoZnBA6659DRl3AZKo0arqwmDr1jZur-MSYqxE0ROTljDJNnOClQILWp2HtpRJVqLi3kWTXHXAW7bG5mLZO6k",
+    "cid": "5472954120009134161",
+    "fid": "0x88db416b686a2fad:0x4bf3d6c67327b051",
+    "placeId": "ChIJrS9qaGtB24gRUbAnc8bW80s"
+}

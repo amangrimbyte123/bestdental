@@ -1,0 +1,26 @@
+{
+    "position": 9,
+    "title": "Columbus Avenue Dental Associates",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 1,
+    "ratingCount": 1,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Service establishment"
+    ],
+    "phoneNumber": "(212) 749-5000",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "cid": "15891890781858723447",
+    "fid": "0x80b07c209fa43509:0xdc8b56779dfe7677",
+    "placeId": "ChIJCTWknyB8sIARd3b-nXdWi9w"
+}

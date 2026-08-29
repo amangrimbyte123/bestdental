@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Dental West",
+    "address": "1626 Arkansas Rd, West Monroe, LA 71291",
+    "latitude": 32.5360021,
+    "longitude": -92.1679211,
+    "rating": 4.4,
+    "ratingCount": 53,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentalwest.net/",
+    "phoneNumber": "(318) 396-4600",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlcvBP4fuOO7kn8QLakNL0MiKcR69Mjw_L9GZY3F5Y5YOKR1FBOqccEgQ2SisTvwUka3xDGv0L-jCvsZ3vQAfYI5u5MyPD08FBQ3YtFmGPlqVexvjIsov0kdV9XP-vRndqdvJb0",
+    "cid": "5422135723494063446",
+    "fid": "0x862e383e9b3ea4af:0x4b3f4bb67ad1bd56",
+    "placeId": "ChIJr6Q-mz44LoYRVr3RerZLP0s"
+}

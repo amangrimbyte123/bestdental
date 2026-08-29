@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "My Smile Orthodontics",
+    "address": "4532 76 Elm St suite 211, New Canaan, CT 06840",
+    "latitude": 41.1466528,
+    "longitude": -73.493591,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.mysmilect.com/",
+    "phoneNumber": "(203) 538-5014",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.mysmilect.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XjnB_oGGMZWHOw6qBahDCA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=155.35541&pitch=0&thumbfov=100",
+    "cid": "4297879911159823368",
+    "fid": "0x89c2a711fdbcd25d:0x3ba523020ff7fc08",
+    "placeId": "ChIJXdK8_RGnwokRCPz3DwIjpTs"
+}

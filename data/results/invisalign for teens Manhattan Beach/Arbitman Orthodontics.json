@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Arbitman Orthodontics",
+    "address": "104-60 Queens Blvd #1f, Forest Hills, NY 11375",
+    "latitude": 40.7231011,
+    "longitude": -73.8491781,
+    "rating": 5,
+    "ratingCount": 177,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://arbitmanortho.com/",
+    "phoneNumber": "(929) 462-1055",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWns8P-02aCcZmY4zTyO39143uAjQO_vTuDmII3mMLdX2ndivDBDHR3vzHlCI8xlooTMHRTIti9-Php9hO_Y5dp723E5KVzE4GDu5GXpokFx2DcZb5ro6eZIhmoPzplIUOOwxxxJsg",
+    "cid": "11155820732653342155",
+    "fid": "0x89c25e2437ec5925:0x9ad16fd9abbd8dcb",
+    "placeId": "ChIJJVnsNyRewokRy429q9lv0Zo"
+}

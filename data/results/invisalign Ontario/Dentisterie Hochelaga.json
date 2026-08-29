@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Dentisterie Hochelaga",
+    "address": "3590 Ontario St E bureau 201, Montreal, Quebec H1W 1R7, Canada",
+    "latitude": 45.5450194,
+    "longitude": -73.5445041,
+    "rating": 4.8,
+    "ratingCount": 81,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dentisteriehochelaga.com/",
+    "phoneNumber": "+1 514-259-4535",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentisteriehochelaga.com/prendre-rendez-vous/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaSxGVox3yRG-Gb2FMZvi7dBpJlY_64uFnmB_rMJePyAothjt_oN5pEcRPaHjqErqT4v8vj59S4QYUIMFvsa5mECZ5JOScuicoGSoY4PLsfhN9YlqOLH6vgDP0MtXR_M0J3DdtvuTA1T1l",
+    "cid": "10427723497874832862",
+    "fid": "0x4cc91c7bd4f06347:0x90b6b745dad2bdde",
+    "placeId": "ChIJR2Pw1HscyUwR3r3S2kW3tpA"
+}

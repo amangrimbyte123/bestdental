@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Simpsonville Dental Associates",
+    "address": "315 W Georgia Rd, Simpsonville, SC 29681",
+    "latitude": 34.7375384,
+    "longitude": -82.2636442,
+    "rating": 4.9,
+    "ratingCount": 716,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.simpsonvilledental.com/",
+    "phoneNumber": "(864) 916-8942",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://patient.modento.io/simpsonvilledental/consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2Pw1MZexA5Ri0YuKV4FX8p53Vecn8eirf3VIymcPrp0nn7ClVVTvQngoaxK7YPC-IWZRByKHExCOAubqU3v5zTBQ9ti6IDMaV02eyNc4BcLKURpH2oeaGWFleICeLjUYj3wGXzLJFGamf",
+    "cid": "18054384465039658734",
+    "fid": "0x885826e35651d861:0xfa8e0f03c5050eee",
+    "placeId": "ChIJYdhRVuMmWIgR7g4FxQMPjvo"
+}

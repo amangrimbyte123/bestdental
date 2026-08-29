@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "3049 Oakes Rd, Sturtevant, WI 53177",
+    "latitude": 42.6946296,
+    "longitude": -87.86700429999999,
+    "rating": 3.6,
+    "ratingCount": 4809,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2668-sturtevant-wi/?veh=seo_loc",
+    "phoneNumber": "(262) 598-8702",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkk66fzc7ZUBkNYdpSzfOyJ8NTuaxdj0U8G7S58ACShgKD7BlC49zCayjgImPATzEz2gAmeuCOkIsJlPZD3zZ4aJfYBt9m9sTJpCJhfwj-Eo5tcEZ21wXh63H_LwnIs2CZ7hxzP4h4CFCH1",
+    "cid": "8608965896700569731",
+    "fid": "0x8805680f06961e73:0x777930deec4a2883",
+    "placeId": "ChIJcx6WBg9oBYgRgyhK7N4weXc"
+}

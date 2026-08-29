@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Dentistry On Wellington",
+    "address": "58 Wellington St E, Toronto, ON M5E 1C7, Canada",
+    "latitude": 43.6486648,
+    "longitude": -79.3743083,
+    "rating": 4.9,
+    "ratingCount": 404,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://dentistryonwellington.net/",
+    "phoneNumber": "+1 416-865-9494",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://dentistryonwellington.net/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6sZSnuG9VoOl6FV4GrFf5bTWUjrTJlyMISpdkF0qEB_1_cdHOFW4eAqFx9rxSmA6yiubp-rlhWV0Qeys18Bq6zv7E3stiXLO6xQjZkqV7wKRIQxC1Jm2UJgPRcOTYwJ3lqAs",
+    "cid": "13574887964439769185",
+    "fid": "0x89d4cb31fdd98c19:0xbc63b0ae4a287061",
+    "placeId": "ChIJGYzZ_THL1IkRYXAoSq6wY7w"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "The Smile Shack",
+    "address": "3839 James Ct Ste 12, Zanesville, OH 43701",
+    "latitude": 40.000836,
+    "longitude": -82.0252568,
+    "rating": 5,
+    "ratingCount": 305,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dentist"
+    ],
+    "website": "https://thesmileshack.com/",
+    "phoneNumber": "(740) 454-4112",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlStN5ne4bBgFLCVK9o4edGeRSAbZ3QSf1j3Ok--FvgYTVhHmoQ_JJ2IlS8yyuV_zNF7x4EcNPf9VsnpUKI5rtfzfbMOiZ7qbh4s-gJ79FrILn2Vp0gIpbxNu8kF_tKRgqZ3nwf",
+    "cid": "1515772111904855047",
+    "fid": "0x8837ed713bfc04d5:0x15091ab472885407",
+    "placeId": "ChIJ1QT8O3HtN4gRB1SIcrQaCRU"
+}

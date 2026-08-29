@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "705 Middletown Warwick Rd, Middletown, DE 19709",
+    "latitude": 39.445884299999996,
+    "longitude": -75.73779909999999,
+    "rating": 4,
+    "ratingCount": 4870,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3802-middletown-de/?veh=seo_loc",
+    "phoneNumber": "(302) 449-1254",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoV-PdFevGXMSiYPnK494o5cXVwT2NpwMEBhoZYdUrlcTl7zAf8Fbc1-oUQECqS9BAE4q0rab49Rj8Reu1VycsPIggHazQwML44mcbha0jhRMp3t050ldkWAYBTDNEf4ATOzd0Ip1LhIQ",
+    "cid": "1893545126417439131",
+    "fid": "0x89c7a03fe5bc227f:0x1a4739429248999b",
+    "placeId": "ChIJfyK85T-gx4kRm5lIkkI5Rxo"
+}

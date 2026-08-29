@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Long Island Smile",
+    "address": "101 Hillside Ave. Ste A, Williston Park, NY 11596",
+    "latitude": 40.7567089,
+    "longitude": -73.64327999999999,
+    "rating": 4.9,
+    "ratingCount": 65,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://longislandsmile.com/",
+    "phoneNumber": "(516) 741-6202",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyuaxy_hT0WqS649-h3LmyVy9jk-q83OO7U2Vbk_3VCAbSA5QKIBXm7iyS1Hqqf0H271tnRwi52s8ZXzMlTT_Zo_RDtilhewz1LHDq4Q4_tcOckGTC_oeZPWTjNaqqAzZXOXMZ8w",
+    "cid": "4225681979661196472",
+    "fid": "0x89c287e540a2bef5:0x3aa4a35f33799cb8",
+    "placeId": "ChIJ9b6iQOWHwokRuJx5M1-jpDo"
+}

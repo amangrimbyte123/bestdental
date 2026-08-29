@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "6700 Hollywood Blvd, Delmont, PA 15626",
+    "latitude": 40.399089499999995,
+    "longitude": -79.5903292,
+    "rating": 4,
+    "ratingCount": 2799,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3228-delmont-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 468-6274",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWln4O_6rjVTYvD0zGgcbgldU62VZTr0TIDAV1ljWfmVEPHGF5DyxdevjCmQgbWevZ1SqJIMDdJ7Tj13gq3irTn9ArQ9rlK992LdX5H5i_dBrSN3kRCnPTO4wtbr0ev8rUaYUA7o",
+    "cid": "8368363314618776959",
+    "fid": "0x8834c5db9dd99589:0x74226618df433d7f",
+    "placeId": "ChIJiZXZndvFNIgRfz1D3xhmInQ"
+}

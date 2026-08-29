@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "150 East 86th St, New York, NY 10028",
+    "latitude": 40.779113599999995,
+    "longitude": -73.9550867,
+    "rating": 3.7,
+    "ratingCount": 277,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/upper-east-side-86th-and-lex/3387",
+    "phoneNumber": "(646) 758-8596",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTAPVZ7vCa9ET-AF8Ae5RC4a026eDqCR5A1t-LbDNjdif-VbWkNw1cwb7EHw4L-NNQ2uY_8oDOumFwz3GV2RTBdsBRY4JqbkMrbW03qMouCV7CjTkfnDFHmP_HHchtpQBCd66E",
+    "cid": "15833764453650938296",
+    "fid": "0x89c2590a6d782751:0xdbbcd4e1351239b8",
+    "placeId": "ChIJUSd4bQpZwokRuDkSNeHUvNs"
+}

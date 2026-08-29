@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "50739 Valley Plaza Dr, St Clairsville, OH 43950",
+    "latitude": 40.0755695,
+    "longitude": -80.8754831,
+    "rating": 3.8,
+    "ratingCount": 3077,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2199-saint-clairsville-oh/?veh=seo_loc",
+    "phoneNumber": "(740) 695-8410",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8--XcXhk1_7PUggT6fwrhnlfwx6Vjc1ZItQoN050QCsxENBclvhcL_ukDNvdbkloXEMFMpMxW9DmZDHnq2JesM18_hOtPwg0l95EqFEz-g79bbWPRxF2z06sQXX2uKjVdzJA",
+    "cid": "16291550376513009988",
+    "fid": "0x883670df126991c7:0xe21736c048707944",
+    "placeId": "ChIJx5FpEt9wNogRRHlwSMA2F-I"
+}

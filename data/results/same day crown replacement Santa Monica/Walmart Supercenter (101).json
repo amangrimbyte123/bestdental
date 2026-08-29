@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "200 12th St SW, Forest Lake, MN 55025",
+    "latitude": 45.2767789,
+    "longitude": -93.0019753,
+    "rating": 3.7,
+    "ratingCount": 4020,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2274-forest-lake-mn/?veh=seo_loc",
+    "phoneNumber": "(651) 464-9740",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljmBW02sVMW9oxEtIdtIXoU6kqNdPnXl5muQ3SRqHG20yX5OwnYc2aMOw1Syza38u543jb5V1xU1OQZxPxCHYa-pi0-jiWL02-gnPKUBwds5Cha_4vljq3rzOz5ww3xSgrfjLu",
+    "cid": "15608772978407911353",
+    "fid": "0x52b2e79850606bb9:0xd89d805335b82fb9",
+    "placeId": "ChIJuWtgUJjnslIRuS-4NVOAndg"
+}

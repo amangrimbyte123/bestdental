@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Sayre Health Center",
+    "address": "5800 Walnut St, Philadelphia, PA 19139",
+    "latitude": 39.957825899999996,
+    "longitude": -75.2394611,
+    "rating": 2.9,
+    "ratingCount": 70,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Family practice physician"
+    ],
+    "website": "http://www.sayrehealth.org/",
+    "phoneNumber": "(215) 474-4444",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVPJNPHNESVFGOYSTMdaunEpe9iECvrjoYi8i4zJOInzGB6yAYVsbip8cqda12AGRIx6yyweHcktQmwBk88cNJmMzCby54Zl2Oa-IgLAVOcHkTedOsOY8T9ScfQcoWNM4LDskt3A",
+    "cid": "2867869584123755531",
+    "fid": "0x89c6c6cfb71a6a5f:0x27ccb8312fd7fc0b",
+    "placeId": "ChIJX2oat8_GxokRC_zXLzG4zCc"
+}

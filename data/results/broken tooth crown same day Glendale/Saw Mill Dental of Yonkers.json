@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Saw Mill Dental of Yonkers",
+    "address": "970 N Broadway Ste 306, Yonkers, NY 10701",
+    "latitude": 40.96771,
+    "longitude": -73.88412,
+    "rating": 4.6,
+    "ratingCount": 1065,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.sawmilldental.com/",
+    "phoneNumber": "(914) 407-3701",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/dental-care-alliance-njny?location_id=8193&rwg_token=AE37R_iWFa19HqgWrbQVlz-T0Iaw3GDkBQ_3n1spGwTG6aFlYbyiqrec0CYn0Nnc8cfR-YeL1cBltmucr1FzJSfl4ZKLmvXbTg%3D%3D",
+        "https://www.sawmilldental.com/dental-appointments-near-me"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrl6TG-oqpIP4h3yYjI8tj4jArYnyiO5b3LsX9_H218cH0732-wMJ9rAXGigmzTGOPKBpHJXaMSFV2X2jbN_xEbTv25rPTAKet5BnOzDlRZOQL_J7SpMwDFPfyBRBGDsPRqbGqtA",
+    "cid": "2023066671311995779",
+    "fid": "0x89c2ed066806b8db:0x1c13606b3c7bc383",
+    "placeId": "ChIJ27gGaAbtwokRg8N7PGtgExw"
+}

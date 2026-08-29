@@ -1,0 +1,26 @@
+{
+    "position": 19,
+    "title": "Dr. Ara Goshgarian",
+    "address": "1400 N Western Ave, Lake Forest, IL 60045",
+    "latitude": 42.265181399999996,
+    "longitude": -87.8448992,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.goshgarianortho.com/",
+    "phoneNumber": "(847) 295-3370",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nM6yDXK_l5GLLg25TtlDPQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=56.1075&pitch=0&thumbfov=100",
+    "cid": "9975642115616619178",
+    "fid": "0x880feb2554655555:0x8a7099a6a3c13aaa",
+    "placeId": "ChIJVVVlVCXrD4gRqjrBo6aZcIo"
+}

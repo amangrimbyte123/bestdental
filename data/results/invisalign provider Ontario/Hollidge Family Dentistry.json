@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Hollidge Family Dentistry",
+    "address": "130 Hollidge Blvd Unit B8, Aurora, ON L4G 7J1, Canada",
+    "latitude": 44.012543,
+    "longitude": -79.44823099999999,
+    "rating": 4.9,
+    "ratingCount": 217,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.hollidgedentistry.com/",
+    "phoneNumber": "+1 905-841-8008",
+    "openingHours": {
+        "Thursday": "8 AM–2 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "8:30 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "http://hollidgedentistry.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBjNkL8GhUbIGvpW1REE92R0erQgcSOKiuXNWHVljHOZACtqba8jFPgGnrJ775QhMXyRYVPQ4RSbqGkUXnkDCr0XUNJky9iVCbuhRPPpaemBEdbFaymgZ-IVQEacuZOdDM-2MBVQ",
+    "cid": "13709429224249730115",
+    "fid": "0x882ad3b86414a4f1:0xbe41ad3e68c3a443",
+    "placeId": "ChIJ8aQUZLjTKogRQ6TDaD6tQb4"
+}

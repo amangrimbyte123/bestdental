@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Westside Family Dental Group",
+    "address": "400 West End Ave Apt 1b, New York, NY 10024",
+    "latitude": 40.7844489,
+    "longitude": -73.9807532,
+    "rating": 4.8,
+    "ratingCount": 244,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.westsidefamilydental.com/",
+    "phoneNumber": "(212) 496-9600",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.westsidefamilydental.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSTg1UXgWP9FT-EKBqlMokMuTc-zXG8HoUznsey5tO23G7q6X0fvduffk6vEA2TjkHEdHv9egwHtrIArXgnjGlN7FpxB_2cGq2yEg3udXlO7fkIObDMJBY0a3todGKh7ZzhaTRClwJsMZD",
+    "cid": "15842516223916670460",
+    "fid": "0x89c25887d7cebffb:0xdbdbec9182ea7dfc",
+    "placeId": "ChIJ-7_O14dYwokR_H3qgpHs29s"
+}

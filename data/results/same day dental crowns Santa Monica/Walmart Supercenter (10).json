@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "3220 Irvin Cobb Dr, Paducah, KY 42003",
+    "latitude": 37.0540468,
+    "longitude": -88.56634629999999,
+    "rating": 4,
+    "ratingCount": 3528,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/431-paducah-ky/?veh=seo_loc",
+    "phoneNumber": "(270) 444-6941",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtKpt-J0wPUuAhAwP9IcGp8jqaImIet2IqivuJUhnFpLxbHGSREwC2AuK49qocVe1swuE3zYUudB0YPfEIfkGT9PGrT2nDxy3el1QEMBU2F-P-V7orHGUEIIiuteihfx5gM5rZ",
+    "cid": "7911352740627560800",
+    "fid": "0x887a105187ee680d:0x6dcac566c5eb3960",
+    "placeId": "ChIJDWjuh1EQeogRYDnrxWbFym0"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Dr. Adam Koplon.",
+    "address": "8125 Parkway Dr, Leeds, AL 35094",
+    "latitude": 33.5430132,
+    "longitude": -86.541365,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://koplondmd.com/dr-adam-koplon/",
+    "phoneNumber": "(205) 699-2551",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=S57zcM7pQwp7dkYQzGcBtA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=223.1127&pitch=0&thumbfov=100",
+    "cid": "9891519510160647541",
+    "fid": "0x88896d0a40276565:0x8945bc9643f8a575",
+    "placeId": "ChIJZWUnQAptiYgRdaX4Q5a8RYk"
+}

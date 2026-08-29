@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Dental Advisor",
+    "address": "1310 S Main St Ste 10, Ann Arbor, MI 48104",
+    "latitude": 42.265181999999996,
+    "longitude": -83.7508409,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Research and product development",
+    "types": [
+        "Research and product development",
+        "Dental laboratory",
+        "Publisher"
+    ],
+    "website": "http://www.dentaladvisor.com/",
+    "phoneNumber": "(734) 364-0944",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zqY5c5RiJTAxk09de1j0LQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=272.88995&pitch=0&thumbfov=100",
+    "cid": "13831169629503612604",
+    "fid": "0x883cb1afc4b48109:0xbff22f7f52bbe6bc",
+    "placeId": "ChIJCYG0xK-xPIgRvOa7Un8v8r8"
+}

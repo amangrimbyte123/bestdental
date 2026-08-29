@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Dr. Timothy S. Messer, DMD",
+    "address": "7842 Players Club Pkwy W, Memphis, TN 38119",
+    "latitude": 35.0756399,
+    "longitude": -89.8101073,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.southwinddentalcare.com/",
+    "phoneNumber": "(901) 751-1260",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://d1.patientconnect365.com/Portal/Index/1ce9d7ee48f74434a403f57645a00948/RequestAppointment/1"
+    ],
+    "cid": "15467462226161639184",
+    "fid": "0x887f9a425f7cdabd:0xd6a776f1cf231f10",
+    "placeId": "ChIJvdp8X0Kaf4gREB8jz_F2p9Y"
+}

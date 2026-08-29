@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "R. Carson Kight, DMD",
+    "address": "1000 Clyburn Pl, Aiken, SC 29801",
+    "latitude": 33.5734164,
+    "longitude": -81.7121253,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.ruralhs.org/",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–2 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TLJ7vWlmzudZqAKpuXufBw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=295.00156&pitch=0&thumbfov=100",
+    "cid": "16722571204829797629",
+    "fid": "0x88f84c866767c9c7:0xe81281e92b0e5cfd",
+    "placeId": "ChIJx8lnZ4ZM-IgR_VwOK-mBEug"
+}

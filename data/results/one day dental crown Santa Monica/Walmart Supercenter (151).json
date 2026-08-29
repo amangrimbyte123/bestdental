@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "131 W Gypsy Lane Rd, Bowling Green, OH 43402",
+    "latitude": 41.3541106,
+    "longitude": -83.6522985,
+    "rating": 3.9,
+    "ratingCount": 2914,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1913-bowling-green-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 352-3776",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-6Tmr_m9IJWoH-aBFQb3eFnM1c90o2JfC8l9RVaVmPghwYONVJkAD6nEN3JG_df6R30xxfsTCZGSkloLnP56k3_APhxuSG1kXctPk2HF34kxHIV8yMC0e-bOejgg5pq5EkDVB",
+    "cid": "13707283223225438803",
+    "fid": "0x883c0bdcef6c26c5:0xbe3a0d779c061253",
+    "placeId": "ChIJxSZs79wLPIgRUxIGnHcNOr4"
+}

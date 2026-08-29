@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "West Knox Dentistry",
+    "address": "215 Center Park Dr #900, Knoxville, TN 37922",
+    "latitude": 35.9065576,
+    "longitude": -84.12225509999999,
+    "rating": 4.6,
+    "ratingCount": 146,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://westknoxdentistry.com/",
+    "phoneNumber": "(865) 966-0500",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://westknoxdentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlumnLlh9jt_AZdhydtO34iACNSGnqzxxVf6EwX0L6unT-ywcGC4gxjx2UEbqitmrJQ43mY1XMz8rhFe1jhdLzLxWx3EgCryb6VmxU3PalNZip8DUV9U37tCvrFOSMnnL9hzMgMSQ",
+    "cid": "12927918335887460517",
+    "fid": "0x885c2f9f59e90ead:0xb369313b3fd4c8a5",
+    "placeId": "ChIJrQ7pWZ8vXIgRpcjUPzsxabM"
+}

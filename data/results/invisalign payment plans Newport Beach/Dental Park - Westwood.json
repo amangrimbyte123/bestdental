@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Dental Park - Westwood",
+    "address": "315 University Ave Ste 101, Westwood, MA 02090",
+    "latitude": 42.2008601,
+    "longitude": -71.1554263,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.dentalparkcare.com/",
+    "phoneNumber": "(781) 214-0990",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/400d8f29-1df7-4dfe-9f91-c76d467167a2?rwg_token=AE37R_hDqQN_8aqasgOVgRzXemcFgkCzbvswcjGBkBRrsn7Uzz9HoCRJTyAxvOtWpsWNAMVD3A4GVDFiNsBX_4hszpyragMdmfogFy3-y8rABFqn4frJ-LM%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5zyJ8Xx3ZZ4J-xaFyi0KaQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=329.8905&pitch=0&thumbfov=100",
+    "cid": "7965145810072576854",
+    "fid": "0x89e481556a00d71f:0x6e89e1e9c1912356",
+    "placeId": "ChIJH9cAalWB5IkRViORwenhiW4"
+}

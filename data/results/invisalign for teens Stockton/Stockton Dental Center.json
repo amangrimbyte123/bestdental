@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Stockton Dental Center",
+    "address": "120 W Front Ave, Stockton, IL 61085",
+    "latitude": 42.3497693,
+    "longitude": -90.0076316,
+    "rating": 4.9,
+    "ratingCount": 155,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.stocktondental.com/",
+    "phoneNumber": "(815) 947-3700",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFQ16PzdgWYHIZG21Bvam7wPizi2U-3p2lgiIdqOmsLOjibhwBFR6k1BjW-flO4jE-poIA47e6lRaCOGLkbY7SvHI13nIWC4YgVMAlhv0en8zRWlUSRmShcjjfa3ptgF8p9wr-",
+    "cid": "16351739706396802625",
+    "fid": "0x87e2a77983d5b8c7:0xe2ed0ca0b36e7e41",
+    "placeId": "ChIJx7jVg3mn4ocRQX5us6AM7eI"
+}

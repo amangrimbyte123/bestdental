@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "650 S Trooper Rd, Norristown, PA 19403",
+    "latitude": 40.1272751,
+    "longitude": -75.4015122,
+    "rating": 3.8,
+    "ratingCount": 4841,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3475-norristown-pa/?veh=seo_loc",
+    "phoneNumber": "(610) 631-6750",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmx6jhAe1NEPCzt3SkXdXnUZiNtdQj0PTv3ev5cNg5zsv6fCBcybkwiWlDYV8mGq8ocMD2W_bnPtxuayvqT69fdygKYGozluMCEY9CDV3J3eZY0eoQPQTncgoc8BE7P0T411qLzMtHauuc2",
+    "cid": "3714755968952844440",
+    "fid": "0x89c69693a980e7bf:0x338d76df44b24098",
+    "placeId": "ChIJv-eAqZOWxokRmECyRN92jTM"
+}

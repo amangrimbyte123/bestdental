@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "Healthy Smiles of La Grange",
+    "address": "1400 W 47th St Ste 7, La Grange, IL 60525",
+    "latitude": 41.804319899999996,
+    "longitude": -87.8878185,
+    "rating": 4.8,
+    "ratingCount": 388,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency care service"
+    ],
+    "website": "http://healthysmileslagrange.com/",
+    "phoneNumber": "(708) 793-8441",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/offices/dp3tb44p9p3yg8n_a049edf/widget/?chrome=&hidePartnerLogo=true&partnerId=&referringWidgetId=965f6a95-e1ba-44a8-bcf3-8c4ce69fa291&scheduling=in_widget",
+        "https://book.getweave.com/47fdc9e7-7850-41e7-b120-5c6c66ea105d/configuration/select-option"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmiIwTxOXFHrxQCRCh9ADpC5o4vXuFdsUXJZx02Dt9gNRYQQ2hn7s6FwTG6xd9-2-TFDERkC3n3ZA99Y5vV8G5pmTg402szwSBoFEy59Qrigqyj7R0rPGvEl3vX9px4cal_3zlS_g",
+    "cid": "15580845193689340540",
+    "fid": "0x880e499916c901af:0xd83a48271e349a7c",
+    "placeId": "ChIJrwHJFplJDogRfJo0HidIOtg"
+}

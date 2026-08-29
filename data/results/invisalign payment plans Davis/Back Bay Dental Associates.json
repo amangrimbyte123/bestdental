@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Back Bay Dental Associates",
+    "address": "745 Boylston St Ste 206, Boston, MA 02116",
+    "latitude": 42.3492641,
+    "longitude": -71.08066869999999,
+    "rating": 5,
+    "ratingCount": 218,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://backbaydental.doctormmdev2.com/",
+    "phoneNumber": "(617) 536-4545",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkV7xof6j0JXpYEsfihOybx7ofkdSRB96PRRadwNMw9Vs10MN8MRRn1JJ5PRRHtVYGdnrrAsCLweoa2bxsR4j6qNCrvdq2qNjAV4xjOeLSGMuATendPTuQnRcvkJhtD8TCHZXhM",
+    "cid": "16252495226532924330",
+    "fid": "0x89e37b30f35ffb6f:0xe18c764c933a0baa",
+    "placeId": "ChIJb_tf8zB744kRqgs6k0x2jOE"
+}

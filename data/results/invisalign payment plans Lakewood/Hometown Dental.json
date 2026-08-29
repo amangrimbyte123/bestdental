@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Hometown Dental",
+    "address": "111 Lakewood Dr, Luling, LA 70070",
+    "latitude": 29.9123783,
+    "longitude": -90.3443775,
+    "rating": 5,
+    "ratingCount": 56,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://htdluling.com/",
+    "phoneNumber": "(985) 785-4663",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/4b26bc05-688f-4978-a5b7-9159cf379d4b?rwg_token=AE37R_hHKn5mQde0QP2QFhmuZtUmGK4TYHiTpMD-Sp0Ye2QBauZy74pVv-BNu_etkTz9hMj2i_Ep1c7KB68vs4JHwDaEgXwCNg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdlDgZpFC927ZpDGnguu35wGquFJiSKfTq14SjDKvNS5Lzlw9aTIakqLHjVO32njGtQnEjfeiZYnEep2hnypAK6CBWljJOpb45Lf6iO40X4t3WUVlfgHFUPMfbgBjKCvt3Ss4lieEfRwoz",
+    "cid": "9257433589236366399",
+    "fid": "0x8620c6e5afd1d4a3:0x807902cd2a33fc3f",
+    "placeId": "ChIJo9TRr-XGIIYRP_wzKs0CeYA"
+}

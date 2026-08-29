@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Alpha Dental Somerville",
+    "address": "701 Broadway, Somerville, MA 02144",
+    "latitude": 42.400019799999995,
+    "longitude": -71.1121261,
+    "rating": 4.3,
+    "ratingCount": 119,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(617) 764-1454",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCMEY7YBVY8FzFqBvQeWsMLQEe2FCgh6eIpdVSLJOwO8pq7BNh-W5ivBDe2NO5PowBXzWDAzt7iqohqClrM0dDdeV0lkss4V-eo0CTU_-71aoYFqh9XPrTy4N8oOLY1iUAUlg",
+    "cid": "15238628851673807560",
+    "fid": "0x89e376d87d662019:0xd37a7c33f0093ac8",
+    "placeId": "ChIJGSBmfdh244kRyDoJ8DN8etM"
+}

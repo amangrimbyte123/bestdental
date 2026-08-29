@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "5303 Bowen Dr, Mason, OH 45040",
+    "latitude": 39.3114912,
+    "longitude": -84.31870049999999,
+    "rating": 3.9,
+    "ratingCount": 5104,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1441-mason-oh/?veh=seo_loc",
+    "phoneNumber": "(513) 583-9330",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgXnzo9uEyf8bU-grBzkkQrEyEcgDnJj51NisRPe-z5OCtO2muAc0qrZXmqVULjJ2n0zbOQZPaP2GxrADPJk9nRSLv-N5Y2IhsWW15LJwxeNQrINH3EBkNStX1DnMt9Q-1K7ae",
+    "cid": "6090090132641510323",
+    "fid": "0x88405707168e62cb:0x548458b57e3573b3",
+    "placeId": "ChIJy2KOFgdXQIgRs3M1frVYhFQ"
+}

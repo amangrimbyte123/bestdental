@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Smile Center",
+    "address": "317 S Middletown Rd, Nanuet, NY 10954",
+    "latitude": 41.0830947,
+    "longitude": -74.0156468,
+    "rating": 4.9,
+    "ratingCount": 351,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Orthodontist"
+    ],
+    "website": "http://www.smilecenter.org/",
+    "phoneNumber": "(845) 624-2303",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJdKxQcjNAXIL6UFfCAZsCFlLLwG8rq-1HAl7gIjqR6B9MPBW70LcmQlsM8YM-TNprAAgegry-xXD-jIE_YKswuIxRQpgdO_6mYL3VvbZ1ShhsTdkzCkHARFej2Dspz6Jw5deK",
+    "cid": "3662038898304521275",
+    "fid": "0x89c2e86508c98e45:0x32d22cf9c71a943b",
+    "placeId": "ChIJRY7JCGXowokRO5Qax_ks0jI"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "3749 Carpenter Rd, Ypsilanti, MI 48197",
+    "latitude": 42.235600399999996,
+    "longitude": -83.67702849999999,
+    "rating": 4.1,
+    "ratingCount": 815,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/ypsilanti-carpenter-road/1285",
+    "phoneNumber": "(734) 975-4396",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWloE0-jny4rMaLocFYOsyeJgrn0Q7hzQOFi1v2031cjdxMbwJUUFOcQSVZ5yQMi8v92kb7zthLm221RJyvKjKr4ngNXUrXJWERAl5nTIGDMnG2Me6BbJn7JsYAhbKGhnCr4AD9p",
+    "cid": "1299955624811513594",
+    "fid": "0x883ca8b4b80085b3:0x120a5ec0d8a946fa",
+    "placeId": "ChIJs4UAuLSoPIgR-kap2MBeChI"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Allen Orthodontics",
+    "address": "1366 Clyde Ave. #4, Ottawa, ON K2C 3L9, Canada",
+    "latitude": 45.3615899,
+    "longitude": -75.74039719999999,
+    "rating": 4.4,
+    "ratingCount": 39,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.allenorthodontics.ca/",
+    "phoneNumber": "+1 613-228-4000",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTv12bOX9wwdd2H1Ttt2KacZ5Cuah18xw7ju698CcLt-DqiXpHoCHZ2bbhkvrS5yVs2oMZhvv3FZySPrA6KW_hVVL3p8CZAkpiUzgVZ80fie0YVlVJ2tYzBQOr8UM-Ox8nMJlgZg",
+    "cid": "8086144562617542721",
+    "fid": "0x4cce06efb6f88de9:0x7037c1a331466841",
+    "placeId": "ChIJ6Y34tu8GzkwRQWhGMaPBN3A"
+}

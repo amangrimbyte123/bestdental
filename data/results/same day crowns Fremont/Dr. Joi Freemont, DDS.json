@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Dr. Joi Freemont, DDS",
+    "address": "606 S Central Ave, Atlanta, GA 30354",
+    "latitude": 33.657978,
+    "longitude": -84.40853109999999,
+    "rating": 4.8,
+    "ratingCount": 322,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://thehapevilledentist.com/",
+    "phoneNumber": "(404) 761-1659",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmeTmebayhepo6fjpDuEFb9XhrX2_Ag4JkR3LptdPhgPFHqAKdNPKx-RiiN7qOjVVfzt8kV9mT3jPV6VtuUSlZ60H2nih3s2_DIyyXuort0n5ihzYre9pMJHq87XZxcVl06O65SKJYe26AM",
+    "cid": "2950526094655392689",
+    "fid": "0x88f4fd59d74c0b6b:0x28f25fd9bc748bb1",
+    "placeId": "ChIJawtM11n99IgRsYt0vNlf8ig"
+}

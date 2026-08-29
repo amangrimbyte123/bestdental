@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Concord Dental of Framingham",
+    "address": "32 Concord St, Framingham, MA 01702",
+    "latitude": 42.277415399999995,
+    "longitude": -71.4169654,
+    "rating": 4.9,
+    "ratingCount": 567,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.concorddentalma.com/",
+    "phoneNumber": "(508) 928-7411",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/fJklP95tI/booking/locations/YRzk72m9B/services?rwg_token=AE37R_iGLsGkB9lCvMaaOhSBj6ayw9Afp0x6lHBTyDaSzSFE5gFisKEAGkJZ2V0JVxJl0R4RLLD_q6hnn6Q7wdobX5q0quYzRXloLg2V0EkEDuLHh46FpwA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9hz4mKv3Mur5cN_mgmaZij7oNzzBga9B53rfmdbHVXSnxSzKCMRu107Mav4AISMFFPkrHRbHLn96ugQrzxxPM4C8cPsjans1AF5SEnXn64K3BM51siTTajwxXmvJ5tuGYa2Fk",
+    "cid": "11962275545878298055",
+    "fid": "0x89e389a7f25cad85:0xa6028a3ae96afdc7",
+    "placeId": "ChIJha1c8qeJ44kRx_1q6TqKAqY"
+}

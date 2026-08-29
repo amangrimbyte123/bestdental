@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "2702 N Salisbury Blvd, Salisbury, MD 21801",
+    "latitude": 38.4173355,
+    "longitude": -75.5695502,
+    "rating": 3.9,
+    "ratingCount": 4574,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1890-salisbury-md/?veh=seo_loc",
+    "phoneNumber": "(410) 860-5095",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-1YtftuFxnJLWVZK0VR77wnvH0xt8eGbs9_nZOKRud3uI3ikG7ji8iReYgpZnypMmauNrC1kvqlrCE7gslTmt64FYr3f1bHvTJmpvojI7yXy4_jdj1O-z8QR3j8lOR4VNNDUV",
+    "cid": "17789967823844994634",
+    "fid": "0x89b902844b552f51:0xf6e2a97b01e8ee4a",
+    "placeId": "ChIJUS9VS4QCuYkRSu7oAXup4vY"
+}

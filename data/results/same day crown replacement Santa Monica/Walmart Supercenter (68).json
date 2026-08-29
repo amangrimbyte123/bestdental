@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "3201 Princeton Rd, Hamilton, OH 45011",
+    "latitude": 39.388297,
+    "longitude": -84.50796299999999,
+    "rating": 3.7,
+    "ratingCount": 5051,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3502-hamilton-oh/?veh=seo_loc",
+    "phoneNumber": "(513) 869-8400",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEkElwdn-KXg3HfK6gyFZqFuvXjkBHp4y_Lx4C4gHJ2FAxRHRvB0GctniUyGo0Cj9ROmaQbl870i0oP2TdRBnHHz7t-VzjWD4URCQSDCeSr5r7BRwbt79IhsbBMaWvd8zXp7pTW8FEJiVA",
+    "cid": "3823766748185163923",
+    "fid": "0x884045ce547288e5:0x3510bf992986f893",
+    "placeId": "ChIJ5YhyVM5FQIgRk_iGKZm_EDU"
+}

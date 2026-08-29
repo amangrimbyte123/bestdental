@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "500 S River St, Hackensack, NJ 07601",
+    "latitude": 40.863307,
+    "longitude": -74.03430879999999,
+    "rating": 4.6,
+    "ratingCount": 541,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/new-jersey/hackensack/",
+    "phoneNumber": "(201) 641-5240",
+    "openingHours": {
+        "Thursday": "8 AM–7:30 PM",
+        "Friday": "8 AM–7:30 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:30 PM",
+        "Tuesday": "8 AM–7:30 PM",
+        "Wednesday": "8 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2430&rwg_token=AE37R_glZdiOUEtC_mTGuseTBwxX5Td_xr84Kfd5BCVVsizMkrYuIqlxom6twaaMW4pp4vEMlh03LJMjpWXowZ2-J_pMf90Y1Q%3D%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2430,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-gnFgEcRbMz8WP282oJEPGMOKOUQevrpyrBayqPlm44xvKZ6pYPTS1RuVIBHek6HOVBpInalusgfXEjMhUsqSyICMf4SlHSMh790aZs8uSD88CQ3o1QKQpAcJMKCQoOPf_JH81w",
+    "cid": "1516915069377959913",
+    "fid": "0x89c2f9c55219de2b:0x150d2a37f8b5d7e9",
+    "placeId": "ChIJK94ZUsX5wokR6de1-DcqDRU"
+}

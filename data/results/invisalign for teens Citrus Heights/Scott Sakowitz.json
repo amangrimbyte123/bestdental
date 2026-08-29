@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "Scott Sakowitz",
+    "address": "14416 Shoreside Way Ste 130, Winter Garden, FL 34787",
+    "latitude": 28.4729961,
+    "longitude": -81.6282279,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://orlandoorthodontics.com/",
+    "phoneNumber": "(407) 627-1187",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zwZxy1iszCK9IKcuh_ym3w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=200.39455&pitch=0&thumbfov=100",
+    "cid": "12318269298845098930",
+    "fid": "0x88e786e62cba4257:0xaaf348a98d4323b2",
+    "placeId": "ChIJV0K6LOaG54gRsiNDjalI86o"
+}

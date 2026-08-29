@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "50 NY-17K, Newburgh, NY 12550",
+    "latitude": 41.505841,
+    "longitude": -74.0584926,
+    "rating": 3.8,
+    "ratingCount": 822,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/newburgh/2076",
+    "phoneNumber": "(845) 838-7120",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkH5sp8Rm_zrRM5gWQBHGLjxUJLSXG7AokhgcAjkM4XT0sMuGxm-3-tiF2UrlEd5dasu0P4_nnhQ9mzc7vrYWiiXXwqyUrzyE9FxyKxqnBjsuunqHrEJtOzLqAOMi8Xlf6bxiBmLQ",
+    "cid": "13724662018962827998",
+    "fid": "0x89dd2dd2c100cc71:0xbe77cb63ce932ade",
+    "placeId": "ChIJccwAwdIt3YkR3iqTzmPLd74"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Sprayberry Orthodontics",
+    "address": "773 N Dean Rd, Auburn, AL 36830",
+    "latitude": 32.6232435,
+    "longitude": -85.46186279999999,
+    "rating": 5,
+    "ratingCount": 409,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://sprayberryortho.com/",
+    "phoneNumber": "(334) 821-5031",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://sprayberryortho.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzXb55q0lIBX2Axqy-cws8TvLrcH731J1vnDFtuqqoCxLk5_wAXw_QKLAjhdhcudqhN2C2bei14ij9tmu-GVkcJmkiKo8RLb_6R_xbl7TslXL_MiLHCGc0GjbeBwDAMYsbbN23",
+    "cid": "1942737000005213377",
+    "fid": "0x888cf2c669c6fb53:0x1af5fd0229519cc1",
+    "placeId": "ChIJU_vGacbyjIgRwZxRKQL99Ro"
+}

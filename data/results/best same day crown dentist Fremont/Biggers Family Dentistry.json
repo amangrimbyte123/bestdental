@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Biggers Family Dentistry",
+    "address": "13542 Waterford Pl, Midlothian, VA 23112",
+    "latitude": 37.451215999999995,
+    "longitude": -77.64829999999999,
+    "rating": 5,
+    "ratingCount": 290,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://biggersfamilydentistry.com/",
+    "phoneNumber": "(804) 744-4000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCa-oPbi61NfIof0ui_TMp97QOaccn17fY76DtoRsmRa5Xj9EWnkQpZwQESwDj8DwRShOxlMnerkLfe1B1PSyCMIKXaNNKN3u6agIF86WiuiGjXMMEWlQd8rXNn2IPJEHRQoU",
+    "cid": "18103989202517198040",
+    "fid": "0x89b173d405725681:0xfb3e4a42b98b84d8",
+    "placeId": "ChIJgVZyBdRzsYkR2ISLuUJKPvs"
+}

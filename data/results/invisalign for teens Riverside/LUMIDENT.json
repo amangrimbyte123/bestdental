@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "LUMIDENT",
+    "address": "6721 Cermak Rd, Berwyn, IL 60402",
+    "latitude": 41.8503046,
+    "longitude": -87.7919069,
+    "rating": 4.8,
+    "ratingCount": 95,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://lumidentusa.com/",
+    "phoneNumber": "(708) 749-0277",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC14000000000335&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSs6cbSsd0uE33liO0AmzkKMQbkwkkX12sSRzRVKwmS7Q2M7X8Q_SV70b7eWhWRBp1afoKoYVrlQpnmAkeJNTFq_oRYtULdTMQMIhcn61pqymKXVZzTf1etNEL4XQ17LYnKSbT8vCuvzOe",
+    "cid": "9713898646102702741",
+    "fid": "0x880e34666ec0d28f:0x86ceb35a29197a95",
+    "placeId": "ChIJj9LAbmY0DogRlXoZKVqzzoY"
+}

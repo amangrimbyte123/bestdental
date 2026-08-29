@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "8989 S Howell Ave, Oak Creek, WI 53154",
+    "latitude": 42.882492899999995,
+    "longitude": -87.9161759,
+    "rating": 4.4,
+    "ratingCount": 759,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/oak-creek/1925",
+    "phoneNumber": "(414) 216-0001",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEu7EQlh0JBvtQ2oBqHrGnr5nM7hEShuIx59n3Sio8fso1BUTVtSgSDOZMTtwxjnD22D_PDrWhgMwC0NHqvY9K81hoOWkAxdxOx3BYXVvaGh8etqR5T8-2FpRcBM7R1vDVORWJ",
+    "cid": "10351314407532239196",
+    "fid": "0x880514f4e9d5a1eb:0x8fa7419c2b57995c",
+    "placeId": "ChIJ66HV6fQUBYgRXJlXK5xBp48"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Riverview Dental Associates",
+    "address": "155 Center St #9, Auburn, ME 04210",
+    "latitude": 44.1083717,
+    "longitude": -70.2246322,
+    "rating": 4.8,
+    "ratingCount": 356,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.riverviewdentalassociates.com/",
+    "phoneNumber": "(207) 783-2521",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.riverviewdentalassociates.com/schedule-appointment.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUFPG1SJZePBvYoVkSeOmI9uCvbmCH2VtY_M_PC7s1hJj8BDCeRHTDwSBmNUCfR5tZAGDcogwmJk4c0LNKh6TqznUJ66l9rX0EQruhq7mEPO7cT_hgylWfYB5louKNbG-QhhyN_w",
+    "cid": "7667507572301557976",
+    "fid": "0x4cb26bb5cb71d9fd:0x6a68758347a6f0d8",
+    "placeId": "ChIJ_dlxy7VrskwR2PCmR4N1aGo"
+}

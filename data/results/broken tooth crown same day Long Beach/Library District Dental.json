@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Library District Dental",
+    "address": "170 Fort York Blvd Unit 1B, Toronto, ON M5V 0E6, Canada",
+    "latitude": 43.6392354,
+    "longitude": -79.3999564,
+    "rating": 4.9,
+    "ratingCount": 603,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://librarydistrictdental.com/",
+    "phoneNumber": "+1 416-351-8800",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "10 AM–8 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://librarydistrictdental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzyQwuvGZE_IQVyQE1YNLrn7ZFdLcc8bpoqdbEtcGYf_9IJBbv4SO0hTw84jkpKLyWz7IpMaJrTFl6MBmzTnkn5uUC-LiafgMnxltUM-T7gzpdFIWieCe8ESmqqrDOFcskUrn3Zg",
+    "cid": "7417932289181828436",
+    "fid": "0x882b3520f8ac32ff:0x66f1ca1d78954554",
+    "placeId": "ChIJ_zKs-CA1K4gRVEWVeB3K8WY"
+}

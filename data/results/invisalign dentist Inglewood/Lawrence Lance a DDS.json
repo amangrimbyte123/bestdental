@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Lawrence Lance a DDS",
+    "address": "110 S Inglewood Ave, Russellville, AR 72801",
+    "latitude": 35.285851199999996,
+    "longitude": -93.16513499999999,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.mcsmiles.com/",
+    "phoneNumber": "(479) 968-4477",
+    "openingHours": {
+        "Thursday": "8:15 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–5 PM",
+        "Tuesday": "8:15 AM–5 PM",
+        "Wednesday": "8:15 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7xJj-8bAuRs8azM21J39JA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=299.04095&pitch=0&thumbfov=100",
+    "cid": "10581858650117806696",
+    "fid": "0x87cc53987317bc79:0x92da50608faa9a68",
+    "placeId": "ChIJebwXc5hTzIcRaJqqj2BQ2pI"
+}

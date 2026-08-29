@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "2151 E Main St, Spartanburg, SC 29307",
+    "latitude": 34.9729227,
+    "longitude": -81.8774084,
+    "rating": 3.9,
+    "ratingCount": 5108,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1281-spartanburg-sc/?veh=seo_loc",
+    "phoneNumber": "(864) 529-0156",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkeGbCLPoKqMIQWpRZnfRSRlcbmezpq2slc8xTRnaWUhL7kd-XvAg1wpP4PReqdK3Jge2QBzO0yzKxhsq-6cQuQ4K4N3-br-JH8R81PDkZuMrfq0OimYAW4kAE-KuRfDrUyuWYu",
+    "cid": "10229471646178549890",
+    "fid": "0x8857753a7fc21a47:0x8df662439e672082",
+    "placeId": "ChIJRxrCfzp1V4gRgiBnnkNi9o0"
+}

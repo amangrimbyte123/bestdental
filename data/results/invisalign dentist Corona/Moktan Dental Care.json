@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Moktan Dental Care",
+    "address": "105 Coeway Ln, Exton, PA 19341",
+    "latitude": 40.0375158,
+    "longitude": -75.6308181,
+    "rating": 4.5,
+    "ratingCount": 25,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "http://www.moktandental.com/",
+    "phoneNumber": "(610) 363-7550",
+    "openingHours": {
+        "Thursday": "10 AM–3 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6:30 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "10 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_PqsGQ7GlH3qxgaEayxNf_0-lL7wjlF-hXuupw70Yn90W0eiDsIX3O2mSlAL2AcI2urXI2VaQV85hHzQDFaVgNqcn0psQfwQWWK_WNS1onlpkLI0aiuvWaE2TgIUdLSYo1mSo",
+    "cid": "1123246604325450909",
+    "fid": "0x89c6f4982d725d21:0xf9692d5ddfb749d",
+    "placeId": "ChIJIV1yLZj0xokRnXT73dWSlg8"
+}

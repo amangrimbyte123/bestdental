@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "LeVasseur Dental Care",
+    "address": "11000 Highland Rd, White Lake, MI 48386",
+    "latitude": 42.6497149,
+    "longitude": -83.50251209999999,
+    "rating": 4.9,
+    "ratingCount": 245,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.levasseurdental.com/",
+    "phoneNumber": "(248) 698-2220",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.levasseurdental.com/appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfbWfVrSLRVFznyL3tD2ZgR94hHi-dVXnfJKUwOasOn9fidwO5Js61j8ZTojJ7SWmegOTWrPhbQ_OjjkJxekYQ_XvIKGuD6VH5PapzBuq8xnuhwlvtzYdLMWO1HEtiYM8cKCuD",
+    "cid": "13993109613588685248",
+    "fid": "0x8824a228ba52f4db:0xc231830e0d0ea1c0",
+    "placeId": "ChIJ2_RSuiiiJIgRwKEODQ6DMcI"
+}

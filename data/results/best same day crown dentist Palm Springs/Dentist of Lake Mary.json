@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Dentist of Lake Mary",
+    "address": "229 Wheelhouse Ln, Lake Mary, FL 32746",
+    "latitude": 28.7556351,
+    "longitude": -81.334036,
+    "rating": 4.9,
+    "ratingCount": 462,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentistoflakemary.com/",
+    "phoneNumber": "(407) 413-9000",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/lakemary?rwg_token=AE37R_g2GTKiPX8euQatanpvBUfwwI4yVluFV7JesP55X4ow0hv9SQto1aenNajoo5nXAAedfDpVkG9-tIa9YRwb5OMPLWGfeV_tQn86OViQ1ZkuYV6sWaY%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8rN32tnhGzlEaYLGFgX6jBrTZ2gBT6afQipsYiEYTYarRzB7MsRrOOCjdszrDv2b0KD-fGevRX3hCyILTni66B7L_3R_XGjM4N-zhdQ-SnpppSzGnzdIdvnW7uKclNs7Q_-BS",
+    "cid": "235759213316170155",
+    "fid": "0x88e76d8ed3fcaa4f:0x34595c1623c61ab",
+    "placeId": "ChIJT6r8045t54gRq2E8YsGVRQM"
+}

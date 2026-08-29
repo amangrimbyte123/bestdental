@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Smiles Dentistry",
+    "address": "1648 Bloor St W Unit 1, Toronto, ON M6P 0A6, Canada",
+    "latitude": 43.6557192,
+    "longitude": -79.4567144,
+    "rating": 4.9,
+    "ratingCount": 1038,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.smilesdentistry.ca/",
+    "phoneNumber": "+1 416-588-8004",
+    "openingHours": {
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "9:30 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM",
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilesdentistry.ca/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL8yMCn20Doqpa4lYxKmMqEF18JtgG01JZBuA8n-05CHmPc0KDozGcunxcqRG4_RB7Ew_esb0xKs_DkOXEvcK0NSb6H4QAz8NCSZc5dbJgNGjY47Z6PRVI-I121A4fvW6kN11Yu511a3eN",
+    "cid": "10888767718580153684",
+    "fid": "0x882b3430636ba4d1:0x971cac8c83b5ed54",
+    "placeId": "ChIJ0aRrYzA0K4gRVO21g4ysHJc"
+}

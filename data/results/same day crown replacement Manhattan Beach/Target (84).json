@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "4600 Mitchellville Rd, Bowie, MD 20716",
+    "latitude": 38.9525844,
+    "longitude": -76.7230111,
+    "rating": 4.3,
+    "ratingCount": 592,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bowie/1004",
+    "phoneNumber": "(301) 352-3830",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRhJ7msTFXNaYzuie4JtzERO-rQDUUjv5YG764RcN67SqVnDZ1wbt33DCdRSf7sOUZI2MuesId6L6c5m3StEuxEH15PeifZxJBMPAcKaEsfUHa6M_rDzZxF3Tiusno5lt5VBj0mIFiKY0",
+    "cid": "11183805041613812953",
+    "fid": "0x89b7ec0d54e869cb:0x9b34db6e569d34d9",
+    "placeId": "ChIJy2noVA3st4kR2TSdVm7bNJs"
+}

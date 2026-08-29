@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Taylor Orthodontics",
+    "address": "6010 Crestwood Station, Crestwood, KY 40014",
+    "latitude": 38.3390658,
+    "longitude": -85.4654089,
+    "rating": 5,
+    "ratingCount": 305,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.taylororthodontics.com/",
+    "phoneNumber": "(502) 241-1515",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.taylororthodontics.com/scheduling-appointments.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9h5MKu-JUoNwFv9tjzNnmD1jGjbevmQ0bjoLp1B4r0y96LzxjNp1Wjt3ST4cas5olWUsFrBinuKdJhT9kfHCOv6_qULvKhnzg_VlznJD8yE_QjPuLMEdX8sH6700syyCH0_Yt2g",
+    "cid": "16393471119930935869",
+    "fid": "0x88699a3a9eeb95d9:0xe3814f20931bca3d",
+    "placeId": "ChIJ2ZXrnjqaaYgRPcobkyBPgeM"
+}

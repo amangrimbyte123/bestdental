@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Liberty Dental",
+    "address": "3443 W Liberty Rd, Ann Arbor, MI 48103",
+    "latitude": 42.272687499999996,
+    "longitude": -83.7984505,
+    "rating": 4.9,
+    "ratingCount": 648,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://libertydentalplc.com/",
+    "phoneNumber": "(734) 994-0909",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVDNuoQXyfjpK9I69R4z6rDeLZ2VM3MOCbKiRrK1DRfrBgLU8xVgrRxoweyh8vE-M3PZjFT8stAns_pGBAljuDIRwkMwHJ9Udnl49FE7PgWf-FOqx7C2JBNVyhhDUa-SLhFrip",
+    "cid": "11622040797089345991",
+    "fid": "0x883cb1a97206a001:0xa149c8875b9bb1c7",
+    "placeId": "ChIJAaAGcqmxPIgRx7GbW4fISaE"
+}

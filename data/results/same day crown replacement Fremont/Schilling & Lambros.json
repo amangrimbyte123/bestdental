@@ -1,0 +1,26 @@
+{
+    "position": 14,
+    "title": "Schilling & Lambros",
+    "address": "355 Fifth Ave #1520, Pittsburgh, PA 15222",
+    "latitude": 40.4404184,
+    "longitude": -79.9987314,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.atlasdentalspecialists.com/",
+    "phoneNumber": "(412) 281-9411",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkS6YxDsl1polxfn3nDgbrwY98ECpu55cvbsFRNWHfyAL9MfQDZqzSWhhJB92uxHzQVo0L5j3BlKeGjuVMtVQODfVS6Fw_GOF1zSDWsKkBahC0XW3Jujrmi_rTI5i1YuBxOXYoK",
+    "cid": "11028767415707470227",
+    "fid": "0x8834f156cdb3d1cb:0x990e0d881ba58993",
+    "placeId": "ChIJy9GzzVbxNIgRk4mlG4gNDpk"
+}

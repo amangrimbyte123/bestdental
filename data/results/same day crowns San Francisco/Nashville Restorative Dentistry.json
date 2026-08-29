@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "Nashville Restorative Dentistry",
+    "address": "5005 Meridian Blvd #190, Franklin, TN 37067",
+    "latitude": 35.9502058,
+    "longitude": -86.8099187,
+    "rating": 5,
+    "ratingCount": 366,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.nashvillerestorativedentistry.com/",
+    "phoneNumber": "(615) 640-8494",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://nashvillerestorativedentistry.com/schedule-appointment/",
+        "https://book.modento.io/nashvillerestorativedentistry/g/google-schedule-link?rwg_token=AE37R_haAJ7KyFEvn9XfKHHhaBm7et6KPl4Q58tsS422jaAuaVr7lic4QUWPF0tlPGcJw-UOdOJKm1zY8YDHe6csDdAKq18_fw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaCUJKuIvjzHmBhOKHpD5L4Y1wPJzqyswNTAUlvmwv5MoqDepP2p1OYOzoqF_E0kVHjZN67-hTAU2X1d8jGbcc9DIynI9iTAPIjil6GYp5vzrfEDPkdG-LOk0dhHwo61avKyZYWV_niIOc",
+    "cid": "4394390858394891379",
+    "fid": "0x8864795afa08cafd:0x3cfc033406d9f473",
+    "placeId": "ChIJ_coI-lp5ZIgRc_TZBjQD_Dw"
+}

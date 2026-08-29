@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Advanced & Comfort Dentistry",
+    "address": "3655 Municipal Dr, Whitehall Township, PA 18052",
+    "latitude": 40.6568477,
+    "longitude": -75.5066283,
+    "rating": 4.7,
+    "ratingCount": 823,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.whitehalldentist.com/",
+    "phoneNumber": "(610) 432-1200",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "9 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.whitehalldentist.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7SXsD9LZrvr29XQhl2CR13X8lSKwfEb4UsoygwEgRVeGZyJYdVcCeUUYOXZfx6D3mDG9bnJHqT7GY8j0M8m0QtZbhE2gR75kKW1Co2UW23sw9JEZzERSXOpeBB5APNu5n3fuyTA",
+    "cid": "2577368441918654325",
+    "fid": "0x89c43838e6310619:0x23c4a6f143dd0775",
+    "placeId": "ChIJGQYx5jg4xIkRdQfdQ_GmxCM"
+}

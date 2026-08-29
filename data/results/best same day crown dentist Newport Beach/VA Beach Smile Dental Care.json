@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "VA Beach Smile Dental Care",
+    "latitude": 36.7955845,
+    "longitude": -76.01277859999999,
+    "rating": 5,
+    "ratingCount": 16,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://www.vabeachsmile.com/",
+    "phoneNumber": "(757) 493-8100",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "cid": "2944031780168057181",
+    "fid": "0x442434d384987c85:0x28db4d4e5060c15d",
+    "placeId": "ChIJhXyYhNM0JEQRXcFgUE5N2yg"
+}

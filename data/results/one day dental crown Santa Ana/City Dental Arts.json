@@ -1,0 +1,40 @@
+{
+    "position": 10,
+    "title": "City Dental Arts",
+    "address": "7516 City Ave Ste 15, Philadelphia, PA 19151",
+    "latitude": 39.978800199999995,
+    "longitude": -75.26973679999999,
+    "rating": 4.9,
+    "ratingCount": 896,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.thecitydental.com/",
+    "phoneNumber": "(267) 459-5657",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.twelve.ai/locations/loca_w9n8cdr7dzhbkwqq/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmt6_gln4zUhXlkWAXjeIJqoTTyti1I22hzx4cz5U6LkTyLrym7NIAfoGVN2t_agbOWATC-cstG4pmcQueaKaUCfZh3YsxW2cvSZwxXwiiVsTBe6489X_zCDe4CKHC_cJm85KzoUr5C4TUk",
+    "cid": "11819046638188341492",
+    "fid": "0x89c6c75c8b7ff2bf:0xa405b04c24fda8f4",
+    "placeId": "ChIJv_J_i1zHxokR9Kj9JEywBaQ"
+}

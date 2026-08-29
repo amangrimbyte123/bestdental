@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "Burns Family Dentistry",
+    "address": "4914 Randall Pkwy, Wilmington, NC 28403",
+    "latitude": 34.2315123,
+    "longitude": -77.880999,
+    "rating": 5,
+    "ratingCount": 790,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.burnsddsnc.com/",
+    "phoneNumber": "(910) 218-8939",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientconnect365.com/MicrositeAppointments/RequestAppointment/NorthCarolina/Wilmington/28403/Burns_Family_Dentistry"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVDlLhYa6foE4qAgSy_lFdau9o33fmWAo7-rYq_0jPs0a5c8Z67PWUfKqhe2hDrWxHnSHIiVpb_jEdvlkxo67ui9QGojcrDZo840NhIVmhvdDQCICKB0AenOiUd_PA9Gf5x9Nz",
+    "cid": "2293167630412233560",
+    "fid": "0x89a9f4e221ddc807:0x1fd2f7cf65253b58",
+    "placeId": "ChIJB8jdIeL0qYkRWDslZc_30h8"
+}

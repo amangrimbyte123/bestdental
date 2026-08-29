@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "First Choice Dental- Waunakee",
+    "address": "1141 Simon Crestway, Waunakee, WI 53597",
+    "latitude": 43.1709935,
+    "longitude": -89.4610625,
+    "rating": 4.8,
+    "ratingCount": 1188,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://firstchoicedental.com/",
+    "phoneNumber": "(608) 849-5600",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/first-choice-dental?location_id=9571&rwg_token=AE37R_iwldSBKEvVADlkkfBkMb_7rR8zmUDgzMglyopOeKaGeT0YTqVCgbyBo3WJwIm_cS4goiRIUYMSwqsjd3IgMEWi2qBi0g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwqryLqOjRNLRVoN-5dMrmAFrGDeubXhoJWUQdPKPXMHtU1gdwRkevX6F4foe45FQgLm9RKZW5s-vwZ2VcELcSRQhX6Od-NrEerA3vzc0u0JoD1WFFTNYsdAYyK0akhR95emmxO4UD3cug",
+    "cid": "3526667740489355811",
+    "fid": "0x880700bfe41630cb:0x30f13d9ff8b29223",
+    "placeId": "ChIJyzAW5L8AB4gRI5Ky-J898TA"
+}

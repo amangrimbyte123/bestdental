@@ -1,0 +1,34 @@
+{
+    "position": 4,
+    "title": "Beach Dental Center",
+    "address": "1000 First Colonial Rd, Virginia Beach, VA 23454",
+    "latitude": 36.8616495,
+    "longitude": -76.0268722,
+    "rating": 4.9,
+    "ratingCount": 642,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental clinic"
+    ],
+    "website": "http://www.beachdental.com/",
+    "phoneNumber": "(757) 496-0993",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://beachdental.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCNlSicKkQ_nyELJV_r8K7TMYeZq0hBacjLWU9eELZ4tTTE4jjEa_FSEY2zx66lwdVQANLMBiHganNkJWY9mirY29U7bvUe4j6Nqg9DlFN6qLlD9USKp9Assqq3kLHPiCYodLH",
+    "cid": "6964457758974455791",
+    "fid": "0x89baebb01037f0c9:0x60a6b96eb8e2afef",
+    "placeId": "ChIJyfA3ELDruokR76_iuG65pmA"
+}

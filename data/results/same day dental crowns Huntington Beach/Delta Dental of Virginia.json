@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Delta Dental of Virginia",
+    "address": "4818 Starkey Rd, Roanoke, VA 24018",
+    "latitude": 37.220056899999996,
+    "longitude": -79.9858489,
+    "rating": 3,
+    "ratingCount": 143,
+    "type": "Insurance agency",
+    "types": [
+        "Insurance agency"
+    ],
+    "website": "https://www.deltadentalva.com/",
+    "phoneNumber": "(540) 989-8000",
+    "openingHours": {
+        "Tuesday": "8:15 AM–4:45 PM",
+        "Wednesday": "8:15 AM–4:45 PM",
+        "Thursday": "8:15 AM–4:45 PM",
+        "Friday": "8:15 AM–4:45 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–4:45 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XOVOWYgc9_ImAj2zZl6c2Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=83.00751&pitch=0&thumbfov=100",
+    "cid": "2399076549963972721",
+    "fid": "0x884d0cc9f0901971:0x214b3b694d928071",
+    "placeId": "ChIJcRmQ8MkMTYgRcYCSTWk7SyE"
+}

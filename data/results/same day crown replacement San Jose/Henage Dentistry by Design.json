@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Henage Dentistry by Design",
+    "address": "7208 Dixie Hwy, Florence, KY 41042",
+    "latitude": 38.9979474,
+    "longitude": -84.62660369999999,
+    "rating": 4.8,
+    "ratingCount": 85,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.henagedental.com/",
+    "phoneNumber": "(859) 525-1420",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl80UKIPcRGjK8tvFmDPk9GIDA3swP8EyAsWYukMC0GM3uDkNSxB6nMn5QX2g2bCgaOZw36GTqpAV-Un9APW0QM1bMs0SE6tGl0ChzcyP4-0udFr7pLZPDUtsdOxPKfUELlvwM",
+    "cid": "13825018891785114626",
+    "fid": "0x8841c7980e99a8cd:0xbfdc556f19ea9402",
+    "placeId": "ChIJzaiZDpjHQYgRApTqGW9V3L8"
+}

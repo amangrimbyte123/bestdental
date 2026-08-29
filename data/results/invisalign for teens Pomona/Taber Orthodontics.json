@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Taber Orthodontics",
+    "address": "213 Main St, Winona, MN 55987",
+    "latitude": 44.0513591,
+    "longitude": -91.63884809999999,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.winonaortho.com/",
+    "phoneNumber": "(507) 452-8338",
+    "openingHours": {
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM",
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneQ4i-iYjJe80X879is5UCLG1QDKvPBHic2G6BnZP_JPoLfMuhYDEnk7d76RBRJRCdAP-qdzqUL1Y_YLp_0EEHptZGndvftSX5szOsbFGi_JEhmD2529MJ4Dg-L5rV11e1R202Bw",
+    "cid": "12321266528733510233",
+    "fid": "0x87f96cfdfdffdc51:0xaafdeea084123a59",
+    "placeId": "ChIJUdz__f1s-YcRWToShKDu_ao"
+}

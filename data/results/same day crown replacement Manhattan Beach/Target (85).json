@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Target",
+    "address": "214 Viking Plaza Dr, Cedar Falls, IA 50613",
+    "latitude": 42.4809955,
+    "longitude": -92.4441915,
+    "rating": 4.3,
+    "ratingCount": 462,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/cedar-falls/2526",
+    "phoneNumber": "(319) 553-1120",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyuP-dUNsUxDEkKXNKnK5q_oTRszzPXapsRmu2EGdhXf8JzzwtVrqNmQe2gfCCqO7eo2YPqFm9qg2iCJBSG6nk3uiB1SvdtlF_W0q6otyeFBXlqZzW9rz5iuwdARKSWqqfGqyPwQ",
+    "cid": "18332602753634624086",
+    "fid": "0x87e5559da6810ded:0xfe6a7d12fabd6256",
+    "placeId": "ChIJ7Q2Bpp1V5YcRVmK9-hJ9av4"
+}

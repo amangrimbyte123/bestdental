@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Family Dental Practice of Bloomfield",
+    "address": "3 Northwestern Dr, Bloomfield, CT 06002",
+    "latitude": 41.8154125,
+    "longitude": -72.7260996,
+    "rating": 4.8,
+    "ratingCount": 530,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.familydentalpractice.net/",
+    "phoneNumber": "(860) 263-0441",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7 PM",
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.familydentalpractice.net/request-an-appointment.html",
+        "https://schedule.jarvisanalytics.com/frame/42-north-dental?location_id=6592&rwg_token=AE37R_gpwwmGKWAd6LfRIIQVZfnuMQwr6eDoT6avAbFVrSiIRaS1Ntt9hIkfKQ8cVHMliFUw4DBJca9jXhWL7Ywgs-XM2P9XFA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhZJ8MM1JmHUs_IU9wjUXu6spKO0w6uIlak_45lX-QKb9tkeLumVFaIiJqXGShdcdj4njjV0AUfMGFkvhK75OT1Ax04dHOizdcUM3Q25wc9xyWpBy3q-WqRezHOWlWZaVsw1Ao9HuxVVe6",
+    "cid": "2560125307934063836",
+    "fid": "0x89e7ab26e2aa521d:0x2387646747e5bcdc",
+    "placeId": "ChIJHVKq4iar54kR3LzlR2dkhyM"
+}

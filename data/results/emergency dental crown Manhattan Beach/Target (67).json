@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "8350 S Dixie Hwy, Miami, FL 33143",
+    "latitude": 25.6934503,
+    "longitude": -80.3061468,
+    "rating": 4.3,
+    "ratingCount": 733,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/dadeland/1039",
+    "phoneNumber": "(305) 668-0262",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjtpfxb1PVRm6oKP82mNyXH1BoKhxhPeJ73K2x_lcWISgDyCjM23hAXFkc_ALsgehU6YohvdwyiVanNxxke7qrNDvOEZzq3oT8mL0eg531TerlFZOXWeAsphq7qb-3amUYC1BQCxEH8CnX",
+    "cid": "14898802371694416562",
+    "fid": "0x88d9c7bde9c3317b:0xcec32dd1df97d2b2",
+    "placeId": "ChIJezHD6b3H2YgRstKX39Etw84"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Dr. Fieldhouse & Dr. Peterson",
+    "address": "360 Sherwood Rd, La Grange Park, IL 60526",
+    "latitude": 41.8219432,
+    "longitude": -87.86950639999999,
+    "rating": 4.9,
+    "ratingCount": 490,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency care service",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lgpdentistry.com/?y_source=1_NjA1NDgyNjQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "phoneNumber": "(708) 354-7363",
+    "openingHours": {
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "8 AM–2:30 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–3:30 PM",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/james-fieldhouse-dds?y_source=1_NjA1NDgyNjQtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuStpKSy7FNucbAMK1efv00hbMivfSTRao4J7JhgfMkcXDz0PJxJGGU23L9HrGK71NHDAbfuiEBuIaI2V-p6BfcTNKtVsZxXXRRlfOLw-Ps3Og15PQHSGInSYGgdlw70SsLYAQ",
+    "cid": "1424157782117197804",
+    "fid": "0x880e4a1dde8b0fc1:0x13c39ff5133427ec",
+    "placeId": "ChIJwQ-L3h1KDogR7Cc0E_WfwxM"
+}

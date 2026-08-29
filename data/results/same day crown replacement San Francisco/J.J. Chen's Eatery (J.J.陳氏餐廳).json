@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "J.J. Chen's Eatery (J.J.陳氏餐廳)",
+    "address": "10722 W Oklahoma Ave, West Allis, WI 53227",
+    "latitude": 42.9886586,
+    "longitude": -88.04636719999999,
+    "rating": 4.1,
+    "ratingCount": 687,
+    "priceLevel": "$10–20",
+    "type": "Chinese restaurant",
+    "types": [
+        "Chinese restaurant",
+        "Asian restaurant",
+        "Chicken restaurant",
+        "Dim sum restaurant",
+        "Restaurant"
+    ],
+    "website": "https://www.jjchenschinese.com/",
+    "phoneNumber": "(414) 329-8333",
+    "description": "Compact, unadorned strip-mall locale offering dim sum & other traditional Chinese meals.",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "10:30 AM–10 PM",
+        "Thursday": "10:30 AM–10 PM",
+        "Friday": "10:30 AM–10 PM",
+        "Saturday": "10:30 AM–10 PM",
+        "Sunday": "10:30 AM–10 PM",
+        "Monday": "10:30 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-QJ5eQ_arg5GL9QVKCWYDaRtDp6XeV3xwQDFkCQxwn6ZeioE2ipiYApcNoFAVCf5AKgVeBvqxZOs2mSi-QDoWNCOh2pUzSAB4vWxhxveaG_HpkM4p1i7YJ7bz2rZ2AJkCd40Kwg",
+    "cid": "3689661603967869483",
+    "fid": "0x88050f9955320113:0x33344fae1de7222b",
+    "placeId": "ChIJEwEyVZkPBYgRKyLnHa5PNDM"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Sweet Orthodontics",
+    "address": "6261 NY-31, Cicero, NY 13039",
+    "latitude": 43.178145699999995,
+    "longitude": -76.0876918,
+    "rating": 4.6,
+    "ratingCount": 18,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://sweetsmileclub.com/",
+    "phoneNumber": "(315) 698-8648",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Pjl1Ki_7-vre-ZMp8hgtiw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=333.8711&pitch=0&thumbfov=100",
+    "cid": "18367897837882885353",
+    "fid": "0x89d9eb4d6f700f4b:0xfee7e1c429acc4e9",
+    "placeId": "ChIJSw9wb03r2YkR6cSsKcTh5_4"
+}

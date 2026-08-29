@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Bosch Dental",
+    "address": "2680 E Snelling Ser Dr Ste 280, Roseville, MN 55113",
+    "latitude": 45.021154499999994,
+    "longitude": -93.16243209999999,
+    "rating": 5,
+    "ratingCount": 90,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.boschdental.co/",
+    "phoneNumber": "(651) 488-5557",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdKzjO0KXxxST1pgsZ2OR1LXb_4gn4JWsfK7efLdXPzXwjJxv2EtyvNkTCYpQEgo-jjV9d2aSpLGDuLlynX3GZAQlUSJjzTg4LEwtNRGAIfo7EfI8P6ruocpx6vLyNgV6j6sn2sg",
+    "cid": "9287389977059978594",
+    "fid": "0x52b32baa15fc8219:0x80e36ffa392eed62",
+    "placeId": "ChIJGYL8Faors1IRYu0uOfpv44A"
+}

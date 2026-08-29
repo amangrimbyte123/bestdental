@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Luxe Smiles Dentist",
+    "address": "9000 SW 152nd St Ste 208, Palmetto Bay, FL 33157",
+    "latitude": 25.6285574,
+    "longitude": -80.3398582,
+    "rating": 5,
+    "ratingCount": 256,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://luxesmilesdentist.com/",
+    "phoneNumber": "(305) 253-7670",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=14065&elid=14000000000091"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWny6voZrzb5tPVaBiKsK-F4oQfsdCpV_mMlWzrKolNscuP_Ae7PicwqhAY6oe_yAjD_7YkHcXD2KnSRKbuyA8PyJGiYgQ8EFKQIUboc7VQVGIq-ne-aZKRYbS0pFz6ucyKDSaSbzT1-jqK3",
+    "cid": "8872730488690088011",
+    "fid": "0x88d9c7beefbc682f:0x7b22455ea626984b",
+    "placeId": "ChIJL2i8777H2YgRS5gmpl5FIns"
+}

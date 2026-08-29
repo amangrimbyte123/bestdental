@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Pennsylvania Dental Group",
+    "address": "3700 Market St #101, Philadelphia, PA 19104",
+    "latitude": 39.9561054,
+    "longitude": -75.196469,
+    "rating": 4.7,
+    "ratingCount": 446,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.padentalgroup.com/",
+    "phoneNumber": "(215) 387-0883",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMzFxgDjuzQ8LPhgjPLEdENZFVieqABrKsHSR4rLBG9TMupgzn-9I3_waitXXEuS2T1dUvj2NuHku8aXrbbdPWWDeS6CvleAnof1dDdkiGP-xArdLSNZEfmbeGiFTdtvx2GRM",
+    "cid": "4404171141945984530",
+    "fid": "0x89c6c65122819d99:0x3d1ec251bdb78612",
+    "placeId": "ChIJmZ2BIlHGxokREoa3vVHCHj0"
+}

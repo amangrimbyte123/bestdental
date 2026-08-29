@@ -1,0 +1,39 @@
+{
+    "position": 18,
+    "title": "Trilliant Dentistry",
+    "address": "100 Bronte St. S, Milton, ON L9T 1Y9, Canada",
+    "latitude": 43.5063916,
+    "longitude": -79.8854953,
+    "rating": 4.9,
+    "ratingCount": 357,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://trilliantdentistry.com/",
+    "phoneNumber": "+1 289-851-0307",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://trilliantdentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwaRujyZXlvueHPeyO9FtsDs79DREsOam6UjDtG3aRo_RqGS-Esx6ZSvi_L6ewBprnpw7N0u2Gq8uOeHcEYj3MHEeCTtSI9pO1yJhwzCPU-7ZPNuLXqHl5jlgOCBc8lK5OzDmHqw",
+    "cid": "14484457385928269524",
+    "fid": "0x882b6f9a9e84ff43:0xc903214024899ed4",
+    "placeId": "ChIJQ_-EnppvK4gR1J6JJEAhA8k"
+}

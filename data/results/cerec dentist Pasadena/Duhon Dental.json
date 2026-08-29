@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Duhon Dental",
+    "address": "224 Pasadena Ave S, St. Petersburg, FL 33707",
+    "latitude": 27.7682821,
+    "longitude": -82.731042,
+    "rating": 4.8,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.duhondental.co/",
+    "phoneNumber": "(727) 347-4392",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://duhondental.co/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnk93ZGqsi4EpvuxHrVoqDBcHJO9r9f7vy0AKbN1nupPxShmS6Nds2uV6Pginj287c0_CTwN_20h_ntE9NnpQiqofQaeAenvWENc0PzpVB9xWHGqTlMxKXLc8xAdNPBKwg_-WDP",
+    "cid": "17364554520512647894",
+    "fid": "0x88c2e3b7f4866c5f:0xf0fb4a55c60f52d6",
+    "placeId": "ChIJX2yG9LfjwogR1lIPxlVK-_A"
+}

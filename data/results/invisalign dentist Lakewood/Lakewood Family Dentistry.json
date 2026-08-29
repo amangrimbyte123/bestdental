@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Lakewood Family Dentistry",
+    "address": "321 2nd St, Lakewood, NJ 08701",
+    "latitude": 40.092197,
+    "longitude": -74.2157603,
+    "rating": 4.7,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(732) 367-3003",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DuOyrqi5VF5pe6vNw-OpKA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=348.2873&pitch=0&thumbfov=100",
+    "cid": "12643786910413117388",
+    "fid": "0x89c1820acd8c4b87:0xaf77c13492e857cc",
+    "placeId": "ChIJh0uMzQqCwYkRzFfokjTBd68"
+}

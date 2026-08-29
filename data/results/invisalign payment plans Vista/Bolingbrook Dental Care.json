@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Bolingbrook Dental Care",
+    "address": "136 S Bolingbrook Dr, Bolingbrook, IL 60440",
+    "latitude": 41.6972939,
+    "longitude": -88.0669139,
+    "rating": 4.5,
+    "ratingCount": 165,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "http://www.bolingbrookdentalweb.com/",
+    "phoneNumber": "(630) 739-5500",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/bolingbrook-dental-care?location_id=7287&rwg_token=AE37R_gYS7gNSHrLHe6A7edBDEk8s9fCaFyUItO5GjyzaaUP-h3iSTb5pcve3Tgnvkgr-QA-Zxq9Vh3amzGAj2fUv1T6_HVUNg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7-jsPpfYSTq3v5sPbbHrEu92J2V7KUnkOh5sTHfNQqTqqzOLy9UWg4vm8-SkrRrfQOs2vArQZDkwwYSoiCdNnKP5Z5WujC20Ex4Rii4yfUsX7GTUU5LsxPvrcLSUIO8JgllQ",
+    "cid": "9790862931875756720",
+    "fid": "0x880e5bb6e0595069:0x87e021f65afe7ab0",
+    "placeId": "ChIJaVBZ4LZbDogRsHr-WvYh4Ic"
+}

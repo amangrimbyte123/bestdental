@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Orange County Orthodontics",
+    "address": "475 NY-17M, Monroe, NY 10950",
+    "latitude": 41.3176469,
+    "longitude": -74.175642,
+    "rating": 4.9,
+    "ratingCount": 235,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.ocortho.net/",
+    "phoneNumber": "(845) 774-2724",
+    "openingHours": {
+        "Thursday": "10 AM–5:30 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5:30 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyQlc_W-MeE3C4muZN7NzLwZ1tK3S5jKnHrrADinpihw4HrMzbOIeuEAYKb2Yu42B-ehX1ENFKSikiB4AqQFULPBEtk-vF2p7Wy5kukFK_HwrGr2JSvHlw1h0UwwMMe20R2r8",
+    "cid": "9436548420065106928",
+    "fid": "0x89c2d76a23631abd:0x82f55aca83c11bf0",
+    "placeId": "ChIJvRpjI2rXwokR8BvBg8pa9YI"
+}

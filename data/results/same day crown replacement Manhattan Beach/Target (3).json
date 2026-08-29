@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "1300 E 86th St #35, Indianapolis, IN 46240",
+    "latitude": 39.915141399999996,
+    "longitude": -86.1390558,
+    "rating": 4.2,
+    "ratingCount": 604,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/nora-plaza/1848",
+    "phoneNumber": "(317) 810-0044",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3DUyBcxJ2OF3NMwEZirxreZjoaA7Lxvli4LjM4muxLdP6zIciTCqWpOBNe5-DhePPDHIMUM4BRUI8qbT5Gtk2cL0IrMDm7-_XQQRALMOMGsug6wUEhEmBseprXKzRCn1PxQkjVX_n6fc",
+    "cid": "8969020727647437182",
+    "fid": "0x886b532b7cbe9af7:0x7c785cd4f68a817e",
+    "placeId": "ChIJ95q-fCtTa4gRfoGK9tRceHw"
+}

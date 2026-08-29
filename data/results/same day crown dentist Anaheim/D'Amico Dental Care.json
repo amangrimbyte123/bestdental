@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "D'Amico Dental Care",
+    "address": "359 Main St, Watertown, MA 02472",
+    "latitude": 42.370061199999995,
+    "longitude": -71.191982,
+    "rating": 4.9,
+    "ratingCount": 250,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://damicodentalcare.com/",
+    "phoneNumber": "(617) 926-1801",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnp3aSHHlxDL6GorO3Uqi30tyycFzk_EO0MxPxMWQNKYFzCu7jcDwOFexLIKByrELFH4n2fiyaeMkpW_1NK8X5nqpofH_BJEfZy3cg29HOYjAw7LVENX2vJwOgsCErm2JBr18i-",
+    "cid": "9943149512934102648",
+    "fid": "0x89e378074e656953:0x89fd29cd0b091678",
+    "placeId": "ChIJU2llTgd444kReBYJC80p_Yk"
+}

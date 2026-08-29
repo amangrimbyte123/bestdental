@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Arc Advanced Dentistry & Cosmetics",
+    "address": "465 E Park Ave, Long Beach, NY 11561",
+    "latitude": 40.5890014,
+    "longitude": -73.650313,
+    "rating": 4.3,
+    "ratingCount": 22,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.arcdentistry.com/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=Website",
+    "phoneNumber": "(516) 301-9038",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.arcdentistry.com/contact-us/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=AppointmentRequest"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkW5rLxw37Cgnm_MYzVrQWuw63BftGHMsPp5Lro9iC1iWouK8PSqTdxLWMySg4CjM0TKfVzOT7412SpF2AhagSIpSfy9N24fJZQPLHm6NWgHbC6XtXMJHNFXCnNg92MmMRPX3eaow",
+    "cid": "13138307298445678735",
+    "fid": "0x89c27aaa79542ab5:0xb654a4e0d1c6d88f",
+    "placeId": "ChIJtSpUeap6wokRj9jG0eCkVLY"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Endless Smiles Co.",
+    "address": "10783 NW 41st St, Doral, FL 33178",
+    "latitude": 25.8121434,
+    "longitude": -80.37207649999999,
+    "rating": 4.9,
+    "ratingCount": 815,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.endlesssmilesco.com/",
+    "phoneNumber": "(305) 539-9090",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.io/schedule/EndlessSmilesCo/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_hPrgqF4-riTNJ4Y2KaIW0_B-VG2NDe1GQGbYkEsJevEKy9COcuQzEUULS8TMEm4GvKnL_ihYzaXf4_l7TOV2DmfU_F21uP-xY-ssacZGApFbQm67M%3D",
+        "https://www.localmed.com/widgets/e1fc5c6e-37b8-40d1-856d-be992b22f5b1/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJ4pyKVoS9AVtEsUwBdWHjWebgROSOc3Qear5CA90P66zhDTf07yE-xcGECzuIc7AL3q5ccZLeYWT-Q8A8jHF35Qm1rDHWGXpcgYWIo7dG9m4JC1aLPTOqxBvuxqs8LZxQnJuQWCFtd-0",
+    "cid": "18152906777708374279",
+    "fid": "0x88d9bf62c063704d:0xfbec14893e16a907",
+    "placeId": "ChIJTXBjwGK_2YgRB6kWPokU7Ps"
+}

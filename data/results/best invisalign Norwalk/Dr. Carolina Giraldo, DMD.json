@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Dr. Carolina Giraldo, DMD",
+    "address": "761 Main Ave Ste 111, Norwalk, CT 06851",
+    "latitude": 41.159833899999995,
+    "longitude": -73.4208534,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://allsmilesct.com/",
+    "phoneNumber": "(203) 916-6085",
+    "openingHours": {
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "7 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "6 AM–6 PM",
+        "Tuesday": "6 AM–6 PM",
+        "Wednesday": "6 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VNS7vDB2RzqfyTSyN0BgAA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=110.99254&pitch=0&thumbfov=100",
+    "cid": "18043871014094555627",
+    "fid": "0x89c2a1c576861135:0xfa68b5163812c9eb",
+    "placeId": "ChIJNRGGdsWhwokR68kSOBa1aPo"
+}

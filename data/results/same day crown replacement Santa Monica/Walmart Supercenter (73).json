@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "7625 Doering Dr, Florence, KY 41042",
+    "latitude": 39.0113291,
+    "longitude": -84.6507063,
+    "rating": 3.6,
+    "ratingCount": 9375,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1510-florence-ky/?veh=seo_loc",
+    "phoneNumber": "(859) 282-8333",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlwhU-5r8IPMIMD-4v5Xt2hc1Xxi0M1WgoaXpcSvYMe9Pd8iA55w0NfdIPjQbDeO9rLzDH-X_QEtUeQVUSiNFUorcWT1jFnohO9HNydh7QoOsp79uMNTD3pDtnPunHjBEb1eY",
+    "cid": "16469132679412301945",
+    "fid": "0x8841c64a7ffc461b:0xe48e1cea2b25c079",
+    "placeId": "ChIJG0b8f0rGQYgRecAlK-ocjuQ"
+}

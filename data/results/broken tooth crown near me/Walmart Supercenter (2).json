@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "2908 US Hwy 70 W, Goldsboro, NC 27530",
+    "latitude": 35.4314308,
+    "longitude": -78.0619964,
+    "rating": 4.1,
+    "ratingCount": 3148,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4564-goldsboro-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 736-7332",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlE2xUIbzeq6U6NQOGKGSJzp1ltQujZk6PWFwdmF6Vt7eVuzM5rPwVviC0R_hXN0jgZA5meO1Ktbhi16KxNyV75_FSn5T9ur69PxObHInLPwTdfX3tN-yHc8iHUQWMAWrwxU9SB_Q",
+    "cid": "9417569555313414517",
+    "fid": "0x89ac05b55f7e4e35:0x82b1ed9d37fd5175",
+    "placeId": "ChIJNU5-X7UFrIkRdVH9N53tsYI"
+}

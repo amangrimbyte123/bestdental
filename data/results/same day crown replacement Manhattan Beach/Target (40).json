@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "3450 US-190 #2, Mandeville, LA 70471",
+    "latitude": 30.3910891,
+    "longitude": -90.0871238,
+    "rating": 3.3,
+    "ratingCount": 59,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mandeville/3441",
+    "phoneNumber": "(985) 231-3387",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWml6XihrFt_6HlysN95Pdhnbm2IUhYY_8kcZF3Sa-Kc2RThhvIlUw_Fd9oYXYJ-i-GaenO6HRYnqqivPf5htGb5qofB7K6h_8mTcveMA-AStCbyxNL6ArtJ-NnwrRq3nAPmBooa9wvrr7uF",
+    "cid": "4018834440737477378",
+    "fid": "0x86275b173a8ff92f:0x37c5c4a193435302",
+    "placeId": "ChIJL_mPOhdbJ4YRAlNDk6HExTc"
+}

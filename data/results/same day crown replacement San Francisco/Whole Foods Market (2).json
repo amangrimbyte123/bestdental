@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Whole Foods Market",
+    "address": "808 Massachusetts Ave, Arlington, MA 02476",
+    "latitude": 42.4162454,
+    "longitude": -71.159761,
+    "rating": 4.2,
+    "ratingCount": 737,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Deli",
+        "Fresh food market",
+        "Grocery delivery service",
+        "Health food store",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.wholefoodsmarket.com/stores/arlington-ma?utm_source=google&utm_medium=organic&utm_campaign=listings",
+    "phoneNumber": "(781) 777-7200",
+    "description": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllByYUfCF5mYtAxf0GYHlXzMs3ExsOOqax945Bk6Ub53mL-ywOqnzbe16D0irZ5ST-HeIsJB6cqIuiEUU03jOt179bVpp3iRS4wpMjnXIVOmbyVvOaaopzIwEQreGvZSjEhvkg",
+    "cid": "8673340701451785097",
+    "fid": "0x89e3764f84abfcbf:0x785de56a25f89389",
+    "placeId": "ChIJv_yrhE9244kRiZP4JWrlXXg"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Northwest Dental Group",
+    "address": "822 38th St NW, Rochester, MN 55901",
+    "latitude": 44.06196,
+    "longitude": -92.4746691,
+    "rating": 4.8,
+    "ratingCount": 613,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.northwestdentalgroup.com/",
+    "phoneNumber": "(507) 361-0437",
+    "openingHours": {
+        "Thursday": "6:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "6:30 AM–6 PM",
+        "Tuesday": "6:30 AM–6 PM",
+        "Wednesday": "6:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal-cs5.carestack.com/?dn=nwdg/#/online-appointments/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSMY_hBZWVsgmxU7M23szf2ibNlDAlVEF5oENF3__MYTqDIKplcXTdB19Tdz46uD4NKp0MITjPWhd2kv0fHASZlrkinDmO__wz3nYkczvpaOhUG6OfyThuVLD79lGq_gml3dUcGQ",
+    "cid": "8246707759898683887",
+    "fid": "0x87f75fa6b48e5949:0x72723103c337e9ef",
+    "placeId": "ChIJSVmOtKZf94cR7-k3wwMxcnI"
+}

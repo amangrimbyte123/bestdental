@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart",
+    "address": "2465 Hempstead Tpke, East Meadow, NY 11554",
+    "latitude": 40.7265527,
+    "longitude": -73.54426629999999,
+    "rating": 4.1,
+    "ratingCount": 6089,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2916-east-meadow-ny?veh=seo_loc",
+    "phoneNumber": "(516) 579-3307",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmolSVRgpAFs7Euqv7FEiP63OjLytaaoNQ5L7uuCEWQ_xNJp7s8Jf8jVPggFhmMxyNBqyJ498ScW2LWgJeZaWC8XE2e30CrmkTn0_rOEjPG3VUDcav05OgNNJXxTdQ6bQ51OxNHbB63GuLX",
+    "cid": "2400146632679977150",
+    "fid": "0x89c27e1c794ee6f5:0x214f08a559bd70be",
+    "placeId": "ChIJ9eZOeRx-wokRvnC9WaUITyE"
+}

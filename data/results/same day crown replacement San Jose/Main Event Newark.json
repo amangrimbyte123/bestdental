@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Main Event Newark",
+    "address": "2900 Fashion Center Blvd, Newark, DE 19702",
+    "latitude": 39.670549699999995,
+    "longitude": -75.6456515,
+    "rating": 4,
+    "ratingCount": 5486,
+    "priceLevel": "$20–70",
+    "type": "Restaurant",
+    "types": [
+        "Restaurant",
+        "Bowling alley",
+        "Children's party service",
+        "Laser tag center",
+        "Video arcade"
+    ],
+    "website": "http://www.mainevent.com/locations/delaware/newark",
+    "phoneNumber": "(302) 722-9466",
+    "openingHours": {
+        "Tuesday": "11 AM–12 AM",
+        "Wednesday": "11 AM–12 AM",
+        "Thursday": "11 AM–12 AM",
+        "Friday": "11 AM–1:30 AM",
+        "Saturday": "9 AM–1:30 AM",
+        "Sunday": "11 AM–12 AM",
+        "Monday": "11 AM–1 AM"
+    },
+    "bookingLinks": [
+        "https://www.mainevent.com/book/bowling/location/",
+        "https://www.opentable.com/restaurant/profile/1475512?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/usOlxQ-rE94?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCmb6lexTw2OsApW7ZWA_BPQ6EgVE3kqqWH83Nlg9t5GLZiOBY45t9hiK_z7Ht9dsJy85nMGVwln93MCju56RkAhKb2HIMuOzojHc0StgvLFB3JGWbBUv--KXvXnC4LLpCGcw",
+    "cid": "8154670730405896827",
+    "fid": "0x89c70139006b61e9:0x712b35d2f21e627b",
+    "placeId": "ChIJ6WFrADkBx4kRe2Ie8tI1K3E"
+}

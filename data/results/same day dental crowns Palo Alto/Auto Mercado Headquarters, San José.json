@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Auto Mercado Headquarters, San José",
+    "address": "San José, Avenida 3, Calle 3, San José, Costa Rica",
+    "latitude": 9.935590999999999,
+    "longitude": -84.076796,
+    "rating": 4.6,
+    "ratingCount": 5653,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Bakery",
+        "Butcher shop deli",
+        "Convenience store",
+        "Cosmetics store",
+        "Fish store",
+        "Fresh food market",
+        "Fruit and vegetable store",
+        "Grocery store",
+        "Organic food store"
+    ],
+    "website": "http://www.automercado.cr/",
+    "phoneNumber": "+506 2233 5511",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWRM_o9uu6iNHzgeD8zPX6PzstNgOeFHQyiOTyE2rtASRj3u_fC5YFa_MptRqSb_1D6N3lNOfoux_ykCaJN2jMTQP8sPsjaH_S7VbxFYGoraJU4YxU2AjvwYkJ3dFF1gbIt5-VJiNFSoi-",
+    "cid": "17012706434014703104",
+    "fid": "0x8fa0e361020ec23d:0xec19465d5372ee00",
+    "placeId": "ChIJPcIOAmHjoI8RAO5yU11GGew"
+}

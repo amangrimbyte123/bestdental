@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Coloma Dental",
+    "address": "213 N Paw Paw St, Coloma, MI 49038",
+    "latitude": 42.188038,
+    "longitude": -86.305972,
+    "rating": 4.9,
+    "ratingCount": 174,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://colomadentist.com/",
+    "phoneNumber": "(269) 468-5741",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldfUGaM1BOONLsVR1Jg9I32ny35CTuYXSh3J4imRTqhcM9GX6iqUmnys-92QSIXZmTfGfDleVo0mQCgn-BRaOxyOLyxf8ZKjrkVhym7KvWnMM00r9XgWOydoHSHlud4WFCPCoNbMtqfgNw",
+    "cid": "12539542363517727291",
+    "fid": "0x8810b59aeaaa9d87:0xae0567579f6fb23b",
+    "placeId": "ChIJh52q6pq1EIgRO7Jvn1dnBa4"
+}

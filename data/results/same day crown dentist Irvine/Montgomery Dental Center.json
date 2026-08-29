@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Montgomery Dental Center",
+    "address": "635 Maysville Rd Ste B, Mt Sterling, KY 40353",
+    "latitude": 38.0732128,
+    "longitude": -83.947561,
+    "rating": 4.8,
+    "ratingCount": 229,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Community health center"
+    ],
+    "website": "http://sterlinghealthky.org/",
+    "phoneNumber": "(859) 498-1215",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHykNqsnoKbH6GlRfMjQiR8FrKE2iqDsbgzliFW085bNuxKvvoTwwem5-KNkugaa_ocKrDyJe7gjupWuVlnMzIpQZa04OOQWaOsDGHR_YOwAh1YnbyoZvGSxtmZw9XBRW7htw",
+    "cid": "7806777743847831645",
+    "fid": "0x8843bde3da390253:0x6c573efef679b85d",
+    "placeId": "ChIJUwI52uO9Q4gRXbh59v4-V2w"
+}

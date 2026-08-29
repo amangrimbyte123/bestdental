@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Madison Dental Health",
+    "address": "753 W Main St, Madison, IN 47250",
+    "latitude": 38.7381173,
+    "longitude": -85.3905094,
+    "rating": 5,
+    "ratingCount": 458,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.madisondentalhealth.com/",
+    "phoneNumber": "(812) 265-5962",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.madisondentalhealth.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgONlNWtlKjnVJHTSevdhQqKDXhrGMP5TRdy-yFvma6HK-xzDefgiKwqv5d075AJ1yQTy8T2Cz-2T3V_L03AW0wa71ioCo9ctzzSlLVE3bR0ruEGHePNmu0YmeOfo8Githav46ybufqPP8",
+    "cid": "12682171890678810585",
+    "fid": "0x886a3b2f2890ceb3:0xb00020243c5ac7d9",
+    "placeId": "ChIJs86QKC87aogR2cdaPCQgALA"
+}

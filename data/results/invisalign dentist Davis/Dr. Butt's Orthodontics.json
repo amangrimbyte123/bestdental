@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Dr. Butt's Orthodontics",
+    "address": "341 Summer St, Somerville, MA 02144",
+    "latitude": 42.393702999999995,
+    "longitude": -71.118759,
+    "rating": 4.6,
+    "ratingCount": 34,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://braceus.com/",
+    "phoneNumber": "(617) 625-9400",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://braceus.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2LS3HEjdCh3vyFpV3mI0JaTB3aDDkEDkkubSMbLacstwpeA6B673BigB4VMp1BVzf_zxeYmUuQtyaK5pd6DUkwWJ47LyBr8Haqo1LTqecSH5b1C5CyBsveDR1i9qyDXk3hYzl",
+    "cid": "1828446216636072923",
+    "fid": "0x89e3772257740d7b:0x195ff225818003db",
+    "placeId": "ChIJew10VyJ344kR2wOAgSXyXxk"
+}

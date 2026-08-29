@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Esthene Dental Centre",
+    "address": "879 Waterloo St, London, ON N6A 3W7, Canada",
+    "latitude": 43.0006735,
+    "longitude": -81.2506453,
+    "rating": 4.9,
+    "ratingCount": 142,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "https://www.esthenedental.ca/",
+    "phoneNumber": "+1 519-672-5373",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:30 PM",
+        "Tuesday": "8 AM–7:30 PM",
+        "Wednesday": "8 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrBbGK0aB07ye7AUGJq21XGM2avAm4EXw3ANG1aY9J-LpbfQ3l1DRkWN_jHMX1PgODPmr0zaD5bfEG64ogw02at_OF3ykyegCO-3V41DXn7SDKKSuWiEaArLvKhTbDWEhRI2NrBQiSwMQ",
+    "cid": "10255853580035792222",
+    "fid": "0x882eedfdbef8bc99:0x8e541c7e42739d5e",
+    "placeId": "ChIJmbz4vv3tLogRXp1zQn4cVI4"
+}

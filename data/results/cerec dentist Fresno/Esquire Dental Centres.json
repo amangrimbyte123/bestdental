@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Esquire Dental Centres",
+    "address": "2583 Victoria Park Ave, North York, ON M1T 1A4, Canada",
+    "latitude": 43.7744078,
+    "longitude": -79.3220652,
+    "rating": 4.9,
+    "ratingCount": 36,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Paediatric Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.esquiredentalcentres.com/",
+    "phoneNumber": "+1 416-223-7869",
+    "openingHours": {
+        "Tuesday": "9 am–6 pm",
+        "Wednesday": "9 am–5 pm",
+        "Thursday": "9 am–6 pm",
+        "Friday": "Closed",
+        "Saturday": "9 am–4 pm",
+        "Sunday": "Closed",
+        "Monday": "9 am–5 pm"
+    },
+    "bookingLinks": [
+        "https://www.esquiredentalcentres.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaZ_jJWcXzjUFtivlvNG-UtymC2ztqRPjBGYmVxJjphSb_81T7rxvpu84rUEt1k-iF4j6CuaYLM_7qGseTmYlUhGerimR0ckUoSawhtay8XPicoDmjuqY0tcOl5HOKIk7Y_EuV_Q",
+    "cid": "13770026389767877661",
+    "fid": "0x89d4d24517c4568d:0xbf18f60b75de741d",
+    "placeId": "ChIJjVbEF0XS1IkRHXTedQv2GL8"
+}

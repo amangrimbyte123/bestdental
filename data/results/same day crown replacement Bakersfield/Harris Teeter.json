@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Harris Teeter",
+    "address": "1227 East Blvd, Charlotte, NC 28203",
+    "latitude": 35.2036355,
+    "longitude": -80.8447545,
+    "rating": 4.4,
+    "ratingCount": 742,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Produce market",
+        "Seafood market"
+    ],
+    "website": "https://www.harristeeter.com/stores/grocery/nc/charlotte/kenilworth-commons/097/00061?cid=loc_09700061_gmb",
+    "phoneNumber": "(704) 375-5071",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty aids.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZjRRSjGuJPJu7kWnjLEMZFKJAAEE6euooKgRnxOagCr1XGa1XxaViCkikX32fpycrzepBjzZDsrUxgTw9_FUb_F1jey6VpoUR8UIUU53R0Me-0DQ3vzDbF2HPshQa71NHym393Q",
+    "cid": "8742173711582287563",
+    "fid": "0x88569f9a16138aaf:0x795270ac339ed6cb",
+    "placeId": "ChIJr4oTFpqfVogRy9aeM6xwUnk"
+}

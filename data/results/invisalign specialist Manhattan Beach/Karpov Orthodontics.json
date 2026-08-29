@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Karpov Orthodontics",
+    "address": "22 Harrison St, New York, NY 10013",
+    "latitude": 40.7188552,
+    "longitude": -74.0098879,
+    "rating": 4.8,
+    "ratingCount": 120,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.karpovorthodontics.com/",
+    "phoneNumber": "(212) 245-4234",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "10:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPQtCiWiScL4-dI0krRIVzUW_uqGzDhWfpj_kDowURNshUXEFC2SGqFzumnKzXObBeL7c4dHDMM7tXnt5AUX2x9nCmf33KWE-y52LRNyB0_4l7xfoui-1ZIK6QOm3LmJS-Q5RNrQ",
+    "cid": "7594332877846228012",
+    "fid": "0x89c25a2000c41dff:0x69647d8412182c2c",
+    "placeId": "ChIJ_x3EACBawokRLCwYEoR9ZGk"
+}

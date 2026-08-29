@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "1730 E Jackson, Macomb, IL 61455",
+    "latitude": 40.4609994,
+    "longitude": -90.64144379999999,
+    "rating": 3.9,
+    "ratingCount": 2205,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/197-macomb-il/?veh=seo_loc",
+    "phoneNumber": "(309) 836-3311",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkM9po6lSMko3s_lqUskcwFkn3Ju6aGIsMvmiLj5fAIq6T2gaon0uo_h3htTbrq31rAiT3OueCE5oihxweuXwDdvyQDDj0cjKwr4-iIV7mvhyEo5lZSzoAuFEPIwMKSHjhqBua-",
+    "cid": "2885628104477174836",
+    "fid": "0x87e0f777a05544c1:0x280bcf78e93eec34",
+    "placeId": "ChIJwURVoHf34IcRNOw-6XjPCyg"
+}

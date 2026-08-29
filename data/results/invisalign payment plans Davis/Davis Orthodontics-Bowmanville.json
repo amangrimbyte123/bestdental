@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Davis Orthodontics-Bowmanville",
+    "address": "54 King St E, Bowmanville, ON L1C 2Z3, Canada",
+    "latitude": 43.9119124,
+    "longitude": -78.6872746,
+    "rating": 4.9,
+    "ratingCount": 119,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.davisortho.ca/",
+    "phoneNumber": "+1 905-623-2283",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://edgebooking.ortho2.com/search?catalog=05421089-4308-4dc9-a9b9-c51faeae9fe9&code=lfkwej",
+        "https://www.davisortho.ca/new-patients/request-a-free-exam/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm648usFkNHpvaH1SlljBxsvZ8ngmyYkgXVv8nRDoyj0Fkv0HNMnL31HRSCyGFvpLZZ8Zx3M-ZoyCGskApljIdmAWE770RUtG7fQIcEoxtvi38Y5e4vI-lmlpiqVDZCOk5GpOIL",
+    "cid": "12147437014464783039",
+    "fid": "0x89d500ccc2e0604b:0xa8945d9ad29ae2bf",
+    "placeId": "ChIJS2DgwswA1YkRv-Ka0ppdlKg"
+}

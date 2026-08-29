@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Lee Dental Care",
+    "address": "3436 Cleveland Ave, Fort Myers, FL 33901",
+    "latitude": 26.614294299999997,
+    "longitude": -81.8723741,
+    "rating": 4.8,
+    "ratingCount": 4061,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.leedental.net/?utm_source=NEXT&utm_medium=Google_website",
+    "phoneNumber": "(239) 201-3480",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.leedental.net/appointment-request?utm_source=NEXT&utm_medium=Google_appt",
+        "https://schedule.jarvisanalytics.com/frame/blue-sea-dental?location_id=1218&rwg_token=AE37R_jEbbx85HSCvUYFjpLTI1D4CQv9_FtfuPSRwWYB-a1rEk3j6_M6juOf2__r5itppEKtg4yGrJsxPw7VL0L8MdvG54hAeA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmffZf2f7vX1rBXpZKerLc4S22eH-HDez5mrV6Wf8GJ0rvkTZLYYoPb3FOrj_0KwQiSKIhMxtjy5Q3MVTfQ4KGHMetPG3vtOfxT3esD01sMKr7L7piE-EaQhIApoqNpwUiF4rqXGEyfAkjD",
+    "cid": "9009478236561882983",
+    "fid": "0x88db41d3776f85db:0x7d0818b8cde23f67",
+    "placeId": "ChIJ24Vvd9NB24gRZz_izbgYCH0"
+}

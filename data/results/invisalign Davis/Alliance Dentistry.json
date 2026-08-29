@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Alliance Dentistry",
+    "address": "202 Davis Grove Cir Ste 102, Cary, NC 27519",
+    "latitude": 35.776492999999995,
+    "longitude": -78.8468856,
+    "rating": 4.9,
+    "ratingCount": 368,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.alliancedentistrync.com/",
+    "phoneNumber": "(984) 313-9517",
+    "openingHours": {
+        "Thursday": "7 AM–3:30 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.alliancedentistrync.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWloEaOPD1S0qZPjpJpsQrTKUf6kKBwYyjuUuZ9qLWuGZ9hPSDjO6GDJxRJjf7EEEsqpgMadKLYB9nynSCSjKsF4gW4ufUOJUlnn_C-278JdaoEIkj35TDRfqTXs4VvLsvyq7IQ",
+    "cid": "16933867301631587633",
+    "fid": "0x89aced7ac3cee56f:0xeb012e97635a7531",
+    "placeId": "ChIJb-XOw3rtrIkRMXVaY5cuAes"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Magnolia Shores Dental",
+    "address": "1009 North Carolina Hwy 150, Summerfield, NC 27358",
+    "latitude": 36.1996226,
+    "longitude": -79.8460801,
+    "rating": 5,
+    "ratingCount": 643,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.magnoliashoresfamilydental.com/",
+    "phoneNumber": "(336) 728-6153",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.magnoliashoresfamilydental.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpNOEMxAu_TxZICsM8xfH9BFGU-TGRSL-2X0fsRQjbaStfJb1hmvHciB9zSjTc-q11sT4PYKjVkvNc9E3znQstFLC3tuaR-jAtdcwfWfijKBFzSBZzk-aQMc2mAGbEYsbM4fRI",
+    "cid": "6622155465408488341",
+    "fid": "0x8852e3ec26620603:0x5be69f4f6315a395",
+    "placeId": "ChIJAwZiJuzjUogRlaMVY0-f5ls"
+}

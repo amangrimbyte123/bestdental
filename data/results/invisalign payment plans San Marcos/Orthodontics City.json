@@ -1,0 +1,39 @@
+{
+    "position": 17,
+    "title": "Orthodontics City",
+    "address": "Edificio City Office - Business, Dr. Emilio Romero Menéndez, Piso 5, Oficina 529, 090509 Guayaquil, Ecuador",
+    "latitude": -2.143758,
+    "longitude": -79.910384,
+    "rating": 4.8,
+    "ratingCount": 51,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Dentist"
+    ],
+    "website": "https://www.orthodonticscity.com/",
+    "phoneNumber": "+593 98 576 7407",
+    "openingHours": {
+        "Thursday": "9 AM–7:30 PM",
+        "Friday": "9 AM–7:30 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7:30 PM",
+        "Tuesday": "9 AM–7:30 PM",
+        "Wednesday": "9 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.orthodonticscity.com/cita-online/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvJk2qXfuVVX8mquUNva1JWRKmNQUSAM_Pog5vuCqzcH42Vt2f6blvdBM2jWX4y05AA1nnWHwj_Mitwu_1YANJPtt1qagiDvklBBA3_c_sNE8QFuMemUSop6vXC7l75Mc0n7nWXw",
+    "cid": "18402717673874926076",
+    "fid": "0x902d6d7a51067b67:0xff639638fd1e29fc",
+    "placeId": "ChIJZ3sGUXptLZAR_Cke_TiWY_8"
+}

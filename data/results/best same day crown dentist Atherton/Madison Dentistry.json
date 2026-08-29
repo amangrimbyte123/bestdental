@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "Madison Dentistry",
+    "address": "6519 University Ave, Middleton, WI 53562",
+    "latitude": 43.0948554,
+    "longitude": -89.494192,
+    "rating": 5,
+    "ratingCount": 325,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.themadisondentist.com/",
+    "phoneNumber": "(608) 824-0824",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–3:30 PM",
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.themadisondentist.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkURHiIzsQFeaCYOMyY7xFqSS4985w9pIYlQqrL5l5Z-833aY7g7Fz-CUbG1F-2IZKrX2HxhurywH2xnaMWXXNs_7irrCWjQe2MJaP21kIZLw6sw5e6qnfOFk5jvsC3rL1DO7hV",
+    "cid": "6554105219996536919",
+    "fid": "0x8807af3122997d35:0x5af4dbf8f26d5057",
+    "placeId": "ChIJNX2ZIjGvB4gRV1Bt8vjb9Fo"
+}

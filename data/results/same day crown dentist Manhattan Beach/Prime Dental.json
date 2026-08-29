@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Prime Dental",
+    "address": "2071 2nd Ave, New York, NY 10029",
+    "latitude": 40.791162199999995,
+    "longitude": -73.9423363,
+    "rating": 4.5,
+    "ratingCount": 191,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(212) 970-1122",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnin3Z1A08m-bIEy4HC_NQ5mTBdHtaOy9TC6hE3wbtXRQA-pxY7duX2XyfDZTqUN1GSm9Jbj3AMgxIJyQz6cS3nIrLGavMsZ8Qqu1jN4lHGWL2kUef7DJo5JIjWzpvu_arCGE",
+    "cid": "14159089935049281683",
+    "fid": "0x89c2f7466b076ac3:0xc47f3147216bd093",
+    "placeId": "ChIJw2oHa0b3wokRk9BrIUcxf8Q"
+}

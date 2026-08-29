@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Premier Family Dental",
+    "address": "8133 Commerce Rd, Commerce Township, MI 48382",
+    "latitude": 42.592197299999995,
+    "longitude": -83.4442001,
+    "rating": 4.8,
+    "ratingCount": 162,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.premier-smile.com/",
+    "phoneNumber": "(248) 509-5555",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.premier-smile.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDg4pfspT8UWSJ09On4gnu_9ONGt5LTwDO9rtrU3a8Xnc7-OYyHxzanc0qsirzl-lxhqpLM_YiITg6MPPIOPhVYZ9yoBjTi6zodnEg4aWWenEZUO3loVFzUL4KPOtCyS3DAldWEF9JKrob",
+    "cid": "683075161615781336",
+    "fid": "0x8824a53e790d00dd:0x97ac53d8b004dd8",
+    "placeId": "ChIJ3QANeT6lJIgR2E0Aiz3Fegk"
+}

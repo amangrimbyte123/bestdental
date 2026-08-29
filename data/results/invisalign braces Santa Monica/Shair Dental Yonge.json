@@ -1,0 +1,40 @@
+{
+    "position": 12,
+    "title": "Shair Dental Yonge",
+    "address": "415 Yonge St #101, Toronto, ON M5B 2E7, Canada",
+    "latitude": 43.659624,
+    "longitude": -79.382055,
+    "rating": 4.5,
+    "ratingCount": 296,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service",
+        "Walk-in clinic"
+    ],
+    "website": "https://www.shair.dental/clinics/prodental",
+    "phoneNumber": "+1 416-845-5500",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.shair.dental/clinics/prodental?booking=true"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlj4F4rpDo9rfYiD47r8ZQgcXddFLB9mxWUv3KXnvfH8Rf8oHmUpGLL_FWg56mHdLlrInM5zENgzDGmNxQ5QhWy6FyK-PxgFV2jtvXlSifxZHHayqo81xmUmtEBgz9YLRNGd3bW6srUnpc",
+    "cid": "13668457663979690447",
+    "fid": "0x882b34b56dbcebfd:0xbdb01dd3a8f999cf",
+    "placeId": "ChIJ_eu8bbU0K4gRz5n5qNMdsL0"
+}

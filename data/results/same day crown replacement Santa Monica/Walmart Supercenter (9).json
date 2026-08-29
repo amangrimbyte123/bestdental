@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1400 Mall Dr, Benton Harbor, MI 49022",
+    "latitude": 42.0776067,
+    "longitude": -86.424723,
+    "rating": 3.5,
+    "ratingCount": 4517,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2062-benton-harbor-mi/?veh=seo_loc",
+    "phoneNumber": "(269) 927-6025",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmC0PHiFtYajvwIvPqG4WQxWy636RdxLWUA890Mb0C09L4PdvYhBT_XAj67poXBpRSx_g86FRfRcxLO_PkESJUYKEFhqwJlX6N9qYbW3uApnPm5e6pM7k-UgyWn4dSfsI1bevwC",
+    "cid": "10318756203928299042",
+    "fid": "0x8810c58b822a383b:0x8f339618ab012622",
+    "placeId": "ChIJOzgqgovFEIgRIiYBqxiWM48"
+}

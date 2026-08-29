@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Palm Family Dental",
+    "address": "26635 Woodward Ave Ste 200, Huntington Woods, MI 48070",
+    "latitude": 42.4865755,
+    "longitude": -83.15675519999999,
+    "rating": 4.5,
+    "ratingCount": 53,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://palmfamilydental.com/",
+    "phoneNumber": "(248) 398-6046",
+    "openingHours": {
+        "Tuesday": "7 AM–6:30 PM",
+        "Wednesday": "7 AM–6:30 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HUC283wmme93E9q503K0fQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=275.71985&pitch=0&thumbfov=100",
+    "cid": "2070743408877007069",
+    "fid": "0x8824cf49478f4a09:0x1cbcc228bb1870dd",
+    "placeId": "ChIJCUqPR0nPJIgR3XAYuyjCvBw"
+}

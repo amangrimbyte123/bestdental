@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Riviera Dental Centre",
+    "address": "3635 Rivergate Way, Ottawa, ON K1V 2A4, Canada",
+    "latitude": 45.3448249,
+    "longitude": -75.6919788,
+    "rating": 4.7,
+    "ratingCount": 87,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.rivieradentalcentre.com/",
+    "phoneNumber": "+1 613-523-1123",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnye5iEeW5IoNby3Fu1CBDaayfnyUWR7gWFF4XWwuKGaUXsfaFxH0CPLk3JYtrPaGYJ-bNcwXQsXGC_vT3yyVMPLBBRW_vmNLN4PuPQien1y8aEw2bVDLx-besUnk6UZZ8Q53hKdSEw9oA",
+    "cid": "160992995649843535",
+    "fid": "0x4cce07d3386ae63d:0x23bf646cd08f14f",
+    "placeId": "ChIJPeZqONMHzkwRT_EIzUb2OwI"
+}

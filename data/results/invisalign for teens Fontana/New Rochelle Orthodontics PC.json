@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "New Rochelle Orthodontics PC.",
+    "address": "77 Quaker Ridge Rd #202, New Rochelle, NY 10804",
+    "latitude": 40.9482664,
+    "longitude": -73.7926386,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.newrochelleortho.com/",
+    "phoneNumber": "(914) 636-5958",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Byv-sd84vijSnW1y2QG2fA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=169.97049&pitch=0&thumbfov=100",
+    "cid": "3503218238692691732",
+    "fid": "0x89c2925f6ed291c5:0x309dee6d5ff28f14",
+    "placeId": "ChIJxZHSbl-SwokRFI_yX23unTA"
+}

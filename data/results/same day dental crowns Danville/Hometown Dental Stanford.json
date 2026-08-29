@@ -1,0 +1,34 @@
+{
+    "position": 11,
+    "title": "Hometown Dental Stanford",
+    "address": "614 E Main St, Stanford, KY 40484",
+    "latitude": 37.5304432,
+    "longitude": -84.6562179,
+    "rating": 4.8,
+    "ratingCount": 510,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist"
+    ],
+    "website": "http://www.hometowndentalstanford.com/",
+    "phoneNumber": "(606) 365-8994",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hometowndentalstanford.com/services/",
+        "https://schedule.jarvisanalytics.com/frame/dental-associates-of-richmond?location_id=10279&rwg_token=AE37R_iCb5VjcedutIYiUIS5Pe0q7YvXz7gRaByjzwGLq2Bsvq4QIN03h6ptVXjbVkoMKNFEcEQSc_GYR-dfkaVnytPjMY0d6g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnP_YCBW1GOSng1bfnxuMxb77XWaWpp7R7R1vzBacerTU2BBZpu0jm8xnYrldeHnmpRFIiAieDm0aeh3X_unQ9wYoIjGoruHdzJLaK4SiOe5HUtk_T1q3EZdxReISv-ADCB7jeOEA",
+    "cid": "5206519054180507625",
+    "fid": "0x8842959abc5648b7:0x4841457e94bb5fe9",
+    "placeId": "ChIJt0hWvJqVQogR6V-7lH5FQUg"
+}

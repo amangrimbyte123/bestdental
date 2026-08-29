@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "Philadelphia Dental - Broad St",
+    "address": "1732 S Broad St, Philadelphia, PA 19145",
+    "latitude": 39.928196,
+    "longitude": -75.1691872,
+    "rating": 4.8,
+    "ratingCount": 1366,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.philadelphiadental.com/locations/broad",
+    "phoneNumber": "(215) 336-8391",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–4 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.philadelphiadental.com/book-online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkrYDEGq19JI6rvl2w7q77AkPioiReI2GYQWcKKm_lxI4hLD21JmAQrhc4_YjSbk8_gjXqXvDIP5QEgh8hu5n0dOK_BHMki0oBx3XEc3h8FsbZPUPrwagAkcMNRXf5zIb9h9Y8X_EZffE",
+    "cid": "10898254340002392649",
+    "fid": "0x89c6c7a3abe74733:0x973e6094afb3aa49",
+    "placeId": "ChIJM0fnq6PHxokRSaqzr5RgPpc"
+}

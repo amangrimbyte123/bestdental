@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "Vaughn Family Dentistry",
+    "address": "2 Corporate Dr, Trumbull, CT 06611",
+    "latitude": 41.2955761,
+    "longitude": -73.2280734,
+    "rating": 4.9,
+    "ratingCount": 1401,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "https://dentistintrumbull.com/",
+    "phoneNumber": "(203) 261-2511",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "7 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/vaughanfamilydental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsm4plalAGKxV7hSqoOotXeREOUa4bWWnWbt6kZHkWr8hO1GIpViCLTAupQj-Qm5lEN4_J8UgnbvukKs2GxLHX9QBgb6coJd8t1KXRPcpkpQ6eUR-0wguhKandpO0L2wO64TF4WPN7i2IO",
+    "cid": "9358823634058636767",
+    "fid": "0x89e809cb2f5e3221:0x81e138828f986ddf",
+    "placeId": "ChIJITJeL8sJ6IkR322Yj4I44YE"
+}

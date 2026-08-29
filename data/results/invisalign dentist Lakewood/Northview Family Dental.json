@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Northview Family Dental",
+    "address": "19111 Detroit Rd Ste 204, Rocky River, OH 44116",
+    "latitude": 41.482170599999996,
+    "longitude": -81.83343599999999,
+    "rating": 4.7,
+    "ratingCount": 14,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://northviewfd.com/",
+    "phoneNumber": "(440) 331-7864",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpJRukLS07fDiIG493kopuSv79ppunwnDNQZ_PCZxs7tWym_gpg_INO021vyRWJZH615bzw10uvTSgdZ_zPPY8TJ7cnxprAysmCh-j-__nx_369nylBCEdYcwoMOF8Ec06MEU4",
+    "cid": "17423967586793644964",
+    "fid": "0x8830f3c5208a5333:0xf1ce5e343cc163a4",
+    "placeId": "ChIJM1OKIMXzMIgRpGPBPDRezvE"
+}

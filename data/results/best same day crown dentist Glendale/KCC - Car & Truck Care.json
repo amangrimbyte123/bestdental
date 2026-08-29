@@ -1,0 +1,40 @@
+{
+    "position": 18,
+    "title": "KCC - Car & Truck Care",
+    "address": "14134 S Bell Rd, Homer Glen, IL 60491",
+    "latitude": 41.6320383,
+    "longitude": -87.93280999999999,
+    "rating": 4.8,
+    "ratingCount": 898,
+    "type": "Auto repair shop",
+    "types": [
+        "Auto repair shop",
+        "Auto tune up service",
+        "Brake shop",
+        "Car repair and maintenance service",
+        "Engine rebuilding service",
+        "Mechanic",
+        "Oil change service",
+        "Tire shop",
+        "Transmission shop",
+        "Wheel alignment service"
+    ],
+    "website": "https://www.kcarcare.com/",
+    "phoneNumber": "(708) 981-3856",
+    "openingHours": {
+        "Tuesday": "7 AM–5:30 PM",
+        "Wednesday": "7 AM–5:30 PM",
+        "Thursday": "7 AM–5:30 PM",
+        "Friday": "7 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.autoops.com/5f3a1e738d6b4749bc131f33b7ddf42c?rwg_token=AE37R_iAMNBjSzk6ZSxOKcgxyT0Pf9hqFaHbEndyKVv6L-P6SJH0GiLz-25it5g5yShC-FjzaMbuSUQpehJQAtVMxFuKoRCEb8bZGqPHVBxKdoJrI41E62Y%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJoz0h76Pw7K9S89JOnX_ZXN5CjshccLbv8AXrwei7Bq5Pv-eNuhW_Oa7bT1wURHXpM8Kf-ShZJcaR412e-e8UqGhpAgyuEEnM5HqDvANYMpCyjBeJxeQNX5ZROriDatg8S3lQ",
+    "cid": "2448614700473219490",
+    "fid": "0x880e41aa0f4e721d:0x21fb3a18c58179a2",
+    "placeId": "ChIJHXJOD6pBDogRonmBxRg6-yE"
+}

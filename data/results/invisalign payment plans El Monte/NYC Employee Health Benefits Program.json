@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "NYC Employee Health Benefits Program",
+    "address": "40 Rector St, New York, NY 10006",
+    "latitude": 40.7101968,
+    "longitude": -74.01056059999999,
+    "rating": 1.8,
+    "ratingCount": 37,
+    "type": "City government office",
+    "types": [
+        "City government office",
+        "Public health department"
+    ],
+    "website": "http://www1.nyc.gov/site/olr/health/healthhome.page",
+    "phoneNumber": "(212) 513-0470",
+    "openingHours": {
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM",
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=r4hFOOqFgbnaf1bApD9JMQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=13.541244&pitch=0&thumbfov=100",
+    "cid": "8495414786190774380",
+    "fid": "0x89c25a10f0ed119b:0x75e5c6bcc680906c",
+    "placeId": "ChIJmxHt8BBawokRbJCAxrzG5XU"
+}

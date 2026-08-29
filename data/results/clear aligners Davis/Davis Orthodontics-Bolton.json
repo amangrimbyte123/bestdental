@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Davis Orthodontics-Bolton",
+    "address": "18 King St E Ste D3, Bolton, ON L7E 1E8, Canada",
+    "latitude": 43.8798484,
+    "longitude": -79.73757959999999,
+    "rating": 4.9,
+    "ratingCount": 46,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://davisortho.ca/",
+    "phoneNumber": "+1 905-857-7070",
+    "openingHours": {
+        "Thursday": "8:20 AM–5:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM",
+        "Tuesday": "8:10 AM–5 PM",
+        "Wednesday": "8:20 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://edgebooking.ortho2.com/search?catalog=1a02bbe9-ec79-47d8-b46a-6e281daa2150&code=awwvyt",
+        "https://www.davisortho.ca/new-patients/request-a-free-exam/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmn9OuFi0jqAk6JNeUB1oUPkHyPMA-FNnsQhJdM8BJX6Z39_hbs-viYf0WAK5aMD77gYeISciBgFspSUvN0mJS7-nQk9OzOuQl4Ee0YoMmQTVAEMzk9U3Dclwgw9AjN5JMqXZE",
+    "cid": "8701946090585351584",
+    "fid": "0x882b21e060e098b7:0x78c385dd4ff065a0",
+    "placeId": "ChIJt5jgYOAhK4gRoGXwT92Fw3g"
+}

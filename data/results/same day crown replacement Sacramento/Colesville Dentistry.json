@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "Colesville Dentistry",
+    "address": "724 Cloverly St, Silver Spring, MD 20905",
+    "latitude": 39.1097159,
+    "longitude": -76.9957953,
+    "rating": 5,
+    "ratingCount": 2092,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.colesvilledentistry.com/",
+    "phoneNumber": "(301) 969-9486",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/colesville?rwg_token=AE37R_hG3yhsRlEoJR6wSK7nXwtU5R49mFTRemfTlRrJwpO6fUezKM4fY2KCiDE6VPs6cOkxjF_m6ukAW7Wn2rTYa8CoUzyRKw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9zAMPoTt_HGDIxgO4iovqG_l0N5Ka_t5BfeJnxG0rdAheSkfffMC6qJXcoYjx6cs5S8CP1oZGIBMuhXv5e0ezzzBl1hNA9kCFkjymER90nF_GRX5Tb5rUAXyyU16_osYhrrmk_qgNYAAc",
+    "cid": "2560504292985490343",
+    "fid": "0x89b7da9651529d91:0x2388bd169d434ba7",
+    "placeId": "ChIJkZ1SUZbat4kRp0tDnRa9iCM"
+}

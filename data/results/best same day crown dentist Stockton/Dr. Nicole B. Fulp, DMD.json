@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Dr. Nicole B. Fulp, DMD",
+    "address": "215 Magnolia Dr N, Tifton, GA 31794",
+    "latitude": 31.459499899999997,
+    "longitude": -83.5234923,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(229) 382-7996",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HCfp9AVEL2hrKuyvjYTDYw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=70.394585&pitch=0&thumbfov=100",
+    "cid": "4991419960163661533",
+    "fid": "0x88ee01e1500dc07b:0x45451602125976dd",
+    "placeId": "ChIJe8ANUOEB7ogR3XZZEgIWRUU"
+}

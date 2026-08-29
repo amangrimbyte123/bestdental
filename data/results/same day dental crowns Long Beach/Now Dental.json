@@ -1,0 +1,35 @@
+{
+    "position": 14,
+    "title": "Now Dental",
+    "address": "2442 Merrick Rd, Bellmore, NY 11710",
+    "latitude": 40.661621,
+    "longitude": -73.53535459999999,
+    "rating": 4.6,
+    "ratingCount": 265,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.nowdental.com/?utm_source=maps&utm_medium=organic&utm_campaign=bellmore-ny&utm_content=website",
+    "phoneNumber": "(516) 783-2900",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–1 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/mitchell-kaufman?location_id=7597&rwg_token=AE37R_h6NaP41dTS6utJ0DXHMGucDQ4mHpuUmSc6qHPXd7sMafUeQZGYozqJqR7S3SZTjaiF3qcrDK4Wwg9Zz-sBmU0m-HTxHcUH716_OTL0_dTWEKqSwZw%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4p5HlHInBi3Ne8OY01OZCG0fm0Awp1SfrrgjactQlCvhBkgY-7E4VwPrm1dmmaFR7GPz0zRF4hZLtTBemcKSVlA-51E6taxGn8COeK-RkpZKR4-phyw2BBCV3YopEyLguDwxB",
+    "cid": "13006997222971606559",
+    "fid": "0x89c27ec7f1217861:0xb482230f6db7061f",
+    "placeId": "ChIJYXgh8cd-wokRHwa3bQ8jgrQ"
+}

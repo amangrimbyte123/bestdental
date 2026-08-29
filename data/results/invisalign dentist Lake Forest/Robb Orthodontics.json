@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Robb Orthodontics",
+    "address": "225 E Deerpath Rd, Lake Forest, IL 60045",
+    "latitude": 42.2506716,
+    "longitude": -87.841438,
+    "rating": 5,
+    "ratingCount": 62,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.robborthodontics.com/",
+    "phoneNumber": "(847) 234-4777",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkDJzoStr_uynw0kTtoEYE-x3Qao7FeWatk72VzXdYd9cp0Nrv7n_Btp_lctAXMDW6Rs8dv90nY2_g_7_aFPCdlcQ4Q96qYz-p_ZQymFqdU04P-_fY6JP28aZyObKpQxRSo6cF",
+    "cid": "13862657407611692657",
+    "fid": "0x880fead95d7ff955:0xc0620d76f7a1e671",
+    "placeId": "ChIJVfl_XdnqD4gRceah93YNYsA"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Lakeside Dental",
+    "address": "19824 W Catawba Ave b, Cornelius, NC 28031",
+    "latitude": 35.4810146,
+    "longitude": -80.8856436,
+    "rating": 4.7,
+    "ratingCount": 991,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.lakesidedentalnc.com/",
+    "phoneNumber": "(704) 987-9087",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/lakesidenc?rwg_token=AE37R_j-iKY_rmBo9oqKaa0vopMX5eXEHkWlyP-Nhycamj0cWr-W3Fi042uvAhXG3Pdz4fifKbfG8RL6nGf_v7EzpmqaA1O3jg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsdVOASnZLeyxT-Gyq5xBEvVjj3ms2U_uH5fjtDwkjzFhL9cNGcIkAcb7riOcw2WVbTfH6UOZZmS9y8T-DNHM-9Bpp-OseJUehQJZintcd66LxK0156TOIJaPfoyD6ofGNNYA-",
+    "cid": "7282274170200674761",
+    "fid": "0x8856a9584fb039ff:0x650fd5c64fd051c9",
+    "placeId": "ChIJ_zmwT1ipVogRyVHQT8bVD2U"
+}

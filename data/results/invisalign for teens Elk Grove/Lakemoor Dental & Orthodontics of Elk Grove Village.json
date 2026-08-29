@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Lakemoor Dental & Orthodontics of Elk Grove Village",
+    "address": "717 Meacham Rd, Elk Grove Village, IL 60007",
+    "latitude": 42.0042456,
+    "longitude": -88.0450743,
+    "rating": 4.7,
+    "ratingCount": 123,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://www.lakemoordental.com/",
+    "phoneNumber": "(847) 744-6240",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "7 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/6136/index.html?mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtFJXwCY8YCInBBXAGcJkpZ-97D9HFieI9mqmxMdwpBBqr-dv4AUrkAdKiVkInlche9pALAMkjlUL2LY6lKjEwHVmDNtD2sfa5m30Nrp_bu5vUN3jjs_ukPPWcQ0Iigaig0cyy3g",
+    "cid": "2697276307068447147",
+    "fid": "0x880fae5c26a8187f:0x256ea682afe469ab",
+    "placeId": "ChIJfxioJlyuD4gRq2nkr4KmbiU"
+}

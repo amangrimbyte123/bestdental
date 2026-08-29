@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Knox County Dental",
+    "address": "706 S Market St, Danville, OH 43014",
+    "latitude": 40.4436329,
+    "longitude": -82.2604697,
+    "rating": 4.6,
+    "ratingCount": 58,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Community health center"
+    ],
+    "phoneNumber": "(740) 399-8008",
+    "openingHours": {
+        "Thursday": "8 AM–12 PM, 12:45–4:30 PM",
+        "Friday": "8 AM–12 PM, 12:45–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 12:45–4:30 PM",
+        "Tuesday": "8 AM–12 PM, 12:45–4:30 PM",
+        "Wednesday": "8 AM–12 PM, 12:45–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.knoxhealth.com/index.php/knox-county-health-center/dental-clinic"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncVgQkCwOVk2LyMKM_Ozr1E6L8Pr-b9j3c8ZI8ONnPa5C3BrzMKhryZkzEsLuhPEQzsmo64zjELNLn0bz83HxvDqtQmpiqUFMSrTVM4_6Rvatt2q_XBXGlE6id7ZI7d0JXjBw",
+    "cid": "11486574135063052268",
+    "fid": "0x8839d4330568a581:0x9f6882513e9f7fec",
+    "placeId": "ChIJgaVoBTPUOYgR7H-fPlGCaJ8"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Premier Dentistry",
+    "address": "16640 Hawfield Way Dr #101, Charlotte, NC 28277",
+    "latitude": 35.0226561,
+    "longitude": -80.8473367,
+    "rating": 5,
+    "ratingCount": 592,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://premierdentistrync.com/",
+    "phoneNumber": "(704) 544-8860",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.premierdentistrync.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_D-Qhh-DOgwg36rVBYDYTANrxqxficjunAW43fEaWf6otdwkg3r1CueeJ4keribOUmq5jQn3gXd2GcSOHafqL46mmCqE3oiFOeWDn5sml_JDZDYibaGjjsi_uoe6sji5mIBeMOA",
+    "cid": "1579334373136928683",
+    "fid": "0x885682dda7d450c9:0x15eaec3ea4640fab",
+    "placeId": "ChIJyVDUp92CVogRqw9kpD7s6hU"
+}

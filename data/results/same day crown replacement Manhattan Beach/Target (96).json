@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "449 Howe Ave, Cuyahoga Falls, OH 44221",
+    "latitude": 41.1209869,
+    "longitude": -81.47750099999999,
+    "rating": 4,
+    "ratingCount": 1003,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/cuyahoga-falls/793",
+    "phoneNumber": "(330) 928-0014",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnldbvFOj-HI44WeGFKqsmwTigxHMUhAv9SWjDUrNEzwUo21I1U2pkjiAQZ6gvPk29X3z48EFO1sZhVaxUptscUO44DN6O4SCk4is25uvKJIGqOKPlebJ3eP0rawYSxVnYj1SAB",
+    "cid": "648284543987271711",
+    "fid": "0x8831287c046b2ae3:0x8ff2b5ba5bcc81f",
+    "placeId": "ChIJ4yprBHwoMYgRH8i8pVsr_wg"
+}

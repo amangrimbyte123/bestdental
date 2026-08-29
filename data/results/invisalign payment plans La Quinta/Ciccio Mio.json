@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Ciccio Mio",
+    "address": "226 W Kinzie St, Chicago, IL 60654",
+    "latitude": 41.889264,
+    "longitude": -87.6352141,
+    "rating": 4.6,
+    "ratingCount": 980,
+    "priceLevel": "$50–100",
+    "type": "Italian restaurant",
+    "types": [
+        "Italian restaurant"
+    ],
+    "website": "https://cicciomio.com/",
+    "phoneNumber": "(312) 796-3316",
+    "description": "Classic Italian cooking & cocktails are presented in an elegant, low-lit setting lined with art.",
+    "openingHours": {
+        "Thursday": "4–10:30 PM",
+        "Friday": "4–11 PM",
+        "Saturday": "4–11 PM",
+        "Sunday": "4–10:30 PM",
+        "Monday": "4–10:30 PM",
+        "Tuesday": "4–10:30 PM",
+        "Wednesday": "4–10:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.cicciomio.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHw4HI1tJzN9plev8uwYiW25vuoRAT9REKIPcdXIEeobw60PL7by159SJ4HSt3DOFB2vAx1iIJYpsPXnpq9hFQMHEumRgEmbMd-NmwfkMvNPRObI5JbYdM4qMe-dYr4GkOxKHp",
+    "cid": "8220307490824467785",
+    "fid": "0x880e2d57b3d92edf:0x7214661c1f133549",
+    "placeId": "ChIJ3y7Zs1ctDogRSTUTHxxmFHI"
+}

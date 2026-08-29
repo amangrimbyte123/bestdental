@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Athens Smiles",
+    "address": "1289 Cedar Shoals Dr, Athens, GA 30605",
+    "latitude": 33.924144,
+    "longitude": -83.3308471,
+    "rating": 4.6,
+    "ratingCount": 349,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center"
+    ],
+    "website": "http://www.athenssmile.com/",
+    "phoneNumber": "(706) 353-7018",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/smile_partners_usa?lid=71973",
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=71973&rwg_token=AE37R_hMmRMB8OlPzIqY5da-NqG70YwLyKfLUrHU_69Ecdv8TJjW3ybtTZA3mK_HXG5bymWNVxX7hpU-dUL8TYJOkby2YNnubLOaTPjfOPf16bYSd6XUcNE%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmtCCfZTwxBeWSGSMio6NsM-2l6hjHMwpsB2tGWNimc5jIYNa-PL3mb8W8hghnP-NXND6r6-_Hc-pzhTwU-yIjjHDqqLoKAP5UaYItNG7r1qoTj0F8N-UWCh14vNAKbuf4pHIA8pEH4_c",
+    "cid": "12082014883269685504",
+    "fid": "0x88f66b5fb669418f:0xa7abf085e845b100",
+    "placeId": "ChIJj0Fptl9r9ogRALFF6IXwq6c"
+}

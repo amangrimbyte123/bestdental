@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "500 Terry Rich Blvd, St Clair, PA 17970",
+    "latitude": 40.7274592,
+    "longitude": -76.1901472,
+    "rating": 3.7,
+    "ratingCount": 3892,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2535-saint-clair-pa/?veh=seo_loc",
+    "phoneNumber": "(570) 429-1959",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkV8_D0DMoRG6WbSksu5BLA04ZLw-PyJXwWuKbv80VEiagTHV6T4r0cUO1IqIjN_9J_yQZr53XUK8ohYRUwnmbZ-KdcPVxWcY5Tkj-yLn1ZRmhBdbVsA-wCbLQlTXGdY1zFXTuH",
+    "cid": "11654625886421719566",
+    "fid": "0x89c5ec6267ae4963:0xa1bd8c7eae3d1a0e",
+    "placeId": "ChIJY0muZ2LsxYkRDho9rn6MvaE"
+}

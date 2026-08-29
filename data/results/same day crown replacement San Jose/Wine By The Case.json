@@ -1,0 +1,30 @@
+{
+    "position": 17,
+    "title": "Wine By The Case",
+    "address": "511 Empire Blvd, Brooklyn, NY 11225",
+    "latitude": 40.664335,
+    "longitude": -73.94512399999999,
+    "rating": 4.3,
+    "ratingCount": 189,
+    "type": "Wine store",
+    "types": [
+        "Wine store",
+        "Kosher grocery store",
+        "Liquor store"
+    ],
+    "website": "https://winebythecase.com/",
+    "phoneNumber": "(347) 533-8586",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–10 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–8 PM",
+        "Monday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAMNf4a0XgaL3iUEFG5fk6XilblkkWqsxGoEa_4L6nXLvKtS2oCMUJCT9uxGPX5tZyR2c-wkdtaMIighn0A7wx677MpEtlU49X-AbZTz8t3SeGw4_a7xYImROUSXMJYfnKENDZ",
+    "cid": "2856467207177046716",
+    "fid": "0x89c25b7a4be76ff3:0x27a435ca6c570abc",
+    "placeId": "ChIJ82_nS3pbwokRvApXbMo1pCc"
+}

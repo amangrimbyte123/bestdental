@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Avenue South Orthodontics",
+    "address": "2220 8th Ave S, Nashville, TN 37204",
+    "latitude": 36.129070299999995,
+    "longitude": -86.7776331,
+    "rating": 5,
+    "ratingCount": 400,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.avenuesouthorthodontics.com/",
+    "phoneNumber": "(615) 314-8456",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–12 PM"
+    },
+    "bookingLinks": [
+        "https://www.avenuesouthorthodontics.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXv6BltyYkiPZypYVC7_oXoQfo1eUFkCxClvcIof2G7sPbH8bLZvvlI1SGsNxM_eHozh915HWqHR4uC7JOfj_ebR9HgFPFY4lq4ZwEfA0lZlXAHlsXX_gKD830PQ1LALjl4fFBN4Gl60Y",
+    "cid": "5708246417198733274",
+    "fid": "0x886465d43da55385:0x4f37c3df7386d7da",
+    "placeId": "ChIJhVOlPdRlZIgR2teGc9_DN08"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Advanced Dental Care",
+    "address": "388 Cambridge St, Burlington, MA 01803",
+    "latitude": 42.5245337,
+    "longitude": -71.21996,
+    "rating": 4.8,
+    "ratingCount": 33,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentaldefense.com/",
+    "phoneNumber": "(781) 272-2875",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3AlgocTZIaKA_q9fgh3hd6qtaPEsyq1dBdM6MK5M9D3AC1Df5elQnjlNZF3s6mYxM7A2u0JnXcH-T5vsreKaLuu5cAT7EnGD1jg86NBaWxvecMK5T9_9hVCwfB-vKldWpDGY-Mg",
+    "cid": "6185400180413686451",
+    "fid": "0x89e39f654deecfe3:0x55d6f4b14331e2b3",
+    "placeId": "ChIJ48_uTWWf44kRs-IxQ7H01lU"
+}

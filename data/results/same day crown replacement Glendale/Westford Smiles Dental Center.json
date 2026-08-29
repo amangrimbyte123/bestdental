@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Westford Smiles Dental Center",
+    "address": "270 Littleton Rd Ste 23, Westford, MA 01886",
+    "latitude": 42.5563894,
+    "longitude": -71.4369882,
+    "rating": 5,
+    "ratingCount": 228,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.westfordsmilesdental.com/",
+    "phoneNumber": "(978) 392-2205",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.westfordsmilesdental.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-9y6WDt2_72STruuCMpfEWJmIvIc2lSCm-dlmPPoiuHRyAoCmFhHNrkE7_MZKgOXktx7C6LC_LyanOu-a0L1R5yyRSBLp6FRnEkhqiRXL5QJnWICw1rAQXt2_IZ3kDHNsMYWunVSTPRZO",
+    "cid": "10167440927576617581",
+    "fid": "0x89e396319f3d66d3:0x8d1a01a77af8f26d",
+    "placeId": "ChIJ02Y9nzGW44kRbfL4eqcBGo0"
+}

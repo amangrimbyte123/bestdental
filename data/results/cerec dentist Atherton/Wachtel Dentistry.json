@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Wachtel Dentistry",
+    "address": "608 E Ogden Ave, Geneseo, IL 61254",
+    "latitude": 41.4616644,
+    "longitude": -90.14564089999999,
+    "rating": 4.9,
+    "ratingCount": 214,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.wachteldentistry.com/",
+    "phoneNumber": "(309) 944-5191",
+    "openingHours": {
+        "Thursday": "7 AM–2:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–2:30 PM",
+        "Tuesday": "7 AM–2:30 PM",
+        "Wednesday": "7 AM–2:30 PM"
+    },
+    "bookingLinks": [
+        "https://wachteldentistry.televox.west.com/office/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSIMB1bUlwrocMtIjyUs-KmPNaFzOkc1-65_KVs7tmZJYt_-xLK5-dSJJHcsdswKgPH0dAI7Jp0yk6OUf_WwZ9H2G0yuEcg5CQbenTR162R-VQkcjPJy1CMEjkPfKQ16QGTeWK9A",
+    "cid": "7172264714265472992",
+    "fid": "0x87e20fde17a7580b:0x638900c1e0dcafe0",
+    "placeId": "ChIJC1inF94P4ocR4K_c4MEAiWM"
+}

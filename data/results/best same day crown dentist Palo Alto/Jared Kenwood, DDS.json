@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Jared Kenwood, DDS",
+    "address": "301 Oxford Valley Rd 404 A-B, Yardley, PA 19067",
+    "latitude": 40.2063378,
+    "longitude": -74.8680062,
+    "rating": 5,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.yardleydentalcare.com/",
+    "phoneNumber": "(215) 493-1616",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ybd9JdTmHGyFxGdwiO5ofw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=93.70394&pitch=0&thumbfov=100",
+    "cid": "1059080541547867469",
+    "fid": "0x89c156a952dd6f0f:0xeb29c242b7d2d4d",
+    "placeId": "ChIJD2_dUqlWwYkRTS19KyScsg4"
+}

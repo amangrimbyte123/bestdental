@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Welburn Marisa DDS",
+    "address": "465 S Drake Rd #1216, Kalamazoo, MI 49009",
+    "latitude": 42.2882736,
+    "longitude": -85.6475916,
+    "rating": 4.5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(269) 344-7222",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=G-wWipIxG20u0tNmlmjNGQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=84.55725&pitch=0&thumbfov=100",
+    "cid": "2787073191167186472",
+    "fid": "0x8817770bf305ba81:0x26adac4d0288d628",
+    "placeId": "ChIJgboF8wt3F4gRKNaIAk2srSY"
+}

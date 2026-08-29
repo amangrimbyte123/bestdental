@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Lupi Orthodontics",
+    "address": "471 Garrisonville Rd #101, Stafford, VA 22554",
+    "latitude": 38.4737952,
+    "longitude": -77.43187,
+    "rating": 5,
+    "ratingCount": 295,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.drlupiortho.com/",
+    "phoneNumber": "(540) 720-4178",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–7:30 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.drlupiortho.com/get-in-touch/text-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnF2W8pWgsq9bqLWBgZwjp-RwUs94dKlrlx2MUrhqlPyaA0bxJS068oEzfStG48M572QZuZv6S46Z1_DWcCtuA_DKH_4WB-3lQVel8cLvdsXo7F5g2nWMxKCK1op5KP2dciVhG1",
+    "cid": "18008971002053771345",
+    "fid": "0x89b6ee29b67b2e55:0xf9ecb7b5f3b9c051",
+    "placeId": "ChIJVS57tinutokRUcC587W37Pk"
+}

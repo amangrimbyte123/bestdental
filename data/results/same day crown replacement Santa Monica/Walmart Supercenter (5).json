@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "21000 Western Ave, Olympia Fields, IL 60461",
+    "latitude": 41.5075885,
+    "longitude": -87.6775296,
+    "rating": 3.9,
+    "ratingCount": 4778,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4049-olympia-fields-il/?veh=seo_loc",
+    "phoneNumber": "(708) 898-9115",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5qFMTqvlQw89XP5-gcwI7eO_gkOF1Y_BKTGPPjbyJmUGndHg3isE3L2SxEdpZ1dOJAWw3wtFCVCT0ThaxAA4DWlR6S_24eCMt4-9-ppoH0uyNWlm1gCdZvPeyowNowTdQCoDL",
+    "cid": "4153623437224269232",
+    "fid": "0x880e198db9ecf50d:0x39a4a282627d55b0",
+    "placeId": "ChIJDfXsuY0ZDogRsFV9YoKipDk"
+}

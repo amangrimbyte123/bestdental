@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Jackson Dental",
+    "address": "101 E Kennedy Blvd #300, Tampa, FL 33602",
+    "latitude": 27.946917,
+    "longitude": -82.4590626,
+    "rating": 4.9,
+    "ratingCount": 1415,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://jacksondentaltampa.com/",
+    "phoneNumber": "(813) 686-5748",
+    "openingHours": {
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "8:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://jacksondentaltampa.com/make-appointment/",
+        "https://app.smileviz.com/consult/jacksondental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZMqKgv194h5h8SgTV0sCtGWSVPmR3TN4Sgw-ouiumA2cdqNUeornCM3tWuEevUU9ryYYN3nkqTU7N3hUTKRCJtHF-Zrchrqw-TDio9g6vYMSkv3UfibGg9wl_q5DjGq-tIgE",
+    "cid": "9259998159313923862",
+    "fid": "0x88c2c489558a1a0d:0x80821f43aaad6f16",
+    "placeId": "ChIJDRqKVYnEwogRFm-tqkMfgoA"
+}

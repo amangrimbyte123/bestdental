@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Lindenwood Dentistry",
+    "address": "2048 1st Capitol Dr, St Charles, MO 63301",
+    "latitude": 38.7829705,
+    "longitude": -90.503343,
+    "rating": 4.5,
+    "ratingCount": 393,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lindenwooddentistry.com/?sc_cid=GBP%3AO%3AGP%3A813%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_MzI4MzIyNS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(636) 345-9245",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lindenwooddentistry.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A813%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_MzI4MzIyNS03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs",
+        "https://www.LindenwoodDentistry.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:813:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_MzI4MzIyNS03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs&rwg_token=AE37R_gcyMKsuwxnngvA4EDyLW3q1wFax7B9CdyYtchhk57Gv_cvD7pRmAj2C0K5s5WHLcpViauPRUVUxuAfr5O64Kgrgy_AtwrfEpIa28s9km4VJbWaDgM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEmZXIZYAV5GqAYa1nOFUJAR6w7pMtQLD0YKvUuhndqNnSdSxrMhnWv8LS4PleKzPw9cNtbvLD15ofkYTgovA3ly7CPKTBa2z5BiiwyVnSa3vpgUNo7ZlUuNyCUjaJW73Pcign",
+    "cid": "9893571713120645291",
+    "fid": "0x87df2f192de31b7f:0x894d070e0068b0ab",
+    "placeId": "ChIJfxvjLRkv34cRq7BoAA4HTYk"
+}

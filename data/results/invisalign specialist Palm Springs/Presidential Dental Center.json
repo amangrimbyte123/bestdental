@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Presidential Dental Center",
+    "address": "1501 Presidential Way Ste 14, West Palm Beach, FL 33401",
+    "latitude": 26.7275487,
+    "longitude": -80.0845605,
+    "rating": 4.8,
+    "ratingCount": 77,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://presidentialdentalcenter.com/",
+    "phoneNumber": "(561) 686-8580",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://presidentialdentalcenter.com/request-a-dental-appointment-in-west-palm-beach/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmICS_jqpUOTPu6Qzd2WF1uXJwDhhyHFfT3IV6gKmwp6STMQKVn8VdGVnvqzCOrQwm8rgb9iKhNqR6VufSSVtl3mbbbevNV5XaLdCwG9bB7norPzvRs9sv30rg3sR1S_ROXz7M",
+    "cid": "6619710331021840847",
+    "fid": "0x88d8d608e8f25b73:0x5bddef792c8a51cf",
+    "placeId": "ChIJc1vy6AjW2IgRz1GKLHnv3Vs"
+}

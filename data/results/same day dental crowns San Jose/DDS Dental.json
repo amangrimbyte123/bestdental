@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "DDS Dental",
+    "address": "Plaza Fuentes del Obelisco, Local 5 y 6, San José, San Rafael, 10203, Costa Rica",
+    "latitude": 9.9297203,
+    "longitude": -84.1393173,
+    "rating": 5,
+    "ratingCount": 480,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dentist"
+    ],
+    "website": "http://www.ddsdentalcr.com/",
+    "phoneNumber": "+506 2289 4040",
+    "openingHours": {
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "8 AM–6:30 PM",
+        "Thursday": "8 AM–6:30 PM",
+        "Friday": "8 AM–6:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://calendly.com/ddsdental/15min"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUG-RHU5NyXRBzwY7oBM0eOWbMjAvVf0uajaYqR6QT7yZEi1FVrCKYevYEe7ByjzXlRKsK2kGm42Kj6nu5L--ZTY7xjKo8INq-9mO-ZGgxqaSK_CSFds4QUIwq3F9igQshQMtb",
+    "cid": "17981227705466176669",
+    "fid": "0x8fa0fc87be8b9691:0xf98a275459b9449d",
+    "placeId": "ChIJkZaLvof8oI8RnUS5WVQnivk"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "14065 Abercorn St, Savannah, GA 31419",
+    "latitude": 31.984140699999998,
+    "longitude": -81.1746917,
+    "rating": 3.9,
+    "ratingCount": 648,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/savannah/1910",
+    "phoneNumber": "(912) 925-2667",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBU56NxFXvVRtQioVxO2QrvpSWhebvuttZikovqLwpo4i-HsknI4XSSI18u-RF4DJ9jBYm7CdUkOQaHajyPkVCyu6eEG5NUHmPGzA-VvxMAUmbpiVjWPYZWMQfwa8Aw6J1rHcr",
+    "cid": "1239185135758866222",
+    "fid": "0x88fb0b39d08d53ed:0x11327850c3d9f72e",
+    "placeId": "ChIJ7VON0DkL-4gRLvfZw1B4MhE"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 4,
+    "title": "Beverly Hills Dental Center: Igartua Marilyn.",
+    "address": "1 Regina Blvd, Beverly Hills, FL 34465",
+    "latitude": 28.9181076,
+    "longitude": -82.4680171,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.bhdentalcenter.com/staff",
+    "phoneNumber": "(352) 746-0330",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "7 AM–7 PM",
+        "Sunday": "7 AM–7 PM",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=B4REi5ru7Np8R82DfOtb7w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=83.61881&pitch=0&thumbfov=100",
+    "cid": "6036121161417858994",
+    "fid": "0x88e86c059d228197:0x53c49c372f879fb2",
+    "placeId": "ChIJl4EinQVs6IgRsp-HLzecxFM"
+}

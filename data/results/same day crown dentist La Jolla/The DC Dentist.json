@@ -1,0 +1,40 @@
+{
+    "position": 19,
+    "title": "The DC Dentist",
+    "address": "509 11th St SE, Washington, DC 20003",
+    "latitude": 38.882348,
+    "longitude": -76.991828,
+    "rating": 4.8,
+    "ratingCount": 451,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.thedcdentist.com/?utm_campaign=gmb",
+    "phoneNumber": "(202) 978-5562",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://thedcdentist.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWlIyOGFuqQ7-OLZp5PtyI4KJIWGBE9YAvTNhzmQ36nwvNd8Mr9CnqELb9jSCQMyn-qp-8f-LN_YkjuzeTgm3TsFnOWXMz1Nm_gUB6vL6EtNNT0bY5_DvBRE195hWBpa_QcT6l",
+    "cid": "18311206634046659705",
+    "fid": "0x89b7b9a751dfb933:0xfe1e796aaf209c79",
+    "placeId": "ChIJM7nfUae5t4kReZwgr2p5Hv4"
+}

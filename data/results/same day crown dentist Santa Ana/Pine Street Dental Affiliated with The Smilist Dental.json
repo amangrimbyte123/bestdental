@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Pine Street Dental Affiliated with The Smilist Dental",
+    "address": "138 Pine St #210, Kingston, NY 12401",
+    "latitude": 41.9290181,
+    "longitude": -74.0133662,
+    "rating": 4.7,
+    "ratingCount": 287,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.pinestreetdental.com/",
+    "phoneNumber": "(845) 338-6900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/thesmilist?lid=321574"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSqi10CFnfazRBrPxnsokuaLIddTfZXn-yXOpkz3QGquDsN5Q-dMUfFfNHyIWj1NJerXQ8X4ifu7tZOUynz4OL6zmH6yZ1ym0-otcjSZMa5YvOTErqmWKN3uvqh4yFtFXTMHs",
+    "cid": "1225365427375848418",
+    "fid": "0x89dd0f9c17b1c73b:0x11015f5d2ac83be2",
+    "placeId": "ChIJO8exF5wP3YkR4jvIKl1fARE"
+}

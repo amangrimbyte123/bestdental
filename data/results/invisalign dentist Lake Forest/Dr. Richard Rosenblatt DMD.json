@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Dr. Richard Rosenblatt DMD",
+    "address": "101 N Waukegan Rd Ste 1200, Lake Bluff, IL 60044",
+    "latitude": 42.2770498,
+    "longitude": -87.8754045,
+    "rating": 4.7,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://forestnorthdental.com/",
+    "phoneNumber": "(847) 234-4405",
+    "openingHours": {
+        "Thursday": "7 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nKKcHYWu5n-8CHAA4cOQaw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=271.24625&pitch=0&thumbfov=100",
+    "cid": "4094554349634644752",
+    "fid": "0x880feb2554581247:0x38d2c77cb380eb10",
+    "placeId": "ChIJRxJYVCXrD4gREOuAs3zH0jg"
+}

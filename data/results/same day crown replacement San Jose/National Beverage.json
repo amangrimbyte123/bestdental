@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "National Beverage",
+    "address": "1401 W Roosevelt Rd, Broadview, IL 60155",
+    "latitude": 41.864360999999995,
+    "longitude": -87.8496998,
+    "rating": 4.3,
+    "ratingCount": 287,
+    "type": "Liquor store",
+    "types": [
+        "Liquor store"
+    ],
+    "phoneNumber": "(708) 345-1055",
+    "openingHours": {
+        "Tuesday": "9 AM–1 AM",
+        "Wednesday": "9 AM–1 AM",
+        "Thursday": "9 AM–2 AM",
+        "Friday": "9 AM–2 AM",
+        "Saturday": "9 AM–2 AM",
+        "Sunday": "11 AM–1 AM",
+        "Monday": "9 AM–1 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfoRJTuu1ydrr87YIUpwHjfTYaN5sp_0_vvJIMtFfhiOBXBMNb9zi3SqY2yJiIfcSaqYOOkreiB-YIQFvHOCkqJpqrKwJo-wz_GHJ5IPcMAdF0ckW0XtZVttKMh6J4Wm-ix8rE",
+    "cid": "4759419442564917607",
+    "fid": "0x880e357953c9994f:0x420cdac43b2b6967",
+    "placeId": "ChIJT5nJU3k1DogRZ2krO8TaDEI"
+}

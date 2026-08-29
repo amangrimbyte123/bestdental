@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Clínica Fresh",
+    "address": "Cl. 26 #38-26, La Candelaria, Medellín, La Candelaria, Medellín, Antioquia, Colombia",
+    "latitude": 6.2251031,
+    "longitude": -75.5657729,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://clinicafresh.com/",
+    "phoneNumber": "+57 311 3579782",
+    "openingHours": {
+        "Thursday": "8 AM–6:30 PM",
+        "Friday": "8 AM–6:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM",
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "8 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=573113579782"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbGlX1YmfWQp6j1AlPsI5nAJFftl3BGvkX5RKXJvfKmQdaBO0C3sfA4tq1er5_t55OS4SATOGp9uo8ahLN6UvNXUbW48AYJnUtkhycasnIKjcgrPgb76YwW7PVTJHQZWCvsUdE",
+    "cid": "7704460920815090651",
+    "fid": "0x8e442836fec65c7b:0x6aebbe63330ffbdb",
+    "placeId": "ChIJe1zG_jYoRI4R2_sPM2O-62o"
+}

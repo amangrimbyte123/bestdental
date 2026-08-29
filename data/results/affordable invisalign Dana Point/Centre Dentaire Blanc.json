@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Centre Dentaire Blanc",
+    "address": "5001 Rue Jean-Talon O, Montréal, QC H4P 1W7, Canada",
+    "latitude": 45.4970217,
+    "longitude": -73.6500794,
+    "rating": 4.7,
+    "ratingCount": 310,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.blancdentaire.ca/",
+    "phoneNumber": "+1 514-564-4554",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.progident.com/1197"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpOfrwL8-3jqcah-TSNabJbUkyJBaMXIUUDVsX7Ja0go0-YCRYSvtQQu9UDvApXF_HFl83Ek2y9WLJXRqKqV46rShl7W73WU_lQsXdoDk0F97n7DG-OhP4KxXmSxDA2Jd8SY4",
+    "cid": "11437278586004839251",
+    "fid": "0x4cc919d07abbbac9:0x9eb96046d4001b53",
+    "placeId": "ChIJybq7etAZyUwRUxsA1EZguZ4"
+}

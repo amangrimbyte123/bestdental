@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "2650 Creighton Rd, Pensacola, FL 32504",
+    "latitude": 30.497462799999997,
+    "longitude": -87.1930701,
+    "rating": 3.9,
+    "ratingCount": 7603,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1224-pensacola-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 479-2101",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmQrPo8ETbrliAio3BmZm5BmwCD8z59MAcTO8kSE2uUVmN_9kbRHvk1CVFo5tqb0IThQu4ZZlmlWirwlBZuaVqOGzavmprlUg2uKzyL4GADyvLD1Me_8M8txaJWV5CtwMhR8eCqWE-uTiG",
+    "cid": "6824418398206786359",
+    "fid": "0x8890c027f074ba45:0x5eb5346037c17b37",
+    "placeId": "ChIJRbp08CfAkIgRN3vBN2A0tV4"
+}

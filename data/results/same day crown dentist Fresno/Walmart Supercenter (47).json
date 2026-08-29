@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "2780 John Hawkins Pkwy, Hoover, AL 35244",
+    "latitude": 33.361815799999995,
+    "longitude": -86.8248581,
+    "rating": 3.9,
+    "ratingCount": 4410,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1229-hoover-al/?veh=seo_loc",
+    "phoneNumber": "(205) 733-0303",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLO4wAIerx2HPyio50DLM0N7nydrMTycg8UCfDtv6uihyhDwDgdkjbjZvcQDDVzEa9xB30XUAxDrid-3qQaX1OSji3l7MuhfmxFLeOAAXT-TSLBgWQLHTx_PT1fBQ3ONwxcNOn",
+    "cid": "3372492355628650162",
+    "fid": "0x88892185e015ecb9:0x2ecd7fede0f74eb2",
+    "placeId": "ChIJuewV4IUhiYgRsk734O1_zS4"
+}

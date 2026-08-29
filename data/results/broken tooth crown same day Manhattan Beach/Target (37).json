@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Target",
+    "address": "2003 Broadway Mall, Hicksville, NY 11801",
+    "latitude": 40.771763299999996,
+    "longitude": -73.533029,
+    "rating": 4.1,
+    "ratingCount": 725,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/hicksville/1885",
+    "phoneNumber": "(516) 806-2096",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3UhbfWxEn1_GTQe2xm9XbgbSZUauqsRy2kqGWdfg9jqPdcg12OzVLTUPsJ9nVVtXWsr5dMCggkkIthddfOYxrQIHShSK7m9x-DmgXUrFERH6p7T186oohgULGijG72YMdP0mFQ3SxsB3Q",
+    "cid": "12471649503388507454",
+    "fid": "0x89c2811951f4ac7d:0xad1433254ca61d3e",
+    "placeId": "ChIJfaz0URmBwokRPh2mTCUzFK0"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Provare Chicago",
+    "address": "1523 W Chicago Ave, Chicago, IL 60642",
+    "latitude": 41.8958899,
+    "longitude": -87.6658611,
+    "rating": 4.8,
+    "ratingCount": 6459,
+    "priceLevel": "$50–100",
+    "type": "Italian restaurant",
+    "types": [
+        "Italian restaurant",
+        "Cocktail bar",
+        "Creole restaurant",
+        "Fusion restaurant"
+    ],
+    "website": "https://www.provarerestaurants.com/",
+    "phoneNumber": "(312) 988-0943",
+    "openingHours": {
+        "Tuesday": "5–10 PM",
+        "Wednesday": "5–10 PM",
+        "Thursday": "5–10 PM",
+        "Friday": "4–11 PM",
+        "Saturday": "3 PM–12 AM",
+        "Sunday": "3–8 PM",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.exploretock.com/provarechicago/?utm_source=search&utm_medium=place-actions&utm_content=reservations&rwg_token=AE37R_jwftFWG1NqT589skFy7_Hu9tAXnrL6Kwb-Cx4rEhQgGTOUdrPmYCZlw8TKaxhOQ8mfcZU6wB8FRrcfeDTX3QZ9pIgTqhen0lbFgytB-mHASnt9i6w%3D",
+        "https://www.google.com/maps/reserve/v/dine/c/xS9J08eip-U?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbwaKQVQ6i2HnC-C3DxhLDhfn6FthareKWuCdEPyzzxcyK9GkbvfrAQm7Fz7gGNSSGqSXncFmvTNN6wIWlk8igqEwc1fu3LmPKfxfUeObE7_iNkc4vMiA3mcfWsBT68sLuUiRL",
+    "cid": "9913168737144043367",
+    "fid": "0x880fd3f13957e5b1:0x8992a671b7fa7767",
+    "placeId": "ChIJseVXOfHTD4gRZ3f6t3Gmkok"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "12275 St Charles Rock Rd, Bridgeton, MO 63044",
+    "latitude": 38.753880699999996,
+    "longitude": -90.4256271,
+    "rating": 4,
+    "ratingCount": 1111,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bridgeton/12",
+    "phoneNumber": "(314) 291-0600",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktpwcm02-AteQunpZ4nrUHQowg1rMJuzrmnIPUPfYnSxaqNAFK_u7pVF3BED8-UVRryoTOV3Yu_-3LpH3WvaVOdTL6ChjmC3oSFvF59LONQHn9BfloRzke931VZVOci9wu5dXT",
+    "cid": "14903378409644144225",
+    "fid": "0x87df3194043317ff:0xced36fb3bc10b661",
+    "placeId": "ChIJ_xczBJQx34cRYbYQvLNv084"
+}

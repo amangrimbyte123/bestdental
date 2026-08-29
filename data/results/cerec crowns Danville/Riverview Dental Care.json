@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Riverview Dental Care",
+    "address": "4035 Riverside Dr #111, Danville, VA 24541",
+    "latitude": 36.5798807,
+    "longitude": -79.4337991,
+    "rating": 4.6,
+    "ratingCount": 34,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.riverviewdental-va.com/",
+    "phoneNumber": "(434) 793-2045",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgm5c38nhOs0gNvODiSuiEtz62hiGZECJ1zkDZ6cD6rEVzhaMP_u_vVW8icEyleI7eKEa3UHwp6eS_bETk64pAQljrIymUABimCyal40ISiOmA3a274BTYuesZfbBDKDIhIw3BWA",
+    "cid": "7541745218708858721",
+    "fid": "0x8852b336dd2093c9:0x68a9a9518ba46761",
+    "placeId": "ChIJyZMg3TazUogRYWeki1GpqWg"
+}

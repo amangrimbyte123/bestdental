@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Livy Dental",
+    "address": "76 Livingston Ave, New Brunswick, NJ 08901",
+    "latitude": 40.491081799999996,
+    "longitude": -74.44599079999999,
+    "rating": 4.9,
+    "ratingCount": 245,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.livydental.com/",
+    "phoneNumber": "(732) 296-1010",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.livydental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluaI8fAQ9qTQ4YmZbRAJNoJHIBcau6PpeCvyT1hwJS3dA0fBJPceRWwf4r027UKRSOhzx9AO_-Yrje4ZxFP_rwTgmUfdHEg7ojFm2b_ijSnmggCdQGsmsnQvR2KjtmNjOMVomUzQ",
+    "cid": "16780139973075040975",
+    "fid": "0x89c3c5e137f959b3:0xe8df086688787acf",
+    "placeId": "ChIJs1n5N-HFw4kRz3p4iGYI3-g"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Jen Orthodontics",
+    "address": "702 Country Club Dr, Conway, SC 29526",
+    "latitude": 33.8672174,
+    "longitude": -79.0502313,
+    "rating": 4.8,
+    "ratingCount": 67,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.drjenortho.com/",
+    "phoneNumber": "(843) 488-2526",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_52YttUIerb_czNMOh9zZ41bJxmdQunoU1ubLstryhRFQKN1z6uDI-MIcAqlrsfLvC-4QuRsYeKZQrE09ocBYuODqH1DgqgJEJcF4ojFoAIOlaKo-0ULyIdF2sS5rbC08j3ef",
+    "cid": "7492401822718592008",
+    "fid": "0x89000d13068496bf:0x67fa5bc2e5a18408",
+    "placeId": "ChIJv5aEBhMNAIkRCISh5cJb-mc"
+}

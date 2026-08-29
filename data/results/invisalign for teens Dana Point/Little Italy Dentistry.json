@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Little Italy Dentistry",
+    "address": "564 College St, Toronto, ON M6G 1B1, Canada",
+    "latitude": 43.6557181,
+    "longitude": -79.41246459999999,
+    "rating": 4.8,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://littleitalydentistry.ca/general-dentistry/",
+    "phoneNumber": "+1 647-692-7739",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.ca/online-schedule/index.html?realm=smyl&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1e2WY2eJYUV7AwwC7RDdgWKuzAuVJQj6ZDiiSGsEr0KZt2Yvd0xmkabdWjlwNT2yOoAYUIsX_w-n_vO6fMScy4qVO1P1yGpu3hcfUfw7M8TX0Ur13GTQwvYsXTCtEnmcXa_-k",
+    "cid": "11039809346841181232",
+    "fid": "0x882b34ee8856890b:0x9935481c0a817c30",
+    "placeId": "ChIJC4lWiO40K4gRMHyBChxINZk"
+}

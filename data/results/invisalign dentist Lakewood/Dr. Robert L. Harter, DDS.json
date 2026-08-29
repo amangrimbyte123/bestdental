@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Dr. Robert L. Harter, DDS",
+    "address": "18224 Detroit Ave, Lakewood, OH 44107",
+    "latitude": 41.483944199999996,
+    "longitude": -81.8247688,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(216) 226-3880",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=P9SjcnZrJSo_Dqiw1YMqNg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=327.8737&pitch=0&thumbfov=100",
+    "cid": "5885146238864447281",
+    "fid": "0x8830f289993e1059:0x51ac3d52cabdd731",
+    "placeId": "ChIJWRA-mYnyMIgRMde9ylI9rFE"
+}

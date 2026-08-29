@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "1601 Rinehart Rd, Sanford, FL 32771",
+    "latitude": 28.802471399999998,
+    "longitude": -81.3280843,
+    "rating": 4.1,
+    "ratingCount": 7421,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3207-sanford-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 321-1540",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkq-3vBwWjgJu0n83awKOroAVbUpSkyviLIfiJ_4BkE88aQoniPD_XB5yfusKnbz-TLmODAytFB3xmNc-5Dx_0J9OF-M_B8WCKA-eNSPSnh0Rnsho_PEbAOUb3iJ9DOASbpI96AJg",
+    "cid": "9027461678442242504",
+    "fid": "0x88e7128557de4325:0x7d47fc91270061c8",
+    "placeId": "ChIJJUPeV4US54gRyGEAJ5H8R30"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "Chattanooga Dental Studio",
+    "address": "104 Jordan Dr, Chattanooga, TN 37421",
+    "latitude": 35.046460599999996,
+    "longitude": -85.16327989999999,
+    "rating": 4.9,
+    "ratingCount": 556,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Emergency care service",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://dentistinchattanooga.com/",
+    "phoneNumber": "(423) 899-9530",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/cds?rwg_token=AE37R_hLdEiPPV0-KS2An4NYcsV1PAdYfa6Y47-feKvN8z6XQvG8RwUMlDZktd8nf6vHD2C8nM5oO_hyFwcGaTcktKvI9gjuiw%3D%3D",
+        "https://dentistinchattanooga.com/contact/?utm_source=google&utm_medium=organic&utm_campaign=gbp-appt"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljfJlBIZEIGvAMUcFDjLfNW-fHeB1KrIvBW-De1LIbCidpjD2ST8C2v0S7mEZQhHeSHeRpmUh4oF6cNXMt2SjPqokJRoDUDOZVuzh2v2xhMGpvaJ01X3KQJAJDZ6oD9ZCI_dLC",
+    "cid": "9318402239874709645",
+    "fid": "0x8860639159c7f9bb:0x81519d7755efb88d",
+    "placeId": "ChIJu_nHWZFjYIgRjbjvVXedUYE"
+}

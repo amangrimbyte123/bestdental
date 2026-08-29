@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "The Sunrise Dentist",
+    "address": "7800 W Oakland Park Blvd Ste E-112, Sunrise, FL 33351, United States",
+    "latitude": 26.1656718,
+    "longitude": -80.2546804,
+    "rating": 4.9,
+    "ratingCount": 385,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.drdeesdentaloffice.com/",
+    "phoneNumber": "+1 954-749-2600",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2IstEl0wU9AnQIoWAVY3tQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=7.295445&pitch=0&thumbfov=100",
+    "cid": "25594980397550660",
+    "fid": "0x88d906134c0f5f37:0x5aee7fc2a10c44",
+    "placeId": "ChIJN18PTBMG2YgRRAyhwn_uWgA"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Prime & Pearl",
+    "address": "4949 Celebration Pointe Ave Ste 70, Gainesville, FL 32608",
+    "latitude": 29.6247276,
+    "longitude": -82.395865,
+    "rating": 4.3,
+    "ratingCount": 500,
+    "type": "Steak house",
+    "types": [
+        "Steak house"
+    ],
+    "website": "http://primeandpearl.com/",
+    "phoneNumber": "(352) 554-6276",
+    "openingHours": {
+        "Thursday": "4–9 PM",
+        "Friday": "4–10 PM",
+        "Saturday": "4–10 PM",
+        "Sunday": "4–9 PM",
+        "Monday": "Closed",
+        "Tuesday": "4–9 PM",
+        "Wednesday": "4–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.primeandpearl.com/reservations",
+        "https://www.opentable.com/restaurant/profile/1173244?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/am_DVn5Oa14?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTR-Bpo_gX4BiGROymUoWCWQzYrcmPnNE4gi0HaQKHHEB24jx06x6EWvgkzKEHGK5LsFNF7nfh6Q3KXpIXf9PSxpJlQOALHUa67pBiKsGoj7G8xAbnenhox_a6O-FKQQeXLECcng",
+    "cid": "8108016077848619305",
+    "fid": "0x88e8bcd111005193:0x708575aa2952a929",
+    "placeId": "ChIJk1EAEdG86IgRKalSKap1hXA"
+}

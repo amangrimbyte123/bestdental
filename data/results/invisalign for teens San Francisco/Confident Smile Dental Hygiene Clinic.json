@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Confident Smile Dental Hygiene Clinic",
+    "address": "532 Postridge Dr, Oakville, ON L6H 7T2, Canada",
+    "latitude": 43.4901396,
+    "longitude": -79.7153711,
+    "rating": 5,
+    "ratingCount": 21,
+    "type": "Dental hygienist",
+    "types": [
+        "Dental hygienist"
+    ],
+    "phoneNumber": "+1 905-257-4257",
+    "openingHours": {
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Td8N-ZqIvRYHg2yyOnpVqw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=30.957308&pitch=0&thumbfov=100",
+    "cid": "11557358265460651099",
+    "fid": "0x882b42c7d07a245d:0xa063fc1be2b4f45b",
+    "placeId": "ChIJXSR60MdCK4gRW_S04hv8Y6A"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Alba Dental Centre",
+    "address": "551 Oxford St W #104, London, ON N6H 0H9, Canada",
+    "latitude": 42.9843346,
+    "longitude": -81.2924815,
+    "rating": 4.9,
+    "ratingCount": 814,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://albadental.ca/",
+    "phoneNumber": "+1 519-777-2020",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://albadental.ca/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkG5GOO48KRcgIQ0KXTW4iDMOOV6_c6rgMV_Lp1GRky8Bw12xSV06ZhteY4Fup27BFvJOZdhQlBaYu-4G2STVTWzEOVYjiLJJrkKs39qGyF4q1Rq-yDrbbAdcnNz4LFrtsDIDQ",
+    "cid": "2545666243701059714",
+    "fid": "0x882ef1cc6c16aca1:0x235405f60c813082",
+    "placeId": "ChIJoawWbMzxLogRgjCBDPYFVCM"
+}

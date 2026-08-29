@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Style Painting Corp",
+    "latitude": 26.3974254,
+    "longitude": -80.4482804,
+    "rating": 5,
+    "ratingCount": 182,
+    "type": "Painting",
+    "types": [
+        "Painting",
+        "Service establishment",
+        "Painter"
+    ],
+    "website": "https://www.stylepaintingcorp.com/",
+    "phoneNumber": "(561) 558-2876",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlP65gn3DD27DobfF9_ETtNAw9pIxJpmItYqLXxZA9SL_DEiHRC9YXvuDVmvi7EHzrnruehKzk0UFf_mmcJql4H1dU2awHmyxWS5Lx5msnDgXkEusSYlXiOPR8Sn_WzXRiAPQ0y0Q2QQh3D",
+    "cid": "2940398712331822346",
+    "fid": "0x88d91b943c36420b:0x28ce650cca8de50a",
+    "placeId": "ChIJC0I2PJQb2YgRCuWNygxlzig"
+}

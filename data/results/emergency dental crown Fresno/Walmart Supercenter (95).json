@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "303 Market Dr, Emporia, VA 23847",
+    "latitude": 36.7074238,
+    "longitude": -77.5445663,
+    "rating": 3.9,
+    "ratingCount": 2311,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2805-emporia-va/?veh=seo_loc",
+    "phoneNumber": "(434) 336-9269",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQnkaQtmeMjODamRb8cnT2kgrYUDaF1XBAX2NITwXaaNGdZCH8stf05R5c3yHEzgpnA-lefLWK-x_5BZvdUmraaauWSSZD0HD6z-CKW969AIs-G1jKt6r46Zp7pssT7N8J9Un_",
+    "cid": "16240804771793554492",
+    "fid": "0x89b1de3e7aabb19b:0xe162ede479394c3c",
+    "placeId": "ChIJm7Grej7esYkRPEw5eeTtYuE"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Clinique Dentaire HoMa",
+    "address": "4514 Rue Sainte-Catherine E, Montréal, QC H1V 1Y5, Canada",
+    "latitude": 45.552865999999995,
+    "longitude": -73.53245799999999,
+    "rating": 4.8,
+    "ratingCount": 251,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.cliniquedentairehoma.com/",
+    "phoneNumber": "+1 514-439-2431",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.cliniquedentairehoma.com/nous-joindre/rdv-prendre-un-rendez-vous/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWliubtvdpzm4lOOs5NBEWfHKp_qb6A1DnZ1rgkGqsId5-x2pDZHxmhwIF2mtzckGeLcn932xOvY0xinHrcSv7AxD5wBOIwBtPo0qNrISnhYue997GeobsExhs1VoIPMC8BvL5ZclA",
+    "cid": "4116136901595450224",
+    "fid": "0x4cc91c799df13d01:0x391f74b42a794b70",
+    "placeId": "ChIJAT3xnXkcyUwRcEt5KrR0Hzk"
+}

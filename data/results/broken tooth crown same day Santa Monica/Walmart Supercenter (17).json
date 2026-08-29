@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "2501 US-130, Cinnaminson, NJ 08077",
+    "latitude": 40.0076217,
+    "longitude": -74.9807739,
+    "rating": 4.1,
+    "ratingCount": 4052,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2871-cinnaminson-nj/?veh=seo_loc",
+    "phoneNumber": "(856) 303-2119",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1njtOfXkVd2Gqn3ZtZBPapv5AMk5mfeYrkL82QNqQer1KJyKqQfQiSNga4TfbKlkFoyS4CV_G1M73cews0LLyfQDZ4pOs-7yhWuMmpMuU-uf-OumG4672A-1OUiJOQcFudDg",
+    "cid": "2156349786206088614",
+    "fid": "0x89c6b52e49b2c2b3:0x1dece4b4aa4dada6",
+    "placeId": "ChIJs8KySS61xokRpq1NqrTk7B0"
+}

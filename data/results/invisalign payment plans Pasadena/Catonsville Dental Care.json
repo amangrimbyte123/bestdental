@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Catonsville Dental Care",
+    "address": "616 Frederick Rd, Catonsville, MD 21228",
+    "latitude": 39.2726543,
+    "longitude": -76.7304549,
+    "rating": 5,
+    "ratingCount": 3433,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.catonsvilledentalcare.com/",
+    "phoneNumber": "(410) 747-1115",
+    "openingHours": {
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm30awwAaKp57Y4YIPRZ0NSjr-u9LdS2Y9xCHjK8gQn6PAJ4zv-4KdyAptFPr3rjkFfdPN9MyVIjyoErbKzgte2vuwv9kch5v1OXtekKXahzb02GUJS6zOcKBPZy7HVDTzjm9hc",
+    "cid": "17334813451323646479",
+    "fid": "0x89c81c26456784e7:0xf091a0fd7dcf220f",
+    "placeId": "ChIJ54RnRSYcyIkRDyLPff2gkfA"
+}

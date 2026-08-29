@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Dr. Daniel Gross",
+    "address": "26125 Woodward Ave, Huntington Woods, MI 48070",
+    "latitude": 42.484161799999995,
+    "longitude": -83.15448479999999,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://yoursmileorthodontics.com/doctors/meet-dr-daniel-gross/",
+    "phoneNumber": "(248) 607-3256",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "11:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IZrlZQLdsz1IpUSAc-O5Hw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=239.21591&pitch=0&thumbfov=100",
+    "cid": "7153669592720855982",
+    "fid": "0x8824cf4938930dcf:0x6346f097c2a3d3ae",
+    "placeId": "ChIJzw2TOEnPJIgRrtOjwpfwRmM"
+}

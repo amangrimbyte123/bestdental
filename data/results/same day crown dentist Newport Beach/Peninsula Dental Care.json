@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Peninsula Dental Care",
+    "address": "12821 Jefferson Ave, Newport News, VA 23608",
+    "latitude": 37.1404766,
+    "longitude": -76.5222136,
+    "rating": 4.9,
+    "ratingCount": 1168,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://newportnewsva.dentist/",
+    "phoneNumber": "(757) 874-7155",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://newportnewsva.dentist/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUdprad1IvD6By-r9syZOkhKatmQ7uJ7QtmNGXE4UEoQbXPoHCVJ2l3Wz5iwkW2pu8hftK5pmEJ48hOucXxPp774elosPuJVkHYyrgz-Z-xunf_WisyFgbtzssO7EybxAH8qsD",
+    "cid": "11990466045979466595",
+    "fid": "0x89b07ec1b701979f:0xa666b15731fd1b63",
+    "placeId": "ChIJn5cBt8F-sIkRYxv9MVexZqY"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Port Stanley Dentistry",
+    "address": "286 Bridge St, Port Stanley, ON N5L 1C3, Canada",
+    "latitude": 42.665677599999995,
+    "longitude": -81.21222759999999,
+    "rating": 5,
+    "ratingCount": 82,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.portstanleydentistry.org/",
+    "phoneNumber": "+1 226-658-2891",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "9 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.portstanleydentistry.org/contact-info"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmiI37nQiAWnhdk806-GgzliWe3ze51h_dFZJ8Y_kG2erkoGoI0tSpz4F-RILYf0AXCmdG80aIu3PAbv21LV_EP4FTlf8eBgfKfEdQlxATOy9-XsL49MW6Lt3RCBkJ5Ymr967eD",
+    "cid": "5053909012789969733",
+    "fid": "0x882e43c702c3e889:0x462317786a7dc345",
+    "placeId": "ChIJiejDAsdDLogRRcN9angXI0Y"
+}

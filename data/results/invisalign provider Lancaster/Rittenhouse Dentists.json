@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Rittenhouse Dentists",
+    "address": "711 W Lancaster Ave, Bryn Mawr, PA 19010",
+    "latitude": 40.020173,
+    "longitude": -75.31351599999999,
+    "rating": 4.7,
+    "ratingCount": 175,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://rittenhousedentists.com/",
+    "phoneNumber": "(610) 520-9600",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.appointnow.com/?P=4888&O=117&PT=0&campaignID&rwg_token=AE37R_h6shBrBQ_m_e7Uf0zp-61SuLSMvWiaDVhldFJ2qZW41I2aFyYVlwZOcDkV28qGSm4oRg5uh4_LtXooFXQLAcPYgGRKhb69uI2n1gAOfxAOFJ4lkUQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTc29HpGyDvewSVU6bFK8VbuMJh9T6-djYqlVDOAj8w7Ld2X9OkyTAO82uCrdhYyqZ1Oy6Vr6W4rujAxadeKsPOHHAiSezz7OmgeuUckmYhby37J3fvJI0niK23jECLEhPk93yb7m8ozo",
+    "cid": "5475721816013302838",
+    "fid": "0x89c6bf98f43c3633:0x4bfdabfae4546c36",
+    "placeId": "ChIJMzY89Ji_xokRNmxU5Pqr_Us"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "PanCare Dental",
+    "address": "403 E 11th St, Panama City, FL 32401",
+    "latitude": 30.1680964,
+    "longitude": -85.6553364,
+    "rating": 2.9,
+    "ratingCount": 145,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Community health center",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://pancarefl.org/",
+    "phoneNumber": "(850) 767-3350",
+    "openingHours": {
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "8 AM–12 PM, 1–5 PM",
+        "Saturday": "8 AM–12 PM, 1–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM",
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm59cox0sCN-tshJxAO5ncLPNS1G6c7rH_DCIXwIzeJEwfwTHbZQrSrloYKdpoxiAk7lxruXaw9C6dJEV6JINdyudApUMeyvjjqnjr3xxr-SWvpamgZIRUYMTYE5oLOgxcOLJtOng",
+    "cid": "18204950970663483761",
+    "fid": "0x8893816561e4d555:0xfca4fa742fccb971",
+    "placeId": "ChIJVdXkYWWBk4gRcbnML3T6pPw"
+}

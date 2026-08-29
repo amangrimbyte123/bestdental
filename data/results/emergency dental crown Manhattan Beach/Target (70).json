@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "250 Crockett Blvd, Merritt Island, FL 32953",
+    "latitude": 28.3862608,
+    "longitude": -80.70515499999999,
+    "rating": 4.3,
+    "ratingCount": 726,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/merritt-island/1053",
+    "phoneNumber": "(321) 452-1014",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSnY0MlVaPQQbfkSmagybH1P7m6KBypw7HsXNp3sWl0ViaVvmP4dwHSDBt7TaIFdR47BozlXgh0Ai754TrbaPU9KsxK_yJwns5B8_ufzQP09sOrk4x2IitvWrRgHEIWuD_LptK",
+    "cid": "14457075267603581588",
+    "fid": "0x88e0a99116019783:0xc8a1d95be898ca94",
+    "placeId": "ChIJg5cBFpGp4IgRlMqY6FvZocg"
+}

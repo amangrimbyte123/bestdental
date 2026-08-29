@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "High Country Dentistry",
+    "address": "895 State Farm Rd Unit 302, Boone, NC 28607",
+    "latitude": 36.2036023,
+    "longitude": -81.6562038,
+    "rating": 4.9,
+    "ratingCount": 696,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.highcountrydentistry.com/",
+    "phoneNumber": "(828) 386-1033",
+    "openingHours": {
+        "Thursday": "7:30 AM–6:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "7:30 AM–6:30 PM",
+        "Wednesday": "7:30 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.highcountrydentistry.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnScRQlgsDIP7hp0Kowbloa6Ab9inuof-biLC9aRbxouvhT0Ui4ssEl2fwHXrNEZu4DeuaVCjsvXidIeF48yRjsfGICDxAyuWjKPNbDhRjIXiiXgKONb80RfHMaJ3LXo6ICH_Hi",
+    "cid": "3991243320433747956",
+    "fid": "0x8850fa4f1095dca7:0x3763bea7469aa7f4",
+    "placeId": "ChIJp9yVEE_6UIgR9KeaRqe-Yzc"
+}

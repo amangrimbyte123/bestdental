@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "801 Meacham Rd, Elk Grove Village, IL 60007",
+    "latitude": 42.0015678,
+    "longitude": -88.0436859,
+    "rating": 4,
+    "ratingCount": 4399,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1897-elk-grove-village-il/?veh=seo_loc",
+    "phoneNumber": "(847) 584-7080",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjsVNgTDg_hIinXbRL3MXEEQ9jyHdxGxircx1j3Wp-wTlNZ2gJO0LGSNp6ZUWwyDt5QCdBNA-21hnN9zTnrqZjnyvq5WH2j8ejoRPKSen7pB0HwycTyyADFET7z91L-Bf0XVh0",
+    "cid": "9058452241154068772",
+    "fid": "0x880fae6732dfc53b:0x7db61651d0d45124",
+    "placeId": "ChIJO8XfMmeuD4gRJFHU0FEWtn0"
+}

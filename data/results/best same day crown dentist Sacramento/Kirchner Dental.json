@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Kirchner Dental",
+    "address": "1706 Williamsburg Dr, Jeffersonville, IN 47130",
+    "latitude": 38.3242435,
+    "longitude": -85.7417285,
+    "rating": 4.9,
+    "ratingCount": 1268,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.jeffersonvillesmiles.com/",
+    "phoneNumber": "(812) 913-6093",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/kirchner-dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5UEB0jfFqXai-uAf8uCm1JVbrpLAwlSFMR2Y7GxSy05CVZVLvhE8dNY7M78jit8njzIUHFDkwkT6X4guX_ozAQ7CTRkJ4zqh2BbPk70E28FOT1o7mJCllrwfdUfRD_rieaDku",
+    "cid": "15955463837759238702",
+    "fid": "0x88697189932908a9:0xdd6d31d3243af22e",
+    "placeId": "ChIJqQgpk4lxaYgRLvI6JNMxbd0"
+}

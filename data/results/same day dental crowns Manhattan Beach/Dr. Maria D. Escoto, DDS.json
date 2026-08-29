@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Dr. Maria D. Escoto, DDS",
+    "address": "2895 Collins Ave, Miami Beach, FL 33140",
+    "latitude": 25.8045676,
+    "longitude": -80.1250711,
+    "rating": 3.7,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.sobedentist.com/about-us/",
+    "phoneNumber": "(305) 676-9474",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.sobedentist.com/book-appt/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk8AiQc2XKIvVCsYFFIDGl2DcQ42B_J5CO2hoB5qy98B8tNpJ6idk950OJx-S6OIBBzPwv7fW9vekNgTzSsZQMBZGnGuDayPJDTuOOpSNP_E2_YH_H4qIgxNI6HSuLHnOt1puv",
+    "cid": "8909543813691810775",
+    "fid": "0x88d9b3614f21e961:0x7ba50ee4cde123d7",
+    "placeId": "ChIJYekhT2Gz2YgR1yPhzeQOpXs"
+}

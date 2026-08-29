@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Atlantic Dentistry - Bartram Park",
+    "address": "13920 Old St Augustine Rd Ste 103, Jacksonville, FL 32258",
+    "latitude": 30.1413415,
+    "longitude": -81.5464484,
+    "rating": 4.9,
+    "ratingCount": 749,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://atlanticdentistrybartram.com/",
+    "phoneNumber": "(904) 425-8281",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/bartram?rwg_token=AE37R_hpwYVVabtXDy4eUwnnASf_NsE2iA5F6RBNtIuEJRkPuTQn7HEYgBDXE1K5Zc1d45JiFZwmy7GYToWHIvCQRFec4Y_LqzfK5KNLzwIA05OUQq2T1Co%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbggwAXRhQTLl5ux8nZRCp80FbVDPu1khp5G5BlhB0G-H7_jt1l22Sb2V9ULFJPmYOzOyphffURJl9cls_nde5IvvtVazUXkKhaKK2knKPlKAveq_FR7FaYxnlS_4RG-ICWP7dAg",
+    "cid": "656501622437635978",
+    "fid": "0x88e5cd9a514b6363:0x91c5cbf4fdce78a",
+    "placeId": "ChIJY2NLUZrN5YgRiufcT79cHAk"
+}

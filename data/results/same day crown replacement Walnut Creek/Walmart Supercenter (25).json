@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "5571 W Hillsboro Blvd, Coconut Creek, FL 33073",
+    "latitude": 26.3187993,
+    "longitude": -80.20040829999999,
+    "rating": 4.2,
+    "ratingCount": 5214,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1916-coconut-creek-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 426-6101",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6bsn7Ie45XkSr-pjntfb5S4CcAbrnt2O_qw2f8CTtKhJxmyvC_OofnBA5P3399ZUbhwrZ6pW6hwUDrT55SoWo8npx0GO6E_raJL44thf1TlDnqlwxoUgDJFSxEHfYkLAvWLUO",
+    "cid": "13214906313207260517",
+    "fid": "0x88d91b77e7983983:0xb764c746bac92565",
+    "placeId": "ChIJgzmY53cb2YgRZSXJukbHZLc"
+}

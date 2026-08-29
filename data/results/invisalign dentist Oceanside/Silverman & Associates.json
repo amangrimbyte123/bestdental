@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Silverman & Associates",
+    "address": "2592 Merrick Rd, Bellmore, NY 11710",
+    "latitude": 40.6625187,
+    "longitude": -73.5297339,
+    "rating": 4.9,
+    "ratingCount": 778,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drsilvermanassociates.com/",
+    "phoneNumber": "(516) 781-9700",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.drsilvermanassociates.com/appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4CDnzXjFzbXjBVZf3xO2V90__4sr28yEySxrO9q4CfN2iyU6_FcxBBf9olTcQHuHLpCHiUcbO5UawRlgiJ4W-2L9H0R4QnpUePAaKHKfsvly6gY-Xo46kVrIyvFDVmJ1b6dllZLhRICL6",
+    "cid": "14841360422904680815",
+    "fid": "0x89c27ec5d4d36809:0xcdf71aabf6c6516f",
+    "placeId": "ChIJCWjT1MV-wokRb1HG9qsa980"
+}

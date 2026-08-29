@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Lowe's Home Improvement",
+    "address": "189 Hannafords Dr, South Burlington, VT 05403",
+    "latitude": 44.4411294,
+    "longitude": -73.2144327,
+    "rating": 3.8,
+    "ratingCount": 1008,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Building materials supplier",
+        "Flooring store",
+        "Furniture store",
+        "Garden center",
+        "Hardware store",
+        "Outdoor furniture store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.lowes.com/store/VT-South-Burlington/1913?cm_mmc=lod-_-c-_-lcl-_-awr-_-yxt-_-go-_-1913-_-na-_-0-_-0&y_source=1_MTE4NDA1NS03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(802) 318-9052",
+    "description": "Home improvement chain for appliances & gardening supplies, plus tools & hardware.",
+    "openingHours": {
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "6 AM–10 PM",
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnF2KIZ1t5T23sUnZMoUDWRIUFCF0PL2sUivruo1UAdMSCRYgvKfVsTFKO90blCS7kQURS_ZRHvPLp1UhsL8q81DAOkFMo1IUK8eMCTQchoG2bGSugbsvfBPKinSFXHdydLrPlqS81da8I9",
+    "cid": "3861116762610559235",
+    "fid": "0x4cca7b91170c7a17:0x3595713d0fb56903",
+    "placeId": "ChIJF3oMF5F7ykwRA2m1Dz1xlTU"
+}

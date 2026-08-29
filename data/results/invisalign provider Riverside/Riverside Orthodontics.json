@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Riverside Orthodontics",
+    "address": "1171 E Putnam Ave #2c, Riverside, CT 06878",
+    "latitude": 41.041599399999996,
+    "longitude": -73.5813663,
+    "rating": 4.9,
+    "ratingCount": 120,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://riversideortho.net/",
+    "phoneNumber": "(203) 698-0045",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "12–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://riversideortho.net/our-office/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxjIp0b3qOIhyMdfVZK3fA8uff6GYgDUEiKM2fjEDVaP3gLSZUXSRn2X5drqM8rzYhBI7zhUbaA_tBJD83nO3D_Bm0xh8qJ-hJ-aMRbO3YxhqN9t8NHVIB4H_110_8f_OxWo2NYw",
+    "cid": "15240114267652363822",
+    "fid": "0x89c298bd382af41f:0xd37fc32e4bc8162e",
+    "placeId": "ChIJH_QqOL2YwokRLhbISy7Df9M"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "7701 S Raeford Rd, Fayetteville, NC 28304",
+    "latitude": 35.0247837,
+    "longitude": -79.0533827,
+    "rating": 4,
+    "ratingCount": 5190,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3595-fayetteville-nc/?veh=seo_loc",
+    "phoneNumber": "(910) 864-6575",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHomVVeyWrzmuZ9G82_Ntkh10Wc3OYG_Kqtxewz10lyI75tILNQ1tsOefJa08W5c7TeoI-SkOq7nnxnbe_umnZko5cs62R_zKvcxjqUezR7rO82RW532chPDS_4W7Htk2OvdRlwiWDtO0",
+    "cid": "16710277950503621815",
+    "fid": "0x89ab3e52a155d5a5:0xe7e6d542d9cf94b7",
+    "placeId": "ChIJpdVVoVI-q4kRt5TP2ULV5uc"
+}

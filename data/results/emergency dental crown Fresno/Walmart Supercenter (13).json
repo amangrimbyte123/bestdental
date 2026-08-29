@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "2400 Harding Hwy, Lima, OH 45804",
+    "latitude": 40.7291145,
+    "longitude": -84.0598449,
+    "rating": 3.9,
+    "ratingCount": 4011,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3206-lima-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 222-4466",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoF6_AOPCo6c7qkZysqVBNRK--WKwTnvgCJ3os150idWjCLGp4ovfKbqNyv8YO2h4yPgiFZfxQ0kg_Ip7fFj0deJZ2q4o8kemBXNlSn0EHJMDaKtxZkEtXBzRw4YugforwdYiv",
+    "cid": "3432384396301108196",
+    "fid": "0x883eedd4b7ca783f:0x2fa2476c421f03e4",
+    "placeId": "ChIJP3jKt9TtPogR5AMfQmxHoi8"
+}

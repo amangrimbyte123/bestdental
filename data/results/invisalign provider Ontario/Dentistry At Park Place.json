@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Dentistry At Park Place",
+    "address": "3 Singer Ct, North York, ON M2K 0B6, Canada",
+    "latitude": 43.769404099999996,
+    "longitude": -79.37052589999999,
+    "rating": 4.8,
+    "ratingCount": 206,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://toothology.com/",
+    "phoneNumber": "+1 647-905-0384",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://toothology.com/new-patients/#request-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAT40QB4DlvUuCjrgqJfS8C2focskzro93PpFw2mseVbjy7ldH-NzcwiYgnvFC1_6bbKlVtbRZxKFQV0omCQpoavIGwZ6zhMHmnt8YkhG1o4Ed3FwQppYUKUMvdwjtkkULN31OhA",
+    "cid": "14849949563113558530",
+    "fid": "0x89d4d2b79809eec7:0xce159e7301d9d202",
+    "placeId": "ChIJx-4JmLfS1IkRAtLZAXOeFc4"
+}

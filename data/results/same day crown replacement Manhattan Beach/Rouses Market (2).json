@@ -1,0 +1,34 @@
+{
+    "position": 14,
+    "title": "Rouses Market",
+    "address": "4500 Tchoupitoulas St, New Orleans, LA 70115",
+    "latitude": 29.916614499999998,
+    "longitude": -90.10289,
+    "rating": 4.4,
+    "ratingCount": 1631,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Butcher shop",
+        "Deli",
+        "Liquor store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.rouses.com/",
+    "phoneNumber": "(504) 896-7910",
+    "description": "Supermarket chain offering produce, meat & seafood, plus grab-&-go dinners & beer.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmv7aAvWJyzIlls_vgZJz7mmt-FGl6g-VBAdr7DtFSqohUO2nVkxWWjj8IpaysMIvm1BcmkJHpI_GZRvPvJniuSXmVl2-U2qQsJ1v46WbZi-bys1_RnOHirTcyuERAFiNBjqy3L5tQXUOc",
+    "cid": "6908900720929627275",
+    "fid": "0x8620a4500692cb05:0x5fe15899cb735c8b",
+    "placeId": "ChIJBcuSBlCkIIYRi1xzy5lY4V8"
+}

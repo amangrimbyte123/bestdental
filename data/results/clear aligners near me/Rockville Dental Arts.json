@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Rockville Dental Arts",
+    "address": "1403 Research Blvd A-5, Rockville, MD 20850",
+    "latitude": 39.0903967,
+    "longitude": -77.1770925,
+    "rating": 4.9,
+    "ratingCount": 909,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://rockvilledentalarts.com/",
+    "phoneNumber": "(301) 888-6631",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://rockvilledentalarts.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk7A9tYb1cqE49Jiedx09TQ8Fnlrh-RLaye-qk0hTLZJDslirCecAtCCuvp8Gwz_yurrj0nDALLcjupx2Cei4q664_qKrwLCuIGi_7Krt8ouWnNpMLuQr0R320l0DyVz6ka50n",
+    "cid": "7759338332334269128",
+    "fid": "0x89b7cd418021c63f:0x6baeb51a3edb22c8",
+    "placeId": "ChIJP8YhgEHNt4kRyCLbPhq1rms"
+}

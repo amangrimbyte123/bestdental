@@ -1,0 +1,40 @@
+{
+    "position": 13,
+    "title": "Stamford Dental Arts",
+    "address": "44 Strawberry Hill Ave STE 1, Stamford, CT 06902",
+    "latitude": 41.0614304,
+    "longitude": -73.5340753,
+    "rating": 4.8,
+    "ratingCount": 689,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.stamforddentalarts.com/",
+    "phoneNumber": "(203) 504-8745",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM",
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.stamforddentalarts.com/#contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlya0G4PH8r-Qz6JZSa1nmiyT7nTKfTqTOBs1BeSxocAFjY7YbB_qgYQ1SdNzSm_WGhAmCEdF9SnKCTwozFnEC94ubcRN-0ZDnexsQw5k-Ns1wuqhDAtpMVe6jCxMMnyGc4Cqd4",
+    "cid": "18069083994281947391",
+    "fid": "0x89c2a1c1abda4425:0xfac248289fdf30ff",
+    "placeId": "ChIJJUTaq8GhwokR_zDfnyhIwvo"
+}

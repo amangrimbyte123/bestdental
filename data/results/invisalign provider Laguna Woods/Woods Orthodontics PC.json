@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Woods Orthodontics PC",
+    "address": "495 Station Ave, South Yarmouth, MA 02664",
+    "latitude": 41.686253199999996,
+    "longitude": -70.2110113,
+    "rating": 3.3,
+    "ratingCount": 15,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.woodsortho.com/",
+    "phoneNumber": "(508) 888-6222",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9FWFspPVGg4ZrjJNw7cOPQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=261.94202&pitch=0&thumbfov=100",
+    "cid": "16891156743398427115",
+    "fid": "0x89fb39968107dee9:0xea6971909fb509eb",
+    "placeId": "ChIJ6d4HgZY5-4kR6wm1n5Bxaeo"
+}

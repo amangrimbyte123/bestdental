@@ -1,0 +1,40 @@
+{
+    "position": 9,
+    "title": "Johnston and Murphy Dental Care",
+    "address": "306 E Reynolds Dr, Ruston, LA 71270",
+    "latitude": 32.5442355,
+    "longitude": -92.63346659999999,
+    "rating": 5,
+    "ratingCount": 1289,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://johnstonandmurphydentalcare.com/",
+    "phoneNumber": "(318) 255-6780",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://johnstondentalcare.net/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHmaV2BsOisBui0FrJVARaTvnv7U-baS43BVFXBuCis-aOSf8D85h76VcyLuAwDGbCZB-oJcjPWRLP_9qbPn2wjZI0ISUnqJo_nnXgAPRGN8DYM8evKt-9mEhjDK-Yjvo2fuNw9w",
+    "cid": "8518191758479751614",
+    "fid": "0x8631c5234bc9b9cb:0x7636b245e4d879be",
+    "placeId": "ChIJy7nJSyPFMYYRvnnY5EWyNnY"
+}

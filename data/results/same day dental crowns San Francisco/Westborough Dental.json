@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Westborough Dental",
+    "address": "33 Lyman St #203, Westborough, MA 01581",
+    "latitude": 42.2835205,
+    "longitude": -71.6061929,
+    "rating": 4.9,
+    "ratingCount": 182,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://wda-ma.com/",
+    "phoneNumber": "(508) 366-0550",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn422HSs5RNEZqMQUzbYcUtdMlywDdX7VTRkYJRmH0vwzrP0Grc9fneBRAfFm-l_ufyvjR_bDDRekbtyB9lp1VESKg7gL5I8ifZAvX6RxamTN5XMd5KblEmXsZ9uHf3Lgx4_PdZ",
+    "cid": "11919402571998437403",
+    "fid": "0x89e40a9a9144a63d:0xa56a397cced8201b",
+    "placeId": "ChIJPaZEkZoK5IkRGyDYznw5aqU"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "Remmers Dental",
+    "address": "8250 Watterson Trail #1, Louisville, KY 40299",
+    "latitude": 38.182748499999995,
+    "longitude": -85.60755759999999,
+    "rating": 4.9,
+    "ratingCount": 1061,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.remmersdental.com/",
+    "phoneNumber": "(502) 499-0234",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7:30 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.remmersdental.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWko3sUt7NDrPCtz__fEa3IWVyoKlAaqLLFsgZajz1qK9VUYcPKynFI-Psw-5LUF-oHConeKfnbrniGj07b-rAu4umspan3OOP69E3r28VQ9thkRWD-Q9lNHwz_6JNV0HCT9-9N61g",
+    "cid": "3327166155648039301",
+    "fid": "0x88690a79f3620a07:0x2e2c77fd901a7985",
+    "placeId": "ChIJBwpi83kKaYgRhXkakP13LC4"
+}

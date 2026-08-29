@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Orthodontics Only",
+    "address": "9211 Sunset Dr, Miami, FL 33173",
+    "latitude": 25.7021537,
+    "longitude": -80.342522,
+    "rating": 4.9,
+    "ratingCount": 432,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.miamiorthodontist.com/",
+    "phoneNumber": "(305) 598-3384",
+    "openingHours": {
+        "Thursday": "9 AM–1 PM, 2–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–1 PM, 2–6 PM",
+        "Tuesday": "9 AM–1 PM, 2–6 PM",
+        "Wednesday": "9 AM–1 PM, 2–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.miamiorthodontist.com/new-patient-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXpLYVF-ncu9tXT_4sj6OckDeDy08DaxndZ-XzFiYhEmz3Nt7i9ht0P5iSY2bOcNSPHhycxKA5QNP51tHss0jQimiwKlbJdkAb4on6EeReBjSvAjc-F06eb1ebuOWHtRQ9pPSKxg",
+    "cid": "5820923620482591316",
+    "fid": "0x88d9c74160c7bd8f:0x50c81331378baa54",
+    "placeId": "ChIJj73HYEHH2YgRVKqLNzETyFA"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Dr. Anthony Farrow",
+    "address": "1510 E Wadsworth Ave, Philadelphia, PA 19150",
+    "latitude": 40.079080999999995,
+    "longitude": -75.173546,
+    "rating": 4.5,
+    "ratingCount": 4,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Practitioner service location"
+    ],
+    "website": "https://dranthonyfarrow.com/",
+    "phoneNumber": "(215) 247-9060",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QgAiIT-GHYc_b1pcD4Ar5g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=130.20894&pitch=0&thumbfov=100",
+    "cid": "18430642997868498070",
+    "fid": "0x89c6b9f5b7e5bbdf:0xffc6cc2825fe0c96",
+    "placeId": "ChIJ37vlt_W5xokRlgz-JSjMxv8"
+}

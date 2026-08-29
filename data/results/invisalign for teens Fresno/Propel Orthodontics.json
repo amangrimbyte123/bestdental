@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Propel Orthodontics",
+    "latitude": 51.2072,
+    "longitude": -121.9883,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment",
+        "Manufacturer"
+    ],
+    "website": "https://propelortho.com/",
+    "phoneNumber": "(855) 377-6735",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbe_cqLkXcBJYv32FMNQ3835-Gi84_P2nJzVQps1YmirVzecSJOx-dYGX62J_mubEcrjfE5pIj9KHjqVP0bqb4JThnllZaIs5nD681hQPVS7rFxp33mdugZWhtoRIFEp-iew-k",
+    "cid": "9042022187345363342",
+    "fid": "0x89c2c09248918015:0x7d7bb745cfebc18e",
+    "placeId": "ChIJFYCRSJLAwokRjsHrz0W3e30"
+}

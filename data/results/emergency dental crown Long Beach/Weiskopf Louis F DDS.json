@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "Weiskopf Louis F DDS",
+    "address": "108 W Park Ave, Long Beach, NY 11561",
+    "latitude": 40.588108,
+    "longitude": -73.6673299,
+    "rating": 4.2,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(516) 431-8811",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–12:30 PM",
+        "Thursday": "9 AM–12:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-UTDnJPCRxEuple9uMmLWg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=181.10504&pitch=0&thumbfov=100",
+    "cid": "4137420691869474383",
+    "fid": "0x89c26ff70e226195:0x396b1232c13b1e4f",
+    "placeId": "ChIJlWEiDvdvwokRTx47wTISazk"
+}

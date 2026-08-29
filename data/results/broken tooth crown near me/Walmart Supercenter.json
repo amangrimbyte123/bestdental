@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1002 N Spence Ave, Goldsboro, NC 27534",
+    "latitude": 35.3862915,
+    "longitude": -77.94548759999999,
+    "rating": 3.9,
+    "ratingCount": 4332,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1236-goldsboro-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 778-3324",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmq7sHtcIPOSWfoPV6Af4t0cf21qoEweCkAKqMsHiTPPVWy_oq5hvBxx3-8FuufVSW2QLjC7BZ26zXrfW6yAj59gLjWNhIXCgyemG9ounGjRcSniDEYeuVNE3kjfm0IcsnvUPG",
+    "cid": "491163415800904039",
+    "fid": "0x89ac01f2782810c7:0x6d0f6863d7af967",
+    "placeId": "ChIJxxAoePIBrIkRZ_l6PYb20AY"
+}

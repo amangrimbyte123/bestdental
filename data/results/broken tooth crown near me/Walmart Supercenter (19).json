@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "1125 N Pine St, DeRidder, LA 70634",
+    "latitude": 30.866292899999998,
+    "longitude": -93.28763579999999,
+    "rating": 4,
+    "ratingCount": 2452,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/505-deridder-la/?veh=seo_loc",
+    "phoneNumber": "(337) 462-0259",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3WP8eELx6JDNbfW0lKc12e7RoFCkNVmg8GYORmNYo_Wftb8o0xgvsI1eD4SzdmMlBINyhhEQt7iR_QIei9WcDZgLNlE4r_SxQnP765U6uGJdDTrLw-f6CaLqgCcD7KhjXVXA",
+    "cid": "17985954476082021535",
+    "fid": "0x863a4d309d3003a7:0xf99af24d6537449f",
+    "placeId": "ChIJpwMwnTBNOoYRn0Q3ZU3ymvk"
+}

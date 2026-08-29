@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "SouthView Dentistry",
+    "address": "2201 South Blvd #210, Charlotte, NC 28203",
+    "latitude": 35.206585,
+    "longitude": -80.86095,
+    "rating": 4.9,
+    "ratingCount": 746,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "http://southviewdentistrycharlotte.com/",
+    "phoneNumber": "(704) 272-2741",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "7:30 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–3:30 PM",
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.southviewdentistrycharlotte.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYFTWNwYpaYzeUTEfBIT5u3pJGHBaIdihEokTE7OihM_rlo4cp0bQcNo7MBPQYNHIYcmnq-IaYxT6e3QmwcfskFQKwgeqE8clhz_3r-SFSkNUFCgv6tC96hxok8dEnHAe_Hckw",
+    "cid": "8624753184661265575",
+    "fid": "0x88569f70df6cbb5d:0x77b1475357275ca7",
+    "placeId": "ChIJXbts33CfVogRp1wnV1NHsXc"
+}

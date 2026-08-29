@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Jewel-Osco",
+    "address": "1157 N Eola Rd, Aurora, IL 60502",
+    "latitude": 41.7800063,
+    "longitude": -88.23832499999999,
+    "rating": 4.2,
+    "ratingCount": 1512,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Deli",
+        "E-commerce service",
+        "Florist",
+        "Grocery delivery service",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://local.jewelosco.com/il/aurora/1157-n-eola-rd.html",
+    "phoneNumber": "(630) 851-1669",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTzn6vvkt4Mt6vHcEbomHXZa1zdBtqGBMtFSWGHfGJOBJh9fujeTWwpivinbK1dR9DY803QEqno91WZAe86s5mO7Ip-mFdJae2NDDsFNkSBA5qGPnG1Ms5iUEz4DlCzsisRyp-Wm92mFpL",
+    "cid": "11798619327772105328",
+    "fid": "0x880ef0b1f0aa9645:0xa3bd1dc44fea1a70",
+    "placeId": "ChIJRZaq8LHwDogRcBrqT8QdvaM"
+}

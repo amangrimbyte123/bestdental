@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Sanitas Dental Doral",
+    "address": "2000 NW 87th Avenue Suite 202 Doral, Miami, FL 33172",
+    "latitude": 25.793239399999997,
+    "longitude": -80.3379343,
+    "rating": 4.7,
+    "ratingCount": 108,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://mysanitasdental.com/",
+    "phoneNumber": "(786) 615-6459",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.mysanitas.com/en/fl/sanitas-doral/#search-doctor"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1safgMTWKpCIGr0kdXezMW9n4zVttwT560J1ox_OUL7JUfQ9QGvqhV360LnJ6OrQYyxG1HVoEOgAVAONOWhhIhIyEmcaYILV1KIA2Vtv_HnetuLfHtz35Jn_2M20od5mJQFo8",
+    "cid": "15643253795411490498",
+    "fid": "0x88d9b7be1855d03b:0xd918007206c876c2",
+    "placeId": "ChIJO9BVGL632YgRwnbIBnIAGNk"
+}

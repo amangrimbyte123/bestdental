@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "My Simon Dentistry PLLC",
+    "address": "960 Atlantic Ave, Baldwin, NY 11510",
+    "latitude": 40.639767899999995,
+    "longitude": -73.60650199999999,
+    "rating": 5,
+    "ratingCount": 96,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.mysimondentistry.com/",
+    "phoneNumber": "(516) 377-1818",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkp0K-zRbO_ozjRzuS75rHwzmpj81UrLaFUE8Y05w8gi3ljVmqtqV9B1bNtSjMwwZCDEu_B74hURhLCLtSXy9RKL0xbGBB7o36U8gXCO2iYTYHrq3YCMo9oUAGjZ9oHRzUBwEus",
+    "cid": "16195766268671289893",
+    "fid": "0x89c27ba07874afe7:0xe0c2eb9ccd67ea25",
+    "placeId": "ChIJ5690eKB7wokRJepnzZzrwuA"
+}

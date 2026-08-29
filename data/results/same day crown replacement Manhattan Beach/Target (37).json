@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "15025 Manchester Rd, Ballwin, MO 63011",
+    "latitude": 38.5945119,
+    "longitude": -90.54745179999999,
+    "rating": 4.1,
+    "ratingCount": 528,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/ballwin/26",
+    "phoneNumber": "(636) 391-7500",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5a-CJmoIt18jXoco0wDAzqjYiUTi9mnK94D6XQyOgZPzUSHXW3PJjzMwdVCBSXrpp7nYC28BE8HkIvhmNq18NmkHCensCMWhNReiI77-YjobOXAqG0-fzVXqlI4vZ2l7xOac",
+    "cid": "15740997497395751217",
+    "fid": "0x87d8d44232b8cfa3:0xda7341d312962931",
+    "placeId": "ChIJo8-4MkLU2IcRMSmWEtNBc9o"
+}

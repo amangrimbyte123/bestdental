@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Yes! Dental Associates of Florida",
+    "address": "701 E Oak St b, Kissimmee, FL 34744",
+    "latitude": 28.3010552,
+    "longitude": -81.3986473,
+    "rating": 3.5,
+    "ratingCount": 216,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(407) 847-8000",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPHUOqNHBxx6O33IurGEUuSGFAqx7_65ZpOX7chgncu7tZo7hDnSCzG_j0etbz5VVshE4UmqtdgLbJ54ABfzp5XJa9vKg1VsfVT3MbbMHIxlv6nso4e2ERKCcp23MqyNStJyiBbeHCCiVi",
+    "cid": "7044901295762410960",
+    "fid": "0x88dd842438ae22f3:0x61c484672b9b8dd0",
+    "placeId": "ChIJ8yKuOCSE3YgR0I2bK2eExGE"
+}

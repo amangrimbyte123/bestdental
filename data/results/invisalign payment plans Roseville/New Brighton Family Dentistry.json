@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "New Brighton Family Dentistry",
+    "address": "2459 15th St NW, New Brighton, MN 55112",
+    "latitude": 45.0730018,
+    "longitude": -93.21834369999999,
+    "rating": 4.8,
+    "ratingCount": 165,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.newbrightonfamilydentistry.com/",
+    "phoneNumber": "(651) 631-3100",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–3:30 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.newbrightonfamilydentistry.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlymnf4Mw85tJ2T5QvDdsPk-dl-FkDa_hvfl7AZS5CKVnXQlQCIuEZdrqM0ZQ1vlcUgyKhCckAV2VlBg70PsNFXBlKKMsi1g3Vf1-mTwdiRLDirIoFW3jdq11VxhHck3kki6tchg",
+    "cid": "7815843392675317945",
+    "fid": "0x52b32f1bb19589ff:0x6c777427d07f08b9",
+    "placeId": "ChIJ_4mVsRsvs1IRuQh_0Cd0d2w"
+}

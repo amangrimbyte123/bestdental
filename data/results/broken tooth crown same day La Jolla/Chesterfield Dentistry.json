@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Chesterfield Dentistry",
+    "address": "1538 Woodlake Dr, Chesterfield, MO 63017",
+    "latitude": 38.641814,
+    "longitude": -90.51673129999999,
+    "rating": 4.9,
+    "ratingCount": 566,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.chesterfielddentistry.com/",
+    "phoneNumber": "(314) 936-3621",
+    "openingHours": {
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.chesterfielddentistry.com/schedule?utm_source=google_apt&ao=Google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkeMZ6FxSHAdID6aJY-PbmLj8rfn80L-kqiWtPZ-SlceqId8HW9YxEK7T8hyZTNdPa-Lln8X2fTMW1T9ViNq-xcGfRxyqPIf4PUpiC5lnHR7QZmO16JkpHJ0dwFHz3AKAOyZ2URBg",
+    "cid": "6729113253772829088",
+    "fid": "0x87df2ceed970148d:0x5d629cda1880a1a0",
+    "placeId": "ChIJjRRw2e4s34cRoKGAGNqcYl0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Dr. Emeline Davis, DDS",
+    "address": "2955 Professional Ln, Terre Haute, IN 47802",
+    "latitude": 39.4341736,
+    "longitude": -87.3812073,
+    "rating": 4.4,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.advanceddentalllc.com/",
+    "phoneNumber": "(812) 232-4664",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GLfdGWiBYzWc5HFOKuPGQg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=273.1631&pitch=0&thumbfov=100",
+    "cid": "3435546622856078608",
+    "fid": "0x886d79a3dbc5cad5:0x2fad837380a12510",
+    "placeId": "ChIJ1crF26N5bYgRECWhgHODrS8"
+}

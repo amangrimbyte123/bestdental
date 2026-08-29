@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "845 Durbin Pavilion Dr, St Johns, FL 32259",
+    "latitude": 30.093571899999997,
+    "longitude": -81.5207266,
+    "rating": 4.2,
+    "ratingCount": 4016,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/928-saint-johns-fl/?veh=seo_loc",
+    "phoneNumber": "(904) 417-9688",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDdCh_n1E3b49nXAUGrJypwJW1whdlEPnbwU103jO2XW1Nz1o078FsIlmiB8SZ0SlhNkwYAO380VyQAiwom6B_b5yJhLwAqz_-qgpWadngdKRAb7qTjy259FVxVfWvU8mAXRDYysZeCfSe",
+    "cid": "14964322565897712240",
+    "fid": "0x88e5cd46872ee3f7:0xcfabf416dcb1f270",
+    "placeId": "ChIJ9-Muh0bN5YgRcPKx3Bb0q88"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Mang Dentistry LLC",
+    "address": "6658 78th Ave N, Pinellas Park, FL 33781",
+    "latitude": 27.842526099999997,
+    "longitude": -82.7303354,
+    "rating": 4.4,
+    "ratingCount": 73,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://mangdentistry.com/",
+    "phoneNumber": "(727) 209-0877",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "8 AM–12 PM",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZIbBmwgyHiTIVKy9AAXzRQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=249.32678&pitch=0&thumbfov=100",
+    "cid": "5389714835220065272",
+    "fid": "0x88c2e4b3c561a6ef:0x4acc1d1631f1ebf8",
+    "placeId": "ChIJ76ZhxbPkwogR-OvxMRYdzEo"
+}

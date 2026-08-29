@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1201 North Service Rd E, Ruston, LA 71270",
+    "latitude": 32.5434206,
+    "longitude": -92.6239994,
+    "rating": 3.9,
+    "ratingCount": 3223,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/23-ruston-la/?veh=seo_loc",
+    "phoneNumber": "(318) 251-1168",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXk9CbALr2jME9DPbuLISrJ7fMZoL3a_0c_G7Os49d0ugsxHrO4KWHK2v_zjYHPpN0ZafGzSk06V5QeO8g7S_PYNAPkgJvMA6hoMOysilnnILXARms0Jgi6gwwPuRV4qBhhRD5",
+    "cid": "8064756693313112215",
+    "fid": "0x8631c533b6ee941f:0x6febc57bd0e1c897",
+    "placeId": "ChIJH5TutjPFMYYRl8jh0HvF628"
+}

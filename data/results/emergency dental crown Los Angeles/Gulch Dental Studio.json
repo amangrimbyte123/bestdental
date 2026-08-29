@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "Gulch Dental Studio",
+    "address": "224 11th Ave S, Nashville, TN 37203",
+    "latitude": 36.154236,
+    "longitude": -86.78428919999999,
+    "rating": 4.9,
+    "ratingCount": 742,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.gulchdentalstudio.com/",
+    "phoneNumber": "(615) 645-2381",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.gulchdentalstudio.com/consultation?y_source=1_NTA5NjgxMy03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJap3-phlR2a7Alv-B94EucGXP62N9b9VFTDIYvugY7QlomcF3uA4Fi9EwE6MSAmN7vR1-KE1Ea6DqNtnYUP7QXh4E-aQvxL5td06wlgvOgzvkCardf_PCCg1WQtIVGuXlScPi",
+    "cid": "10303388224527692777",
+    "fid": "0x8864668b2d5750a9:0x8efcfd0021ea73e9",
+    "placeId": "ChIJqVBXLYtmZIgR6XPqIQD9_I4"
+}

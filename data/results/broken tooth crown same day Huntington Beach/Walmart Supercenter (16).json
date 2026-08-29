@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "2100 N Main St, Bluffton, IN 46714",
+    "latitude": 40.7728509,
+    "longitude": -85.1683504,
+    "rating": 3.9,
+    "ratingCount": 1973,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2819-bluffton-in/?veh=seo_loc",
+    "phoneNumber": "(260) 824-0296",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9SD-rKrUglbr9UyQ-vk-doeKL_mUh0sQJeY5deQo15GvTkoiZgSxM7uPQ1t2xrQJFsFQabmGwLCnQa6dkS6SOXzj7bLzou-SuVxDt7iWzazWL5uQ0INU9JMx2TYV85pd9zw",
+    "cid": "5949241056184982651",
+    "fid": "0x88159160bb96a3bf:0x528ff3385d135c7b",
+    "placeId": "ChIJv6OWu2CRFYgRe1wTXTjzj1I"
+}

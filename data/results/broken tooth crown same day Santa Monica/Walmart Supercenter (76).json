@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "3930 44th Ave, Moline, IL 61265",
+    "latitude": 41.4685594,
+    "longitude": -90.47999279999999,
+    "rating": 3.7,
+    "ratingCount": 4494,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2231-moline-il/?veh=seo_loc",
+    "phoneNumber": "(309) 736-2270",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxqKNKGd1Dv_EhdVb5og882g2FEm6E11rvRzjifpbM2yu8WLw4J7EFJDKiDGqYskly1ZsKIss4vGKXuXy7zqGbMuLqDaMTr1mQ5HSqih_ElAaYSnGSCjhWHnO4O0hKZAPpOrv4BmWJyvtz",
+    "cid": "17654152696119856527",
+    "fid": "0x87e2304fb8e7c9a9:0xf500265766ba8d8f",
+    "placeId": "ChIJqcnnuE8w4ocRj426ZlcmAPU"
+}

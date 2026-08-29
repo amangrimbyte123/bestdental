@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Chagrin Highlands Dental Group",
+    "address": "22901 Millcreek Blvd #140, Beachwood, OH 44122",
+    "latitude": 41.4503409,
+    "longitude": -81.5182308,
+    "rating": 4.8,
+    "ratingCount": 255,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.chagrinhighlandsdentalgroup.com/",
+    "phoneNumber": "(216) 464-9800",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "10 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.chagrinhighlandsdentalgroup.com/patient-information/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpAlp-7rUdhPlUDlcCPd18DIWYi11Tsh0soRIidihvvr_T6EYpsV436oTgb6e3V_c_EgMKSXw864Ec3itAHmlk41udsAw3ScW33hM3bQdcBQLABrlRUaIV8JtzUGZlJ1SO-GkD2A",
+    "cid": "17693501256405772782",
+    "fid": "0x8830fd55074669bb:0xf58bf1a604fe69ee",
+    "placeId": "ChIJu2lGB1X9MIgR7mn-BKbxi_U"
+}

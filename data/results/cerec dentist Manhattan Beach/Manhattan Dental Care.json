@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Manhattan Dental Care",
+    "address": "175 S State St, Manhattan, IL 60442",
+    "latitude": 41.4239357,
+    "longitude": -87.98747399999999,
+    "rating": 4.9,
+    "ratingCount": 354,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.manhattandentalcare.org/",
+    "phoneNumber": "(815) 478-7788",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:20 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSq6jnEOKAmRohry_fwZJOpLgwlyld563JLzuKcOJZdMQka5qb0SL8lav4v7-aWtJioyFAOeH9F-XhJ_zGh-vOs9gAVUE43WOjvnkveLHqSmbtxgknqMa27oNB0rReXSHjfxa6",
+    "cid": "9465528546257453584",
+    "fid": "0x880e6fd8ab395cf1:0x835c500ff2fec210",
+    "placeId": "ChIJ8Vw5q9hvDogREML-8g9QXIM"
+}

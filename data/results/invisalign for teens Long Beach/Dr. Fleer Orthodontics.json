@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Fleer Orthodontics",
+    "address": "177 Main St #4482, East Brunswick, NJ 08816",
+    "latitude": 40.4149104,
+    "longitude": -74.3645277,
+    "rating": 4.8,
+    "ratingCount": 321,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://drfleerorthodontics.com/",
+    "phoneNumber": "(732) 254-1244",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkef4T3wkg-UWhOSgT6klTmSWjut7FZ9XaWlll8pcPHLzrlL9OMPqo_VkVHfrfacTeQTOP75XEjYZvvnBdFbhlX-NuzP-pzOQLuEaCniLfT7PCWimaU7zhEEtEkKgf_GFdX4JWlWA",
+    "cid": "5242663188452303118",
+    "fid": "0x89c3cf01326bcdb7:0x48c1ae64a0b7610e",
+    "placeId": "ChIJt81rMgHPw4kRDmG3oGSuwUg"
+}

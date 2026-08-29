@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "3601 N Barr St, Muncie, IN 47303",
+    "latitude": 40.2222465,
+    "longitude": -85.3813172,
+    "rating": 4.4,
+    "ratingCount": 481,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/muncie/1530",
+    "phoneNumber": "(765) 254-9027",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkexcXgLrqW-cPCsKiAcswCyD3l8UawZ2zV-kp0K2Vpz-JaqCm8n3kx6gMF6_jpQExLnyr3SCi8Vclu8M3dzOYruV8rCgfczGY_7ETZeCKfS-eJMx4LyDul-LT1btyDh6K6wljis777AJSI",
+    "cid": "17426415229814882905",
+    "fid": "0x88151624007d0785:0xf1d710528992c259",
+    "placeId": "ChIJhQd9ACQWFYgRWcKSiVIQ1_E"
+}

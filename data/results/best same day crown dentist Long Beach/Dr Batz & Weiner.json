@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Dr Batz & Weiner",
+    "address": "8363 Cherry Ln, Laurel, MD 20707",
+    "latitude": 39.0915262,
+    "longitude": -76.8625496,
+    "rating": 4.5,
+    "ratingCount": 2992,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.smileteeth.com/",
+    "phoneNumber": "(301) 953-3021",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.smileteeth.com/schedule-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneAkMT0sFvjLoUmwbkTgzIyZri_ZfGV2nHoH7IA3F_SjLpifOyEBqZ-r-8qiGlsBD5y_lca44UyfazedBmb_-Jm1vLFeIpmzNbpoecZbJ6Y5sMRPbNLnbbVd4oOkYjD6KYR3G7",
+    "cid": "12097302031025449224",
+    "fid": "0x89b7dd18719e5f23:0xa7e2401a5be22908",
+    "placeId": "ChIJI1-ecRjdt4kRCCniWxpA4qc"
+}

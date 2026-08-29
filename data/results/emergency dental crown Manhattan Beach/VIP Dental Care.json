@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "VIP Dental Care",
+    "address": "108-62 Queens Blvd, Forest Hills, NY 11375",
+    "latitude": 40.720231,
+    "longitude": -73.8423973,
+    "rating": 4.9,
+    "ratingCount": 327,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.vipdentalny.com/",
+    "phoneNumber": "(718) 575-0060",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "8 AM–2 PM",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.vipdentalny.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYZ-XkPrfL1o7kfVoMe2w69yNFee41EPjnVZfpHyzJk78eVD4bYaOGDU1XvZlmjFS8Ps9nNFZM9Cx3ANsmuYoprqUzEq70BCzYmYv0vYpGV0st-7HuT4ebe32D311BJ_BHYtpQ",
+    "cid": "1253952839879553465",
+    "fid": "0x89c2609844cc395b:0x1166ef76d21cf1b9",
+    "placeId": "ChIJWznMRJhgwokRufEc0nbvZhE"
+}

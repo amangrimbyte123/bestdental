@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Dapper Dental",
+    "address": "595 W Fairbanks Ave, Winter Park, FL 32789",
+    "latitude": 28.5934562,
+    "longitude": -81.3565964,
+    "rating": 5,
+    "ratingCount": 974,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dapperdental.com/",
+    "phoneNumber": "(407) 755-0936",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4O_-IZZvpygeLiU0U7Mmj6rIrjYjXO1WyAiioYMAeM11XumM_fIMqznq0Sjpfvzy_cpne3Aj3Y7yKJUZo0xamJhKJswFeZRBXJ0o6bJKNqvGRYfQHbgcNNuJayroDSjDSD_VsKA",
+    "cid": "7421881359394346403",
+    "fid": "0x88e7700dd853ffff:0x66ffd1c607cb15a3",
+    "placeId": "ChIJ__9T2A1w54gRoxXLB8bR_2Y"
+}

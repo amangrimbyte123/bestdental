@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "6925 W 38th St, Indianapolis, IN 46254",
+    "latitude": 39.8212896,
+    "longitude": -86.2792954,
+    "rating": 4.3,
+    "ratingCount": 828,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/eagle-creek/881",
+    "phoneNumber": "(317) 329-1034",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmG4-MCnr43r_29OpKocjkaPRv-gv2uNPBgI4LpAltgy9ZKE7JvYA4e6o9orimrdjP1-3wNYtGqpzm-tJn4yH2qglYLJklzECROajq-WsyvEkweQYyvvfOlrOJNdAFdbuKZb__d",
+    "cid": "8450066020660658866",
+    "fid": "0x886ca99500d77f19:0x7544aa468213c2b2",
+    "placeId": "ChIJGX_XAJWpbIgRssITgkaqRHU"
+}

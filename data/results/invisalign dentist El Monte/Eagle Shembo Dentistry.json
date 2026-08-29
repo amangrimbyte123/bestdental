@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Eagle Shembo Dentistry",
+    "address": "10400 Mallard Creek Rd #103, Charlotte, NC 28262",
+    "latitude": 35.3408066,
+    "longitude": -80.7676304,
+    "rating": 4.9,
+    "ratingCount": 760,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Denture care center",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.eagleshembodentistry.com/?utm_source=GBPEprompt",
+    "phoneNumber": "(704) 503-0202",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.eagleshembodentistry.com/appointment?utm_source=GBEprompt"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvHc7iX4fExv4-WdlqKHYJsat9QPgUN6oGZ8OZI4Y4SrixpJd7J1OUDsYLC7dMXi-mliRRZOl1d0og8RJjrCktvFBK19rBhLioAUP6gUV043owCrFB64BBunSbjqFcrZZ5_Bwc",
+    "cid": "6356986441763344614",
+    "fid": "0x88541dab1c48afb7:0x58388d7cef4750e6",
+    "placeId": "ChIJt69IHKsdVIgR5lBH73yNOFg"
+}

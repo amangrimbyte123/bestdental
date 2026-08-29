@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Second Street Dental",
+    "address": "115 S 2nd St, St. Charles, IL 60174",
+    "latitude": 41.91195,
+    "longitude": -88.315404,
+    "rating": 4.9,
+    "ratingCount": 601,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.second-street-dental.com/?utm_source=generic&utm_medium=profiles&utm_campaign=local_profiles",
+    "phoneNumber": "(630) 584-0026",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.second-street-dental.com/appointment/?utm_source=generic&utm_medium=profiles&utm_campaign=local_profiles"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlcU-zAqlg7epy3rwn4Bn7a2c2R-4w9vnZSH2BXGsN_PhiGCk-MvAutnvOuEK-YMGXreAmUnTEGbbKcF53xh_OQ57KtHKpkNXJ5Hc2HEzYN9shPKky6Y7o6iBkuQi_N2c5J1pLo",
+    "cid": "16844281417747328916",
+    "fid": "0x880f02a42dd6e043:0xe9c2e8b4618aef94",
+    "placeId": "ChIJQ-DWLaQCD4gRlO-KYbTowuk"
+}

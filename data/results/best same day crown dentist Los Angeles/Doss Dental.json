@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Doss Dental",
+    "address": "56 Market Pl Cir A, Calera, AL 35040",
+    "latitude": 33.155615,
+    "longitude": -86.7490986,
+    "rating": 4.9,
+    "ratingCount": 572,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.dossdental.com/",
+    "phoneNumber": "(205) 668-9092",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEGXptBc63mIjS5pNyLnuuDuAQp9C0NpN8S9kvWCoKjH5ZQfEmEvpmllzG71JwLPnEo6Im1LIyvcxTi5z73GXZTr5VBiYutFTVN0tcLcupcRupYv-c5B_34YUweYscRX7QAMI",
+    "cid": "14173683522303367848",
+    "fid": "0x88892e24f175c42f:0xc4b30a1171b31aa8",
+    "placeId": "ChIJL8R18SQuiYgRqBqzcREKs8Q"
+}

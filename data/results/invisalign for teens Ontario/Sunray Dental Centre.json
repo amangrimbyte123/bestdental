@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Sunray Dental Centre",
+    "address": "6 Queen St N, Mississauga, ON L5N 1A1, Canada",
+    "latitude": 43.588287,
+    "longitude": -79.72305899999999,
+    "rating": 4.9,
+    "ratingCount": 234,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.sunraydentalcentre.ca/",
+    "phoneNumber": "+1 905-997-7170",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.sunraydentalcentre.ca/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmAqlpO4CoZWwMgUNeuep05o21ixpMHYHyPiA9q94IC6-6rnYAP0OMTXlCVcOogEK580qbiwDr5L74V6oWSZjRNBNDUzZx50KX_3CEJYm9sPgs306MU4Rn13KP9aSHEHH4Ui1EUbGY07Tjc",
+    "cid": "15734108797164571151",
+    "fid": "0x882b41d7505dcba3:0xda5ac8969057ca0f",
+    "placeId": "ChIJo8tdUNdBK4gRD8pXkJbIWto"
+}

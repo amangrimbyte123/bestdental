@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "West Chester Dental Smile Center",
+    "address": "7795 Joan Dr, West Chester Township, OH 45069",
+    "latitude": 39.320772999999996,
+    "longitude": -84.36855899999999,
+    "rating": 5,
+    "ratingCount": 579,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://westchestersmilecenter.com/",
+    "phoneNumber": "(513) 777-4900",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://westchestersmilecenter.com/appointments/"
+    ],
+    "cid": "17084156413282582859",
+    "fid": "0x884050c4ea7c3f37:0xed171dbdfceb814b",
+    "placeId": "ChIJNz986sRQQIgRS4Hr_L0dF-0"
+}

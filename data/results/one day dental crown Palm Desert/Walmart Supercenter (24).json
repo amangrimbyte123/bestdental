@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "901 US-60, Morganfield, KY 42437",
+    "latitude": 37.688693799999996,
+    "longitude": -87.89991789999999,
+    "rating": 4,
+    "ratingCount": 1081,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/257-morganfield-ky/?veh=seo_loc",
+    "phoneNumber": "(270) 389-1828",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnq89C-qECJvN9Unjl5dCZPDWecqoYOATSdOC4aB8gBPFs6jPEr62DnmQymcw4XCAyxOIGuuNQl82goeAVtnnjh7PUGjy7rmj6Fvxa7y8sMuZJFE_8PTtEV_axx_piYZKWvrOHi",
+    "cid": "5369415503584091179",
+    "fid": "0x887041246e4c7263:0x4a83fef3be9adc2b",
+    "placeId": "ChIJY3JMbiRBcIgRK9yavvP-g0o"
+}

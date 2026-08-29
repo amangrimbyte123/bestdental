@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Your Neighborhood Dentist",
+    "address": "30301 Schoenherr Rd Ste B, Warren, MI 48088",
+    "latitude": 42.518022699999996,
+    "longitude": -82.9887523,
+    "rating": 4.8,
+    "ratingCount": 540,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.yourneighborhooddentist.com/",
+    "phoneNumber": "(586) 573-4970",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/your-neighborhood-dentist/g/google-schedule-link?rwg_token=AE37R_hsSNrGvXjIpEcE66pnuTu8pqXfamx_MvOhh45B0lHmX0kcLnBXv8HIuRZjDc0nkjyi2uay-LaT-clxcRUCwsqMSvZsnA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRyp5Low1LLascam6pk_6Sevzqhs_V367fudEKQK2-JR-3AoaUtCMVetn0ssD2kcDYLw7z6p_Nsz-9my4cb-LFzCTSQBUpUmbTzsLOqM_QWJ2agJEnDpM4on5pY2muwnhVSKTl",
+    "cid": "10367952733359265662",
+    "fid": "0x8824d98956403891:0x8fe25e1447eb577e",
+    "placeId": "ChIJkThAVonZJIgRflfrRxRe4o8"
+}

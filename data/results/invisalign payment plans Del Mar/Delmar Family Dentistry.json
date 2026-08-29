@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Delmar Family Dentistry",
+    "address": "274 Delaware Ave, Delmar, NY 12054",
+    "latitude": 42.6254309,
+    "longitude": -73.8233844,
+    "rating": 4.9,
+    "ratingCount": 500,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.delmarbrushes.com/",
+    "phoneNumber": "(518) 439-9994",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.delmarbrushes.com/schedule-form",
+        "https://schedule.jarvisanalytics.com/frame?eoid=8004&elid=8000000000011"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnckw8OvPqfpqEQi3wVb9-0Bk63zcel9amP0CZV_kQt8pq1JrKO_5hiQHyDjT-J_Ka5RuRD6CWQ8y72QCiJMve5ubXGhitvz_O7fn2KH-V4FXopBjigkAIXNKaxzmn-YTltTmPVsQ",
+    "cid": "9690330894795624787",
+    "fid": "0x89dde01745837651:0x867af89b74495153",
+    "placeId": "ChIJUXaDRRfg3YkRU1FJdJv4eoY"
+}

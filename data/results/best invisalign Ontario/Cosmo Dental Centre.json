@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Cosmo Dental Centre",
+    "address": "373 Clarke Rd, London, ON N5W 5G4, Canada",
+    "latitude": 43.0032869,
+    "longitude": -81.1751075,
+    "rating": 4.5,
+    "ratingCount": 469,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.cosmodentallondon.ca/",
+    "phoneNumber": "+1 519-659-2767",
+    "openingHours": {
+        "Thursday": "7:30 AM–8 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–8 PM",
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "7:30 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdl6Fo2EXWvEs5omVybGl5tS8hggkGx9NAnw3JVOcaIXzidD7ZTmFc0v8mQcUjce3zfskRmOjNtP9rJUO2mWUhTGavPF4hecc3oLJyiKkZN0vZ4Sag0UzWvean0LckSDxLI2bzFQ",
+    "cid": "4957503670241185781",
+    "fid": "0x882eed45fbc7f7a3:0x44cc9752756bcff5",
+    "placeId": "ChIJo_fH-0XtLogR9c9rdVKXzEQ"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Artistic Dentistry",
+    "address": "6943 Jefferson Hwy, Baton Rouge, LA 70806",
+    "latitude": 30.434370899999998,
+    "longitude": -91.11805489999999,
+    "rating": 4.9,
+    "ratingCount": 433,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.myartisticdentist.com/",
+    "phoneNumber": "(225) 923-3060",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.io/schedule/ArtisticDentistry/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_hsmH8McQJX7nokqKHdAx6XBrFXgn7U0bWWMhWP6detYGmEbrEP8bdc9Tdpf25ynGghmXeRGKWXgmNNvMfElmG6ccBkhQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdtiBz_W6-4VFPZ2tj6AxYYb4VLC9b6j5JpWqAtUfh30qME_xF7YlxRzZRJL8xfhrO_o7OHYnXu_9uB1wlsTIdHM5CijisZPl7j4LkHyzb3ls2I-rqzPCuqCQ9tBxyCuabGdKt",
+    "cid": "10330076273049765733",
+    "fid": "0x8626a3f4fd73e0f7:0x8f5bcda3a5d28765",
+    "placeId": "ChIJ9-Bz_fSjJoYRZYfSpaPNW48"
+}

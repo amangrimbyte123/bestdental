@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walgreens",
+    "address": "4740 W 95th St, Oak Lawn, IL 60453",
+    "latitude": 41.7206669,
+    "longitude": -87.7402639,
+    "rating": 2.6,
+    "ratingCount": 427,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-4740+w+95th+st-oak+lawn-il-60453/id=5713",
+    "phoneNumber": "(708) 425-6960",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4T7v1KmBK5rXVs6j_wLPRK1MnOi7VyQ6s3VDnuOq-PfBTFykraNsIkaKLjFOHncKiPEgZGnACujwPo5OpBxJSaSSSR83-f9pv5icdWk0oPky5NGhKehwHIjl9_Kbv7JgUZFkz",
+    "cid": "17534840016063267341",
+    "fid": "0x880e3a3e30d1a8ed:0xf35844174ec1820d",
+    "placeId": "ChIJ7ajRMD46DogRDYLBThdEWPM"
+}

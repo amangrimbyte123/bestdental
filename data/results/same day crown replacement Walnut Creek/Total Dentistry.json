@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Total Dentistry",
+    "address": "6560 Colerain Ave, Cincinnati, OH 45239",
+    "latitude": 39.207487199999996,
+    "longitude": -84.58296229999999,
+    "rating": 4.7,
+    "ratingCount": 100,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist"
+    ],
+    "website": "https://totaldentistrycincinnati.com/",
+    "phoneNumber": "(513) 245-2200",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://totaldentistrycincinnati.com/schedule-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzMczB5zEdE4lckgNiYPCXUryGqE0-p1tBUrhziDmuN-vGQTzuQt5jVxxGmvzIPW_kAed6xu564sJVdIG2-e-rnDnc0U842UJaxCh3OI_qrFKRRH_0MJF_cTn2y9MmJd_Urv27aw",
+    "cid": "4777471851752336816",
+    "fid": "0x88404ac7aee3bd77:0x424cfd5648202db0",
+    "placeId": "ChIJd73jrsdKQIgRsC0gSFb9TEI"
+}

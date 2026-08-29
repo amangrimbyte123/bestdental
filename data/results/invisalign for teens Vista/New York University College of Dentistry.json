@@ -1,0 +1,39 @@
+{
+    "position": 17,
+    "title": "New York University College of Dentistry",
+    "address": "345 E 24th St, New York, NY 10010",
+    "latitude": 40.7378213,
+    "longitude": -73.97840579999999,
+    "rating": 3.6,
+    "ratingCount": 1287,
+    "type": "Dental school",
+    "types": [
+        "Dental school",
+        "Dental implants provider",
+        "Dentist",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "http://dental.nyu.edu/",
+    "phoneNumber": "(212) 998-9800",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "http://dental.nyu.edu/patientcare"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUT9ITJpSpdsMduoBVv__NK382hmAERzZZLrmjvwoh6NKakdOWi1gw5bSQ7Is7BMEtN0Xz7UOwiQyOHa1s5VYXOIL1cSGqTs9-NhrcjJxi2Hh3YqyzUrHWxeGNzuiK_S47vCneTg",
+    "cid": "17147439378915426708",
+    "fid": "0x89c2590b9829f14d:0xedf7f1439bcc8194",
+    "placeId": "ChIJTfEpmAtZwokRlIHMm0Px9-0"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Smile Care Dental Group",
+    "address": "2 Forest Ave Ste A, Paramus, NJ 07652",
+    "latitude": 40.9173887,
+    "longitude": -74.05283229999999,
+    "rating": 5,
+    "ratingCount": 568,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://smilecaredentalgroup.com/",
+    "phoneNumber": "(973) 778-7500",
+    "openingHours": {
+        "Thursday": "7:30 AM–5:30 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5:30 PM",
+        "Tuesday": "7:30 AM–5:30 PM",
+        "Wednesday": "9:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6k_uELnwgBeWTRDTX8fa6CDDR2uTIflQGUO1FUyS-gzkiun_hAzoQaPl8RGBKWPYU_W3rxJ_0HzObJO1nanGEJWhFP7wSwcsz0Ar9vST__w29BXIzby-fUINNsRfQgxfIjgxLpA",
+    "cid": "17881298428537604900",
+    "fid": "0x89c2feef6b87ba05:0xf827222e7bbc0b24",
+    "placeId": "ChIJBbqHa-_-wokRJAu8ey4iJ_g"
+}

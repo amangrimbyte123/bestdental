@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Le Pearl Dental",
+    "address": "8794 Sacramento Dr suite N, Alexandria, VA 22309",
+    "latitude": 38.7212782,
+    "longitude": -77.1273252,
+    "rating": 5,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.lepearldental.com/",
+    "phoneNumber": "(888) 537-3275",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/lepearl?rwg_token=AE37R_iBlP4E-a0oY1fDbmmcgbo5e7OS8wfqszF6Bdtgl7OgEhDPhGXT5uXMKOvGIyZUIuTmoKo6SrZJCU6zStonicNLkpCRciU1bLHQ7MzJU-Ux7SNKnsM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTjToYjFSk1Em74iueqNZAY10c_46JLLn9drrYQRyA0plg_KgmZkJtsTVb0EOcSqy0P1PtLVTRVja3lL18fH351Mx1owlrxZcnFPGm7mEf0EmTf3CDZ1KVcLO0ZkJJTCt0s4YlNLb2Z-Ds",
+    "cid": "9998845050090343949",
+    "fid": "0x89b7b53e9fdfcbbd:0x8ac30898cecece0d",
+    "placeId": "ChIJvcvfnz61t4kRDc7OzpgIw4o"
+}

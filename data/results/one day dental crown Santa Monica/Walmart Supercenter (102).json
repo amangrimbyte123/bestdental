@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1130 S Main St, Kernersville, NC 27284",
+    "latitude": 36.1098808,
+    "longitude": -80.1024207,
+    "rating": 3.9,
+    "ratingCount": 5148,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Hypermarket",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2793-kernersville-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 992-2343",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmC-gBCVTmhW30mNWDXrpDHXSz8yMAHauSR_ZAPOjpH1rEXn1y8de7jrsGxf-cfAzZulQVTlmQjjnwkkq0g6gDtpArMD6IvfQPwCxJUXn3i-oejZxdMf9I-vXOI03SlX5a1D6szEmGkpENy",
+    "cid": "13159685211420858708",
+    "fid": "0x8853a9fedd111045:0xb6a097fa0eb39954",
+    "placeId": "ChIJRRAR3f6pU4gRVJmzDvqXoLY"
+}

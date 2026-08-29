@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Krupa Dental Care",
+    "address": "8240 Wolf Rd, Willow Springs, IL 60480",
+    "latitude": 41.7391704,
+    "longitude": -87.8961611,
+    "rating": 5,
+    "ratingCount": 16,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.krupadentalcare.com/",
+    "phoneNumber": "(708) 839-5529",
+    "openingHours": {
+        "Tuesday": "12–8 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqbNllJ1xAz6R81RpxtFZr8pF_tcqDmDPUpSc-6F8aO5qG2FrRQ6Ua4sggVrgo11HmtuwrjIOTSuhJGm8OPR2_WCn1G97QL-kdRyYdfV1-EiL_uJbGHm1aumFJYgXAOeiaI47WMg",
+    "cid": "6455013446968444699",
+    "fid": "0x880e462ae5d19345:0x5994d087a6ec871b",
+    "placeId": "ChIJRZPR5SpGDogRG4fspofQlFk"
+}

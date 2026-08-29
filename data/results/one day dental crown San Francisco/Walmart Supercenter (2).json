@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "4700 S Flamingo Rd, Cooper City, FL 33330",
+    "latitude": 26.062255999999998,
+    "longitude": -80.3106907,
+    "rating": 4.3,
+    "ratingCount": 5209,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1845-cooper-city-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 680-7810",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWks0oiQuFsELblLmrLA3WNIVamVgNI9NsMpVLtPUiPSMWZmIpsoAygujbXpr2NkvZqKxu-XpXjqhevDlz1L_HccfYkRAYVVp4YI92ggQSqxWcBkwMsjGFLvR3op2jdFX46_owP28RX5v_Yy",
+    "cid": "9176436279771405534",
+    "fid": "0x88d9a7a4c0cef387:0x7f59402d77c81cde",
+    "placeId": "ChIJh_POwKSn2YgR3hzIdy1AWX8"
+}

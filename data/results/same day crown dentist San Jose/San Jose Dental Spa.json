@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "San Jose Dental Spa",
+    "address": "5651 Snell Ave, San Jose, CA 95123",
+    "latitude": 37.249547899999996,
+    "longitude": -121.8321636,
+    "rating": 4.6,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.sanjosedentalspa.com/",
+    "phoneNumber": "(408) 840-6000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.sanjosedentalspa.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtWkrqqShC6moRZ281XdDBsn5YZ8ycK_paZjPRM6gpiCfQjWcXKDeDbXxemcYMzY2BuV6e1Ufz6j3MOVfIM09OLyT1HkNLtO72vFBVC3v4MUZHKBMOnOmBwaPGJtTit1myoqxs_6jf1HmH",
+    "cid": "15904949705962765804",
+    "fid": "0x808e318eab4016a5:0xdcb9bb7d525d3dec",
+    "placeId": "ChIJpRZAq44xjoAR7D1dUn27udw"
+}

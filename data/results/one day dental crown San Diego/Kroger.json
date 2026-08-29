@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Kroger",
+    "address": "2090 Crown Plaza Dr, Columbus, OH 43235",
+    "latitude": 40.0656556,
+    "longitude": -83.0734633,
+    "rating": 4,
+    "ratingCount": 509,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/oh/columbus/crown-plaza/016/00818?cid=loc_01600818_gmb",
+    "phoneNumber": "(614) 326-5645",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmK5y3qTNvRwFxyd81IX7uq3MxivEFLx5xTi2wyWrTafHgE0MyQENVG_umD_hahUlEO5N4poGxWHUReFvX7jtdPeScRDy9fCpEDbg0YYfsZ8m9_FUt07jedBi0Pnrgku6wAyCnoZxi8W9-5",
+    "cid": "2503537246258685298",
+    "fid": "0x88388d79444612e7:0x22be59dc75356572",
+    "placeId": "ChIJ5xJGRHmNOIgRcmU1ddxZviI"
+}

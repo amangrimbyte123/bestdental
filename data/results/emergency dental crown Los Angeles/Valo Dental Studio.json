@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Valo Dental Studio",
+    "address": "Centro Comercial Vizcaya, Cl 10 #32-115 Loc 134, El Poblado, Medellín, El Poblado, Medellín, Antioquia, Colombia",
+    "latitude": 6.208210299999999,
+    "longitude": -75.56325629999999,
+    "rating": 4.9,
+    "ratingCount": 147,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.valodentalstudio.com/",
+    "phoneNumber": "+57 314 2059095",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=573142059095&text=Hola,%20mi%20nombre%20es%20"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlC8mRFz-75h8KOYcLJZilswQaZREXoO_4ysf27aALtVp9mDYwDPwaFcjA7enkI9oPj9CLdQCl2yKLr-EHunoXsdwy0Z_J0wU-twoSJ8zceEeK7Cyrf1U-jqkigK6ANWTIzbaPe-vBB8JJU",
+    "cid": "1551952103878428268",
+    "fid": "0x8e4429ed5b88714b:0x1589a4374418066c",
+    "placeId": "ChIJS3GIW-0pRI4RbAYYRDekiRU"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "4524 Challenger Ave NE, Roanoke, VA 24012",
+    "latitude": 37.3254849,
+    "longitude": -79.8732587,
+    "rating": 4,
+    "ratingCount": 4134,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3243-roanoke-va/?veh=seo_loc",
+    "phoneNumber": "(540) 977-3745",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLl-9jbLM7sypEU-CItI2wHK6Zhu72gizod3yTbFponcYjmxLfGtZt32dU9ktBEwbsq2acRaOOkgFg4coFXSbNDEaO9vkAJMG9yI9IK2WXomCzx1PNVDl1JscMSmSahu3a29s",
+    "cid": "16774951583501286083",
+    "fid": "0x884d11073bd5411b:0xe8cc999672f87ac3",
+    "placeId": "ChIJG0HVOwcRTYgRw3r4cpaZzOg"
+}

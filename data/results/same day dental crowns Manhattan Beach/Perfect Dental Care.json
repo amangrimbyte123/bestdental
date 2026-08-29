@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Perfect Dental Care",
+    "address": "101 E 4th St, New York, NY 10003",
+    "latitude": 40.725958299999995,
+    "longitude": -73.98839889999999,
+    "rating": 4.4,
+    "ratingCount": 759,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Prosthodontist"
+    ],
+    "website": "http://www.perfectdentalny.com/",
+    "phoneNumber": "(212) 239-7027",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLZpdeKB8cttOO-260bmfK2fjZTSRe9zeC5bQRR9pf3RW31DwVWTfc8p3NaBEAKhS_0rkssvi7CGzzrWKYQfei2gt40egyfValE4d1D_UAeuPeeXkFCTlW_T7jniB4W516ZdQnJQ",
+    "cid": "7643725953266059706",
+    "fid": "0x89c259d657c45387:0x6a13f8419cdb89ba",
+    "placeId": "ChIJh1PEV9ZZwokRuonbnEH4E2o"
+}

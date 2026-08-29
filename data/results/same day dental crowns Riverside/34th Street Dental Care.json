@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "34th Street Dental Care",
+    "address": "6411 W 34th St, Berwyn, IL 60402",
+    "latitude": 41.8308513,
+    "longitude": -87.783682,
+    "rating": 4.7,
+    "ratingCount": 556,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.34thstreetdentalcare.com/",
+    "phoneNumber": "(708) 484-6576",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/f1dc6ec2-7fba-4768-aa6d-c99a9543b4c6?rwg_token=AE37R_jUFREMJ3yqZJydxv9j07MEpWAxXqYFy2Mdc3nYHBpEY0XZGfWRrW681VhO9L6JW30gMEacXISctvSzKWSOSm1NX8jGKQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0ybJNF0WQm8KEPnhQDJ4CHCYP9N0kx3D86_vYADkgIbOZg92oiCmoBG3uz6edwq_W8f2h2x7sNPfgxOPTmfWj_NshmPiCrg6AfhmPGulRemwHTmNrV7wQItLrqXl-gyHbOoAZJA",
+    "cid": "4985921853083537901",
+    "fid": "0x880e340f081f59b5:0x45318d8242e6d1ed",
+    "placeId": "ChIJtVkfCA80DogR7dHmQoKNMUU"
+}

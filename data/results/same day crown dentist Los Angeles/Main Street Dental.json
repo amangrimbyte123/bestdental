@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Main Street Dental",
+    "address": "1200 Main St, La Crosse, WI 54601",
+    "latitude": 43.8113199,
+    "longitude": -91.23862609999999,
+    "rating": 4.9,
+    "ratingCount": 119,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Teeth whitening service",
+        "X-ray lab"
+    ],
+    "website": "http://mainstreetdentallax.com/",
+    "phoneNumber": "(608) 784-4063",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxVQ_OSDEIyDOKT1zRPrwplny4cM3mEZRt9PX7HoKpzD3eykVDazotrkXxbXLu7i0cjNh1Xv0dCXQvVpMhHygNxtIRl3vQd5AN_CJq133JhD8qTBKw7sVCUylEu7_cVfrHXefn",
+    "cid": "5795997903244797901",
+    "fid": "0x87f95510f62476fd:0x506f85626dd0a7cd",
+    "placeId": "ChIJ_XYk9hBV-YcRzafQbWKFb1A"
+}

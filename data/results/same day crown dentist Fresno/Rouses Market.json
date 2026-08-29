@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Rouses Market",
+    "address": "3446 Drusilla Ln, Baton Rouge, LA 70809",
+    "latitude": 30.4199754,
+    "longitude": -91.08981969999999,
+    "rating": 4.3,
+    "ratingCount": 1253,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Butcher shop",
+        "Deli",
+        "Liquor store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.rouses.com/",
+    "phoneNumber": "(225) 766-4800",
+    "description": "Supermarket chain offering produce, meat & seafood, plus grab-&-go dinners & beer.",
+    "openingHours": {
+        "Tuesday": "6:30 AM–10 PM",
+        "Wednesday": "6:30 AM–10 PM",
+        "Thursday": "6:30 AM–10 PM",
+        "Friday": "6:30 AM–10 PM",
+        "Saturday": "6:30 AM–10 PM",
+        "Sunday": "6:30 AM–10 PM",
+        "Monday": "6:30 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjs3AyCoBKq-aGZHhv7yjLUINgzcGyUQUcloO86pPxJeji0gV8aPaFgtgXN5NyRp1HAdQvWdlITP_x4GcarpcV09TrRE6IN_JCZIkv_30ywuIzPfzUHx0wqHFHejJWnf_0oY3LLaJHH2Q2",
+    "cid": "12446543936977030214",
+    "fid": "0x8626a48583d8df19:0xacbb01c41ccecc46",
+    "placeId": "ChIJGd_Yg4WkJoYRRszOHMQBu6w"
+}

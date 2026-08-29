@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Beverly Hills Smiles: Dr. George Doskoris",
+    "address": "31815 Southfield Rd #27, Beverly Hills, MI 48025",
+    "latitude": 42.523357,
+    "longitude": -83.2242916,
+    "rating": 5,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://bhsmilecenter.com/",
+    "phoneNumber": "(248) 646-0700",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvxzjWtjkbDgtNRSHjSfZi45qPZPGZA4BJS4YhJVI7zZBpGDiGZSChu9PdRViFHdVA7nN81btZET8zOy7u6BPWFphrAtbHJWW3VnBQ3h4nOSNI9-ouTc3bxc3RjKoYt03Pmg2CMA",
+    "cid": "5501304389350275543",
+    "fid": "0x8824c7c6b50c90c9:0x4c588f31e88539d7",
+    "placeId": "ChIJyZAMtcbHJIgR1zmF6DGPWEw"
+}

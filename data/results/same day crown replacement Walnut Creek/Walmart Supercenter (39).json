@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "220 US-6 & 209, Milford, PA 18337",
+    "latitude": 41.3501701,
+    "longitude": -74.73400869999999,
+    "rating": 3.9,
+    "ratingCount": 4545,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2064-milford-pa/?veh=seo_loc",
+    "phoneNumber": "(570) 491-4940",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCNbXv7SudYYVUF9qD4Z4BboJT1Db_m07LzqrDB7ZyRsdfnCDkhdBoQVEYce6BsZdKACkwT87cjJ__zIH9lPIFyYIXnfcEXn6ef19obOyIzuMemTUHmMN3JLw9mnRczIZ8cymutnkG2Do0",
+    "cid": "2049232827310198194",
+    "fid": "0x89c4a0c8a27e9f33:0x1c7056662de4cdb2",
+    "placeId": "ChIJM59-osigxIkRss3kLWZWcBw"
+}

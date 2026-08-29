@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Trine Dental Group",
+    "address": "13121 LaGrange Rd, Orland Park, IL 60462",
+    "latitude": 41.651626,
+    "longitude": -87.85349599999999,
+    "rating": 4.9,
+    "ratingCount": 186,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.trinedental.com/",
+    "phoneNumber": "(708) 448-2588",
+    "openingHours": {
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–1 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5PCxfWrk4Q4v6km5wA_bQuPgOB-fwPs-aiuPnQBwbSfVFskdha3YNphdv4ZDvgWhvzc1K6eB4m6i-_WROkAgHI5G0yE6_xdZzJ7TdRrI-u8AxTU7mbDWkcklOjUEwsSTddymD",
+    "cid": "10535077622858383401",
+    "fid": "0x880e39236659d907:0x92341d47dfa40029",
+    "placeId": "ChIJB9lZZiM5DogRKQCk30cdNJI"
+}

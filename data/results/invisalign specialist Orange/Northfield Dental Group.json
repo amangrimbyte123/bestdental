@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Northfield Dental Group",
+    "address": "769 Northfield Ave #154, West Orange, NJ 07052",
+    "latitude": 40.7699317,
+    "longitude": -74.2961349,
+    "rating": 4.9,
+    "ratingCount": 195,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.northfielddentalgroup.com/",
+    "phoneNumber": "(973) 736-0111",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.northfielddentalgroup.com/appointment/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6bq_5Rq50d9TAH_5wlj1Sw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=125.61642&pitch=0&thumbfov=100",
+    "cid": "13432636826448297692",
+    "fid": "0x89c3abf1d3c8b14b:0xba6a50064547fedc",
+    "placeId": "ChIJS7HI0_Grw4kR3P5HRQZQaro"
+}

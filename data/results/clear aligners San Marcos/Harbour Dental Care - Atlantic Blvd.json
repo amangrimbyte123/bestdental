@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Harbour Dental Care - Atlantic Blvd",
+    "address": "13245 Atlantic Blvd Ste 6, Jacksonville, FL 32225",
+    "latitude": 30.3209043,
+    "longitude": -81.460122,
+    "rating": 4.8,
+    "ratingCount": 1313,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://harbourdental.care/jacksonville",
+    "phoneNumber": "(904) 220-7800",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/harbour-dental-care?location_id=10638&rwg_token=AE37R_guuzxOT1tRZwxFJYbw1fDJfJGF9w1U-xxC0cT-_l_iXVmbU2UM2UensZAisf2EE5lfetasyayc8Y494bOQb4bdI9e5Lg%3D%3D",
+        "https://next-web.patientprism.com/schedule/9fb607eb-db4e-422b-a607-684283bc737b"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxXLbDGPPHtM6j2Gpt4GRXJd44cCQ6P6yBhc9P1vn_Yrw_YFAAw95Lrvrodc4xmbexibR78dPXQTbzDQpy0qSroAr8Lh38VjBJ_K2o7MaEyWiULMPcPoOj6pg5a131InWt9mZqssrOWv_S",
+    "cid": "18006822215653710757",
+    "fid": "0x88e44b977780c66d:0xf9e51566a1a6dba5",
+    "placeId": "ChIJbcaAd5dL5IgRpdumoWYV5fk"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1900 Maplewood Commons Dr, Maplewood, MO 63143",
+    "latitude": 38.6213799,
+    "longitude": -90.3310159,
+    "rating": 3.7,
+    "ratingCount": 10021,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5150-maplewood-mo/?veh=seo_loc",
+    "phoneNumber": "(314) 781-2165",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIg29TeH2I5DW0NtdClPCe-yZmuwVJmumK3eBu8wM6YJOPk53b29cNcWm-9ptA77-9tkME6rm7qyZ_4PxP8cCkZvTtCWRU1tT3QNaCHBF9xaaZ303z5Pa-b3pjXL5-WDyuHMl_",
+    "cid": "7016477544783401546",
+    "fid": "0x87d8cae34de9b66f:0x615f8926ef51d24a",
+    "placeId": "ChIJb7bpTePK2IcRStJR7yaJX2E"
+}

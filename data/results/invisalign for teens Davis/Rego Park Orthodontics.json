@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Rego Park Orthodontics",
+    "address": "98-41 Queens Blvd Ste 1A, Rego Park, NY 11374",
+    "latitude": 40.7283319,
+    "longitude": -73.85629399999999,
+    "rating": 5,
+    "ratingCount": 215,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://davidsorthodontics.com/",
+    "phoneNumber": "(718) 275-2006",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "Closed",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "http://davidsorthodontics.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk61cbCvqhnGBqNaZXmKXgn_W_SXIT_0-nJfTHv5TfNX2emxS7SEKk_3BrvUx1xxiSwgVOqM8NpXKtPE3W_Lc4fVAQZ9iLOmoVNvofbM0U9rM5Q2Yowd9SMxMyng6BE-3ihidLflw",
+    "cid": "16810701134999202719",
+    "fid": "0x89c25e305d5a4e49:0xe94b9b9d88e22b9f",
+    "placeId": "ChIJSU5aXTBewokRnyviiJ2bS-k"
+}

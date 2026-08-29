@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "BOCA DENTAL",
+    "address": "950 Glades Rd # 1B, Boca Raton, FL 33431",
+    "latitude": 26.3644575,
+    "longitude": -80.10560079999999,
+    "rating": 4.8,
+    "ratingCount": 712,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://bocadental.com/",
+    "phoneNumber": "(561) 423-1760",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bocadental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4tRTnPpkQpjZ8bFGNZ5W7KzZBxRM_D6k7TJfjQPtEE0Ipj7MDifGbPRNpz-seKgJ--5N3mdTD7Z9vpG1f4CESJdPNkHm-yCPVxE679x8bMMV-VrwS9JfIC-wfL-o5RIrKnQ",
+    "cid": "8235547434407163743",
+    "fid": "0x88d91e017f18acaf:0x724a8ac1feb7f75f",
+    "placeId": "ChIJr6wYfwEe2YgRX_e3_sGKSnI"
+}

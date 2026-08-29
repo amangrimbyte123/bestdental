@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Davis & Engert Dentistry",
+    "address": "20 Main St, Park Ridge, IL 60068",
+    "latitude": 42.0105404,
+    "longitude": -87.8330762,
+    "rating": 5,
+    "ratingCount": 302,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentistinparkridge.com/",
+    "phoneNumber": "(847) 698-2161",
+    "openingHours": {
+        "Thursday": "7:30 AM–7:30 PM",
+        "Friday": "7:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–7:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjzjoMcPI_w7Ffh5mz9-g87hVKcE4en98P-7UfCJgqvwbwVMw-iTmNPO8cby_fU-yX7gOJOynXWMgOQM7iUrSd0er2GoyxORgp6BjmRpqXGzd_2YFJNrEbTEY_xSMfJmy93AZM4g",
+    "cid": "7039980451485137842",
+    "fid": "0x880fc9b7abd1fceb:0x61b308ebd4773bb2",
+    "placeId": "ChIJ6_zRq7fJD4gRsjt31OsIs2E"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Premier Dental Center",
+    "address": "7019 US-412, Bells, TN 38006",
+    "latitude": 35.730826,
+    "longitude": -89.069265,
+    "rating": 4.9,
+    "ratingCount": 982,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.premdent.com/",
+    "phoneNumber": "(731) 663-9999",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluct5UK7RlPiIn4vf82lXTfcXcbNeik7uyD3_TJHnFwXl3uYJxvvvtSEJKBk8k4FCsppH1JfwEf-PJB-cpep5Hxzq9-m0b_1NocYNbtBkvZsuIE76nxRkNU_0725j6f1s-3-M",
+    "cid": "913148118242541422",
+    "fid": "0x887eb8243d6de1c1:0xcac27601f29bf6e",
+    "placeId": "ChIJweFtPSS4fogRbr8pH2AnrAw"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "215 E Fordham Rd, Bronx, NY 10458",
+    "latitude": 40.8624868,
+    "longitude": -73.8961046,
+    "rating": 3.4,
+    "ratingCount": 180,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bronx-fordham-road/3395",
+    "phoneNumber": "(917) 688-3207",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8HJny35VJFGZkq3d-DZG6l9AMqVGEpEGvPOXO3bx_u-uvfMR96uzTnN78knM1m4SoWYU6cErvsVqsNiST-lqlFmTo4bs1ZtKkv5EV4p2oevL_sMnbz1PpGW90l6xYv9FkX2A8wsHa4N55",
+    "cid": "1533919808889901390",
+    "fid": "0x89c2f381c298fdbf:0x154993f06ad1514e",
+    "placeId": "ChIJv_2YwoHzwokRTlHRavCTSRU"
+}

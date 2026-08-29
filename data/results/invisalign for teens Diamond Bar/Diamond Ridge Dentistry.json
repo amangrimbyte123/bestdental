@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Diamond Ridge Dentistry",
+    "address": "994 Diamond Ridge #200, Jefferson City, MO 65109, United States",
+    "latitude": 38.5708152,
+    "longitude": -92.2385778,
+    "rating": 4.9,
+    "ratingCount": 612,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.diamondridgedentistry.com/",
+    "phoneNumber": "+1 573-635-3576",
+    "openingHours": {
+        "Thursday": "8:30 am–4:30 pm",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 am–4:30 pm",
+        "Tuesday": "8:30 am–4:30 pm",
+        "Wednesday": "8:30 am–4:30 pm"
+    },
+    "bookingLinks": [
+        "https://www.diamondridgedentistry.com/appointment-request",
+        "https://www.drnathalie.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXTt9ZzOD0bMWXq5vVKz-m7S-QyewFwYx4gV5av6RbG5TpImqJ7Alnvll1v8rWyHifHgDG94XZaZHyEmgoQqR4r4Vfk2B62gWeWr-ILs_BF3zpzxoApHCOeeYLYtQt06tbEfk",
+    "cid": "9724635468029454923",
+    "fid": "0x87db593f2c4339a1:0x86f4d86f520f6a4b",
+    "placeId": "ChIJoTlDLD9Z24cRS2oPUm_Y9IY"
+}

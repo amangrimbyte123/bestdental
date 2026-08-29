@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Dr. Jay G. Davis, DDS",
+    "address": "401 Deery St, Shelbyville, TN 37160",
+    "latitude": 35.4846036,
+    "longitude": -86.456312,
+    "rating": 4.2,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.davisdentaloffice.com/",
+    "phoneNumber": "(931) 684-1882",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "7 AM–7 PM",
+        "Sunday": "7 AM–7 PM",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0KmLkD1dE_w0RTuEdNeLzA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=251.7609&pitch=0&thumbfov=100",
+    "cid": "5737706687493052750",
+    "fid": "0x8863c2f6ef445417:0x4fa06dd52568194e",
+    "placeId": "ChIJF1RE7_bCY4gRThloJdVtoE8"
+}

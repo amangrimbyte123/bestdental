@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Omni Dental Shadyside",
+    "address": "5813 Centre Ave, Pittsburgh, PA 15206",
+    "latitude": 40.4583254,
+    "longitude": -79.9314205,
+    "rating": 4.8,
+    "ratingCount": 657,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.omnidentalshadyside.com/",
+    "phoneNumber": "(412) 275-0654",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://book.allinone.dental/omni-dental?clinic_num=1&referrer_id=3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnc6Q0wcn1fBxUeYIjp8gE_RCx5n-cDwTQuFm39tKGoJHOBn7gcrUsrm6psox9TVvJuPV2OqTatDU6qVCJ35yhbWbcW_UyDvd8G_whQfkz1A2CKTUaM0lIKBUQxHM4uXfqjcaCS4i2GQee8",
+    "cid": "9780279022822222632",
+    "fid": "0x8834f27356b869ad:0x87ba87f3ff85eb28",
+    "placeId": "ChIJrWm4VnPyNIgRKOuF__OHuoc"
+}

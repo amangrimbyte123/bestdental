@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Engel Orthodontics",
+    "address": "843 S Main St, Greenville, MS 38701",
+    "latitude": 33.3944135,
+    "longitude": -91.0542952,
+    "rating": 4.9,
+    "ratingCount": 37,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.engelsmiles.com/",
+    "phoneNumber": "(662) 378-8645",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmix1e0k3udpxgXcTOHGow4C0srTckHUwpDbeu5QT50ZfkpU7o-Fx7AEAsWljThoOo9H0w26wA6TjYZLMGueeQDxCnx-URNQhLkxnQtZeolPVUQbaPukdeAYtuqsp3F1_E8ocY78L-h7PFB",
+    "cid": "5645709295015207137",
+    "fid": "0x862bed7955f7e455:0x4e5996b10a80a0e1",
+    "placeId": "ChIJVeT3VXntK4YR4aCACrGWWU4"
+}

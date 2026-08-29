@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "University of Detroit Mercy School of Dentistry Dental Clinic",
+    "address": "2700 Martin Luther King Jr Blvd, Detroit, MI 48208",
+    "latitude": 42.3378991,
+    "longitude": -83.0863875,
+    "rating": 3.7,
+    "ratingCount": 205,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental school"
+    ],
+    "website": "http://dental.udmercy.edu/",
+    "phoneNumber": "(313) 494-6700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYkx4NRQl-Bysr6slDbGRLjHqRJMCI4Pciil9N4pt84VyG0Py1HmdtOm1LTmaSdeC9ZRPxove9_OY_8pKTI7EZYeKduqx1omGIKV17S3sPKfuKNUW8bftaxqKvdoWL5aNiqI3iAA",
+    "cid": "4678668255442461093",
+    "fid": "0x883b32ae83657821:0x40edf7fd5b8b61a5",
+    "placeId": "ChIJIXhlg64yO4gRpWGLW_337UA"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "NY Dental New York",
+    "address": "216 Riverside Blvd, New York, NY 10069",
+    "latitude": 40.77915,
+    "longitude": -73.9869827,
+    "rating": 5,
+    "ratingCount": 60,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Orthotics & prosthetics service"
+    ],
+    "website": "http://www.nydental.com/",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmj_fVBelou9KXniujC-KzpAPBJx_Ah88IECIXnfh6T9B3V2Z_PF5RcOg1AttC6_Ue37mtVy1cVVgeSrAzV23UKQyk49Fu59DTpaGPSnkr6iH6_NSzRhI0tQeWzGYFjb4ABTlY",
+    "cid": "1738288885444467248",
+    "fid": "0x89c2586143305c31:0x181fa4880ded5a30",
+    "placeId": "ChIJMVwwQ2FYwokRMFrtDYikHxg"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Hudson River Orthodontics PC",
+    "address": "220 Riverside Blvd, New York, NY 10069",
+    "latitude": 40.7794653,
+    "longitude": -73.9874299,
+    "rating": 5,
+    "ratingCount": 68,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://hudsonriverortho.com/",
+    "phoneNumber": "(212) 884-0425",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://hudsonriverortho.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWniyWwSO5yJy6adgC7evsVa40Lpc8dfv3KEyTV1sYKneiNTFrT9O-gXwIqSNs3Gb9ras4Ip5I0wBaHmC4CuZzUFffH1ZaEUd1k3ozqvU9a1SObRUUGE-uTi2UA8nTPcb9vA1RI",
+    "cid": "4820910049853528133",
+    "fid": "0x89c2586143d82b19:0x42e75025e7a15845",
+    "placeId": "ChIJGSvYQ2FYwokRRVih5yVQ50I"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Hankla John w DDS",
+    "address": "1000 E Lexington Ave #35, Danville, KY 40422",
+    "latitude": 37.654427999999996,
+    "longitude": -84.7524753,
+    "rating": 3.8,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(859) 236-2243",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dPsA1kmx-z7y_-R14arr1w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=204.85791&pitch=0&thumbfov=100",
+    "cid": "11906019772219426254",
+    "fid": "0x8842906112a01eb5:0xa53aade6ebea85ce",
+    "placeId": "ChIJtR6gEmGQQogRzoXq6-atOqU"
+}

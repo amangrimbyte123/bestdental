@@ -1,0 +1,26 @@
+{
+    "position": 19,
+    "title": "Riverside Family Dental",
+    "address": "16 E Burlington St, Riverside, IL 60546",
+    "latitude": 41.8283114,
+    "longitude": -87.81901769999999,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.riversidefamilydentalpc.com/",
+    "phoneNumber": "(708) 777-1800",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=a4n_Ud73SJfneRS2uwbPWg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=18.178936&pitch=0&thumbfov=100",
+    "cid": "12011701667651162528",
+    "fid": "0x880e35d26a1245d9:0xa6b22306a85091a0",
+    "placeId": "ChIJ2UUSatI1DogRoJFQqAYjsqY"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Davis Dental Care",
+    "address": "120 Ryan Davis Ct, Bonaire, GA 31005",
+    "latitude": 32.5539349,
+    "longitude": -83.6390435,
+    "rating": 5,
+    "ratingCount": 729,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.davisdentalcarega.com/",
+    "phoneNumber": "(478) 922-5882",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmT3IymdRNT8xm8E-zz2g267pt5W4p7JtdX_-mZoWaCPFoLN9XmWHodGgcPeZhISRaLKE5CJrNLTPjt8pMT3ymKZqZ9pAT2N6zF4jYOf6LY_p6xpFNasxP7Xt459CS-LyPEJjBg",
+    "cid": "13903300066090502770",
+    "fid": "0x88f3e0485382f237:0xc0f271bf4cfd4a72",
+    "placeId": "ChIJN_KCU0jg84gRckr9TL9x8sA"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "AMS Dental",
+    "address": "624 N Broadway, Lexington, KY 40508",
+    "latitude": 38.056741699999996,
+    "longitude": -84.48814689999999,
+    "rating": 4.5,
+    "ratingCount": 352,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://amsdentalcare.com/",
+    "phoneNumber": "(859) 253-0711",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://amsdentalcare.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkc1lOK7mT3Pg9mgL8oycnhvLwv48Z148TyU_5YrOc5LMOOzJ6Qogq4AU4Ee-7d865HV1zgqE_W9pru2wv9FZhcrgc0rv7ky6hps2k_yNCyVNt1hoRPV0yUKKefwKoF2jNnnBZX",
+    "cid": "9866959657476954312",
+    "fid": "0x8842452ee8539bd7:0x88ee7b87f50618c8",
+    "placeId": "ChIJ15tT6C5FQogRyBgG9Yd77og"
+}

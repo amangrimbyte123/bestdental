@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Canton Smile Studio",
+    "address": "1030 S Linwood Ave Suite 200, Baltimore, MD 21224",
+    "latitude": 39.2801705,
+    "longitude": -76.5756842,
+    "rating": 4.9,
+    "ratingCount": 900,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.cantonsmilestudio.com/",
+    "phoneNumber": "(410) 921-0097",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/cssbook?rwg_token=AE37R_gSufh9BiGfsKeR7X8uODUF-7N-tcaysPEq-ksJK_286df6q5SLDee6hnI8ZDyrIlxnkwZ2L12uwUv_VWULgLiu2eHHn5-WptPCBCfTyT3b0cmShak%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAxI3o3MhKMb5d9hz3_UctCOcT9ZubyZhGrd8UbLH95brHLeLi4I4T_dqGur-D1GxpA7GfoOyH-qvc1-GxiK0fpQXhipFhCMfnsIR36d8UrDSfTpE1zkuwDq6Py8VvEuKJe11K",
+    "cid": "14140119093079476513",
+    "fid": "0x89c803ab0a3fdb51:0xc43bcb65c8b88921",
+    "placeId": "ChIJUds_CqsDyIkRIYm4yGXLO8Q"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "John Ridella, DMD, PC",
+    "address": "901 Menoher Blvd, Johnstown, PA 15905",
+    "latitude": 40.3069987,
+    "longitude": -78.9249923,
+    "rating": 4.9,
+    "ratingCount": 129,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist"
+    ],
+    "website": "http://www.johnstowndentists.com/home",
+    "phoneNumber": "(814) 536-5646",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Nplulp7XqYkRdb_6CcyXBw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=224.01727&pitch=0&thumbfov=100",
+    "cid": "9000650118768008246",
+    "fid": "0x89cb1128eafd6003:0x7ce8bb9874be9c36",
+    "placeId": "ChIJA2D96igRy4kRNpy-dJi76Hw"
+}

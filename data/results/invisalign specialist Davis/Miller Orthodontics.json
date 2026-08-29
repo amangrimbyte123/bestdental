@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Miller Orthodontics",
+    "address": "16635 Yonge St Unit 1-3, Newmarket, ON L3X 1V6, Canada",
+    "latitude": 44.033569299999996,
+    "longitude": -79.47386259999999,
+    "rating": 4.9,
+    "ratingCount": 727,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.millerortho.ca/",
+    "phoneNumber": "+1 905-898-4848",
+    "openingHours": {
+        "Thursday": "8:10 AM–5 PM",
+        "Friday": "8:10 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM",
+        "Tuesday": "8:10 AM–5 PM",
+        "Wednesday": "8:10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEnu-YW-JgIwg3mU5Y8Xbl0DP4qmzuDfMxcYzZkakwMRga6DVycfDDfOc329LZhydlvNlPeyQsCgd1LJsBjl2UV6NnarbLv6288TIXmziUnEjn-xJQKGgTDs3btFpc1iRiuSZr",
+    "cid": "3981395431058947256",
+    "fid": "0x882ad187b9c9e321:0x3740c20cdaa1bcb8",
+    "placeId": "ChIJIePJuYfRKogRuLyh2gzCQDc"
+}

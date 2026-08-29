@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Nicolucci Orthodontics",
+    "address": "720 King St E, Kitchener, ON N2G 2M5, Canada",
+    "latitude": 43.4447641,
+    "longitude": -80.4774061,
+    "rating": 4.8,
+    "ratingCount": 234,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.nicolucciortho.ca/",
+    "phoneNumber": "+1 519-745-8441",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.nicolucciortho.ca/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfkuGnjzPQ6EFFHul6OvXDlPvZo9DiErOKIyOX_gmPDecbZ-C1Kz_y2vMktQMjo35UOKnCf8ftXOJ6eT-gdwixSmiKlGBW6dgc5hlCsBANlv-oYg2Hg7cuuwxDYDnTggcL-aQeqg",
+    "cid": "8500696448701747018",
+    "fid": "0x882bf4e9d9e4616d:0x75f88a61a84acf4a",
+    "placeId": "ChIJbWHk2en0K4gRSs9KqGGK-HU"
+}

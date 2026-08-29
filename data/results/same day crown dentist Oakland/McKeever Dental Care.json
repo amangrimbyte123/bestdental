@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "McKeever Dental Care",
+    "address": "933 NJ-23, Pompton Plains, NJ 07444",
+    "latitude": 40.981058999999995,
+    "longitude": -74.301565,
+    "rating": 5,
+    "ratingCount": 287,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mckeeverdentalcare.com/",
+    "phoneNumber": "(973) 839-8180",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–8 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleoGp4nc1I40cB98dGtKuWJosUDbhyGlDhGfBqm-gTf0clOaUzWrcaNoyRenRMRsEcXLurMT5Ph8UWkUrh0WzU4zpht3jukwhEidmXjUrHK19L-HjIgG8-od78LVgmIEInWTTS-A",
+    "cid": "12117435601391758497",
+    "fid": "0x89c3035cc03881e7:0xa829c77a81a0aca1",
+    "placeId": "ChIJ54E4wFwDw4kRoayggXrHKag"
+}

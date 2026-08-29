@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Local Dental",
+    "address": "1959 C. Loíza Suite 301, San Juan, 00911, Puerto Rico",
+    "latitude": 18.4514456,
+    "longitude": -66.0555493,
+    "rating": 4.4,
+    "ratingCount": 268,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.facebook.com/localdentalpr",
+    "phoneNumber": "+1 787-281-8106",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKoM-BKsmI5xw52TOU1qxb4db05r45d9gWkZYcaNJBFD5OHBOKbbER1Ftf7LD4R74yxuVEBidy516RX68Nn5b-csDbn3-cHV4TeDbk_7zw5zzeoFshcMhsAj1FoUh5JPD1Xl6Luw",
+    "cid": "2624349476424539402",
+    "fid": "0x8c036f31bf3ef0a5:0x246b8ff1c4c45d0a",
+    "placeId": "ChIJpfA-vzFvA4wRCl3ExPGPayQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "3705 Tower Ave, Superior, WI 54880",
+    "latitude": 46.694518099999996,
+    "longitude": -92.10695779999999,
+    "rating": 3.8,
+    "ratingCount": 3360,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1447-superior-wi/?veh=seo_loc",
+    "phoneNumber": "(715) 392-6060",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0rKy7RbdNFPrSqxi9U93UucWoLuo0nv6E59CMdfmqCT41kqCZ-ZvEX_aketKRmncwSkfMluWSV7wDheRrqXyXD192zVBWDTS84CGsotq3keWWhXsZ-wKb_VbZTxQbdtPFIP6nAqjCaWQo",
+    "cid": "17086074291024628760",
+    "fid": "0x52ae51d167d91ffd:0xed1dee0ab2750c18",
+    "placeId": "ChIJ_R_ZZ9FRrlIRGAx1sgruHe0"
+}

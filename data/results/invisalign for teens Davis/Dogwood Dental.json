@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Dogwood Dental",
+    "address": "2421 Shallowford Rd Ste 146, Marietta, GA 30066",
+    "latitude": 34.0429665,
+    "longitude": -84.4804012,
+    "rating": 4.9,
+    "ratingCount": 372,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Periodontist"
+    ],
+    "website": "https://dogwooddental.com/",
+    "phoneNumber": "(770) 926-6886",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM",
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/dogwood-dental/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWninhT_hJ5qzoOMZXO8fTG2e9-aYDyCRA9QbAeYnN4MVJw2UIKz27DHNkjH9MwSVIkrS_yTE3n-bScjOO4_WLfD2FdgjK7UYOTbJXL1OJcRQi6sSqBzEmd82gvlEQ6U1artYEUs",
+    "cid": "10657970940245726039",
+    "fid": "0x88f56d27f65946a9:0x93e8b81a0fc85357",
+    "placeId": "ChIJqUZZ9idt9YgRV1PIDxq46JM"
+}

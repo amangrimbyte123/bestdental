@@ -1,0 +1,40 @@
+{
+    "position": 14,
+    "title": "Christiana Dental Center",
+    "address": "330 Christiana Medical Center, Newark, DE 19702",
+    "latitude": 39.6765185,
+    "longitude": -75.659185,
+    "rating": 4.7,
+    "ratingCount": 1044,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.christianadentalcenter.com/",
+    "phoneNumber": "(302) 444-9373",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–2 PM"
+    },
+    "bookingLinks": [
+        "http://app.nexhealth.com/appt/midatlantic?lid=3840"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmh8eWmnug_exvHwhYgg2fIvw-U39nqQKnOA5asn95Yc2rPJkW9Ay7T9rtnQIaSBfxduUsV_zWP6hm7k8SQaHjPIr5Eo8uUbHh91bf6Uw_5hQTfxQ-W5mhavEgwMc3jNgz8G9VK4q0uqeA4",
+    "cid": "16636477289902614852",
+    "fid": "0x89c7012255199075:0xe6e0a3f38a7fa944",
+    "placeId": "ChIJdZAZVSIBx4kRRKl_ivOj4OY"
+}

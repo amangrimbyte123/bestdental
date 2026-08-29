@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "William Cheng",
+    "address": "21 Towne Centre Wy, Hampton, VA 23666",
+    "latitude": 37.063764,
+    "longitude": -76.4255724,
+    "rating": 4.9,
+    "ratingCount": 371,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.chengdentalva.com/",
+    "phoneNumber": "(757) 838-9140",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFx-HKgygccE3FxwtHRo9ik2vgP-qrNfvVqCpAVnbvhzxEnfAat1U5Y9MbIMXFvXrpnrfax3xuIrZndzk94HWGjngN1J5sCw8eyd3woGGozo4swXlKpmpBadgKFsWyDVLHbpVAEQ",
+    "cid": "6344506596408099211",
+    "fid": "0x89ba82f6a1433e5f:0x580c37228207018b",
+    "placeId": "ChIJXz5DofaCuokRiwEHgiI3DFg"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Smiles by Dr. Heavenly",
+    "address": "3840 Peachtree Industrial Blvd Ste 320, Duluth, GA 30096",
+    "latitude": 33.989474699999995,
+    "longitude": -84.1691603,
+    "rating": 4.3,
+    "ratingCount": 491,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "http://smilesbydrheavenly.com/",
+    "phoneNumber": "(470) 835-0795",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://smilesbydrheavenly.com/schedule-appointment/",
+        "https://bookings.getdeardoc.com/online?location=ipAxJ6Hs8PjtPLIC5niM&rwg_token=AE37R_inMdwVNluu1mpYxff-9adTJXxRaMBePRWPJV-kc4KWsNfG7cmhcCAfm8h6b8dBLcobP2fB60nuKMG-p3Y6L8ehmmdM2w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCM9McObn4Z2UMcfN2qSvWbAaRODgzZyUoOL88zKjagDXnSjQiDmrS6xIjT6-G9-OqL3nOdBZVKiDMyD8UTmNgx4pUzN9v_kqOi9oW-GDMHX-8JGTV98XNU_MVjXXbvbH4J25_",
+    "cid": "11405029541952234195",
+    "fid": "0x88f44b576547d87d:0x9e46cdf124e622d3",
+    "placeId": "ChIJfdhHZVdL9IgR0yLmJPHNRp4"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Riverview Dental Center",
+    "address": "17711 Fort St, Riverview, MI 48193",
+    "latitude": 42.1794209,
+    "longitude": -83.18866059999999,
+    "rating": 4.8,
+    "ratingCount": 43,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://rvwdentalcenter.com/",
+    "phoneNumber": "(734) 283-2818",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvbQ4dRv4i6RtU1JT__Y1uQgdIo_6qip6Zyl0MruW0y44KtTZKX3bjaULsegiElg3n2AttPBNhS7foYV67Z2kIkicrqagD0NbfyNcGBV8Jav_10EW6iakCjE49bnD4i3pPmJm2",
+    "cid": "2001453510926439756",
+    "fid": "0x883b39c3aacd82b1:0x1bc6975d313a954c",
+    "placeId": "ChIJsYLNqsM5O4gRTJU6MV2Xxhs"
+}

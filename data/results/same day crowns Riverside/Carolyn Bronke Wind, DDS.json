@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Carolyn Bronke Wind, DDS",
+    "address": "47 6th Ave, La Grange, IL 60525",
+    "latitude": 41.8142013,
+    "longitude": -87.8679566,
+    "rating": 5,
+    "ratingCount": 309,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://drbronke.com/",
+    "phoneNumber": "(708) 354-1335",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NfansKTnhdyfKN7068DFHA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=101.732895&pitch=0&thumbfov=100",
+    "cid": "9520524019491906475",
+    "fid": "0x880e49f11828b1a1:0x841fb2276163a3ab",
+    "placeId": "ChIJobEoGPFJDogRq6NjYSeyH4Q"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walgreens",
+    "address": "20 Arnot St, Lodi, NJ 07644",
+    "latitude": 40.8774799,
+    "longitude": -74.0860301,
+    "rating": 2.6,
+    "ratingCount": 125,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-20+arnot+st-lodi-nj-07644/id=2968",
+    "phoneNumber": "(973) 470-9494",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzJEelvHMdTQ17E-BsQ6IP5wDAQjOAvpegvjhvKoxO9VN54AkogS_AzqAYWRFXQV1JQzTOqNmbiARu8TjJe4QHWitEO0TAlmkngRbTivC53WbyROrLa8NUp41LMjDYZU0j4YHB",
+    "cid": "13562066386932041095",
+    "fid": "0x89c2f9701242add5:0xbc36238625598587",
+    "placeId": "ChIJ1a1CEnD5wokRh4VZJYYjNrw"
+}

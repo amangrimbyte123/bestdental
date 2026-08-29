@@ -1,0 +1,39 @@
+{
+    "position": 11,
+    "title": "Southlake Family Dentistry",
+    "address": "1741 Gold Hill Rd #2010, Fort Mill, SC 29708",
+    "latitude": 35.0604035,
+    "longitude": -80.9932147,
+    "rating": 4.9,
+    "ratingCount": 508,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.southlakedentistry.com/",
+    "phoneNumber": "(803) 548-3342",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/southlake?rwg_token=AE37R_iK1-7VRDR5sVXNqos-6Yj404mQg4oVN7eUxRhmvfWn0bYmQnikMZcpM2g6qfaZExP7sVI0K1nzNEXQ0Kanf9gWDd0_aQ%3D%3D",
+        "https://www.southlakedentistry.com/schedule-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntRHDx0TTYs30P3lJhJgNjtu5rgh-ky1SxHGbrD_7ihe7q76GSR2gdvKZhNX00EJpbncw06imEdowbzoNhXJC8Y-FyQ3GrsOUxlh96XmSnnRvMYcJ5xpg1gIEm4hylNuUOnpIgtg",
+    "cid": "7839805765766000924",
+    "fid": "0x88569006c9112a0f:0x6ccc95ce908ab11c",
+    "placeId": "ChIJDyoRyQaQVogRHLGKkM6VzGw"
+}

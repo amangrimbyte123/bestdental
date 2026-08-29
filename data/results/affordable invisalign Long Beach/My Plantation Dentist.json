@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "My Plantation Dentist",
+    "address": "333 NW 70th Ave #204, Plantation, FL 33317",
+    "latitude": 26.1249018,
+    "longitude": -80.2416477,
+    "rating": 4.9,
+    "ratingCount": 252,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://myplantationdentist.com/?utm_source=gmb&utm_medium=google&utm_campaign=gmb",
+    "phoneNumber": "(754) 277-3641",
+    "openingHours": {
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://myplantationdentist.com/contact/?utm_source=gmb&utm_campaign=gmb&utm_medium=google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbhvosFnrC-Evi75sLIdnHF1oGU5-zwviMQEa1Nx_PS7xhBdmZoNnV2AbXTokgyZZXu-iBUimYYBUkvsK91WrGjyFpFK1Lq1F5Iudt2tW9IYzrk3kSV6KUAhqDr6WAcUgkmGU",
+    "cid": "9296103403715906115",
+    "fid": "0x88d907afba491493:0x810264caf5c94a43",
+    "placeId": "ChIJkxRJuq8H2YgRQ0rJ9cpkAoE"
+}

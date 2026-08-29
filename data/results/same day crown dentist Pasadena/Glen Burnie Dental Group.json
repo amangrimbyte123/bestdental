@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Glen Burnie Dental Group",
+    "address": "100 Crain Hwy S, Glen Burnie, MD 21061",
+    "latitude": 39.1626998,
+    "longitude": -76.6265705,
+    "rating": 4.8,
+    "ratingCount": 1527,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(410) 969-9300",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://glenburniedentalgroup.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm14I7gKq554Hj184O987PYZh90UlPN8Czuc2_ZN5Si9b18smj5_sDfHCBtrq1xXXlEkVCpmEl0P86TlLOEIl0Jw4zhOYL2FkUO96SojK_L9Nlb6QccyKday3ts0an52-g279eoS8oTUTw",
+    "cid": "16433622312208625273",
+    "fid": "0x89b7fcac19ea9be1:0xe40ff46c8420ee79",
+    "placeId": "ChIJ4ZvqGaz8t4kRee4ghGz0D-Q"
+}

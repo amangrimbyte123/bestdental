@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "3265 Berlin Tpke, Newington, CT 06111",
+    "latitude": 41.6609811,
+    "longitude": -72.7250482,
+    "rating": 2.9,
+    "ratingCount": 223,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/newington/1802",
+    "phoneNumber": "(860) 616-0022",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7Z5JBsB1n46HdZeP64aAlDFFG8sWFW9lwRJTBupUCym2qSEv766a9Qqa6n5l9JYoy68n78CA8E5Ouc8hEoud2pkQhcfkIK3E1lQJMB8-OViZMT1GrCpf5_KN0fGXpqbovis2n",
+    "cid": "9903311714481406217",
+    "fid": "0x89e7b31c650f5a09:0x896fa188c9a10109",
+    "placeId": "ChIJCVoPZRyz54kRCQGhyYihb4k"
+}

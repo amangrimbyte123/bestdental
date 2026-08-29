@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "River City Dentistry",
+    "address": "189 S Charles Richard Beall Blvd #100, DeBary, FL 32713",
+    "latitude": 28.876035299999998,
+    "longitude": -81.3115273,
+    "rating": 4.9,
+    "ratingCount": 662,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://rivercitydentistry.net/",
+    "phoneNumber": "(386) 668-2181",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.rivercitydentistry.net/contact/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpeQV_yMMFiqHAudEvei16XY5vsPLcdYICA443ZP50RHVKsnztMfr3wt0nlXDa8xigLy8lXMrGdTWFFsDCUWUyEd0ae0s-YuFsBUPjY8rgZe9-Qm-3SKbPSLXL6tyE8JxqPh9B",
+    "cid": "9127488866857577852",
+    "fid": "0x88e711ae4107f40f:0x7eab5ac3d060ed7c",
+    "placeId": "ChIJD_QHQa4R54gRfO1g0MNaq34"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "McInnes Palmer Orthodontics",
+    "address": "16918 York Rd #200, Monkton, MD 21111",
+    "latitude": 39.5884445,
+    "longitude": -76.6634273,
+    "rating": 4.8,
+    "ratingCount": 13,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.baltimoreortho.com/",
+    "phoneNumber": "(410) 823-1900",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM",
+        "Tuesday": "8:10 AM–5 PM",
+        "Wednesday": "8:10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lRseASzU_Kpef3ImN317cA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=310.06583&pitch=0&thumbfov=100",
+    "cid": "5102078779800981715",
+    "fid": "0x89c86d9807c8c97f:0x46ce399e461890d3",
+    "placeId": "ChIJf8nIB5htyIkR05AYRp45zkY"
+}

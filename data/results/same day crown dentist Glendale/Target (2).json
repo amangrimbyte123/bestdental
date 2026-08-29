@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "2950 S Chase Ave, Milwaukee, WI 53207",
+    "latitude": 42.991653,
+    "longitude": -87.90761619999999,
+    "rating": 4.1,
+    "ratingCount": 927,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/milwaukee-chase/223",
+    "phoneNumber": "(414) 483-2000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWms7giElQKegMlkTvLpPB3iGC5TkodRSu_Wp0YzxOi3jbP194FRJgkaXuDnV333TvAWovtT35QfrY3H5Gb8H1Fwjrz1j8_ILpQa4ei0kqs83_aVM071K-sIDivZqhlUHabObLuLCA",
+    "cid": "13485519532790503507",
+    "fid": "0x88051765d943026f:0xbb263090d391d853",
+    "placeId": "ChIJbwJD2WUXBYgRU9iR05AwJrs"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Brady Orthodontics",
+    "address": "575 Lincoln Ave, Winnetka, IL 60093",
+    "latitude": 42.1069752,
+    "longitude": -87.732209,
+    "rating": 4.9,
+    "ratingCount": 115,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://bradyortho.com/",
+    "phoneNumber": "(847) 446-2245",
+    "openingHours": {
+        "Thursday": "12–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bradyortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWms0l9SSOuD0WFc7xkoTL9FJrQNYjIGYaVmMcThUkJSbyBS8jetZvhjubo6vaLwFakyZ_pOyNhA3vkqMypdmfVVwYYbGe1VE_D30wv6SOqRNViVv7hFqevrbCxBBVQ5qZ1cAyOc",
+    "cid": "3997157742998134804",
+    "fid": "0x880fc4f72d7cba5b:0x3778c1ca169b2014",
+    "placeId": "ChIJW7p8LffED4gRFCCbFsrBeDc"
+}

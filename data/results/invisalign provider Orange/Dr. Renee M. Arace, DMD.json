@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Dr. Renee M. Arace, DMD",
+    "address": "51 Pleasant Valley Way, West Orange, NJ 07052",
+    "latitude": 40.822487599999995,
+    "longitude": -74.2522974,
+    "rating": 4.8,
+    "ratingCount": 28,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drarace.com/",
+    "phoneNumber": "(973) 325-9933",
+    "openingHours": {
+        "Thursday": "12–7 AM, 9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–12 AM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=tSALDMhttGHr6L0DdSoAmw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=290.20682&pitch=0&thumbfov=100",
+    "cid": "2610475813650262704",
+    "fid": "0x89c3aa9007df53cd:0x243a45ebef5f6ab0",
+    "placeId": "ChIJzVPfB5Cqw4kRsGpf7-tFOiQ"
+}

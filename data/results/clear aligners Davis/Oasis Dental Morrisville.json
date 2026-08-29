@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "Oasis Dental Morrisville",
+    "address": "3735 Davis Dr Ste 125, Morrisville, NC 27560",
+    "latitude": 35.833931,
+    "longitude": -78.856027,
+    "rating": 5,
+    "ratingCount": 165,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.oasisdentalmorrisville.com/",
+    "phoneNumber": "(919) 230-0467",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "11 AM–3 PM",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/patient/#/auth/onlineschedule?realm=oasisdental&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzI6_fwXrgTdX9MB_YDkpO4qslpj7OM3lkyaVysg-fT3kkTRwzPvKGR1ucUsLTgXIMbSCEQXD0KHdW7pRNSLfImSNtVTlNpuVUqLt_tgCvgdRngmhdxz6pw5AZ3SW_r6PmvsQmG9Aiu-o",
+    "cid": "17707787823597344020",
+    "fid": "0x89acef705fa86d75:0xf5beb334a781d514",
+    "placeId": "ChIJdW2oX3DvrIkRFNWBpzSzvvU"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Jacksonville Dental Excellence",
+    "address": "6851 Belfort Oaks Pl, Jacksonville, FL 32216",
+    "latitude": 30.259462,
+    "longitude": -81.58449499999999,
+    "rating": 4.9,
+    "ratingCount": 169,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.jacksonvilledentalexcellence.com/",
+    "phoneNumber": "(904) 895-4536",
+    "openingHours": {
+        "Thursday": "7–11 AM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.jacksonvilledentalexcellence.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKHeT0SE4Teb74xtyDWYrCySPWNAvsDcJniWDspWcTfIw8kvxyPpZF1OugP6NLelhfhoajF60iZM7i0b6_NwBdyCg4yw-gA4P71RI2gTwMxjsFD7KJCrvajN9S_IzBdim4-q4plw",
+    "cid": "6949956028931536378",
+    "fid": "0x88e5b5f5a88abe4d:0x6073342f950c75fa",
+    "placeId": "ChIJTb6KqPW15YgR-nUMlS80c2A"
+}

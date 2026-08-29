@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "1725 New Hope Church Rd, Raleigh, NC 27609",
+    "latitude": 35.837226199999996,
+    "longitude": -78.6074914,
+    "rating": 3.9,
+    "ratingCount": 6398,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2058-raleigh-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 790-6910",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnm4rp4B_18p7G45ZydWweE7Nn6V16B9xkDysZiRsgxE6z6DrX9nP9_Ofsy2HD_AyaiOonM7u7sgfVNnMSFc4Una68eHEnZfdmDkqn7SoASyjBpIwWDlxIAy3f-BZtOxoz75-zyWw",
+    "cid": "6039337143511586704",
+    "fid": "0x89ac591cfbf02bc1:0x53d009225dd49790",
+    "placeId": "ChIJwSvw-xxZrIkRkJfUXSIJ0FM"
+}

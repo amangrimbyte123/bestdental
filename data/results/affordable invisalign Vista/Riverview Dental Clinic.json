@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Riverview Dental Clinic",
+    "address": "1568 Alta Vista Dr, Ottawa, ON K1G 0G2, Canada",
+    "latitude": 45.4089011,
+    "longitude": -75.658272,
+    "rating": 4.7,
+    "ratingCount": 215,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "http://edentistry.ca/",
+    "phoneNumber": "+1 613-733-3360",
+    "openingHours": {
+        "Thursday": "11 AM–6 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.riverviewdentalclinic.ca/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAR6EC22cdVen_aJmtNKCy7Fj5h17I_tCK_mpmNG1bXLjv59OAfbuyNe9RkJlcvZHY3ch0_bVZ81KOANkM16SoHYosI060dxOtPvz2lG-7juIzoaOSJgm32ZkTRp3HnnuHgU4",
+    "cid": "2661298176519576444",
+    "fid": "0x4cce0585d6689f2b:0x24eed49764d81b7c",
+    "placeId": "ChIJK59o1oUFzkwRfBvYZJfU7iQ"
+}

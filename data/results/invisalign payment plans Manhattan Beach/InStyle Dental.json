@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "InStyle Dental",
+    "address": "450 7th Ave Ste 800, New York, NY 10123",
+    "latitude": 40.7513609,
+    "longitude": -73.9905976,
+    "rating": 4.9,
+    "ratingCount": 583,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.instyledentalcare.com/",
+    "phoneNumber": "(212) 695-2173",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://online.denteligen.com/book/instyle-dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlp9TgmGs2Ooh8WOqhdfCHm0n79-ZNfmRiliQ5cNFYFNoR8lKwsUvy8NFjiXKUA7_je1a7o4_-RtgTHsrKxUYWl6K2KpRo9TVWmEdtQOTdx7emQf4D6-8oBLfWAZ5-r2CJ84wGpSA",
+    "cid": "8926791146933964656",
+    "fid": "0x89c25910dbf96673:0x7be255408119cf70",
+    "placeId": "ChIJc2b52xBZwokRcM8ZgUBV4ns"
+}

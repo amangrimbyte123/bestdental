@@ -1,0 +1,24 @@
+{
+    "position": 2,
+    "title": "Ave A Dental PC",
+    "latitude": 40.7813047,
+    "longitude": -73.9771184,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Service establishment"
+    ],
+    "phoneNumber": "(212) 259-0595",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–5 AM",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "cid": "17645962850914403655",
+    "fid": "0x2a97bf000ae574c1:0xf4e30db8787e0547",
+    "placeId": "ChIJwXTlCgC_lyoRRwV-eLgN4_Q"
+}

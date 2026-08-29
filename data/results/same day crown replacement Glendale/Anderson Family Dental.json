@@ -1,0 +1,39 @@
+{
+    "position": 14,
+    "title": "Anderson Family Dental",
+    "address": "1435 Howell Branch Rd, Winter Park, FL 32789",
+    "latitude": 28.6251574,
+    "longitude": -81.3349377,
+    "rating": 5,
+    "ratingCount": 613,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Plastic surgery clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.andersonfamilydental.com/",
+    "phoneNumber": "(407) 644-5454",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/afd?rwg_token=AE37R_g2MgDnhiz5labqExqe_4TqVdLR9yPKen1wJylK4QFPB0bKmmIFxRI9WO5HH1FtNjYtpQZRr7myAIT3u0SWiUlJwGM_Mg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnw5oaLef6Z22IsTCLcCxSLK93ndiEMknFcGCHcmBoYbeVRrqcQOdDsbh-xFdO_et3i6resp-VWgGMt-_ffzxREjd26VAxZMRJiA9xQxgJApxFHUKQTIJ7kPsqmC9NnBTCxmWFFwin0Iv_N",
+    "cid": "9006644515855545351",
+    "fid": "0x88e76fd47741b17b:0x7cfe0777c9ca3407",
+    "placeId": "ChIJe7FBd9Rv54gRBzTKyXcH_nw"
+}

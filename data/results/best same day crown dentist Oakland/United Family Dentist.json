@@ -1,0 +1,34 @@
+{
+    "position": 19,
+    "title": "United Family Dentist",
+    "address": "223-01 Union Tpke, Oakland Gardens, NY 11364",
+    "latitude": 40.735805299999996,
+    "longitude": -73.7475272,
+    "rating": 4.9,
+    "ratingCount": 368,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.unitedfamilydentist.com/",
+    "phoneNumber": "(718) 264-1188",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9:30 AM–5:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/unitedfamilydentist",
+        "https://nexhealth.info/book/appt/unitedfamilydentist?lid=1919&rwg_token=AE37R_iLVS1IGcSJ8y3dzNn-AhEFPSeXM8AtTDNSHXvVAqQnvrl12X-k2zhPl_WVge6NfkDp4bBp-yeDLplfLAQiL9AhYt66DA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmShNlUqVlgOA2HuS-H39M48M-Nz0_h8aDU4eBAQZrwoi3ua6Em2H8Ax2GW8gSNdp9w7VRJRX35bnkIZyAuSQ_EkqYPdEQKy1AoUUcoKLzE46Z8gYOemohjqX9qQmgUWuh1KwIr",
+    "cid": "11806512783047948511",
+    "fid": "0x89c2622756e6df23:0xa3d928d295ae78df",
+    "placeId": "ChIJI9_mVidiwokR33iuldIo2aM"
+}

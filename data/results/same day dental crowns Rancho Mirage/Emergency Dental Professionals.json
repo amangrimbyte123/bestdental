@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Emergency Dental Professionals",
+    "address": "393 N Dunlap St Ste 308, St Paul, MN 55104",
+    "latitude": 44.9529238,
+    "longitude": -93.150055,
+    "rating": 4.7,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://emergencydentalprofessionals.org/",
+    "phoneNumber": "(651) 493-1345",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "8–9 AM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltIIoCG4Vx5EKRXFWKaORw2KNLKa8i5gjFPxFdbHxWIyjcStJq0t4b2mvdL7GpZtuU0NXC17p1jWRdi5U90esqFZNWuSV6Rc0hPoHo5jUDxJ0gi0OwuRJ6UoN8MGhRF9yVS01J",
+    "cid": "12214403962560416409",
+    "fid": "0x87f62bfe9fa29327:0xa98247b073898a99",
+    "placeId": "ChIJJ5Oin_4r9ocRmYqJc7BHgqk"
+}

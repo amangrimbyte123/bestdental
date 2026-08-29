@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "880 N Hwy 190, Covington, LA 70433",
+    "latitude": 30.443206699999998,
+    "longitude": -90.0790863,
+    "rating": 3.9,
+    "ratingCount": 4717,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/541-covington-la/?veh=seo_loc",
+    "phoneNumber": "(985) 867-8701",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZgEy7Ai_MDXrab2lHK4alUpiwa7QNQig-R9XYZKBy8gNpFmEExwOPw4rYBQtDxVdwVqwemnJzQ1X6aByRe3rX8-Jfm1BCfXIIJrJhZ9JR2eyDZQojtQv34FzDw-Y24P8SVb7XOgGtKtw9",
+    "cid": "1271493060577363522",
+    "fid": "0x86275c05afcf2af7:0x11a54033b2168642",
+    "placeId": "ChIJ9yrPrwVcJ4YRQoYWsjNApRE"
+}

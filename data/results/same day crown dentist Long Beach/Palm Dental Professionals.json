@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Palm Dental Professionals",
+    "address": "224 Chimney Corner Ln Ste 3022, Jupiter, FL 33458",
+    "latitude": 26.8881263,
+    "longitude": -80.1024856,
+    "rating": 5,
+    "ratingCount": 371,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.palmdentalprofessionals.com/",
+    "phoneNumber": "(561) 404-4325",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.palmdentalprofessionals.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8IHuDAv08am21U_YlCS8za0RuIF3DseCJbNeJqHbXg2JNT63T_ZuRfngqAmpB4w3xbXW21L-CWKwCb-HcUFxSHS3UR9dmx3A55_sQXIrUs_XGU1PXSyENuTPNZR5Dq0SlYrc",
+    "cid": "14857181509972133969",
+    "fid": "0x89c3d18effe1f62b:0xce2f4fddd9640851",
+    "placeId": "ChIJK_bh_47Rw4kRUQhk2d1PL84"
+}

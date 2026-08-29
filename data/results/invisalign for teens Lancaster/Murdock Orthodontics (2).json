@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Murdock Orthodontics",
+    "address": "6400 Weddington Rd, Wesley Chapel, NC 28104",
+    "latitude": 35.000606,
+    "longitude": -80.694131,
+    "rating": 5,
+    "ratingCount": 224,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.murdockortho.com/",
+    "phoneNumber": "(704) 821-8008",
+    "openingHours": {
+        "Thursday": "7:40 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "7:40 AM–4:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpoif6rpPQU93h6Q9zzCle0FXVogzWIxy56TCxICCrpWz28mfhnk9ydUgjfRKIFuOJufj98E3e7t7DHWKgYg5l-jxerlYNpE4ivy_Zek15vLT5Psb1NRsk06M_ee_TYBnVlAjjPQ",
+    "cid": "18157503495141168385",
+    "fid": "0x88542f0e318e2a81:0xfbfc6939ebcd9501",
+    "placeId": "ChIJgSqOMQ4vVIgRAZXN6zlp_Ps"
+}

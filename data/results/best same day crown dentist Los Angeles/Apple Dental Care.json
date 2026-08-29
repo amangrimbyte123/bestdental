@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Apple Dental Care",
+    "address": "3012 W Fullerton Ave, Chicago, IL 60647",
+    "latitude": 41.9246729,
+    "longitude": -87.70378679999999,
+    "rating": 3.5,
+    "ratingCount": 112,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(773) 384-3500",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCSSiBR_KMfXUCjWyfAo5Kc-gJAUCmb6jFAkpsBhemcAGc9C5qZ16OZU7zVHUUHfPlJQKjsJdJjlCaZ71t4gAXgIuezG-_FUB7z9StoNkDCv3ELEIv9bSct2S-bhCGReFNNs187w",
+    "cid": "909034895446252424",
+    "fid": "0x880fcd6499bb409f:0xc9d8a6bcf821b88",
+    "placeId": "ChIJn0C7mWTND4gRiBuCz2uKnQw"
+}

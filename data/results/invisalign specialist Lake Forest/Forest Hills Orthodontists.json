@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Forest Hills Orthodontists",
+    "address": "108-58 Queens Blvd, Forest Hills, NY 11375",
+    "latitude": 40.7203136,
+    "longitude": -73.84243459999999,
+    "rating": 4.9,
+    "ratingCount": 615,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.fhoortho.com/",
+    "phoneNumber": "(718) 263-6643",
+    "openingHours": {
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.fhoortho.com/booking/forest-hills"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPW3P5IMvryyPTtD2lTK85S6WXu60SMYSbwJZBJOljKWkIKSI6QWWijYWunC5jXvWDVZ_6PLLsF3n5bJtaLO5wcP-YffCCvK2onP1rhuupsmxh0ZRwTrK8vg32lOmAydu-e7ep",
+    "cid": "13510933310729947299",
+    "fid": "0x89c25e275217f53f:0xbb807a431a0d08a3",
+    "placeId": "ChIJP_UXUidewokRowgNGkN6gLs"
+}

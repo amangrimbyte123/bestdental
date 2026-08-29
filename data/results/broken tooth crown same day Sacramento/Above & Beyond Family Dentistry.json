@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Above & Beyond Family Dentistry",
+    "address": "286 N Main St, New Salem Borough, PA 17371",
+    "latitude": 39.9077133,
+    "longitude": -76.7911129,
+    "rating": 4.9,
+    "ratingCount": 255,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentalcenterofyork.com/",
+    "phoneNumber": "(717) 792-0484",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VsGqakqwBNvW2GVE11XwaQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=304.40738&pitch=0&thumbfov=100",
+    "cid": "4233938867798885222",
+    "fid": "0x89c88afaabc1c20f:0x3ac1f8f7c7df4366",
+    "placeId": "ChIJD8LBq_qKyIkRZkPfx_f4wTo"
+}

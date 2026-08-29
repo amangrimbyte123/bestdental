@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Island City Smiles",
+    "address": "1946 Wilton Dr, Wilton Manors, FL 33305",
+    "latitude": 26.152037699999997,
+    "longitude": -80.1405149,
+    "rating": 4.9,
+    "ratingCount": 815,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.islandcitysmiles.com/",
+    "phoneNumber": "(954) 565-7666",
+    "openingHours": {
+        "Tuesday": "9 AM–1 PM, 2–6 PM",
+        "Wednesday": "9 AM–1 PM, 2–6 PM",
+        "Thursday": "9 AM–1 PM, 2–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–1 PM, 2–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.islandcitysmiles.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVKD9uwtUHPtdj3hOeTJXqqsMmUH66lP7iLs-VkoY20pfXaZI1h1R_Ahn1aLhsXuYj72rILnymnyiVpxiS96T6ItEgX15QzASCAuw2R1RdlqZJMzboeITDYQdF7TfOtJN5ppDc9pchnmKy",
+    "cid": "1238186934058012810",
+    "fid": "0x88d9019f9caaca51:0x112eec74d20ed08a",
+    "placeId": "ChIJUcqqnJ8B2YgRitAO0nTsLhE"
+}

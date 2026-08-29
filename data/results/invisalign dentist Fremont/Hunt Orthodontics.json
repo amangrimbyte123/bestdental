@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Hunt Orthodontics",
+    "address": "517 N Stone Rd, Fremont, MI 49412",
+    "latitude": 43.471889399999995,
+    "longitude": -85.96029659999999,
+    "rating": 5,
+    "ratingCount": 80,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.drtoddhunt.com/",
+    "phoneNumber": "(231) 739-1050",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPF72InWZDg32dtzMUeBuF_fY6_Sf3pc0xxJnfbci7Z6a0__S0EmElhKoj7zmiH0Bk8jNcMHs6NUkjS-R957JonBRq8hUbQCjA2geKBtZfQZ_Zp5xAOO195oFof65e9npSzmocQg",
+    "cid": "4125562714715374784",
+    "fid": "0x8819409fd24bb755:0x3940f16e4d34c4c0",
+    "placeId": "ChIJVbdL0p9AGYgRwMQ0TW7xQDk"
+}

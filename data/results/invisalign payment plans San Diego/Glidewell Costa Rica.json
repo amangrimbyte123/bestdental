@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Glidewell Costa Rica",
+    "address": "Entrada a Higuito, Provincia de Cartago, San Isidro, 30802, Costa Rica",
+    "latitude": 9.8268836,
+    "longitude": -83.9540399,
+    "rating": 3.9,
+    "ratingCount": 12,
+    "type": "Dental laboratory",
+    "types": [
+        "Dental laboratory"
+    ],
+    "website": "https://cr.glidewelldental.com/",
+    "phoneNumber": "+506 800-278-9947",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "7 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "cid": "14923301797429081971",
+    "fid": "0x8fa0e018b9ad481f:0xcf1a37eaefb57773",
+    "placeId": "ChIJH0ituRjgoI8Rc3e17-o3Gs8"
+}

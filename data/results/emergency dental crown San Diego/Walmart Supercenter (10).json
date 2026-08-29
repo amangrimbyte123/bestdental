@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "1134 Wicker St, Ticonderoga, NY 12883",
+    "latitude": 43.856698099999996,
+    "longitude": -73.43319799999999,
+    "rating": 3.8,
+    "ratingCount": 1176,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2424-ticonderoga-ny/?veh=seo_loc",
+    "phoneNumber": "(518) 585-3060",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn87GBP1eLsSIa14ugh8Kncg1iu2WtDICFIIWyg35eSYAP1A-TJ7S903yrzkUAG_nJ2OdGOqQbrBZyP5rn29E_ZdV9s0TuqBwxXWB53PCHpiye4LEGsqAyaG5Gn234zzlpMeHtK",
+    "cid": "341039262558079312",
+    "fid": "0x4ccaaa03a4451c2f:0x4bb9d67033c4950",
+    "placeId": "ChIJLxxFpAOqykwRUEk8A2eduwQ"
+}

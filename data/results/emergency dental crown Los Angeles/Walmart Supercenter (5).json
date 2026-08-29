@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "2377 Dave Lyle Blvd, Rock Hill, SC 29730",
+    "latitude": 34.9437718,
+    "longitude": -80.9631871,
+    "rating": 3.7,
+    "ratingCount": 4600,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/585-rock-hill-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 366-9431",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlM5LsBx989enMejWCaicvpVPocQNy2KY4hLvmjZc7XfZnwqe82d0-vSzuRbOg-0lTlKd5SK2yBvJ3wtXXx_TsrMhzMwdPJtd2udY4wL8AnG4rccPjRs1wXb3_SA3Zio-0W4W2w4A",
+    "cid": "6330082212652309828",
+    "fid": "0x88568641bccd0a13:0x57d8f83bf428dd44",
+    "placeId": "ChIJEwrNvEGGVogRRN0o9Dv42Fc"
+}

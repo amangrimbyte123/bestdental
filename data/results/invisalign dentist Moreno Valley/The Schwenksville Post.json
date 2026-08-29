@@ -1,0 +1,26 @@
+{
+    "position": 11,
+    "title": "The Schwenksville Post",
+    "address": "1747 N Sanatoga Rd, Sanatoga, PA 19464",
+    "latitude": 40.2589994,
+    "longitude": -75.5845518,
+    "type": "News service",
+    "types": [
+        "News service"
+    ],
+    "website": "https://travelswiththepost.com/",
+    "phoneNumber": "(484) 343-5361",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjpLcV2yEYdXMKOUFyeK6I79_dpAMn98NlWjZ8IiiuDMxiH_tMDN0YmclKgAcNkZ4UPei7jcviBnchgpBbl-wHmEuSw_XgR1qovtNd1oxWArl_RUM3AwJJXWLjQS2KLMm00Efk1WBz8lE",
+    "cid": "16752891743527346842",
+    "fid": "0x89c68530668a5ddd:0xe87e3a47b585a29a",
+    "placeId": "ChIJ3V2KZjCFxokRmqKFtUc6fug"
+}

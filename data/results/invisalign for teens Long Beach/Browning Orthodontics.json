@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "Browning Orthodontics",
+    "address": "604 Junction Creek Dr, Wilmington, NC 28412",
+    "latitude": 34.1429487,
+    "longitude": -77.89143779999999,
+    "rating": 5,
+    "ratingCount": 559,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.browningorthodontics.com/",
+    "phoneNumber": "(910) 793-2520",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.browningorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkY7cASNSuyfdHl2KPlDxaBLnWvjYuKwu9z8bAfOtjRyH8e6IFLXZnYOqLJcAxBPMbOq5MMZR7BrSl6IALbTNpTdUobkxSN6YKrONzk98SsmrK2ODFPgsNBzBzUEm5IvAw6vps",
+    "cid": "2345240887460906607",
+    "fid": "0x89a9f65b0e88f0bd:0x208bf82959d4466f",
+    "placeId": "ChIJvfCIDlv2qYkRb0bUWSn4iyA"
+}

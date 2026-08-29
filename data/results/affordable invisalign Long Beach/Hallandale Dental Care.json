@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Hallandale Dental Care",
+    "address": "416 E Hallandale Beach Blvd, Hallandale Beach, FL 33009",
+    "latitude": 25.9854499,
+    "longitude": -80.1433955,
+    "rating": 4.7,
+    "ratingCount": 166,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://hallandaledentalcare.com/",
+    "phoneNumber": "(954) 457-8288",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmP1Pxc3wgwsJNiw1AyLOr1ClNSIyYut-Z3GWqB8wIwxmnDNk-y0hava0xBtSHE-dYpNQvWNcdc39RWP7-OZ6iL64OihX3MsERAk22UM_4hnfJjaN3PzHBqptTNYJuu37v9Wh9CFUxRdTA-",
+    "cid": "39915688979258322",
+    "fid": "0x88d9ac7fd107cdf7:0x8dcf1b8e92dbd2",
+    "placeId": "ChIJ980H0X-s2YgR0tuSjhvPjQA"
+}

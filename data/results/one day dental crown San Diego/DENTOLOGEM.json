@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "DENTOLOGEM",
+    "address": "210 South Ave W, Westfield, NJ 07090",
+    "latitude": 40.6495849,
+    "longitude": -74.344272,
+    "rating": 5,
+    "ratingCount": 163,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentologem.com/",
+    "phoneNumber": "(908) 378-8888",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–4:30 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "10 AM–3 PM",
+        "Monday": "10 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://dentologem.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndyTQHnjw9kW0W9-og_bxQiAH4DY7IdMWl9XN0Nbxk2Xl-RMZ8yrRYw7vqZ2mFNyS3vkZmwq6Wh33suXM9N_y1An_7L9MWyIPxAcwMGnkTB1ty530mZ3c0Aj9e-DuaEyatxJ4",
+    "cid": "2832788424930209373",
+    "fid": "0x89c3b1ea25de4f0b:0x275016104fcdae5d",
+    "placeId": "ChIJC0_eJeqxw4kRXa7NTxAWUCc"
+}

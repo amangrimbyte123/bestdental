@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "Dr. Larry A. Caskey, DDS",
+    "address": "94 S Tennessee St, Danville, IN 46122",
+    "latitude": 39.7600276,
+    "longitude": -86.52172379999999,
+    "rating": 4.8,
+    "ratingCount": 82,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(317) 745-1400",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-_1YECsy_wByLz3ESaWyNg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=262.91324&pitch=0&thumbfov=100",
+    "cid": "95604395049083862",
+    "fid": "0x886cb9de76dd2b87:0x153a7b0d5dde3d6",
+    "placeId": "ChIJhyvddt65bIgR1uPd1bCnUwE"
+}

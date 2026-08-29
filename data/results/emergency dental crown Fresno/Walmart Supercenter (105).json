@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1750 Nottingham Way, Hamilton Township, NJ 08619",
+    "latitude": 40.234322,
+    "longitude": -74.7148685,
+    "rating": 3.9,
+    "ratingCount": 7261,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5012-hamilton-nj/?veh=seo_loc",
+    "phoneNumber": "(609) 438-4093",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnymki03HqC20FbM2Z8taUQFaNbcU_3uYeoW3Fc6YT2p1U_sLNgEKWiFXgrADiJwgYQ5MwpGRRuOxn8b9yEtVLGl7J37L8O1qwiE-SPaNCA5EPvUcdWd8vIwVuLqsySsxHBp28m46PnDceb",
+    "cid": "11192070514974999876",
+    "fid": "0x89c158e947bca8e7:0x9b5238d5d2354544",
+    "placeId": "ChIJ56i8R-lYwYkRREU10tU4Ups"
+}

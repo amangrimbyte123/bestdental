@@ -1,0 +1,40 @@
+{
+    "position": 13,
+    "title": "Dr. Carlos J. Huerta - The Dental Boutique",
+    "address": "151 W 30th St #602, New York, NY 10001",
+    "latitude": 40.748439999999995,
+    "longitude": -73.991784,
+    "rating": 4.9,
+    "ratingCount": 395,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentalboutiquenyc.com/",
+    "phoneNumber": "(646) 649-3116",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/thedentalboutique"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLkhLmzqHN_2JM0zsD_AH2iqAqsSaKopn_vO-RDWrXX3x-DPVFau2ZDUpq5QNJwmW8HdXuiwkl4rNCE7pto300F6xIS6onXvcAhAOTvfksqnNfsjjfM-e9HhlCklSbdjGfgI4",
+    "cid": "14764829696956047064",
+    "fid": "0x89c2577899f756fb:0xcce73661c8341ed8",
+    "placeId": "ChIJ-1b3mXhXwokR2B40yGE258w"
+}

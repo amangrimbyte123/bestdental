@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "New Dentistry",
+    "address": "7828 Kingston Pike, Knoxville, TN 37919",
+    "latitude": 35.9258804,
+    "longitude": -84.0435983,
+    "rating": 4.9,
+    "ratingCount": 629,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://newdentistrytn.com/",
+    "phoneNumber": "(865) 693-8131",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://newdentistrytn.com/request-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1Srr-ANK-BfvwbY9VBl-XWNFDkEyE2DJ0IshK_VDlezPxI1ERn08-F4_IYUdnI2XUiJZwq6X6_glScTJR5YMx9IiTYyz7OeRYp7Rgl8CK7xhJwDTt_Y5p8It1maTIzjlW3ekZ",
+    "cid": "282168051668709549",
+    "fid": "0x885c24c41aa95d7d:0x3ea765916ad70ad",
+    "placeId": "ChIJfV2pGsQkXIgRrXCtFll26gM"
+}

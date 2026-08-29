@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "226100 Rib Mountain Dr, Wausau, WI 54401",
+    "latitude": 44.918295099999995,
+    "longitude": -89.6535044,
+    "rating": 3.6,
+    "ratingCount": 4407,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2127-wausau-wi/?veh=seo_loc",
+    "phoneNumber": "(715) 359-2282",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkcxZJXY7hS8OPb4a3wX6Y19l0nJD6B0D9P3RcrhvC6p9bubGzzAG5FDjBQx-z93C-hAhc_0xLPCS4NQujlxcs0-IXVRwHr07Nt7XuLtRTABxjOcIKqXyTbjmnRoOr1SJgog_KDtUmrdyM",
+    "cid": "1756266888527732227",
+    "fid": "0x880023da6f94e39d:0x185f836e1579de03",
+    "placeId": "ChIJneOUb9ojAIgRA955FW6DXxg"
+}

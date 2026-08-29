@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "NYU Dental - Urgent Care Ctr.",
+    "address": "345 E 24th St, New York, NY 10010",
+    "latitude": 40.7379477,
+    "longitude": -73.9782152,
+    "rating": 3.1,
+    "ratingCount": 144,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Doctor",
+        "Academic department"
+    ],
+    "website": "https://dental.nyu.edu/patientcare/emergency-services-urgent-care.html",
+    "phoneNumber": "(212) 998-9800",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6uVGnDlEgVaKfdmz-M18fZO9_5VaYROtU_id9OWzdHPWMl4hvcXlh2Tlvfr857JJXvw45uBzS_M4whhrd57mUW33HNzzoDOXAQgcwWP9nTplEkauDrtHlmanx44J6l-MBnw",
+    "cid": "3018543719665768431",
+    "fid": "0x89c2590b9133a8db:0x29e4058525aa17ef",
+    "placeId": "ChIJ26gzkQtZwokR7xeqJYUF5Ck"
+}

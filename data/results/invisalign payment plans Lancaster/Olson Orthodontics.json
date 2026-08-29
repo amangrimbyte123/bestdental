@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Olson Orthodontics",
+    "address": "2206 E Market St, York, PA 17402",
+    "latitude": 39.9734467,
+    "longitude": -76.6847963,
+    "rating": 4.9,
+    "ratingCount": 151,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.olson-ortho.com/",
+    "phoneNumber": "(717) 755-1233",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10:30 AM–6 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmecCUuzVHevFTn7Oz-4LfMUN3nhmpyC4E1THBHqiLKCksuU9kKZWt4J2OV1EgkOe_Q0P3CizEuPUbrqMLIEJHMxUVs-iz3Uk9UlDQi6IZu6yymRlFz4ADc6lE6cSM0ftZt0ve0VQ44cyI",
+    "cid": "32189615607243006",
+    "fid": "0x89c88f1d00bc493b:0x725c48ebb9e0fe",
+    "placeId": "ChIJO0m8AB2PyIkR_uC560hccgA"
+}

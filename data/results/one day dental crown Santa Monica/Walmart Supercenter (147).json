@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1818 State Rte 3, Fulton, NY 13069",
+    "latitude": 43.3236002,
+    "longitude": -76.44874879999999,
+    "rating": 3.9,
+    "ratingCount": 2425,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3332-fulton-ny/?veh=seo_loc",
+    "phoneNumber": "(315) 598-1773",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKDcGhCwa5fxq-v4Ldlm4uAX_xMSjWVChkXaR9FkWAUbB5sqEb96--5LMof2o7Ztoy7et2Te2N3lGEz2w_-vUjDkBclp5tsw7YVb6_KD-9VSGvH1dxnrMUrE-UVknkNbpYlSjB",
+    "cid": "2150853320779216884",
+    "fid": "0x89d9df83b49d9e4b:0x1dd95db31503b7f4",
+    "placeId": "ChIJS56dtIPf2YkR9LcDFbNd2R0"
+}

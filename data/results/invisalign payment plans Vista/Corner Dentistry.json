@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Corner Dentistry",
+    "address": "744 S 6th St, Philadelphia, PA 19147",
+    "latitude": 39.9401465,
+    "longitude": -75.15291669999999,
+    "rating": 4.8,
+    "ratingCount": 48,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.cornerdentistryphilly.com/",
+    "phoneNumber": "(215) 987-6821",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3Ncv7J4iyuGW76Qu7tKcmmb8Mw1fq77M6cw8KRgrCv1vYJUFcu2W3Um57amjd58sSdbLuU4rIVB3tFFAvDm0tqxiemGH87Dfx47cYMVYc8nTGoXpOhZF-v_Sa9mZ-pS3gS2wV",
+    "cid": "16639985502933286175",
+    "fid": "0x89c6c89fb51ca2e9:0xe6ed1aa709fcfd1f",
+    "placeId": "ChIJ6aIctZ_IxokRH_38Caca7eY"
+}

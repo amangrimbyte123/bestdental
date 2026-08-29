@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Lynbrook Smiles",
+    "address": "20 Hempstead Ave Unit a, Lynbrook, NY 11563",
+    "latitude": 40.6578582,
+    "longitude": -73.6708956,
+    "rating": 4.9,
+    "ratingCount": 604,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.lynbrooksmiles.com/",
+    "phoneNumber": "(516) 599-6397",
+    "openingHours": {
+        "Thursday": "7 AM–2 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "7:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgmUclxPLde_rmambQt5a8NKoWbIkl5vHkzl8c8MSkkZvHWsijJksQKC0QpeN7hhewljIdF1W9zK-jAGvqVjU2pQPXNJTyKJy4VqH-7KQPTip8uIPGSgeBQSkyCFMbzLlNZy4FMA",
+    "cid": "17341418594564001311",
+    "fid": "0x89c264bb858ae0e3:0xf0a918553e574e1f",
+    "placeId": "ChIJ4-CKhbtkwokRH05XPlUYqfA"
+}

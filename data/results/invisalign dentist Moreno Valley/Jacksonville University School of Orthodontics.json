@@ -1,0 +1,26 @@
+{
+    "position": 14,
+    "title": "Jacksonville University School of Orthodontics",
+    "address": "211 E Chicago Ave, Chicago, IL 60611",
+    "latitude": 41.8964498,
+    "longitude": -87.6225588,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://jusmiles.com/about-us/",
+    "phoneNumber": "(312) 440-4653",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid",
+    "cid": "14714798838462261213",
+    "fid": "0x880fd35495bef12d:0xcc357794cbdfa7dd",
+    "placeId": "ChIJLfG-lVTTD4gR3affy5R3Ncw"
+}

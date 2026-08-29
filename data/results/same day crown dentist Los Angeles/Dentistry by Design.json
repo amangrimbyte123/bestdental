@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Dentistry by Design",
+    "address": "3301 Canal St, New Orleans, LA 70119",
+    "latitude": 29.969678,
+    "longitude": -90.092777,
+    "rating": 4.7,
+    "ratingCount": 71,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.dbdnola.com/",
+    "phoneNumber": "(504) 875-2762",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklttkcSK9ihBttIoQLgrLpwbSYMQb1r96ucGzdGc1GpDrUGz-4lT7gwQ0_JgxukXGi-AlHvU3APAM2uWekxVOE6Ns0ptT50icN8AZyBOJ-27cUxPtQUvZrGox9BMfz49zKdDU",
+    "cid": "3542398503643243989",
+    "fid": "0x8620a5f4b79340b3:0x312920abae87e5d5",
+    "placeId": "ChIJs0CTt_SlIIYR1eWHrqsgKTE"
+}

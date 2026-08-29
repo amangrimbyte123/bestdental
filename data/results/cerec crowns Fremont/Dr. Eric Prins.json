@@ -1,0 +1,26 @@
+{
+    "position": 17,
+    "title": "Dr. Eric Prins",
+    "address": "855 N Darling Ave, Fremont, MI 49412",
+    "latitude": 43.475926099999995,
+    "longitude": -85.94207159999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "phoneNumber": "(231) 924-4650",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QkzpI9vXHFyxLtntv1je1w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=278.6106&pitch=0&thumbfov=100",
+    "cid": "2218065443125063621",
+    "fid": "0x881940bb15cfffff:0x1ec826c4ca09efc5",
+    "placeId": "ChIJ___PFbtAGYgRxe8JysQmyB4"
+}

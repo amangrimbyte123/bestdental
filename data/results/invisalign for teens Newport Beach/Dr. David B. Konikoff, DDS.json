@@ -1,0 +1,27 @@
+{
+    "position": 18,
+    "title": "Dr. David B. Konikoff, DDS",
+    "address": "2100 Lynnhaven Pkwy #100, Virginia Beach, VA 23456",
+    "latitude": 36.7888204,
+    "longitude": -76.1255214,
+    "rating": 3.2,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(757) 416-1400",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UvOJzP7JrCg8_2q9i9bJQQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=50.777927&pitch=0&thumbfov=100",
+    "cid": "3508135386601456651",
+    "fid": "0x89babfae1a96ef2f:0x30af668c165b840b",
+    "placeId": "ChIJL--WGq6_uokRC4RbFoxmrzA"
+}

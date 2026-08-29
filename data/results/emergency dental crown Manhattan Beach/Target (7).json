@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "1201 3rd Ave, New York, NY 10021",
+    "latitude": 40.7679325,
+    "longitude": -73.9616175,
+    "rating": 3.9,
+    "ratingCount": 772,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/upper-east-side-70th-and-3rd/3312",
+    "phoneNumber": "(332) 204-1718",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmySSahHFmhsBhDO9nqPPJz-lD2--H8SXIsyp_tANGPElEQLxM45iixoOUkbFTvWIAF0-szRKjYnQn8pamtdoc0JKs7rCKANQRvneydzjjyrdjfgd6iFM6oB2WPQAJmcOP-o3cGSAG9X554",
+    "cid": "16348483497745072648",
+    "fid": "0x89c259d8515e5ca3:0xe2e17b1f8b6e4208",
+    "placeId": "ChIJo1xeUdhZwokRCEJuix974eI"
+}

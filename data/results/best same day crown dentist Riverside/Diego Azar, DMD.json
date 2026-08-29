@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Diego Azar, DMD",
+    "address": "730 Riverside Dr, Coral Springs, FL 33071",
+    "latitude": 26.2415955,
+    "longitude": -80.2439922,
+    "rating": 4.2,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(954) 575-9800",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5cDLTuo06zO1ME3P4daPaspjQuLR-uRS1gBzaqFHhj5qMZXk8xNidTPHpidixqGhE_YXc7T6Ru78RzgraWSpdW2_2wlfuM73GRGVMFa71a0CaibieRpFb4-bKRC70ZHRhMV6q",
+    "cid": "14567016771772264099",
+    "fid": "0x88d90510072ea407:0xca28709316a4aea3",
+    "placeId": "ChIJB6QuBxAF2YgRo66kFpNwKMo"
+}

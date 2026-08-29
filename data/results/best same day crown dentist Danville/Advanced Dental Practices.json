@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Advanced Dental Practices",
+    "address": "21 East St, Wrentham, MA 02093",
+    "latitude": 42.066680999999996,
+    "longitude": -71.326587,
+    "rating": 4.8,
+    "ratingCount": 115,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Doctor",
+        "Teeth whitening service"
+    ],
+    "website": "http://adpdental.com/",
+    "phoneNumber": "(508) 456-7111",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/advanced-dental-practices-67049"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsSpawJ6tuJb6pkFUZyQb1hbDtIpWCsUY3MuW1SXB8aEwfGJEQv_TQYCJ30hyeSoKFVQ--9RobGyxWxk2j-xJPwqSF1bgfcIP4c-XbCoGx0mp1jEB05dgHjC7n8joIE2-32vc4pw",
+    "cid": "15996871951822271860",
+    "fid": "0x89e464e4570072c9:0xde004e48fdc6b574",
+    "placeId": "ChIJyXIAV-Rk5IkRdLXG_UhOAN4"
+}

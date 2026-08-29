@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Suffolk Family Dentistry",
+    "address": "6550 Hampton Roads Pkwy #105, Suffolk, VA 23435",
+    "latitude": 36.8777843,
+    "longitude": -76.4180222,
+    "rating": 4.7,
+    "ratingCount": 386,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(757) 484-4205",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWy9iCBR8-XTuXhcCTLulyfxBPYTO4Li2jw81z-CvXf6MvimSeetFzss3ILxIEf7EbqnBCueRI9NqmuUyEfzSD1-F8B-ZOYvpTuWRUzGCV7PJRINUufxco0-b_O0fwMJT8PQ9e",
+    "cid": "10420562916635027862",
+    "fid": "0x89ba9fa2670ad823:0x909d46c31da3a996",
+    "placeId": "ChIJI9gKZ6KfuokRlqmjHcNGnZA"
+}

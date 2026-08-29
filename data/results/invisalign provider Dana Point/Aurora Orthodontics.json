@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Aurora Orthodontics",
+    "address": "15480 Bayview Ave Unit 112, Aurora, ON L4G 7J1, Canada",
+    "latitude": 44.011244399999995,
+    "longitude": -79.44869589999999,
+    "rating": 4.9,
+    "ratingCount": 307,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.auroraortho.ca/",
+    "phoneNumber": "+1 905-727-8783",
+    "openingHours": {
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.brace-your-smile.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1UMGFowK-VbcKjjrl2SoqFnP5YdZ7IgQ9yRKsQ1xtsaiTUY0tuM7sMShIh7UgEOv-vzeN-YmmvWhuJ_ar94XP_7_CVxDAiavv-8QFz4ocNlv4wpyF0Fb34Mw6N00ftmk0n_f4aQ",
+    "cid": "3498532392237565991",
+    "fid": "0x882ad3c873d60423:0x308d48acba848827",
+    "placeId": "ChIJIwTWc8jTKogRJ4iEuqxIjTA"
+}

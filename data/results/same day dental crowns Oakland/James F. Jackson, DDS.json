@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "James F. Jackson, DDS",
+    "address": "1193 Pineview Dr, Morgantown, WV 26505",
+    "latitude": 39.6596741,
+    "longitude": -79.9550876,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "phoneNumber": "(304) 599-1602",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=J73_36ado0PQdSOKOomMeg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=282.2168&pitch=0&thumbfov=100",
+    "cid": "6580272700576283238",
+    "fid": "0x88357b05725a75ef:0x5b51d3284b0cba66",
+    "placeId": "ChIJ73VacgV7NYgRZroMSyjTUVs"
+}

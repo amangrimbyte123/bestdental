@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "The Bad Bagel",
+    "address": "40 Wyckoff Ave, Brooklyn, NY 11237",
+    "latitude": 40.7058342,
+    "longitude": -73.9219007,
+    "rating": 3.9,
+    "ratingCount": 338,
+    "priceLevel": "$10–20",
+    "type": "Bagel shop",
+    "types": [
+        "Bagel shop",
+        "Bakery",
+        "Breakfast restaurant",
+        "Coffee shop",
+        "Juice shop",
+        "Lunch restaurant",
+        "Pastry shop",
+        "Salad shop",
+        "Sandwich shop",
+        "Snack bar"
+    ],
+    "website": "http://www.thebadbagel.com/",
+    "phoneNumber": "(929) 324-3130",
+    "openingHours": {
+        "Thursday": "6 AM–5 PM",
+        "Friday": "6 AM–5 PM",
+        "Saturday": "6 AM–5 PM",
+        "Sunday": "7 AM–5 PM",
+        "Monday": "6 AM–5 PM",
+        "Tuesday": "6 AM–5 PM",
+        "Wednesday": "6 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlakwfIVIeJ4wgSGSjPB-fjyjs2vBC2JhH0g4E3dynfiI5TCSyTaiMkCy_T1bQqwqy2I61-fq539Jxi5BTHZ-bEoawOHBADUTUyb4YHy4sg5LcxiKGbP5Nd9w8ZHtqhvVUWvWcAzxztjYKE",
+    "cid": "5718083772250297382",
+    "fid": "0x89c25c1d726b700d:0x4f5ab6e528e79426",
+    "placeId": "ChIJDXBrch1cwokRJpTnKOW2Wk8"
+}

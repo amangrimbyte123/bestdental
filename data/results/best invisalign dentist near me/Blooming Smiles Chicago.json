@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Blooming Smiles Chicago",
+    "address": "2340 N California Ave Ste A, Chicago, IL 60647",
+    "latitude": 41.9241098,
+    "longitude": -87.6978259,
+    "rating": 4.9,
+    "ratingCount": 466,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.bloomingsmileschicago.com/",
+    "phoneNumber": "(773) 365-9309",
+    "openingHours": {
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.bloomingsmileschicago.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4p5sUYkPZYIUulimp0GM7F6SLJTIwHkyAiM9UUZYO_D51bGSZKSC8Dsow8eMexc5Hg2gQXBljjDgeXTMdMyQjoYXYiw8U1rftcJEOkZUkUjGAinTCbm0Z7RoSiS_48TWTxF8pbdhmBxjZ",
+    "cid": "15672489161140504899",
+    "fid": "0x880fcd14f2c8c799:0xd97fdddb0bf08943",
+    "placeId": "ChIJmcfI8hTND4gRQ4nwC9vdf9k"
+}

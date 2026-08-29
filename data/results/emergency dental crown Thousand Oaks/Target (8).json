@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "704 W Lancaster Ave, Wayne, PA 19087",
+    "latitude": 40.045416499999995,
+    "longitude": -75.4087969,
+    "rating": 3.6,
+    "ratingCount": 145,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/devon/3310",
+    "phoneNumber": "(610) 263-4744",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnu7yG4V5eGEayN0SmjNiFRgDiiryUYnVDilIO_UCpMBBfByWlJpRZly3FudBvyLZBaXAoFYbOgsNnWtqmTFrWCDUVBV5YppjO8kCtoJ-CH9oB2YLStEta1TKaa4mMGmWZEJbXlegS3CyNi",
+    "cid": "2966845141034613490",
+    "fid": "0x89c695cc3e60c0eb:0x292c59efcef63af2",
+    "placeId": "ChIJ68BgPsyVxokR8jr2zu9ZLCk"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "City Dental on Bay",
+    "address": "1006 Bay St., Toronto, ON M5S 0C4, Canada",
+    "latitude": 43.665380299999995,
+    "longitude": -79.3877773,
+    "rating": 4.6,
+    "ratingCount": 653,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://citydentaltoronto.com/",
+    "phoneNumber": "+1 647-957-2500",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://can4.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=oOrO7bkxa1cCfSpYZ6b7rc48j_xVnlhAAn"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneOqctvBo59dm9Si0Emg1M_qXGXB3Py3-ZmP7sDExX9U1xFaFCdTgrd4Qd2HzmZ0r9C-wApcPSHfL0KyTeMZxf3V29QqfyB0EY0yuvDeHo09jYivdR92228iKacbm-zokfAysHPxm4w-Cp",
+    "cid": "11050665178846769168",
+    "fid": "0x882b34b1172a61c3:0x995bd96e64f0b010",
+    "placeId": "ChIJw2EqF7E0K4gRELDwZG7ZW5k"
+}

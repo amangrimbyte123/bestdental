@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "9205 Gibsonton Dr, Gibsonton, FL 33534",
+    "latitude": 27.8471275,
+    "longitude": -82.3541741,
+    "rating": 3.8,
+    "ratingCount": 8321,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5300-gibsonton-fl/?veh=seo_loc",
+    "phoneNumber": "(813) 672-0739",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2wDhhqXnbrL6ge_NLsyWO70PFxvqvWczPdijAsmH0aCZI0JLJgBCPoAyRoY2e_dnmSXTmhqjlxfjlycO0F2hax6BSd_5Ni1kmTs6-qHEe01VC_GwsQ2djiWt2XEZeowSbhtds2P9P3yI",
+    "cid": "7344611445941895846",
+    "fid": "0x88c2d0f980c6a91d:0x65ed4d3258a282a6",
+    "placeId": "ChIJHanGgPnQwogRpoKiWDJN7WU"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "1515 Bethlehem Pike, Hatfield, PA 19440",
+    "latitude": 40.291086899999996,
+    "longitude": -75.2640783,
+    "rating": 3.8,
+    "ratingCount": 4660,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2445-hatfield-pa/?veh=seo_loc",
+    "phoneNumber": "(215) 997-2929",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLS6DDHilvWzZ9iotv9GwppQCjmxUcmDyhNhbeGrlE-SIk2Yl9ctAJU7H_8ygIATPwUayEm3ij4vHblt346M34chbF6GE5kaJfCqbLWvt1wEmbh8DAOdCAe_TcBVAzqjWPTYn1EnIWliA-",
+    "cid": "12431179119154233136",
+    "fid": "0x89c6a126d7ffc341:0xac846b8bb070ff30",
+    "placeId": "ChIJQcP_1yahxokRMP9wsItrhKw"
+}

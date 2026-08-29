@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Cameron Orthodontics",
+    "address": "20 Eglinton Ave W #1101, Toronto, ON M4R 1K8, Canada",
+    "latitude": 43.7068376,
+    "longitude": -79.3991453,
+    "rating": 5,
+    "ratingCount": 128,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.cameronortho.com/",
+    "phoneNumber": "+1 416-602-2001",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxrcJ1hdqFiwAooHlpm16_13xKUe4_RxdqB1YwIbA1_0XTi4ANBZg-8E6BsypH5lF4OSrGvx3SAcj9icYlqRqHb1GfPyTG4mXl9fA-JvEDunC33xe1AMleMnIfF8lAGoCvyUM",
+    "cid": "7396345431023565948",
+    "fid": "0x882b333cc4660e4f:0x66a518fb643e3c7c",
+    "placeId": "ChIJTw5mxDwzK4gRfDw-ZPsYpWY"
+}

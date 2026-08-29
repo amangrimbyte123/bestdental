@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "White House Clinics - Mt. Vernon",
+    "address": "116 Progress Dr, Mt Vernon, KY 40456",
+    "latitude": 37.3489881,
+    "longitude": -84.3617998,
+    "rating": 4.2,
+    "ratingCount": 57,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center",
+        "Pharmacy"
+    ],
+    "website": "http://www.whitehouseclinics.com/",
+    "phoneNumber": "(606) 256-2143",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://whitehouseclinics.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyu55ADB7qG8cNOoOdOaIUum1HlTRmb51BzVOjVPZaKP6UIrIO00-Yo5i4rG5vRtbsvKCrZw6nzI4gMs1KXnRQ1GO7pZo1zj6tKnjMZ_3_5OQLhDDbka5_PTOfySJQRaZkgO0",
+    "cid": "14367803811658290840",
+    "fid": "0x8842d9945727daaf:0xc764b1715c655698",
+    "placeId": "ChIJr9onV5TZQogRmFZlXHGxZMc"
+}

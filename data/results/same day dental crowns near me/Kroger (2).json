@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "Kroger",
+    "address": "4880 Lower Roswell Rd, Marietta, GA 30068",
+    "latitude": 33.9650748,
+    "longitude": -84.4089219,
+    "rating": 3.8,
+    "ratingCount": 350,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/ga/marietta/parkaire-landing/011/00335?cid=loc_01100335_gmb",
+    "phoneNumber": "(770) 971-8801",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzrfXYscSpybu0hnu4jNOBRYqXKRA9nVC59NTrNnT3nzO_f2xIf9_0WUKH9FhYVWuHGf4Qt0hULe-TR2efSpELNpcc7myJ-Gp9zL_Yb9mxsoCPL5aV6jEORWjI8tnWCJnyRSVDcw",
+    "cid": "1809681476331206748",
+    "fid": "0x88f50dbbc50c35e9:0x191d47b6f153785c",
+    "placeId": "ChIJ6TUMxbsN9YgRXHhT8bZHHRk"
+}

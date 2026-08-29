@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "100 Lunger Dr, Bloomsburg, PA 17815",
+    "latitude": 41.008716899999996,
+    "longitude": -76.48540729999999,
+    "rating": 3.9,
+    "ratingCount": 4431,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1794-bloomsburg-pa/?veh=seo_loc",
+    "phoneNumber": "(570) 389-5750",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLk6JNHUhRyfwQP4pV6aZVKBgBo7jYusL2QZKMs6Njd3vBs7SNIMkcKdh7PBealhrgxNxk05tIRddOSbqsmGXd3wIUFAuODDPnKA4zP-0tbC9EEvdT98Qms3ug0Uj2tJ6bXWpymw",
+    "cid": "9175189679049090078",
+    "fid": "0x89cf7da40c91dfe5:0x7f54d2669e8d241e",
+    "placeId": "ChIJ5d-RDKR9z4kRHiSNnmbSVH8"
+}

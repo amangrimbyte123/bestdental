@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart Supercenter",
+    "address": "4205 Commerce Dr, Lafayette, IN 47905",
+    "latitude": 40.4131855,
+    "longitude": -86.8275251,
+    "rating": 3.9,
+    "ratingCount": 5775,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1547-lafayette-in/?veh=seo_loc",
+    "phoneNumber": "(765) 446-0100",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbmG8u8PLvYAOllSeBBdiIWZqgiV-doQUnp6wYK0DmtGSaLkeaQXzTDUHPXneEXQ8wYFJyUNCe0omCByH62BkfAe9AlYQLb-4QiwH9fuFFzU8COzYIyefIZhCyMuspwDtFatFXzpz4EvE",
+    "cid": "10557094459818617768",
+    "fid": "0x88131ca404120703:0x9282557a31bbaba8",
+    "placeId": "ChIJAwcSBKQcE4gRqKu7MXpVgpI"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 18,
+    "title": "Longo Dentistry",
+    "address": "1221 Dundas St Unit 1, London, ON N5W 3B1, Canada",
+    "latitude": 42.9952093,
+    "longitude": -81.2086289,
+    "rating": 4.4,
+    "ratingCount": 101,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://longodentistry.ca/",
+    "phoneNumber": "+1 519-455-1221",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://longodentistry.ca/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljVj17Ylcp_61nv_eNVZeCjrWZeokEuIgFK4np1qwdz3LK8F_6WNx-AMo1ibeKMtcpH3qg4NpOpopY_OzTCazC2AnqX-KJTqzMO31uejDoLMA6SWixB1cZbemoF_Op52zOMx1MSo3kJrQ",
+    "cid": "16227942782719831282",
+    "fid": "0x882eed81e3888831:0xe1353bfb47612cf2",
+    "placeId": "ChIJMYiI44HtLogR8ixhR_s7NeE"
+}

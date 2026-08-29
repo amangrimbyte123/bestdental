@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "Tandem Bagel Company",
+    "address": "9 Railroad St, Easthampton, MA 01027",
+    "latitude": 42.2666556,
+    "longitude": -72.6709898,
+    "rating": 4.6,
+    "ratingCount": 806,
+    "priceLevel": "$10–20",
+    "type": "Bagel shop",
+    "types": [
+        "Bagel shop",
+        "Breakfast restaurant",
+        "Coffee shop",
+        "Takeout Restaurant",
+        "Salad shop",
+        "Sandwich shop"
+    ],
+    "website": "http://www.tandembagelco.com/",
+    "phoneNumber": "(413) 203-5591",
+    "openingHours": {
+        "Tuesday": "6:30 AM–2:30 PM",
+        "Wednesday": "6:30 AM–2:30 PM",
+        "Thursday": "6:30 AM–2:30 PM",
+        "Friday": "6:30 AM–2:30 PM",
+        "Saturday": "6:30 AM–2:30 PM",
+        "Sunday": "6:30 AM–2:30 PM",
+        "Monday": "6:30 AM–2:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqvz1qgPoO09uv5xYefaxgqboB5PbRTmx5M2bmhn0jWqbayfm6BfoN0sAxLu7soTnaG4PlBHinF5MPI5cyKqsTEIjiU_zmHRhE1yEGgY1alJdfGO9owKL6QreY255uGhVgzu2wbQ",
+    "cid": "5211450984611605052",
+    "fid": "0x89e6d8fbd23f29e5:0x4852cb0f1e226a3c",
+    "placeId": "ChIJ5Sk_0vvY5okRPGoiHg_LUkg"
+}

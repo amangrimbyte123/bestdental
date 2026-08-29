@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Olive Tree Dental",
+    "address": "759 Richmond St, London, ON N6A 3H4, Canada",
+    "latitude": 42.9958251,
+    "longitude": -81.2536599,
+    "rating": 4.9,
+    "ratingCount": 545,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://olivetreedental.ca/",
+    "phoneNumber": "+1 519-672-0931",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–8 PM",
+        "Tuesday": "8:30 AM–8 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mylondondentist.ca/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuF3P5oMBcT8qfPNRyfibiUsKBqBIWodietWH8I61tOtLSOEu3kKVs9FrokJXv8Loq5ghMb5vVIMglEuSGXVqB33d6cIc4AZ_hwv3sIj-XJfONhHbVUZD-MeFcfm8yYcpshvpr",
+    "cid": "3308543522199453104",
+    "fid": "0x882eee003d5bf1d5:0x2dea4ecdd49e3db0",
+    "placeId": "ChIJ1fFbPQDuLogRsD2e1M1O6i0"
+}

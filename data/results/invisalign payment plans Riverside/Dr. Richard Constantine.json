@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Dr. Richard Constantine",
+    "address": "1 W Prentiss Ave, Greenville, SC 29605",
+    "latitude": 34.8310952,
+    "longitude": -82.4031741,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.constantinedental.com/",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.progrin.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6mZhRFR7ZgF_YNVHGoHZsD3B2dwVX8rbu3H40jG9Bqv1JxpNBl1HGsPr0TpNkZ3vWpDtR_of2l-ofU4SiIAevDXZXajx4NREP-WOMGNyeoJnGVLT9nWbeJIN1ewj9SZXPGChmfQ",
+    "cid": "3335476071987110446",
+    "fid": "0x8858303bb9840001:0x2e49fdd0bb9b622e",
+    "placeId": "ChIJAQCEuTswWIgRLmKbu9D9SS4"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Montgomery & Eaton Dental",
+    "address": "1501 Woodfield Rd Ste 100E, Schaumburg, IL 60173",
+    "latitude": 42.0418275,
+    "longitude": -88.0430468,
+    "rating": 5,
+    "ratingCount": 412,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.eatondds.com/",
+    "phoneNumber": "(847) 595-5939",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "7:30 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/272fea9e099c43659ff19f6d880681f1/Montgomery-Eaton/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleuFWmQQTqJfv9ppxDH7_hILpMdTmYrbslaAg1wZz9CjH4DHzjttKuZD9VRwQvwB5i1t625fKTEbVkpcdQwqfHZhSX7gDhEenV4rzRZ_x_NSKIfNb7ysmynRYi-5uK2syGlDssFQ",
+    "cid": "11021103338855372440",
+    "fid": "0x880fafa2958309ed:0x98f2d31829589698",
+    "placeId": "ChIJ7QmDlaKvD4gRmJZYKRjT8pg"
+}

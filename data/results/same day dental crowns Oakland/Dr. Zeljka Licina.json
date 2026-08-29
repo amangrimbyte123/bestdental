@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Zeljka Licina",
+    "address": "2500 E Oakland Park Blvd, Fort Lauderdale, FL 33306",
+    "latitude": 26.1668715,
+    "longitude": -80.1150505,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mydentistftl.com/",
+    "phoneNumber": "(954) 408-9282",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSfoUm8_Qd-UasYzgn2VcrtSZ8vxHIAUVVdT9Uo6KdoT2UHmow0rFVgnt5aD6GSpLYI71z2y8R5gZz5M-V-D_Yu-PLEyMb9ah2t_aeCng80FC7-Bhm4AkqvJ9pk_CBB-vqfrKu",
+    "cid": "529751183540947959",
+    "fid": "0x88d900e46c137921:0x75a0de50a4d0bf7",
+    "placeId": "ChIJIXkTbOQA2YgR9wtNCuUNWgc"
+}

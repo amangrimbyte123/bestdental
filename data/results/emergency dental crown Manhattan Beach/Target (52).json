@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "15005 SW 88th St, Miami, FL 33196",
+    "latitude": 25.6860431,
+    "longitude": -80.4373452,
+    "rating": 4.3,
+    "ratingCount": 1580,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/kendall/746",
+    "phoneNumber": "(305) 386-1244",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–12 AM",
+        "Friday": "8 AM–12 AM",
+        "Saturday": "8 AM–12 AM",
+        "Sunday": "8 AM–12 AM",
+        "Monday": "8 AM–12 AM",
+        "Tuesday": "8 AM–12 AM",
+        "Wednesday": "8 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlF_3Bt0kHS0I4nMOrsjaVXFNCtsFaYIRVk9csiQpKtlQ_xDd8OXanDWsVN6s1eHmBDHjdafzoxwS8m7l75RZdeBJyIlAcgb6PHCBOBl7dmrtvXKSRwE0qdZZaIJK35tZO3Q-s",
+    "cid": "1407407589175374339",
+    "fid": "0x88d9ea87af192c39:0x13881dbedefcb203",
+    "placeId": "ChIJOSwZr4fq2YgRA7L83r4diBM"
+}

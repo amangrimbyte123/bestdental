@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "8745 FL-54, New Port Richey, FL 34655",
+    "latitude": 28.2073619,
+    "longitude": -82.66830829999999,
+    "rating": 4,
+    "ratingCount": 8614,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/994-new-port-richey-fl/?veh=seo_loc",
+    "phoneNumber": "(727) 376-3811",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvLImOzm5oDLsUw29FI5nbeSxHCtCCySpA2ZQ20MbaaM1IbI_mOYgyNRbd_zQd8bLgdzqo6T4g9b1GjFzl6KXipgmITT94m3Y2F2f7ohgrFvneP9KtBq1qELLtbOoAJAakT8I",
+    "cid": "16294626431719184786",
+    "fid": "0x88c2915d47bc20b7:0xe222246832501992",
+    "placeId": "ChIJtyC8R12RwogRkhlQMmgkIuI"
+}

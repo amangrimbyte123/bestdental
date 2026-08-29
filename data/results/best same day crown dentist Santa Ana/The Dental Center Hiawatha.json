@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "The Dental Center Hiawatha",
+    "address": "1090 Sherman Rd, Hiawatha, IA 52233",
+    "latitude": 42.0528516,
+    "longitude": -91.6856447,
+    "rating": 4.9,
+    "ratingCount": 587,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Prosthodontist"
+    ],
+    "website": "http://www.thedentalcenter.dental/",
+    "phoneNumber": "(319) 362-0043",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://thedentalcenter.dental/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZGZ4hnmlHCCvoLCT4FoNofLnjZ8lzGjrWpdrNzbfta4H76WXcJi906zYQULvgqII1MKRtw65yr2GjYVRxA2dhrm26eoBvly51ttEoham-aCIbKyQ6oBmkVdHrCOwZwCec0xLf",
+    "cid": "7455852418169035789",
+    "fid": "0x87e4fb6bc093bdfb:0x6778824582b3dc0d",
+    "placeId": "ChIJ-72TwGv75IcRDdyzgkWCeGc"
+}

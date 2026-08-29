@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "301 Av. Rafael Cordero, Caguas, 00725, Puerto Rico",
+    "latitude": 18.247156999999998,
+    "longitude": -66.0163529,
+    "rating": 4.5,
+    "ratingCount": 12094,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2449-caguas-pr?veh=seo_loc",
+    "phoneNumber": "+1 787-653-1376",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXzNJd6lpPATMNVWw4jDbNxy6cU_WP2p9gsRbrgURrE10vtsZ4RSLv7T1_t3Lo1vMP4dU4uQaHqKUF0TrAVJcAViYq-Tlp88HPOk6uXk3z1UWadA4YfGBmNxcPE0nvbzFt3N0I",
+    "cid": "8081442505868398834",
+    "fid": "0x8c02d76717d7a7a9:0x70270d244b0750f2",
+    "placeId": "ChIJqafXF2fXAowR8lAHSyQNJ3A"
+}

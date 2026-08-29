@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "BCC Smiles",
+    "address": "4416 East-West Hwy #202, Bethesda, MD 20814",
+    "latitude": 38.98459,
+    "longitude": -77.09049,
+    "rating": 5,
+    "ratingCount": 143,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://bccsmiles.com/",
+    "phoneNumber": "(301) 652-5445",
+    "openingHours": {
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "8 AM–3:15 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 1:45–4 PM",
+        "Tuesday": "8 AM–1 PM, 1:45–4 PM",
+        "Wednesday": "8 AM–1 PM, 1:45–4 PM"
+    },
+    "bookingLinks": [
+        "https://bccsmiles.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEa3yEFH8HyvbqB_3oXHqPH1-SN7jB8XIZmqNx52j5Q0duC5ahb-9V63Gkao7sOfZFu6Q_eWuROak8as26YC_f9tv4jB9-twG5SWcBDDymhluU-EGJ6C-Jlc-_ZbAsXXPJs2cqzEMkIk25",
+    "cid": "1587635512257652933",
+    "fid": "0x89b7c91d35896be7:0x16086a1634e9a8c5",
+    "placeId": "ChIJ52uJNR3Jt4kRxajpNBZqCBY"
+}

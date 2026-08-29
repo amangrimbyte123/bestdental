@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Deerfield Family Dentistry",
+    "address": "49 Cotton Rd, Deerfield, NH 03037",
+    "latitude": 43.0897837,
+    "longitude": -71.2514072,
+    "rating": 4.7,
+    "ratingCount": 376,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Denture care center"
+    ],
+    "website": "http://www.deerfieldfamilydentist.com/",
+    "phoneNumber": "(603) 463-7240",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 AM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.deerfieldfamilydentist.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmN6c5-ucIXTSbNJ7UNs1JmhUI2Bn3efXKnev3vcxICUULEseyrA9o_NJG1MERfqJSU_WHjW1B3bkpZPaq8RXgeQiUu2XQfoiMa_tj4Plc1ReFa3aF3U1DReXYolSGODz2yinM-",
+    "cid": "1790248906238915309",
+    "fid": "0x89e25eef5f25c9c3:0x18d83de523e6f2ed",
+    "placeId": "ChIJw8klX-9e4okR7fLmI-U92Bg"
+}

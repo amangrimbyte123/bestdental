@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "New England Dental Group",
+    "address": "456 Park Ave, Worcester, MA 01610",
+    "latitude": 42.2551833,
+    "longitude": -71.825874,
+    "rating": 4.6,
+    "ratingCount": 727,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.newenglanddentalgroup.com/",
+    "phoneNumber": "(508) 755-1444",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.appointnow.com/?P=2051&O=102&PT=0&campaignID=&rnd=637901112540734675&culture=en-US"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVeW50lmeaMePzHS7E4ke0SWwIkdrlXoy4qOO3OMhesFvq7HfBjrjWUM9Ust3OVPc8N-Y_LxEuO8yT0ktoLKYmq7deGoe0-iTfxLam4rnJ6nqoqIksbG3h_jYhQQVS7XZZCagpyQ",
+    "cid": "3307200365403508459",
+    "fid": "0x89e4069c4a83432d:0x2de58935c4eb0eeb",
+    "placeId": "ChIJLUODSpwG5IkR6w7rxDWJ5S0"
+}

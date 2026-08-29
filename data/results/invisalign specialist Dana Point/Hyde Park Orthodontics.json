@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Hyde Park Orthodontics",
+    "address": "2706 Observatory Ave, Cincinnati, OH 45208",
+    "latitude": 39.1377776,
+    "longitude": -84.4430711,
+    "rating": 4.9,
+    "ratingCount": 279,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.hydeparkortho.com/",
+    "phoneNumber": "(513) 533-4200",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–1 AM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.hydeparkortho.com/?rwg_token=AE37R_gLLbL7vVjtFIjV8usm0RXnI3CcToirflNSdj-GH0jLYnBoV7LNSMEDizVSDr6w3nhZQSKFYvtkpQ7F3pAVvVMvnLr6UQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkB4ikOlNGY75D9mya5PML5aVAXH9xOnUIblOQqLG9hv2mtNhD0_6PMcS_6m3vcGVukkVWoOiwzUf2MRGUYHZIeZjtNmbw-DR8jNkI643-1isQCb_EbiR8GGO0wQNAdqBzNe1r1ecADII1p",
+    "cid": "14962536649231758056",
+    "fid": "0x8841b2798ccafe2f:0xcfa59bcebc38f2e8",
+    "placeId": "ChIJL_7KjHmyQYgR6PI4vM6bpc8"
+}

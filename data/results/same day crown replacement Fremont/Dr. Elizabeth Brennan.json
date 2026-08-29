@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Elizabeth Brennan",
+    "address": "1408 Egypt Rd, Oaks, PA 19456",
+    "latitude": 40.133200599999995,
+    "longitude": -75.4543412,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.oaksfamilydental.com/",
+    "phoneNumber": "(610) 666-5118",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4dpp_hk23teLtYrNusKBHg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=353.02515&pitch=0&thumbfov=100",
+    "cid": "4359704320458012491",
+    "fid": "0x89c6914179d51e0b:0x3c80c7fb12a2b74b",
+    "placeId": "ChIJCx7VeUGRxokRS7eiEvvHgDw"
+}

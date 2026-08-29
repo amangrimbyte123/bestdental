@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Ladd Dental Group",
+    "address": "2333 W Lincoln Rd, Kokomo, IN 46902",
+    "latitude": 40.4541289,
+    "longitude": -86.16310179999999,
+    "rating": 4.4,
+    "ratingCount": 478,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://kokomoindentist.com/",
+    "phoneNumber": "(765) 455-0085",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://kokomoindentist.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVOL2_Wn3MLXYg_SNW5XBFCKCszYJSB-v7MerqjurotFy343SJovrl4ouZs1dE7NkqlrLbmHdIjC9Lh_jfI5pU9bAOTWwLeqm7f9ZBTYp5cEcNUhxC5l15eOwezW2LhmrJmnCXFA",
+    "cid": "10805044388661923376",
+    "fid": "0x881484648481ffa3:0x95f33a9fb8858e30",
+    "placeId": "ChIJo_-BhGSEFIgRMI6FuJ8685U"
+}

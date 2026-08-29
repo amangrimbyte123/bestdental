@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "23800 Allen Rd, Woodhaven, MI 48183",
+    "latitude": 42.1360733,
+    "longitude": -83.2275338,
+    "rating": 3.9,
+    "ratingCount": 4520,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3336-woodhaven-mi/?veh=seo_loc",
+    "phoneNumber": "(734) 675-4360",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8SEB4QTeVbqTDWLX5eiT_V1MsPSE6F9_eiqg7sbF8Vc7tgTh51y9aXYcYn7qHHtJnX5LwAwoqwWFKLhIIYZbEDbzbjxy_ExBCydHuyjOspkF5O38Dm7C233LK6wYX12b27MoK",
+    "cid": "6892332469692309585",
+    "fid": "0x883b38c1d7a12f23:0x5fa67bdd31e6a051",
+    "placeId": "ChIJIy-h18E4O4gRUaDmMd17pl8"
+}

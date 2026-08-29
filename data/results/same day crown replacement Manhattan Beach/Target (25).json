@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "300 Homer M Adams Pkwy, Alton, IL 62002",
+    "latitude": 38.9214935,
+    "longitude": -90.1702194,
+    "rating": 4.4,
+    "ratingCount": 493,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/alton/78",
+    "phoneNumber": "(618) 465-4950",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQDiVuet7hgOggdF12TPr2iIt8ArWq_RZtWiVRSHAjWZnyesKiqr7x96HUBxazLhJsmfieVDlpkH26OtAp8a-gPyk920eBx-46R5Vn-4SwiZUri4534Pdi84DD00ruX6mnwUNwGA",
+    "cid": "9710580445742827920",
+    "fid": "0x87df436a298c0305:0x86c2e9776f5b0990",
+    "placeId": "ChIJBQOMKWpD34cRkAlbb3fpwoY"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "Costa Rica Dental Clinic & Lab.",
+    "address": "Heredia Province, Belén, Costa Rica",
+    "latitude": 9.9849189,
+    "longitude": -84.1914072,
+    "rating": 4.6,
+    "ratingCount": 49,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental laboratory"
+    ],
+    "website": "https://dentalcliniclabcostarica.com/",
+    "phoneNumber": "+506 8317 8812",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dentalcliniclabcostarica.com/contact-costa-rica-dental-clinic/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm65eRdBa4jxECNCbEvcy_KsI-i7ON9Wcyzu1UBbTSQrZR3uwKmhjM-Zjz5lexbVo52lPHQrrD8ImAEXv37wI4EU3ZDCqAZ_YvKkNkcW18LuADvuX8JTOGOLSqXUyFY3aZnG5W43A",
+    "cid": "3113423768818398134",
+    "fid": "0x8fa0e3c6aab5b73d:0x2b351a6c0fadb3b6",
+    "placeId": "ChIJPbe1qsbjoI8RtrOtD2waNSs"
+}

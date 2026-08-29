@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Trout Recording",
+    "address": "613 Washington Ave, Brooklyn, NY 11238",
+    "latitude": 40.6791434,
+    "longitude": -73.9637736,
+    "rating": 4.9,
+    "ratingCount": 15,
+    "type": "Recording studio",
+    "types": [
+        "Recording studio"
+    ],
+    "website": "http://troutrecording.com/",
+    "phoneNumber": "(718) 222-0946",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfEua7dIAoS75nHhXOKDlkqX6L3SVza3kBN9T4hKaJ5ibbdIbeKJZpO8zFenqgvuG-jI6EQKFvv9jF2rhfPiDoMyaF-Ci2TJGpWkVZaEsfeYQYGM6AgkKX6wZD3oqltCGcHOjn",
+    "cid": "15400054504294298107",
+    "fid": "0x89c25ba3c1f6ce97:0xd5b7fbfa8a1db1fb",
+    "placeId": "ChIJl872waNbwokR-7Edivr7t9U"
+}

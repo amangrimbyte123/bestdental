@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "730 Tenney St, Kewanee, IL 61443",
+    "latitude": 41.221036,
+    "longitude": -89.9222573,
+    "rating": 3.8,
+    "ratingCount": 1392,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/633-kewanee-il/?veh=seo_loc",
+    "phoneNumber": "(309) 853-2020",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkO5jTWV0RTRNixfy9WWrZEdhd-9SiNroFX7d45vrZuTi28gr-BbXZjSp6sD4bAvshJreqMXFxd9-xY-3h9aAPG29cZE-NWhpWngVsS2oY1ajRx0PV59lqjzkJ0xlKfuvnlgD3y0Q",
+    "cid": "14968145085100214747",
+    "fid": "0x880a01603d4ad565:0xcfb988a677e849db",
+    "placeId": "ChIJZdVKPWABCogR20nod6aIuc8"
+}

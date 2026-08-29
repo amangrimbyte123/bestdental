@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Alexandria Dental Health & Smile Studio",
+    "address": "2847 Duke St, Alexandria, VA 22314",
+    "latitude": 38.807739999999995,
+    "longitude": -77.0796873,
+    "rating": 4.7,
+    "ratingCount": 76,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.alexandriadentalhealth.com/",
+    "phoneNumber": "(703) 215-3396",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/Mojgan_Mazhari_DDS",
+        "https://nexhealth.info/book/appt/Mojgan_Mazhari_DDS?lid=70251&rwg_token=AE37R_i_J3RZgjmgp5BVxzJBwLs9e_4bRQugzJRJIKagvFXGr39PrsZ9lACZsXVtESsQFRFMmN9vzRnSNG9z9wYCEVQQQi7M3Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZESwF8pY6tWpowF4a_uxbXoT53t4H4sCAXQrpYd3PhiP8SJ9bKzTlywghjosAxmhsRa646kxkns2sbguKrhlTjMwG0x3vBKqfLqnnTfVGBBmdDagFQi5J6ZU7afOxkOGso8In",
+    "cid": "215974006948330263",
+    "fid": "0x89b7b1a01e565435:0x2ff4b370cdf7b17",
+    "placeId": "ChIJNVRWHqCxt4kRF3vfDDdL_wI"
+}

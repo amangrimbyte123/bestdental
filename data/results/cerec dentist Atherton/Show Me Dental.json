@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "Show Me Dental",
+    "address": "812 Valley Creek Dr, Farmington, MO 63640",
+    "latitude": 37.791053999999995,
+    "longitude": -90.440373,
+    "rating": 4.7,
+    "ratingCount": 242,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "http://www.showmedental.com/",
+    "phoneNumber": "(573) 756-1236",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQm2UcK1XllZa0CdUbR63ao2CbUlv8i8pt_7Fb-4FNyFVptCm-VkgHb-eAcvyjwwpq0IyyvUHI7CwDyaFX4H5vgJRLs0XCL_iUXaDhwhLbwvwU1WKLz4O9G_xy4fNn8qL9ptyJ",
+    "cid": "8818198025818031784",
+    "fid": "0x87d84510b95dd227:0x7a60886237ef46a8",
+    "placeId": "ChIJJ9JduRBF2IcRqEbvN2KIYHo"
+}

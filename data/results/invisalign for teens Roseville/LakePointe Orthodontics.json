@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "LakePointe Orthodontics",
+    "address": "22006 Greater Mack Ave, St Clair Shores, MI 48080",
+    "latitude": 42.456110699999996,
+    "longitude": -82.9019387,
+    "rating": 5,
+    "ratingCount": 1050,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.lakepointeortho.com/",
+    "phoneNumber": "(586) 772-6090",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://lakepointeortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngV-RFgrRCabTHlKFNqp-13QBvqHB-UpQ5_KrPUiKixnnSyoAi830E4TbR4R3B_YXGzyOS90Avfgk69Wr9ubrGufDi62HoSAC8omaVRxIZ2dqz6pLbGS72ecSE-H1VydIpPCZNXw",
+    "cid": "1652277335317861886",
+    "fid": "0x88252828d60656eb:0x16ee117b7a0cd5fe",
+    "placeId": "ChIJ61YG1igoJYgR_tUMensR7hY"
+}

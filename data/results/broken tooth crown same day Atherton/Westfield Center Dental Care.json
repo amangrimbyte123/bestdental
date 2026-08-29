@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Westfield Center Dental Care",
+    "address": "8481 Virginia Dr, Westfield Center, OH 44251",
+    "latitude": 41.037698,
+    "longitude": -81.93261389999999,
+    "rating": 4.9,
+    "ratingCount": 110,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://westfieldfamilydentistry.com/",
+    "phoneNumber": "(330) 887-1777",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Aw_AUiCkM4OTPAt9vFT9dg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=288.3223&pitch=0&thumbfov=100",
+    "cid": "1231615779712263023",
+    "fid": "0x8841061143b6400d:0x11179406b983e36f",
+    "placeId": "ChIJDUC2QxEGQYgRb-ODuQaUFxE"
+}

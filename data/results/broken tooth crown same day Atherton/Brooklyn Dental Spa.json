@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Brooklyn Dental Spa",
+    "address": "719 Franklin Ave, Brooklyn, NY 11238",
+    "latitude": 40.673877,
+    "longitude": -73.95660099999999,
+    "rating": 4.3,
+    "ratingCount": 150,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Oral surgeon"
+    ],
+    "website": "https://www.brooklyndentalspa.com/",
+    "phoneNumber": "(718) 230-0908",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://doctorsnetwork.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_xp5f3SDzK-AdpiDED08im1NavzBcbENCmP2Q9lk9m8N_J3ZztlIRuv1a8A-CsT2p_mz1w4G3el85vqFOPjxdpnBhrwr6n_GxYaih89AmfUr6fAYCFvSfGfTNnvJa4Y5DINMjDQ",
+    "cid": "8671536478378195510",
+    "fid": "0x89c25b9fb3977f83:0x78577c7bba92fa36",
+    "placeId": "ChIJg3-Xs59bwokRNvqSunt8V3g"
+}

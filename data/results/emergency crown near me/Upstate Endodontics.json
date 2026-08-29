@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Upstate Endodontics",
+    "address": "263 California Ave, Spartanburg, SC 29303",
+    "latitude": 34.979557299999996,
+    "longitude": -81.94255679999999,
+    "rating": 4.8,
+    "ratingCount": 61,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Endodontist"
+    ],
+    "website": "https://www.upstateendo.com/",
+    "phoneNumber": "(864) 699-9931",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.upstateendo.com/patient-information/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkmyEy0d9iBCaNk3rO8l9TkgtmwYfQWswDYw4lej1gx0651uSFadiQjjLjjsOFdsS4KCqCsiCqq6CQISi-FYyBa3wiAxvt1q7REFgE7EqTbXsG3es2B4U_w0ZAogMAk5m3wXk",
+    "cid": "4256589388319825965",
+    "fid": "0x885775c5524906f3:0x3b12717f0d80202d",
+    "placeId": "ChIJ8wZJUsV1V4gRLSCADX9xEjs"
+}

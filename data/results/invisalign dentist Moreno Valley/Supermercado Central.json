@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Supermercado Central",
+    "address": "Av. 27 de Febrero 27, Santiago de los Caballeros 51000, Dominican Republic",
+    "latitude": 19.4610389,
+    "longitude": -70.6845523,
+    "rating": 4.5,
+    "ratingCount": 5438,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket"
+    ],
+    "website": "https://instagram.com/supermercadoscentral",
+    "phoneNumber": "+1 809-582-4088",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKsv_GuvrBslqSxt3gJtjFn2wSE0Z2LMsTT75GenFuypl1cqO4Xx6z0k68zsIfZ85qHyx6nIhSOH0tuy2oFbgAxttYElzBepcH8M5WBeJMUzi3kCtwHq84plNwSZMzj-xxkXE",
+    "cid": "10561545085810834341",
+    "fid": "0x8eb1c5892c85f027:0x9292254c4f06fba5",
+    "placeId": "ChIJJ_CFLInFsY4RpfsGT0wlkpI"
+}

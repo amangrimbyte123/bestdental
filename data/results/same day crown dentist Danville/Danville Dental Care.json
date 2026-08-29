@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Danville Dental Care",
+    "address": "4821 Riverside Dr, Danville, VA 24541",
+    "latitude": 36.5900339,
+    "longitude": -79.4582752,
+    "rating": 5,
+    "ratingCount": 17,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.danvilledentalcare.net/",
+    "phoneNumber": "(434) 822-0440",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlF5v0vm9f3Hc6Sssc0Xoxru0MiVg2_GBcwPtkXpOwU-VQnNmfqo3BXbKyK-YOQpLsq_izEuZRY0Ht_QgX8JXJc29cGrR-SzqO0fBj6uelRW-Pp_fEZsZH4hL2PnPcXLbMUWce-gQ",
+    "cid": "5442405959440119431",
+    "fid": "0x8852b3ab7e28a39f:0x4b874f628fe5b687",
+    "placeId": "ChIJn6MofquzUogRh7blj2JPh0s"
+}

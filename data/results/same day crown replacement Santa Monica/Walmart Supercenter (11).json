@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "5556 Sunset Blvd, Lexington, SC 29072",
+    "latitude": 33.9976048,
+    "longitude": -81.2246188,
+    "rating": 3.8,
+    "ratingCount": 3870,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/881-lexington-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 808-3740",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnu96ApNlajnVNQxDv-RdUxnhyomX_zmZ4Z_MeSe5lmnZ9cxnMMX0OOCR6bpdpXAHZE0mkaaQ5MK2bKZQV8TMvzobpmbkAEBYI-X_s456GP9RXiClISRCVgsEbHYN7sX5wcQR8",
+    "cid": "11576991137793027715",
+    "fid": "0x88f8976b7a8509e9:0xa0a9bc1a2fffae83",
+    "placeId": "ChIJ6QmFemuX-IgRg67_Lxq8qaA"
+}

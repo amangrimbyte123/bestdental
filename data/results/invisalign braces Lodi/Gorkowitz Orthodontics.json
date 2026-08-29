@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Gorkowitz Orthodontics",
+    "address": "150 Terrace Ave, Hasbrouck Heights, NJ 07604",
+    "latitude": 40.857059,
+    "longitude": -74.07563999999999,
+    "rating": 5,
+    "ratingCount": 130,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.gorkowitzorthodontics.com/",
+    "phoneNumber": "(201) 288-2368",
+    "openingHours": {
+        "Thursday": "1–6:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "1–6:30 PM",
+        "Tuesday": "1–7:30 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.gorkowitzorthodontics.com/appointments-questions/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnX-mfvwuqwhsBQd5laceCR7BVUWAzALJLFSGVUAFnMFgl9paMGvhwIszQsWaFOPDIDbWMTdPj28coDidvorZrhb9djGjMp4DRF6floQv0Zg536Koe5SCXIAjFDz7fuV_AFLXc-lA",
+    "cid": "18191649899367516716",
+    "fid": "0x89c2f9a80a9fbcc1:0xfc75b93332124a2c",
+    "placeId": "ChIJwbyfCqj5wokRLEoSMjO5dfw"
+}

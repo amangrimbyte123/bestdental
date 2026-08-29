@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Blissful Dentistry",
+    "address": "630 Milwaukee Ave Suite. 130, Glenview, IL 60025",
+    "latitude": 42.0666977,
+    "longitude": -87.8504481,
+    "rating": 4.8,
+    "ratingCount": 227,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.blissfuldentistryglenview.com/",
+    "phoneNumber": "(847) 730-3771",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "11 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJiHNNnmMcI1wPC1YJUXcb5Ybhp72macKSikOrLP-QBkZhcunPNHGqM50PpAIU1vZwi-NmH9IWOSBCgx-XtO7KOvQXch40mFJLBgYnD3zxGqjw8QjyEm8lCqiVNJiPz6M9Wgbt",
+    "cid": "1729364325568077663",
+    "fid": "0x880fc7ccee474ab9:0x17ffefb108b7df5f",
+    "placeId": "ChIJuUpH7szHD4gRX9-3CLHv_xc"
+}

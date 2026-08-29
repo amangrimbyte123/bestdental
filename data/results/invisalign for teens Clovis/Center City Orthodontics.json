@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Center City Orthodontics",
+    "address": "17 W Ormond Ave Ste 100, Cherry Hill Township, NJ 08002",
+    "latitude": 39.9181509,
+    "longitude": -75.0078324,
+    "rating": 5,
+    "ratingCount": 69,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.centercityortho.com/",
+    "phoneNumber": "(856) 429-9419",
+    "openingHours": {
+        "Thursday": "7:45 AM–5 PM",
+        "Friday": "7:45 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–5 PM",
+        "Tuesday": "7:45 AM–5 PM",
+        "Wednesday": "7:45 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHwbOiUnkiN8iK3icDtxxLe0bRSTyXxvxDBG8Noaciri47Ef8KDE-G8IkmOLzEVrEN3JC-TfneB9Z8PjuokHJPzV6QgqE7hX0hymfxq9JpI9yj2rtS0SmuqUOAwFk8E6mGRykj",
+    "cid": "15010718503164286420",
+    "fid": "0x89c6cb5701aaf8ab:0xd050c8f2cc7d95d4",
+    "placeId": "ChIJq_iqAVfLxokR1JV9zPLIUNA"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Oakland Dental Care",
+    "address": "6485 Rochester Rd Suite 100, Troy, MI 48085",
+    "latitude": 42.6151102,
+    "longitude": -83.1302067,
+    "rating": 5,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://mioaklanddental.com/",
+    "phoneNumber": "(248) 852-6400",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/oakland-dental-care?lid=323868&rwg_token=AE37R_hJl_JMF3qneGWaKgcn23Nc65t6Fv4DNEPXalcet6kRy3la4pgvJZU62-DeN_VEMMDX7uD6YlMjAdHAi-_1rVEGCwKMNw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3PA8yU4GItifQ5vGbXyxHEDIx7koiV8ouFz3EXYkG184FuY8Tr75OBZmTAPDI_vt6yLeXsv-cp449vrM6Wu23ExOReqq08ACZr5qkBkjoYgF7OaBCf1nHnXICgByrDMaGiXWuVm7uLTu0",
+    "cid": "10571829277272428185",
+    "fid": "0x8824c265fca5a489:0x92b6aeb739e5ce99",
+    "placeId": "ChIJiaSl_GXCJIgRmc7lObeutpI"
+}

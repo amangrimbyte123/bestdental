@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "2410 Sheila Ln, Richmond, VA 23225",
+    "latitude": 37.5324683,
+    "longitude": -77.5321317,
+    "rating": 3.9,
+    "ratingCount": 5983,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2821-richmond-va/?veh=seo_loc",
+    "phoneNumber": "(804) 320-6991",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfF27sgo87wwhutV6G91VN9le_wcePesIynVCrZEBB2MSlsnKtkUnRbi7LWucR3ZN1PuIwPM5i_j0cYGzwTwuHzye1jmyyPgh72QWNPCSejpSVoT3VfbHFj1-FTcOqvSL20cwx",
+    "cid": "6792109250055986809",
+    "fid": "0x89b1131bb2136711:0x5e426b60753b5e79",
+    "placeId": "ChIJEWcTshsTsYkReV47dWBrQl4"
+}

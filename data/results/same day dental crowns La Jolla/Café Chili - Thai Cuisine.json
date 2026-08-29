@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Café Chili - Thai Cuisine",
+    "address": "172 Court St, Brooklyn, NY 11201",
+    "latitude": 40.688021,
+    "longitude": -73.9934135,
+    "rating": 4.6,
+    "ratingCount": 650,
+    "priceLevel": "$20–30",
+    "type": "Thai restaurant",
+    "types": [
+        "Thai restaurant",
+        "Asian fusion restaurant",
+        "Asian restaurant",
+        "Vegan restaurant"
+    ],
+    "website": "https://thaicafechili.com/",
+    "phoneNumber": "(718) 260-0066",
+    "description": "Simple spot for Thai cooking with some Continental options, plus outdoor tables in the back garden.",
+    "openingHours": {
+        "Thursday": "11:30 AM–10 PM",
+        "Friday": "11:30 AM–10 PM",
+        "Saturday": "11:30 AM–10 PM",
+        "Sunday": "11:30 AM–10 PM",
+        "Monday": "11:30 AM–10 PM",
+        "Tuesday": "11:30 AM–10 PM",
+        "Wednesday": "11:30 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://resy.com/cities/new-york-ny/venues/cafe-chili?rwg_token=AE37R_gOyarYEKhxiXp1JCB094B2jczZDh67faDTgcAVIjV1reHArA-7FjuSyDZSHCMd_QE7dxNy_jLcwySC1hYjWa3QFAUBbQ%3D%3D",
+        "https://www.google.com/maps/reserve/v/dine/c/YxL9ynDhJoE?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWPq_u9t_PHhIwNOKuG-iFJ7huamo2kIzKmFRdW5_l--ser0JtzT8GA4P4PUMZnrIGKhjeE_g7-7ULOZamvpXjnEzkBLo5X5EyOSwFWpIeOt8xS86JHM_HBAS4cQhOHnnUiMPYbg",
+    "cid": "16615825815800948157",
+    "fid": "0x89c25a4fe807045d:0xe697458b8894a5bd",
+    "placeId": "ChIJXQQH6E9awokRvaWUiItFl-Y"
+}

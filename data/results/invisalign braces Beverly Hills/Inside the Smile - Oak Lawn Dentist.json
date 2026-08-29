@@ -1,0 +1,39 @@
+{
+    "position": 4,
+    "title": "Inside the Smile - Oak Lawn Dentist",
+    "address": "5669 95th St, Oak Lawn, IL 60453",
+    "latitude": 41.719519399999996,
+    "longitude": -87.7624975,
+    "rating": 5,
+    "ratingCount": 348,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.insidethesmile.com/",
+    "phoneNumber": "(708) 554-7714",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–2 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9:30 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://insidethesmile.com/consultation/",
+        "https://book.modento.io/insidethesmile/g/google-schedule-link?rwg_token=AE37R_jEO-TonBgFRo5ClxLTK2_Oz-JMrJHmOo6xx7Kj8t_VXG_bC5rAqH4X2kEv02Kx6Cnz-PNfLOf4N_RV8HZpIhKElyTt8QvJy8LQWpjlzM7kt28ZiXA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmw8CP5hlCgs6LsfNlC3Zhy9EOA3zp7WJrM4Yj1sY36N8q9CrKo_PRj-T1SxFriltkkrmK0-VPLhxS4PRDiOiBe6BQQXf0Szld3UsDT-3wKyueOJW2puvVWhwoZgqeVgodcrs6o",
+    "cid": "11596167334079580640",
+    "fid": "0x880e3a1619875031:0xa0eddcc04fcd49e0",
+    "placeId": "ChIJMVCHGRY6DogR4EnNT8Dc7aA"
+}

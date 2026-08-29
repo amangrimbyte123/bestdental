@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Affordable Dentistry",
+    "address": "2219 Springwells St, Detroit, MI 48209",
+    "latitude": 42.3109993,
+    "longitude": -83.1270517,
+    "rating": 3.7,
+    "ratingCount": 33,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "phoneNumber": "(313) 554-8900",
+    "openingHours": {
+        "Thursday": "9 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–2 PM",
+        "Tuesday": "9 AM–2 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnG6TWbKGI2uxLEHUC0IzMtC8ozlUdOdhN_nvT89pHzRdF5QfcpMpsI3YzsnElNeZnm_2y0IA98RMmhKy9fN5nYHPBXhC64RuWSI-m016_BlPMSi4cQU3Nan1e4tJhbPECQYNw",
+    "cid": "12517405774547689914",
+    "fid": "0x883b33015668c445:0xadb6c23b5d56a1ba",
+    "placeId": "ChIJRcRoVgEzO4gRuqFWXTvCtq0"
+}

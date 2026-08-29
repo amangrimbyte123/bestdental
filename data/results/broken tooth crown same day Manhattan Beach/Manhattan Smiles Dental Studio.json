@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Manhattan Smiles Dental Studio",
+    "address": "30 E 40th St #406, New York, NY 10016",
+    "latitude": 40.7512101,
+    "longitude": -73.979806,
+    "rating": 5,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.manhattansmiles.com/",
+    "phoneNumber": "(212) 595-5500",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.manhattansmiles.com/patient-information/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWniN8PBJG3JXDUUHBOzXsMXokFcVn-Re96u01ODBTZKCtMfAVUBms1LC2D26HCBQUohr3WEuAY8FdmRXIQaAy_btlUk6CRyJHkJ0n_osB3b_4oDgJTtgqkXBzS3yE4w-xDuIg4",
+    "cid": "15914940848237547015",
+    "fid": "0x89c259ce4dd8fc27:0xdcdd3a61688d8e07",
+    "placeId": "ChIJJ_zYTc5ZwokRB46NaGE63dw"
+}

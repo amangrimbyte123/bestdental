@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Beeton Dental Office",
+    "address": "60 Main St W, Beeton, ON L0G 1A0, Canada",
+    "latitude": 44.078545299999995,
+    "longitude": -79.7876994,
+    "rating": 5,
+    "ratingCount": 304,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://beetondental.com/",
+    "phoneNumber": "+1 905-729-3503",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmu1cQiYH1hi5ddDct7Fy-QGrHfEAy3DHjU4DIk8o1LWybjVGNhqQ_ENqdiYLs2sMpyrJPQE7wHl82DHZitBKwJ4ywC7fEn27KYAc80ln_mnIqhlyerxCTJi0Lxh9bsnWeFamw",
+    "cid": "6928680889291403563",
+    "fid": "0x882ae63486bf5219:0x60279e8f2040712b",
+    "placeId": "ChIJGVK_hjTmKogRK3FAII-eJ2A"
+}

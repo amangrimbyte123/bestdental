@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Riverside Dental Associates LLP",
+    "address": "38 Riverside Dr, Binghamton, NY 13905",
+    "latitude": 42.0927443,
+    "longitude": -75.9231923,
+    "rating": 4.5,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.riversidedentalassociates.net/",
+    "phoneNumber": "(607) 722-1274",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "1897868043083277608",
+    "fid": "0x89daef6ad26106df:0x1a5694ee0a8b6528",
+    "placeId": "ChIJ3wZh0mrv2okRKGWLCu6UVho"
+}

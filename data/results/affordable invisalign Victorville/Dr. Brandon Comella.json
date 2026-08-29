@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Brandon Comella",
+    "address": "1972 S Clinton Ave, Rochester, NY 14618",
+    "latitude": 43.1201766,
+    "longitude": -77.5946896,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.comellaortho.com/meet-dr-brandon-comella/",
+    "phoneNumber": "(585) 271-7515",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5hqEl1Zd83dYYLffK-B9lQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=112.2401&pitch=0&thumbfov=100",
+    "cid": "11799739789974567771",
+    "fid": "0x89d6b5318c648edf:0xa3c118d23f79fb5b",
+    "placeId": "ChIJ345kjDG11okRW_t5P9IYwaM"
+}

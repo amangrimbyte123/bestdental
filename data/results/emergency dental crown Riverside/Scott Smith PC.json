@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Scott Smith PC.",
+    "address": "770 Riverside Ave #201, Adrian, MI 49221",
+    "latitude": 41.913196899999996,
+    "longitude": -84.04788099999999,
+    "rating": 4.5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(844) 207-4572",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pJUvghlvWrxKdt_Mz8dHMw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=3.5632217&pitch=0&thumbfov=100",
+    "cid": "1140663906620049224",
+    "fid": "0x883cf1cf9175d05f:0xfd473c792328748",
+    "placeId": "ChIJX9B1kc_xPIgRSIcyksdz1A8"
+}

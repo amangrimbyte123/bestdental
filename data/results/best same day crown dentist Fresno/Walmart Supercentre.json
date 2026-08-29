@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercentre",
+    "address": "1375 Baseline Rd, Ottawa, ON K2C 3G1, Canada",
+    "latitude": 45.3637647,
+    "longitude": -75.7384059,
+    "rating": 3.7,
+    "ratingCount": 3579,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/1110?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 613-224-2664",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLr0G3xc3nhCBVT9A9psPYNo6XROi68jxOt91wwnr8ONOV_E9gnzFi47pGAVSWQumT71l4p67t4BsmOf43vK2mrw_ERe9UTtjojAonvL24TZd86ZmPGET9zbCjGid-PMjrd9sTzbPrCt8",
+    "cid": "8664440583108516802",
+    "fid": "0x4cce06f1d4384ed3:0x783e46cddda95bc2",
+    "placeId": "ChIJ00441PEGzkwRwlup3c1GPng"
+}

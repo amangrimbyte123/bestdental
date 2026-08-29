@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Dover Dental Center",
+    "address": "508 Lakehurst Rd #3b, Toms River, NJ 08755",
+    "latitude": 39.9645495,
+    "longitude": -74.2233205,
+    "rating": 4.9,
+    "ratingCount": 444,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.doverdentalnj.com/",
+    "phoneNumber": "(732) 736-9100",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.doverdentalnj.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2X7qS4W44ldip_DZ_VUg2cXU_L9EJcfRqdVYG1r9oS8Wm3wgUM91tmfZtljfOentN28SxWfVxPAwolPpqeiI1jsGBgNiJ3ThmMpmR2X4qq_o7jsPki3SgK9D4pADnx-Jf1LZY",
+    "cid": "7009923066934681534",
+    "fid": "0x89c1761a50d96ee7:0x61483fe3a3755fbe",
+    "placeId": "ChIJ527ZUBp2wYkRvl91o-M_SGE"
+}

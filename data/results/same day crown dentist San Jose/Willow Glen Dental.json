@@ -1,0 +1,29 @@
+{
+    "position": 19,
+    "title": "Willow Glen Dental",
+    "address": "792 Meridian Way, San Jose, CA 95126",
+    "latitude": 37.3132264,
+    "longitude": -121.913265,
+    "rating": 4.9,
+    "ratingCount": 600,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.willowglendental.com/",
+    "phoneNumber": "(408) 264-1234",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2:30 PM",
+        "Saturday": "8:30 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGJyFgczgrdoCt1Rh7jh0DCtvqXKbTUhQiCTDDh7-5EfN4ZHCId-KwRoaart-mH8q7Exd02qC0qkkl4aANUK_3Fssq7wu_CAGLlAUBo6hKsCaTEEW6EYbpsSuhiyf051qBgnPa",
+    "cid": "15788794825029174686",
+    "fid": "0x808e34ba9ea4229d:0xdb1d113da163c59e",
+    "placeId": "ChIJnSKknro0joARnsVjoT0RHds"
+}

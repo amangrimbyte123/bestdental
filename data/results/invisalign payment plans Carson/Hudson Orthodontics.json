@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Hudson Orthodontics",
+    "address": "2 N Country Club Rd, Decatur, IL 62521",
+    "latitude": 39.8321952,
+    "longitude": -88.9063568,
+    "rating": 4.9,
+    "ratingCount": 54,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.decaturortho.com/",
+    "phoneNumber": "(217) 429-7070",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://decaturortho.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWms1AAbQI1MeDnfqASjbyEYLmDTSPl76c7XUeDZXp8FkduFZM3Equhxx7nz53ibTFxRsilI9kejmZgGt3ibhxcIOlttI1LBWL3pEYfLExZX46JG4a2TSr9suqSNB0Cab5zknW0D2A",
+    "cid": "7796557800080300150",
+    "fid": "0x8874afa1e7e5de01:0x6c32f002e0965876",
+    "placeId": "ChIJAd7l56GvdIgRdliW4ALwMmw"
+}

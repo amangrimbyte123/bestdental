@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Westwyn Dental",
+    "address": "3218 Kenilworth Ave, Berwyn, IL 60402",
+    "latitude": 41.8333485,
+    "longitude": -87.7954427,
+    "rating": 4.9,
+    "ratingCount": 664,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency care service"
+    ],
+    "website": "http://www.dentistberwyn.com/",
+    "phoneNumber": "(708) 797-9377",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–2 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistberwyn.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdWtwhBjL7v2Xk0DbgYVnTJubZO4trQ51QQZv6AnOM_nrL7c94jeR0aUOm_qk6B_kj0p2MMkCdY2EcQnpbX2VDij-CaLQJYd4fR3crZewUpPtocdE1Xer5XnHtiLxgzz5qvjeBpg",
+    "cid": "8057439105179705026",
+    "fid": "0x880e34160fbabf25:0x6fd1c62d0f93dec2",
+    "placeId": "ChIJJb-6DxY0DogRwt6TDy3G0W8"
+}

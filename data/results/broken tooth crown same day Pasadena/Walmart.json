@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart",
+    "address": "6205 Baltimore National Pike, Catonsville, MD 21228",
+    "latitude": 39.2818067,
+    "longitude": -76.75133,
+    "rating": 3.8,
+    "ratingCount": 7717,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2248-catonsville-md?veh=seo_loc",
+    "phoneNumber": "(410) 719-0600",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXAUQd81hyAQLzcE3PAVB2siNnhcshppOeIENnI31TxhAq7JPY8VABGajYI2QmirgRN0JHPDauUagPtmNMOGSFHdVA7ibZe9HL8wjsYzT2vogpKmXzmLIxBCU9hD7lf4w6kokpF1kbvsA",
+    "cid": "11310487663840761757",
+    "fid": "0x89c81e95df05cedd:0x9cf6ec9acfaa979d",
+    "placeId": "ChIJ3c4F35UeyIkRnZeqz5rs9pw"
+}

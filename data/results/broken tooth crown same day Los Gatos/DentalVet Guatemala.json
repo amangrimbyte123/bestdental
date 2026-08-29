@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "DentalVet Guatemala",
+    "latitude": 14.62622,
+    "longitude": -90.4925604,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Service establishment"
+    ],
+    "website": "https://dentalvet.gt/",
+    "phoneNumber": "+502 4151 7724",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwWHaSvlL9HeZZkgY8kRa_qjtpKZevSFaS6WAb4J2u-u8frukypfxpiuahWmWK0RAYIgJ137S0nWgdGtgIUPpgBWudI-om0WiK0JeUUENuf-cbsgbXSQw-mfwI9yyLc8pvKgHr",
+    "cid": "11949121223668553790",
+    "fid": "0x23a79bdeaa9c21b9:0xa5d3ce719ad8583e",
+    "placeId": "ChIJuSGcqt6bpyMRPljYmnHO06U"
+}

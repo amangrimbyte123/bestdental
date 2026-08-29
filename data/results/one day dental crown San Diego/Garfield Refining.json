@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Garfield Refining",
+    "address": "810 E Cayuga St, Philadelphia, PA 19124",
+    "latitude": 40.014914399999995,
+    "longitude": -75.1103625,
+    "rating": 4.6,
+    "ratingCount": 832,
+    "type": "Gold dealer",
+    "types": [
+        "Gold dealer",
+        "Recycling center",
+        "Scrap metal dealer"
+    ],
+    "website": "https://www.garfieldrefining.com/",
+    "phoneNumber": "(800) 523-0968",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkA6MP8RWck9J0nv59eUvqxOBA4xKe7Pkz8nXSieg9FjJ8Dy11aZ-Trn4gU4EEz_LIeer77DyO4XSdBxQOxCZFq_xliXkcgGo7dROAAcvY_eH9OlNl9P5w47ql2te9ewI9toE",
+    "cid": "5827997184711810567",
+    "fid": "0x89c6b7b5acdb6817:0x50e1348fbab95e07",
+    "placeId": "ChIJF2jbrLW3xokRB165uo804VA"
+}

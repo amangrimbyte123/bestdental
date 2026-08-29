@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Davis Orthodontics",
+    "address": "7700 Pine Valley Dr Ste 201, Woodbridge, ON L4L 2X4, Canada",
+    "latitude": 43.7827814,
+    "longitude": -79.573377,
+    "rating": 5,
+    "ratingCount": 83,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://davisortho.ca/",
+    "phoneNumber": "+1 905-850-5050",
+    "openingHours": {
+        "Thursday": "8:20 AM–5:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM",
+        "Tuesday": "8:10 AM–5 PM",
+        "Wednesday": "8:20 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.davisortho.ca/new-patients/request-a-free-exam/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrlc8WVNRsocAz0g5WZSyPh-owKXk1MQNfZgELgcinCcDw1eRATUTCKIdSsv2KEzqhUXcQ_mpTpYNPk7Nv4sw0urRVJE6IChdZmGezTxgXl8zJMmJfe0e1b9ip9qAY8jDcTxeq",
+    "cid": "10102422379801704927",
+    "fid": "0x882b2544ea4237cd:0x8c3303a1270979df",
+    "placeId": "ChIJzTdC6kQlK4gR33kJJ6EDM4w"
+}

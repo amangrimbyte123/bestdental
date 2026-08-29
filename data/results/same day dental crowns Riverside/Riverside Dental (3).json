@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Riverside Dental",
+    "address": "690B Queen St E, Toronto, ON M4M 1G9, Canada",
+    "latitude": 43.6588399,
+    "longitude": -79.35064469999999,
+    "rating": 4.9,
+    "ratingCount": 342,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.riversidedentalcenter.ca/",
+    "phoneNumber": "+1 647-348-6900",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR-tKzRqNOtTHZxGvoiSncPWMnLFDXBdm8nvyqyIvj4cCJYtXzZKJ7Zm0vvSWkFFaT6DQ8qHzNgOoIa66SxiZ-WYrjRqxAf6J0t3G6k11Yj8QqAAEGYxuYuZRKAVGuVZlJpzP0",
+    "cid": "14183631903904281941",
+    "fid": "0x89d4cb6c425971c5:0xc4d66211891cb555",
+    "placeId": "ChIJxXFZQmzL1IkRVbUciRFi1sQ"
+}

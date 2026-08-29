@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Carlyle Orthodontics",
+    "address": "8255 Lee Vista Blvd D, Orlando, FL 32829",
+    "latitude": 28.466401899999997,
+    "longitude": -81.2736109,
+    "rating": 4.8,
+    "ratingCount": 564,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://www.carlyleortho.com/",
+    "phoneNumber": "(407) 447-9060",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIfCKzzn_oE6FfJF2GMMl9hOBfWu68VVv9gprNp4MsdCA4RzZ4HT_UnNaCZcvqEmLysUdu9SZValhSqklvS9ERSvLZbGZZqyndg1duB6W24LBTgz6LPcRsdAexOQlJ3LmPhauW",
+    "cid": "143161264220116879",
+    "fid": "0x88e763eb185f62b1:0x1fc9c694b6f978f",
+    "placeId": "ChIJsWJfGOtj54gRj5dvS2mc_AE"
+}

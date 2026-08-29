@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "5255 Elvis Presley Blvd, Memphis, TN 38116",
+    "latitude": 35.004499599999995,
+    "longitude": -90.0275238,
+    "rating": 3.8,
+    "ratingCount": 7244,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5196-memphis-tn/?veh=seo_loc",
+    "phoneNumber": "(901) 346-4994",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxgZGaDqlo1fXmzFo-QhsnNxX0LAVIcgXHVL9OdyENPDchYktb7RnUhEnFbKIlNsFYktx7a1sO_wM5wuj0g2sl57ju4n4kyyXfYjfHfFYlgwogsWHfD9S1uCOJ4uA-URv5ppuhsDiS5YSL",
+    "cid": "845842543474831244",
+    "fid": "0x87d562f00df37b71:0xbbd094fd3baef8c",
+    "placeId": "ChIJcXvzDfBi1YcRjO-6008JvQs"
+}

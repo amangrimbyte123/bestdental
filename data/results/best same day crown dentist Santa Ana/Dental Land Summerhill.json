@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Dental Land Summerhill",
+    "address": "1221 Yonge St, Toronto, ON M4T 1W4, Canada",
+    "latitude": 43.6832524,
+    "longitude": -79.3919483,
+    "rating": 4.9,
+    "ratingCount": 680,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalland.ca/",
+    "phoneNumber": "+1 416-672-1000",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://dentalland.ca/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJO-bq9EvF1Nujmxf10h00pwWZIBus0N_n5HlqNtPr7GyZ4fnrEGCHP7O12PtmPy7zXicMMLllE8yzafAJyIjRjWb7VC4E-aaHOlnfDCcgmJBqGnb_uVB58DcFxVKSC2lLZGpU",
+    "cid": "16733561706032692089",
+    "fid": "0x882b3325dae79255:0xe8398db6a3287b79",
+    "placeId": "ChIJVZLn2iUzK4gReXsoo7aNOeg"
+}

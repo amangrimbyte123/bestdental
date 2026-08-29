@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Orange Park Dental Professionals",
+    "address": "2141 Loch Rane Blvd Ste 123, Orange Park, FL 32073",
+    "latitude": 30.162436699999997,
+    "longitude": -81.7505858,
+    "rating": 4.9,
+    "ratingCount": 608,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Facial spa"
+    ],
+    "website": "https://www.orangeparkdental.com/",
+    "phoneNumber": "(904) 269-1419",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.orangeparkdental.com/appointment",
+        "https://careestheticsop.glossgenius.com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmAYMpBi1zlFlqR0FhN8xKyCY665s3UckxvCHMLJng6F2PYoqU5zLQRURCbqW5pcjk77-mHL3VTIRoPniCoitlQPYgvePA64djAPam8UrHDzthINO9u8lvGld30N3NTco7TVjNUXQ",
+    "cid": "5894758416514771144",
+    "fid": "0x88e5c5d07a280a67:0x51ce638c4d1b68c8",
+    "placeId": "ChIJZwooetDF5YgRyGgbTYxjzlE"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Real Smile Dentistry",
+    "address": "757 Arthur Godfrey Rd, Miami Beach, FL 33140",
+    "latitude": 25.814130199999997,
+    "longitude": -80.1320889,
+    "rating": 5,
+    "ratingCount": 320,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.realsmiledentistry.com/",
+    "phoneNumber": "(305) 672-4444",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.realsmiledentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlFOj3BjUnW7IzsR4oXpTx300duq4wMUCD3fZahhscn99yfxhynp5SyDBo0FNfGEsOGG_q7C1IoKiBDGjue7CExCrFJc3Hyye0PWyJGiHFCSdZRovi_1lBXgg-RwH1RQj42SehJjzqXvlk",
+    "cid": "15577969984327300629",
+    "fid": "0x88d9b3702c70bc59:0xd830112a4586b615",
+    "placeId": "ChIJWbxwLHCz2YgRFbaGRSoRMNg"
+}

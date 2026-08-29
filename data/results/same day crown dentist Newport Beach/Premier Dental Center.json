@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Premier Dental Center",
+    "address": "9794 Timber Cir Ste A, Spanish Fort, AL 36527",
+    "latitude": 30.6724088,
+    "longitude": -87.8542355,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://thepremierdentalcenter.com/",
+    "phoneNumber": "(251) 280-8938",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHcmBGqU7FY6SVxnaP6lW5_auh03K3kaJS_4OX6Ev_2iHKr1vLhQmPDnXMPte6b2OeTSkR4Ox8ojFtFZNyJ67hHAR73Z7qvHR8Wx-Q_4EOrZtWqZafrSaJcTdMLMeOXdfC47w",
+    "cid": "3755448966263033024",
+    "fid": "0x889a6929d717b3d7:0x341e08f006374cc0",
+    "placeId": "ChIJ17MX1ylpmogRwEw3BvAIHjQ"
+}

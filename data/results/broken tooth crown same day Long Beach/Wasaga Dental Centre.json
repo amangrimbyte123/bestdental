@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Wasaga Dental Centre",
+    "address": "1890 Mosley St #1, Wasaga Beach, ON L9Z 3B2, Canada",
+    "latitude": 44.4755744,
+    "longitude": -80.0739517,
+    "rating": 4.9,
+    "ratingCount": 173,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.wasagadental.com/",
+    "phoneNumber": "+1 705-429-2000",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIEpQ3bf223jkfktn3BJ5JnBHEC3_iPmzXGjZVp30JmDlhHR51pf_2A7Qt0FZLooiRwFXAFZOKjcxW4TjW7jVR6esI2MJXiM-pIamDH5C1e6gLTEejDNrDOay7YBKz2Q2cM8qf",
+    "cid": "13566027976208122104",
+    "fid": "0x882a873fc604734f:0xbc44369186e580f8",
+    "placeId": "ChIJT3MExj-HKogR-IDlhpE2RLw"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Clark Orthodontics",
+    "address": "992 Mantua Pike Ste 203, Woodbury Heights, NJ 08097",
+    "latitude": 39.815120199999996,
+    "longitude": -75.16368179999999,
+    "rating": 4.7,
+    "ratingCount": 66,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.clark-ortho.com/",
+    "phoneNumber": "(856) 845-1144",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.clark-ortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6xfbEjCK2OxkXndQadwJYOvRalX5sYyuQ3-swZFkq6i941oAIh2EI3zxa_tWWCYUC2SYxnwkvV_FdpteekHX_uALvwSsDgro5B-p32-3zcAxaq5_-t9WsGkWHcWH6to-snCQ",
+    "cid": "17567910111903061576",
+    "fid": "0x89c6da99a2431831:0xf3cdc12b01f99648",
+    "placeId": "ChIJMRhDopnaxokRSJb5ASvBzfM"
+}

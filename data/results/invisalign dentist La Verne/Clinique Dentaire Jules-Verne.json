@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Clinique Dentaire Jules-Verne",
+    "address": "1670 Av. Jules-Verne #114, Québec City, Quebec G2G 2R1, Canada",
+    "latitude": 46.777580199999996,
+    "longitude": -71.3576125,
+    "rating": 4.8,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.cliniquedentairejulesverne.com/",
+    "phoneNumber": "+1 418-877-2288",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNl9jczDvbG9pJSN64CoTs6dfIfSq6madyjrJASPn_N6IwfFONnXQb1WPoOOvcTiN6Ex4UFExn68ZHL9ZjXtZ-rgBYhpxcU4JVUuFqYJU27vy6v4DwRWQwmPmBNMAcMXZ7zBMn",
+    "cid": "3944523214745618547",
+    "fid": "0x4cb89a00c6b1644b:0x36bdc2f6ff31c873",
+    "placeId": "ChIJS2SxxgCauEwRc8gx__bCvTY"
+}

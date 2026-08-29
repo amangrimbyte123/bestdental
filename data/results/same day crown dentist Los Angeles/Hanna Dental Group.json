@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Hanna Dental Group",
+    "address": "1808 John F. Kennedy Blvd Suite 1, Union City, NJ 07087",
+    "latitude": 40.7668342,
+    "longitude": -74.0416412,
+    "rating": 4.8,
+    "ratingCount": 197,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.hannadentalgroup.com/",
+    "phoneNumber": "(201) 720-1471",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–2 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/10969/index.html?mode=externalLink#/perspectives/3",
+        "https://www.zocdoc.com/practice/hanna-dental-group-18173?LocIdent=29908&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_HpPOYpN7HU-8TblLR-ASjx-lo_lcQZn7dkS02orK4qDW9T8B-entity&rwg_token=AE37R_jlLKapCb5hvz-rXfOyht4VEQ88eoIbc_1UfPyMR_OmbjFzSdBRwP61XhJ12GyGPKlLf7YCS_09ZN3TRxHZok02q-41MA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdRxGJ8UBPQtwpsAUumZP2roB4f3W39U3vIVHtDiRcLEH6OTEj8Kx1sU8OH3ZCZw9vkXYp4uxyhiUC11eqd3F9EHeTF9q13cHD70kEnanScGvmC2s3f8-FnT_U5OwPWnak5yNraQ",
+    "cid": "5192098053393087541",
+    "fid": "0x89c25783338a40db:0x480e09abaf7dfc35",
+    "placeId": "ChIJ20CKM4NXwokRNfx9r6sJDkg"
+}

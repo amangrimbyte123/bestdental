@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "5001 N Federal Hwy, Pompano Beach, FL 33064",
+    "latitude": 26.2931474,
+    "longitude": -80.0959178,
+    "rating": 3.9,
+    "ratingCount": 6828,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1517-pompano-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 784-0220",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNvQ41Vvaoc0wDn4ewFkJSgAJg8SYvo4NXaVbglzdRpakznN5ZiNvls5_qII8AnPjLtecsq5UBzspmkP0_YkZVJxKXm4cSUM3aG8nia9NqhfFdxmF-JeupwCYfA7SFp2ssJdw05XmZsJDS",
+    "cid": "4713827485742025705",
+    "fid": "0x88d8e29e678a0327:0x416ae11f94204be9",
+    "placeId": "ChIJJwOKZ57i2IgR6UsglB_hakE"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Walgreens Pharmacy",
+    "address": "110 Richmond Rd, Irvine, KY 40336",
+    "latitude": 37.696300199999996,
+    "longitude": -83.9792511,
+    "rating": 3.4,
+    "ratingCount": 35,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Medical supply store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-110+richmond+rd-irvine-ky-40336/id=17445",
+    "phoneNumber": "(606) 723-2146",
+    "description": "Department of the Walgreens chain providing prescription medications & other health-related items.",
+    "openingHours": {
+        "Thursday": "8 AM–1 PM, 1:30–8 PM",
+        "Friday": "8 AM–1 PM, 1:30–8 PM",
+        "Saturday": "8 AM–1 PM, 1:30–5 PM",
+        "Sunday": "10 AM–1 PM, 1:30–6 PM",
+        "Monday": "8 AM–1 PM, 1:30–8 PM",
+        "Tuesday": "8 AM–1 PM, 1:30–8 PM",
+        "Wednesday": "8 AM–1 PM, 1:30–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnvg9Itup1PJllgAmKoH1zUe1tGfeFCu7kPgfBdGFsHXeBJH1eD3DNl_SIg-0UyM4QX-qh24eNcI8drcFYf7HefLeLHqqmRLn5oGgd0b4-60LDhLbyI8vuetCiyMhkoixfqR8j",
+    "cid": "7646650266018260067",
+    "fid": "0x88430dbd019fe34b:0x6a1e5be73baa2463",
+    "placeId": "ChIJS-OfAb0NQ4gRYySqO-dbHmo"
+}

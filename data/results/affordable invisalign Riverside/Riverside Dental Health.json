@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Riverside Dental Health",
+    "address": "481 Hackensack Ave, Hackensack, NJ 07601",
+    "latitude": 40.9105339,
+    "longitude": -74.0337101,
+    "rating": 4.9,
+    "ratingCount": 96,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.riversidedentalhealth.com/",
+    "phoneNumber": "(201) 488-8228",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8mEEFY4UOUQhGXKBgtkMCzF5a0WsAZM8vjXvSAoflotlgWbvfcyQceGQfRmlupQKSimjwQURagmAf4sM_tLjI_AsmzalkjlkGB1xini6MntSNM4DtNZemLfP2dpSu_MTut0yFv8SzZ5p_",
+    "cid": "13037779962013026820",
+    "fid": "0x89c2fa79da450849:0xb4ef7fcc5f7e0a04",
+    "placeId": "ChIJSQhF2nn6wokRBAp-X8x_77Q"
+}

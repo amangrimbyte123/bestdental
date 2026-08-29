@@ -1,0 +1,39 @@
+{
+    "position": 7,
+    "title": "Duluth Dental Center",
+    "address": "4229 Pleasant Hill Rd Suite 100, Duluth, GA 30096",
+    "latitude": 34.0041605,
+    "longitude": -84.1745674,
+    "rating": 4.8,
+    "ratingCount": 679,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "http://duluthdentalcenter.com/",
+    "phoneNumber": "(770) 232-5255",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "http://duluthdentalcenter.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwThuZVIpOeyu8yNUUL8C3BsnGNx9OVJbR_AmfiPsfIZBx87A9uvIszRO8AVj5Um0jSDXrcTxdCdrPt0aar2QPbYnh6UAFs9TXLvpDihzzRfOC9aOLk7yGr8LS2zICdRT3Ppj1gXKvzG8",
+    "cid": "3915417417853714646",
+    "fid": "0x88f5a2101ccaefcd:0x36565b65928c40d6",
+    "placeId": "ChIJze_KHBCi9YgR1kCMkmVbVjY"
+}

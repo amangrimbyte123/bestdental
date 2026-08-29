@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "BlueSky Dental..",
+    "address": "& 605, 210 Canal St #603, New York, NY 10013",
+    "latitude": 40.7171307,
+    "longitude": -73.9993843,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(212) 349-9682",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fUoAEf-wcWCoaQumAwXPAg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=238.02295&pitch=0&thumbfov=100",
+    "cid": "11925002374631317768",
+    "fid": "0x89c25b0051658c49:0xa57e1e7a7596e108",
+    "placeId": "ChIJSYxlUQBbwokRCOGWdXoefqU"
+}

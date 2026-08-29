@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "180 Cedar Falls Rd, Menomonie, WI 54751",
+    "latitude": 44.910797099999996,
+    "longitude": -91.9310302,
+    "rating": 3.8,
+    "ratingCount": 2824,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1819-menomonie-wi/?veh=seo_loc",
+    "phoneNumber": "(715) 235-6565",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGGrBQvAYb0E18pw_4CilOmeoZdNaeKa7WLuNcph4-MExd_wl-yz2ayUzG9_w3pJPDeEj3iv8VSI1ho7scSgAS9ZKdTIAiIap-JnCY6BeR0-xv5Ad1nszYrQecas3J6EMfQmI",
+    "cid": "10443360961738687681",
+    "fid": "0x87f879617062ca01:0x90ee4576a19dc4c1",
+    "placeId": "ChIJAcpicGF5-IcRwcSdoXZF7pA"
+}

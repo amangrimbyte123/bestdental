@@ -1,0 +1,40 @@
+{
+    "position": 2,
+    "title": "Dental Art Clinic - Cambridge",
+    "address": "8 Main St, Cambridge, ON N1R 1V4, Canada",
+    "latitude": 43.3590948,
+    "longitude": -80.31517389999999,
+    "rating": 4.9,
+    "ratingCount": 142,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalartclinic.ca/",
+    "phoneNumber": "+1 519-624-8767",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://cambridgedentalclinic.ca/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFNvr-CX_3hA7z-HsbFtTlzZkBHGTFf_MazzwB_moT2RnGYdj5trV9b-xPCJ3QmoLlHykh_TnyIBakXFBm1LTcvn6tqduq7zc7YI3TbyUde7HFRx6K-OLVveCQSQ5i6Lt32f5lqlRbSPCp",
+    "cid": "12005985157785393188",
+    "fid": "0x882c774c96288ff3:0xa69dd3e3fc691824",
+    "placeId": "ChIJ848olkx3LIgRJBhp_OPTnaY"
+}

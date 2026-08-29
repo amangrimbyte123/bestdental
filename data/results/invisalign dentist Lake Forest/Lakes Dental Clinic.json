@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Lakes Dental Clinic",
+    "address": "956 W Broadway Ave, Forest Lake, MN 55025",
+    "latitude": 45.2790484,
+    "longitude": -92.99615299999999,
+    "rating": 4.3,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist"
+    ],
+    "website": "https://www.lakesdentalclinic.net/",
+    "phoneNumber": "(651) 464-7277",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFkCausPJEgQ9nVkuc7sLuWKYhH_UFpyVT3VG6rN0ALbk4p3_eb8hjGaHuF18O_F2gW3PpuEuHc8f0rgDgNBc27C6J4Iuv--JOPYq4-WIFqBqroLX7vXY0O-3r4CQcUtdJkZ8L",
+    "cid": "11926783915548759731",
+    "fid": "0x52b2e79602985c35:0xa58472c7c72056b3",
+    "placeId": "ChIJNVyYApbnslIRs1Ygx8dyhKU"
+}

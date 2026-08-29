@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Beach Dental Center",
+    "address": "1680 Michigan Ave #1020, Miami Beach, FL 33139",
+    "latitude": 25.7917344,
+    "longitude": -80.1390831,
+    "rating": 4.5,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.beachdentalcenter.com/",
+    "phoneNumber": "(305) 532-3300",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/beach-dental-center-11682?LocIdent=20622&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_s0F6DxPu60i1gnEEu1WtGB-lo_of_fOut_WEyxO-gqUsjlTh-entity&rwg_token=AE37R_jjV43VGoAxqPJWJfhg-vv-QKZWuVJCpH5mSE4ltbeisaHuoi484_sx6zLmnhVyy9QGoDKanASO90VTph-x1ZVWLmYMdg%3D%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=x4YMYvif7CWCY8PwMN369w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=242.17099&pitch=0&thumbfov=100",
+    "cid": "13590503642672559713",
+    "fid": "0x88d9b486f7a6a35b:0xbc9b2b0eb4267661",
+    "placeId": "ChIJW6Om94a02YgRYXYmtA4rm7w"
+}

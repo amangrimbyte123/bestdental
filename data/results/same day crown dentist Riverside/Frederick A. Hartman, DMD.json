@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Frederick A. Hartman, DMD",
+    "address": "600 Wampanoag Trl, Riverside, RI 02915",
+    "latitude": 41.791499699999996,
+    "longitude": -71.3365966,
+    "rating": 4,
+    "ratingCount": 16,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon"
+    ],
+    "website": "http://www.rioralsurgery.com/",
+    "phoneNumber": "(401) 434-4646",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0ESwlLD0y1tv4H5uL3DscA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=356.5194&pitch=0&thumbfov=100",
+    "cid": "11613540754743810409",
+    "fid": "0x89e45a80c1b9c5d3:0xa12b95c90706d969",
+    "placeId": "ChIJ08W5wYBa5IkRadkGB8mVK6E"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Whiteland Dental",
+    "address": "670 W Lincoln Hwy, Exton, PA 19341",
+    "latitude": 40.021004399999995,
+    "longitude": -75.6646461,
+    "rating": 4.5,
+    "ratingCount": 153,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.whitelanddental.com/",
+    "phoneNumber": "(610) 873-4003",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://whitelanddental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzocZQcBQMOfEUJ_s7bzQMszCqnzPKOXZhuNeM3HoPbA-S0d6IH2Pa9b4OWCU_Jod3kOTn0mr8YNh6OQ6iGNZG7k7MiLutWeLf9vkviR-Vjli91yWQkVHxWcvlBjTKFv4kC2VQmZVGANE",
+    "cid": "10869798383981582685",
+    "fid": "0x89c6f45504799213:0x96d9480a2156595d",
+    "placeId": "ChIJE5J5BFX0xokRXVlWIQpI2ZY"
+}

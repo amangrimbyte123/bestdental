@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Lasalle Dental",
+    "address": "5920 Malden Rd, Windsor, ON N9H 1S4, Canada",
+    "latitude": 42.2463161,
+    "longitude": -83.0599367,
+    "rating": 4.9,
+    "ratingCount": 120,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.lasalledental.com/",
+    "phoneNumber": "+1 519-972-4874",
+    "openingHours": {
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–9 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVG0FDitTlXXSNg857llfh7cte8leKZyXNzqDTvPfowg824rnnrDkwgFZ84YA_xy1-QVUtwia4GvoM5wuurOqGmvRvP3jjDyVWW0nf3KiqW7RwzQQxbZD3B0mi5yg-iln-_i86AQ",
+    "cid": "4485032633543296260",
+    "fid": "0x883b2e145b745707:0x3e3e096ae0620504",
+    "placeId": "ChIJB1d0WxQuO4gRBAVi4GoJPj4"
+}

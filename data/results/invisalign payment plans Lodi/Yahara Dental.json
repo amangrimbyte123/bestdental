@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Yahara Dental",
+    "address": "1520 Vernon St Stop 1, Stoughton, WI 53589",
+    "latitude": 42.9172626,
+    "longitude": -89.202373,
+    "rating": 5,
+    "ratingCount": 214,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.yaharadental.com/",
+    "phoneNumber": "(608) 873-7277",
+    "openingHours": {
+        "Thursday": "7:30 AM–2:30 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.yaharadental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsn0nXpllc-Savy_sJhXrIJoe6UnCwtFBWaQF-zBQu7TGfXn-bbxDp4HmzENcW3JEoRPvgeAQFXe6Mumt5PfSK92Ir5ue9VzFYnzWpxxQQGF-1Y9L6C2L2NTUQgQXRurK5dF70",
+    "cid": "17170598343829095749",
+    "fid": "0x880646f30978b89d:0xee4a383850d80545",
+    "placeId": "ChIJnbh4CfNGBogRRQXYUDg4Su4"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Grateful Dentists",
+    "address": "348 Boston Rd, Billerica, MA 01821",
+    "latitude": 42.566947299999995,
+    "longitude": -71.2731201,
+    "rating": 4.8,
+    "ratingCount": 40,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.gratefuldentists.com/",
+    "phoneNumber": "(978) 667-5807",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.gratefuldentists.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllA3XdjWuM5qgbnudnQ12Bxkp6PYLJ5bdTBja25BxRkFsrvCHvNeNkOBaS5KuSD1JZeF4VEhAGKpnPd2jfjj-9n_6OODVx7Gwq11SE_QYdaLzPbzvqTMq_9vOxTsg72anZj1beZ6dBc7M",
+    "cid": "12540937637411852472",
+    "fid": "0x89e3a1d0d9d9c4e3:0xae0a5c56244290b8",
+    "placeId": "ChIJ48TZ2dCh44kRuJBCJFZcCq4"
+}

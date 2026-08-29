@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Davidson Dentistry",
+    "address": "209 Delburg St #130, Davidson, NC 28036",
+    "latitude": 35.5038893,
+    "longitude": -80.848941,
+    "rating": 5,
+    "ratingCount": 268,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "IV therapy service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.davidsondentistry.com/",
+    "phoneNumber": "(704) 987-2277",
+    "openingHours": {
+        "Tuesday": "8 AM–5 AM",
+        "Wednesday": "8 AM–5 AM",
+        "Thursday": "8 AM–5 AM",
+        "Friday": "8 AM–5 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://www.davidsondentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkH4NTywTB0E-_uW_Z_46d4uZQ6GBMW70tID-TuJ-_DEVdthSojo-dV6hnYs7hPNi-0ylk-ZFIzUxvQLg_E3H2V2TB7WnI0XJs8YflKjugERpzp1JOYJ1GH7eO-Wk3huF72mBkbg",
+    "cid": "7375537643556323183",
+    "fid": "0x8856aa498c2c3181:0x665b2c68d7b23f6f",
+    "placeId": "ChIJgTEsjEmqVogRbz-y12gsW2Y"
+}

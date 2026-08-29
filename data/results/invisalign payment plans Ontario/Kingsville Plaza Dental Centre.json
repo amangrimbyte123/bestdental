@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Kingsville Plaza Dental Centre",
+    "address": "59 Main St E, Kingsville, ON N9Y 1A1, Canada",
+    "latitude": 42.0376413,
+    "longitude": -82.73698999999999,
+    "rating": 4.9,
+    "ratingCount": 59,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.kingsvilleplazadentalcentre.ca/",
+    "phoneNumber": "+1 519-733-6517",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://kingsvilledentalcentre.ca/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5iw2TAPG6ejvmfnBLHX1PyHpB0sCa7dK2bO9RU9QUmSfoWrLgVpMBckYmgWielp9UBQZY-6_1BV3jc3NbACEcEX8eI90oqhwmsmrVHtIPOggjzrwScdNvBQUyo2M-gPQFfXO49iaeIWA",
+    "cid": "18083475902964448717",
+    "fid": "0x883add2d0f6c9d15:0xfaf56985fc883dcd",
+    "placeId": "ChIJFZ1sDy3dOogRzT2I_IVp9fo"
+}

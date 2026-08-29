@@ -1,0 +1,24 @@
+{
+    "position": 10,
+    "title": "A&A Dental Center",
+    "address": "De Pizza Hut Villa Fontana, 1 cuadra al oeste, 1 cuadra y media al norte, Managua, Nicaragua",
+    "latitude": 12.114571699999999,
+    "longitude": -86.2636421,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "+505 8805 7050",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "9214626733417571659",
+    "fid": "0x8f715500071cab69:0x7fe0ee315f2c254b",
+    "placeId": "ChIJaascBwBVcY8RSyUsXzHu4H8"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "4735 Jonesboro Rd, Union City, GA 30291",
+    "latitude": 33.5732,
+    "longitude": -84.5416632,
+    "rating": 3.7,
+    "ratingCount": 6595,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/855-union-city-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 964-6921",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltlMlL0R3t2XeOhNVik1gqO4WilI8gXsFgrQe2QIBDYQWWNDAtsLOe5dkx6zMMPWQNF3VtmaJjjgao-3drflfonKREiCimaJ2Avgm1j-1KhQJFIi54alC58y8lKUF1TKV9beao",
+    "cid": "13247529113943267710",
+    "fid": "0x88f4e6bf4c929e3b:0xb7d8ad8a6c3bd97e",
+    "placeId": "ChIJO56STL_m9IgRftk7bIqt2Lc"
+}

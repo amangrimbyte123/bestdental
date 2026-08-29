@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Century Dental",
+    "address": "20010 Century Blvd Ste 100, Germantown, MD 20874",
+    "latitude": 39.185516299999996,
+    "longitude": -77.2600952,
+    "rating": 4.8,
+    "ratingCount": 278,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.centurysmiles.com/",
+    "phoneNumber": "(301) 972-1600",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.centurysmiles.com/contact?utm_source=local&utm_medium=organic&utm_campaign=gmb&utm_term=appointment",
+        "https://flexbook.me/centuryd?rwg_token=AE37R_gpWkBMzebMWFs-P2oq4S0eeoOkaMXBp9ooIFa_xG6GHKQzLga08KuouywQcXve8CR4V5W-ndZx-37fcoOleMPnxN7IQQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZddrssQoDxhXihkI1PsCUKx7aKYro8R4kWF9sIBkYclg_p21YnQleRUUohKEfq61V8ipGNL9m6rB1b4v9FsjK6aVq_KRHpM1tRUAphMqUfi-2BIXUtjEHDV2190Pu_fX8bzht-7YI2heS",
+    "cid": "10694995427051162543",
+    "fid": "0x89b62c6da49ac5f9:0x946c41ad27cfcbaf",
+    "placeId": "ChIJ-cWapG0stokRr8vPJ61BbJQ"
+}

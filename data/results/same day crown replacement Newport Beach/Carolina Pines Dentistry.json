@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "Carolina Pines Dentistry",
+    "address": "1 Weaver Dr, Lexington, NC 27292",
+    "latitude": 35.810898,
+    "longitude": -80.24703099999999,
+    "rating": 4.9,
+    "ratingCount": 828,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.carolinapinesdentistry.com/",
+    "phoneNumber": "(336) 559-3597",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/cpdsched?rwg_token=AE37R_iRleolVpTUK9pb3DZI4F_tGmeVaUPkr2E79up2qv5odaXq34k3fxfsFPZkx3PWL1Cn5jsz7N-tUPjSUgrnd6TrL3ZOgQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqWBV7MljxJ1_HA1Mm3R1StpfFWhvn3PgSlQjEEOEpPT3n2BX3VgMcsYzUkyVab8744qd0CydTaJTxeCRsnL5sWQy54DrQNn69mP7c-loMMahTw2ht65csMf47zOdwE95mxvnl_g",
+    "cid": "1468572567152795416",
+    "fid": "0x885399ba69bf3ba3:0x14616af810069f18",
+    "placeId": "ChIJozu_abqZU4gRGJ8GEPhqYRQ"
+}

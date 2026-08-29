@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "One Woodward",
+    "address": "1 Woodward Ave, Detroit, MI 48226",
+    "latitude": 42.328803199999996,
+    "longitude": -83.04533239999999,
+    "rating": 4.6,
+    "ratingCount": 126,
+    "type": "Corporate office",
+    "types": [
+        "Corporate office"
+    ],
+    "phoneNumber": "(888) 300-9833",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldYLhdQs_Vd7rWx4FTpvXLbnErYeqonyatngTQE3MSdKKPqNCEe-yawEYqtKRsSv-hG320aWvhk4fAqSzrK2AMmATAJo0oE_8OqyScb0qEajQozJmIoZMB_MPnrN5nf22aVBRDhw",
+    "cid": "5954890583630366703",
+    "fid": "0x883b2d2515fb0d0d:0x52a4056f799b47ef",
+    "placeId": "ChIJDQ37FSUtO4gR70ebeW8FpFI"
+}

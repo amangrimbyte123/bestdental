@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "3500 S Crater Rd, Petersburg, VA 23805",
+    "latitude": 37.1795566,
+    "longitude": -77.3674563,
+    "rating": 3.8,
+    "ratingCount": 2944,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2160-petersburg-va/?veh=seo_loc",
+    "phoneNumber": "(804) 957-6444",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaZAfdwaOMpGHVeKuvybJ-8UubbsXs_k9Tkpkhg9ZmWYGmApchVKxp6PR2zsxDv3F1PW4o564CcRVlFLcIzCW5HbvV34a_wx_n1NK7-YePtc2pcB_t8BhUJRIxRpOgDSXLomhxJSZU3Xc",
+    "cid": "8029939818412507193",
+    "fid": "0x89b1af70e44956cf:0x6f7013b86c3e0039",
+    "placeId": "ChIJz1ZJ5HCvsYkROQA-bLgTcG8"
+}

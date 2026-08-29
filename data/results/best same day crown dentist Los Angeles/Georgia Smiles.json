@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Georgia Smiles",
+    "address": "780 Scenic Hwy N, Lawrenceville, GA 30046",
+    "latitude": 33.9189472,
+    "longitude": -83.9988948,
+    "rating": 4.8,
+    "ratingCount": 401,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mygeorgiasmiles.com/",
+    "phoneNumber": "(678) 215-1300",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAgfvtT45HtogbEhkwyzBcRJZ51u24lGsOWZi-SAQEtM7QzbR6fR3jOobDlzl2qxlGOgjO6QJsfFICrrfrbJmB-n9HJ2ZWs1PYXNoVMNLjcvvfwaDW4t1PXa2C4fjTReod4D8J7A",
+    "cid": "14319043419933348291",
+    "fid": "0x88f5bc00484b2ec5:0xc6b7761ff88591c3",
+    "placeId": "ChIJxS5LSAC89YgRw5GF-B92t8Y"
+}

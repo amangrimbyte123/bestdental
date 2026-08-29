@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Chesterfield Orthodontics",
+    "address": "9141 Baltimore National Pike Ste 2C, Ellicott City, MD 21042",
+    "latitude": 39.2765734,
+    "longitude": -76.8270611,
+    "rating": 5,
+    "ratingCount": 53,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.cforthodontics.com/ellicott-city-office-location",
+    "phoneNumber": "(410) 916-5685",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "8 AM–4:30 AM",
+        "Wednesday": "8 AM–4:30 AM"
+    },
+    "bookingLinks": [
+        "https://consultation.cforthodontics.com/newpatient/office/EllicottCity-Baltimore?rwg_token=AE37R_gvii-4udni2jZYFj2kusszWJe3HT3A_2JB8aA4wlTNq7zSYCTE1Y1r9tEIRH6KtBJjPUrpjc8gEkd_80i7bA5-9SvIzqZmgBllcTd8EdqBZjoIaWc%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=k1KMuWDIm3TwCja77IL7sQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=295.82275&pitch=0&thumbfov=100",
+    "cid": "4242691139102738628",
+    "fid": "0x89c821022a7c6139:0x3ae1111cbdea88c4",
+    "placeId": "ChIJOWF8KgIhyIkRxIjqvRwR4To"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Spring Valley Dental Group",
+    "address": "904 E Hwy 50, O'Fallon, IL 62269",
+    "latitude": 38.581441,
+    "longitude": -89.8963399,
+    "rating": 4.9,
+    "ratingCount": 513,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://svdg-ofallon.com/",
+    "phoneNumber": "(618) 632-8471",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwnIbsRujsHOyHQ1MHGd0UnhjkvB-pLsf5N9ULg6BR3euF0nVpwy2HBwIdzHqSIruwW__vzcHuf0-qf8jljXkRez-oefERjDDlI83KvN1v6voY8lslXTqIkdY_tBv7NWt1vO8Kkrg4WSM",
+    "cid": "17464791833192136844",
+    "fid": "0x8876068fc5e0a39f:0xf25f67a3cd8f808c",
+    "placeId": "ChIJn6PgxY8GdogRjICPzaNnX_I"
+}

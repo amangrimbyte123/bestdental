@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Mangia e Bevi, Ristorante Italiano",
+    "address": "Fingerboard Rd, Frederick, MD 21704",
+    "latitude": 39.3240324,
+    "longitude": -77.348435,
+    "rating": 4.4,
+    "ratingCount": 613,
+    "priceLevel": "$20–30",
+    "type": "Italian restaurant",
+    "types": [
+        "Italian restaurant",
+        "Family restaurant",
+        "Pizza restaurant"
+    ],
+    "website": "http://www.mangiaebevi.us/",
+    "phoneNumber": "(301) 874-0338",
+    "description": "Upscale eatery offering traditional takes on Italian pastas, meats & parmigiana dishes.",
+    "openingHours": {
+        "Tuesday": "12–9 PM",
+        "Wednesday": "12–9 PM",
+        "Thursday": "12–9 PM",
+        "Friday": "12–9 PM",
+        "Saturday": "12–9 PM",
+        "Sunday": "12–9 PM",
+        "Monday": "12–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwCB7eltPe29TIAhkelnjX6J6vmj5lzfbDm5taX2C0mkaVc8L4fblMk0Iglt0HcdUP23X2-p9Wm1dD1jmyFOd2vrG262vmf5Gqhizv6Zjoh8hLs46nTTUbeXc6nwMw74J59dyc",
+    "cid": "16604548573157174876",
+    "fid": "0x89c9d8517bdaddf3:0xe66f34f3dec0ae5c",
+    "placeId": "ChIJ893ae1HYyYkRXK7A3vM0b-Y"
+}

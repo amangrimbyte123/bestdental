@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Rule Dentistry",
+    "address": "6475 Washington St Suite 101, Gurnee, IL 60031",
+    "latitude": 42.3635751,
+    "longitude": -87.9618043,
+    "rating": 4.9,
+    "ratingCount": 514,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.ruledds.com/",
+    "phoneNumber": "(847) 662-7717",
+    "openingHours": {
+        "Thursday": "8:30 AM–1 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–1 PM, 2–5 PM",
+        "Tuesday": "8:30 AM–1 PM, 2–5 PM",
+        "Wednesday": "8:30 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://link.roadsideconnect.io/widget/form/m2Uc0mVCEoUTBQTYWPSM"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWloB_Akpjhxr5f9bfQlKj_lMTNJUYTz8y1agCcOhotnLC8n8KaxDND5CNo4U2Y-8bxrVhwnCsfybEFVXUcG3yIgdYMDg9Dqki3RCV5uysf9L_2wHj__8uMPGhDbrCHfL5aukHLOfQ",
+    "cid": "12356733923263812210",
+    "fid": "0x880f91c59fb7de07:0xab7bf008d0289272",
+    "placeId": "ChIJB963n8WRD4gRcpIo0Ajwe6s"
+}

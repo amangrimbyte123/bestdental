@@ -1,0 +1,39 @@
+{
+    "position": 4,
+    "title": "Bayview Hill Dental Centre",
+    "address": "1595 16th Ave Ste 101, Richmond Hill, ON L4B 3N9, Canada",
+    "latitude": 43.862710799999995,
+    "longitude": -79.3835089,
+    "rating": 4.8,
+    "ratingCount": 337,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.bayviewhilldental.com/",
+    "phoneNumber": "+1 905-884-4094",
+    "openingHours": {
+        "Thursday": "7:30 AM–9 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8:30 AM–4:30 PM",
+        "Sunday": "8:30 AM–4 PM",
+        "Monday": "8 AM–9 PM",
+        "Tuesday": "7:30 AM–9 PM",
+        "Wednesday": "8 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.bayviewhilldental.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6ro7X6OYol9Xe7ZuoRGdRRoHX3MHpw63wbmKXR0EEw4LTTM1esL01Vb5JU8SfzpSTx3WPUeSSTO2r00PzhqzhRIhF2Zol3xUpmyr7fX3jCFW1td1KfYz59ivuCgJdvanCs1cA",
+    "cid": "3018605286484325951",
+    "fid": "0x882b2afb9aa3a8ef:0x29e43d83ca03b63f",
+    "placeId": "ChIJ76ijmvsqK4gRP7YDyoM95Ck"
+}

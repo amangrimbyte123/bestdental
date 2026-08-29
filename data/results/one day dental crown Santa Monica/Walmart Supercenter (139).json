@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "3721 Navarre Ave, Oregon, OH 43616",
+    "latitude": 41.6397534,
+    "longitude": -83.4593534,
+    "rating": 3.9,
+    "ratingCount": 5853,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5029-oregon-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 698-2034",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmoOXfp9dqpQ9k4zUNG_6ebzpThvziSXR5DNPc00L2V-jhnv1YB92xdjW1Fqfj_6_z0mYf7pVb7G0WfbX9mom8ZtP2tR-uZ3qs00wY5sPiXN_Qa2Gz25nVNAAhdOED7M9dNSNB",
+    "cid": "1604762845088894915",
+    "fid": "0x883b848c01d00eaf:0x1645434e2244cfc3",
+    "placeId": "ChIJrw7QAYyEO4gRw89EIk5DRRY"
+}

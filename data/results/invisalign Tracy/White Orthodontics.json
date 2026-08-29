@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "White Orthodontics",
+    "address": "1800 Midland Rd Suite A, Saginaw, MI 48638",
+    "latitude": 43.4340019,
+    "longitude": -84.0440368,
+    "rating": 5,
+    "ratingCount": 693,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://white-ortho.com/",
+    "phoneNumber": "(989) 799-1410",
+    "openingHours": {
+        "Thursday": "7:40 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.white-ortho.com/?schedule_consultation=true"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIXwlYhEpJZmx6pGSC2ppjJEhQxzNT6GuUF_0MVy596byoaEHk1e7480K26dHGPAvOD0fNJn0mxBEv4wkx2l2-Mg4mY7k2w_F-_1Z3acTVk2iQg5wBGEkrQ3CFfk78HwVQqG--bQ",
+    "cid": "897690427860559617",
+    "fid": "0x8823c3bbbe5e1493:0xc753cb01ee5a701",
+    "placeId": "ChIJkxRevrvDI4gRAaflHrA8dQw"
+}

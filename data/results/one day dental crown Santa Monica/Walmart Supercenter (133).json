@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "50 Newberry Pkwy, Etters, PA 17319",
+    "latitude": 40.1496409,
+    "longitude": -76.8132691,
+    "rating": 4,
+    "ratingCount": 3385,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4404-etters-pa/?veh=seo_loc",
+    "phoneNumber": "(717) 932-4384",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmOw0q8DuelWXADO91pbU_Bjb8RfIJi-f8gdSL-EgtmncPv_VvULCSzCAr_wQt01fqwdlSs4-MoQUWZhsKu4tp7hj2f0MoFAnyZeiDNmEB_p8n4RtkLt5BvCYr4zXECbjRMhHaYmTtdVKzv",
+    "cid": "17441478275024979932",
+    "fid": "0x89c894d136223bfb:0xf20c94150c8e87dc",
+    "placeId": "ChIJ-zsiNtGUyIkR3IeODBWUDPI"
+}

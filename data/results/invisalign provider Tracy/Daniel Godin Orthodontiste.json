@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Daniel Godin Orthodontiste",
+    "address": "1650 Chem. de Saint-Jean #201, La Prairie, Quebec J5R 0J1, Canada",
+    "latitude": 45.408086,
+    "longitude": -73.47179109999999,
+    "rating": 4.4,
+    "ratingCount": 113,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.lesorthodontistes.ca/",
+    "phoneNumber": "+1 450-444-3786",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "http://lesorthodontistes.ca/nous-joindre/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8qOzxj2zhu-vfxg7kSTrK7dDhTjh_YxbkoKuW9yK6s0jkvxpGgmR-3eVhw20ESm3YmDMg8fju-TPa94jjtyjWkq5krAPSem31EhrRpXZAYsuDbbYxpVrGkS-cfmgWRSWbkGk",
+    "cid": "5145334898270211408",
+    "fid": "0x4cc90ee93607e539:0x4767e6d42dd10d50",
+    "placeId": "ChIJOeUHNukOyUwRUA3RLdTmZ0c"
+}

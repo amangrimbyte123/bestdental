@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "28402 US-119, South Williamson, KY 41503",
+    "latitude": 37.6588615,
+    "longitude": -82.27105999999999,
+    "rating": 4.1,
+    "ratingCount": 1087,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2548-south-williamson-ky/?veh=seo_loc",
+    "phoneNumber": "(606) 237-0477",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlr7voKzoBTktjZD2d2Q0DtBSKJXa6QFvg_CIBLtZC1Q_S3rkDZ7t_BSgJs5jokUV9JK5Y3wjpncNfauDG2nOKNTRIkCbSv1SKg6gxC-fRvX1UafAWb1W7B-SUd8uEBQE2LylCk7g",
+    "cid": "5453870018844514238",
+    "fid": "0x88457e9252a82223:0x4bb009e2e46157be",
+    "placeId": "ChIJIyKoUpJ-RYgRvldh5OIJsEs"
+}

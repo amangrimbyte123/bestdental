@@ -1,0 +1,29 @@
+{
+    "position": 19,
+    "title": "The Cat Practice",
+    "address": "145 W 24th St 3rd floor, New York, NY 10011",
+    "latitude": 40.744526,
+    "longitude": -73.994045,
+    "rating": 4.7,
+    "ratingCount": 139,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.thecatpractice.com/",
+    "phoneNumber": "(212) 677-1401",
+    "openingHours": {
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–6 PM",
+        "Saturday": "8:30 AM–5 PM",
+        "Sunday": "8:30 AM–3 PM",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzHApboO61F1UqttSwYlwyHTiL0A_eHRDp3dq-3kRF6-S5QI_AURxvYTLpl60Oi76XQtzpj0Bfi9wQANoFkjoTp_FNDzecsxdeMxeYffuZ_AIYxqpTPTsR7NV989a-ETABmg7MSg",
+    "cid": "11840358066506236780",
+    "fid": "0x89c259a3bbf86fc9:0xa45166edb789036c",
+    "placeId": "ChIJyW_4u6NZwokRbAOJt-1mUaQ"
+}

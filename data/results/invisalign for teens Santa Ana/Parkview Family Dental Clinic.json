@@ -1,0 +1,39 @@
+{
+    "position": 6,
+    "title": "Parkview Family Dental Clinic",
+    "address": "600 Fleet St, Toronto, ON M5V 1B7, Canada",
+    "latitude": 43.6367767,
+    "longitude": -79.4001316,
+    "rating": 4.9,
+    "ratingCount": 1300,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.parkviewdentaltoronto.com/",
+    "phoneNumber": "+1 416-640-0484",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://can3.recallmax.com/rsm/request/public/bookOnline/patient/patient.html?a=RPDloRH3Wf9buXjJRa2RT1DAE_01BAbMXO"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPk1FzSv4rKgCWJOdNt2v0Aq9efVua6lLocQSV4dWLsSJetHdaqR4837idff3AkRz7EuyNGcQ-m__HoWUptQIx-AcWAEhAS1pJ5FCC62FINX-nAzLKhYhvKucq8trXEcSxeMNdHX03z0pQ",
+    "cid": "1471376392141627348",
+    "fid": "0x882b35217ff8a4c7:0x146b6108707f5fd4",
+    "placeId": "ChIJx6T4fyE1K4gR1F9_cAhhaxQ"
+}

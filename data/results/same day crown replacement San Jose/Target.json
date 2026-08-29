@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Target",
+    "address": "10490 San Jose Blvd, Jacksonville, FL 32257",
+    "latitude": 30.188162499999997,
+    "longitude": -81.6297956,
+    "rating": 4.2,
+    "ratingCount": 531,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/jacksonville-mandarin/1300",
+    "phoneNumber": "(904) 268-4334",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXjQLgeMrJZtO8hQB4J2tw3AOJI5jple5qXL57kZxjYbqikO5prr7YKuG7l1S3weIlBfFs1IiB3MHMUCGRKGh3wwrNRIY7kjUjZNfoI50euZPoNpuo8Q83Z-UkMQyQUKT1tFqS",
+    "cid": "7028466677932180106",
+    "fid": "0x88e5c93e8b2795b1:0x618a213485d1428a",
+    "placeId": "ChIJsZUniz7J5YgRikLRhTQhimE"
+}

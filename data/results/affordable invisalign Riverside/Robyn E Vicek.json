@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Robyn E Vicek",
+    "address": "10 Riverside Dr, Tiffin, OH 44883",
+    "latitude": 41.1169155,
+    "longitude": -83.1765241,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.vicekorthodontics.com/",
+    "phoneNumber": "(419) 447-9242",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VH6yrXCQKMOjPVnq4MSi0w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=173.91792&pitch=0&thumbfov=100",
+    "cid": "16360157469792589144",
+    "fid": "0x883bdf27c92d0ed1:0xe30af489f870d558",
+    "placeId": "ChIJ0Q4tySffO4gRWNVw-In0CuM"
+}

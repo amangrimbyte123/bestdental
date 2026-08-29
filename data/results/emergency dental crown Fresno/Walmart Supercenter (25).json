@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "308 N Airline Hwy, Gonzales, LA 70737",
+    "latitude": 30.2353335,
+    "longitude": -90.9090915,
+    "rating": 3.8,
+    "ratingCount": 3775,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/532-gonzales-la/?veh=seo_loc",
+    "phoneNumber": "(225) 647-8950",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIgSaI1mNVFhzH1UlXbLh-lVxcRrp3SdINqRuxy0xJah86Y0vSujVNhDob8nm_C-_dZGCdzaBOrZSvYX2dR7_aTguIKJjBcTb6dS5Is3xkDq6Z2ARX1rddkvUFsDljYZbtEz9TRA",
+    "cid": "10059770114565194524",
+    "fid": "0x8626b5f713b2bedf:0x8b9b7b9ec8bfc31c",
+    "placeId": "ChIJ376yE_e1JoYRHMO_yJ57m4s"
+}

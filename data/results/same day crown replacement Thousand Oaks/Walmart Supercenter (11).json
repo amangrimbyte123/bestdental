@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "2204 S 5th St, Leesville, LA 71446",
+    "latitude": 31.1186811,
+    "longitude": -93.27450739999999,
+    "rating": 3.8,
+    "ratingCount": 2941,
+    "type": "Home goods store",
+    "types": [
+        "Home goods store",
+        "Bakery",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/405-leesville-la/?veh=seo_loc",
+    "phoneNumber": "(337) 238-9041",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6WYv_QgKPviWaUDxmgAAYNHbUkgF1O9CaRNQJYJLHdXtMh2DvnpFFyda2J1horeXWeUROrJ1gOcYusoYFv8gwDc6zh5abCf4n2ILWTehpdoXd88UsBkFh_DfTWRiFJVrpOrWeJ-e20twt",
+    "cid": "6662596632670877088",
+    "fid": "0x863a44a5810bde3d:0x5c764c56640fb5a0",
+    "placeId": "ChIJPd4LgaVEOoYRoLUPZFZMdlw"
+}

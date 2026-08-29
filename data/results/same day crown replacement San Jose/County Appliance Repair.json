@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "County Appliance Repair",
+    "latitude": 41.759905499999995,
+    "longitude": -73.79324199999999,
+    "rating": 4.9,
+    "ratingCount": 104,
+    "type": "Appliance repair service",
+    "types": [
+        "Appliance repair service",
+        "Service establishment",
+        "Microwave oven repair service",
+        "Refrigerator repair service",
+        "Small appliance repair service",
+        "Washer & dryer repair service"
+    ],
+    "website": "http://www.countyappliancerepair.net/",
+    "phoneNumber": "+1 845-489-8542",
+    "openingHours": {
+        "Tuesday": "8 am–9 pm",
+        "Wednesday": "8 am–9 pm",
+        "Thursday": "8 am–9 pm",
+        "Friday": "8 am–9 pm",
+        "Saturday": "10 am–3 pm",
+        "Sunday": "Closed",
+        "Monday": "8 am–9 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDjhS6EQRBcDlxW5oyQaopqiPKb-TufnZm4YFwDDq8ZVhTKMPBrKtV1DvmsE3qYadLFtm2rfi8gMGXlAMce2yWpfalVpJrF9CzAXage80gMeidZSoVB1EZWfLtvVMBRR_NN7NIDw",
+    "cid": "8071505924563438739",
+    "fid": "0x89dd15b7f82bedd3:0x7003bfdfac108c93",
+    "placeId": "ChIJ0-0r-LcV3YkRk4wQrN-_A3A"
+}

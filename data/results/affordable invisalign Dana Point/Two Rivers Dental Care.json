@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Two Rivers Dental Care",
+    "address": "14810 Cantrell Rd Ste 150, Little Rock, AR 72223",
+    "latitude": 34.802456,
+    "longitude": -92.4381454,
+    "rating": 4.9,
+    "ratingCount": 649,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist"
+    ],
+    "website": "http://www.tworiversdentalcare.com/",
+    "phoneNumber": "(501) 673-3905",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://tworiversdentalcare.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnP0Wx-XycnUmW1fJ6QPGMETnZ-sKsEKREg6JWQMLA6R0Q9S9YXavSwsESFBJK2Q1bO46EYI8gJ2voiBKob_BPnaphwKGwRh08ymXkzCdu3RoC6mY8qpTGsxVAgd_JeH3wrfwv5cQQBuCFG",
+    "cid": "7050982099306313485",
+    "fid": "0x87d2a05daacc0bdf:0x61da1edc92ca770d",
+    "placeId": "ChIJ3wvMql2g0ocRDXfKktwe2mE"
+}

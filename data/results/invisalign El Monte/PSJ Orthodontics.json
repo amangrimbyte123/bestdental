@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "PSJ Orthodontics",
+    "address": "701 N Main St, Mt Airy, MD 21771",
+    "latitude": 39.3821108,
+    "longitude": -77.1478339,
+    "rating": 5,
+    "ratingCount": 43,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.psjortho.com/",
+    "phoneNumber": "(301) 829-1660",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "12–6 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1XLssn9zbx1QEIbkxgUVrNycB9s_jLSF3KbBDSoupEIR8DuS2ROpbkesjuEoM8FnZHw1wvnzGwNHrq8nnShOScl7MA9bTIeFsFnHqc9tj4FQUP2wWKhd08szVK8XdRXp2B80p0IOg_GA",
+    "cid": "13267702373350254937",
+    "fid": "0x89c82c5632c54a93:0xb820590365262959",
+    "placeId": "ChIJk0rFMlYsyIkRWSkmZQNZILg"
+}

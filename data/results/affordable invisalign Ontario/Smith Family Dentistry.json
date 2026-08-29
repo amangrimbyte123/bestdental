@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Smith Family Dentistry",
+    "address": "27 Church St, St. Catharines, ON L2R 3B7, Canada",
+    "latitude": 43.1583373,
+    "longitude": -79.2489694,
+    "rating": 4.8,
+    "ratingCount": 157,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.smithdental.ca/",
+    "phoneNumber": "+1 905-684-2353",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZPOP2hbH4-EBenAd6_B-BIJJeulnFJ3dAOIkDbkvWI7nvRKxTdx470tBDacGH3ZX_IKxO4losjCXPUrTocFzBHqXubDZm3-8fO1PVGdvsCmfGcn4Y3YIrTBSLbslDlMlC8yfO",
+    "cid": "5741265267999942921",
+    "fid": "0x89d351b244f1f487:0x4fad1257bc6ca909",
+    "placeId": "ChIJh_TxRLJR04kRCalsvFcSrU8"
+}

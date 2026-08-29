@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Dr Massoumi & Dr Guerette",
+    "address": "80 Shunpike Rd Suite 201, Cromwell, CT 06416",
+    "latitude": 41.6094344,
+    "longitude": -72.6752078,
+    "rating": 5,
+    "ratingCount": 878,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "https://smiledrs.com/",
+    "phoneNumber": "(860) 635-4666",
+    "openingHours": {
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–8:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://smiledrs.com/request-online-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWvVtwDWpnyi4gwf4WOVZ3C8B25DuBrhGpZzBeNgc9jfjP_R8Dkv5vf8EPqgRRoqOu1AcM3x9TGY0nlc0bWxWX20DI0uYqtyGcTVh_1KrY4akgfL_bDMqkbJdwMdGDk-HgDDkRTubdru7V",
+    "cid": "17935254137646693372",
+    "fid": "0x89e64b651435b02b:0xf8e6d29cf6c93bfc",
+    "placeId": "ChIJK7A1FGVL5okR_DvJ9pzS5vg"
+}

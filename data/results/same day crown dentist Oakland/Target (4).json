@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "13047 Fair Lakes Shopping Center, Fairfax, VA 22033",
+    "latitude": 38.8551875,
+    "longitude": -77.3928684,
+    "rating": 3.9,
+    "ratingCount": 608,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/fair-lakes/1341",
+    "phoneNumber": "(703) 449-7100",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7YZ9z8nTocqRegflEuskg5xkZ6wRiSXhvWvSGfFGEspX2TtRSmLNl0uG9scJyNIFuwc-S6aqKOkdHNH8Qm1PFCLHW7dVrKCXiHLEgtz5vBqne-1Utr-ce-OSTaK8b_mUVlurdHJ9cl82L",
+    "cid": "10779107197349842112",
+    "fid": "0x89b6459123eed65d:0x959714e2c5e4ccc0",
+    "placeId": "ChIJXdbuI5FFtokRwMzkxeIUl5U"
+}

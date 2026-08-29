@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Dental 360 - Clark",
+    "address": "6720 N Clark St, Chicago, IL 60626",
+    "latitude": 42.0042384,
+    "longitude": -87.6731578,
+    "rating": 4.2,
+    "ratingCount": 357,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://dental360usa.com/",
+    "phoneNumber": "(773) 338-8470",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkESwGw7HR4fHVF4i8IYREQufDbbmiurKlu2G7AvTEv9foIPwpAAirZQ0a6Nx83YXIMtiOV0TKJWCqAo4vb-4-3sKsxI0hkRLoMkjfTFMU3gQBxGVnFb0SWph1NLzPwwGJLEnMEbQ",
+    "cid": "7442782587301066045",
+    "fid": "0x880fd1ba1e8f7bdd:0x674a1354608af53d",
+    "placeId": "ChIJ3XuPHrrRD4gRPfWKYFQTSmc"
+}

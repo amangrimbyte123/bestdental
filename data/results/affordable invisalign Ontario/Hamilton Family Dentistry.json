@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Hamilton Family Dentistry",
+    "address": "1439 Upper Ottawa St Unit 6, Hamilton, ON L8W 3J6, Canada",
+    "latitude": 43.1969651,
+    "longitude": -79.8405654,
+    "rating": 4.8,
+    "ratingCount": 43,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://hamiltonfamilydentistry.ca/",
+    "phoneNumber": "+1 905-528-4100",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gZ7PwdYvygf1ceiT4nR8yw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=86.95194&pitch=0&thumbfov=100",
+    "cid": "13600021916700704626",
+    "fid": "0x882c9a1a9c6aaa99:0xbcbcfbe09278ff72",
+    "placeId": "ChIJmapqnBqaLIgRcv94kuD7vLw"
+}

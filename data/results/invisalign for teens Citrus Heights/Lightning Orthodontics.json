@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Lightning Orthodontics",
+    "address": "24795 FL-54, Lutz, FL 33559",
+    "latitude": 28.186433899999997,
+    "longitude": -82.4061463,
+    "rating": 5,
+    "ratingCount": 305,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.lightningorthodontics.com/",
+    "phoneNumber": "(813) 386-2239",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://leads.greyfinch.com/bf252909-b485-424b-9f48-cb8b53890152"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkMaZatlMStXn1Qgu7v8JmkZ9hHFJe5XhAi-NSZ6-JNXNcxp6gTEhz5dqSJ4ohU1FjN-HVLG4qK9gUHmhpOdvKBeXH--e9PLF66QGnQ2Sm5kVS2Aoz1i6prkp1M8l4amEigNxR3inVMWG2w",
+    "cid": "15010907782747071724",
+    "fid": "0x88c2bb308f64b46d:0xd0517518e2c924ec",
+    "placeId": "ChIJbbRkjzC7wogR7CTJ4hh1UdA"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Pleasantville Smiles",
+    "address": "106 Washington Ave, Pleasantville, NY 10570",
+    "latitude": 41.137231199999995,
+    "longitude": -73.7922191,
+    "rating": 5,
+    "ratingCount": 116,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://pleasantvillesmiles.com/",
+    "phoneNumber": "(914) 747-0907",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://pleasantvillesmiles.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=F-LaNxSmjh2b2LVjWEyrLw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=278.97617&pitch=0&thumbfov=100",
+    "cid": "1033894960913807824",
+    "fid": "0x89c2bee237dc12eb:0xe5921fd385579d0",
+    "placeId": "ChIJ6xLcN-K-wokR0HlVOP0hWQ4"
+}

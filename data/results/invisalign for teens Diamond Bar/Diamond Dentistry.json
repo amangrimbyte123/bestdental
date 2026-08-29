@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Diamond Dentistry",
+    "address": "7800 SW 87th Ave STE A-115, Miami, FL 33173",
+    "latitude": 25.6962713,
+    "longitude": -80.3353669,
+    "rating": 4.9,
+    "ratingCount": 125,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://diamonddentistrymiami.com/",
+    "phoneNumber": "(305) 274-7474",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZEOm7eESQ8g0H9SqnEnOVKJKN43LX9lsJ5MWh37gQZLFdT_ezA8JbcXryC1cUfP_0STnqyhyu_cQzae50IKzq-LJwfjTo6vSRHqlEcgg2FJdQLh4Fkn9WiHJcYQDGWWEs44z0jA",
+    "cid": "16915393720922518124",
+    "fid": "0x88d9c76d117f92ef:0xeabf8cf7b375b26c",
+    "placeId": "ChIJ75J_EW3H2YgRbLJ1s_eMv-o"
+}

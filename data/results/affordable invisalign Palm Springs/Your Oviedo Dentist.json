@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "Your Oviedo Dentist",
+    "address": "425 Tutus Point, Oviedo, FL 32765",
+    "latitude": 28.6631322,
+    "longitude": -81.2015425,
+    "rating": 4.8,
+    "ratingCount": 2117,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.youroviedodentist.com/",
+    "phoneNumber": "(407) 901-5138",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/9fcc81bcedb547ec88cc4135b0a1a58a/Schedule-Now/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2sLm8rlxe-QkKXBNENlEJ2U2k4jPBrFRultSWmCInrt6ijSbjADPL5G3BBDNdygTtQkzjIvUIWdEsg0z57e7_02zf0RuTDfaQg6f203CKedHNtEiNeZ1axW57QJtvPD3k2dKXpoy7R0Ny",
+    "cid": "9090135456549001962",
+    "fid": "0x88e7699c299f1813:0x7e26a6093fc95aea",
+    "placeId": "ChIJExifKZxp54gR6lrJPwmmJn4"
+}

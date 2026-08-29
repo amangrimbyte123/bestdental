@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "6600 Richmond Hwy, Alexandria, VA 22306",
+    "latitude": 38.7754397,
+    "longitude": -77.0828878,
+    "rating": 4,
+    "ratingCount": 884,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/alexandria-hybla-valley/1533",
+    "phoneNumber": "(703) 253-0018",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQTefcNmQB4XHkL5Ol8bRQgmmTu2JahFcgI88uGmPa2Wl7MUIxIsvDmFZdfWBaME36cuWSMRF426_f34tqd5u3XjOePKzml7GbUSOMG1_EtmJmpMziOPmELR6FS4zbpt8PjDaMnWXCke8i",
+    "cid": "14892066896988371266",
+    "fid": "0x89b7ad5f96d5932f:0xceab3ff0f6587942",
+    "placeId": "ChIJL5PVll-tt4kRQnlY9vA_q84"
+}

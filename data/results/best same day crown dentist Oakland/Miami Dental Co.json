@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Miami Dental Co",
+    "address": "2701 W Oakland Park Blvd Ste 205B, Fort Lauderdale, FL 33311",
+    "latitude": 26.1658851,
+    "longitude": -80.1794419,
+    "rating": 4.8,
+    "ratingCount": 197,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.miamidental.co/",
+    "phoneNumber": "(754) 247-2759",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.miamidental.co/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7jOcDpZ6ULUMnbNk0vc4-56avnVmU87G-M5cLEZZcubvGBjhc3YBJXUeRbjxXxEGwA7LzBeZUp3puRBdxIMM36f7kJAP0k5SlTVz-kYYpxTxi-UAgOqZqsuQ2T4-t3E9ZifzK9g",
+    "cid": "10222015951397919630",
+    "fid": "0x88d9010a72fce717:0x8ddbe55967731b8e",
+    "placeId": "ChIJF-f8cgoB2YgRjhtzZ1nl240"
+}

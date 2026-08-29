@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Dr. Alison S. Zuccala, DDS",
+    "address": "227 Thorn Ave Bldg B, Orchard Park, NY 14127",
+    "latitude": 42.7619628,
+    "longitude": -78.7529373,
+    "rating": 5,
+    "ratingCount": 59,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.zuccalaorthodontics.com/",
+    "phoneNumber": "(716) 662-6023",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WpiKoAr8_wPTkrnrsvBsqA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=152.52643&pitch=0&thumbfov=100",
+    "cid": "3972341997381585419",
+    "fid": "0x89d30606b76c6baf:0x37209800104b8a0b",
+    "placeId": "ChIJr2tstwYG04kRC4pLEACYIDc"
+}

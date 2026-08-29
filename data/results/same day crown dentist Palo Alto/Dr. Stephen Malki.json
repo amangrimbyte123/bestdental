@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Dr. Stephen Malki",
+    "address": "111 Kinderkamack Rd, River Edge, NJ 07661",
+    "latitude": 40.911511399999995,
+    "longitude": -74.0365012,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.malkidental.com/",
+    "phoneNumber": "(201) 646-0800",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjPA0nDDO3w1Y_wgWe0rrv5LOv177rg2gn8y-c5gHE1D4wwT69ogdy9C7DCZA7jePWAezWKZVpIhBlZmeOEd10c04xJPjsknYlDpEsmjhW3Sp7w1TiIV99NWKsAHgSi-7B9hKg",
+    "cid": "17484127612432410507",
+    "fid": "0x89c2fa7a1a44f4bf:0xf2a4196dbaa1e78b",
+    "placeId": "ChIJv_REGnr6wokRi-ehum0ZpPI"
+}

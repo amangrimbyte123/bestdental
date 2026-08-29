@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Harbour Dental Centre",
+    "address": "12 Yonge St #8, Toronto, ON M5E 1Z9, Canada",
+    "latitude": 43.6429054,
+    "longitude": -79.3758958,
+    "rating": 4.8,
+    "ratingCount": 603,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://dentalcentres.com/",
+    "phoneNumber": "+1 416-214-9119",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentalcentres.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvf3rpmjWb2szmLYn2PrVIrTMkZYAYYGN8-4XRWnF8_qCvLn08zVjhKZNh-PKHW3FipznY4o1rj5IBEtkx4u082vYH984Ao5_5glh7CtFG63vPj6DWIHiU9qdU2c-LVWZ2wDUtYwApscRS",
+    "cid": "12674532727860880830",
+    "fid": "0x89d4cb2b94e97627:0xafe4fc5d0a35e5be",
+    "placeId": "ChIJJ3bplCvL1IkRvuU1Cl385K8"
+}

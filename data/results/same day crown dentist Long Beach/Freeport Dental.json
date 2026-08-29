@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Freeport Dental",
+    "address": "1450 S West Ave, Freeport, IL 61032",
+    "latitude": 42.2841709,
+    "longitude": -89.632059,
+    "rating": 4.6,
+    "ratingCount": 536,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.freeportdental.net/",
+    "phoneNumber": "(815) 656-4060",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC2000000000454&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTy4LI4fBPvRsFL2AhEYJSI_1Gmk321ifWydOOpiu4N9WKqZpf9R1_ZlLNxhGmFx9QMqQ5abtn3sy4D936MTr9emCqpSTkwxbZGjhJC-pjL75BHlod5NV2sAfuBjn8J3bocJLc",
+    "cid": "17910417236409448747",
+    "fid": "0x88086bd0892f7ef5:0xf88e95954337f92b",
+    "placeId": "ChIJ9X4vidBrCIgRK_k3Q5WVjvg"
+}

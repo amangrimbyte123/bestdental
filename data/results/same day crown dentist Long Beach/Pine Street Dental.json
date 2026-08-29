@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Pine Street Dental",
+    "address": "364 S Pine St Unit A101, Spartanburg, SC 29302",
+    "latitude": 34.9462678,
+    "longitude": -81.9152215,
+    "rating": 5,
+    "ratingCount": 235,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://pinestdentalsc.com/",
+    "phoneNumber": "(864) 582-5000",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktrTig9VoZQ8XWlXbMRIh7FTxjnYA2pvKFjEln89O_HbN3leIx-pt1MXSWZwkq5uqya4tino4G09qMJq549gnEWaagICHfUIY0r5K6aROGG8IyXPzMQTV8wX53LyQogcQS4qNp",
+    "cid": "3254012021925576437",
+    "fid": "0x8857758753b8b943:0x2d2892b185b97ef5",
+    "placeId": "ChIJQ7m4U4d1V4gR9X65hbGSKC0"
+}

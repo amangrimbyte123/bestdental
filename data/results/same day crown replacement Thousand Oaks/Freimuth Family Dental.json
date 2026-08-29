@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Freimuth Family Dental",
+    "address": "2509 SE 17 St, Ocala, FL 34471",
+    "latitude": 29.1719804,
+    "longitude": -82.1028463,
+    "rating": 3.9,
+    "ratingCount": 16,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(352) 732-5646",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnY8iDTytyevo3pgNmFgtWgUvSlwAkRE67XYEeQu23PqCsj-m1H07aZ2A4_jpP5Sh-Ta0YPv_BcEjG4YgaNJyFkKD3HesCaRHqWs3Yu-tWjsDHuiToaSpMFvcL-lPNrMYolUlXq3zD1FDI",
+    "cid": "107408700895370536",
+    "fid": "0x88e7d339c9d07829:0x17d97a4f6a79d28",
+    "placeId": "ChIJKXjQyTnT54gRKJ2n9qSXfQE"
+}

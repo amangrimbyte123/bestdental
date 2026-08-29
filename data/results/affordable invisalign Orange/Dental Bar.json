@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Dental Bar",
+    "address": "99 Canal Center Plaza Ste 505, Alexandria, VA 22314",
+    "latitude": 38.8150858,
+    "longitude": -77.03855879999999,
+    "rating": 5,
+    "ratingCount": 833,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.dentbar.com/",
+    "phoneNumber": "(703) 214-7748",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/dentalbar/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmN-Goc_pUCrabrav9WqOALeBnVsnlWcx7PNjy6ChmRpaAtfCqF5LwHR0YaemdWs4canR5HUWIfF_jSfnaGUOdCVWyMz6Zb4dUgWCsFpTehnUImzPTBzC9WP91lWYszBtobttUVAw",
+    "cid": "8312607340129768613",
+    "fid": "0x89b7b0e85cafffff:0x735c505571bd54a5",
+    "placeId": "ChIJ__-vXOiwt4kRpVS9cVVQXHM"
+}

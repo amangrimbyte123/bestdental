@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Collingwood Dentistry",
+    "address": "54 Third St, Collingwood, ON L9Y 1K3, Canada",
+    "latitude": 44.4985989,
+    "longitude": -80.2178758,
+    "rating": 4.6,
+    "ratingCount": 157,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://collingwooddentistry.ca/",
+    "phoneNumber": "+1 705-293-7700",
+    "openingHours": {
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://collingwooddentistry.ca/contact-collingwood-dentistry/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBEyF1vl7cajUha5ltfEfEtFb2UjWldJOgBQ6V6fhux8qpyjfJoJDU1LOBWB-Go6yLeWXKcRysxtFwSAcxtMvxjfk3ng70iWaU_gOIsPBSk9mmWaEe_YHSZsEL0mvhccXjj7Xt6YyDJXo",
+    "cid": "7054117873596631382",
+    "fid": "0x882a7bdb003e08d9:0x61e542d4eb760956",
+    "placeId": "ChIJ2Qg-ANt7KogRVgl269RC5WE"
+}

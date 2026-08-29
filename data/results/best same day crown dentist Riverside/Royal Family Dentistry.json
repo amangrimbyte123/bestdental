@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Royal Family Dentistry",
+    "address": "3610 N Briarwood Ln, Muncie, IN 47304",
+    "latitude": 40.222265,
+    "longitude": -85.42777,
+    "rating": 4.9,
+    "ratingCount": 242,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.royalfamilydentist.com/?utm_campaign=gmb",
+    "phoneNumber": "(765) 289-1578",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://yapiapp.io/v2/sched/ap/?guid=2227752a-5497-4b96-a69b-1ad7b35c34d1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5u0gWrvEkHCKiXXDCkcEn9HkcoWTROlAJqlDE9BE5rhdm2vI20jxyr0Ov-7-6GE71_k0OQWaLWbo87PNJTuHswMjGswbvfvur14x16pZWBQQzed0kX7VNe3x_unRyzyWkaQ_k",
+    "cid": "4367566834788308169",
+    "fid": "0x881517fccf4d4959:0x3c9cb6e5585594c9",
+    "placeId": "ChIJWUlNz_wXFYgRyZRVWOW2nDw"
+}

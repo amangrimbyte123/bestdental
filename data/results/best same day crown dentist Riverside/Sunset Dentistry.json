@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Sunset Dentistry",
+    "address": "6280 FL-986 #404, South Miami, FL 33143",
+    "latitude": 25.7034733,
+    "longitude": -80.2951932,
+    "rating": 5,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sunsetdentistry.com/",
+    "phoneNumber": "(305) 661-7810",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Mi9IMuu5gCzz8e1ThA-Grw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=231.04016&pitch=0&thumbfov=100",
+    "cid": "8647092437111808665",
+    "fid": "0x88d9c7edbbf22e57:0x7800a4c1de042299",
+    "placeId": "ChIJVy7yu-3H2YgRmSIE3sGkAHg"
+}

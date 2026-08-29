@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "The Smile Center of Mount Holly",
+    "address": "176 Madison Ave #1, Mt Holly, NJ 08060",
+    "latitude": 39.9858,
+    "longitude": -74.79611229999999,
+    "rating": 4.9,
+    "ratingCount": 284,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.thesmilecenterofnj.com/",
+    "phoneNumber": "(609) 267-2396",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/smile-center-of-new-jersey?location_id=7123&rwg_token=AE37R_i-ZsR3FXiTbGpbApb5cb8kizAPNHXBhFDxV_RHcpLxutlbClCKezoKRgd-QVRBbeWScGUrkXIHOruYJpEWuM3IPiarZg%3D%3D",
+        "https://www.thesmilecenterofnj.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkveTU3dPXQnQDRZOgqa194xtM5sbVA0zf_GOzKc-3xjCI_zH40K-ImquIaqZAkBISiXoZsqRBV9RNvyxUo7UZ7HdV-JNTnSnJPbDR8zMEDoPAqzloIIvMzsE-PQtwANId-AW5EqQ",
+    "cid": "9607695993560706032",
+    "fid": "0x89c148647694a6d7:0x8555649a36212bf0",
+    "placeId": "ChIJ16aUdmRIwYkR8CshNppkVYU"
+}

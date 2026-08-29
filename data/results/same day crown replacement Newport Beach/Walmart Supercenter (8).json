@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "475 Crockett Trce Dr, Morristown, TN 37813",
+    "latitude": 36.2137392,
+    "longitude": -83.2549497,
+    "rating": 4,
+    "ratingCount": 5347,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/685-morristown-tn/?veh=seo_loc",
+    "phoneNumber": "(423) 587-0495",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm46CznPLCYJhNMBhgAPMWGrQtB6GAEdlreFkquIVPR1xIgdCkau0SxXY-F7d8MEZnxfXwN2doBZgm3sKKhSi8iC-djzk9QJMGEycUwcHfgS-cjpWHvKdCT5raxo2jUsAwr3c1CZQ",
+    "cid": "11579664159631485889",
+    "fid": "0x885b97d073a76271:0xa0b33b3395282bc1",
+    "placeId": "ChIJcWKnc9CXW4gRwSsolTM7s6A"
+}

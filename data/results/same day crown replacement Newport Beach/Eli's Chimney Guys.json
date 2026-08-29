@@ -1,0 +1,30 @@
+{
+    "position": 11,
+    "title": "Eli's Chimney Guys",
+    "address": "809 Live Oak Dr, Chesapeake, VA 23320",
+    "latitude": 36.795782599999995,
+    "longitude": -76.2322938,
+    "rating": 4.4,
+    "ratingCount": 47,
+    "type": "Chimney sweep",
+    "types": [
+        "Chimney sweep",
+        "Air duct cleaning service",
+        "Gutter cleaning service"
+    ],
+    "website": "http://www.elischimneyguys.com/",
+    "phoneNumber": "(757) 222-0606",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=28BOgiADZhzcyksolMVrLg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=15.504519&pitch=0&thumbfov=100",
+    "cid": "3073367408480036054",
+    "fid": "0x89babd03956a5d3d:0x2aa6cb5fe6b724d6",
+    "placeId": "ChIJPV1qlQO9uokR1iS35l_Lpio"
+}

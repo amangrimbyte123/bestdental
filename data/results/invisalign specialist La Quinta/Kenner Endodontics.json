@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Kenner Endodontics.",
+    "address": "2301 Williams Blvd # B, Kenner, LA 70062",
+    "latitude": 29.9981364,
+    "longitude": -90.2416918,
+    "rating": 4,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(504) 466-3353",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "Closed",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PaqiCOqUFhjn5BXeh5HYog&cb_client=search.gws-prod.gps&w=80&h=92&yaw=305.28976&pitch=0&thumbfov=100",
+    "cid": "16088181194580110547",
+    "fid": "0x8620b73f84c89893:0xdf44b38ec1112cd3",
+    "placeId": "ChIJk5jIhD-3IIYR0ywRwY6zRN8"
+}

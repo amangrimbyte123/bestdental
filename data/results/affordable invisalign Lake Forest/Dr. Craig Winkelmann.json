@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Dr. Craig Winkelmann",
+    "address": "1001 Stadium Dr Ste 120, Wake Forest, NC 27587",
+    "latitude": 35.9896998,
+    "longitude": -78.5279998,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.wakeforestdentalarts.com/",
+    "phoneNumber": "(919) 570-9100",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ctE9boM3SZwYjbK0m8wwKQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=257.36343&pitch=0&thumbfov=100",
+    "cid": "10119014127617932700",
+    "fid": "0x89ac510cb4baefa7:0x8c6df5bc79d37d9c",
+    "placeId": "ChIJp--6tAxRrIkRnH3Tebz1bYw"
+}

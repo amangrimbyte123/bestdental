@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Davis Orthodontics",
+    "address": "6709 White Horse Rd, Greenville, SC 29611",
+    "latitude": 34.8702593,
+    "longitude": -82.4673924,
+    "rating": 5,
+    "ratingCount": 34,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.davisorthodontics.com/location/berea",
+    "phoneNumber": "(864) 990-0385",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://davisorthodontics.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9YcK_Uoe2kAIMD3Gas9cfT9WX6si-3R06ynnVuCnxYRchNIdSQ9k8vOJYdTC-VRRBO4_iIfGAnk8agOGXu7fABpzC8GvS6JrICfJ5kuTjtGLYV7tbmtyUDyIMJc3HRJEbXoWH",
+    "cid": "4512773799097539736",
+    "fid": "0x8858317324af7d03:0x3ea097dc4ee61c98",
+    "placeId": "ChIJA32vJHMxWIgRmBzmTtyXoD4"
+}

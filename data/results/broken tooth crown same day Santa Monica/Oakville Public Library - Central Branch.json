@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Oakville Public Library - Central Branch",
+    "address": "120 Navy St, Oakville, ON L6J 2Z4, Canada",
+    "latitude": 43.4439309,
+    "longitude": -79.670914,
+    "rating": 4.7,
+    "ratingCount": 166,
+    "type": "Public library",
+    "types": [
+        "Public library"
+    ],
+    "website": "https://www.opl.ca/",
+    "phoneNumber": "+1 905-815-2042",
+    "openingHours": {
+        "Tuesday": "9:30 AM–8 PM",
+        "Wednesday": "9:30 AM–8 PM",
+        "Thursday": "9:30 AM–8 PM",
+        "Friday": "9:30 AM–5 PM",
+        "Saturday": "9:30 AM–5 PM",
+        "Sunday": "1–5 PM",
+        "Monday": "9:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://opl.libnet.info/v/assets/14"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxByVKQwYaVSEimmYSYx1uS7KKAHSDR8phWhlTgYmXnxOSHETCOswTAbiJZNNBoCEZTyx_FhpZ_6BWjv3HrhTDirH0rOemGrI2hhi8rE5dudcGevTpHnRcY3PQWoj9XEt5uUQY",
+    "cid": "196524999697597007",
+    "fid": "0x882b5c8ceb23e87f:0x2ba32722c75824f",
+    "placeId": "ChIJf-gj64xcK4gRT4J1LHIyugI"
+}

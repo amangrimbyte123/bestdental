@@ -1,0 +1,41 @@
+{
+    "position": 6,
+    "title": "ASAP Total Dental Care",
+    "address": "11362 San Jose Blvd Ste 7, Jacksonville, FL 32223",
+    "latitude": 30.167722899999998,
+    "longitude": -81.63274849999999,
+    "rating": 4.8,
+    "ratingCount": 466,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.asapdentalcare.com/",
+    "phoneNumber": "(904) 998-1555",
+    "openingHours": {
+        "Thursday": "12–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "12–7 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.asapdentalcare.com/contact-us/",
+        "https://flexbook.me/asapmand?rwg_token=AE37R_jGWOeu1FfeuXXXEHcDqrwI5JuNC7i-O53tz3joFIuBBT1X-Gp1u0YU8ysw7VZghdem-5Z0RwpPXm9ugm1DX0NbKT-QkQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpErcWuVS6H4WKsuyGdZATIG5zhaMaDFRAQ0YDmjpQuTab_Jz9iKT7Cxrzv6blIOEH36hyY-_OarwQ9MdhZattwu7oenl_sVqlmVJadFDrsFCJ1MDnk0SGM-SFX3vCpbXMM_8Amw",
+    "cid": "5529192772441345745",
+    "fid": "0x88e5ceccb8106309:0x4cbba38818060ed1",
+    "placeId": "ChIJCWMQuMzO5YgR0Q4GGIiju0w"
+}

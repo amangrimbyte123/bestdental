@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Crystal Smiles",
+    "address": "3506 Medical Dr # A, Columbia, SC 29203",
+    "latitude": 34.0313932,
+    "longitude": -81.0360319,
+    "rating": 4.6,
+    "ratingCount": 58,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.crystalsmilesdentalcenter.com/contact-us/",
+    "phoneNumber": "(803) 256-2333",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SqD8FkYvHh5g76cgJ8UdeA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=198.35815&pitch=0&thumbfov=100",
+    "cid": "1889847129170913934",
+    "fid": "0x88f8a52c12255bdd:0x1a3a15f37e062a8e",
+    "placeId": "ChIJ3VslEiyl-IgRjioGfvMVOho"
+}

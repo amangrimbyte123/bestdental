@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Mi DENTAL",
+    "address": "1006 Elmhurst Rd, Mt Prospect, IL 60056",
+    "latitude": 42.0471232,
+    "longitude": -87.9422405,
+    "rating": 4.6,
+    "ratingCount": 134,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.midentalclinic.com/",
+    "phoneNumber": "(847) 258-5190",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.midentalclinic.com/",
+        "https://www.zocdoc.com/practice/mi-dental-61116?LocIdent=123674&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_1wU7hZdBME2MEayHVANSUh-lo_chM8WEgogUqbjz-oC-k3xB-entity&rwg_token=AE37R_jA-ZODYage0n-6vpClRAAkhOTVqxg9LfRXbNNsOKxyjX-PGjRdw3NUzhxj7-yHrfv0kPdhYymfgt0Xtw6C56-52t_f29Q7oUxRYQOKBlPF092hW7k%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQrYhMEd73Bi-QvwKx-03ks-8PWEZdUpc__4uoeQNZWqbS32BoeG-9OIPSGKuSfnHQZ0i14Qer1xkSlaYwIAsjqu1qp7LWQr2pzfX9TaPYKMVsWHCA6SfWFXr1xOq6JJJEYqUH",
+    "cid": "9344234533164265352",
+    "fid": "0x880fb15556360353:0x81ad63cccf31af88",
+    "placeId": "ChIJUwM2VlWxD4gRiK8xz8xjrYE"
+}

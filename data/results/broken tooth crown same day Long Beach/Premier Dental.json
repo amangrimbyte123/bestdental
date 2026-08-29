@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Premier Dental",
+    "address": "815 17th St, Vero Beach, FL 32960",
+    "latitude": 27.632362999999998,
+    "longitude": -80.39008199999999,
+    "rating": 4.9,
+    "ratingCount": 320,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.premierdentalvero.com/contact/",
+    "phoneNumber": "(772) 234-5353",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.premierdentalvero.com/lp/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7hy8Sgf-GmQLifoUHkmIUUHCAMCH4FjxN3vueiNUDm7qpNumv_NkevWpbH0goyuJBZdcEhVBx3j9J2_entBlrRzm5F_6sPRzcuaFzw8rplL5t91VkqZ7u5yA-JjKkX6U7jA",
+    "cid": "2126671283634895708",
+    "fid": "0x88de5952504224a7:0x1d837443cf14fb5c",
+    "placeId": "ChIJpyRCUFJZ3ogRXPsUz0N0gx0"
+}

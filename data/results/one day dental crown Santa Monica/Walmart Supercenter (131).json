@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "3200 Atlantic Blvd NE, Canton, OH 44705",
+    "latitude": 40.8342781,
+    "longitude": -81.3291244,
+    "rating": 3.8,
+    "ratingCount": 5049,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5285-canton-oh/?veh=seo_loc",
+    "phoneNumber": "(330) 489-9035",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2K1xk39AmrjbeuuxaBW61d5Cg0WQFlVT9oaDkitR23NI3vMe5roInXVBGFMW-O8gMm3iNKFZ4trnfZNSwMxA_kAzdzmM482lwglzZWLa-tLR-tDSWtMKNZtfmzaPh4CmJEuOYAA",
+    "cid": "15653105950708056480",
+    "fid": "0x8836ce3282cb8593:0xd93b00edaf81c1a0",
+    "placeId": "ChIJk4XLgjLONogRoMGBr-0AO9k"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "Dr. Antonio Oliviero, DDS",
+    "address": "133 Broadway, Lynbrook, NY 11563",
+    "latitude": 40.6542673,
+    "longitude": -73.6764448,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist"
+    ],
+    "website": "http://www.dentistryonbroadway.com/",
+    "phoneNumber": "(516) 825-8009",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 PM–12 AM",
+        "Sunday": "12 AM–4 PM",
+        "Monday": "8 AM–6:30 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Op0_cjS14qcm58_lG4Iyjw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=314.19226&pitch=0&thumbfov=100",
+    "cid": "11821037870742742369",
+    "fid": "0x89c264bfd2af6413:0xa40cc3501a0fa561",
+    "placeId": "ChIJE2Sv0r9kwokRYaUPGlDDDKQ"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "Palm Springs Dental Designs",
+    "address": "2459 S Congress Ave #206, Palm Springs, FL 33406",
+    "latitude": 26.640146599999998,
+    "longitude": -80.0888332,
+    "rating": 5,
+    "ratingCount": 160,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(561) 469-2945",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtzNEtFFsYx_yFKm_v_X7Q_UofnJDZ_153I5eEMkas6O8x3FwqNjZHfaxIU5IvPcjDKrGMwSQ3DMXbOmM7zobJkCDpjIMXJdsbYNnAhJ0Jd-5m0TDUF4bXrMRcMCb0guYb_J4",
+    "cid": "15803696208239516920",
+    "fid": "0x88d8d7d70f23cf95:0xdb5201f8464ddcf8",
+    "placeId": "ChIJlc8jD9fX2IgR-NxNRvgBUts"
+}

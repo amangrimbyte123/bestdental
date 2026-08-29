@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Suburban Dental",
+    "address": "1651 N Cedar Crest Blvd #206, Allentown, PA 18104",
+    "latitude": 40.6150932,
+    "longitude": -75.528778,
+    "rating": 4.7,
+    "ratingCount": 624,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.smilesofallentown.com/",
+    "phoneNumber": "(610) 820-9900",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilesofallentown.com/schedule?utm_source=google_apt&ao=Google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkifV0A_VbeLtWYTPJ2J8nQ3Rw1d1tiFd2eqiEXQvhFe9lPhQ_FRkSCZmAC6m_e6H7z3DguQFaittLj9APGRBNyTynB7HwO2CBI3Sje0bzL-oix-Nyy6J8PGsUk7AxFZFtbjTfB",
+    "cid": "6778913165094058721",
+    "fid": "0x89c43756e5353eed:0x5e13899b80a67ae1",
+    "placeId": "ChIJ7T415VY3xIkR4XqmgJuJE14"
+}

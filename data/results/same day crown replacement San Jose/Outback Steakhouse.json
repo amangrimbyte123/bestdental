@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Outback Steakhouse",
+    "address": "Plaza Itskatzú Pista, Autop. Próspero Fernández, San José, Costa Rica",
+    "latitude": 9.943916,
+    "longitude": -84.1471,
+    "rating": 4.4,
+    "ratingCount": 2136,
+    "priceLevel": "₡10,000–30,000",
+    "type": "Steak house",
+    "types": [
+        "Steak house"
+    ],
+    "website": "https://outbackcr.com/menu",
+    "phoneNumber": "+506 4404 3800",
+    "description": "Boisterous Australian-themed chain serving steaks, seafood & other hearty steakhouse fare.",
+    "openingHours": {
+        "Tuesday": "11 AM–10 PM",
+        "Wednesday": "11 AM–10 PM",
+        "Thursday": "11 AM–10 PM",
+        "Friday": "11 AM–10 PM",
+        "Saturday": "11 AM–10 PM",
+        "Sunday": "11 AM–9 PM",
+        "Monday": "11 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/1270753?ref=18708"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDVmlpTPnlprJBTpXVU6l__dICs1pyWIW35IVt2biP3z6iRcA0mZpqdKXdMjiPmB-iU_y4PzO1mRNzzpf9ORTfbAQ_XZW9twpbh-V6dFTQJSixh6e2JZhI1HCcM5BrnoONfSxZLC7JEHSi",
+    "cid": "9528119609698336904",
+    "fid": "0x8fa0fb811137f587:0x843aae4d8980c088",
+    "placeId": "ChIJh_U3EYH7oI8RiMCAiU2uOoQ"
+}

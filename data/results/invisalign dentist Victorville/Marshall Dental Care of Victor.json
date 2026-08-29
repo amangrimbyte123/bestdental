@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Marshall Dental Care of Victor",
+    "address": "7375 NY-96 #200, Victor, NY 14564",
+    "latitude": 42.9987516,
+    "longitude": -77.43632099999999,
+    "rating": 5,
+    "ratingCount": 588,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.marshalldentalcareofvictor.com/",
+    "phoneNumber": "(585) 433-0952",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–2 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–2 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdG7rgeVblv_QsshmhwkLRL1Vqmq6KEUvr-WYG9TsxHYXlY5KIF1HILSN9Ez8L-v8SuNIKj5LBW3CiFWEFeCwejzDV08lHc0gS5DqpAhMQpzOv6FqTsIKAJCuo_r5fBr1kub0",
+    "cid": "10116808197407974747",
+    "fid": "0x89d133de84c00001:0x8c661f745343255b",
+    "placeId": "ChIJAQDAhN4z0YkRWyVDU3QfZow"
+}

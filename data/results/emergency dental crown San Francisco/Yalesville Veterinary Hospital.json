@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Yalesville Veterinary Hospital",
+    "address": "322 Church St, Wallingford, CT 06492",
+    "latitude": 41.4917533,
+    "longitude": -72.81999259999999,
+    "rating": 4.5,
+    "ratingCount": 985,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Dog trainer",
+        "Pet groomer"
+    ],
+    "website": "http://www.yalesvillevet.com/",
+    "phoneNumber": "(203) 265-1646",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–7 PM",
+        "Friday": "7:30 AM–7 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "8 AM–2 PM",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://yalesvillevet.com/book-appointment/",
+        "https://us.vetstoria.com/booking/667d9cb7b35e5?r=8&rwg_token=AE37R_j_-5-A11XBkKccu66z5uy3YdpWOwlIUzfSkVGp3RdA51ONGVWHA5v-OUePCbqtg30R3MK5VRgZ7zPHSRC__RiRprtTQw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlj-3ITl8QxjR0l2mpMoJbqFmPrrVstpiNgL0XtMHHWrgrw6qpIF1vVqaZPkf0p8nuaQbupAqrlda-DCcuTOoUMEWJEvLJ_atqnRaC5vztpGshe-CvsNEgrphE-NZnAcxUpQu_V9EsT7-Hy",
+    "cid": "15959157776388829408",
+    "fid": "0x89e7c94ee38dc9cd:0xdd7a51714011b0e0",
+    "placeId": "ChIJzcmN407J54kR4LARQHFRet0"
+}

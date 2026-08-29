@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "NYC Dentistry Center",
+    "address": "6 E 45th St #801, New York, NY 10017",
+    "latitude": 40.7548987,
+    "longitude": -73.9789049,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://www.nycdentistrycenter.com/",
+    "phoneNumber": "(212) 518-6096",
+    "openingHours": {
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.nycdentistrycenter.com/contact-us/",
+        "https://booking.adit.com/9c502b72-b993-4398-904c-1fa6588c7eb0"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaTQK8q0cfCEVr2kUwmApCoovAr_Qh9_CqDfp4-O_SfR64AQK_vpnQWJnry20Ew8y2G8hIQ0uFnBws9la5sAGgoaLrJQKR9S55W2sSpd5aukx7g8261BekEGxtWV_5RqcxKRmHobMJmwc",
+    "cid": "13942859215282467051",
+    "fid": "0x89c25982aa14fd09:0xc17efc95783170eb",
+    "placeId": "ChIJCf0UqoJZwokR63AxeJX8fsE"
+}

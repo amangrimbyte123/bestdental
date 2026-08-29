@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "JB Orthodontics",
+    "address": "346 Main Ave D, Norwalk, CT 06851",
+    "latitude": 41.1382784,
+    "longitude": -73.4249389,
+    "rating": 4.9,
+    "ratingCount": 108,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.jborthodonticsct.com/",
+    "phoneNumber": "(203) 866-7806",
+    "openingHours": {
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDKuYXXXtMDgyR-zquJhSXdoxTdw98SyoGh8MkjwkeXEP3qOIVEEUarnaC41o07BippDjyAtHmKWjVA0Usstk7mAS6tQ4k7tkGaFQOTRePMJexw3sQPTxi2EAtznfa6tEDTH4",
+    "cid": "15596400354391887598",
+    "fid": "0x89e81c30b1fa9c3b:0xd8718b7d324e0eee",
+    "placeId": "ChIJO5z6sTAc6IkR7g5OMn2Lcdg"
+}

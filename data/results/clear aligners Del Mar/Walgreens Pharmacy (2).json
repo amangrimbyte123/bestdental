@@ -1,0 +1,30 @@
+{
+    "position": 12,
+    "title": "Walgreens Pharmacy",
+    "address": "8390 Delmar Blvd, St. Louis, MO 63124",
+    "latitude": 38.6603169,
+    "longitude": -90.3546764,
+    "rating": 2.4,
+    "ratingCount": 19,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Medical supply store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-8390+delmar+blvd-saint+louis-mo-63124/id=15265",
+    "phoneNumber": "(314) 991-3402",
+    "description": "Department of the Walgreens chain providing prescription medications & other health-related items.",
+    "openingHours": {
+        "Thursday": "9 AM–1:30 PM, 2–7 PM",
+        "Friday": "9 AM–1:30 PM, 2–7 PM",
+        "Saturday": "9 AM–1:30 PM, 2–6 PM",
+        "Sunday": "10 AM–1:30 PM, 2–6 PM",
+        "Monday": "9 AM–1:30 PM, 2–7 PM",
+        "Tuesday": "9 AM–1:30 PM, 2–7 PM",
+        "Wednesday": "9 AM–1:30 PM, 2–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0ky2qC6zcLqrOQZvfrxS24KCziv220npv2MjGkOxbsNgtqDkle0vq0j2zXhlYhLcjPaZg8mfSRwB0XHnGPFV6zebSMStqZSUDD7RbUVrQElrnlQY-Y47PFwAVroIVGF8ONbLc",
+    "cid": "13664663383899020594",
+    "fid": "0x87df34c84afe6595:0xbda2a2f2fc969d32",
+    "placeId": "ChIJlWX-Ssg034cRMp2W_PKior0"
+}

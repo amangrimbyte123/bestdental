@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Whole Foods Market",
+    "address": "429 N Broadway, Jericho, NY 11753",
+    "latitude": 40.789027999999995,
+    "longitude": -73.5346026,
+    "rating": 4.3,
+    "ratingCount": 1696,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Deli",
+        "Fresh food market",
+        "Health food store",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Supermarket",
+        "Wine store"
+    ],
+    "website": "https://www.wholefoodsmarket.com/stores/jericho?utm_source=google&utm_medium=organic&utm_campaign=listings",
+    "phoneNumber": "(516) 932-1733",
+    "description": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhrh0DmUJ-Qlndeyundi3MDr0TASTa4J9mAiog7sjZIEbKb3lrbqJHPPeMKVlnz548s_z3WplrR_MRGmz3ormSmZe0ivUJcmYE-a5wYJD8jWDQVPfLQz5urdqVq_Gqt2Pa7EByollSd9iY",
+    "cid": "5135845706593611537",
+    "fid": "0x89c2811573d79e27:0x4746307592ba2f11",
+    "placeId": "ChIJJ57XcxWBwokRES-6knUwRkc"
+}

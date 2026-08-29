@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "SKS Orthodontics",
+    "address": "7334 Buckley Rd, North Syracuse, NY 13212",
+    "latitude": 43.1278739,
+    "longitude": -76.1597613,
+    "rating": 4.9,
+    "ratingCount": 204,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://sksorthodontics.com/",
+    "phoneNumber": "(315) 458-0020",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://sksorthodontics.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-M9_cJbFuQ5xUTwYx2GJOZ8LFo-P4EAMl1R__D1f7a3u_6NthtwkVJKwJ5ESpH5SyC0Esugw_ONI-pQ0hJIi6oymSPi6iSlYW6zMQeCl4ovaDeI1tlGC4k9d4-VJv5sPUKUW0Zw",
+    "cid": "6875585649642125898",
+    "fid": "0x89d9edc635e57f01:0x5f6afcb84db13a4a",
+    "placeId": "ChIJAX_lNcbt2YkRSjqxTbj8al8"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "3100 Oakland Ave, Indiana, PA 15701",
+    "latitude": 40.6030769,
+    "longitude": -79.1946792,
+    "rating": 3.9,
+    "ratingCount": 2776,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2318-indiana-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 349-3565",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZm7FTg8bWQV17SJg46d6gsu02HBJSasx4g_pCQF8iSfysA8c3k2nA07_DYyFuYIS5YAmFxTDzahH-zfBH9b92vCVll2vGTsFfAXmsN1ZgFcKxdzb71WtkKJqMDwn54ALQjzSj1-yyyxM",
+    "cid": "4754908532635195948",
+    "fid": "0x89cb455a3a3e5287:0x41fcd41e2b31da2c",
+    "placeId": "ChIJh1I-OlpFy4kRLNoxKx7U_EE"
+}

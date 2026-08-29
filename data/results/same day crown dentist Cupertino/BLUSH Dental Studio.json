@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "BLUSH Dental Studio",
+    "address": "1203 Cleveland Ave #1A, East Point, GA 30344",
+    "latitude": 33.6812171,
+    "longitude": -84.4284677,
+    "rating": 4.7,
+    "ratingCount": 490,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://blushdentalstudio.com/",
+    "phoneNumber": "(404) 595-5104",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://blushdentalstudio.com/get-in-touch",
+        "https://local.demandforce.com/b/blushdentalstudio/schedule?widget=1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQGvByHp08ITkZu9-w661qjNvQxg8iapFyCZZLR8WJP_2-p0fgZh5kFXRdp0OQ3BSEZL0aChveG9yOc4fFlaG9ZdZZLJqSEvnfCzxupWo9ONJ9R56FKvRcMusJSE4TKRgpuHs",
+    "cid": "9207055974289976693",
+    "fid": "0x88f50298077afcd5:0x7fc608a0a6b12d75",
+    "placeId": "ChIJ1fx6B5gC9YgRdS2xpqAIxn8"
+}

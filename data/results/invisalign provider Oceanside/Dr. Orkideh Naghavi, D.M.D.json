@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Dr. Orkideh Naghavi, D.M.D.",
+    "address": "140 S Long Beach Ave, Freeport, NY 11520",
+    "latitude": 40.6521142,
+    "longitude": -73.5897969,
+    "rating": 3.9,
+    "ratingCount": 24,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(516) 378-3767",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lk7aEZIyvMp2cyz55jW53A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=263.59225&pitch=0&thumbfov=100",
+    "cid": "5804997465614314639",
+    "fid": "0x89e83a11359e0ecf:0x508f7e7053fbec8f",
+    "placeId": "ChIJzw6eNRE66IkRj-z7U3B-j1A"
+}

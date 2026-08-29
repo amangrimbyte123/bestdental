@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Family Care Dental Group",
+    "address": "3143 W Devon Ave, Chicago, IL 60659",
+    "latitude": 41.9971806,
+    "longitude": -87.7085577,
+    "rating": 4.8,
+    "ratingCount": 125,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.familycaredentalgroup.com/",
+    "phoneNumber": "(773) 465-2922",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://familycaredentalgroup.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXYgsAB95K71Lov1Mp-wV_BFZT_j9HYThoXQ0x_vDyhLDgk9p5uHsNag1T7tyfHtokbKYLNM9NT-C3_Elq2T2ah03H_4WX2Z7-t6MkNBWucCLA7yOL7UuKANQ34YsKGKlOis0",
+    "cid": "11211270688891815874",
+    "fid": "0x880fce3d3fb7086f:0x9b966f4aac2547c2",
+    "placeId": "ChIJbwi3Pz3OD4gRwkclrEpvlps"
+}

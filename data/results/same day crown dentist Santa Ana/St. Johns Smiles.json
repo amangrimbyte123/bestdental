@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "St. Johns Smiles",
+    "address": "1014 N Clinton Ave, St Johns, MI 48879",
+    "latitude": 43.0132336,
+    "longitude": -84.55771759999999,
+    "rating": 4.9,
+    "ratingCount": 521,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.stjohnssmiles.com/",
+    "phoneNumber": "(989) 224-6727",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/sjsmiles?rwg_token=AE37R_hJV_V18AR3XV5HCX4BHR2OFp2uoTpFCqJcgkwvtJb7mOej6LYAlYH5zlOoR5I3y31sq6UcF6FZHYz1afuTb3G9D4p02Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl17Z6wv0PfsKkDkYJgVgM-h4DSb7sjXvse3fIbj_j4hST1LW7yUEEQ14Ll2vcay7cGhCgQMFiIgk98SuvTyLyjuXFJCmXA-LRZmThAS-4C8YofDcFk4xs9QCp4KsZPjPGTYoiKmy-bbaU",
+    "cid": "10850982917071288275",
+    "fid": "0x8822f5aec7a25fa7:0x96966f78dbddb7d3",
+    "placeId": "ChIJp1-ix671IogR07fd23hvlpY"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Annapolis Dental Center",
+    "address": "161 B Jennifer Rd, Annapolis, MD 21401",
+    "latitude": 38.987946,
+    "longitude": -76.5404688,
+    "rating": 4.8,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://annapolisdentalcenter.com/",
+    "phoneNumber": "(410) 571-5014",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://annapolisdentalcenter.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFauhB85C3Tb76CBNQAcov-WE0tCsFg8CP--ER8BNA5HqqkvMd2bsT4s8HgdQLh4qa09p_Trdmxzr4eVadq3JiPCfFtalZ66WQ-9kNi7AeFe4NRdfYMgRjlB5yAOzFwXAYFA7VRQ",
+    "cid": "12397176109973434613",
+    "fid": "0x89b7f6d15b2cf46d:0xac0b9dfd2cecf0f5",
+    "placeId": "ChIJbfQsW9H2t4kR9fDsLP2dC6w"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Premier Smile Center",
+    "address": "2717 E Oakland Park Blvd #100, Fort Lauderdale, FL 33306, United States",
+    "latitude": 26.1677602,
+    "longitude": -80.1111225,
+    "rating": 4.8,
+    "ratingCount": 1542,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.drjohnsondds.com/",
+    "phoneNumber": "+1 954-566-7479",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://drjohnsondds.com/dentist-fort-lauderdale-florida"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nIRthoe1LrS5nF9_KqBN8Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=355.05652&pitch=0&thumbfov=100",
+    "cid": "10225022340777010524",
+    "fid": "0x88d901f6da104467:0x8de693a4fa72655c",
+    "placeId": "ChIJZ0QQ2vYB2YgRXGVy-qST5o0"
+}

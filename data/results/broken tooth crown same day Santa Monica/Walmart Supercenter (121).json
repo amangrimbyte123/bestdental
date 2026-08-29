@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "155 Parkway N, Waterford, CT 06385",
+    "latitude": 41.3701106,
+    "longitude": -72.1553761,
+    "rating": 3.9,
+    "ratingCount": 3700,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2331-waterford-ct/?veh=seo_loc",
+    "phoneNumber": "(860) 447-3646",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1_7wrEx-Nn1aYeK8cbk7biIFLQOuwqdbyVrWU6kP7Hjr5SMtA2TAGUbijvA2kwe7QG0m8-adNkvRiyjc43-vmEPKJxs8RqzCv3699llCWAfcGGyNc-CLNWtLa1oqHUwkQFO7gz5purF36",
+    "cid": "9293153651614241448",
+    "fid": "0x89e611efd4303737:0x80f7ea02479752a8",
+    "placeId": "ChIJNzcw1O8R5okRqFKXRwLq94A"
+}

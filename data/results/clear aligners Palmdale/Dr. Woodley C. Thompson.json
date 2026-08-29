@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Dr. Woodley C. Thompson",
+    "address": "7 Montgomery Street, Nassau, Bahamas",
+    "latitude": 25.067762199999997,
+    "longitude": -77.3293284,
+    "rating": 4.3,
+    "ratingCount": 19,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "+1 242-605-8342",
+    "openingHours": {
+        "Thursday": "7:45 AM–12 PM, 2–4 PM",
+        "Friday": "7:45 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–12 PM, 2–4 PM",
+        "Tuesday": "7:45 AM–12 PM, 2–4 PM",
+        "Wednesday": "7:45 AM–12 PM, 2–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_SwzNpmeuOb5vG_i5IO1WlPakegG5re6cBzuWaBFVKHOI7k8l5Ra4IzeYsdrgZA26HdDDF5fRCqmyXx5LRi69GGV4U4xdnravuPaNPSgfbEA9DZAPGiVGSfp4Q3yBlDLgl7nhoA",
+    "cid": "7121070367640272634",
+    "fid": "0x892f7c551d9111a9:0x62d31fc533c23efa",
+    "placeId": "ChIJqRGRHVV8L4kR-j7CM8Uf02I"
+}

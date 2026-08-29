@@ -1,0 +1,30 @@
+{
+    "position": 3,
+    "title": "Oklin Dental",
+    "address": "6805 Pembroke Rd, Pembroke Pines, FL 33023",
+    "latitude": 25.995327,
+    "longitude": -80.223205,
+    "rating": 4.7,
+    "ratingCount": 146,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.oklindental.com/",
+    "phoneNumber": "(954) 989-6950",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "8:30 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXriCGibXBBAbcFh8q0UGH2ZgRo-vA9D9KZbRBkyt1u9wya0JEyVSA5n9B05Fw6fyVGZVopYBTpOB7ZYFJCmR_QKzIZgT5f9cgEe-0BhIDxZa6-oAJGSXupPYoN7LBjYe9EEk",
+    "cid": "10804922198944036394",
+    "fid": "0x88d9a92d1bb02e77:0x95f2cb7e35cab62a",
+    "placeId": "ChIJdy6wGy2p2YgRKrbKNX7L8pU"
+}

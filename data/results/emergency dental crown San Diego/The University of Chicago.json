@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "The University of Chicago",
+    "address": "5801 S Ellis Ave, Chicago, IL 60637",
+    "latitude": 41.790448399999995,
+    "longitude": -87.6003953,
+    "rating": 4.6,
+    "ratingCount": 1250,
+    "type": "University",
+    "types": [
+        "University",
+        "College"
+    ],
+    "website": "http://www.uchicago.edu/",
+    "phoneNumber": "(773) 702-1234",
+    "description": "Storied, research-centric private school known for its medical & economics programs & scenic campus.",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnn3UVVyrUz0w7ayxWUX9uPzXcc4EIby4TgTNWL_iH3Z8-FDmKox_adenvsh5Oa6Ktb9Cp-oiM2PVI3WL6GNDLXPR_Bmul1mCYe9IUBwsCLHncA82fSurhinrvadh0a3qLi0DYw",
+    "cid": "6881330695391868362",
+    "fid": "0x880e291613664845:0x5f7f65cf00d2f5ca",
+    "placeId": "ChIJRUhmExYpDogRyvXSAM9lf18"
+}

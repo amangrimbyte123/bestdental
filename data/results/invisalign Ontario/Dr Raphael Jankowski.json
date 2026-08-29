@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Dr Raphael Jankowski",
+    "address": "650 Ontario St #1, Stratford, ON N5A 3J5, Canada",
+    "latitude": 43.3713876,
+    "longitude": -80.9603338,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.ardenparkdental.ca/about-us/meet-our-dentists/",
+    "phoneNumber": "+1 519-271-8690",
+    "openingHours": {
+        "Thursday": "7:30 AM–8 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bLFXgyBrf3W4CNYuaoVNWA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=352.66513&pitch=0&thumbfov=100",
+    "cid": "6817659314508963164",
+    "fid": "0x882eadc157a55de9:0x5e9d310668f09d5c",
+    "placeId": "ChIJ6V2lV8GtLogRXJ3waAYxnV4"
+}

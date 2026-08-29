@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "7989 US-64, Memphis, TN 38133",
+    "latitude": 35.2037312,
+    "longitude": -89.79707309999999,
+    "rating": 4.2,
+    "ratingCount": 858,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/memphis-ne/1030",
+    "phoneNumber": "(901) 383-1649",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxTWysOwZ7IE1Vw-AD0NchK54ifmB9bJDObrU6WqEpF6UuPsYdlKx5CYqe9L2zVVleuOAcjobeqQvAXHoLrcPjSmLKm0IgURwHtaPRosscNWIZ68epjPPNCyf0CWt25U7oWvzn2h2ykdY",
+    "cid": "5931395647162713739",
+    "fid": "0x887f9d8d703b7b57:0x52508cea4b6e868b",
+    "placeId": "ChIJV3s7cI2df4gRi4ZuS-qMUFI"
+}

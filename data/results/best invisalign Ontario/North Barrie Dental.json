@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "North Barrie Dental",
+    "address": "547 Cundles Rd E #4, Barrie, ON L4M 0J7, Canada",
+    "latitude": 44.414846499999996,
+    "longitude": -79.6779506,
+    "rating": 4.7,
+    "ratingCount": 145,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://northbarriedental.com/",
+    "phoneNumber": "+1 705-413-3697",
+    "openingHours": {
+        "Thursday": "9 am–8 pm",
+        "Friday": "9 am–5 pm",
+        "Saturday": "9 am–4 pm",
+        "Sunday": "Closed",
+        "Monday": "9 am–8 pm",
+        "Tuesday": "9 am–8 pm",
+        "Wednesday": "9 am–8 pm"
+    },
+    "bookingLinks": [
+        "https://www.northbarriedental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnY7zMx085hRj7Etdx9saZIguzmTRHTokiYdC4_6_7LVgZ_epbn2EBUMtrJyvDEv8Q5H0RIJCdxoNl-PeonbjiXNvKZq_KH9lJlI_qhaIb5RsIxg88_Hi4naVswiJ4NAnyu42Ar",
+    "cid": "18398417910397784163",
+    "fid": "0x882aa32e3148b4ad:0xff544f9c4a71d063",
+    "placeId": "ChIJrbRIMS6jKogRY9BxSpxPVP8"
+}

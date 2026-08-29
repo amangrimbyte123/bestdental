@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Atlanta Dental Center",
+    "address": "620 Peachtree St NE Apt 204, Atlanta, GA 30308",
+    "latitude": 33.7715416,
+    "longitude": -84.38515079999999,
+    "rating": 4.8,
+    "ratingCount": 942,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://atlantadentalcenter.com/",
+    "phoneNumber": "(404) 600-1446",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.io/schedule/atlantadentalcenter/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_hLNpvxEP3tsFRIOkKe7RsnhemU0M3ahd-762joWi2INt7pz9Zj-jDiSMQk40mIgL2g7XJj8bjbNvtySgwWaq3FmPVwMg%3D%3D",
+        "https://atlantadentalcenter.com/contact/#form",
+        "https://www.zocdoc.com/practice/atlanta-dental-center-125536?LocIdent=303809&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_H7QtRpLQ1UKJeSyvEdR4ch-lo_DONCCznafkOEYaVPQSg1iR-entity&rwg_token=AE37R_iOpsqWBlHa_c4RKZmH09TJqXfC0jrGSzYMMz6lO1gTF8RhmNdZ7J410lcEUP7JCXlWGpXSnxf2FDnZGLd05pbCgEkLnQ%3D%3D",
+        "https://form.jotform.com/atlantadentalcenter/booking"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpdzsGPrrBMPS8VROHp7lv2_8ZHod8D3DGJuTvHv_H1WhS3lt77a3UoLba0jgYtR4RSsCw7c251Hmhi19n28Y7iGnsWfaXuYDcmyt-nCGjiIoQeyo93gRl9nF0a63UEXg_PqUCAaR0ibE",
+    "cid": "8524575460165945506",
+    "fid": "0x88f5046f880d43f5:0x764d6037443408a2",
+    "placeId": "ChIJ9UMNiG8E9YgRogg0RDdgTXY"
+}

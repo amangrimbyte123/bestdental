@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Friendly Dental of Worcester",
+    "address": "347 Greenwood St, Worcester, MA 01607",
+    "latitude": 42.2143058,
+    "longitude": -71.7956085,
+    "rating": 4.8,
+    "ratingCount": 335,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://friendlydentalofworcester.com/",
+    "phoneNumber": "(508) 791-4000",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.friendlydentalofworcester.com/new-patient-special/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7-8KoePHvhq3ePVqEWohdwJTroUPgridg5qLJyCPkwWEOcfQVpaoJmZ_pUytX8o8RqHv_ZYlioixGju4D5jayvj3f4ANoKtvNZVjhTQ2WiJl7XtaOQ1EKtZFE7YVndz2pdjEHDg",
+    "cid": "7602713275946299546",
+    "fid": "0x89e405a69d1fd797:0x698243718decf09a",
+    "placeId": "ChIJl9cfnaYF5IkRmvDsjXFDgmk"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Westover Dental Group",
+    "address": "1507 Westover Terrace, Greensboro, NC 27408",
+    "latitude": 36.0933677,
+    "longitude": -79.8161251,
+    "rating": 4.7,
+    "ratingCount": 684,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://westoverdentalgroup.com/",
+    "phoneNumber": "(336) 275-1472",
+    "openingHours": {
+        "Thursday": "7:30 AM–2:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://westoverdentalgroup.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuaT5Qct_zjt9oHdXk0qZgvduY1tu8v1fD4q459PSYSpMNAJiknuygGvKJylQyCzG7jBYBM1weiThbWWyOS8gnrGpSqzVguug3nCAt17-uDT4FAl1DmETv18W23sxd6WLiWEse",
+    "cid": "16509010354368080041",
+    "fid": "0x88531ed41c5e2f55:0xe51bc972e55ae8a9",
+    "placeId": "ChIJVS9eHNQeU4gRqeha5XLJG-U"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Dr. Joe Thomas Dentistry",
+    "address": "5120 Turnpike Feeder Rd, Fort Pierce, FL 34951",
+    "latitude": 27.5274042,
+    "longitude": -80.39401099999999,
+    "rating": 3.8,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(772) 564-0006",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wTDOklsikq4_PazXtrk_GQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=130.15193&pitch=0&thumbfov=100",
+    "cid": "11626062487883529370",
+    "fid": "0x88def566f1e92c1f:0xa158123c36cabc9a",
+    "placeId": "ChIJHyzp8Wb13ogRmrzKNjwSWKE"
+}

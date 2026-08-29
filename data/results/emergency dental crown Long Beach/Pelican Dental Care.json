@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Pelican Dental Care",
+    "address": "2050 40th Ave #6, Vero Beach, FL 32960",
+    "latitude": 27.639362,
+    "longitude": -80.4263916,
+    "rating": 4.8,
+    "ratingCount": 959,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://pelicandentalcare.net/",
+    "phoneNumber": "(772) 264-4023",
+    "openingHours": {
+        "Tuesday": "8:15 AM–4:30 PM",
+        "Wednesday": "8:15 AM–4:30 PM",
+        "Thursday": "8:15 AM–4:30 PM",
+        "Friday": "8:15 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.pelicandentalcare.net/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkfGsW4yApuM6-geugiFLGFkxK2XlrgOHfq0AtvXWKqz3-tm6hlBiRvqZI878yzUNMFqElRRIjBUVFaYv2xcxKpkPoRPFpgmCVDOJv2duKe0V3bH3-Z82qdI5wm0WVRosfuWqguMzEoZW0",
+    "cid": "10405803000577257697",
+    "fid": "0x88de5fb48886fb45:0x9068d6b25c19f0e1",
+    "placeId": "ChIJRfuGiLRf3ogR4fAZXLLWaJA"
+}

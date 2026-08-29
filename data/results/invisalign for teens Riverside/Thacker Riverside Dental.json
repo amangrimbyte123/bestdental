@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Thacker Riverside Dental",
+    "address": "222 Main St, Livermore, KY 42352",
+    "latitude": 37.832499899999995,
+    "longitude": -87.5888701,
+    "rating": 5,
+    "ratingCount": 70,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.thackerdental.com/",
+    "phoneNumber": "(270) 278-1435",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.thackerdental.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8sBf4-YTmESX6FAhen08vPaMquK-9QpxlrqvOBzoYqB0KRsMUWTb2SlxjnueW_dtvA9Pxvd610733X6Sn8RSLeMh_64vxUlsArJk5G5kZ0dk7H2zN-ZEA0ImrLzBDN2ePpnRFpM7svAMD",
+    "cid": "12289994804983366594",
+    "fid": "0x886f91863876cc79:0xaa8ed528f26e03c2",
+    "placeId": "ChIJecx2OIaRb4gRwgNu8ijVjqo"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Brar Family Dentistry",
+    "address": "33 Broad St, Nashua, NH 03064",
+    "latitude": 42.770084499999996,
+    "longitude": -71.4854271,
+    "rating": 4.9,
+    "ratingCount": 300,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.brardentalnh.com/",
+    "phoneNumber": "(603) 889-0601",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.brardentalnh.com/patient-information/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmntNpz-A4HybvGqXYUhjtZbhTOy33sUS0ktSEUNyRbThYNkOE47kmjNiid4L1UEokxS0AC0atV-uUVKXCfekIPxiZo99q6pkViWIUKuuoOkq8sBCW4w2wc6uy1McIyNYJls1CdJVapC2Rk",
+    "cid": "2876635455444649339",
+    "fid": "0x89e3b6d6d1df119d:0x27ebdcb4a612857b",
+    "placeId": "ChIJnRHf0da244kRe4USprTc6yc"
+}

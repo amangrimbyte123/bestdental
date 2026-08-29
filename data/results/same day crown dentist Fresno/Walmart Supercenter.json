@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2107 Pyramids Village Blvd, Greensboro, NC 27405",
+    "latitude": 36.1090549,
+    "longitude": -79.7568651,
+    "rating": 3.7,
+    "ratingCount": 5984,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3658-greensboro-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 375-5445",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsH42_5PsjNXITrKQ0LSuMxAguSgbnZlbC2cI77PPvZ0MFN51B9uUfjBrBpevS4NCUZ9-uf9AZJA_IdNiEqKWW4sQG-l9pQ17_DFqhAx4A_rPROG3C3atCDWoTSyC5G08QT_IscA",
+    "cid": "2049344641304457372",
+    "fid": "0x88531f69594cc4dd:0x1c70bc17e74d709c",
+    "placeId": "ChIJ3cRMWWkfU4gRnHBN5xe8cBw"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "2801 W Market St, Fairlawn, OH 44333",
+    "latitude": 41.128053799999996,
+    "longitude": -81.6052191,
+    "rating": 3.9,
+    "ratingCount": 276,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/fairlawn/986",
+    "phoneNumber": "(330) 865-9001",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnX8nl89ZvBJqUIBPOnR-R-N0TEUD9YGEV6nnQMzO8m79qOXqoYcBvqSCoQyvc5JYdA1G5r5mw09vy5T2P71wHLd3-Sn1Fg7yrjYI6rN50A4AgB683Epq2sednkEDX7cNJUVk9srXPO3IU",
+    "cid": "18383361659751826702",
+    "fid": "0x8830d0ad5cc13919:0xff1ed207c30b050e",
+    "placeId": "ChIJGTnBXK3QMIgRDgULwwfSHv8"
+}

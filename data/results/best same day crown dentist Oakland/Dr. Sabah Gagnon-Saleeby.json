@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Dr. Sabah Gagnon-Saleeby",
+    "address": "22190 Garrison St #201, Dearborn, MI 48124",
+    "latitude": 42.3067014,
+    "longitude": -83.24831069999999,
+    "rating": 4.4,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.renewalfamilydental.com/",
+    "phoneNumber": "(313) 277-8900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=iaycarEA3z7FoEYmTXeZ1w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=313.57166&pitch=0&thumbfov=100",
+    "cid": "5214991934104539815",
+    "fid": "0x883b35871c50334d:0x485f5f88aad412a7",
+    "placeId": "ChIJTTNQHIc1O4gRpxLUqohfX0g"
+}

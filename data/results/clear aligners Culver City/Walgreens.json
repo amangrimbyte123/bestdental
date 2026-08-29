@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walgreens",
+    "address": "1433 Culver Rd, Rochester, NY 14609",
+    "latitude": 43.1719371,
+    "longitude": -77.5606821,
+    "rating": 3.6,
+    "ratingCount": 38,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-1433+culver+rd-rochester-ny-14609/id=18284",
+    "phoneNumber": "(585) 288-3000",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "9 AM–9 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–9 PM",
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmq2X329x0I_wnSZshYJ8vRc8mh5_OQUEHUGra4q7PDbkamtZI17pSv7Q84GrZsMP6UDIkovBPRxuAa_CuakaxpuLy3YOxb7o1hgH7RAM3EqKljD0OdCUh0kjBGqBcEkG_EBGCY",
+    "cid": "18382167155023087749",
+    "fid": "0x89d6cb3cbdf63475:0xff1a93a275010885",
+    "placeId": "ChIJdTT2vTzL1okRhQgBdaKTGv8"
+}

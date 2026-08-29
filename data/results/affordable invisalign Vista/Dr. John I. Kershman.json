@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Dr. John I. Kershman",
+    "address": "1579 Bank St, Ottawa, ON K1H 7Z3, Canada",
+    "latitude": 45.379552,
+    "longitude": -75.66764859999999,
+    "rating": 4.7,
+    "ratingCount": 180,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.drkershman.com/",
+    "phoneNumber": "+1 613-738-1108",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://drkershman.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0qCe2agM4kxlz-lNI6g2ajOflkpFphD7ox0jU0axcnky1G-78O17pD6E_jD0UNW1alw8QKIwCVJmh-wuzbs8umwUvkzM11nJTLofOPrgKppNdeJnjpNUCfOmTXJwuc5u7sC7E",
+    "cid": "17687501203194815849",
+    "fid": "0x4cce060013dd1f83:0xf576a0a1c4b8a569",
+    "placeId": "ChIJgx_dEwAGzkwRaaW4xKGgdvU"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 16,
+    "title": "Queen Street Dental Centre",
+    "address": "930 Queen St E, Toronto, ON M4M 1J5, Canada",
+    "latitude": 43.660835899999995,
+    "longitude": -79.3416282,
+    "rating": 4.7,
+    "ratingCount": 255,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.queenstreetdentalcentre.ca/",
+    "phoneNumber": "+1 416-469-5261",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.qsdc.ca/?cc=book"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2AA9iImfAVueEoFd2oPFZjUoaaKDt5B5cM9xc1XaTHQA8kTxbXkSEntEXOuqxqt9Hhw85qFSt-yYV_i-I9fjR1z0R0Sj58Em_Q1yJi3Z5tnNS64ANk3dhPA8mvTI1nU-ZurabKw",
+    "cid": "12746292916695703715",
+    "fid": "0x89d4cb714818b23f:0xb0e3eddffeb9a0a3",
+    "placeId": "ChIJP7IYSHHL1IkRo6C5_t_t47A"
+}

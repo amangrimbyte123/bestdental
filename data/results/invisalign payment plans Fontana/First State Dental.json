@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "First State Dental",
+    "address": "1702 Lovering Ave, Wilmington, DE 19806",
+    "latitude": 39.7599783,
+    "longitude": -75.55982949999999,
+    "rating": 4.9,
+    "ratingCount": 467,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.firststatedental.com/",
+    "phoneNumber": "(302) 652-5312",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.firststatedental.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWAFi0akzP1lakn5ivAhfZRCyPZixyBDNmO5F4M-sz7h5c4C1tX8WjrWdbnW5nEFXl_ElgmQkxRcFLeJEebghX73NwmnLpXVPH2_J0EmpZlwxtRyQmWDyzq9jJkiXxJPjDdQenow",
+    "cid": "5519668032521665100",
+    "fid": "0x89c6fd1af99e3bf9:0x4c99ccd4c4887a4c",
+    "placeId": "ChIJ-Tue-Rr9xokRTHqIxNTMmUw"
+}

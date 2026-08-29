@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Red Pig Inn",
+    "address": "1470 N Perry St, Ottawa, OH 45875, United States",
+    "latitude": 41.0324258,
+    "longitude": -84.0387212,
+    "rating": 4.2,
+    "ratingCount": 948,
+    "priceLevel": "$10–20",
+    "type": "American restaurant",
+    "types": [
+        "American restaurant",
+        "Barbecue restaurant"
+    ],
+    "website": "https://redpiginn.com/",
+    "phoneNumber": "+1 419-969-1002",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "11 am–9 pm",
+        "Thursday": "11 am–10 pm",
+        "Friday": "11 am–11 pm",
+        "Saturday": "11 am–11 pm",
+        "Sunday": "11 am–9 pm",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://tmt.spotapps.co/reservations?spot_id=484507&source=google&rwg_token=AE37R_j4-KbUj7LwbonhWgxsLJZH3E-zdxHigajFG5McitUsFKsXGtBkUIr5JlsvjjfOzYBjpEwcq0-bfMVL9uv_bpOmDZfuaw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1zsNM5jTRzBFBEjRtr2m2Dbe6LAtkqZCVT3-HD50oSUROpW_hlQwfDvtLe3xm5QVeOdSSmw0P6vB0bprL8hxd4tsttvmKVjCU1c5SdKQzRVAduGYxiEidihUzQtFUi4Vp608izwio6Ek",
+    "cid": "4405286523925596460",
+    "fid": "0x883e9b93417981e9:0x3d22b8c0d866892c",
+    "placeId": "ChIJ6YF5QZObPogRLIlm2MC4Ij0"
+}

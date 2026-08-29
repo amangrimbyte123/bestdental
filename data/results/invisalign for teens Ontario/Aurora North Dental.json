@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Aurora North Dental",
+    "address": "16035 Bayview Ave #2, Aurora, ON L4G 3L4, Canada",
+    "latitude": 44.0242064,
+    "longitude": -79.4476425,
+    "rating": 4.9,
+    "ratingCount": 266,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.auroranorthdental.ca/",
+    "phoneNumber": "+1 905-727-9779",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.io/schedule/ece5190e-254e-11f0-9038-02812e505b51/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_hBFrG1MyMwkUEu5225_O4BBTfDFmICRmUzW0H_Z0MfQkow86mh3WmCMW-jOnP61wZ-_M0Yrj3qc0piuF1-PGX2Xi_ESqzLBKtK8shF2qGzkjmtg3A%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnU-E6CIpRm6r_hlfbWBUZG8mdZMpAtaxVfsfOPyYoXDlY8hcxObadDgXIfv_5jYHhsrA0kPYSgE6Pju_K4kzyDrX6yx5LTdXrextGEnGh73Q6vJ2ZkGoUDuyjhOWnFk5OBMsHU4gXamnSb",
+    "cid": "5660617527874814841",
+    "fid": "0x882ad311c48c445d:0x4e8e8da67e540379",
+    "placeId": "ChIJXUSMxBHTKogReQNUfqaNjk4"
+}

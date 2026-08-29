@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Route 64 Dental",
+    "address": "306 W Main St, St. Charles, IL 60174",
+    "latitude": 41.913354399999996,
+    "longitude": -88.31715299999999,
+    "rating": 4.9,
+    "ratingCount": 270,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.route64dental.com/?utm_source=generic&utm_medium=profiles&utm_campaign=local_profiles",
+    "phoneNumber": "(630) 584-7477",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.route64dental.com/appointment/?utm_source=generic&utm_medium=profiles&utm_campaign=local_profiles"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmDn6_xv0VLfxqDvYivGT1zLQX9zHRL9NnCAk9o20CGlO6wRNCz33-PDk1ZWPRACHrgX_LkGYvem9Ql8a_8nP_rLpVQgYnqVnBjuJh4r5_yuIISsUllGIv-O0f8pJg3smgovUASQ",
+    "cid": "9977780601220472440",
+    "fid": "0x880f02aedd1e5983:0x8a7832979e879e78",
+    "placeId": "ChIJg1ke3a4CD4gReJ6HnpcyeIo"
+}

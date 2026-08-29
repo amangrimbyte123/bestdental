@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "300 NC-24, Morehead City, NC 28557",
+    "latitude": 34.7351166,
+    "longitude": -76.81082479999999,
+    "rating": 4,
+    "ratingCount": 4227,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1355-morehead-city-nc/?veh=seo_loc",
+    "phoneNumber": "(252) 247-0511",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzRXsQcmWib4lCHfcMSzbdyiYBy_fDPLlZhFpr81Mc5vS6GP46uiZ_V0iHUAw4GzSDuo4oZ6V42g3SNBVSRJUtuvAFO31S-mFVn7lywv7oY5eSCUNYmj-jFT5DMO17fdDYW5ykCjgOCWI",
+    "cid": "17825077468121758303",
+    "fid": "0x89a893386180c659:0xf75f658415377a5f",
+    "placeId": "ChIJWcaAYTiTqIkRX3o3FYRlX_c"
+}

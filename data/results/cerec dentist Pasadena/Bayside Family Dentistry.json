@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Bayside Family Dentistry",
+    "address": "517 Benfield Rd #204, Severna Park, MD 21146",
+    "latitude": 39.0808574,
+    "longitude": -76.5803816,
+    "rating": 4.8,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.baysidedentistry13.com/",
+    "phoneNumber": "(410) 647-7050",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KhiA91_Ta6HAWVuUG1WdHQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=78.43374&pitch=0&thumbfov=100",
+    "cid": "15682587134294719485",
+    "fid": "0x89b7fbb321fbabf7:0xd9a3bde8a2bf7bfd",
+    "placeId": "ChIJ96v7IbP7t4kR_Xu_oui9o9k"
+}

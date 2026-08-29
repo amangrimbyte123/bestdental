@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2450 Allentown Rd, Lima, OH 45805",
+    "latitude": 40.7522111,
+    "longitude": -84.1523881,
+    "rating": 3.8,
+    "ratingCount": 3343,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1330-lima-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 224-3168",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnU8NsjrhXUdj_Gkr-WBOTmo3b9BlA31XPXSvbxx8GvHX0E_-j6ZZiCR9J0MYt8aOEanpYmXP__eno-Pi64VXliWaUJDxOl-VlhETjWmtIeWFYxTBtswZOEdBnCfcnebdeLflsU",
+    "cid": "18202517046040942502",
+    "fid": "0x883ef3b795c1e85d:0xfc9c54cff34357a6",
+    "placeId": "ChIJXejBlbfzPogRpldD889UnPw"
+}

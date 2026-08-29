@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Westfall Orthodontics",
+    "address": "155 Franklin St, Bristol, VA 24201",
+    "latitude": 36.5964379,
+    "longitude": -82.2072496,
+    "rating": 5,
+    "ratingCount": 1078,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://westfallorthodontics.com/",
+    "phoneNumber": "(276) 466-4404",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://westfallorthodontics.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyhDFNoEklFtWJsn6QUNALu-o5SI1GEITdU3gdWF6OYfZ1pm01qqfIHc4XvxL6YTEQ5R95pULnGBC298snA89VL38cHMkXGFPfoPiCW-g4qtXIpK_NP3usmnGcafeRwk89H96B",
+    "cid": "9435578463161906496",
+    "fid": "0x885013655c348567:0x82f1e89ed3177540",
+    "placeId": "ChIJZ4U0XGUTUIgRQHUX057o8YI"
+}

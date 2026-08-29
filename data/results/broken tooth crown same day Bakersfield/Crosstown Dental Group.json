@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Crosstown Dental Group",
+    "address": "1350 Concourse Ave #446, Memphis, TN 38104",
+    "latitude": 35.15222,
+    "longitude": -90.0147326,
+    "rating": 4.9,
+    "ratingCount": 562,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.crosstowndentist.com/",
+    "phoneNumber": "(901) 881-1234",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmnHBbvEDbyRQ40HoZVemFucvTrT2aGpxWHnrA6pi_6iY4tygw5R-H5QwalMI6KkhAcsvD2urCi3djJBW-HyP79rcQpdySR2_vaOLOoqDJt7Phllw-KkEz3ruLfrfqc129KMOO1FWP-ThuC",
+    "cid": "7493756830313402025",
+    "fid": "0x87d57e3e8e4a497b:0x67ff2c222ffccea9",
+    "placeId": "ChIJe0lKjj5-1YcRqc78LyIs_2c"
+}

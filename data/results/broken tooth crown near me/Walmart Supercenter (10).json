@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "6091 Mer Rouge Rd, Bastrop, LA 71220",
+    "latitude": 32.7756955,
+    "longitude": -91.87014459999999,
+    "rating": 3.9,
+    "ratingCount": 1700,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/98-bastrop-la/?veh=seo_loc",
+    "phoneNumber": "(318) 281-9384",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmd9BDpaGiDCNaNXEh-1TEm_p6UUihkoG2wTNCKXOOyyLhqrhv02vHLfYb8uBM_4EhqRDP2z5_-FEjummlMrCm-fyj2T7EXfdZ9hCekpmAzeVTgV4xzVMBBziMAZfngCOZUwUu",
+    "cid": "5792421596413345644",
+    "fid": "0x862e6198b833c649:0x5062d0c09b84bf6c",
+    "placeId": "ChIJScYzuJhhLoYRbL-Em8DQYlA"
+}

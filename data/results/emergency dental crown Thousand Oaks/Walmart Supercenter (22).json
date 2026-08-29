@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "28804 Gratiot Ave, Roseville, MI 48066",
+    "latitude": 42.5082558,
+    "longitude": -82.92612129999999,
+    "rating": 3.6,
+    "ratingCount": 8798,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2959-roseville-mi/?veh=seo_loc",
+    "phoneNumber": "(586) 777-0221",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0wmjL_l1Pic9MCqIOi_1QzgsONkmgAJSxBOjrpnp-6wu6BGboplH4ctctIIAR3-ZwFRnfA5ciGf6cshWODGyd5zeZyIrISMDu0gJfhZq8_UjyqAqgFsiy-FqOkRvTIWdbljMGW0ZUNIEu",
+    "cid": "1250537235882018843",
+    "fid": "0x8824d814dbc10787:0x115accfd8b25881b",
+    "placeId": "ChIJhwfB2xTYJIgRG4gli_3MWhE"
+}

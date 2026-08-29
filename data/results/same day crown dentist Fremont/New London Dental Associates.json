@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "New London Dental Associates",
+    "address": "63 E Main St, New London, OH 44851",
+    "latitude": 41.085356,
+    "longitude": -82.397646,
+    "rating": 4.8,
+    "ratingCount": 39,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.newlondonchd.com/",
+    "phoneNumber": "(419) 929-1544",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxzPJQj01cZLRuEKlmOLpeOWN8thx2_kBXo2OsgTLO3FSW49pm9xtHX-fF03V_LUV4MByc6QVvxfkVEGqXZ02cJJV6OcUk2QAVwvNOs6wfHx8EgnWVN6KDWgrHhKey3fX1O60y",
+    "cid": "2799254416121000247",
+    "fid": "0x883a1cc8ccb63b99:0x26d8f30f74d5f137",
+    "placeId": "ChIJmTu2zMgcOogRN_HVdA_z2CY"
+}

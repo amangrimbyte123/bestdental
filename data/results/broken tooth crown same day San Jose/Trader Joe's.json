@@ -1,0 +1,35 @@
+{
+    "position": 19,
+    "title": "Trader Joe's",
+    "address": "200 Kent Ave, Brooklyn, NY 11249",
+    "latitude": 40.7180932,
+    "longitude": -73.9643128,
+    "rating": 4.7,
+    "ratingCount": 1294,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Cheese shop",
+        "Health food store",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://locations.traderjoes.com/ny/brooklyn/548/?utm_source=gmb&utm_medium=organic&utm_campaign=local",
+    "phoneNumber": "(718) 218-7315",
+    "description": "Grocery chain with a variety of signature items, plus produce, dairy & more (most sell wine & beer).",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9xezwerWrUWrRQ-zS__bUYZ6npj5o55iEHaXr0APot1BxddP51J8cWxf3p-9T8qEYDZxXBzT5X1Q-lJV2d9lWQn5APyF-xdshl2r__643tB-i6bSLezApRhMBgO4-myq7n3-IRbDBUfoM",
+    "cid": "18108736335120596699",
+    "fid": "0x89c25977eae760c9:0xfb4f27c0aa127edb",
+    "placeId": "ChIJyWDn6ndZwokR234SqsAnT_s"
+}

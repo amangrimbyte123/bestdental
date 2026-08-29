@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Beach Smile Family Dentistry",
+    "address": "2242 NE 123rd St, North Miami, FL 33181",
+    "latitude": 25.889249399999997,
+    "longitude": -80.15265029999999,
+    "rating": 4.9,
+    "ratingCount": 469,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Holistic medicine practitioner",
+        "Oral surgeon",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://beachsmile.com/",
+    "phoneNumber": "(305) 866-9998",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://beachsmile.com/dental-appointment/",
+        "https://nexhealth.info/book/appt/all-smiles-fl?lid=339574&rwg_token=AE37R_hTEHQxIDL3nA-0m2c6nHrvoCvezUqCCTfdvROtMOj59gcffmMSWX0siY8KyjIUA4gRe-gBSuFJblAXkXzGyDF7UrdRaw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKgoeeadL9QcIMns_6g0CUzSMhHyMuNJoyhTev8K8nPZi_zUBgoGGooUNhWIyeA2UhWBzEeAHA35pQaDwg4fRP_pkh8uUNd_Pm_Nj4CyK1dcnMZK-P45zho7kzBK3d4vFoj8PE8g",
+    "cid": "13572190437262570946",
+    "fid": "0x88d9b29b66d7dc1f:0xbc5a1b4b4cfd35c2",
+    "placeId": "ChIJH9zXZpuy2YgRwjX9TEsbWrw"
+}

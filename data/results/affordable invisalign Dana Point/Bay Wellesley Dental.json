@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Bay Wellesley Dental",
+    "address": "15 Wellesley St W Unit 210, Toronto, ON M4Y 0G7, Canada",
+    "latitude": 43.6645471,
+    "longitude": -79.3854394,
+    "rating": 4.8,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist"
+    ],
+    "website": "http://www.baywellesleydental.com/",
+    "phoneNumber": "+1 416-920-5777",
+    "openingHours": {
+        "Thursday": "10 AM–6:30 PM",
+        "Friday": "10 AM–6:30 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7:30 PM",
+        "Tuesday": "10 AM–6:30 PM",
+        "Wednesday": "10 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmt1MwjKAUVRaXWre9Xw3ENzEn2DtkOswETttQoIWRDjzJ5zn7PWkHIBhb_fBmxVCo2xFiYF5qZcVgOXvjEwBPzJUt8fMjRmC8gOmJQWPfieeKxTuL-AJUMJsfUx9WU14SDlzRi1-D_EePE",
+    "cid": "6392699401398948114",
+    "fid": "0x882b35464ea8960d:0x58b76e3c503c9112",
+    "placeId": "ChIJDZaoTkY1K4gREpE8UDxut1g"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "6150 W Touhy Ave, Niles, IL 60714",
+    "latitude": 42.0130171,
+    "longitude": -87.77986899999999,
+    "rating": 4.1,
+    "ratingCount": 1004,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/niles/928",
+    "phoneNumber": "(847) 588-2800",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqNvw6jrBTWo53wlGgEtV-dsZHX2-Rrzw9ubSTR8HTkSpnVIs5TVBO63zL1tiJyEUsapqgLSxLcPU4Rzxv60mI91ODQU_rtfR8MgWSPtWX1vaMsYEYsPNXkzpv9ftcFts6k9DcPA",
+    "cid": "1005224471739662284",
+    "fid": "0x880fc92ecbcd3a33:0xdf34654c5927fcc",
+    "placeId": "ChIJMzrNyy7JD4gRzH-SxVRG8w0"
+}

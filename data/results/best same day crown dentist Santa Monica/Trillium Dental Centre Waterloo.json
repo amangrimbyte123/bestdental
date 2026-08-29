@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Trillium Dental Centre Waterloo",
+    "address": "550 King St N, Waterloo, ON N2L 5W6, Canada",
+    "latitude": 43.49772,
+    "longitude": -80.52672,
+    "rating": 4.8,
+    "ratingCount": 550,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.trilliumdentalcentre.com/",
+    "phoneNumber": "+1 519-746-4000",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://hello.chatnow.live/TrilliumDentalCentre"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZp_AZzaHuL_baUPVcxMk1AOk52uaMI6kYWkAr-rKhK_-rgb6jlaf9Zj1sX75sVXUEF2EhVrXFcwYtWXQ2vpVVJKnfxKYotWzRtX9IMbmXtUqqhLg0xobZzPt1hQhbFf4ns70",
+    "cid": "12196380597698894973",
+    "fid": "0x882bf3c6a38127a1:0xa9423f88cf4f1c7d",
+    "placeId": "ChIJoSeBo8bzK4gRfRxPz4g_Qqk"
+}

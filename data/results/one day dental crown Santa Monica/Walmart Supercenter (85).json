@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "5735 S Transit Rd, Lockport, NY 14094",
+    "latitude": 43.1471501,
+    "longitude": -78.6928757,
+    "rating": 3.7,
+    "ratingCount": 3687,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2107-lockport-ny/?veh=seo_loc",
+    "phoneNumber": "(716) 438-2404",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7JiEynGBpT8xC5jmK3rvpi-J4LaY_RSI9lmuWtl-bO719VICzBcmh3l7jnGHlWMbBWUv2PO4WHonAYddDK75JF9CREgXwbgL2F_YNmu6biT9B-I0T2xWXDrFNJPd9CuyrUpy7",
+    "cid": "6406747449053770322",
+    "fid": "0x89d378da7c1f85f9:0x58e956dc4a7d7252",
+    "placeId": "ChIJ-YUffNp404kRUnJ9StxW6Vg"
+}

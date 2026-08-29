@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Hakim Dental Centre",
+    "address": "3001 Dougall Ave, Windsor, ON N9E 0A2, Canada",
+    "latitude": 42.2729652,
+    "longitude": -83.0144495,
+    "rating": 4.6,
+    "ratingCount": 118,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://hakimdental.com/",
+    "phoneNumber": "+1 519-250-9222",
+    "openingHours": {
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9:30 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–3 PM",
+        "Tuesday": "9:30 AM–3 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxs_BPi9sQqAHlHMl2693vmBx0i8I2rT2hlmm5wq8V5eF3Zkolw8UZ2YJqA-pM9jhUFPyOA5LdpRG4ws0KsVRv2ysQgT0aGsebTVf5pOp-fFiNGhSK1zPII8WMNJcMIq-aPHxe",
+    "cid": "9789751578379644691",
+    "fid": "0x883b2c5f2b6fa2db:0x87dc2f3134a36f13",
+    "placeId": "ChIJ26JvK18sO4gRE2-jNDEv3Ic"
+}

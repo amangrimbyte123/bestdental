@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Dental Clinic",
+    "address": "94-24 63rd Dr, Rego Park, NY 11374",
+    "latitude": 40.7291509,
+    "longitude": -73.86276099999999,
+    "rating": 3.5,
+    "ratingCount": 233,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://regopark.dental/",
+    "phoneNumber": "(718) 275-4545",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–5 PM",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPT5-SCWh9FofrOQ6uvmOrD9-8-e1C2sS53gGpSxgv_9rlH5wzgQ1cRwOVskQfSlgrrRSWamOLFuDrtcsDsVu1mbW4RxBujBEreximr8OKq9rAxApyfuDYF0_apgHFgC0yiY-7Og",
+    "cid": "15322088987429206379",
+    "fid": "0x89c25e37e00dbf2b:0xd4a2fec110a4796b",
+    "placeId": "ChIJK78N4DdewokRa3mkEMH-otQ"
+}

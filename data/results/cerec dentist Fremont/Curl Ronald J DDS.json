@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Curl Ronald J DDS",
+    "address": "2259 Hayes Ave, Fremont, OH 43420",
+    "latitude": 41.3418132,
+    "longitude": -83.144337,
+    "rating": 4,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(419) 332-1091",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "9 AM–12 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=d2XFJGEHqB8xfaQa27JAUQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=149.31044&pitch=0&thumbfov=100",
+    "cid": "2529381614173211085",
+    "fid": "0x883bc6c1f6fadacd:0x231a2b2d4632c9cd",
+    "placeId": "ChIJzdr69sHGO4gRzckyRi0rGiM"
+}

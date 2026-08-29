@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "1698 US-98, Daphne, AL 36526",
+    "latitude": 30.602874699999997,
+    "longitude": -87.89593169999999,
+    "rating": 4.2,
+    "ratingCount": 521,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/daphne/1274",
+    "phoneNumber": "(251) 621-3540",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRajOVykb2NzuByLBhVSJRIHd-b2hNwQsU8PcPOdEz9YQawubdhfKu4-VjGep0jsQhcMSw0qnASFYYCT_5XSQTczZVuOsJnCXrMgnvwoFK7mvrPg7cXU-oo_piL5WXGA1yeE_nAQ",
+    "cid": "3117786889515747542",
+    "fid": "0x889a417fd10fd647:0x2b449aa842f4c8d6",
+    "placeId": "ChIJR9YP0X9BmogR1sj0QqiaRCs"
+}

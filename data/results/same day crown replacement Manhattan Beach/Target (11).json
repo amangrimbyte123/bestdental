@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "1300 Long Grove Dr, Mt Pleasant, SC 29464",
+    "latitude": 32.8240812,
+    "longitude": -79.8186757,
+    "rating": 4.1,
+    "ratingCount": 494,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mt-pleasant/1529",
+    "phoneNumber": "(843) 388-1973",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEhd2bGEpG05dpmu5dA9CPBLBjyomHPqTvkpwYM2Nn7sVWVFvZUdOotxEI4kcARGDupF5BgB6CHcsc5vIPmEU50pdKRC4GCO7b5s-ej13gSLWx47OvLjIuqlP7l70pB13CtdKn",
+    "cid": "2716973876583379541",
+    "fid": "0x88fe72184d18f7f3:0x25b4a15879c4b255",
+    "placeId": "ChIJ8_cYTRhy_ogRVbLEeVihtCU"
+}

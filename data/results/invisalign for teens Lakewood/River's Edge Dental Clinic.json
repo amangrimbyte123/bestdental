@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "River's Edge Dental Clinic",
+    "address": "16023 Elmhurst Ln #104, Lakeville, MN 55044",
+    "latitude": 44.716578999999996,
+    "longitude": -93.1722522,
+    "rating": 4.9,
+    "ratingCount": 1020,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.riversedgesmiles.com/",
+    "phoneNumber": "(952) 232-6454",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.riversedgesmiles.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmzYNhVuHS5grKfS_PGqMeHDwyxq9afxR7vsRcfHA3WlPzYJWaTK8-VE9jFfkFH7Hnd-inBioF2quHFPyR6HLdYOKICvQdwKWgN3LFQEI15zb9j7gWHXchKZ_pbTbzznoiERU7hA",
+    "cid": "2366996604462064668",
+    "fid": "0x87f634196c8786c5:0x20d942def184641c",
+    "placeId": "ChIJxYaHbBk09ocRHGSE8d5C2SA"
+}

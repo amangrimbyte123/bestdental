@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "American Dental Hicksville",
+    "address": "180 S Broadway, Hicksville, NY 11801",
+    "latitude": 40.7648102,
+    "longitude": -73.521023,
+    "rating": 2.7,
+    "ratingCount": 183,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.lovenationaldental.com/",
+    "phoneNumber": "(516) 433-1234",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1wPzt2rBUpI1yWpe5te8UKfN9mq_GEDC6hdg1aQQeshcsMokZ86DZi7ZH30CuorDSboobDHjQvV97LhLCS8NjcUF_cyFgxwTqf7efz1mVxrE8lKqkWfQXIO9v99jnkfhAmMOizg",
+    "cid": "4072684252927181875",
+    "fid": "0x89c2811d5ab5b227:0x388514c0020d4433",
+    "placeId": "ChIJJ7K1Wh2BwokRM0QNAsAUhTg"
+}

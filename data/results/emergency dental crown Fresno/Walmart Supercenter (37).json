@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "2500 Lake Shore Dr E, Ashland, WI 54806",
+    "latitude": 46.6034851,
+    "longitude": -90.8508148,
+    "rating": 3.8,
+    "ratingCount": 1478,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1672-ashland-wi/?veh=seo_loc",
+    "phoneNumber": "(715) 682-9699",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmp28nGpdJ8mdiYn-RGsuejE-5cls-872a01mjLaEWxyNVvbRPGfJTNW6LJr1dXWT0f1URPN4fAyIREcUBZHJV2YpD99JfyzQW1pzeC2RwqHtJ_FDRI8PaL1875NY62xGlkTPRc_ssA6Bt",
+    "cid": "2213906522318116464",
+    "fid": "0x52a9116eb7dabbbb:0x1eb9604094b11670",
+    "placeId": "ChIJu7vat24RqVIRcBaxlEBguR4"
+}

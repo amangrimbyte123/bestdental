@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Soundview Dental",
+    "address": "175 E Main St Ste 116, Huntington, NY 11743",
+    "latitude": 40.880412,
+    "longitude": -73.4003865,
+    "rating": 5,
+    "ratingCount": 439,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://soundviewdentalpllc.com/",
+    "phoneNumber": "(631) 421-4131",
+    "openingHours": {
+        "Thursday": "9 AM–3 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "12–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://soundviewdentalpllc.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-5DTXQv_yz8HW3udD7DRLQO_Z9MUoizEvpIurDyK-mEBfF_xI9WaAhsjZyyDr2xW_VA7nzzZYYQSiCtI9nnMLVgl8tZZmje6t_uT3zveuvqKxAOeRaAezvHKHlIT7Z96s18Ym",
+    "cid": "6135725876868559465",
+    "fid": "0x89e827d502b8b9c3:0x55267a2d31ec3269",
+    "placeId": "ChIJw7m4AtUn6IkRaTLsMS16JlU"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Prestige Dental Care",
+    "address": "6169 S Jog Rd B-2, Greenacres, FL 33467",
+    "latitude": 26.5884911,
+    "longitude": -80.149362,
+    "rating": 4.9,
+    "ratingCount": 430,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.prestigedentalcarefl.com/",
+    "phoneNumber": "(561) 965-3933",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.com/schedule/0a7c1df8-f136-11ee-a303-02812e505b51/",
+        "https://www.patientsreach.io/schedule/0a7c1df8-f136-11ee-a303-02812e505b51/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gZE_PFqPrRTxeNRLXC5I8-5-36TdiO0-7rfITz-0V7xLC9Qn2IKkO8yMsKR1uMJ4C7PrEL18B7tIqjge7bA0P6nPfd0g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6KRMzqHneQ4l3ypIiAlf2sGeM6iMnArQtHuJ36olXvKSiCNiFg-YNZpCXZky9LGkCEITR1S9QKITIUtltclwQrBuf4ZrWxXntoZeUJx1DjIl-ly2BqKh9pPM4TDYi3PJAbO7d",
+    "cid": "14538087294778107889",
+    "fid": "0x88d927caa39eb435:0xc9c1a95e56de67f1",
+    "placeId": "ChIJNbSeo8on2YgR8WfeVl6pwck"
+}

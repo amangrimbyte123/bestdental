@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "The Home Depot",
+    "address": "1032 Research Center Drive Atlanta SW, Atlanta, GA 30331",
+    "latitude": 33.727027899999996,
+    "longitude": -84.5039723,
+    "rating": 4,
+    "ratingCount": 2564,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Bathroom supply store",
+        "Flooring store",
+        "Garden center",
+        "Hardware store",
+        "Kitchen supply store",
+        "Lumber store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.homedepot.com/l/Cascade/GA/Atlanta/30331/130?emt=MSGoogleMaps",
+    "phoneNumber": "(404) 691-2077",
+    "description": "Chain home improvement retailer for tools, appliances & other products (some offer truck rentals).",
+    "openingHours": {
+        "Tuesday": "6 AM–9 PM",
+        "Wednesday": "6 AM–9 PM",
+        "Thursday": "6 AM–9 PM",
+        "Friday": "6 AM–9 PM",
+        "Saturday": "6 AM–9 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "6 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9baOCfMPlIR_lJaSsatWoM_47Fz9ByqvOFUuvm5Hu9ROQX4L_48B6xqfxIFSeWGD0huH6mxsruXvkUBuDCDMoGvz0nvMC-nApcT58JMuHjfGu6Dwbrdydb2nPeKJ4P7paQW4",
+    "cid": "2560125659246128706",
+    "fid": "0x88f51c340cab4981:0x238764b913ba6e42",
+    "placeId": "ChIJgUmrDDQc9YgRQm66E7lkhyM"
+}

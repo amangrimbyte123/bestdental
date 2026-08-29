@@ -1,0 +1,30 @@
+{
+    "position": 11,
+    "title": "At Home Veterinary Services",
+    "address": "1619 3rd Ave, New York, NY 10128",
+    "latitude": 40.7814979,
+    "longitude": -73.95102109999999,
+    "rating": 4.8,
+    "ratingCount": 78,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Acupuncturist",
+        "Animal hospital"
+    ],
+    "website": "http://www.athomevet.com/",
+    "phoneNumber": "(646) 688-3087",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQjOeMSqMmxCv87FC3VWWV8tdDVCJw-YTKY6UZ_yTlB3-KsIespPLk-L-Ww6Nn0bdcg3I1-6Q_GNB4b6qHrCuDQfQGYcgdAT7vKFWk0mjxttgjCbnHIkrbDjtg76nQkqplYSckvQ",
+    "cid": "10792870878615847675",
+    "fid": "0x89c258b0ad8ddc33:0x95c7fae18a8e42fb",
+    "placeId": "ChIJM9yNrbBYwokR-0KOiuH6x5U"
+}

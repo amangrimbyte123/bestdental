@@ -1,0 +1,40 @@
+{
+    "position": 2,
+    "title": "Jade Dental Palm Beach",
+    "address": "3098 Forest Hill Blvd #2, Palm Springs, FL 33406",
+    "latitude": 26.650248899999998,
+    "longitude": -80.089822,
+    "rating": 5,
+    "ratingCount": 490,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.jadedentalpb.com/",
+    "phoneNumber": "(561) 834-5233",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/patient/#/auth/onlineschedule?realm=drfernandez&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmX64gIUiGRgOUxPmV3b2tbxgP9KPnj5m45B1vUJtImS31Ekf-a30j9f6lnSmnWG0dAoJ-RNUvs12zboocE6oWyblt3BHnsQTsyhObdV6-msvX_R1A_e-9zUEOVkAofdpqoD4RcEeztrzZ1",
+    "cid": "3645040302140985329",
+    "fid": "0x88d8d78f1443e4c3:0x3295c8d7b1188ff1",
+    "placeId": "ChIJw-RDFI_X2IgR8Y8YsdfIlTI"
+}

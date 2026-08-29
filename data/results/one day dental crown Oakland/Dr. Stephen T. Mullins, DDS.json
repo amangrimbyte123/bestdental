@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Dr. Stephen T. Mullins, DDS",
+    "address": "1279 Memorial Dr, Oakland, MD 21550",
+    "latitude": 39.4173425,
+    "longitude": -79.38757799999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(301) 533-0633",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bmkdPEDrqWpLXoJb-7zClw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=355.92096&pitch=0&thumbfov=100",
+    "cid": "15345760470919109007",
+    "fid": "0x884aab56b95fa89d:0xd4f717d7cd5d598f",
+    "placeId": "ChIJnahfuVarSogRj1ldzdcX99Q"
+}

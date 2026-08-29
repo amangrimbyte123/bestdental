@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Cusp Dental Boutique",
+    "address": "4440 Shore Dr Ste 100, Virginia Beach, VA 23455",
+    "latitude": 36.904997699999996,
+    "longitude": -76.12488309999999,
+    "rating": 4.9,
+    "ratingCount": 613,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.cuspdentalboutique.com/",
+    "phoneNumber": "(757) 904-4347",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 AM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.cuspdentalboutique.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlyTTRrNAwfN-a4miDzt1F3KVLxhlUnKRMvkn8UIw44fJJjlw5r9Ob1zY5KU_UDaw_aeYy-rnWOvHou-KApRkxuO0Zdy6ZPqtslA2qM8Uni7FUIBZSmz8jwjcQGtqDLQ6kQNrxN",
+    "cid": "8377188169751900935",
+    "fid": "0x89ba9520612d8d75:0x7441c04192aab307",
+    "placeId": "ChIJdY0tYSCVuokRB7OqkkHAQXQ"
+}

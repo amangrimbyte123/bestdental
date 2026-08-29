@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Watts Dental",
+    "address": "99 Dr M.L.K. Jr St N, St. Petersburg, FL 33701",
+    "latitude": 27.7717603,
+    "longitude": -82.64645,
+    "rating": 4.9,
+    "ratingCount": 505,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://wattsdentalfl.com/",
+    "phoneNumber": "(727) 440-3330",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7-5jk71UuUnLpeb00tBlL4AOhMjkEC9-B5I78eZ_cSSie2iowLqh-mtUKNdpgeEMU9YbkIE4pdqHV7mHGDcWWpwDmq3Tqiln8CAKIQLVUrSOspYDs6yQpMFUSNAfp60sx82ET",
+    "cid": "10312450070944264484",
+    "fid": "0x88c2e1b71082f8a9:0x8f1d2eb3aa95b124",
+    "placeId": "ChIJqfiCELfhwogRJLGVqrMuHY8"
+}

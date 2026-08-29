@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Johnson Orthodontics",
+    "address": "18947 John J. Williams Hwy Suite 310, Rehoboth Beach, DE 19971",
+    "latitude": 38.7249224,
+    "longitude": -75.1381359,
+    "rating": 5,
+    "ratingCount": 580,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.rehobothorthodontics.com/",
+    "phoneNumber": "(302) 645-5554",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:45 PM",
+        "Tuesday": "7:30 AM–4:45 PM",
+        "Wednesday": "7:30 AM–4:45 PM"
+    },
+    "bookingLinks": [
+        "https://www.rehobothorthodontics.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHxK6ys6ZlzWJXqcOZwSnbgY1RSA1fEsxwIRK-uW-894YLtyuiDD3YtQglNvwpdX-85sS5uG3sKfCztKFI0JaKZmr_67smKt0qLfzIlO2kR1WMdZwW7-Btfv-78q3Idi0ZqS32",
+    "cid": "4452848696772767298",
+    "fid": "0x89b8b7f49c8ca3a9:0x3dcbb24c29b3ae42",
+    "placeId": "ChIJqaOMnPS3uIkRQq6zKUyyyz0"
+}

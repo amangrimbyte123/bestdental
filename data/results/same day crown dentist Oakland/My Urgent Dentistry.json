@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "My Urgent Dentistry",
+    "address": "21100 Allen Rd Suite 1, Woodhaven, MI 48183",
+    "latitude": 42.153896599999996,
+    "longitude": -83.2273098,
+    "rating": 2.5,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Urgent care center"
+    ],
+    "website": "http://www.myurgentdentistry.com/",
+    "phoneNumber": "(877) 734-3131",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnoB5Z-p8OY9kBgan1it9f8qA3r2GWB7zJVh4sHC2BbjSgxAlSK6s3qpJzGh8NbpefHPOOYRVX9dzL-BYyVgWGydUVFaJh1RuwNsGBwOJ99jX_FHrJukcD3egr8WBpW78CB9U0a",
+    "cid": "7934545334847222471",
+    "fid": "0x883b38f57655befb:0x6e1d2af169cd32c7",
+    "placeId": "ChIJ-75VdvU4O4gRxzLNafEqHW4"
+}

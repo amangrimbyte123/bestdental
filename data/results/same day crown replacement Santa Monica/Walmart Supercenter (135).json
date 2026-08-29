@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "3101 W Kimberly Rd, Davenport, IA 52806",
+    "latitude": 41.5573787,
+    "longitude": -90.6224891,
+    "rating": 3.8,
+    "ratingCount": 4627,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5115-davenport-ia/?veh=seo_loc",
+    "phoneNumber": "(563) 445-0272",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkiyDDEXloJsoPCrFnBIB6yeMaKQ4qobiZsGaeOrJS9t5vh0hfh7w4Annt48VGTOO-9DKCdWc7APBJ5HFKHvd8j_EHa4eN_z9rPi6tNfxqH4ta9j9B5ggjz3F0__CoOOoTdV5bndDqE28Q",
+    "cid": "5090902974447922582",
+    "fid": "0x87e3cae1e50b741d:0x46a6854851f2ad96",
+    "placeId": "ChIJHXQL5eHK44cRlq3yUUiFpkY"
+}

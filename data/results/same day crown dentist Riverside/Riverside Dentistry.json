@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Riverside Dentistry",
+    "address": "207 W Main St, Lowell, MI 49331",
+    "latitude": 42.934169999999995,
+    "longitude": -85.340006,
+    "rating": 5,
+    "ratingCount": 177,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.riversidedentistrymi.com/",
+    "phoneNumber": "(616) 897-7179",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3aWOxRac9u2xAUSorL3PB8UOUXTsQCN4mct5xzTMRyYR7wylOWioL3EofqKtpUginx21rH67A3ijryXHGPTw9AtmbdVKjP5XPQj8WfftzHjxXzkexI-y2tTP4SSdMhcXPVdKwSnBjLgf-",
+    "cid": "15951423754797366458",
+    "fid": "0x88185cb0af11e947:0xdd5ed764066cbcba",
+    "placeId": "ChIJR-kRr7BcGIgRurxsBmTXXt0"
+}

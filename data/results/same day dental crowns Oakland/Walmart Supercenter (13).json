@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "2300 W Atlantic Blvd, Pompano Beach, FL 33069",
+    "latitude": 26.227822,
+    "longitude": -80.1548947,
+    "rating": 3.9,
+    "ratingCount": 10700,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2962-pompano-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 971-7170",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-5XtDAiJsiH8mz6hjAiLqbB6-4oBn9UMXwzuBHArOsNIiAQSBNmmNw0TwLgeMzngAL8qXSV2t3qKvtYyQPYNzaBSsJrMLPa9SbI0X8BCMYr8B9oYB2BgxL41rqCPzKP2cT01W",
+    "cid": "11878366131091315649",
+    "fid": "0x88d9030f52a8e301:0xa4d86f0fdbba9bc1",
+    "placeId": "ChIJAeOoUg8D2YgRwZu62w9v2KQ"
+}

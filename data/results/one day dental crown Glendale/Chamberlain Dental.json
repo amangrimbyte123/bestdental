@@ -1,0 +1,40 @@
+{
+    "position": 7,
+    "title": "Chamberlain Dental",
+    "address": "555 S Hercules Ave #403, Clearwater, FL 33764",
+    "latitude": 27.959196,
+    "longitude": -82.75350949999999,
+    "rating": 4.8,
+    "ratingCount": 213,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Anesthesiologist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental laboratory",
+        "Dental radiology",
+        "Emergency dental service"
+    ],
+    "website": "http://www.chamberlaindental.com/",
+    "phoneNumber": "(727) 441-6060",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4 PM",
+        "Wednesday": "8:30 AM–3 PM",
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.chamberlaindentalimplants.com/",
+        "https://flexbook.me/ccsd?rwg_token=AE37R_i_s--qT7OC_ts7szP5mJRhtXRfiqg2pUIIiFvH5vsN2rmSjowmB1SXvd3YpFIHaFtK421YLdd6l6aJIsdluKxV72TcUw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3Ea1MRMGAn4jR1dgdLLRRVpNCMCds_f0SubPpKa76s9Qm1yiHLriA9EJS52_BrZ1H7udIxvHKD8MZ8KzmyhzMDaqmUlqant343kuKyR40hXAUC7Ilo4Dol0Mjv-m09Wg86vs",
+    "cid": "6746800083104248244",
+    "fid": "0x88c2f037b3d3c625:0x5da172edf40131b4",
+    "placeId": "ChIJJcbTszfwwogRtDEB9O1yoV0"
+}

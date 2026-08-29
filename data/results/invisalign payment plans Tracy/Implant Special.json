@@ -1,0 +1,25 @@
+{
+    "position": 10,
+    "title": "Implant Special",
+    "latitude": 33.819334999999995,
+    "longitude": -84.251414,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "https://www.titaniumdental.net/contact-us/lawrenceville",
+    "phoneNumber": "(888) 414-6752",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "18432682739916366584",
+    "fid": "0x47e317e0132fc649:0xffce0b4a9a3062f8",
+    "placeId": "ChIJScYvE-AX40cR-GIwmkoLzv8"
+}

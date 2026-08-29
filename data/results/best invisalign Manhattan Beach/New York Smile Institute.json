@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "New York Smile Institute",
+    "address": "693 5th Ave 14th floor, New York, NY 10022",
+    "latitude": 40.761151999999996,
+    "longitude": -73.974791,
+    "rating": 4.9,
+    "ratingCount": 367,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Oral surgeon"
+    ],
+    "website": "https://www.nysi.org/",
+    "phoneNumber": "(212) 319-6363",
+    "openingHours": {
+        "Thursday": "9:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5 PM",
+        "Tuesday": "9:30 AM–5 PM",
+        "Wednesday": "9:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8WFkQiuxvS2ri2oydX-6yVK7V4Bj47q3PtVGaeVdsUQRh_qB6Sy6wwypPHZdAzZLk28sIVGP2_a8MbZVx48C4rbdrhXColIZhwtTG8noZ136QifmcMSRuS63w7mhLhWkOsTcR",
+    "cid": "10044439189154867118",
+    "fid": "0x89c259004f6b8d6f:0x8b6504398d96a7ae",
+    "placeId": "ChIJb41rTwBZwokRrqeWjTkEZYs"
+}

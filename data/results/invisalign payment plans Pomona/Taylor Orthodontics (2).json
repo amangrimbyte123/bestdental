@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Taylor Orthodontics",
+    "address": "13011 W U.S. Hwy 42, Prospect, KY 40059",
+    "latitude": 38.369486699999996,
+    "longitude": -85.5944383,
+    "rating": 5,
+    "ratingCount": 58,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.taylororthodontics.com/",
+    "phoneNumber": "(502) 228-2122",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.taylororthodontics.com/request-an-appointment.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2o9AbQWSzXe_GjvT4-11gmnrezRxA1MtDoT5q7S9cndjNC3EDjAhBR9fO5RXOlHLWu0RmPyjBbKuyUn_O-jrqA8EKFEpgWgoADx9c5saTD6Yvshyy6HUpRQWqZ2yOuRiDJSRy0g",
+    "cid": "5102175430230431240",
+    "fid": "0x886977d5ecdbd32d:0x46ce9185749c5608",
+    "placeId": "ChIJLdPb7NV3aYgRCFacdIWRzkY"
+}

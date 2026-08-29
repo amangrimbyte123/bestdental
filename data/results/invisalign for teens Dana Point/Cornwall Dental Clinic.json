@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Cornwall Dental Clinic",
+    "address": "11 Church St, Cornwall, PE C0A 1H0, Canada",
+    "latitude": 46.2290916,
+    "longitude": -63.2166481,
+    "rating": 4.9,
+    "ratingCount": 1105,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://keepsmilingcornwall.com/",
+    "phoneNumber": "+1 902-566-4004",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.keepsmilingcornwall.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQcEcwpIdSx5i91ju6VbU6mb28_JTKLbG99PhJmcHVQ5o8Fkicn-Lzb0vM_j9n5jPi2tb5j_NIl1uVH0KnnrOdBBHFHpbbLYGkukesEsOyi5hfr0ngKsDY4UV08xu7AisMAhht",
+    "cid": "12230506430706855566",
+    "fid": "0x4b5fac91812b13ad:0xa9bb7ccc7969ae8e",
+    "placeId": "ChIJrRMrgZGsX0sRjq5pecx8u6k"
+}

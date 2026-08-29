@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Eau Claire Family Dental",
+    "address": "1018 Regis Ct, Eau Claire, WI 54701",
+    "latitude": 44.8066576,
+    "longitude": -91.4731099,
+    "rating": 4.5,
+    "ratingCount": 108,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://eauclairefamilydental.com/",
+    "phoneNumber": "(715) 832-8063",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jLiVLqNe8u3wC0HQQFYnDQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=298.55875&pitch=0&thumbfov=100",
+    "cid": "10646563636702956910",
+    "fid": "0x87f8bcf9e11bbdbf:0x93c031383c454d6e",
+    "placeId": "ChIJv70b4fm8-IcRbk1FPDgxwJM"
+}

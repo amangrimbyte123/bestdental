@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "3100 Fairlane Dr, Allen Park, MI 48101",
+    "latitude": 42.285098399999995,
+    "longitude": -83.2073108,
+    "rating": 4.2,
+    "ratingCount": 744,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/allen-park/2033",
+    "phoneNumber": "(313) 768-0064",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9nXDKefe-ALfRSXefE0RCzQj4-6-HiV7hookIoS_Bb0VCg-HwVAeZHpny-Cbl7e3klE8QYlwU1qaPsPp-Pvc5W_esyJ4Vu0eVqk0xx_7X3GLjeYG0n7WVVYhdD_8pR4YgeoFHRq00Yegd",
+    "cid": "1882389220983573227",
+    "fid": "0x883b3445e757e641:0x1a1f9705edc00aeb",
+    "placeId": "ChIJQeZX50U0O4gR6wrA7QWXHxo"
+}

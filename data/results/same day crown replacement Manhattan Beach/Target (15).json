@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Target",
+    "address": "1200 Linton Blvd, Delray Beach, FL 33444",
+    "latitude": 26.4371869,
+    "longitude": -80.0850683,
+    "rating": 3.9,
+    "ratingCount": 871,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/delray-beach/642",
+    "phoneNumber": "(561) 265-3500",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnU2ZSIHQh9C4euEsbPuIvQon9bAJ0patd3S_mIeFCJHrcj1-obkrewnQEEFvSPRh7RDfkEPtCWfsuo9cs4b3aDGWW4YlXd-j_539W81PD37vYj_clcO6vXyWBNCVTCvO1yZg9x",
+    "cid": "13395404838137948831",
+    "fid": "0x88d8e0105b284839:0xb9e609ba77c2ea9f",
+    "placeId": "ChIJOUgoWxDg2IgRn-rCd7oJ5rk"
+}

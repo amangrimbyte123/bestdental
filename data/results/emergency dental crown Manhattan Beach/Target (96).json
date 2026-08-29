@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "12830 Walker Branch Rd, Charlotte, NC 28273",
+    "latitude": 35.1001881,
+    "longitude": -80.985208,
+    "rating": 4,
+    "ratingCount": 864,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/charlotte-sw/2132",
+    "phoneNumber": "(704) 583-2601",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhMS_ZVSu1GH4d9j9qXk4wVfzJmurmgCoTgn5Y9y-CnWmxTtj6Z1c1SM2vAZ_ci7A73w_cZMtISvZfwSmZoxZRDzkE--3B2ZSXNQwqeM3Q_4up6CK9Dfn0uJcIy5s4tWNc-2I0LeaK9Xg",
+    "cid": "2228930481179579467",
+    "fid": "0x88569a7fba1d23a9:0x1eeec07697bfd44b",
+    "placeId": "ChIJqSMdun-aVogRS9S_l3bA7h4"
+}

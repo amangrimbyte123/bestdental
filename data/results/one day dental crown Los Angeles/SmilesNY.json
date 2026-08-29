@@ -1,0 +1,39 @@
+{
+    "position": 1,
+    "title": "SmilesNY",
+    "address": "220 E 63rd St Lobby F, New York, NY 10065",
+    "latitude": 40.763378599999996,
+    "longitude": -73.96376529999999,
+    "rating": 4.9,
+    "ratingCount": 313,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://smilesny.com/",
+    "phoneNumber": "(332) 248-2838",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://smilesny.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1hSXPwaYn0AV1MIOESw3G3qe2I9_Yu3AwBtNjjq1NtMKU4gdc8wgO-otp5d66R1tzHLRvATbl6iammcsNU7H19lO7Jc9ThhpsV8VLXo00mMXPLeanuW9DA4jFHj-yyiW3AijB9w",
+    "cid": "17300545747143925642",
+    "fid": "0x89c258e895085623:0xf017e2b1dee89f8a",
+    "placeId": "ChIJI1YIlehYwokRip_o3rHiF_A"
+}

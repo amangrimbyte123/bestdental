@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Doctors Network",
+    "address": "719 Franklin Ave, Brooklyn, NY 11238",
+    "latitude": 40.673871,
+    "longitude": -73.9565971,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Dental insurance agency"
+    ],
+    "website": "https://www.doctorsnetwork.com/",
+    "phoneNumber": "(866) 800-3168",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.doctorsnetwork.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaBeDapwtsc9zEC65RwVClFfWpUZI5k1QK5-hL-DO-yyX2L03eme1vBlhTTbmvCmH3OyXDklcvbFCz5eVnfrE9EVvXAH6gUbfto6C4AJPr-8fpsmKjKQI6FDh8jL8qNG52AkvEYQ",
+    "cid": "11581223176075490087",
+    "fid": "0x6cbd245a43b93ed1:0xa0b8c51e62803327",
+    "placeId": "ChIJ0T65Q1okvWwRJzOAYh7FuKA"
+}

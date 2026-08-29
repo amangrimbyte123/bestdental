@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Albany Braces",
+    "address": "1004 Western Ave, Albany, NY 12203",
+    "latitude": 42.6733972,
+    "longitude": -73.8144355,
+    "rating": 4.9,
+    "ratingCount": 498,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.albanybraces.com/",
+    "phoneNumber": "(518) 489-8377",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.albanybraces.com/?schedule_consultation=true"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxgaF6a9y23ZEuO7HyAfSQqLFLMSI6pN2_blP9cu5-YMJj0T108jCUbVRYMmAGv--0YId59aDCgwtaPKONzyAFkyA77aMUxb7XwEwXR-dlvCtbeFXkZfql9UoeVKNssg5AnYw8VQ",
+    "cid": "7472086190793670734",
+    "fid": "0x89de0b1e3c7e55b5:0x67b22ecd3d5bc04e",
+    "placeId": "ChIJtVV-PB4L3okRTsBbPc0usmc"
+}

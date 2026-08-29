@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Downtown Dental CT",
+    "address": "1023 Main St, Bridgeport, CT 06604",
+    "latitude": 41.178415,
+    "longitude": -73.1893303,
+    "rating": 4.8,
+    "ratingCount": 726,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://downtowndentalct.com/",
+    "phoneNumber": "(203) 367-0400",
+    "openingHours": {
+        "Tuesday": "9:30 AM–8 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "9:30 AM–8 PM",
+        "Friday": "9:30 AM–6 PM",
+        "Saturday": "9:30 AM–6 PM",
+        "Sunday": "10 AM–5 PM",
+        "Monday": "9:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://bridgeport.downtowndentalct.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk99l1xCJ6Ly--XvH0j90OVfppHdRobeweK1qm6B4LcZU1kkv95D_sAzvEN0D7JVAP4drMGSE7idl7mfAD4bZSVLQQ5fTJQvo0XP6i_Q7Yb6PJ9sagfulSrdyZl1dup0QfGtXsu",
+    "cid": "10973391579199437771",
+    "fid": "0x89e80e70c3df84f5:0x984951807371fbcb",
+    "placeId": "ChIJ9YTfw3AO6IkRy_txc4BRSZg"
+}

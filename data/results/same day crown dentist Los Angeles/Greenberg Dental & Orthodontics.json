@@ -1,0 +1,39 @@
+{
+    "position": 5,
+    "title": "Greenberg Dental & Orthodontics",
+    "address": "4732 S Kirkman Rd, Orlando, FL 32811",
+    "latitude": 28.493125799999998,
+    "longitude": -81.4605206,
+    "rating": 4,
+    "ratingCount": 1033,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenbergdental.com/offices/kirkman",
+    "phoneNumber": "(407) 292-7373",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenbergdental.com/appointments/?office=Kirkman"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDF9gk224qPJGGrzdKeIM_Ud9iIqhrOZO8awxvPLJucmu5sgjSY5icrv8Zg-UXu7F9LO7DUqI5nX5f2MDu5bEGYx4WfMuEVw7fiPu_-vFR83f1pc41JOsuO4h9850bbi7_FfA",
+    "cid": "4319582622469963974",
+    "fid": "0x88e77ecdc4ae2015:0x3bf23d824e45c0c6",
+    "placeId": "ChIJFSCuxM1-54gRxsBFToI98js"
+}

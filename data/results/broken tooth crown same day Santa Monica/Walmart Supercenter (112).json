@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "5370 Allentown Pike, Temple, PA 19560",
+    "latitude": 40.41708,
+    "longitude": -75.9203933,
+    "rating": 3.8,
+    "ratingCount": 6126,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Supermarket",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2614-temple-pa/?veh=seo_loc",
+    "phoneNumber": "(610) 939-0601",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCfrRyilOEtzCDm7pZxiS8_Wv73z1uJc6IvZ6ci-EeVcFjSQk9JOd1nO7v7LviibMRyVmQw7vhTunojlWY5ksME27tDG_hJiQS8Sffo392yvV6p5gerQbNwZJ8QVYmFeb1apMm0Q",
+    "cid": "3633792304746348244",
+    "fid": "0x89c677e034573525:0x326dd2d937f43ed4",
+    "placeId": "ChIJJTVXNOB3xokR1D70N9nSbTI"
+}

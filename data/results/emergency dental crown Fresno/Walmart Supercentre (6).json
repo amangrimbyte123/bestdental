@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart Supercentre",
+    "address": "2525 St Clair Ave W, York, ON M6N 4Z5, Canada",
+    "latitude": 43.6680541,
+    "longitude": -79.48458149999999,
+    "rating": 3.8,
+    "ratingCount": 2483,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/1004?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 416-763-7325",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTapOOlnPVrn3puteLPlaWhCV_camTeuKR4oot5xyeBnvTjviivQzm3dJX4z30DEbPDV6anA_k3lRnCl_wDr3cqtRQpOtxpb73Ie8lDtcrEv3V3fM4kr7OdYj6rEZj7VKNifoxpmrlXLHD",
+    "cid": "2378035224850940814",
+    "fid": "0x539e47083ae98e75:0x21007a70089b438e",
+    "placeId": "ChIJdY7pOghHnlMRjkObCHB6ACE"
+}

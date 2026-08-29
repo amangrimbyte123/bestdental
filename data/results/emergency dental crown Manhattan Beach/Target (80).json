@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "3970 SW Archer Rd, Gainesville, FL 32608",
+    "latitude": 29.6215071,
+    "longitude": -82.38434219999999,
+    "rating": 4.2,
+    "ratingCount": 1141,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/gainesville/687",
+    "phoneNumber": "(352) 376-5260",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWlZoOez-RqON67OZLtXZV6x99KXBWONMAVDzYUAz6GLuY3gPcAgmhHSdM5zeRCBOl0Cc6td5BXAtTAQ3xyqpx5jp1zOmCdC9C6Ijwr5-UYZ4gtPdquAiLVNTRo1g1IQJvs0z_w1MTBv8",
+    "cid": "1110637762032509362",
+    "fid": "0x88e8a32bc29b779d:0xf69c729001521b2",
+    "placeId": "ChIJnXebwiuj6IgRsiEVACnHaQ8"
+}

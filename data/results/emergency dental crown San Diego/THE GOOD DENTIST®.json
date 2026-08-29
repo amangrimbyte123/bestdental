@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "THE GOOD DENTIST®",
+    "address": "3326 Jenkins Rd Ste 103, Chattanooga, TN 37421",
+    "latitude": 35.047057599999995,
+    "longitude": -85.127657,
+    "rating": 4.9,
+    "ratingCount": 457,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://www.gooddentist.com/",
+    "phoneNumber": "(423) 521-1984",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/3179/index.html?amp%3Bmode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklhCp9Gj99m9ordTCiSyKYkHKIRPBroEdykH_QZGiFgE9YxErv9D8R2DG7dEgzNBtHRRU-uR19CdKn2KzKKaHyBnow6vjlSGlf146dfcDJelQ7_QcGtWyI72S9i3fILCL_pIEfkJ9UpX5m",
+    "cid": "1408978061228950188",
+    "fid": "0x886063548b22c39d:0x138db214e3dec2ac",
+    "placeId": "ChIJncMii1RjYIgRrMLe4xSyjRM"
+}

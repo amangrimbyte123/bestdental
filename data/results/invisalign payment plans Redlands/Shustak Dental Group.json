@@ -1,0 +1,25 @@
+{
+    "position": 3,
+    "title": "Shustak Dental Group",
+    "latitude": 42.275619899999995,
+    "longitude": -71.80763999999999,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Service establishment"
+    ],
+    "website": "http://shustakdental.com/",
+    "phoneNumber": "(508) 754-7799",
+    "openingHours": {
+        "Thursday": "8 AM–4 AM",
+        "Friday": "8 AM–2 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "13282731733152007365",
+    "fid": "0xf5e94bf015c9019:0xb855be22e95584c5",
+    "placeId": "ChIJGZBcAb-UXg8RxYRV6SK-Vbg"
+}

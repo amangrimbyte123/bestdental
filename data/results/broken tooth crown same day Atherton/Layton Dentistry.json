@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Layton Dentistry",
+    "address": "225 N Torrence St, Charlotte, NC 28204",
+    "latitude": 35.215589,
+    "longitude": -80.8272416,
+    "rating": 5,
+    "ratingCount": 193,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Medical supply store",
+        "Teeth whitening service"
+    ],
+    "website": "https://laytondentistrync.com/",
+    "phoneNumber": "(704) 333-1620",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://laytondentistrync.com/",
+        "https://book.modento.io/layton-dentistry"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_4e2QvllQe2R8FxBWZVo0Fu9ouryYESTpJS4D_1X1hJSAY3wvhS_USCiSt9a_tr4YcsjfDCvDShNOzrBRLKQavjR7tiY-_fumtMWNQDRCo-CqZA5CLoMxFbcD3TtzM3YXpucHWRjvGd8i",
+    "cid": "8769354082831569047",
+    "fid": "0x88569ff5d1992833:0x79b3011388cc1097",
+    "placeId": "ChIJMyiZ0fWfVogRlxDMiBMBs3k"
+}

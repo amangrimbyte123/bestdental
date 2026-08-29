@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "5900 Britton Pkwy, Dublin, OH 43016",
+    "latitude": 40.0740473,
+    "longitude": -83.1375928,
+    "rating": 3.8,
+    "ratingCount": 4097,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2471-dublin-oh/?veh=seo_loc",
+    "phoneNumber": "(614) 717-9660",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrWb4hvnjEYqAxtIXEbcGouwIKSDZQiJdO4x4zDLeXA7yRyDt1oWXT3Qk1jcZwjuNCrauFh6zLoHiGALE4eV75SxTBUhedt66eJqU8s590CAm-CkBwDH8DB4iB3pepumFFyGCBwqQkNvZW",
+    "cid": "12365935665959276075",
+    "fid": "0x8838930e75357505:0xab9ca0f87cd60e2b",
+    "placeId": "ChIJBXU1dQ6TOIgRKw7WfPignKs"
+}

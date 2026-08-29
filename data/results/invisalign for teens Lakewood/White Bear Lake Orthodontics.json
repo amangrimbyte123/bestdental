@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "White Bear Lake Orthodontics",
+    "address": "4437 Lake Ave S #A, White Bear Lake, MN 55110",
+    "latitude": 45.0755208,
+    "longitude": -93.01689499999999,
+    "rating": 3.1,
+    "ratingCount": 13,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.wblortho.com/",
+    "phoneNumber": "(763) 999-0055",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yTQsfd8ChXxH1frBt9Ei3A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=281.75516&pitch=0&thumbfov=100",
+    "cid": "16053965573147432081",
+    "fid": "0x52b2d1a465737d81:0xdecb24a197cd9491",
+    "placeId": "ChIJgX1zZaTRslIRkZTNl6Eky94"
+}

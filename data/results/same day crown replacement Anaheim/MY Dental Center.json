@@ -1,0 +1,34 @@
+{
+    "position": 11,
+    "title": "MY Dental Center",
+    "address": "1252 N Euclid St, Anaheim, CA 92801",
+    "latitude": 33.8516131,
+    "longitude": -117.9410185,
+    "rating": 4.9,
+    "ratingCount": 577,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mydentalctr.com/",
+    "phoneNumber": "(714) 776-8681",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–1 AM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.mydentalctr.com/schedule-form/",
+        "https://book.patientconnect365.com/#/83aec758-3fd5-4456-b124-726b795a8b8c"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkS-HJXvBspw4UDcR3i8VmgHXXIQjaS2dG5NRfYVmi0Zzxy8Svo_uPoo1YMLf2Mozk0js9R-Kt-fk9P3Lz-FrCVN4hBkvtewxiKLQs6_2sy0Z8LwAAZCEq7HyhMDbiOP4Q9CNLlkw",
+    "cid": "13341701021126715270",
+    "fid": "0x80dd29f696e4d595:0xb9273e642fb96786",
+    "placeId": "ChIJldXklvYp3YARhme5L2Q-J7k"
+}

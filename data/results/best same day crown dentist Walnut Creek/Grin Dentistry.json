@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Grin Dentistry",
+    "address": "10208 Lantern Rd, Fishers, IN 46037",
+    "latitude": 39.9367109,
+    "longitude": -86.0144294,
+    "rating": 4.9,
+    "ratingCount": 456,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://grindentistry.com/",
+    "phoneNumber": "(317) 598-4746",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_eq5UFCTbXNOWhd9tlAK7WadFIR2Xt6WZGKQ7wtKGwwk2jCRD8Dk36Hhzj3UZFDlfeyYK4gGMvcHZfbhkSPYwYTMJ8J2oIVMOCQK7-i5UWhpCpM9KSmsHmGifYiNrL0809Rex__agvl1V",
+    "cid": "3993322877137224332",
+    "fid": "0x8814b361b37f49f9:0x376b21ffcd34828c",
+    "placeId": "ChIJ-Ul_s2GzFIgRjII0zf8hazc"
+}

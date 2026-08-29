@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1095 Industrial Parkway, Saraland, AL 36571",
+    "latitude": 30.7995566,
+    "longitude": -88.0969451,
+    "rating": 3.9,
+    "ratingCount": 4899,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1212-saraland-al/?veh=seo_loc",
+    "phoneNumber": "(251) 675-8000",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmuUN7aoU2uEYvZP7FHiKXRJt-h60CB1Mysh2C7G2Lf_cFzLcpXLXtvAJ8aVEDZrE4a9Q8f9Vyr8HttS0PSIThQHQO1NJlGKARSNlab_1B6rvhFlRySHXjgEEWNi9jINFzW9Bcuw",
+    "cid": "2790914961047636820",
+    "fid": "0x889a541ad15f20d1:0x26bb525ec3914b54",
+    "placeId": "ChIJ0SBf0RpUmogRVEuRw15SuyY"
+}

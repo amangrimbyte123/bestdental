@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "South Jonathan L DMD",
+    "address": "2112 Danville Rd SW B, Decatur, AL 35601",
+    "latitude": 34.5734804,
+    "longitude": -87.01028,
+    "rating": 4.2,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(256) 355-7555",
+    "openingHours": {
+        "Thursday": "7 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3:30 PM",
+        "Tuesday": "7 AM–3:30 PM",
+        "Wednesday": "7 AM–3:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9IzixXBl9xph5YGBAVY5EA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=132.78256&pitch=0&thumbfov=100",
+    "cid": "5419095733148336599",
+    "fid": "0x8862846fb153b9b3:0x4b347edb922441d7",
+    "placeId": "ChIJs7lTsW-EYogR10Ekktt-NEs"
+}

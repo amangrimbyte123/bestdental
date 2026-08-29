@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Winston Churchill Dental",
+    "address": "2955 Argentia Rd D1, Mississauga, ON L5N 0A2, Canada",
+    "latitude": 43.59903,
+    "longitude": -79.7831099,
+    "rating": 4.8,
+    "ratingCount": 1051,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.wcdental.ca/",
+    "phoneNumber": "+1 905-858-2345",
+    "openingHours": {
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "7 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–8 PM",
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.wcdental.ca/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4jjNYaxcXtmUI3RFmfjUQ3ncCB2erd8zwZ5LCrG6ZyKq7LvM2X3lAIBO5jlk3x9xmJ3EAA388biu_-lH_O9nxvXy8F6JL4wLMhhWs_vrB86c4kQVcSpwYhnE-frnAlm8jX4S7gA",
+    "cid": "13795442552543274320",
+    "fid": "0x882b6a551b8b234f:0xbf7341e8ffa66550",
+    "placeId": "ChIJTyOLG1VqK4gRUGWm_-hBc78"
+}

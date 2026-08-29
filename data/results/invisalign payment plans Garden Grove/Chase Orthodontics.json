@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Chase Orthodontics",
+    "address": "61 Main St, Stoneham, MA 02180",
+    "latitude": 42.4978445,
+    "longitude": -71.10114469999999,
+    "rating": 4.9,
+    "ratingCount": 120,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.chaseortho.com/",
+    "phoneNumber": "(781) 438-2100",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://chaseortho.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDHw__S0ZifE5dhbAZxxxCfIYY8YonZ8SLyPw8p1ASJe9NWQOvc6PKe0tpC47y5uTxqgz0MqB7ib9ps0Vi3pFtA7Ht6bEQA1FhvBcWuoG2mlaxelRzPBQjmdykGg3ayYpY_Bg",
+    "cid": "1512836661371044360",
+    "fid": "0x89e374a6cfc3fbf9:0x14feaced9c358208",
+    "placeId": "ChIJ-fvDz6Z044kRCII1nO2s_hQ"
+}

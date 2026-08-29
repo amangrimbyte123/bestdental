@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Dental World",
+    "address": "1250 W State Rd 434 Ste 1008, Longwood, FL 32750",
+    "latitude": 28.6972788,
+    "longitude": -81.37124,
+    "rating": 4.9,
+    "ratingCount": 267,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalworldinc.com/",
+    "phoneNumber": "(407) 830-4401",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "10 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://app.aevadigital.com/public/virtual-consult?org=9817ec9f-842e-4f7c-9aff-cc4fd7a0c3b2"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7NhQ_lTfxKfe8ZSj2Xg5RFtnT9AwidBoRsrADGy7QSJwtq21u4pRiJUGNUV3lhHmCffDhfc10pKecYURdbLRnPSMoB4FWt5i5xlwv8VM32uqB5nACPlRV7LsktJhQa3BpByc",
+    "cid": "7838475140111364829",
+    "fid": "0x88e7721500fe79e3:0x6cc7db9c231172dd",
+    "placeId": "ChIJ43n-ABVy54gR3XIRI5zbx2w"
+}

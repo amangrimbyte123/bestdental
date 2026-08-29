@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "485 Airport Hwy, Wauseon, OH 43567",
+    "latitude": 41.5756413,
+    "longitude": -84.13627559999999,
+    "rating": 3.9,
+    "ratingCount": 2638,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2350-wauseon-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 337-8900",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkz6DHer39Pw3a0vn-8ctAbGsG45XywPMdgz4uEKSmIaCGcFANeH6H6XbYf5Ff6SEeLD6LykViqaqXpyXhQJ053De7VyLC9D7TMP1joOmQ2pbhA3aI0LJPWrH2BOe4LfoCmQVe",
+    "cid": "2621643369013814988",
+    "fid": "0x883c4fa917ba8565:0x2461f2c109d3a6cc",
+    "placeId": "ChIJZYW6F6lPPIgRzKbTCcHyYSQ"
+}

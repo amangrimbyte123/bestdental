@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "West Soho Dentistry",
+    "address": "22 Renwick St, New York, NY 10013",
+    "latitude": 40.7250048,
+    "longitude": -74.0083272,
+    "rating": 4.9,
+    "ratingCount": 56,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.westsohodentistry.com/",
+    "phoneNumber": "(212) 645-2808",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/west-soho-dentistry-53287?LocIdent=92366&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_l_Ik4AOxeUeirNR615kYTB-lo_a6gMRytcEkaPnxbE1OcLFx-entity&rwg_token=AE37R_jSiMoIkMSRSzSgWEEP3IOUeNJ4tjv5brIt6rsg4mvD9noKuokvMCMvXQmry9sWaw9wnVs-UyKbzfVVssXf5lgtQaX2SF7ZwGiqXYQ9M4-gXDGmOyI%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4GRig0AHlk4ZttGAYgpEArHotyE_aBP4btsg5G06fz1mwIYPqdahDMPoYUdgQL9LE0UoG7M6d6IE8sN90H47vNmT5Gt1b5n9NBAkgebBxZZz12yq1CPbA3M19bcWHIZ1G1jNM2g",
+    "cid": "8561768163398374199",
+    "fid": "0x89c259f36953f3bb:0x76d182c84c9bd337",
+    "placeId": "ChIJu_NTafNZwokRN9ObTMiC0XY"
+}

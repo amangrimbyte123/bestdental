@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "White River Dental",
+    "address": "2380 Merchant Mile, Columbus, IN 47201",
+    "latitude": 39.198187,
+    "longitude": -85.95078699999999,
+    "rating": 4.5,
+    "ratingCount": 985,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.wrdental.com/",
+    "phoneNumber": "(812) 378-5500",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.wrdental.com/patient-information/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIg3LClZyVvO-cs7oXh2jGrqzEw9k2lDF5Xq3bbcBKHrH4DCSva_DHb2eur_nPGg6-_hxWGET3IHnpz6U-zlnACjhBSZzDH6EV_MeU6pVW4U6GEAi_KOsd-LBacu0iJeGl6lVXnf22iivq",
+    "cid": "2337907696008080523",
+    "fid": "0x886b9f0d9faafb29:0x2071eaa9aa36ac8b",
+    "placeId": "ChIJKfuqnw2fa4gRi6w2qqnqcSA"
+}

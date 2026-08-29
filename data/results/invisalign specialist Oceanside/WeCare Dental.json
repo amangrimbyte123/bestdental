@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "WeCare Dental",
+    "address": "2785 Long Beach Rd, Oceanside, NY 11572",
+    "latitude": 40.643792999999995,
+    "longitude": -73.6392985,
+    "rating": 4.9,
+    "ratingCount": 355,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://wecareoceanside.com/",
+    "phoneNumber": "(516) 536-5340",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "8:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC6000000000489&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMFOif3RNSYjS4Ogi3Uxnh8HE27SfFc1rojPVQl4gsj667JLIkmxyDi9MCLZKo-dsovBuuCr6LR0lnbNso6jjBo7ITrFRESYuNW1VnnfV1lLPrPjyZPBXKgbTnFzvsToCHELQpYV-MsCY",
+    "cid": "5602585075708642579",
+    "fid": "0x89c27b1ecb6b1575:0x4dc061714d84c513",
+    "placeId": "ChIJdRVryx57wokRE8WETXFhwE0"
+}

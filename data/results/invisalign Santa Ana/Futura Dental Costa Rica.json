@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Futura Dental Costa Rica",
+    "address": "25 metros sur del Centro comercial Momentum Lindora San Jose, C. Lindora, San José, Santa Ana, 10901, Costa Rica",
+    "latitude": 9.951871599999999,
+    "longitude": -84.1953741,
+    "rating": 4.5,
+    "ratingCount": 17,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.futuradentalcr.com/",
+    "phoneNumber": "+506 8510 3456",
+    "openingHours": {
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "9 AM–5:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uCxs3qj3u4faolKiNH6KXw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=253.9733&pitch=0&thumbfov=100",
+    "cid": "16272940665382418629",
+    "fid": "0x8fa0f9a5a1a53afd:0xe1d519514320b8c5",
+    "placeId": "ChIJ_TqloaX5oI8RxbggQ1EZ1eE"
+}

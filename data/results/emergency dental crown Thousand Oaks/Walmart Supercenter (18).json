@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "1470 S Court St, Circleville, OH 43113",
+    "latitude": 39.5820504,
+    "longitude": -82.9484753,
+    "rating": 3.9,
+    "ratingCount": 3179,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1427-circleville-oh/?veh=seo_loc",
+    "phoneNumber": "(740) 477-3678",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIIaiw_umkCCnTgZlsFSMtqOql2HBNO5XzTsX5WRNI8aGMcVUutZaigkyva6G2gyPRpfSrjpglrI9c0bwM7_qtLGJSDy5YhHrbv7v6trqQaVEbmyoErwjicXXS8NK0SUyzFO7Ydg",
+    "cid": "15551262982623168611",
+    "fid": "0x8847777547864805:0xd7d12f49dfef8863",
+    "placeId": "ChIJBUiGR3V3R4gRY4jv30kv0dc"
+}

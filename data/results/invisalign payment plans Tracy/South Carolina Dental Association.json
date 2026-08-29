@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "South Carolina Dental Association",
+    "address": "120 Stonemark Ln, Columbia, SC 29210",
+    "latitude": 34.062100799999996,
+    "longitude": -81.1348919,
+    "rating": 4.5,
+    "ratingCount": 2,
+    "type": "Association / Organization",
+    "types": [
+        "Association / Organization"
+    ],
+    "website": "http://www.scda.org/",
+    "phoneNumber": "(803) 750-2277",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vpTnwza8cCHN4_QA7ovKUg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=122.290016&pitch=0&thumbfov=100",
+    "cid": "10655280838385613600",
+    "fid": "0x88f8a25beada58ed:0x93df2977ea003b20",
+    "placeId": "ChIJ7Vja6lui-IgRIDsA6ncp35M"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Braceology Orthodontics",
+    "address": "875 Montréal Rd, Ottawa, ON K1K 0S7, Canada",
+    "latitude": 45.4465384,
+    "longitude": -75.63100299999999,
+    "rating": 5,
+    "ratingCount": 144,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.braceology.ca/",
+    "phoneNumber": "+1 613-618-3384",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.braceology.ca/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncChLlzZYGHvO0XShnN8EL-JQqFPjIExeFdftNYKriy2VHsnnVQzwy7-_jxlBG_ZqlTkifX-jOKIIVs5TJzUidCXW62JPgK0ofMatJK4wtx7OrO6rbuo8NnZjiY9RJ4ctWXVttOA",
+    "cid": "1227977309230275175",
+    "fid": "0x4cce05d66a567353:0x110aa6db4ce91a67",
+    "placeId": "ChIJU3NWatYFzkwRZxrpTNumChE"
+}

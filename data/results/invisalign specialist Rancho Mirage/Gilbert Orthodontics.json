@@ -1,0 +1,34 @@
+{
+    "position": 1,
+    "title": "Gilbert Orthodontics",
+    "address": "601 Elm Pl, Highland Park, IL 60035",
+    "latitude": 42.1877577,
+    "longitude": -87.802038,
+    "rating": 5,
+    "ratingCount": 411,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://gilbert-ortho.com/",
+    "phoneNumber": "(847) 432-3038",
+    "openingHours": {
+        "Thursday": "10 AM–6:30 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://calendly.com/gilbertortho/complimentaryconsult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbNPkMjpM1rdle8HlBP_FMpVNi-yzahZ1qOsCJATcZ7xGivws9gWzD7-P_gHgibSudaSeAXboY0uafDWus9wr3yZYqYYjKbWlQfpWS5omqyvrzlLq8dmqFr6-hPYTgPIZLkuI",
+    "cid": "10916715726943007498",
+    "fid": "0x880fc1bd00786cc7:0x977ff71d4a5bb30a",
+    "placeId": "ChIJx2x4AL3BD4gRCrNbSh33f5c"
+}

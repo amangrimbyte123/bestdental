@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Michelle Davis Dental",
+    "address": "7800 Parkway Dr, Leeds, AL 35094",
+    "latitude": 33.5455156,
+    "longitude": -86.5457397,
+    "rating": 5,
+    "ratingCount": 577,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://leedsfamilydentistry.com/",
+    "phoneNumber": "(205) 699-8583",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/michelledavisdental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngDagcaFuPC0UMTzbiN7MwJ0nAqHrtd9j4GcySjOqwExK1qyZUoOqsvVQa78dNKzGHPb9iFU4soXCtFo9XvMBtu5Yr_gouUE9EzziWpp8o-E0Q4pWgdtB-iulZdPEJXigdwGo1yZNr0jUi",
+    "cid": "3993663356675257858",
+    "fid": "0x88896d0c9835f18d:0x376c57a9df1f7602",
+    "placeId": "ChIJjfE1mAxtiYgRAnYf36lXbDc"
+}

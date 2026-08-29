@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Steel City Orthodontics",
+    "address": "850 Beaver Grade Rd Ste 104, Moon Township, PA 15108",
+    "latitude": 40.515086,
+    "longitude": -80.2197983,
+    "rating": 4.8,
+    "ratingCount": 103,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://steelcityorthodontics.com/",
+    "phoneNumber": "(844) 204-0234",
+    "openingHours": {
+        "Thursday": "12:01 AM–11:59 PM",
+        "Friday": "12:01 AM–11:59 PM",
+        "Saturday": "12:01 AM–11:59 PM",
+        "Sunday": "12:01 AM–11:59 PM",
+        "Monday": "12:01 AM–11:59 PM",
+        "Tuesday": "12:01 AM–11:59 PM",
+        "Wednesday": "12:01 AM–11:59 PM"
+    },
+    "bookingLinks": [
+        "https://steelcityorthodontics.com/request-a-consultation/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ckiXSA6KgdDrasAfURD6Rg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=129.7833&pitch=0&thumbfov=100",
+    "cid": "9617151749585673817",
+    "fid": "0x88345dbb282b5c85:0x8576fc8ff9149e59",
+    "placeId": "ChIJhVwrKLtdNIgRWZ4U-Y_8doU"
+}

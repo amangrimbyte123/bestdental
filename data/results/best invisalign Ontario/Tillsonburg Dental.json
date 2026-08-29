@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Tillsonburg Dental",
+    "address": "253 Broadway St #100, Tillsonburg, ON N4G 0H8, Canada",
+    "latitude": 42.863643599999996,
+    "longitude": -80.7312808,
+    "rating": 4.8,
+    "ratingCount": 193,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.tillsonburgdental.ca/",
+    "phoneNumber": "+1 519-842-8431",
+    "openingHours": {
+        "Thursday": "8 am–5 pm",
+        "Friday": "8 am–2 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–4:30 pm",
+        "Tuesday": "10 am–7 pm",
+        "Wednesday": "8 am–4:30 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhG25WZxCV1r2oWdCROdmBgEZz3NH1i7lueKtHCgCNBwyUfWVJhgEA4XvPKyT6PkYUuWVJaRY0Gz4kDavhBTFBYHEdlRC4DnurTFOsz5-tvBYttlF2ti2sunpMCOGweTo7THs5",
+    "cid": "16662608922558850931",
+    "fid": "0x882c2bf3b7cc79f9:0xe73d7a88645fe773",
+    "placeId": "ChIJ-XnMt_MrLIgRc-dfZIh6Pec"
+}

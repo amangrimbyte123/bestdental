@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "8770 Dell Center Dr, Liverpool, NY 13090",
+    "latitude": 43.189081099999996,
+    "longitude": -76.24238919999999,
+    "rating": 3.9,
+    "ratingCount": 3673,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1831-liverpool-ny/?veh=seo_loc",
+    "phoneNumber": "(315) 622-5401",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfXRrBv2xWm8-bJl9tekV_4DSpMJoB6jhOv30dRvfZHehWeB8YryEGAl3z6utpABAZ_Q2lCyPf3g4058JYI90BYUw2N26lCJmyVJFv31z-l9BpqfCgRTdoT2MVCWGjch7fWaMl-w",
+    "cid": "6751278955048890060",
+    "fid": "0x89d9ef32d0db329b:0x5db15c7097426ecc",
+    "placeId": "ChIJmzLb0DLv2YkRzG5Cl3BcsV0"
+}

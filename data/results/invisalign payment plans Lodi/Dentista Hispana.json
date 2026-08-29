@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Dentista Hispana",
+    "address": "147 Prospect St #1, Passaic, NJ 07055",
+    "latitude": 40.8601034,
+    "longitude": -74.1269009,
+    "rating": 4.5,
+    "ratingCount": 171,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentistahispana.com/",
+    "phoneNumber": "(973) 471-8003",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkd03XDHCz7CzUwjSt-lddvWfkZeOCUobZY-SLVQO2Z9tmoOs97rb7qL8wWSJGyshWSSjmVWMMb0FTPa8-w75Iy0DalSL231_ThrgOfM4SN5ZJCJdf15LvDiiulvvZ7klvnHWgNZw",
+    "cid": "13998874283973769083",
+    "fid": "0x89c2fed3765e2ceb:0xc245fdfdf79b777b",
+    "placeId": "ChIJ6yxedtP-wokRe3eb9_39RcI"
+}

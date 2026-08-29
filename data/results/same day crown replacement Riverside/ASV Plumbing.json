@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "ASV Plumbing",
+    "latitude": 40.2052495,
+    "longitude": -75.2091504,
+    "rating": 5,
+    "ratingCount": 116,
+    "type": "Plumber",
+    "types": [
+        "Plumber",
+        "Service establishment"
+    ],
+    "website": "http://asvplumbing.com/",
+    "phoneNumber": "(267) 760-0879",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnX4RSkquOB2CGoZerXUJYSlpHJurHaG0Lxh2tkr9l3PnLbyt910TlZwsOvdX_LxuHu2R5E3hASfGqVDtTwr4B4uNz0K-8DhNxyIjwgO9LzsbpsoWePyi6-YEX4kJtH-Cl57FPD",
+    "cid": "5112779767266849799",
+    "fid": "0x86f5903dc2212c17:0x46f43e1c12beb407",
+    "placeId": "ChIJFywhwj2Q9YYRB7S-Ehw-9EY"
+}

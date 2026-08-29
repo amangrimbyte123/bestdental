@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Hallandale Dental Center",
+    "address": "632 W Hallandale Beach Blvd, Hallandale Beach, FL 33009",
+    "latitude": 25.9860744,
+    "longitude": -80.1543496,
+    "rating": 5,
+    "ratingCount": 59,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://hallandaledent.com/",
+    "phoneNumber": "(229) 350-6499",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneDbYrCywj2JUcgJwXMqZuVbHTleO6vbsQxjseP4A17X-nmyPuxMq6hlYBPYRJPvIl3kZR6QxbSVXP_kywIEqmYJK-l_6h0l1vVPcphWGYZsxv7qXVW1dVvah38Jkp4u_0D8SVSu84S78W",
+    "cid": "11035265279642172320",
+    "fid": "0x88d9ac7783fdb823:0x9925234df345fba0",
+    "placeId": "ChIJI7j9g3es2YgRoPtF800jJZk"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Smile Boutique of Long Island",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 3.3,
+    "ratingCount": 47,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Service establishment"
+    ],
+    "website": "https://www.fivetownsdental.com/",
+    "phoneNumber": "(516) 295-0181",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–1 PM",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "cid": "1913182841317899251",
+    "fid": "0x89c264554c6a5563:0x1a8cfda85f203bf3",
+    "placeId": "ChIJY1VqTFVkwokR8zsgX6j9jBo"
+}

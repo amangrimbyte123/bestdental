@@ -1,0 +1,30 @@
+{
+    "position": 11,
+    "title": "Walgreens Pharmacy",
+    "address": "3400 Mountain Rd, Pasadena, MD 21122",
+    "latitude": 39.1252669,
+    "longitude": -76.5303304,
+    "rating": 2.4,
+    "ratingCount": 136,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Medical supply store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-3400+mountain+rd-pasadena-md-21122/id=18160",
+    "phoneNumber": "(410) 360-1509",
+    "description": "Department of the Walgreens chain providing prescription medications & other health-related items.",
+    "openingHours": {
+        "Thursday": "9 AM–1:30 PM, 2–8 PM",
+        "Friday": "9 AM–1:30 PM, 2–8 PM",
+        "Saturday": "9 AM–1:30 PM, 2–6 PM",
+        "Sunday": "10 AM–1:30 PM, 2–6 PM",
+        "Monday": "9 AM–1:30 PM, 2–8 PM",
+        "Tuesday": "9 AM–1:30 PM, 2–8 PM",
+        "Wednesday": "9 AM–1:30 PM, 2–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIjwh5I8ZX_wySe1eUzT8QREDvGQoLInS0RPQuOwrguu_yyJ-Ai8D1Rs7Cv1X6mFJ1WQZztZjP53tqB18-AUSQhBTqa2N9ofYJv_4fPbOVyqrsnVu4GV9DxZpCdBFwOsPJFZo8",
+    "cid": "13101747384857172617",
+    "fid": "0x89b7feb9e6616903:0xb5d2c1d49b509a89",
+    "placeId": "ChIJA2lh5rn-t4kRiZpQm9TB0rU"
+}

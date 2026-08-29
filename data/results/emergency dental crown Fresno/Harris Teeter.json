@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Harris Teeter",
+    "address": "323 Copley Pl, Gaithersburg, MD 20878",
+    "latitude": 39.1149558,
+    "longitude": -77.2076459,
+    "rating": 4.4,
+    "ratingCount": 1648,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Produce market",
+        "Seafood market"
+    ],
+    "website": "https://www.harristeeter.com/stores/grocery/md/gaithersburg/downtown-crown/097/00384?cid=loc_09700384_gmb",
+    "phoneNumber": "(301) 963-7904",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty aids.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDpCJDajIibcYQCtXsycvQKnWGBBCUOERILUu0EDQ0n8U2EzTiB5jWfKUPN_tpDnfpfmVid2cZodD_bgWENZSnbTRjKfi7uSZ32D4Elr8NNlW0NR55Cm3VMn491LOJUEzTosVcnA",
+    "cid": "13707350672950969005",
+    "fid": "0x89b62d5a205a9983:0xbe3a4acff8f442ad",
+    "placeId": "ChIJg5laIFottokRrUL0-M9KOr4"
+}

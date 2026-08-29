@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Amazing Dental Care PC",
+    "address": "8415 Bustleton Ave, Philadelphia, PA 19152",
+    "latitude": 40.0705682,
+    "longitude": -75.049413,
+    "rating": 4.8,
+    "ratingCount": 111,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(866) 228-3558",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=diTsfd9OmqUdAQ27X-OwEg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=55.818256&pitch=0&thumbfov=100",
+    "cid": "978409763334478205",
+    "fid": "0x89c6b3f841846739:0xd94027ef453597d",
+    "placeId": "ChIJOWeEQfizxokRfVlT9H4ClA0"
+}

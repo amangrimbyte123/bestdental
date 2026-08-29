@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "321 Killian Rd, Columbia, SC 29203",
+    "latitude": 34.138056899999995,
+    "longitude": -80.9663116,
+    "rating": 3.8,
+    "ratingCount": 5037,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4506-columbia-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 754-8884",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlT_Fx4fbeZk7rX2gc-n6eVfIUTZzuWjIzAC3_LqCYM7PT3uwW5xRHi07JXh3ahzVTaJfg2SyrhJ_0aC7EEbavF_jvyj5CCCqEpa5jhXlZ5jCtoMqomuZ8UZsWIDo8E3VrKRxN1TQ",
+    "cid": "482746696031149020",
+    "fid": "0x88f8a8609de61a37:0x6b30f8ff56e1bdc",
+    "placeId": "ChIJNxrmnWCo-IgR3Btu9Y8PswY"
+}

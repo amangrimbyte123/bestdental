@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "2795 Chastain Meadows Pkwy NW, Marietta, GA 30066",
+    "latitude": 34.019293999999995,
+    "longitude": -84.55710649999999,
+    "rating": 3.9,
+    "ratingCount": 5346,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/937-marietta-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 427-4933",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6mWDr7cp4DuZLX2M8lryk2VrLyXqKnaFHbgQ94Znmciw4YkWvmPyqoKGcnwSlbr5tAOI7IUIJWbAF9jFWi652mgLqosoO0QYPXXcXNocbCmqN1OHj5_6m0lEe-1_T7561e1tu6CHOxLJ4",
+    "cid": "1303538623159862547",
+    "fid": "0x88f514da8805d301:0x12171978a8720513",
+    "placeId": "ChIJAdMFiNoU9YgREwVyqHgZFxI"
+}

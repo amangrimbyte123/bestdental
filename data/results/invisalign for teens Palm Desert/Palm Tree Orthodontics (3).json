@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Palm Tree Orthodontics",
+    "address": "3885 Florida Ave S, Lakeland, FL 33813",
+    "latitude": 27.9943964,
+    "longitude": -81.9580769,
+    "rating": 4.9,
+    "ratingCount": 722,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dental radiology",
+        "Dentist"
+    ],
+    "website": "https://www.palmtreeortho.com/",
+    "phoneNumber": "(863) 333-0397",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.palmtreeortho.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWni1vT0BVhchx7LHJkPSeLIMm6cQB3-KZoKiEKGaGDIxbAaWhLsMj4DZ1TA-7bEDZITO46Iizs7nqdqSAoWWuMKNBwhyK5PMAUx0fLOUYLFNuFBS0K8h0v11LxnIPnpf3tZ2LJs",
+    "cid": "3929875461240423113",
+    "fid": "0x88dd3935f0d95555:0x3689b8e91ec282c9",
+    "placeId": "ChIJVVXZ8DU53YgRyYLCHum4iTY"
+}

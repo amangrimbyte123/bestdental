@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "Les Belles NYC Dentistry",
+    "address": "110 E 60th St #902, New York, NY 10022",
+    "latitude": 40.763119599999996,
+    "longitude": -73.9688163,
+    "rating": 4.9,
+    "ratingCount": 730,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.lesbellesnyc.com/",
+    "phoneNumber": "(212) 804-8884",
+    "openingHours": {
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–8 PM",
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.nexhealth.com/appt/les-belles-parksixty",
+        "https://nexhealth.info/book/appt/les-belles-parksixty?lid=571&rwg_token=AE37R_gfYeGAiXh9hAWkMGNjGiiDwGr_CufiYPdoXBwiDM1Euk3k2_aJ2hjjExUIoMoNj_7Gf3CEAntmT2VVW5eH0nSBVsKg7eWqe80NFka7ueOoVRrjwC8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkicQqJ1m_Q0Z9yTHRnd6_HTvAyOz9C0kQDBKTyWeJ0cvQaEyRb2kgKWYpxDWeWdBGxNH_Xsj0gumrXlriyKbppqpd8UQvK2JP7R73WxDJVLL9rquJovVLLPEXlIZtM7JhNOo8",
+    "cid": "11376114385743309727",
+    "fid": "0x89c25976828ef8dd:0x9de013c2b670eb9f",
+    "placeId": "ChIJ3fiOgnZZwokRn-twtsIT4J0"
+}

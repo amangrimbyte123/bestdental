@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "61021 Dental",
+    "address": "1355 N Galena Ave, Dixon, IL 61021",
+    "latitude": 41.861012699999996,
+    "longitude": -89.5002397,
+    "rating": 4.6,
+    "ratingCount": 565,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.61021dental.com/",
+    "phoneNumber": "(815) 284-1995",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/61021-dental?location_id=10910&rwg_token=AE37R_iyPVX24z1P9oOpqrBUpC26dZkMLS4MH9H-lXryubhbo1l2sWPELvMRq4fpUI4VMkYhjuBdVzeJ8ELW85sbY0z-WSWAKQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlrzJp8QmMetqnk8vX_NNUS12f-tjsyJPaVFooBblOHVvUaKKxytAfGrCP9zz6x3qxsO53D_o2cYjt3zyAB8cvdUt3BPGW4lr20LbHhgbgaS2Qz3mPl1VeJlcsn9CSFOROjrCIi1kXdgWe",
+    "cid": "3268788064046924392",
+    "fid": "0x8809ac46db936087:0x2d5d116ceb8dc268",
+    "placeId": "ChIJh2CT20asCYgRaMKN62wRXS0"
+}

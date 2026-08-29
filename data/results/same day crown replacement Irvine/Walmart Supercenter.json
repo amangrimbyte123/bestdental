@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "820 Eastern Bypass, Richmond, KY 40475",
+    "latitude": 37.7292492,
+    "longitude": -84.2836772,
+    "rating": 3.9,
+    "ratingCount": 4732,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/719-richmond-ky/?veh=seo_loc",
+    "phoneNumber": "(859) 624-4330",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1hI6FFQMi8VfaKOqj_3iQSzTG4xZUEXEYsvpYjfu2gF1ahMOWFPAjFWAKpRw7hRWiVAJEo75UQ5oByCivf4ZuN1FUwHAgI0OrLLCqOL_e6W8YV5bvrvUfo7X9q-BP5qmIg4hrUg",
+    "cid": "4404374459540226571",
+    "fid": "0x8842fd8b580f8beb:0x3d1f7b3c4eb2c20b",
+    "placeId": "ChIJ64sPWIv9QogRC8KyTjx7Hz0"
+}

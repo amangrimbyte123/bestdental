@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Dr. Tyjuan M. Williams, DMD",
+    "address": "1930 Highland Ave Suite C, Augusta, GA 30904, United States",
+    "latitude": 33.4603353,
+    "longitude": -82.0398972,
+    "rating": 1.8,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 706-738-0482",
+    "openingHours": {
+        "Thursday": "9 am–6 pm",
+        "Friday": "9 am–2 pm",
+        "Saturday": "9 am–2 pm",
+        "Sunday": "Closed",
+        "Monday": "9 am–5 pm",
+        "Tuesday": "9 am–6 pm",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4hKyp_LFED6ZSFUbB6QVeA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=85.54427&pitch=0&thumbfov=100",
+    "cid": "11056563715487408212",
+    "fid": "0x88f9cdf86f5b5425:0x9970ce1e7a19a054",
+    "placeId": "ChIJJVRbb_jN-YgRVKAZeh7OcJk"
+}

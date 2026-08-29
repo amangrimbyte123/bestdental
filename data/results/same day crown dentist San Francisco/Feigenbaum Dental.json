@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Feigenbaum Dental",
+    "address": "11722 Studt Ave, Creve Coeur, MO 63141",
+    "latitude": 38.6680908,
+    "longitude": -90.44249719999999,
+    "rating": 5,
+    "ratingCount": 105,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.feigenbaumdental.com/",
+    "phoneNumber": "(314) 567-1777",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.feigenbaumdental.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_vUw3KtgSE3hftuWnPXe-VDW6M_r5WHYYFK1hv41PXP5nJ2WBhf-lcjB9fGjiKKahYZHMrVO_iy4T5UKsEjVyeiz_679kSX07OhSd0TIr7RrhhBy7B4AcdE0B-0zrSZCtqtoo",
+    "cid": "16980571510545802795",
+    "fid": "0x87df32a364807fa7:0xeba71bd26933662b",
+    "placeId": "ChIJp3-AZKMy34cRK2YzadIbp-s"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "1000 Town Center Dr, York, PA 17408",
+    "latitude": 39.968286299999995,
+    "longitude": -76.773146,
+    "rating": 3.5,
+    "ratingCount": 5438,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2205-york-pa/?veh=seo_loc",
+    "phoneNumber": "(717) 764-1485",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnniBDggh2lAsyvlCo_zKLkTCI_XvCR1FxCwVVW83BIEHi_DNHeOEOZApKMiFJVrANkMU5ci0JBlo9k4DfnlNJInG6RhwsGxwcfV2EUPz38U334Sl8-mK8kTMDwsh-3xQDoGkIEw2XUJNoI",
+    "cid": "17259642846276990302",
+    "fid": "0x89c88c66c4025d67:0xef8691b92273b55e",
+    "placeId": "ChIJZ10CxGaMyIkRXrVzIrmRhu8"
+}

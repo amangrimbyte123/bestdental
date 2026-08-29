@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Dental implant and braces",
+    "latitude": 41.919385399999996,
+    "longitude": -88.072608,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(630) 474-0976",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "cid": "12860884959468722457",
+    "fid": "0x880facc3197e7247:0xb27b0abb124c1919",
+    "placeId": "ChIJR3J-GcOsD4gRGRlMErsKe7I"
+}

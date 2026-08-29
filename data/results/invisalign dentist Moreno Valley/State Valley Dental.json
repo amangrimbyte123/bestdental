@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "State Valley Dental",
+    "address": "63 Graham Rd Unit 3, Cuyahoga Falls, OH 44223",
+    "latitude": 41.1539068,
+    "longitude": -81.5064486,
+    "rating": 4.2,
+    "ratingCount": 461,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.marinonassif.com/",
+    "phoneNumber": "(330) 920-8060",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "8:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.marinonassif.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3_b4-42J-7mVwhQQlGeUUhC3VTd9eIo4gdjo84npzwJKfLH4XcJNf-f8OYS5tz0XfWWDlu6Kqmz1nuCYt2gHuhtj_v6uXzeqxrwo9SqjlB-mugdbvXHcTmSdAoSAeKQyPhKQgAA",
+    "cid": "14971818929748189595",
+    "fid": "0x8831278e702cf0c7:0xcfc695fe151c219b",
+    "placeId": "ChIJx_AscI4nMYgRmyEcFf6Vxs8"
+}

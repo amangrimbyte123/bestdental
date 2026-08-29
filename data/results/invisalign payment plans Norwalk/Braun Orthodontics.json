@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Braun Orthodontics",
+    "address": "427 Stillson Rd #12, Fairfield, CT 06824",
+    "latitude": 41.180614399999996,
+    "longitude": -73.25158689999999,
+    "rating": 4.7,
+    "ratingCount": 46,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Doctor"
+    ],
+    "website": "http://www.braunorthodontics.com/",
+    "phoneNumber": "(203) 374-0512",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "9 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "1–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "1–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlcI5SgmjcvlR399MNIeFljzkGLMPf1wG_d_IbKEpZtYm4-4ohzBK11BcDCVqZteEKp3UZS_uJxZ3n8q8hPgdMX0_oTjVsddSQ--yrxOSed8beiaBEIHRsPpmzLFHPsM7I1q2gy",
+    "cid": "12381579357512973693",
+    "fid": "0x89e80f07138e968f:0xabd434d342debd7d",
+    "placeId": "ChIJj5aOEwcP6IkRfb3eQtM01Ks"
+}

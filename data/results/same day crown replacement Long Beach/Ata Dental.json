@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "Ata Dental",
+    "address": "3192 S John Young Pkwy Ste B, Kissimmee, FL 34746",
+    "latitude": 28.261655299999997,
+    "longitude": -81.43324989999999,
+    "rating": 4.9,
+    "ratingCount": 1010,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.atadental.com/locations/kissimmee-office/",
+    "phoneNumber": "(407) 870-5151",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://adk-bot.atadental.com/adk/book"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIWc_pyUyb94SEisSIA2W4anDzErmA-iVUHl-a1j-FB0g6AXufugisVorwS43YpN5mRflcAb78QYMZxoWJpl6_EGJbNq3mDLwyDK9GVXmXFkCNQs0mNW4quqS2SCDWg2xxy2xwAiSSwMSM",
+    "cid": "7012736600002717895",
+    "fid": "0x88dd8378cd0a76df:0x61523ec85a8ae8c7",
+    "placeId": "ChIJ33YKzXiD3YgRx-iKWsg-UmE"
+}

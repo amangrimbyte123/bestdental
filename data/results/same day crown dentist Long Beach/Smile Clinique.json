@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Smile Clinique",
+    "address": "2213 N Illinois 83, Round Lake Beach, IL 60073",
+    "latitude": 42.388224799999996,
+    "longitude": -88.0625293,
+    "rating": 4.8,
+    "ratingCount": 185,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.smilesclinique.com/",
+    "phoneNumber": "(847) 548-9527",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–3:30 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksYirtivs-l1c6vlc6aifSUu67F5GnbCaE9Ee6y1N0ucGXFWOtb_6BzHCz401-jj4t6ioPCBEMYw47Y-5hJlm7FcY0gHjcEfo06DZjzbtCQ9h3gTisZxwqMoSfj4yeGgzQKJ9k",
+    "cid": "4193903553507460595",
+    "fid": "0x880f851cb2c5ba1d:0x3a33bd0fc90f85f3",
+    "placeId": "ChIJHbrFshyFD4gR84UPyQ-9Mzo"
+}

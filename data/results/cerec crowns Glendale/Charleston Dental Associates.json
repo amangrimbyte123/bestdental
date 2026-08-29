@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Charleston Dental Associates",
+    "address": "111 Brooks St, Charleston, WV 25301",
+    "latitude": 38.346093599999996,
+    "longitude": -81.6311016,
+    "rating": 4.9,
+    "ratingCount": 541,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://charlestondental.org/",
+    "phoneNumber": "(304) 344-0344",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–12:30 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://charlestondental.org/contact-us/?utm_source=NEXT&utm_medium=Google_appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPI0Z1ObNGu72vH0lFB91lvsv05XQMTzZMCl-1-5TOxJ1R8aW3jf-v8B4_exb54k1gw_lqp_TU-zN-GCrCpW7VTWnuKz6YMCP7eg-8SHbT_BhkWnWtXFzhbgjhHbs73JLPNI9XCQ",
+    "cid": "10890628800374078639",
+    "fid": "0x884f2ccf30688717:0x9723493162ef7caf",
+    "placeId": "ChIJF4doMM8sT4gRr3zvYjFJI5c"
+}

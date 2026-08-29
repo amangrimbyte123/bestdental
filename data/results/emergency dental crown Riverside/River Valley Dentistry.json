@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "River Valley Dentistry",
+    "address": "809 Ridgeway Ave, Signal Mountain, TN 37377",
+    "latitude": 35.122613,
+    "longitude": -85.34290999999999,
+    "rating": 4.9,
+    "ratingCount": 143,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.rivervalleydentistry.com/",
+    "phoneNumber": "(423) 886-1160",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/river-valley-dentistry-signal-mountain"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCUkUVaRBFZd02lwXQi8PIZyteKTdiJIINBrMAW8DQYZZgJxL1bZmdDH6XbdyPnCDFXnnhxdzftsO-U_AyJRtnnPvFu5Iai1tjwF4Qy97KpaRXwdGWsxw87-rDIU9NgJgsETQ",
+    "cid": "148717871711823854",
+    "fid": "0x88605f59b3c69345:0x2105a1dcb22a7ee",
+    "placeId": "ChIJRZPGs1lfYIgR7qciyx1aEAI"
+}

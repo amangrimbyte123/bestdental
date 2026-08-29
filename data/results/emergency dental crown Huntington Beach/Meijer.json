@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Meijer",
+    "address": "505 N 26th St, Escanaba, MI 49829",
+    "latitude": 45.751411399999995,
+    "longitude": -87.08666989999999,
+    "rating": 4.4,
+    "ratingCount": 2130,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Garden center",
+        "Grocery store",
+        "Home goods store",
+        "Pet supply store",
+        "Produce market",
+        "Sporting goods store"
+    ],
+    "website": "https://www.meijer.com/shopping/store-locator/294.html?cmpid=LM:Web::::05112021::GoogleGrocery",
+    "phoneNumber": "(906) 233-1100",
+    "description": "Chain retailer featuring brand-name groceries plus apparel, electronics & more.",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnf7Lv8DHSE5InqvzUKejSwsEZWaJX_JaIOkWEKqbWg5Eb9GVfn3s-ZnOnOc4FyaqDTAj8P6UZ46Xtqhkj1T9ZFB6QlQcgsqxjfgLawqvmtE3BfkLiTJGGHs9gRwqeDRLbndzIK",
+    "cid": "4517841064411221895",
+    "fid": "0x4d4dbc43c80ab2b5:0x3eb29882f3e74f87",
+    "placeId": "ChIJtbIKyEO8TU0Rh0_n84KYsj4"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Uptown Dental Group",
+    "address": "240 W 116th St, New York, NY 10026",
+    "latitude": 40.803857,
+    "longitude": -73.95442489999999,
+    "rating": 4.5,
+    "ratingCount": 511,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist"
+    ],
+    "website": "http://www.uptowndentalgroup.com/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=Website",
+    "phoneNumber": "(646) 666-0757",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5:30 PM",
+        "Wednesday": "9:30 AM–5:30 PM",
+        "Thursday": "9:30 AM–5:30 PM",
+        "Friday": "9:30 AM–5:30 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/uptown-dental-group/g/google-schedule-link?rwg_token=AE37R_h7GCo3Rd0JyhI-X70C1wLumpcibt3H3XsmFKmXTDDsicujGD1jsaA3dXCecxO9qkWfth88BfaWPm5Sd3P1zr6Rkc0O3oxkppxujR2-WpT7j5wVODo%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9-PDm-rmqV7aucEAOLp0XwLuMfHNuiI48ytrPfRsrJfqnxB6UdmTHcj5CVyK6IgmlJnbF0gqsCHWAVrO2UGRU-Gu9c8nyeVwJ6Rsc6J4BgLHrPMbOjU9tIYLnqTDxlPefc_F0fQ",
+    "cid": "12080629021335348297",
+    "fid": "0x89c2f616c434285d:0xa7a70416c7f7e449",
+    "placeId": "ChIJXSg0xBb2wokRSeT3xxYEp6c"
+}

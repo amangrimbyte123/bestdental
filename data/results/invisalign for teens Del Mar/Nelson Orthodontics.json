@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Nelson Orthodontics",
+    "address": "2135 Valleygate Dr #201, Fayetteville, NC 28304",
+    "latitude": 35.040115,
+    "longitude": -78.912027,
+    "rating": 4.5,
+    "ratingCount": 324,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.nelsonorthodontics.com/",
+    "phoneNumber": "(910) 860-1991",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4OK0vPoF5daL-NiOngrouBGGE1c0gx64vmi2ZrJ0lsdmhrMtJ2Ld6OomutLKlKzBWib-0Cwnab5s-55i06C0xCHXsnybD16Q78xE-43oMHphEimvXPmmokS-DRs19nD-Tymh1sw",
+    "cid": "8269476622641106307",
+    "fid": "0x89ab1343ffa7f53b:0x72c3152cbaeb8d83",
+    "placeId": "ChIJO_Wn_0MTq4kRg43ruiwVw3I"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "A Dental Dentis",
+    "address": "40 Wall St, New York, NY 10005",
+    "latitude": 40.705131,
+    "longitude": -74.0092317,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.adentistrydentalclinics.com/",
+    "phoneNumber": "(646) 789-4560",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkS_pgxgR1v8YtAi5WUbwFQsTVfuMna3p-RHTxfJB1N83unyzXHtDT-ri-TomTOnpbHLXqQwaK91TDY6ZT7uKmuz3miZ5PI1j_f0yh_IXNmi3lWOg-GrFAyGnZW4YEcnwOAHOgYQSOALWs",
+    "cid": "1639069871765749378",
+    "fid": "0x89c25b0021994051:0x16bf255d3ca47e82",
+    "placeId": "ChIJUUCZIQBbwokRgn6kPF0lvxY"
+}

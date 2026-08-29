@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Brad Pulfer, DDS, PC",
+    "address": "1405 Medical Park Dr, Fort Wayne, IN 46825",
+    "latitude": 41.1241275,
+    "longitude": -85.1216482,
+    "rating": 4.5,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://myfortwaynedentist.com/",
+    "phoneNumber": "(260) 471-1695",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid",
+    "cid": "13843162707757914476",
+    "fid": "0x8815e33b8982972f:0xc01ccb2373d8596c",
+    "placeId": "ChIJL5eCiTvjFYgRbFnYcyPLHMA"
+}

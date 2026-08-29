@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Target",
+    "address": "1490 County Rd 220, Orange Park, FL 32003",
+    "latitude": 30.1043852,
+    "longitude": -81.7080064,
+    "rating": 4.3,
+    "ratingCount": 429,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/fleming-island/1497",
+    "phoneNumber": "(904) 278-8652",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBmvyt4950Igso8tbJkL-_clH9JLTGb6wwPqehKM2AzuLKvpgrCQIvxVmH5SHgmIQCKO8QfU5Dsv3TWIseFMvRa5Z77Q_KZPB-yT2kXgXfGaUIYqjvCJDXh5TQShOUehg4fL7-amdl8CIr",
+    "cid": "12706631517232251245",
+    "fid": "0x88e5c542015a75d5:0xb057060ad469416d",
+    "placeId": "ChIJ1XVaAULF5YgRbUFp1AoGV7A"
+}

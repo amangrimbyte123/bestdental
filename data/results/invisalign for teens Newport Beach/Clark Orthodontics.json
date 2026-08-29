@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Clark Orthodontics",
+    "address": "1530 S Miller St, Shelbyville, IN 46176",
+    "latitude": 39.509887899999995,
+    "longitude": -85.784936,
+    "rating": 4.8,
+    "ratingCount": 82,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.smilesbyclarkortho.com/",
+    "phoneNumber": "(317) 392-6166",
+    "openingHours": {
+        "Thursday": "7:15 AM–4 PM",
+        "Friday": "7:15 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "7:15 AM–4 PM",
+        "Wednesday": "7:15 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknz4dNYEWhIWrUSZC5o7h_myQgZIAz6D6KB-qb0mC4Rg00THsCrPiJ3AF0aJtOKFQQv0bnwPeBC_D1r-hvHxToR2udGzX91Bo2gQ7lVq41EPaWABWip7bisbUNlzSTEZhquOc",
+    "cid": "6630453396474396480",
+    "fid": "0x886b1740e7338711:0x5c041a3c04a37f40",
+    "placeId": "ChIJEYcz50AXa4gRQH-jBDwaBFw"
+}

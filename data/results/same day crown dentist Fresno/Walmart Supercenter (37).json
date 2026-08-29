@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "814 W Bell Ave, Knoxville, IA 50138",
+    "latitude": 41.3051265,
+    "longitude": -93.1064912,
+    "rating": 3.9,
+    "ratingCount": 1328,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2935-knoxville-ia/?veh=seo_loc",
+    "phoneNumber": "(641) 828-7584",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZ62XvzT7DWHDx0pS4IC745U6gnJQUJZotMnACMgTHxM3cMiV6WSvOsN2TEvOEspdRBGS5DGfedkaIrYo2RGv6ZujK4PHAMvU1Sad9cOKHSBstsHUSYprE9XnttpFkysS1S7ID",
+    "cid": "6743561081275546371",
+    "fid": "0x87eed5e906b6e8ff:0x5d95f1131293fb03",
+    "placeId": "ChIJ_-i2BunV7ocRA_uTEhPxlV0"
+}

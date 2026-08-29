@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "Island Orthodontics",
+    "address": "500 Portion Rd #15, Ronkonkoma, NY 11779",
+    "latitude": 40.8299267,
+    "longitude": -73.0919277,
+    "rating": 4.9,
+    "ratingCount": 503,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.islandortho.com/",
+    "phoneNumber": "(631) 588-1199",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNZbez8Jv5VBlPApLHtZlZ9SJQp6SGfWW9hEq4vxIYimijrrZz5gc2mTr-N9MRyY39dddKIh-7pb3SrpcpZBXeYQdL76Fx3i0akgXra2do5d2FY8f0hsEVAUMZ7BN2V4ZmHyXw",
+    "cid": "17412642164526881855",
+    "fid": "0x89e83807e735c99d:0xf1a621cae19d1c3f",
+    "placeId": "ChIJnck15wc46IkRPxyd4cohpvE"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1500 N Liberty St, Waynesboro, GA 30830",
+    "latitude": 33.1075484,
+    "longitude": -82.0248766,
+    "rating": 3.8,
+    "ratingCount": 2515,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2754-waynesboro-ga/?veh=seo_loc",
+    "phoneNumber": "(706) 437-8380",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmb6AVLlYeXB8_IRaW7DtiVYjp2kEDfvTRB8LOzP1eqjb4vzdWVyJZ6plLQyzPZcngsDtDFEYrdrd4FTC_iHYNfsc5Ngdk2IiuzluRbCXIkE_PMWw3WyseBFvEoYPi8Uy83ShUNAA",
+    "cid": "14070840382312722524",
+    "fid": "0x88f9e8b9e38da739:0xc345aac6f6f8b05c",
+    "placeId": "ChIJOaeN47no-YgRXLD49saqRcM"
+}

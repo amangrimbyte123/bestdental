@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "8701 US-19, Port Richey, FL 34668",
+    "latitude": 28.283244999999997,
+    "longitude": -82.7183517,
+    "rating": 4,
+    "ratingCount": 9758,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1085-port-richey-fl/?veh=seo_loc",
+    "phoneNumber": "(727) 846-9504",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGFVX-8PVMZ15YLDv1z8XoqL5_TrVqU0glLw9dDjyZkuU2kWpoM0Jo37qHQsNcfrc3RxjMhO77x3Yo6i5ZjB1eP42kTHrgXNpTEDCQPav-83S8qiWLTEVihEfULpFShOn_QdbZFw",
+    "cid": "2149604149648593435",
+    "fid": "0x88c2900d00f0e115:0x1dd4ed95c382921b",
+    "placeId": "ChIJFeHwAA2QwogRG5KCw5Xt1B0"
+}

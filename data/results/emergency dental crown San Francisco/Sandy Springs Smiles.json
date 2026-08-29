@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Sandy Springs Smiles",
+    "address": "5252 Roswell Rd Unit 105, Atlanta, GA 30342",
+    "latitude": 33.8981436,
+    "longitude": -84.38186929999999,
+    "rating": 4.9,
+    "ratingCount": 627,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "https://sandyspringssmiles.com/",
+    "phoneNumber": "(404) 252-5252",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/sandy-springs-smiles/g/google-schedule-link?rwg_token=AE37R_gWSBpb1jTjxhn1gsjS8hmq_mrPFXWpTVwW9QZxTzWCaUcmTV1y9CVLuqV5UZ-1Qi2TYYdkwQ4QrfDPMRmCSUJi5v_rEg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3Qh7DEVIg55O8HdPplk-HnRJp1GCJJbuhT7DKnW3YGXgjSmOLnqgGhSYw-iEISMtM_aMEYpNzjFbOcNvAxbbs8VhEx-k9GKr2snMruAmzY0NK4fFvqOo7mQwERV0T9mAkKzK0LtUUZq8",
+    "cid": "3120990133102570570",
+    "fid": "0x88f50e948cbf1b17:0x2b4ffbfd8713ec4a",
+    "placeId": "ChIJFxu_jJQO9YgRSuwTh_37Tys"
+}

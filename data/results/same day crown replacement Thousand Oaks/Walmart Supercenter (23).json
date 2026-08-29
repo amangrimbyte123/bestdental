@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "180 Levittown Center, Levittown, PA 19055",
+    "latitude": 40.142075899999995,
+    "longitude": -74.8225698,
+    "rating": 3.8,
+    "ratingCount": 6887,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2068-levittown-pa/?veh=seo_loc",
+    "phoneNumber": "(215) 949-6600",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXJsLGlKI9qAgdx4HmEoYQ1GwLW0SyKM9pKRAvxizsdTT-mdB39fDcL_ZerL3S9sG-fIRliQrb5VGE-Wy6Kgkjo7ffyHtriv1ewiaoHSfH7OowpcgnnJYT8lA_MDV-iqDYVSYBvA",
+    "cid": "3988477906212249341",
+    "fid": "0x89c1504946d242e9:0x3759eb861a465efd",
+    "placeId": "ChIJ6ULSRklQwYkR_V5GGobrWTc"
+}

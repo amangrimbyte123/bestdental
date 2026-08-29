@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "329 S Kingsboro Ave, Gloversville, NY 12078",
+    "latitude": 43.0314865,
+    "longitude": -74.3422317,
+    "rating": 3.8,
+    "ratingCount": 2583,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Car accessories store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1806-gloversville-ny/?veh=seo_loc",
+    "phoneNumber": "(518) 725-2403",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyqCBIgNdOCTHd32EPZh5CjvUtZknsENOVynTucLvhkAQ8swoy55KHgjs79RKuEhnMJp9JYV-bbwAoiN6nqu6ZCq_g0WLGozXcR_2YPQRpJCQKFowGqCRY5tAmwwqCP55jsBtm",
+    "cid": "3882054608392203437",
+    "fid": "0x89def38ffa245e01:0x35dfd4192be2acad",
+    "placeId": "ChIJAV4k-o_z3okRraziKxnU3zU"
+}

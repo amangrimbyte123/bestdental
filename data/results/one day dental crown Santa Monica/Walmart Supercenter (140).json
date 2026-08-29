@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "7502 N Southtown Crossing, Fort Wayne, IN 46816",
+    "latitude": 41.0140306,
+    "longitude": -85.1202517,
+    "rating": 3.8,
+    "ratingCount": 4345,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4231-fort-wayne-in/?veh=seo_loc",
+    "phoneNumber": "(260) 441-7071",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9vZRLqI5XgcBG3Npekh3qutxIZmSH1WFFuL7BjqjZezVd4L1pAewRhvZJOLd92UZ2ZBFPGM5cv_FwQmHWdh4lR8T8nenYo_lNUQGmWEIG6HNwDpQ0mYTe6KxFcsaS6xXuRq2m",
+    "cid": "3380957547852617736",
+    "fid": "0x8815eff657fd689d:0x2eeb92fa086e5808",
+    "placeId": "ChIJnWj9V_bvFYgRCFhuCPqS6y4"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Walmart",
+    "address": "280 Woodward Rd, Westminster, MD 21157",
+    "latitude": 39.5854541,
+    "longitude": -76.9839423,
+    "rating": 3.7,
+    "ratingCount": 3158,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1867-westminster-md?veh=seo_loc",
+    "phoneNumber": "(410) 857-8307",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "cid": "16828774472475130327",
+    "fid": "0x89c8478d64228b2b:0xe98bd138550ab9d7",
+    "placeId": "ChIJK4siZI1HyIkR17kKVTjRi-k"
+}

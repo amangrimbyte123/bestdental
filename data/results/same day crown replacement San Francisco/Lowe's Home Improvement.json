@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Lowe's Home Improvement",
+    "address": "200 Caldwell Farm Rd, Belmont, NC 28012",
+    "latitude": 35.254512,
+    "longitude": -81.037482,
+    "rating": 4.2,
+    "ratingCount": 2131,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Building materials supplier",
+        "Flooring store",
+        "Furniture store",
+        "Garden center",
+        "Hardware store",
+        "Outdoor furniture store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.lowes.com/store/NC-Belmont/2650?cm_mmc=lod-_-c-_-lcl-_-awr-_-yxt-_-go-_-2650-_-na-_-0-_-0&y_source=1_MTE4MzgzOC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(704) 825-6405",
+    "description": "Home improvement chain for appliances & gardening supplies, plus tools & hardware.",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNmaZef1bRYvTY0c1ktW5Py5uwDqIkMcDa08mjRB9P666pNHibDkfw-YjanVleXOQRv-3DNKIBsNGSA2RSkyYH_Ec7onfgw8gdqdunzBuxoc9-FuK4Cj7LVnzAF7jZ0C-Rv2rEEm7B67hw",
+    "cid": "7376383321963700916",
+    "fid": "0x8856bd98b005979f:0x665e2d8cb0c322b4",
+    "placeId": "ChIJn5cFsJi9VogRtCLDsIwtXmY"
+}

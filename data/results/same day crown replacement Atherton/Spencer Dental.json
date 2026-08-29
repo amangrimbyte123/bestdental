@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "Spencer Dental",
+    "address": "207 Southdowne Dr, Maryville, TN 37801",
+    "latitude": 35.7534485,
+    "longitude": -84.01913449999999,
+    "rating": 4.9,
+    "ratingCount": 445,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Endodontist",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.spencerdentaltn.com/",
+    "phoneNumber": "(865) 983-5451",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.spencerdentaltn.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_RiVCm63H0q0OSsOy7k6L1bKuFrujU5HbFjOIx_27qddCfUZT_YbJ6sF5ipystWX7fSbCnKnlhRx6lywzfmTkJvPMto6wdqhEMC3Xbax0jVGF190x7k5ICfCw7ts37Wpl8isKjw",
+    "cid": "13774831447610068040",
+    "fid": "0x885e9de2fe8bc89f:0xbf2a08382bad8c48",
+    "placeId": "ChIJn8iL_uKdXogRSIytKzgIKr8"
+}

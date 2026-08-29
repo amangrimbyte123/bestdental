@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Urgent Dental Care",
+    "address": "10815 David Taylor Dr, Charlotte, NC 28262",
+    "latitude": 35.3369347,
+    "longitude": -80.767133,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(833) 567-6092",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjbBDcBU9Z4H4vQkw14rsVsdqTYnWB1ql33VyB9gSUPfHR8DDo_G9EJaxNjgeEzKwmzTEswiKzO6XvjuOcSlD5RR_4Dy1MeHnJX0_kfk2Q6Ben1ZwKB6VYAN4M1WBp_7PVYeoyv4GIu71s",
+    "cid": "4713838486212731795",
+    "fid": "0x88541dc297d5fedf:0x416aeb20d3466393",
+    "placeId": "ChIJ3_7Vl8IdVIgRk2NG0yDrakE"
+}

@@ -1,0 +1,24 @@
+{
+    "position": 1,
+    "title": "Michael Hwang Family Dental",
+    "latitude": 41.7627714,
+    "longitude": -72.6181734,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(860) 528-3427",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "cid": "11294080161609565128",
+    "fid": "0x2e4bfaeb0120d9bf:0x9cbca211818643c8",
+    "placeId": "ChIJv9kgAev6Sy4RyEOGgRGivJw"
+}

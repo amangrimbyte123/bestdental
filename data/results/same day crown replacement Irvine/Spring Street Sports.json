@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Spring Street Sports",
+    "address": "12 W Spring St, Chippewa Falls, WI 54729",
+    "latitude": 44.9354898,
+    "longitude": -91.3922429,
+    "rating": 4.9,
+    "ratingCount": 436,
+    "type": "Bicycle Shop",
+    "types": [
+        "Bicycle Shop",
+        "Bicycle rental service",
+        "Clothing store",
+        "Ski rental service",
+        "Ski shop",
+        "Snowboard shop"
+    ],
+    "website": "http://www.springstreetsports.com/",
+    "phoneNumber": "(715) 723-6616",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSS6a1ip6v87ppi-wo6BMtciDbypQzXhicdgIAEheor_P2ZFFAEstaJ1ef6CgrVEaRCU4h0Knmrv4yIaKp6WJRyUGjswqN1ZxWvi5n4QJ06PgGerBnyfpvSXy_ZBae63d8bza6",
+    "cid": "11806133622728404497",
+    "fid": "0x87f8a669d77ed989:0xa3d7cffa7185ae11",
+    "placeId": "ChIJidl-12mm-IcREa6FcfrP16M"
+}

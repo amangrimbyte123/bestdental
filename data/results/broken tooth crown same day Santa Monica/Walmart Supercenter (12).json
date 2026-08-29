@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "9265 W 159th St, Orland Hills, IL 60487",
+    "latitude": 41.599137299999995,
+    "longitude": -87.8429678,
+    "rating": 3.9,
+    "ratingCount": 5613,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1556-orland-hills-il/?veh=seo_loc",
+    "phoneNumber": "(708) 349-4300",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZJ0OKrODl_ctIwvZJ6wovCxcQsJ4ljKptSpLJCJS78Ql_IR_EStVvtAJhPL55_FWRZTiS7-Jqrjak53zrfWdu929IXj6PYtihyyHIUTuK1msajDuC2_FZm3xLyZFKd9hOwo35",
+    "cid": "3951329871123875565",
+    "fid": "0x880e3f8d51d7a5bd:0x36d5f1952eba86ed",
+    "placeId": "ChIJvaXXUY0_DogR7Ya6LpXx1TY"
+}

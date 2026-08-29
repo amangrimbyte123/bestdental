@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Shelby Dental",
+    "address": "990 June Rd, Memphis, TN 38119",
+    "latitude": 35.104703199999996,
+    "longitude": -89.878412,
+    "rating": 5,
+    "ratingCount": 263,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://myshelbydental.com/",
+    "phoneNumber": "(901) 767-2290",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/shelbydent?rwg_token=AE37R_htePoCwYb14Ef8YkySwjULQQfTW7mEh49U9a8AB7zg2RUB3vgvlkGzfMs9bQagQcDmXCpEUDxhzflS6kKyS2GxP6I3KZiZWzL4nBItxtQIVFvzSVA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-OvEesV3xQGNLvRD1FjOPuCh9UHmtQG42V4Xc-uBv-KI1rcdAEMLEnwfloC_2eL9dEjn0vsd-3HPjvu415rgYhgJmJBoOytRGYgxRh5vMw-JGItMEuN08pjPl1zeaYwSaTUEv",
+    "cid": "13153926989975759355",
+    "fid": "0x887f852711844357:0xb68c22e7a6eda9fb",
+    "placeId": "ChIJV0OEESeFf4gR-6ntpucijLY"
+}

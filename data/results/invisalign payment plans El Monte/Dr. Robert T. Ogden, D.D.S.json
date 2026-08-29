@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr. Robert T. Ogden, D.D.S.",
+    "address": "1381 Citrus Tower Blvd #102, Clermont, FL 34711",
+    "latitude": 28.548712899999998,
+    "longitude": -81.722877,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.ogdenortho.com/",
+    "phoneNumber": "(352) 242-0003",
+    "openingHours": {
+        "Thursday": "7:45 AM–5 PM",
+        "Friday": "7:45 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–5 PM",
+        "Tuesday": "7:45 AM–5 PM",
+        "Wednesday": "7:45 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yBngUnCr7EIq4-daOdkfjg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=272.958&pitch=0&thumbfov=100",
+    "cid": "4348134438882678469",
+    "fid": "0x1467fb726bf006cd:0x3c57ad3c193e96c5",
+    "placeId": "ChIJzQbwa3L7ZxQRxZY-GTytVzw"
+}

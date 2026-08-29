@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "1591 Bradley Park Dr, Columbus, GA 31904",
+    "latitude": 32.5350307,
+    "longitude": -84.9716059,
+    "rating": 4.2,
+    "ratingCount": 747,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/columbus/1179",
+    "phoneNumber": "(706) 321-0831",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQoxI6B8H6LJ9CZy6-qBORuNyQbaq2CAnC60SD3gvkVljfu_ScLCHnxwZIN3X7uDP8YrdLKFwvumiIBQkAFxM7i_Qr_YGJWfyuX_-8OZ4mUTYTf2GnE4LbrFnEPYSIjU88_fcqwuImq5c",
+    "cid": "1358353861899544267",
+    "fid": "0x888ccb7b4b200b07:0x12d9d7a3f9cd66cb",
+    "placeId": "ChIJBwsgS3vLjIgRy2bN-aPX2RI"
+}

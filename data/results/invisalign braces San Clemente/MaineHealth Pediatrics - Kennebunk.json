@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "MaineHealth Pediatrics - Kennebunk",
+    "address": "3 Shape Dr, Kennebunk, ME 04043",
+    "latitude": 43.394793299999996,
+    "longitude": -70.5292522,
+    "rating": 3.8,
+    "ratingCount": 6,
+    "type": "Pediatrician",
+    "types": [
+        "Pediatrician"
+    ],
+    "website": "https://www.mainehealth.org/Southern-Maine-Health-Care/Services/Pediatric-Services",
+    "phoneNumber": "(207) 467-8930",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=stplpSVnqTxSEC9ePAU0Qg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=207.0777&pitch=0&thumbfov=100",
+    "cid": "15780114404637477987",
+    "fid": "0x4cb2ae7b88898ccf:0xdafe3a71c3710c63",
+    "placeId": "ChIJz4yJiHuuskwRYwxxw3E6_to"
+}

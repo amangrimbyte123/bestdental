@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Glenstone Dental",
+    "address": "10552 S Glenstone Pl, Baton Rouge, LA 70810",
+    "latitude": 30.366579299999998,
+    "longitude": -91.105651,
+    "rating": 5,
+    "ratingCount": 98,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.glenstonedental.com/",
+    "phoneNumber": "(225) 767-6400",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7:30–11:30 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://hello.chatnow.live/glenstonedental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkuZ_EgIpH8s0DthaepkiOErXQOQboJNDMrZb5J7pPyNMH4UZ9r2PRhcI0RGZk1dNCuxvGuLd8eXfwj2XkDInrKibOy03kkfLWYjTERZUAX3mDq6AANGRTJyT8Np5OUaBO-GKnv",
+    "cid": "7323085299718322958",
+    "fid": "0x8626a5a36e804d79:0x65a0d347dd987b0e",
+    "placeId": "ChIJeU2AbqOlJoYRDnuY3UfToGU"
+}

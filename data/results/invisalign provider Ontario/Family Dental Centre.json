@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Family Dental Centre",
+    "address": "1208 Michigan Ave, Sarnia, ON N7S 6M7, Canada",
+    "latitude": 43.0002317,
+    "longitude": -82.3645502,
+    "rating": 4.6,
+    "ratingCount": 84,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.sarniadental.com/",
+    "phoneNumber": "+1 519-542-5700",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://sarniadental.com/#contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFA8xqBqLRg33heKZqdaY1XnPJMAmZgiAuxM_nEdip5aetCKsmSVOu2oIrruPr25KzVPMHafz9PvPR1IRmA24fhyk7cOkkD0uGosKWU1jVp_RZfPaKjUzcjJ9ubyAL5U7_MilS",
+    "cid": "15110547585359986816",
+    "fid": "0x8825849e89977053:0xd1b372f84304c080",
+    "placeId": "ChIJU3CXiZ6EJYgRgMAEQ_hys9E"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "4401 Commercial Way, Spring Hill, FL 34606",
+    "latitude": 28.4957237,
+    "longitude": -82.5985183,
+    "rating": 4.3,
+    "ratingCount": 755,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/spring-hill/919",
+    "phoneNumber": "(352) 596-1411",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRxEUG5tGjLnl6gVl-n85QWW0BxGvvdQdACiWz3PNkCmoA5BMkOBYBirhowug19cNGbHIfPf1v3ceLnI4fgEcukIZbrnh6u-UJeae5_2D96AUNplqO5Gu8WhklhW1x9wYbIJsixwngEZs",
+    "cid": "6759557371596388153",
+    "fid": "0x88e8205d8c5b4183:0x5dcec59da4e03739",
+    "placeId": "ChIJg0FbjF0g6IgROTfgpJ3Fzl0"
+}

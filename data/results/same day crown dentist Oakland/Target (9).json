@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "6850 Ridge Rd, Parma, OH 44129",
+    "latitude": 41.3781056,
+    "longitude": -81.7361076,
+    "rating": 4.1,
+    "ratingCount": 910,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/parma/792",
+    "phoneNumber": "(440) 842-9001",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUUX9d-bIllmuR2ZhzysjG-GNCwqtpnNRhWBfgHPO83L-w-2ldhdDpdNMioXdwujHlq01lx7IDYumzvLz77fPdanM6vPyT3sQmCifx8TCfjdgw7jJHNIbS7ZYpztZ2cj-1IzeSmK2tOKmc",
+    "cid": "18096055922913502723",
+    "fid": "0x8830e9298dae4515:0xfb221afc20dce603",
+    "placeId": "ChIJFUWujSnpMIgRA-bcIPwaIvs"
+}

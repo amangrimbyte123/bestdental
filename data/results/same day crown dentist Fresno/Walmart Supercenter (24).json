@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "591 Memorial Dr, Chicopee, MA 01020",
+    "latitude": 42.1725997,
+    "longitude": -72.57375329999999,
+    "rating": 3.8,
+    "ratingCount": 7149,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5278-chicopee-ma/?veh=seo_loc",
+    "phoneNumber": "(413) 593-3192",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9awEN0WSjDXCTIiLIrUVNvN1DMQOv7OjRf4EgM_69rPcEB1JAHBu5Cgfcg78eGKbFlLehsiKkaUBiu8dSObfmb5xlR5bwZf7B1mLtaGpa5H_z5ePSD8xuDKhX5jm79zXpdt2edw",
+    "cid": "1243817762292751964",
+    "fid": "0x89e6ddaefe8fcd43:0x1142edaa2ec7de5c",
+    "placeId": "ChIJQ82P_q7d5okRXN7HLqrtQhE"
+}

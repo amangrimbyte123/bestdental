@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walgreens",
+    "address": "296 E Deerpath Rd, Lake Forest, IL 60045",
+    "latitude": 42.2514843,
+    "longitude": -87.8401011,
+    "rating": 2.9,
+    "ratingCount": 41,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-296+e+deerpath-lake+forest-il-60045/id=528",
+    "phoneNumber": "(847) 234-2413",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "9 AM–9 PM",
+        "Monday": "8 AM–9 PM",
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnf6wqUBOu_rutGWEhlOVdKUmGfG7jroHjzySRuTI2g-xmrgA2rjw-0I36L_5hGLpT7idT9X8KAbWIkOn6zQK66J6JOAIlqIlsQW3i-fi89V0q1D0bq_pErRGCfZN6FpZI3exkRYQ",
+    "cid": "13113801383917567991",
+    "fid": "0x880feadeb4e1b7ed:0xb5fd94e0f76ebff7",
+    "placeId": "ChIJ7bfhtN7qD4gR979u9-CU_bU"
+}

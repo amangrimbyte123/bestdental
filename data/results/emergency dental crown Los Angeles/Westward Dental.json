@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Westward Dental",
+    "address": "184 Westward Dr, Miami Springs, FL 33166",
+    "latitude": 25.820978399999998,
+    "longitude": -80.28407179999999,
+    "rating": 5,
+    "ratingCount": 469,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental insurance agency",
+        "Emergency care service"
+    ],
+    "website": "https://westwarddentist.com/",
+    "phoneNumber": "(305) 885-3241",
+    "openingHours": {
+        "Tuesday": "10 AM–6:30 PM",
+        "Wednesday": "10 AM–6:30 PM",
+        "Thursday": "10 AM–6:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmS27p25fuz04qUgouuicyz4XfbMDgp1ygDfc3a43cQbbZorKJimKvKFqlYjEvrP_uIQV8UuKskgLsnJW1DukDEmNkaYsr0noJvxF9Tf4_-fqyyalejvKWCKuic4uPqWL_8RJRsaA",
+    "cid": "956134572981864961",
+    "fid": "0x88d9ba058e01771b:0xd44df540c0dca01",
+    "placeId": "ChIJG3cBjgW62YgRAcoNDFTfRA0"
+}

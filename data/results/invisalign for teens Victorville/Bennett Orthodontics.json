@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Bennett Orthodontics",
+    "address": "3210 Old Shell Rd, Mobile, AL 36607",
+    "latitude": 30.698448,
+    "longitude": -88.120468,
+    "rating": 5,
+    "ratingCount": 1086,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.bennettortho.com/",
+    "phoneNumber": "(251) 471-8008",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.bennettortho.com/schedule-a-free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmt1HOLUsqm4YCr3jBf5WV5yq1HaHCu1VTW6nYoprj23Lgjw36LgSQUZLM0EXog9YplhzgulvpgrbBD_uZx8UGl-SlwkeOSKDXCMXomZ14MtBS0MxSlW_xVvrol9hEzN0-aFhFL",
+    "cid": "3475372377862409039",
+    "fid": "0x889a4d87f57c0f9f:0x303b00c3acb18b4f",
+    "placeId": "ChIJnw989YdNmogRT4uxrMMAOzA"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Digital Dental Group",
+    "address": "30 W Rahn Rd #14, Dayton, OH 45429",
+    "latitude": 39.66849,
+    "longitude": -84.164535,
+    "rating": 4.6,
+    "ratingCount": 167,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.digitaldentalgroup.com/",
+    "phoneNumber": "(937) 716-1130",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkpzAXJN8FKFZJ_rLL71COYC932U1ZqCIyi3IpweZ-JJFR-e7SM9MY1fENJu9RgJuma7YnN-qVpScU8TpocjWvxBajLU7OtdztmP-tEsQ2luZ36Fehcii7kDMrm4Uq3H29N95S",
+    "cid": "11537471291473262751",
+    "fid": "0x88408f6077f4d3db:0xa01d5502ee87f89f",
+    "placeId": "ChIJ29P0d2CPQIgRn_iH7gJVHaA"
+}

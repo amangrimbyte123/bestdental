@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "30 Memorial Dr, Avon, MA 02322",
+    "latitude": 42.1210522,
+    "longitude": -71.0305357,
+    "rating": 4.1,
+    "ratingCount": 4281,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2122-avon-ma/?veh=seo_loc",
+    "phoneNumber": "(508) 427-9460",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHF1DSmK5QP-ATaiBCugFN0gQYuRO57XQ5MI7xGS9mJznVQTWniHBmp0p8MJvFPEOBjXf76YhnjIIEvba24r_HQioDAs2bifStlaYBDZ538ctY1pn1MPJQ5yyzW2VjomZBjjA",
+    "cid": "10041060986013811011",
+    "fid": "0x89e4836234decea9:0x8b5903c457630143",
+    "placeId": "ChIJqc7eNGKD5IkRQwFjV8QDWYs"
+}

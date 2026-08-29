@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Septima Painting",
+    "latitude": 30.34499,
+    "longitude": -81.68310699999999,
+    "rating": 4.9,
+    "ratingCount": 34,
+    "type": "Painting",
+    "types": [
+        "Painting",
+        "Service establishment",
+        "Painter"
+    ],
+    "website": "https://septimapainting.com/",
+    "phoneNumber": "(904) 666-1011",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0XmvN7GHAsvYrDiYCFAlVF6EIQ2aev_ooiL3DI6Jed7qBIfTQtnWJQaoWgPGuZ3N9osQHHWIgRj07r1p1AiMf-ipgxRNc_oECAWQJPHG1hEnB_PsJ-hNDP1Uwq7KfYgjoVBUCLg",
+    "cid": "6527498324043541184",
+    "fid": "0x433282b68f25003d:0x5a9655243c92aac0",
+    "placeId": "ChIJPQAlj7aCMkMRwKqSPCRVllo"
+}

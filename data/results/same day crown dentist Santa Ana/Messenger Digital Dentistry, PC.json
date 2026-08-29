@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Messenger Digital Dentistry, PC",
+    "address": "1111 S State St, North Adams, MA 01247",
+    "latitude": 42.6705185,
+    "longitude": -73.1092812,
+    "rating": 5,
+    "ratingCount": 182,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.reasons2smile.com/",
+    "phoneNumber": "(413) 664-6545",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlT2chr43A6Zc5zm9wcuk6njgl4An8m3yafl0VKg2dyMGKDwO07EELoGBZ8vavDP3cVLPv1wejvsd0rMoWEXaK_G6LcA3akagWpakeXcPZGegnmQpTtsCR9dmj4Uxn2Sr3aVux6HA",
+    "cid": "11369693252403087642",
+    "fid": "0x89e0b7edb419289f:0x9dc943c61aa4491a",
+    "placeId": "ChIJnygZtO234IkRGkmkGsZDyZ0"
+}

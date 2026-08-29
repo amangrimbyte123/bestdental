@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "3101 Richmond Hwy, Alexandria, VA 22305",
+    "latitude": 38.834079599999995,
+    "longitude": -77.0494595,
+    "rating": 3.9,
+    "ratingCount": 1020,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/alexandria/1076",
+    "phoneNumber": "(703) 706-3840",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIQJxmQ_WhRouQA1-fYiV3_fBfUEhcql3Vze5sYHiwsOAkAKomViNejjGD-52u6QlS6J5KP9FFdqGYm-th3B1SmqXPbh_L2TKSyT2NRUPHim7LXFOmae8rm4z585htNyjrquj_",
+    "cid": "17366390092741248781",
+    "fid": "0x89b7b0d97979beb9:0xf101cfc73cb4870d",
+    "placeId": "ChIJub55edmwt4kRDYe0PMfPAfE"
+}

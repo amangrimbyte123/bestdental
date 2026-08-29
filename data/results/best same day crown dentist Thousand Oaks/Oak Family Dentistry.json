@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Oak Family Dentistry",
+    "address": "1000 Felber Ln, Johns Island, SC 29455",
+    "latitude": 32.73852,
+    "longitude": -80.04598589999999,
+    "rating": 4.9,
+    "ratingCount": 156,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.oakdentistry.com/",
+    "phoneNumber": "(843) 559-5555",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_rY9PdilVpujo4MyiB4Iv5EX465iHwhEjeG2VAdk4WhQnrsU-GklkIkuEwADmlG7j-GbDyud1ZBuK3-wo3lNOXvdXmhtAcNTz45Nb3hbqT1tmzOLGxiWfnxsODlYsI4L2GgwS",
+    "cid": "5856971158123297523",
+    "fid": "0x88fe7eeb887e7cbb:0x5148243c9ba5baf3",
+    "placeId": "ChIJu3x-iOt-_ogR87qlmzwkSFE"
+}

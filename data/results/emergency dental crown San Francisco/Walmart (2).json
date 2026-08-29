@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart",
+    "address": "150 Carr 940 Ste 180, Fajardo, 00738, Puerto Rico",
+    "latitude": 18.343270099999998,
+    "longitude": -65.6740688,
+    "rating": 4.4,
+    "ratingCount": 6028,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1822-fajardo-pr?veh=seo_loc",
+    "phoneNumber": "+1 787-860-1020",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrRoB71YZ6tD2Wq-gBBav36neRz8hgFrVImz_QExkFlWy-a4Xm4LsUVIy_wADeIr4WUqjYoWg_40eEh6q_JSXwa5PHj3JJINRl3wa74mQz2tyEknUx4ud8JRJla1iyQKuhzBo",
+    "cid": "11197671546069020012",
+    "fid": "0x8c04982f0181f5cb:0x9b661ef17ef16d6c",
+    "placeId": "ChIJy_WBAS-YBIwRbG3xfvEeZps"
+}

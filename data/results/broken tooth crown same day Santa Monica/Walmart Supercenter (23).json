@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "979 US-1, North Brunswick Township, NJ 08902",
+    "latitude": 40.461776799999996,
+    "longitude": -74.4658056,
+    "rating": 4,
+    "ratingCount": 7210,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2003-north-brunswick-nj/?veh=seo_loc",
+    "phoneNumber": "(732) 545-4499",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUkxbvaDLd_38AkBNTxEI_zBBp2UYu3iJPTrSnSR9SGCl3Jhk-QVr4gVPHHX4YWyQDOK83FMAg5l4koLY1ziMJgpfokopuTaoDnAVTXJtROhdCD_OHHrVvRJLIdjFQ3rCNEdidV9MNSmg",
+    "cid": "17248656883319081012",
+    "fid": "0x89c3c425c2b09be3:0xef5f8a0c4ed48834",
+    "placeId": "ChIJ45uwwiXEw4kRNIjUTgyKX-8"
+}

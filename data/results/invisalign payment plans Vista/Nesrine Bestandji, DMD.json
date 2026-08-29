@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Nesrine Bestandji, DMD",
+    "address": "100 Canal Pointe Blvd Ste 116, Princeton, NJ 08540",
+    "latitude": 40.3167137,
+    "longitude": -74.6603878,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.canalvistafamilydental.com/",
+    "phoneNumber": "(609) 452-8630",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 AM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CiWb_LOfdrN-j8p6P32Krw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=232.77042&pitch=0&thumbfov=100",
+    "cid": "8272039876762311989",
+    "fid": "0x89c3b645611afe87:0x72cc3070d6489d35",
+    "placeId": "ChIJh_4aYUW2w4kRNZ1I1nAwzHI"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Sullivan Dental Clinic",
+    "address": "6 Hawthorne Ln, Sullivan, IL 61951",
+    "latitude": 39.584698599999996,
+    "longitude": -88.60695489999999,
+    "rating": 4.9,
+    "ratingCount": 433,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider"
+    ],
+    "website": "https://sullivandentalclinic.com/",
+    "phoneNumber": "(217) 728-8711",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIOuvaPLNLsRxB59j958l_68ungo6_5rlekWaRsSNKVZk8s4SteFMgULSPL2JcYP9mkmN8aGEN4fxQE2EolMIAsyApEG-rV0TW3zB0yuq40Ts0_9SLD11-_OQbBSq8p5OfSm3DOQ",
+    "cid": "4890838460465387470",
+    "fid": "0x887368e8fca13da1:0x43dfbfaac1db97ce",
+    "placeId": "ChIJoT2h_Ohoc4gRzpfbwaq_30M"
+}

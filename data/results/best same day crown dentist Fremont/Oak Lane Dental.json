@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Oak Lane Dental",
+    "address": "19 W Market St A, Tiffin, OH 44883",
+    "latitude": 41.114005999999996,
+    "longitude": -83.1810838,
+    "rating": 4.9,
+    "ratingCount": 1207,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.oaklanedental.com/",
+    "phoneNumber": "(419) 447-9541",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/oak-lane-dental/g/google-schedule-link?rwg_token=AE37R_hMFAat6mH_qYNzoVYsvWdFOoIOm4ff7c6MoIzVY_8zvJYEV7qsjvVQKUoUWtciWFU5ARm2YyaIKmFGoWte4LiOd1rVzZSjgTdqAb7rXO9cSA8zJ-8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3x3WebuQKRpAQs1Ttbaz15TA2eft6uiRFBXJLSZbanymkxa6fJFVtq36ufqWsBkGOwZ9aUSaiULd4saHOFv99mhPS3L2KLFQVjWsfoYcVwZ1va8WwdaScer-yXMwkvjkKhTIR0Q",
+    "cid": "7169674543093832649",
+    "fid": "0x883bdf23f80b2c7d:0x637fcd02a844dbc9",
+    "placeId": "ChIJfSwL-CPfO4gRydtEqALNf2M"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Apple Tree Dental",
+    "address": "1365 Beaverbrook Ave Unit 102, London, ON N6H 0J1, Canada",
+    "latitude": 42.99046,
+    "longitude": -81.29697,
+    "rating": 4.8,
+    "ratingCount": 284,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://appletreedental.ca/",
+    "phoneNumber": "+1 519-641-1411",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9:30 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM",
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://appletreedental.ca/book-your-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmLjQwG3fQGtfxDi79Z6_7ssjoC0i-wgEElk03U92L3-iketX3I0Qf9BO13acclqyLZGgeumwUr-ZUBFqvwqCjZX9iafLCk35nbRGPHbs2T8lqXuCCp0fXiC96GaW3eY25u8qa7g",
+    "cid": "5766163430191348131",
+    "fid": "0x882ef1e833555cd5:0x50058716dd6739a3",
+    "placeId": "ChIJ1VxVM-jxLogRozln3RaHBVA"
+}

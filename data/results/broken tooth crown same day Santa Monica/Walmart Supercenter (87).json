@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "101 Sanford farms shopping Center, Amsterdam, NY 12010",
+    "latitude": 42.9646628,
+    "longitude": -74.184375,
+    "rating": 3.7,
+    "ratingCount": 2744,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2146-amsterdam-ny/?veh=seo_loc",
+    "phoneNumber": "(518) 843-6890",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2AdX_B2ZZdlBf-AgLquBNKay3sBCtitQhZzrMpFQgt6WnrOZRYVkha1aDKqMyiSDbIRH0yVXNdel6N2xGMBgzQURmvnk9GHTauFoT7Rgv7IBa382It9i0lO7S9Na4U6pSh2gn",
+    "cid": "17703952163956098152",
+    "fid": "0x89de6045405a4ad1:0xf5b112b18d1c8468",
+    "placeId": "ChIJ0UpaQEVg3okRaIQcjbESsfU"
+}

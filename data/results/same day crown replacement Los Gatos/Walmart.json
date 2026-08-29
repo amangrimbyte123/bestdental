@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart",
+    "address": "975, 2100 Av. Hostos, Mayagüez, 00680, Puerto Rico",
+    "latitude": 18.155383399999998,
+    "longitude": -67.1398135,
+    "rating": 4.4,
+    "ratingCount": 12350,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2067-mayaguez-pr?veh=seo_loc",
+    "phoneNumber": "+1 787-265-1099",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSn7ujrW2dVs4ZzHJX4V7b50P74K3thRdMoVAyPulgZloZ7u1O01eyPv4c2cO4ArUl08-Pwg8llbesU_gRRhy3D3sQFjcjq4U1gH-rcnIM_uJtOk6QjrU7Sp0E05tUorUVQW4lcA",
+    "cid": "5512615331509903064",
+    "fid": "0x8c0325e5ee01d153:0x4c80be6fda051ed8",
+    "placeId": "ChIJU9EB7uUlA4wR2B4F2m--gEw"
+}

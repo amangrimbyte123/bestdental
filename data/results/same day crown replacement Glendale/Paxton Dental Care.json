@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Paxton Dental Care",
+    "address": "672 Pleasant St, Paxton, MA 01612",
+    "latitude": 42.310337499999996,
+    "longitude": -71.9266185,
+    "rating": 5,
+    "ratingCount": 271,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.paxtondentalcare.com/",
+    "phoneNumber": "(508) 557-2400",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.paxtondentalcare.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmOXNvpuS_xvbs4TfSOmSzBKTBJt6_HRQQxmT7qAb9NfAMgrCj7zAh_XqxYCbcJoh1EW7iz5AjSJyumLhMlWGPl5MspODqBnC9otym0AByu70JmbmYK_ccgvU1anKkzEdiOAf5i8VvB1wgr",
+    "cid": "17841572727692192486",
+    "fid": "0x89e4004a3f3c1a41:0xf799ffddfc63eae6",
+    "placeId": "ChIJQRo8P0oA5IkR5upj_N3_mfc"
+}

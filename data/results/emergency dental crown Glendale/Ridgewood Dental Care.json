@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Ridgewood Dental Care",
+    "address": "287 Wyckoff Ave FL1, Brooklyn, NY 11237",
+    "latitude": 40.700784399999996,
+    "longitude": -73.9129038,
+    "rating": 4.5,
+    "ratingCount": 46,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://ridgewooddentalcareny.com/",
+    "phoneNumber": "(718) 456-7600",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjop1jPAStHODFtu8WWKVp_oMznca_ON_mYssALs3F_4ZxkNnXc6NRe1dH1FFAhbjafnSPxIDKXy6k5jJFF4foUHyTyBGfPhCzPca_o_H-bP8YRBNwZ1ulfBFcW_QkkWtpQv1U",
+    "cid": "5315774637626430777",
+    "fid": "0x89c25c222c6b5041:0x49c56cde65c11539",
+    "placeId": "ChIJQVBrLCJcwokRORXBZd5sxUk"
+}

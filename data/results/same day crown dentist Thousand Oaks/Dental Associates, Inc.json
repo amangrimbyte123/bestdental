@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Dental Associates, Inc.",
+    "address": "311 Summar Dr, Jackson, TN 38301",
+    "latitude": 35.6406376,
+    "longitude": -88.8343795,
+    "rating": 5,
+    "ratingCount": 24,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://dentalassociatesinc.com/",
+    "phoneNumber": "(731) 423-4400",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XdE0vM-_k8WiD2W9kCUzPg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=296.80386&pitch=0&thumbfov=100",
+    "cid": "639267890908084923",
+    "fid": "0x887ea12e416a32e9:0x8df22c281e3babb",
+    "placeId": "ChIJ6TJqQS6hfogRu7rjgcIi3wg"
+}

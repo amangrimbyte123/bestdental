@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Family Orthodontic Care",
+    "address": "79 Norwich Ave B, Colchester, CT 06415",
+    "latitude": 41.574914,
+    "longitude": -72.32979,
+    "rating": 4.3,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.familyorthodonticcare.com/",
+    "phoneNumber": "(860) 537-1918",
+    "openingHours": {
+        "Thursday": "1–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "cid": "15256421137187287375",
+    "fid": "0x89e669e375cc4877:0xd3b9b23139cf314f",
+    "placeId": "ChIJd0jMdeNp5okRTzHPOTGyudM"
+}

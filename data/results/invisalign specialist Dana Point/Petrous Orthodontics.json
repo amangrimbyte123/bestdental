@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Petrous Orthodontics",
+    "address": "2120 E Twelve Mile Rd, Royal Oak, MI 48067",
+    "latitude": 42.5039954,
+    "longitude": -83.1197768,
+    "rating": 5,
+    "ratingCount": 458,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.petrousortho.com/",
+    "phoneNumber": "(248) 588-2020",
+    "openingHours": {
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.petrousortho.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMe9GvAW3AJA94ABW_EUd8PisldqzhBRL97kXJ_cJhn00D0hZVRkz7HIWyvy-vATnSv8XlMQYjAC0Eu8iBadQSJeMAJBUtGW_nvU8KGJuceeu-1JNmGORe4lX3Q7VTKr1Qv-IvsIem9Uqk",
+    "cid": "16763359614500073622",
+    "fid": "0x8824c54919472235:0xe8a36ac0d867f096",
+    "placeId": "ChIJNSJHGUnFJIgRlvBn2MBqo-g"
+}

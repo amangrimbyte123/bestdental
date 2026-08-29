@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Dr. Gary Nadler",
+    "address": "129 Davison Ave, Oceanside, NY 11572",
+    "latitude": 40.6422205,
+    "longitude": -73.6353522,
+    "rating": 3.9,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "phoneNumber": "(516) 763-5683",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rCBooDZ8IIDQtYKekqPFoQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=7.349009&pitch=0&thumbfov=100",
+    "cid": "15779997203916979927",
+    "fid": "0x89c27b3ec8240001:0xdafdcfd9d820fed7",
+    "placeId": "ChIJAQAkyD57wokR1_4g2NnP_do"
+}

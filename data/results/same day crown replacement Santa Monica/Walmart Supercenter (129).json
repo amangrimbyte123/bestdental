@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "6495 Country Club Rd, Murphysboro, IL 62966",
+    "latitude": 37.7596276,
+    "longitude": -89.28309279999999,
+    "rating": 4,
+    "ratingCount": 1933,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/302-murphysboro-il/?veh=seo_loc",
+    "phoneNumber": "(618) 684-5041",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxuX_E1Jb59VaW57I1kkATwvc9aYxlFGbWz-bbGRE0UrFAUyYcJiCynh6XyeFcAyAqY27zZdVM7Z-491-OECTG1cdcExXcFuTbEIsFBvvzQimVAmfsLhzdf_u319iqZ_zn6qXH",
+    "cid": "14536013675941046931",
+    "fid": "0x88770e541404f7d3:0xc9ba4b6c54afaa93",
+    "placeId": "ChIJ0_cEFFQOd4gRk6qvVGxLusk"
+}

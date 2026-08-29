@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "N95 W, 17707 Shady Ln, Menomonee Falls, WI 53051",
+    "latitude": 43.1890006,
+    "longitude": -88.1295736,
+    "rating": 4.2,
+    "ratingCount": 732,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/menomonee-falls/863",
+    "phoneNumber": "(262) 255-6119",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnW7lLBVVgUGuGKkjQgvaDWIP9MLaFC8dGoVjGHId098w_q385XGHo3rjwRSQhtF6-dfNqLsp4bTe9dlHR-9uMsXRE0iQnWAZNjf17oTevrWVEfOzxyQMXlcblxPUe3rKmY1-g",
+    "cid": "3493359873266796366",
+    "fid": "0x8804fe36977402d5:0x307ae84bceabc74e",
+    "placeId": "ChIJ1QJ0lzb-BIgRTserzkvoejA"
+}

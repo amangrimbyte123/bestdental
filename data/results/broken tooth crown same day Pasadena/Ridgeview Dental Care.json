@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Ridgeview Dental Care",
+    "address": "2649 Annapolis Rd Suite D, Hanover, MD 21076",
+    "latitude": 39.1304909,
+    "longitude": -76.7408967,
+    "rating": 4.9,
+    "ratingCount": 533,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.ridgeviewdentalcare.com/",
+    "phoneNumber": "(410) 672-1000",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "1–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.ridgeviewdentalcare.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbx8I5FIbkR08ZB3BfzHENxhsrigZUn34CAuKS58D-Q-TvOrlZU1vNdZMVOyg0oV8HdMIx5Wbgb6k8Mdyu_Pqg4ezDZUVPy3RjrbB8IRtnNXMYyHPglES2pplgqQt7TndQwPW0HA",
+    "cid": "6264315018580562867",
+    "fid": "0x89b7e6a88e5bfc59:0x56ef5151d3a393b3",
+    "placeId": "ChIJWfxbjqjmt4kRs5Oj01FR71Y"
+}

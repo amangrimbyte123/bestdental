@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "DR. ALVIN J. SMITH",
+    "address": "4520 Elysian Fields Ave, New Orleans, LA 70122",
+    "latitude": 30.004569099999998,
+    "longitude": -90.0601968,
+    "rating": 5,
+    "ratingCount": 147,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://dralvinjsmith.com/",
+    "phoneNumber": "(504) 283-1234",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dralvinjsmith.com?rwg_token=AE37R_i05pX_uzoqnztHcHEgL9USkwzvrkncX4BD-exQXJK2GzBOcNDo7BLdTafeLmhB-5C9FTBi0MjSeSQUVPJhD1M7LIXpsg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQ-7R8u3mNI8UEQqk_V7IDtFoaQkJDa_Ro1H6-ObuDqIBvQiMs26IO2WTCBA2NQEGjEBW0Yr1fQIrVCnL6fDRErvwlvF1SZNREdvknT7FOjVfjGFBVJscXRLxIiPiAucnH1IAN",
+    "cid": "16823131351082870117",
+    "fid": "0x8620a8c38d0768b5:0xe977c4d4bf082565",
+    "placeId": "ChIJtWgHjcOoIIYRZSUIv9TEd-k"
+}

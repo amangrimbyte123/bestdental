@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Modern American Dental",
+    "address": "14350 W Warren Ave, Dearborn, MI 48126",
+    "latitude": 42.344111,
+    "longitude": -83.1840038,
+    "rating": 4.2,
+    "ratingCount": 163,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://modernamericandental.com/",
+    "phoneNumber": "(313) 582-1919",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnT_IB7aPzA01fgLwH_cDXjAEsiq9CsvA25eE0R8qPqqbLQJFB5nTI5wy1XZFr7fnP3OO7gqad0nMmmhk1nCEB67T9VrgSTd0iQCH5vcuSSw4zzBz1V9FTE5mwrFzEqH78NosI9pg",
+    "cid": "11532133703451332538",
+    "fid": "0x883b34b5d1555db7:0xa00a5e80e086cfba",
+    "placeId": "ChIJt11V0bU0O4gRus-G4IBeCqA"
+}

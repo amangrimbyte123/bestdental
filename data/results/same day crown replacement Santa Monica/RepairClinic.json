@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "RepairClinic",
+    "address": "48600 Michigan Ave, Canton Township, MI 48188",
+    "latitude": 42.2665193,
+    "longitude": -83.51241929999999,
+    "rating": 3.9,
+    "ratingCount": 2832,
+    "type": "Appliance parts supplier",
+    "types": [
+        "Appliance parts supplier",
+        "Appliance repair service",
+        "Appliance store",
+        "Furnace parts supplier",
+        "Furnace repair service",
+        "Heating equipment supplier",
+        "Lawn mower repair service",
+        "Lawn mower store",
+        "Vacuum cleaning system supplier"
+    ],
+    "website": "https://www.repairclinic.com/",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNRPCiqOqm4hgfsIQGdt4LoNIfnigxvdSrC4tDvU81zEJscZE6ZYbxbr8kYysmXlGH-d17cROtq54CJODPI0CRiT8J5oy3RGxln0Dch8ytarWPF7zAcP1Q2rlS-lSxjLTlw6RL",
+    "cid": "14739215439186711749",
+    "fid": "0x883b56cb94c19151:0xcc8c3659a8ad54c5",
+    "placeId": "ChIJUZHBlMtWO4gRxVStqFk2jMw"
+}

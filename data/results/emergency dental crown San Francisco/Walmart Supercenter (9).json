@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "297 Grant Ave, Auburn, NY 13021",
+    "latitude": 42.9540806,
+    "longitude": -76.5481875,
+    "rating": 3.7,
+    "ratingCount": 3098,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1830-auburn-ny/?veh=seo_loc",
+    "phoneNumber": "(315) 255-0532",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4GAmpJK3yJpdhW1e819NbuOF8a-fe-bWeMYYNgsw_GkC_q9Uitc0KbhRQfGffOUX8Kp6C3qp5JmhlL5oDDHPZ7Q-rH6dluotogZ-NOZueGp4DYR6p5wMzvdJLBxk7cKFD0iCv",
+    "cid": "9997760910153579419",
+    "fid": "0x89d0ab8198ed7d8f:0x8abf2e93cefd7b9b",
+    "placeId": "ChIJj33tmIGr0IkRm3v9zpMuv4o"
+}

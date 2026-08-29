@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Lutz Dental",
+    "address": "19105 US-41 #100, Lutz, FL 33549",
+    "latitude": 28.1530585,
+    "longitude": -82.461016,
+    "rating": 5,
+    "ratingCount": 400,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Oral surgeon"
+    ],
+    "website": "https://lutzdental.com/",
+    "phoneNumber": "(813) 591-6666",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/lutz-dental/g/google-schedule-link?rwg_token=AE37R_hgHZVPJNvX8hh5lVMyxwHVwWeHM7yrSIdrl44nLlcmdVHcrM0_X9wIVOVxkrF3kTAiYlWqpg60SPUvnSfx2TJtAEbzgxFK_6dCMOiJ7kJe0ws6nvw%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlm_6SRZYhUA8mouVc4eCaxM4-yVdcGK1EZafTC7HjBLs76krLwk8tqbCd9R57pkzwpym0RTeDEomFmQm7Ecg7Toa1kZUNnxt4cfQUy9YLwq1wO_lauozHhiJbLwqf7fw-ACKZLqQ",
+    "cid": "2524447362158756090",
+    "fid": "0x88c2b93b088b6d27:0x2308a38033a500fa",
+    "placeId": "ChIJJ22LCDu5wogR-gClM4CjCCM"
+}

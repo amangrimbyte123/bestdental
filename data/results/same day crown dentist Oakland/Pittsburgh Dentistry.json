@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Pittsburgh Dentistry",
+    "address": "5732 Ellsworth Ave, Pittsburgh, PA 15232",
+    "latitude": 40.455459,
+    "longitude": -79.931157,
+    "rating": 4.1,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://pittsburghdentistry.org/",
+    "phoneNumber": "(412) 912-4182",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Open 24 hours",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://booking.one.getdeardoc.com/?location_id=7dc9579a-363c-464e-ae59-596fde3c1c5f&rwg_token=AE37R_h2vJJSx9YmxqRBTHKSZGN83IHICsbzJFayr2keypXtW7ziyAkLawbI3EDP5NxH_Y6TVWvOZx3rU3WoxAww9y9Y_7Nd8z11GzSHky3_JhelAAN2uFU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwEcShtzUV1jBJ6Jfnk8WxbfWjDTYHexrkiBMm0TKOS2ZYH03hJ5dyt_QyVmBjtvjNSwWrgHFLIVrhyIZhYTR1nPcgsIWTtXlQfAVYpYTYDeuLVYV3rGteY-xKeDXReGCcRnR0Bw",
+    "cid": "9735054003190012687",
+    "fid": "0x8834f2127ad3680b:0x8719dc0991629b0f",
+    "placeId": "ChIJC2jTehLyNIgRD5tikQncGYc"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "798 West Service Rd, West Memphis, AR 72301",
+    "latitude": 35.1655549,
+    "longitude": -90.2001445,
+    "rating": 3.9,
+    "ratingCount": 5965,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/70-west-memphis-ar/?veh=seo_loc",
+    "phoneNumber": "(870) 732-0175",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknefVgGOYbBsSroJu4LQ6GjCPuJRFodqcdJcfRkElLZt5Qfc4n0jvhhKcwgsHaZaN0jX091HKrsyFhIj8tqW714M5zeFepnoOkcDoskKSSeseMhPJpB4t-RT-acXHUsRKnObPabw",
+    "cid": "2767478475553748442",
+    "fid": "0x87d576f6f6904d39:0x26680f02c2ebb5da",
+    "placeId": "ChIJOU2Q9vZ21YcR2rXrwgIPaCY"
+}

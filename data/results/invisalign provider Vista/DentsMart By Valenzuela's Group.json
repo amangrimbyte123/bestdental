@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "DentsMart By Valenzuela's Group",
+    "address": "F356+9G6, Santo Domingo, Dominican Republic",
+    "latitude": 18.4584164,
+    "longitude": -69.9387368,
+    "rating": 2.3,
+    "ratingCount": 3,
+    "type": "Doctor",
+    "types": [
+        "Doctor"
+    ],
+    "phoneNumber": "+1 809-533-2000",
+    "openingHours": {
+        "Thursday": "8 AM–12 PM, 2–6 PM",
+        "Friday": "8 AM–12 PM, 2–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 2–6 PM",
+        "Tuesday": "8 AM–12 PM, 2–6 PM",
+        "Wednesday": "8 AM–12 PM, 2–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnZwQUV_xJK3joL0HKHbLW7LTAXtVC6MFRfZ3LsOQwEc1YKSl8B5_kBu50GsitNzDyS1st2Pet363-orVPW2QPFtk1ThXSge5HP5zugDmKlQFwUWx0CzjyAthSSRnUWg4VO9u1T7j5aik",
+    "cid": "17979273166436365821",
+    "fid": "0x8ea5634b1e23a4f1:0xf98335afc526f5fd",
+    "placeId": "ChIJ8aQjHktjpY4R_fUmxa81g_k"
+}

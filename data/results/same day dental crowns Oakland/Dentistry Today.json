@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Dentistry Today",
+    "address": "165 Passaic Ave Ste 202, Fairfield, NJ 07004",
+    "latitude": 40.8745203,
+    "longitude": -74.2776246,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Book publisher",
+    "types": [
+        "Book publisher"
+    ],
+    "website": "http://www.dentistrytoday.com/",
+    "phoneNumber": "(973) 882-4700",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmekHDgVAs4SMv99RpZ30bo-2MuuK9O0zM4xlE8vWKX6wUewi0Trnt1my-Mj0sHbM27PBwoZPojjlU1saFoeFlsf1vljsfa2onaDAxcFXStN_gvW8d9hOO6aja1qGXdNghVFdjhwg",
+    "cid": "7703090064025272833",
+    "fid": "0x89c300e378d304c3:0x6ae6df99bb114201",
+    "placeId": "ChIJwwTTeOMAw4kRAUIRu5nf5mo"
+}

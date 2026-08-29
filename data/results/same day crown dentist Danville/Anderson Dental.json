@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Anderson Dental",
+    "address": "2535 Galen Dr, Champaign, IL 61821",
+    "latitude": 40.081676099999996,
+    "longitude": -88.2638972,
+    "rating": 5,
+    "ratingCount": 1090,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.cusmiling.com/?utm_source=local&utm_medium=organic&utm_campaign=gbp_home",
+    "phoneNumber": "(217) 356-7334",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.cusmiling.com/contact?utm_source=local&utm_medium=organic&utm_campaign=gmb&utm_term=appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtbR9_8AxA2oY_dWOjDBEVf3M8aCW76-rfIY3O0ICDyiYsA42t0mXYvftlRjTHspYZOZOdYx2fELg81fKqT_AX9C8-7Z84R73CDgsRI7M4dej7aUylomlxU43ydhtvYtw7_ydB",
+    "cid": "4178810921520680697",
+    "fid": "0x880cd122d75a4b41:0x39fe1e6490c34ef9",
+    "placeId": "ChIJQUta1yLRDIgR-U7DkGQe_jk"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Roger Gibbon DDS",
+    "address": "135 N Duke St, Lancaster, PA 17602",
+    "latitude": 40.040864,
+    "longitude": -76.3039553,
+    "rating": 4.3,
+    "ratingCount": 28,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.gibbondds.com/",
+    "phoneNumber": "(717) 872-7496",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "1–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWn6z8uk00nybkBE4ozM7JMrSnHueXK-Q3MiR1AcxVZK7mdzIZzmz2FrlaBkUD5_nhozrCtIVdOUwc4POxRC20etOe-8cISeqs6zkeG1d00TQGgOPuNNwVaEjLRKEl4EK-D7tXWw",
+    "cid": "3790585984538664691",
+    "fid": "0x89c62569a6e55c75:0x349addde9b005ef3",
+    "placeId": "ChIJdVzlpmklxokR814Am97dmjQ"
+}

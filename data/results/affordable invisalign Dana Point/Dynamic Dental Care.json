@@ -1,0 +1,40 @@
+{
+    "position": 15,
+    "title": "Dynamic Dental Care",
+    "address": "13401 New Hampshire Ave #2, Silver Spring, MD 20904",
+    "latitude": 39.0760292,
+    "longitude": -77.0013249,
+    "rating": 4.9,
+    "ratingCount": 693,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dynamicdds.com/",
+    "phoneNumber": "(301) 879-8337",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/dynamic-dental-care-silver-spring"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYaJ_T_0lsPFPXSfCIY-GBvjq9CtKekmxXRv3r57QOs6UjV6FCSd8wI7iTSGv-SwTZvL5Jx1Vkg2eMj7lrxHjCc0GMJk3s4vlGOAOQ5_MPutLu-YkFjLf2yius1NBRJepF1fJX",
+    "cid": "5374752888595473683",
+    "fid": "0x89b7c55a861d385f:0x4a96f546883ce513",
+    "placeId": "ChIJXzgdhlrFt4kRE-U8iEb1lko"
+}

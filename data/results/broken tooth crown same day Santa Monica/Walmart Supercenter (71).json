@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2206 N Baltimore St, Kirksville, MO 63501",
+    "latitude": 40.2166912,
+    "longitude": -92.5795581,
+    "rating": 3.9,
+    "ratingCount": 2524,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/189-kirksville-mo/?veh=seo_loc",
+    "phoneNumber": "(660) 627-7100",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTpeETho5gGC3fQaQDQqz6CwvSQMgEU1Gi2TqNM-5yFp7MoPOJRrQJO5kWyT8cIxH7TrW1RzvzEjD__LsW8lBsRC6Es7O49VYwczro6GduVH7lz1iD6B2fF78J-HqbKngMrlA",
+    "cid": "5183754856773250298",
+    "fid": "0x87e80db5b40dfbfd:0x47f06593d8acecfa",
+    "placeId": "ChIJ_fsNtLUN6IcR-uys2JNl8Ec"
+}

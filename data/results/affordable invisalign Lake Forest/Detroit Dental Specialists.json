@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Detroit Dental Specialists",
+    "address": "14351 Livernois, Detroit, MI 48238",
+    "latitude": 42.393259,
+    "longitude": -83.1406605,
+    "rating": 4.4,
+    "ratingCount": 1469,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical clinic"
+    ],
+    "website": "http://www.detroitdentalnow.com/",
+    "phoneNumber": "(313) 863-2800",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnka-DHe2JYSICERZiVUk3OoCBSOBMxIXVKDH9dtYs4sj6T0lGNAabG1oEtgEEiivCCjCsMpxHO5iKaCr9sr-dVappaIe3e-pa-Oh64tOkUyZTuO6BlYn81EeaZ0WEoilPXBLcI",
+    "cid": "14188726242296911252",
+    "fid": "0x8824cc3f7b01bf0d:0xc4e87b579f5ed594",
+    "placeId": "ChIJDb8Bez_MJIgRlNVen1d76MQ"
+}

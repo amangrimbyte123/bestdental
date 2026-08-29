@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "dntl bar - Chelsea",
+    "address": "776 6th Ave, New York, NY 10001",
+    "latitude": 40.7450141,
+    "longitude": -73.9910055,
+    "rating": 4.2,
+    "ratingCount": 414,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.dntlbar.com/",
+    "phoneNumber": "(646) 969-5632",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/dntl-bar/g/google-schedule-link?rwg_token=AE37R_glZkpDP2LMwMHyk1LAgKXST6mRzpuhLja1zIMnPOctdcnPk-5DvJ7Jem0XCBBinn4BKp6SkXjVhotNkpjddKjgPzAfp0upmwSGRA3dTdIrh35_OM4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2UyF9yvf4p0QE3DGQUkPyc5mUeMi_nL_dIWtG4kMU3zPP3ZXhbwgw8bgaQUFVrmRZOqP8MNs7fR_oASQBjEcNiDUnYTZfFDp9tZ8RWaCUF4zkeWGrT3unJOo8JaIifj1fZyuwHs2czKuC",
+    "cid": "16200330306769635336",
+    "fid": "0x89c259ca05066c59:0xe0d32294baffc808",
+    "placeId": "ChIJWWwGBcpZwokRCMj_upQi0-A"
+}

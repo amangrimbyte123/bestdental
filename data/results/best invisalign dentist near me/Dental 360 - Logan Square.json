@@ -1,0 +1,35 @@
+{
+    "position": 19,
+    "title": "Dental 360 - Logan Square",
+    "address": "2314 N Milwaukee Ave, Chicago, IL 60647",
+    "latitude": 41.9231141,
+    "longitude": -87.697946,
+    "rating": 4.3,
+    "ratingCount": 284,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://dental360usa.com/",
+    "phoneNumber": "(773) 697-3164",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://dental360usa.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJyeOm-2usoheuzqfnL1v7ic3NUbCskmXE_EaqkirFnSiQeaKxKluOweZwyiSdJr4HIr3SbHJdTHiL9YvTv5Lsz0Mz7qhVhJn-5ajvaMQb5f8TVOiNZ0PReINOJxVqVsPj4I9R7Q",
+    "cid": "1740324035528301793",
+    "fid": "0x880fcd62719c7359:0x1826df7d5bbd1ce1",
+    "placeId": "ChIJWXOccWLND4gR4Ry9W33fJhg"
+}

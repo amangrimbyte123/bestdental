@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "960 Brookway Blvd, Brookhaven, MS 39601",
+    "latitude": 31.582009,
+    "longitude": -90.4684393,
+    "rating": 3.9,
+    "ratingCount": 2603,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/816-brookhaven-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 835-0232",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWka3BwS3V2N_bZwsGZc1YDVxIYFLUcMokYamWE6pQQ41RVDLl4RchKvewjg2UwQT2LIO3iW5KuCgym5SW7Zm29DoXjBTP2tkv41iCWqNFXrefSEqiK2kge-e1GbvFo4WLZmc7H5",
+    "cid": "9182164869706143568",
+    "fid": "0x8627d775b523c933:0x7f6d9a4cbfe7d750",
+    "placeId": "ChIJM8kjtXXXJ4YRUNfnv0yabX8"
+}

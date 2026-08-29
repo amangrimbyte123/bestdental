@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Richard Perello, D.D.S.",
+    "address": "8008 US-130 Ste 330, Delran, NJ 08075",
+    "latitude": 40.0237881,
+    "longitude": -74.9380486,
+    "rating": 4.9,
+    "ratingCount": 230,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "phoneNumber": "(856) 461-0900",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=J71IA1t9jrBpM7AjrlOWFQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=159.9541&pitch=0&thumbfov=100",
+    "cid": "9327675648775316513",
+    "fid": "0x89c14b11280b35f9:0x81728f9519506421",
+    "placeId": "ChIJ-TULKBFLwYkRIWRQGZWPcoE"
+}

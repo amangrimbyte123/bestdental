@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Davis Orthodontics",
+    "address": "11132 Broad River Rd d, Irmo, SC 29063",
+    "latitude": 34.1510367,
+    "longitude": -81.2424394,
+    "rating": 5,
+    "ratingCount": 242,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://dobraces.com/",
+    "phoneNumber": "(803) 739-1600",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRyN7xGFFkbuJHH2d0stViBTHTrkb6N28_vfJK8rQm4Ga8RHxnn9aykMTvvVDn_ISmpC9BstLs6c_KqXwdwJOeEbBCkL0QzEBT4NTXyh0IFKUX_PbhwwHsGNZzHdgso8MnG5Kn",
+    "cid": "336939046311219173",
+    "fid": "0x88f89f19a108d497:0x4ad0c470656cfe5",
+    "placeId": "ChIJl9QIoRmf-IgR5c9WBkcMrQQ"
+}

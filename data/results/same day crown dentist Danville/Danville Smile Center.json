@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Danville Smile Center",
+    "address": "359 S 4th St Bldg E Ste #2, Danville, KY 40422",
+    "latitude": 37.6419412,
+    "longitude": -84.77494329999999,
+    "rating": 4.6,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Permanent make-up clinic",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(859) 236-1898",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTNjKoeCW4s4AOay4AQ_bbGYz8AEJ4vSDV2rrpJTC8qf0GOTx3iltvOa4iygZW5hw70rpCnmCMsr1BLhP0IEwNhX-JAFUk7mfJWmWA_eFpN68nT9tWsW9OwV2Rg9d9k9rshag",
+    "cid": "17522881629785680320",
+    "fid": "0x884290823240e25b:0xf32dc8008897e9c0",
+    "placeId": "ChIJW-JAMoKQQogRwOmXiADILfM"
+}

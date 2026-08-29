@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Avatar Dental | Dr Sunny Yuen",
+    "address": "9506 Markham Rd Unit 105, Markham, ON L6E 0S5, Canada",
+    "latitude": 43.897428399999995,
+    "longitude": -79.2659932,
+    "rating": 5,
+    "ratingCount": 58,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://avatardental.ca/",
+    "phoneNumber": "+1 647-693-1849",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "9 AM–3 PM",
+        "Monday": "10:30 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://avatardental.ca/schedule-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWka18IKpUnYShJ8rjHIy8Jy9b7xLkd19iifDfp80ppJhs46H9X1SHetmoc9pIc6xqpW6sK_KQmv5E2C8aH4PNgcBIWbEUUWWoUxnETZcOCF6TE81ZgQb-GDyStDhi2jlUZIskhE",
+    "cid": "4792541223331961846",
+    "fid": "0x89d529fb0ca02a31:0x428286d9c41e1bf6",
+    "placeId": "ChIJMSqgDPsp1YkR9hsexNmGgkI"
+}

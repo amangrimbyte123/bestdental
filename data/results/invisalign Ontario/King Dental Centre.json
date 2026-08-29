@@ -1,0 +1,40 @@
+{
+    "position": 18,
+    "title": "King Dental Centre",
+    "address": "193 Wellington St W, Alliston, ON L9R 1H6, Canada",
+    "latitude": 44.150805299999995,
+    "longitude": -79.8782861,
+    "rating": 4.7,
+    "ratingCount": 24,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://kingdentalcentre.com/",
+    "phoneNumber": "+1 647-601-3288",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM",
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://kingdentalcentre.com/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5bF3nW4nuZbOX1HXffODImLUvrbGqqsDOM9MCw8I8-FKJK3EXZyILB-IwYv7PEpUKx4we13g5s3R46OhmaTXuWR9nUY-XIOjj6rcN-FzGl4Bkh2yLV2__3OFdx6oioBbhOVDf",
+    "cid": "17677119200422644900",
+    "fid": "0x882aee590df6a899:0xf551be41616dcca4",
+    "placeId": "ChIJmaj2DVnuKogRpMxtYUG-UfU"
+}

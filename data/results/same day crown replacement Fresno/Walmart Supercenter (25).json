@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "805 Town Centre Blvd, Clayton, NC 27520",
+    "latitude": 35.6617052,
+    "longitude": -78.4973764,
+    "rating": 3.8,
+    "ratingCount": 4625,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5046-clayton-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 550-5600",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDj_QwqRmrJbELSievQXGwoML4D4Bymf23chM5KnSl7Mkfc4FkPbFVRbw83anRjeKAwI4U4tBM_zQBaRcM0gUTXfj-jviU4LKnSHLdQciXFx18jUPycC609bRFwluML1Bdt1nl",
+    "cid": "9690179052144026270",
+    "fid": "0x89ac6635fc988ba3:0x867a6e81d4f9e29e",
+    "placeId": "ChIJo4uY_DVmrIkRnuL51IFueoY"
+}

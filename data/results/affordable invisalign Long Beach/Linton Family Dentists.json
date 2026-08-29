@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Linton Family Dentists",
+    "address": "4900 Linton Blvd #11, Delray Beach, FL 33445",
+    "latitude": 26.437602199999997,
+    "longitude": -80.1208431,
+    "rating": 4.9,
+    "ratingCount": 539,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://lintonfamilydentists.com/",
+    "phoneNumber": "(561) 821-3244",
+    "openingHours": {
+        "Thursday": "10:30 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/linton?rwg_token=AE37R_hp5bEZQrX5kSePDp-21s2w3H8TZwDjWOgRxnuE4je1Uax97ELO9Fk_8nCp4bWT1odBi7RpFFIlGXTgIcVF9XqIq3ur-0k6CbwdA_6s1fQ2NDCt75Q%3D",
+        "https://www.nexhealth.com/appt/peninsuladentalservices/l,1079,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIX3d9J9P4r023xJ7kFHGrsprzvmTY5lmVZO5sl0thVWJCpncrq1Er1EnaIXnRMWOPWLuhOPP5mlrSZC9-rcxwe7S71ML1rWVADLMliXY_fKqpDrlFT6uaLEVuiTdFlSWeCxn8Lg",
+    "cid": "17313077239833344635",
+    "fid": "0x88d91fc41f41c6ff:0xf0446805612aba7b",
+    "placeId": "ChIJ_8ZBH8Qf2YgRe7oqYQVoRPA"
+}

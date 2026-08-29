@@ -1,0 +1,39 @@
+{
+    "position": 11,
+    "title": "Glendale Dental",
+    "address": "5150 N Port Washington Rd Unit 201, Glendale, WI 53217",
+    "latitude": 43.1107101,
+    "longitude": -87.9161834,
+    "rating": 4.9,
+    "ratingCount": 690,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental supply store",
+        "Denture care center",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://glendale-dental.com/",
+    "phoneNumber": "(414) 485-2965",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://glendale-dental.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPfHNDT0om_v0znz-nsix3vcyCadrDeG9XLjxcW9NLtAjjFzJJEpVoEyDudjp4-v8iJ2s72TxupnAXxDr7sY7pnvO6xQo8A8Blagl_JnhjRX1bmPjpvtzt-LobubLJgW8tc2vfdg",
+    "cid": "14225573820108863702",
+    "fid": "0x88051e8c5a400089:0xc56b6404e1af78d6",
+    "placeId": "ChIJiQBAWoweBYgR1niv4QRka8U"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Sharp Smile Center",
+    "address": "5835 Oakland Dr, Portage, MI 49024, United States",
+    "latitude": 42.2323522,
+    "longitude": -85.6121565,
+    "rating": 4.9,
+    "ratingCount": 440,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Medical spa"
+    ],
+    "website": "https://www.sharpsmilecenter.com/",
+    "phoneNumber": "+1 269-344-4004",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.sharpsmilecenter.com/consultation"
+    ],
+    "cid": "3040113389254123772",
+    "fid": "0x88179da2f7819a07:0x2a30a7053366a0fc",
+    "placeId": "ChIJB5qB96KdF4gR_KBmMwWnMCo"
+}

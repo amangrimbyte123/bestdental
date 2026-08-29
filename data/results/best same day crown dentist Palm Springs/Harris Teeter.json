@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Harris Teeter",
+    "address": "6701 Carnegie Blvd, Charlotte, NC 28211",
+    "latitude": 35.1528796,
+    "longitude": -80.82569029999999,
+    "rating": 4.5,
+    "ratingCount": 1511,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Produce market",
+        "Seafood market"
+    ],
+    "website": "https://www.harristeeter.com/stores/grocery/nc/charlotte/morrocroft-village/097/00160?cid=loc_09700160_gmb",
+    "phoneNumber": "(704) 364-1245",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty aids.",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "cid": "9025746524176215141",
+    "fid": "0x88569e3df1b8247f:0x7d41e4a4ae3d6c65",
+    "placeId": "ChIJfyS48T2eVogRZWw9rqTkQX0"
+}

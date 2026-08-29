@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Davis Dental Group",
+    "address": "14253 Midlothian Turnpike, Midlothian, VA 23113",
+    "latitude": 37.5046755,
+    "longitude": -77.6661809,
+    "rating": 4.9,
+    "ratingCount": 103,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.davisdentalgroup.com/",
+    "phoneNumber": "(804) 320-2009",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–4 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM",
+        "Thursday": "9 AM–1 PM, 2–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.davisdentalgroup.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2qoMw-1BmDX1tX6rafa5__uI0ThkuqkCaiKS7p5qpPuPfw3eEWy1a-nHrc-sGfcqNupWeyUW_QuTZlMNbzahHbJi7U4544oRKZfOKVc2RDjCAwlsSMgo1xYa5UQhlUtjnOzSTaj92cBBv",
+    "cid": "17558485704335841686",
+    "fid": "0x89b16d423dad5e4b:0xf3ac45b820b65996",
+    "placeId": "ChIJS16tPUJtsYkRllm2ILhFrPM"
+}

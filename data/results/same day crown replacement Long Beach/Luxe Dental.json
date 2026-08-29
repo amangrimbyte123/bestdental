@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Luxe Dental",
+    "address": "5280 N University Dr, Lauderhill, FL 33351",
+    "latitude": 26.1894444,
+    "longitude": -80.25119,
+    "rating": 4.9,
+    "ratingCount": 353,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://luxedentalfl.com/",
+    "phoneNumber": "(954) 749-4594",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://luxedentalfl.com/dentist-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm95k2ZAuMeXTsnki-ec3OuaB0OB3hEj1wWdLNwNsVUJ7yHMRXBYL4vNQgqNND4UBDD-yZSgEWJtIy0cOwPmNs69M70HVQvuiVG-kWUCozWeWpGE13tDtO5LscTI79hPbri1rrVShHdS5pi",
+    "cid": "9543174778265350776",
+    "fid": "0x88d905ddb2433571:0x84702ae61ff93278",
+    "placeId": "ChIJcTVDst0F2YgReDL5H-YqcIQ"
+}

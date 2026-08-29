@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Davis Dental",
+    "address": "906 Enterprise Dr, Jonesboro, AR 72401",
+    "latitude": 35.8114533,
+    "longitude": -90.6921696,
+    "rating": 4.9,
+    "ratingCount": 177,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://smiles4jonesboro.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+    "phoneNumber": "(870) 932-0330",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://smiles4jonesboro.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWle1-ocwllJ6Lmq7nGHtD1IAsfDKcva8vGQAK-w_YDywj35HinUHzt4mTy7XjFWOdgJMhzRSR1WjuF2QAq3nmxmWlCg4iKiX5RVO4fNGFGQIGgmNFZq36YsOoWsUFn9Kwfkom5B",
+    "cid": "17165834760213942188",
+    "fid": "0x87d42eb966651acb:0xee394bc4139acfac",
+    "placeId": "ChIJyxplZrku1IcRrM-aE8RLOe4"
+}

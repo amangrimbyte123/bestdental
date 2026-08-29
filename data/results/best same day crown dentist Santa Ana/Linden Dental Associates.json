@@ -1,0 +1,40 @@
+{
+    "position": 7,
+    "title": "Linden Dental Associates",
+    "address": "909 N Wood Ave, Linden, NJ 07036",
+    "latitude": 40.6361874,
+    "longitude": -74.26319079999999,
+    "rating": 4.8,
+    "ratingCount": 735,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.lindendentalassociates.com/",
+    "phoneNumber": "(908) 486-5252",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal-cs4.carestack.com/?dn=lindendental/#/online-appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmAGHLu51a6417xdF4_0e7CJ20ME1nS9RUWMabz3gZigh82e0PkhgheOHkuEmb55F1vwn_YzzGIWZ_vghro1lo9S3NVcIvaE4AXnwvkFkQhMr1tIAYzWiMhS02RpjJXC4fqnYg9",
+    "cid": "1803644494116197737",
+    "fid": "0x89c3b30020cdd885:0x1907d51c7ce29569",
+    "placeId": "ChIJhdjNIACzw4kRaZXifBzVBxk"
+}

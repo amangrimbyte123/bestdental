@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "2900 Towne Blvd, Middletown, OH 45044",
+    "latitude": 39.488533,
+    "longitude": -84.3273315,
+    "rating": 3.7,
+    "ratingCount": 5316,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3571-middletown-oh/?veh=seo_loc",
+    "phoneNumber": "(513) 423-6785",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAun9ShUGo9D_wO9L8LsA9Y_71ZN72y0-Dnyc1DP7oTug17c9AMc5OJ-p2ADnLgrcdHvmbPKBKI6ybM173S1Y2sVf7MGPZLnX3a5Xx3UTgeZ4Kwj1sKKN33GNObDqEczd866a9DnctkWi7",
+    "cid": "7065280814790609229",
+    "fid": "0x88405e3ec9192aa5:0x620ceb77b3fa094d",
+    "placeId": "ChIJpSoZyT5eQIgRTQn6s3frDGI"
+}

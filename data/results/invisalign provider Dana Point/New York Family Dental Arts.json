@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "New York Family Dental Arts",
+    "address": "200 E 72nd St, New York, NY 10021",
+    "latitude": 40.7693746,
+    "longitude": -73.9602924,
+    "rating": 4.9,
+    "ratingCount": 574,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dentalartsny.com/",
+    "phoneNumber": "(212) 628-3300",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/New-York-Family-Dental-Arts?lid=21247&rwg_token=AE37R_hilu8_8Q9uHq-V23wZWilwO9FVsAiEkfAUmUVSpO0evYQZepCGgjiSX2iqIkUiBamydSfFIRiWVvEZSTvjztwrlvorUQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbOWoIsRCJDehBXg4er5LepMrf2Wjv1T2yNy7jgh5y5xF6_HlU4nVjbK25AU8OKVQu1exjFula0y8RQDwlp5DkSYQaBw1cJHOuIanWQnfeJAaZ5cmhzIKBU_kSaDYh03iX6CzAQNQ5UG02",
+    "cid": "16626937008935760156",
+    "fid": "0x89c258c1afdb95bb:0xe6bebf1dc869711c",
+    "placeId": "ChIJu5Xbr8FYwokRHHFpyB2_vuY"
+}

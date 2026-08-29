@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Morningside Dental Care",
+    "address": "527 Manhattan Ave, New York, NY 10027",
+    "latitude": 40.8088147,
+    "longitude": -73.9543686,
+    "rating": 4.6,
+    "ratingCount": 640,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://morningsidedentalcare.com/",
+    "phoneNumber": "(718) 504-1473",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/morningsidedentalcare?lid=2258&rwg_token=AE37R_jNfLbFyFgptnpZcUivSA_fIOdlIfSoANEk7Vcu_Ic1WigHCdZGX0MVqs0mncmH4-WW_HENsWdoEatRodCYq_34FxMcZw%3D%3D",
+        "https://app.nexhealth.com/appt/morningsidedentalcare"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9Ur1FVMqIvnXjGn8Te7C1omZi1CppcvXY4D6AopSlSws0dI_Z5OVCJK7vgRCGQW86dWmmNih_ZJ1NRF8bxoIXPel1pXCc6FjAPzG_Whl26eNugql2h6miJoVEQDXrExddCaMS",
+    "cid": "8837904991812224788",
+    "fid": "0x89c2f66ca41adaed:0x7aa68bc3cb9e8714",
+    "placeId": "ChIJ7doapGz2wokRFIeey8OLpno"
+}

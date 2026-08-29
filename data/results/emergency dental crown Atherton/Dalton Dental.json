@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Dalton Dental",
+    "address": "4511 W Gandy Blvd, Tampa, FL 33611",
+    "latitude": 27.8936453,
+    "longitude": -82.5217689,
+    "rating": 4.8,
+    "ratingCount": 303,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.daltondental.net/",
+    "phoneNumber": "(813) 872-8300",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.daltondental.net/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXIJe9M1Y_1HidMRzL1wQP6R0wegw-loJyWUTAjra9AOyn5vKYiWFFQTeGcjqbJB2v23z_qAoWIyv5upr7I8fmTr7LtPnzpaaGTPm5X1LMD6R_GaZQvv9ryNIvcw7Z5ybJToBS",
+    "cid": "13222220064045927227",
+    "fid": "0x88c2c36c87de2dc9:0xb77ec3180b800b3b",
+    "placeId": "ChIJyS3eh2zDwogROwuACxjDfrc"
+}

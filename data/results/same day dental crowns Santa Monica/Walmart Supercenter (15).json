@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "201 Highlands Blvd Dr, Manchester, MO 63011",
+    "latitude": 38.5959147,
+    "longitude": -90.50685279999999,
+    "rating": 3.9,
+    "ratingCount": 4529,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1177-manchester-mo/?veh=seo_loc",
+    "phoneNumber": "(636) 256-0697",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2M6Kl354DGak_JrspWau9rkYzngweOIUHBY3GU0TFZ4JCrIBDfbKtlT3MWjlf7ClOStxxh9AJxlskqHCvF9dZFr0s4MZdIvXovD2KG_KLYnjUB_1slpHM3BCRpjhFE_wZl9jrIlCB5zik",
+    "cid": "5121197073705438125",
+    "fid": "0x87d8d3bd8b9db6a7:0x4712259af2fb8bad",
+    "placeId": "ChIJp7adi73T2IcRrYv78polEkc"
+}

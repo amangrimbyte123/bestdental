@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "1071 W Carl Sandburg Dr, Galesburg, IL 61401",
+    "latitude": 40.975846499999996,
+    "longitude": -90.38786089999999,
+    "rating": 4.4,
+    "ratingCount": 393,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/galesburg/891",
+    "phoneNumber": "(309) 344-3211",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRoHBd7PVXuvPUQXQ4IplDEpLaH_wEE6Hi0I0LptfKu-xrRD0Qo6SHqqbjH-rIHDeGc2h5ycOfrLfk9ks2v_neOJcdseLcLuzK_hKBbdBmCoV6M4rY5rGFbqkmgAqSHOpBvNaq",
+    "cid": "4430835498352605781",
+    "fid": "0x87e1961477a89b5d:0x3d7d7d69017f7a55",
+    "placeId": "ChIJXZuodxSW4YcRVXp_AWl9fT0"
+}

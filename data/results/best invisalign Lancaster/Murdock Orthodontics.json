@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Murdock Orthodontics",
+    "address": "727 Gillsbrook Rd, Lancaster, SC 29720",
+    "latitude": 34.7338792,
+    "longitude": -80.7882796,
+    "rating": 4.9,
+    "ratingCount": 158,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.murdockortho.com/",
+    "phoneNumber": "(803) 285-7923",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHv8gt0a561xlpVSvZYWy9XOpe6bKxmcYUcmYTNHtmH6pGqdMl7KfIEy3WZIkHHyk_Cq8-4LMhV7FvE1HbjxYeScoaAC-KyLimRLH07_SuHP4MC9NVTJSFazayubONhkYDLwq5Wg",
+    "cid": "10951951190785494276",
+    "fid": "0x8855d63554d94b75:0x97fd2595042f8d04",
+    "placeId": "ChIJdUvZVDXWVYgRBI0vBJUl_Zc"
+}

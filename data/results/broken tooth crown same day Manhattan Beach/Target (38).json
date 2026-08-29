@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "3570 Harden Blvd, Lakeland, FL 33803",
+    "latitude": 27.999720699999997,
+    "longitude": -81.9723803,
+    "rating": 4.3,
+    "ratingCount": 1010,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/lakeland-south/1299",
+    "phoneNumber": "(863) 648-4412",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1LX3cf3aOq-jzK8dhYByulIyTeIMM4FaHRXcbu73hgfw8GXpoQk2TZquFvojOsKAQCSoH6ei9nI6ZJxy-QxzJHuO9cBbP88mza57-tI7GUrEAcHeoubl4V7WeVBB2VEYNsvSf1EtxRvG8",
+    "cid": "10627879226982932774",
+    "fid": "0x88dd393e3d9a0839:0x937dcfd918122126",
+    "placeId": "ChIJOQiaPT453YgRJiESGNnPfZM"
+}

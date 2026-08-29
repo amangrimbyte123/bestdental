@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "9833 N Alpine Rd, Machesney Park, IL 61115",
+    "latitude": 42.3674423,
+    "longitude": -89.0276409,
+    "rating": 4.2,
+    "ratingCount": 672,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/machesney-park/1799",
+    "phoneNumber": "(815) 639-3300",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkeyRAiV4khxTexm1YtuNtFW_qyKXZJekK-Cpvd16mPpOnwLrCjAqLLLvk5xSQCeQ4kH44rMaBX3jqlOC4ZcTH7d67CmD1sFXCcDi178gb7T5Al2EWE18mEPyYhcHDKxBlgB_bIjA",
+    "cid": "80756166334457309",
+    "fid": "0x8808bc977c6831df:0x11ee74e2fc9a5dd",
+    "placeId": "ChIJ3zFofJe8CIgR3aXJL07nHgE"
+}

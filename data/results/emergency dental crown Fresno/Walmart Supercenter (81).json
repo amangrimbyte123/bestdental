@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1940 Pat Thomas Pkwy, Quincy, FL 32351",
+    "latitude": 30.557179299999998,
+    "longitude": -84.5954096,
+    "rating": 3.9,
+    "ratingCount": 1997,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/488-quincy-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 875-1661",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZLqF8XrhXDkfvTN5kYJFiQZ0bxvVnBb7PFMObYjxYtBSbRgpMCDsPH6AjATqcT7Ykj6OOlzPWe4COHjR91qxo65A6GJTAfSYBTs3XF8ltEQSWl523cNTES21-01HaBPG5qVjf",
+    "cid": "12906753249475174500",
+    "fid": "0x88ece82d8070495d:0xb31dffb28e962064",
+    "placeId": "ChIJXUlwgC3o7IgRZCCWjrL_HbM"
+}

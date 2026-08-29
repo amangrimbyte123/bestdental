@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "The Home Depot",
+    "address": "175 Holt Garrison Pkwy, Danville, VA 24540",
+    "latitude": 36.6021879,
+    "longitude": -79.4176359,
+    "rating": 4.1,
+    "ratingCount": 1019,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Bathroom supply store",
+        "Flooring store",
+        "Garden center",
+        "Hardware store",
+        "Kitchen supply store",
+        "Lumber store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.homedepot.com/l/Danville/VA/Danville/24540/8493?emt=MSGoogleMaps",
+    "phoneNumber": "(434) 799-9570",
+    "description": "Chain home improvement retailer for tools, appliances & other products (some offer truck rentals).",
+    "openingHours": {
+        "Thursday": "6 AM–9 PM",
+        "Friday": "6 AM–9 PM",
+        "Saturday": "6 AM–9 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "6 AM–9 PM",
+        "Tuesday": "6 AM–9 PM",
+        "Wednesday": "6 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnq1C2lmAdhUAEimuZmlaDcAEP30iYsbJ_uVfDotvq95D_-rLq91aMbOP_F99E4pN3g3a7HpSFGV4hpAsSYGuLi-7uQxR1KuoGUeySvs2A5H0iXLrsvyZvldwrr-Txl30SBAa4n8KDJdY4",
+    "cid": "8077612527068423649",
+    "fid": "0x8852b3099c3fcb77:0x701971cbdd28a5e1",
+    "placeId": "ChIJd8s_nAmzUogR4aUo3ctxGXA"
+}

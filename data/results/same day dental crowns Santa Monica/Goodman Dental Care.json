@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Goodman Dental Care",
+    "address": "2530 Riva Rd #201, Annapolis, MD 21401",
+    "latitude": 38.9808208,
+    "longitude": -76.5470066,
+    "rating": 5,
+    "ratingCount": 430,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.goodmandentalcare.com/",
+    "phoneNumber": "(410) 263-1919",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.goodmandentalcare.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPpOwmUyo3zQfuibkGeSdasO7ndwFRvQV65018NgxcK7evqyBvqHb1otO86_8xHmIo4HfoXX6-vMUANmSWIJUzi6TLOmVmPTgSGkZUqcljzLzLb24rDdTv1zqTEjPgTWv6TEfCow",
+    "cid": "15550938970874656542",
+    "fid": "0x89b7f6cce4f55067:0xd7d0089a02c3371e",
+    "placeId": "ChIJZ1D15Mz2t4kRHjfDApoI0Nc"
+}

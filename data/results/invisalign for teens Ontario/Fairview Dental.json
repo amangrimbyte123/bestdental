@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Fairview Dental",
+    "address": "3300 Fairview St, Burlington, ON L7N 3N7, Canada",
+    "latitude": 43.3532928,
+    "longitude": -79.7861094,
+    "rating": 5,
+    "ratingCount": 366,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.myfairviewdental.ca/",
+    "phoneNumber": "+1 289-816-1919",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://revupgroup.typeform.com/to/l5yQbreX"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksyQLpVCLflIGcW2E95aiQhIh0FFGelXZ2CZJed0y477IPQWxTCXuf2h3nHVgHwSCo45DZ-uIKWSqvOVwp7ogaAxCl-a0KMoZPYaDnJF7rR0DmlaEBzLCIIc0eGgBvXLq-wMbWVvZwR4Pk",
+    "cid": "12513510104615118103",
+    "fid": "0x882b61ca81d124f7:0xada8eb2406d86517",
+    "placeId": "ChIJ9yTRgcphK4gRF2XYBiTrqK0"
+}

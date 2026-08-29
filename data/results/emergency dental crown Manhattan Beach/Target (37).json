@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Target",
+    "address": "525 First Colonial Rd, Virginia Beach, VA 23451",
+    "latitude": 36.8462575,
+    "longitude": -76.0223271,
+    "rating": 4.2,
+    "ratingCount": 805,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/hilltop/1047",
+    "phoneNumber": "(757) 428-0233",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnt-UniLjWw0_oR3h56M8ugnbnVJloiQ4xg3kt-W9r0tJVU_ifo7PJdk78gZKGlE2t8D9ePpqWlbknSWEWVOefZXtbf3JaiBrzMAX92X-DlbXT1cUWC5Bc-NAFffLBfKaW4RZebweS4AxdT",
+    "cid": "2450711835797266977",
+    "fid": "0x89baea4b8944dbab:0x2202ad6e238aa221",
+    "placeId": "ChIJq9tEiUvquokRIaKKI26tAiI"
+}

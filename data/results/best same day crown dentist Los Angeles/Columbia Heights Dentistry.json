@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Columbia Heights Dentistry",
+    "address": "5220 Central Ave NE Ste 240, Columbia Heights, MN 55421",
+    "latitude": 45.0631345,
+    "longitude": -93.248329,
+    "rating": 4.5,
+    "ratingCount": 363,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.columbiaheightsdentistry.com/?sc_cid=GBP%3AO%3AGP%3A880%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_MjkyMjcwOC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(763) 275-1319",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.columbiaheightsdentistry.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A880%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_MjkyMjcwOC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs",
+        "https://www.ColumbiaHeightsDentistry.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:880:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_MjkyMjcwOC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs&rwg_token=AE37R_i_fcMEkIJMK8QTehy6J7vu5717Mrsf4XO-7OplSWFQ8ZSUjUuogHeXuuy9acybtYEOD5o78gJVpEgc2cJO_G3g30VIzE77NghM1qHsQtBhiHztSCg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmv2LuuYnz8IEAHpvuYRiOPiAKwqwKalyr2EdS2ApyhOvohLLQOJ73cFPXeO1ek4ETA4zcNaLOwtxDW8hDTOgSFSS-fCeUt8QosIxlERcA90dCr2UusepPeghDhU8if2DA5ld34KlDrzpA",
+    "cid": "10957428441311141650",
+    "fid": "0x52b32e4a4def64e1:0x98109b1cc81cdf12",
+    "placeId": "ChIJ4WTvTUous1IREt8cyBybEJg"
+}

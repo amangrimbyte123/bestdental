@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Westmount Dental",
+    "address": "50 Westmount Rd N #225, Waterloo, ON N2L 2R5, Canada",
+    "latitude": 43.4616605,
+    "longitude": -80.53707349999999,
+    "rating": 4.9,
+    "ratingCount": 216,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.westmountdentalwaterloo.com/",
+    "phoneNumber": "+1 519-578-2720",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.westmountdentalwaterloo.com/contact-our-local-dental-clinic-near-you-we-are-your-trusted-dentist-westmount-dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmOLTaQlA509pXOw6UKclUmS3d21DrnP5Jtz0RVUyW89c923Tzp60O0mJRFgncwcTR0DilTYUhRUX6J28y7a_oo6v_hpzioLhvtj4yQzrNzJM-fxSmhNI8UlZmCAaxtN0JTymU",
+    "cid": "15278428183177296451",
+    "fid": "0x882bf5c083771881:0xd407e17be8997a43",
+    "placeId": "ChIJgRh3g8D1K4gRQ3qZ6HvhB9Q"
+}

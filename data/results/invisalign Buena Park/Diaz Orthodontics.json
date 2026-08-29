@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Diaz Orthodontics",
+    "address": "4151 Hunters Park Ln Ste 148, Orlando, FL 32837",
+    "latitude": 28.3678808,
+    "longitude": -81.4303449,
+    "rating": 4.9,
+    "ratingCount": 532,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://diazorthodontics.com/",
+    "phoneNumber": "(407) 233-2920",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.diazorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNZCCDqCupUEX_eWYY2NkI0EPRUBarxOhv9vgqVhwoQfmAkUA4vdSH_70sl-dl6eo7drA4Q3FeiCPjZ8wduLA3dzw6sD37PV_6Y0IHJn2JKJoQ8G7XL1v4PcotnYLsU1_lREKIvaAw96xh",
+    "cid": "4082738415991421350",
+    "fid": "0x88dd80d286955d23:0x38a8ccf5440279a6",
+    "placeId": "ChIJI12VhtKA3YgRpnkCRPXMqDg"
+}

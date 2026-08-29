@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "6520 Carlisle Pike #550, Mechanicsburg, PA 17050",
+    "latitude": 40.248385999999996,
+    "longitude": -77.0239493,
+    "rating": 3.9,
+    "ratingCount": 5311,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1886-mechanicsburg-pa/?veh=seo_loc",
+    "phoneNumber": "(717) 691-3150",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmL-QubbTPBPcFyDMmBF4DquvRkGOUYqNq_t1eRIrz1gMNwx5OkFdC3svENwAnrkeWNsgJBDioTDm0iwiLdTClR58zWoHMF2EUdHR2Kf2rRQINa1OaBzleLQ3mvRuUZd_RhFUSjrCXzLE8v",
+    "cid": "2478813622855720055",
+    "fid": "0x89c8dd38460bef99:0x226683db4eb6dc77",
+    "placeId": "ChIJme8LRjjdyIkRd9y2TtuDZiI"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "TMJ SLEEP WELLNESS CENTER",
+    "address": "241 King St, Northampton, MA 01060",
+    "latitude": 42.3306605,
+    "longitude": -72.6333551,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.tmjsleepwellnessma.com/",
+    "phoneNumber": "(413) 586-4200",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-bOUKeKyng0QlA7C8mawkg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=232.32071&pitch=0&thumbfov=100",
+    "cid": "8213683089797156082",
+    "fid": "0x206170d7d9ae7f11:0x71fcdd4090fe0cf2",
+    "placeId": "ChIJEX-u2ddwYSAR8gz-kEDd_HE"
+}

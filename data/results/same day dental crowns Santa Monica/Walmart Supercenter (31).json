@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1530 W Hwy 50, O'Fallon, IL 62269",
+    "latitude": 38.5947949,
+    "longitude": -89.953982,
+    "rating": 3.7,
+    "ratingCount": 5051,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1418-o-fallon-il/?veh=seo_loc",
+    "phoneNumber": "(618) 632-9066",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzgJ9Z9DGkNp0vpzqCAhiwS84fB7C0fp6moBriKoehQllrPC3ixxvBCvWOP3X43VJOJxCgdNL-P2VsjCWFSerC-LojFlNy2jb_u5P1ItZ0Fp6xYjpLPnRuwApRTtwoSFvVrudYW_JYMYcF",
+    "cid": "3707731240362579536",
+    "fid": "0x8876010def4f0d0d:0x337481eb306e1650",
+    "placeId": "ChIJDQ1P7w0BdogRUBZuMOuBdDM"
+}

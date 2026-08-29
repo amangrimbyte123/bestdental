@@ -1,0 +1,40 @@
+{
+    "position": 10,
+    "title": "The Dental Care Group-Aventura",
+    "address": "2797 NE 207th St, Aventura, FL 33180",
+    "latitude": 25.967378,
+    "longitude": -80.145963,
+    "rating": 4.7,
+    "ratingCount": 1445,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentalcaregroup.net/",
+    "phoneNumber": "(305) 935-2797",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8 AM–2:30 PM",
+        "Saturday": "8:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/cb3584a131ab49beac50f280c25e1a5d/dcg-aventura/patient-details",
+        "https://www.zocdoc.com/practice/the-dental-care-group-23230?LocIdent=38705&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_45A68v2i_UqTYtSzqFOFTR-lo_emt2p0kchkiBwRhiVjq7xx-entity&rwg_token=AE37R_jy_ayyBbCSUhtTtpYkGYiekFCv49BKW6J69lsa42CG0kTGyXX5DJ_1vqAAnbMUG8oQ9f4eKXI907H20F9zZBFTYfI6gg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUp7PqyTfCnR0HVBq-sf4B9eM5AXNfFrIHMPl8qK1pgeh18ebzBIf7fCT1yDeiU6-LEWCo6Uj9KsPhi71ISvoHvPCukVnv59kUZHY00AGZI4zMPBwgX9sqcY7SMNw_kbkXpKH540hAatSv",
+    "cid": "10774034013883820547",
+    "fid": "0x88d9ac60ff98918b:0x95850eda33856a03",
+    "placeId": "ChIJi5GY_2Cs2YgRA2qFM9oOhZU"
+}

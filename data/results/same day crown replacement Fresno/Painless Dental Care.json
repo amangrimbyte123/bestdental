@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Painless Dental Care",
+    "address": "8305 S Saginaw St Ste 9, Grand Blanc, MI 48439",
+    "latitude": 42.9081632,
+    "longitude": -83.6031582,
+    "rating": 4.7,
+    "ratingCount": 230,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mypainlessdentalcare.com/",
+    "phoneNumber": "(810) 344-9928",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://mypainlessdentalcare.com/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvDTm0inpzOD8NNQ2_vOgj26f10ejSHrNMNKhtjXWycjOsy0xAPyj-JEHgMNnSnrN60355r-hjkuh1ZiV5SoTjdM7Lug61UIXAI3TbIguLmn36HRvrnmX8ZXVYyDcnLRfJZ6DZ",
+    "cid": "15943535785166286220",
+    "fid": "0x88237de5767be569:0xdd42d152fa90ad8c",
+    "placeId": "ChIJaeV7duV9I4gRjK2Q-lLRQt0"
+}

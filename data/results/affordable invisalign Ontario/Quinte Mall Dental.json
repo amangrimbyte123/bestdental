@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Quinte Mall Dental",
+    "address": "Quinte Mall, 100 Bell Blvd #225, Belleville, ON K8P 4Y7, Canada",
+    "latitude": 44.1889615,
+    "longitude": -77.4027073,
+    "rating": 4.7,
+    "ratingCount": 62,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.quintemalldental.com/",
+    "phoneNumber": "+1 613-962-8626",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.quintemalldental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvOnR2K2kbdFK9nR_VxS_-ckcUdcUKFiQPIogg2v_7LKza0XRJPIDD9TmHYvwo62U7N8zVGabmi1Nqm5ff8XH9tkQY35-dcQlnT640PEwyCg-E-LHz_nlr50mSSSsK1VHXSkKewg",
+    "cid": "10943898261987235447",
+    "fid": "0x89d62575bb5c73ef:0x97e0897c6bc39677",
+    "placeId": "ChIJ73Ncu3Ul1okRd5bDa3yJ4Jc"
+}

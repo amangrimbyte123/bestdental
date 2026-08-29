@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Hoffman Dental Care",
+    "address": "15340 23 Mile Rd, Macomb, MI 48044",
+    "latitude": 42.6708042,
+    "longitude": -82.9732752,
+    "rating": 4.8,
+    "ratingCount": 592,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.macombsmiles.com/",
+    "phoneNumber": "(586) 247-8730",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/Imagen-Dental-Partners?lid=301714&rwg_token=AE37R_jajXCU7scjtTBTCg8PKyrGmihSV2RJMiGlVC0te_M40CgAMby-4d8wfr3R-goWQzbGmZ3l_foBqnyjWuEiMDBdODjoFw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-wG6TtMrqAxJ4ChWe5Nk0_1eQzRb0AfyzB-t5gqThkSlTTIf75eSHCOEes3iiRtHQNE2e8uu5RfuI7CMhXvviuytguBi5lnEhKUHYSXqadXAGoEpY2WrMc7SxwP1uU6LfL8MJ",
+    "cid": "2719186075161068477",
+    "fid": "0x8824e0c1bbd45fe7:0x25bc7d54182a03bd",
+    "placeId": "ChIJ51_Uu8HgJIgRvQMqGFR9vCU"
+}

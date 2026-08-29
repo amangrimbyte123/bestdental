@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "4000 SC-9, Boiling Springs, SC 29316",
+    "latitude": 35.052656299999995,
+    "longitude": -81.98586519999999,
+    "rating": 3.7,
+    "ratingCount": 4436,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2806-boiling-springs-sc/?veh=seo_loc",
+    "phoneNumber": "(864) 814-2889",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnt3ZjMVZDLXDaCBOWLOBYPUvuq6zrD9suzCeFb6-MnI3mE7ZgUePQbIVzNEQRU0_JLSXtUsWbU0Pn58-Nu_XWtcmWVcHAXtYLgLgpLOZmU-tQl6zelaSrf8j2SgAvViD3cWfD0CsZkaOQ",
+    "cid": "13058331647781512620",
+    "fid": "0x8857713b2ebae809:0xb5388372994225ac",
+    "placeId": "ChIJCei6LjtxV4gRrCVCmXKDOLU"
+}

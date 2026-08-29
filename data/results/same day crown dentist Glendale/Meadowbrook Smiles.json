@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Meadowbrook Smiles",
+    "address": "2550 Glendale Ave, Green Bay, WI 54313",
+    "latitude": 44.5653022,
+    "longitude": -88.08295269999999,
+    "rating": 4.4,
+    "ratingCount": 178,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.smileseasttowest.com/",
+    "phoneNumber": "(920) 471-0774",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.smileseasttowest.com/appointment-request",
+        "https://nexhealth.info/book/appt/Imagen-Dental-Partners?lid=119930&rwg_token=AE37R_gartOLQyDDksCCzRBnwYZlEfKD2sH4VuW_4wBrqIYA7F8uqm_5XMd6oe0I7C8Ba2v-a4dQz8trdKvoT0dRvaMbzBUih2FEfHv9FUIaTcWO1fSoCyQ%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=d6urxEK3GzuXhMR92QwD_w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=17.0243&pitch=0&thumbfov=100",
+    "cid": "6345808491553635509",
+    "fid": "0x8802f0d102c80f77:0x5810d73397b63cb5",
+    "placeId": "ChIJdw_IAtHwAogRtTy2lzPXEFg"
+}

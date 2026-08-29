@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Westoak Dental Centre",
+    "address": "2690 Westoak Trails Blvd #6, Oakville, ON L6M 3T3, Canada",
+    "latitude": 43.4388771,
+    "longitude": -79.7507433,
+    "rating": 4.9,
+    "ratingCount": 124,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental clinic"
+    ],
+    "website": "http://westoakdental.com/",
+    "phoneNumber": "+1 905-825-3336",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://westoakdental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9PbduCGl4fTs_frmgYW9JK_ao9SWqFPO-Wwn76xKSWS2QH6ic4qvP7m_q4AwW70yX_8KY4LI5UaO8gjy-1EPkkpGptRqBRmcag1v-Mm00rtDIDRf7pUfG6DrVxzXhF4VLL9lGQg",
+    "cid": "2923173861538361804",
+    "fid": "0x882b677084ba3747:0x28913323b1b371cc",
+    "placeId": "ChIJRze6hHBnK4gRzHGzsSMzkSg"
+}

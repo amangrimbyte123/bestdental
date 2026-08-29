@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Woodmeadow Dentistry",
+    "address": "2554 Woodmeadow Dr SE # A, Grand Rapids, MI 49546",
+    "latitude": 42.91518,
+    "longitude": -85.605053,
+    "rating": 4.9,
+    "ratingCount": 326,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.woodmeadowdentistry.com/",
+    "phoneNumber": "(616) 202-5667",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/woodmeadow?rwg_token=AE37R_gtSDTQaiRKkGJ7oxC_LJX85-QgTc5sdie4-YgJUgSIDOI_E95jv4hO-_vPC9-gJy-MEzMU_aAuQ57fZXr8d4g3Pwu6gA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0mmXhfTEoKlI83CzZ1eLYVDxCB_2ZAbiQFnXpETMfGpfGdYulrGF25Aqrr2KFwSeckLnQlrWHSglo8FwKY75Ma1vkHN4U__wDPvxRjuQ-q3BsolDFmX5CCbAivY4ThhcfZggAS3Ydd7U",
+    "cid": "9027600883050356859",
+    "fid": "0x8819b2ca66af6285:0x7d487b2c4038207b",
+    "placeId": "ChIJhWKvZsqyGYgReyA4QCx7SH0"
+}

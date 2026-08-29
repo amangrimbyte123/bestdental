@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Austin Dental Plus",
+    "address": "110-74 Queens Blvd, Forest Hills, NY 11375",
+    "latitude": 40.718773999999996,
+    "longitude": -73.838775,
+    "rating": 4.5,
+    "ratingCount": 210,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://austindentalplusny.com/",
+    "phoneNumber": "(718) 544-5055",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoYx-wLgk8y5PI-Kghc6BIGlcIfTXfE4pQFqaRJBbURd1aXxCXLGxD6WNOUB65dRrCyTg3zqkhZ6s72oXNurCGNz1IvqmKbhC8WAbzC4nzuWKR2GMMeWM-M3aYagRVhWapNi9l",
+    "cid": "3693496913880597662",
+    "fid": "0x89c25e255766a0d3:0x3341efdfcadac49e",
+    "placeId": "ChIJ06BmVyVewokRnsTayt_vQTM"
+}

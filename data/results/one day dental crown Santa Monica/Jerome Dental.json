@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Jerome Dental",
+    "address": "11904 Sycamore Trace, Plain City, OH 43064",
+    "latitude": 40.1853207,
+    "longitude": -83.20462529999999,
+    "rating": 5,
+    "ratingCount": 486,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.jeromevillagedental.com/",
+    "phoneNumber": "(614) 967-9199",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/jeromedds?rwg_token=AE37R_jMnku4YSohRBdXVlDivVUYm9LT_x8jvuxtddIYR1LJR2gMyOZbVMkwpUs0_4VGYlCpS5tloCskiC5r54CBbP4akK4bR0LOAR2K4_wFKqdSZwnqI_c%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2_pcUb-iH9MbxzWsc1B-ebKN0MPoB2aWVyMK8XuBZ4TSm197wQ2DXIAjQo-CvRwXsGEQY_57MrSakjVAapJGBd3RYj0m-wr4YhGXsqX4B2R4iA9KQGoRjBywM9eXnGjzMWbfodGIFllla",
+    "cid": "16420322855470694967",
+    "fid": "0x8838eb9044929389:0xe3e0b4a3718f0237",
+    "placeId": "ChIJiZOSRJDrOIgRNwKPcaO04OM"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Sugarloaf Dentistry",
+    "address": "7101 Guilford Dr Suite 205, Frederick, MD 21704",
+    "latitude": 39.395822599999995,
+    "longitude": -77.4188274,
+    "rating": 4.9,
+    "ratingCount": 130,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://sugarloafdentistry.com/",
+    "phoneNumber": "(301) 620-8882",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://sugarloafdentistry.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlB7Vmp0vOYnkjDR_shcPGdLReyAmNsy1KLUTGJtrPe8bp95JiWWIPN9gRjLRWGUcoiwrMr-ZJuAlycbyor9fQsLOoPt7XQT7Zyor5VvhaV6V773xgcPASRKRtWzw_ZhhZEb241QNM5IRKs",
+    "cid": "2321984142626717854",
+    "fid": "0x89c9daf9f1968b57:0x203958467b5b009e",
+    "placeId": "ChIJV4uW8fnayYkRngBbe0ZYOSA"
+}

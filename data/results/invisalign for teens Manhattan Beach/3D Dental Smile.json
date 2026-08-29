@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "3D Dental Smile",
+    "address": "975 Arthur Godfrey Rd Ste 306, Miami Beach, FL 33140",
+    "latitude": 25.8134689,
+    "longitude": -80.1353374,
+    "rating": 4.9,
+    "ratingCount": 521,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.3ddentalsmile.com/",
+    "phoneNumber": "(305) 532-1728",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/3ddental/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkomfo6_bxy1zQhVUbAQYyDvQ7z6oZQNDVSp5nQmZFsayVRc07n6Xcn5uqFBtI6qKLHz0oG3VNuuZCm6pzd3RBG4jU_Jl7aGrehwxx-YMmehJEJNjuleaprV1yfgWJCaEdANEYH3sOdI0nV",
+    "cid": "15807081820840424900",
+    "fid": "0x88d9b31ebab76f4d:0xdb5e092aa2ba75c4",
+    "placeId": "ChIJTW-3uh6z2YgRxHW6oioJXts"
+}

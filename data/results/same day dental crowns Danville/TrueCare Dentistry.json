@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "TrueCare Dentistry",
+    "address": "431 Keisler Dr #200, Cary, NC 27518",
+    "latitude": 35.7426362,
+    "longitude": -78.7774328,
+    "rating": 5,
+    "ratingCount": 243,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://truecaredentistrync.com/",
+    "phoneNumber": "(919) 859-1330",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/f134638e-c8fe-4882-b21f-8ef3a1fd249d/request-appointment?source=GOOGLE_BUSINESS_PROFILE",
+        "https://truecaredentistrync.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWks1CVi6nyFT49XaYIcLXhwMfwiTiOLDO-3tj4VZr81nckno_xvmXKAaJnIYMLHP6RbK1TuC3ALqBQUzdfdE-irkzBZO0IRJkE-kBvRo-GMqTx1KxCr1SzQewc4McudqyleWhm0Ww",
+    "cid": "11277513613538418802",
+    "fid": "0x89acf33160c20a85:0x9c81c6e17496e072",
+    "placeId": "ChIJhQrCYDHzrIkRcuCWdOHGgZw"
+}

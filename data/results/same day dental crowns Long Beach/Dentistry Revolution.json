@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Dentistry Revolution",
+    "address": "1591 Yanceyville St Ste 200B, Greensboro, NC 27405",
+    "latitude": 36.0959711,
+    "longitude": -79.78016439999999,
+    "rating": 4.9,
+    "ratingCount": 1178,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentistryrevolution.com/?utm_campaign=gmb&utm_medium=organic&utm_source=gmb",
+    "phoneNumber": "(336) 916-7229",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://yapiapp.io/v2/sched/ap/?guid=7178510d-da09-4ca7-b3f2-cd7581ae19eb"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7B8b93lxoYEj3DgPKUxusHKAgTuG2t3wP525KxDGUYLgaGWLl5ginihtNnztBkLovGvlUpMV9-hpSt6LW0u8D2j_VZpyCTb9ThY-2a9t7KnUkRv1lUEI_p7MgOG4ErS-iFc5JqyVVFCK5",
+    "cid": "13924244787395552351",
+    "fid": "0x88531f28a5bef6a1:0xc13cdadc3e4be45f",
+    "placeId": "ChIJofa-pSgfU4gRX-RLPtzaPME"
+}

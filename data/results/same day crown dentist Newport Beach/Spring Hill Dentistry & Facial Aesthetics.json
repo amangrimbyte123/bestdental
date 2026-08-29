@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Spring Hill Dentistry & Facial Aesthetics",
+    "address": "4634 Bit and Spur Rd, Mobile, AL 36608",
+    "latitude": 30.6835928,
+    "longitude": -88.1686837,
+    "rating": 4.9,
+    "ratingCount": 124,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "phoneNumber": "(251) 342-4926",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://joecrowdentistry.televox.west.com/about-us/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhieARJUc1hWSJtVlmyNTCF5s1uciesSLi7vC3m6vLxr2iycyCMrCsdsnYYUkMVrn3zLWxVMXZ4A4CfJVWZ9mbFxd7dji-VVX26oNyFtMtrVXfEtPhBQyBZr-nR08SEXJ_UOY0",
+    "cid": "14561969507972218586",
+    "fid": "0x889bb2b3365566bb:0xca16821d68c0feda",
+    "placeId": "ChIJu2ZVNrOym4gR2v7AaB2CFso"
+}

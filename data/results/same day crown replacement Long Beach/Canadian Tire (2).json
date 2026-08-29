@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Canadian Tire",
+    "address": "75 45th St S, Wasaga Beach, ON L9Z 1A7, Canada",
+    "latitude": 44.4718313,
+    "longitude": -80.07374899999999,
+    "rating": 4.1,
+    "ratingCount": 1026,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Auto parts store",
+        "Garden center",
+        "Home goods store",
+        "Home improvement store",
+        "Oil change service",
+        "Party store",
+        "Sporting goods store",
+        "Tire shop"
+    ],
+    "website": "https://www.canadiantire.ca/en/store-details/on/wasaga-beach-on-652.html?utm_source=google&utm_medium=lss&utm_content=652",
+    "phoneNumber": "+1 705-422-1250",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_k3vCnRTQgq3vGIXoAb31kuahAcJcCZkrXBbJyMEz0iqURJA9hVpl19gIGyUqDMm95CpI1I2-L783ltgM2-jRyLlHKZVwIzmDA2nkDrbuNLe7xEF63VCEvv5ExVVt_SJGIIbemg-BT24i",
+    "cid": "4707709517782350940",
+    "fid": "0x882a8714d5255323:0x415524dd29247c5c",
+    "placeId": "ChIJI1Ml1RSHKogRXHwkKd0kVUE"
+}

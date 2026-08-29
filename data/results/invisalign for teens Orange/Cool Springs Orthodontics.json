@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Cool Springs Orthodontics",
+    "address": "1550 W McEwen Dr Ste 60, Franklin, TN 37067",
+    "latitude": 35.9352714,
+    "longitude": -86.8272018,
+    "rating": 4.9,
+    "ratingCount": 116,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Oral surgeon"
+    ],
+    "website": "https://coolspringsorthodontics.com/",
+    "phoneNumber": "(615) 778-1800",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://coolspringsorthodontics.com/request-an-appointment/"
+    ],
+    "cid": "14787197154571969293",
+    "fid": "0x88647ecafba4fb5f:0xcd36ad7755ede30d",
+    "placeId": "ChIJX_uk-8p-ZIgRDePtVXetNs0"
+}

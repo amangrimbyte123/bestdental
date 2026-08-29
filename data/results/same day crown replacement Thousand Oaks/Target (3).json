@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "455 Carnegie Blvd, Malvern, PA 19355",
+    "latitude": 40.049011199999995,
+    "longitude": -75.5201568,
+    "rating": 4.3,
+    "ratingCount": 494,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/malvern/2537",
+    "phoneNumber": "(484) 913-3750",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "7 AM–11 PM",
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWme_2kjoumpQFePJuEXrt_PTMuUlXHlbHeL54Zq9C5o8ZmUYsTqYJkfMk0MMMnCEzo-3mZ5D3qN1ApAqL4BZAbQlHzVA5Wfolx-NYnZ9g6rwm2KR0MZTqC2QSIZbEz7rY6BUpwb7Pa7NzqV",
+    "cid": "1052813178984017255",
+    "fid": "0x89c6ed4fa4d68c85:0xe9c58021c312d67",
+    "placeId": "ChIJhYzWpE_txokRZy0xHAJYnA4"
+}

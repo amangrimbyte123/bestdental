@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "5601 NW 183rd St, Miami Gardens, FL 33055",
+    "latitude": 25.9402625,
+    "longitude": -80.290488,
+    "rating": 4.2,
+    "ratingCount": 1051,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/miami-lakes/2196",
+    "phoneNumber": "(305) 760-7008",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–12 AM",
+        "Saturday": "8 AM–12 AM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5TIxrQpl1X53UqNCXEuq7Te1QhYc0pZImXNHn2jJKfV0ZAmM92ADrZlIIFU2lK-YZ8xXyX8omzFuTRgU5wbCWZQj8_DjT3GBQ4UXJ6GC8vPYVnRtllr-Eqb1CC_HPEKYY_RQ",
+    "cid": "3795181013205143002",
+    "fid": "0x88d9a571ce9be3d7:0x34ab310616664dda",
+    "placeId": "ChIJ1-ObznGl2YgR2k1mFgYxqzQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Plymouth Bay Dental",
+    "address": "110 Long Pond Rd #105, Plymouth, MA 02360",
+    "latitude": 41.925343399999996,
+    "longitude": -70.6559001,
+    "rating": 5,
+    "ratingCount": 343,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.plymouthbaydental.com/",
+    "phoneNumber": "(508) 746-7900",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/plymouthbd?rwg_token=AE37R_hxxR9-QDMVWCBsIrbiRUqSBH-RvUy4h1uiQjHeMv-E6jRE6FbHWVytTPbN7rjU-l7ZpV-juJeUQNAESews9u1Aof0AmruoSo_SH2MrGZpHnqQACdk%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZ9tzLmKWGHUZj1J0oK6ARjAvNe_EoaAGFilJG-X0AtHGntG6pVdbdddMVl_smakA77sQr1lcBOdSSSKVxAzNAl8y5ApD8Ts0f8XSNW-xBvGbvAuOAnqZvxg36De0Q_yecXOrUQcZnbWBZ",
+    "cid": "17294003832258701642",
+    "fid": "0x89e4ba4f8b4ae953:0xf000a4db9e06294a",
+    "placeId": "ChIJU-lKi0-65IkRSikGntukAPA"
+}

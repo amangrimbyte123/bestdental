@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "882 S State Rd 135, Greenwood, IN 46143",
+    "latitude": 39.6029014,
+    "longitude": -86.16215509999999,
+    "rating": 3.9,
+    "ratingCount": 3356,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5483-greenwood-in/?veh=seo_loc",
+    "phoneNumber": "(317) 851-1102",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7hC05H0GDtXVzG1Zw5GceW8pH4c982S75oYhLdD-jalKOp9IAyA6HETazxpab_i8XVKZ1VwG46UCdeHf13kV3OVROhuAfbALOIi_TyiIIMWKRPPbsmYzCRJkROIONX9-n2gYFKw",
+    "cid": "5103098667820231363",
+    "fid": "0x886b5df233e0c0ad:0x46d1d9337531aac3",
+    "placeId": "ChIJrcDgM_Jda4gRw6oxdTPZ0UY"
+}

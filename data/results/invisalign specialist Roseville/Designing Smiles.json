@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Designing Smiles",
+    "address": "2860 E Snelling Ser Dr, Roseville, MN 55113",
+    "latitude": 45.0272185,
+    "longitude": -93.1664579,
+    "rating": 4.7,
+    "ratingCount": 97,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "https://smilesmn.com/",
+    "phoneNumber": "(651) 636-2143",
+    "openingHours": {
+        "Thursday": "12–7 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientviewer.com/WebSched/25_2_5/GWT/WebSched/WebSched.html?V=32355F325F35&I=31302E31302E31312E313638&P=3530303039&R=3130303030&S=3130303030&T=3930303030&N=36303335&K=31363030&C=6199&UP=1&CID=30&RSC=406"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0Mj7nSaBi0lyHNLAmdCbzOiwmbUh_RLjZXr3Xl4qk9wRAoatCxNkBnWqV_L8943epHwLbnIdZpzRSZfCn4G32urEiHIm9wubtq7vnsQTKBJOUySLLvJ2k_wWaC2AcUt_op9kk",
+    "cid": "17678225220529141682",
+    "fid": "0x52b32be0a2d55b93:0xf555ac2cc0fdb7b2",
+    "placeId": "ChIJk1vVouArs1IRsrf9wCysVfU"
+}

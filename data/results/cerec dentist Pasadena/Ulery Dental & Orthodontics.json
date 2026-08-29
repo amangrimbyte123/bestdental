@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "Ulery Dental & Orthodontics",
+    "address": "8055 Ritchie Hwy #102, Pasadena, MD 21122",
+    "latitude": 39.128458599999995,
+    "longitude": -76.59049619999999,
+    "rating": 4,
+    "ratingCount": 215,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "http://www.ulerydental.com/offices/pasadena/",
+    "phoneNumber": "(410) 590-6690",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.ulerydental.com/appointments/?office=Pasadena"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKLuc6zzvR7Uqz0N16ch0UbWuaQ6-yD2aHLLSnr_tMhMk7aD74eM_Fl7YHS5Yvlh7tFQUIXJGn6ZAZoEZGjJzY4AXS5dyRJBajW_Ry5aiVaJH_cYdYufEZgdH55CBkAuhXWqTIdQ",
+    "cid": "4836688844879889329",
+    "fid": "0x89b7fc7c480c1ecd:0x431f5ee0e82903b1",
+    "placeId": "ChIJzR4MSHz8t4kRsQMp6OBeH0M"
+}

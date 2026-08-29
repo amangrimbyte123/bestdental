@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Smith & Heymann Orthodontics",
+    "address": "1107 S Fifth St, Mebane, NC 27302",
+    "latitude": 36.0739726,
+    "longitude": -79.2830606,
+    "rating": 5,
+    "ratingCount": 193,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.smithandheymann.com/",
+    "phoneNumber": "(919) 642-1167",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smithandheymann.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPz4OGATSQRDuQ37oa6LRiHbo8IFaMSGIE0b6lguw6pslL1WTpTtRKw9JHQ8vkAlot8jVfrmmeKxaGjWrDak48yQNdDbrY9KUFy4Qi3oxesE5tveIXGYWq2M5E2h1OSHwpVyFqYw",
+    "cid": "12819580105328959886",
+    "fid": "0x89acd417373d917d:0xb1e84c2f4bcc218e",
+    "placeId": "ChIJfZE9NxfUrIkRjiHMSy9M6LE"
+}

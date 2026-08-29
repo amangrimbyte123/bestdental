@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Dental Smiles",
+    "address": "109 Boston Post Rd, Orange, CT 06477",
+    "latitude": 41.2769695,
+    "longitude": -72.99048719999999,
+    "rating": 4.9,
+    "ratingCount": 537,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.dentalsmilesct.com/",
+    "phoneNumber": "(203) 553-9500",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndYAN8JsZBtxF1vVXBMQQ8zhtCgGKaZtoPfA1OScsgjrzkogs9WaC8f2MNwxPowEyfR3tGAibREYYGL-vPRREyhG188rtgVXGbN5n1McWWtIMEiw4lmpGTCYFNvyAFZ6KF5CsN",
+    "cid": "17974362327258354392",
+    "fid": "0x89e876002afadb93:0xf971c34dec65d2d8",
+    "placeId": "ChIJk9v6KgB26IkR2NJl7E3Dcfk"
+}

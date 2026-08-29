@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Dingle John W DMD",
+    "address": "3026 Farrow Rd, Columbia, SC 29203",
+    "latitude": 34.0287728,
+    "longitude": -81.0252915,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(803) 255-0200",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=APhtrN8SzQUk3Ez-o6zVKw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=116.88104&pitch=0&thumbfov=100",
+    "cid": "2587466370562181209",
+    "fid": "0x88f8a5193080ce61:0x23e886f47da0c859",
+    "placeId": "ChIJYc6AMBml-IgRWcigffSG6CM"
+}

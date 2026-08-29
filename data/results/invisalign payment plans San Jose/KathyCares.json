@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "KathyCares",
+    "latitude": 9.9355456,
+    "longitude": -84.11334509999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Health consultant",
+    "types": [
+        "Health consultant",
+        "Service establishment"
+    ],
+    "website": "https://kathycares.pro/",
+    "phoneNumber": "(971) 394-9070",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlopsEnAni-1DPBDmDcpzdDO6HBkua5Fb3EnC6u9dGswTx1NjUauMdD_2TAZz02WwrWmGlyjtnSs-StGpCRD5OjT3X_IrlSE8Auw2RnLNeOkeZo7Ir6Mjf21nydzA2jh-VCEuY6DcIWr_M",
+    "cid": "1391134579769553325",
+    "fid": "0x61052ce31a381f2d:0x134e4d879ded31ad",
+    "placeId": "ChIJLR84GuMsBWERrTHtnYdNThM"
+}

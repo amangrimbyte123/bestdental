@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Hartsland Dental",
+    "address": "160 Kortright Rd W Unit 15, Guelph, ON N1G 4W2, Canada",
+    "latitude": 43.5143792,
+    "longitude": -80.2190572,
+    "rating": 4.9,
+    "ratingCount": 290,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://hartslanddental.com/",
+    "phoneNumber": "+1 519-822-7147",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://hartslanddental.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzswKb_B6iHCIEvFxiVoJcWscXZaC5P9v3H_hqFwzZ5MN5WR4Kmw9T-sYNl45iM-si-dEGgvBhsvLWdA1G0zT2lk_PWYREJJ-f1aMkcI7p4Ysm6vmgXduAlu8vrpmceC3RA94dfdSRHZ_f",
+    "cid": "12389620912857248884",
+    "fid": "0x882b84c53906708d:0xabf0c693c49b7474",
+    "placeId": "ChIJjXAGOcWEK4gRdHSbxJPG8Ks"
+}

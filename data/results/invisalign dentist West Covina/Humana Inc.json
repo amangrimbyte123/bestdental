@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Humana Inc",
+    "address": "3301 N Pontiac Trail #2618, Commerce Township, MI 48390",
+    "latitude": 42.5595424,
+    "longitude": -83.4429648,
+    "rating": 4.1,
+    "ratingCount": 9,
+    "type": "Insurance agency",
+    "types": [
+        "Insurance agency"
+    ],
+    "website": "https://www.humana.com/",
+    "phoneNumber": "(800) 448-6262",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MJ5DWemctwKu-RhqmaDVdg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=336.02322&pitch=0&thumbfov=100",
+    "cid": "14870074295766502746",
+    "fid": "0x8824a52041aebd61:0xce5d1dc976d44d5a",
+    "placeId": "ChIJYb2uQSClJIgRWk3UdskdXc4"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Khoi Dental Group",
+    "address": "13241 Bartram Park Blvd Ste 1713, Jacksonville, FL 32258",
+    "latitude": 30.1308366,
+    "longitude": -81.54104219999999,
+    "rating": 4.5,
+    "ratingCount": 497,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.carlsondentalgroup.com/",
+    "phoneNumber": "(904) 262-8409",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.carlsondentalgroup.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSM-pcF7DnaJ95u5pYEOzbF8HLYiLS74AgUcUJP5PrtvUPz51pz95ESzbrxC6xAc-GyK0Rrv5qwTJqqLJryNUPoPc1vSKe_w7KCxoD05P1jWsWTcYjiOJCoEeJEpDiBYK06mG9aA",
+    "cid": "4825169705415815831",
+    "fid": "0x88e5cce8fb6ec7cf:0x42f6724840493297",
+    "placeId": "ChIJz8du--jM5YgRlzJJQEhy9kI"
+}

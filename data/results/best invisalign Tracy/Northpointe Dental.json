@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Northpointe Dental",
+    "address": "4063 Northpointe Dr Ste 1, Zanesville, OH 43701",
+    "latitude": 39.999010399999996,
+    "longitude": -82.02867429999999,
+    "rating": 4.9,
+    "ratingCount": 395,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.northpointesmiles.com/",
+    "phoneNumber": "(740) 454-6644",
+    "openingHours": {
+        "Thursday": "7 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7vCam1q5H53Jjqi5kqx5VF5KQhmhBYrSnqcaNrKzmp7aB5aYycTWiLuv4LDiIByYYrdPPDCaS_pJDppSYlDRLQS4sLU6Q-RAS0i60N16axCuWMmPbFTLw1M807tvg8bVkLOQVkQ",
+    "cid": "9956391699608630783",
+    "fid": "0x8837ed70c973fa2f:0x8a2c357fe3d1f5ff",
+    "placeId": "ChIJL_pzyXDtN4gR__XR4381LIo"
+}

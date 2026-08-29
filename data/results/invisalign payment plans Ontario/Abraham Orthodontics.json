@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Abraham Orthodontics",
+    "address": "185 Erie St S Unit 1, Leamington, ON N8H 3B9, Canada",
+    "latitude": 42.043892,
+    "longitude": -82.60085339999999,
+    "rating": 5,
+    "ratingCount": 525,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.abrahamorthodontics.com/",
+    "phoneNumber": "+1 519-398-8101",
+    "openingHours": {
+        "Thursday": "8 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM",
+        "Tuesday": "8 AM–3:30 PM",
+        "Wednesday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "http://abrahamorthodontics.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWloIP3ZivFBtvD2qBccwry94KM1aZAiU5_6Cswsp59ZM67fvGiCoJJvNaf6EVTeqkw6DQ7HcUzlS3ZP8I2s6Rmc1TPJza-as9Wlbv5f7ODKY9nzV3kuAj9WPH5ydGbNyY3Fz9W7YA",
+    "cid": "3965671475345000434",
+    "fid": "0x883ac0fc6947d4eb:0x3708e5321fd687f2",
+    "placeId": "ChIJ69RHafzAOogR8ofWHzLlCDc"
+}

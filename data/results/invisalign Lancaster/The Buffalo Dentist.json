@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "The Buffalo Dentist",
+    "address": "4909 Transit Rd Ste 2, Depew, NY 14043",
+    "latitude": 42.8776365,
+    "longitude": -78.69611859999999,
+    "rating": 4.9,
+    "ratingCount": 198,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Anesthesiologist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://thebuffalodentist.com/",
+    "phoneNumber": "(716) 656-8686",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/the-buffalo-dentist?lid=326499&rwg_token=AE37R_iPK6JuIwmHuhu0op8DFRwJOBvMo-vVYvYAFl3cTZ57BzTLr7w742aFbvkNNQqV_dJrHh2btZXWL3CvUeVJlF3AbFOw5A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldnlNPOQX92gk1vN2J7rQYnt0P8Jg9oPaK__PydGw8jbM87b_SmP9YFvsMysZW8fu0VJX-Vk_V3Wgi5NbdH1YhzRr7R2ftzdQ5RF1MQo1iXMcHNlFxlUhPsRQGpDeuoI-dm3msrRYVnlp4",
+    "cid": "16370984006728639670",
+    "fid": "0x89d30a365d40d5f7:0xe3316b3788a964b6",
+    "placeId": "ChIJ99VAXTYK04kRtmSpiDdrMeM"
+}

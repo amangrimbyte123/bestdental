@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "6868 US-129, Live Oak, FL 32060",
+    "latitude": 30.3245978,
+    "longitude": -82.9641018,
+    "rating": 3.9,
+    "ratingCount": 4457,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2626-live-oak-fl/?veh=seo_loc",
+    "phoneNumber": "(386) 330-2488",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnAoSMi3ftwKPLLy9JbeGy6dgTI_zB5z0BK42WKMMSLtfBsjgltlP_Ihla5ACOBPVUKAOvGsZ932ccg_LZjy-zI5wCy3VknPVwZGj-YIS-xKSWmz0qXkMnMBOXbruK9VrdciCgwDsVIzH1",
+    "cid": "9838525855453451752",
+    "fid": "0x88eedf00fc1c9d67:0x8889772387cc95e8",
+    "placeId": "ChIJZ50c_ADf7ogR6JXMhyN3iYg"
+}

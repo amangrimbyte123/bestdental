@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Ideal Smiles by Franciska S. Theodosis",
+    "latitude": 42.09341,
+    "longitude": -87.98573789999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://idealsmilesbyfst.com/",
+    "phoneNumber": "(847) 253-5800",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "9:30 AM–4 PM"
+    },
+    "cid": "3596812216195059523",
+    "fid": "0x4896ed538db3da2d:0x31ea71a766178f43",
+    "placeId": "ChIJLdqzjVPtlkgRQ48XZqdx6jE"
+}

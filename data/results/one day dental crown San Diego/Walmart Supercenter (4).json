@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "2012 Memorial Blvd, Murfreesboro, TN 37129",
+    "latitude": 35.878498,
+    "longitude": -86.3830413,
+    "rating": 4,
+    "ratingCount": 3907,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2757-murfreesboro-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 995-7092",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUd-S0rv3lYL7kPsr5860-qhHt_1AhEhP3s5OtyosKMC6PZHM0jeq56pShZFyYJR0lT7OOTGvLSnoZWzuLcZi6kybJEII86uu51vBwpnoya98HZT0pOFG7Z1DaU4QBIbl39pnDzA",
+    "cid": "11691891774682680471",
+    "fid": "0x8864079bdf3df303:0xa241f19f6e45cc97",
+    "placeId": "ChIJA_M935sHZIgRl8xFbp_xQaI"
+}

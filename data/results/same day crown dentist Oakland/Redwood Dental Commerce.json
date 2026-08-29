@@ -1,0 +1,40 @@
+{
+    "position": 17,
+    "title": "Redwood Dental Commerce",
+    "address": "2655 Oakley Park Rd #101, Commerce Township, MI 48390",
+    "latitude": 42.5711023,
+    "longitude": -83.450547,
+    "rating": 4.9,
+    "ratingCount": 455,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://redwooddental.com/locations/commerce-township/",
+    "phoneNumber": "(248) 960-9001",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/smile_partners_usa?lid=71968",
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=71968&rwg_token=AE37R_gtyFts8BUh6k9LeULzmWj7T7lEg2l1ZOmPBL3BXOTXLyI1qSMdBG4_Y3QtjXZ0jH6F_aUxIfXOJl5mKQi08sPFfATeTw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhcnzoiMla_qJEMznnKX-r5BlqAuvgZ1nO1MaBWSg--KmtTQwvzTuN_gCW8Qz8ChuhZhc3jfPGMngj2MXm12n6lC7xBoqBrcMNbIFyynV2kXzb5Jh_fE3A_doGldL57SFAYBii0w",
+    "cid": "7336305604048053837",
+    "fid": "0x8824a4ec9f4382d9:0x65cfcb13d4fde64d",
+    "placeId": "ChIJ2YJDn-ykJIgRTeb91BPLz2U"
+}

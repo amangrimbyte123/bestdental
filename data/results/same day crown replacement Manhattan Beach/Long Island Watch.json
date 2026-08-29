@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Long Island Watch",
+    "address": "215 Central Ave, Farmingdale, NY 11735",
+    "latitude": 40.7527895,
+    "longitude": -73.4046687,
+    "rating": 4.9,
+    "ratingCount": 117,
+    "type": "Watch store",
+    "types": [
+        "Watch store"
+    ],
+    "website": "https://longislandwatch.com/",
+    "phoneNumber": "(631) 470-0762",
+    "openingHours": {
+        "Thursday": "12–7 PM",
+        "Friday": "12–7 PM",
+        "Saturday": "12–7 PM",
+        "Sunday": "12–7 PM",
+        "Monday": "12–7 PM",
+        "Tuesday": "12–7 PM",
+        "Wednesday": "12–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFV6l9eDKbby-Wi_QxOEWTOBVlzXm0EFv48-cVTOz91OpOuI2z8sqRdofOGh9laKHPunB_EeVCg8YOEaF6TohZAnUt3SeHaCjaPia-5wBCDEi9739SqC7PfPtkc2GtcbRb3kap",
+    "cid": "8154272652461316313",
+    "fid": "0x89e829e0eea4c625:0x7129cbc633a398d9",
+    "placeId": "ChIJJcak7uAp6IkR2ZijM8bLKXE"
+}

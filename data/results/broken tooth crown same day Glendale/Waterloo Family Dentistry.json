@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Waterloo Family Dentistry",
+    "address": "605 S Wayne St, Waterloo, IN 46793",
+    "latitude": 41.4262691,
+    "longitude": -85.0204725,
+    "rating": 4.9,
+    "ratingCount": 223,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.waterloodmd.com/",
+    "phoneNumber": "(260) 837-2138",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/waterloo-family-dentistry",
+        "https://nexhealth.info/book/appt/waterloo-family-dentistry?lid=4423&rwg_token=AE37R_hY89q9p6FcXkUI7YmINMLXfl26mcixNSDJYIjeAqkjUudJD99CYyaV4igypsmEdUgDQyCxZfl3FIPff78PYAesNynnkQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBC2pzP78jgYc5KPtKRg3KZMtS5RDhVBKFmFAi_zwlOP_iAduAy3zd0b9xYzRGoyativ4d7bACLs_zvjS0aJ39ePi4Zfli_v5gb_gevxybr16BGA_EqQm9VrqaOl7X4GeSQOy-nw",
+    "cid": "15238492730838917745",
+    "fid": "0x88161eb3b177b0df:0xd37a0066d606a271",
+    "placeId": "ChIJ37B3sbMeFogRcaIG1mYAetM"
+}

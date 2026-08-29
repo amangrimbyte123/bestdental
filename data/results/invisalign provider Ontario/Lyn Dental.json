@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Lyn Dental",
+    "address": "4800 Leslie St, North York, ON M2J 2K9, Canada",
+    "latitude": 43.7797432,
+    "longitude": -79.3662288,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.lyndental.com/",
+    "phoneNumber": "+1 416-756-0300",
+    "openingHours": {
+        "Thursday": "9:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–4 PM",
+        "Tuesday": "9:30 AM–4 PM",
+        "Wednesday": "9:30 AM–1 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAhV9FtRp5gzBYRTqzb3zyYKQ3XXkXQFl8IFslhBebPboFoBIOy4PFjNSUNB-GLzmdcSbm7cqr5DioW6omQQyrPIJIyPkPF6-pOxkaYWxjS4E-7Ut1Z1xQ3dxOmKTf27tBL4Oh",
+    "cid": "3397027580562678626",
+    "fid": "0x89d4d37783892f05:0x2f24aa9617a4a362",
+    "placeId": "ChIJBS-Jg3fT1IkRYqOkF5aqJC8"
+}

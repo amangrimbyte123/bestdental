@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "4101 Towne Center Dr, Louisville, KY 40241",
+    "latitude": 38.2971229,
+    "longitude": -85.5574417,
+    "rating": 4.2,
+    "ratingCount": 385,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/springhurst/1071",
+    "phoneNumber": "(502) 326-9185",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkOUjSMghgLm4guI20-ToBZhfZzJU6yKLbGQOyVr3_5K4WcoX0izI39xDhjjOVRtHuCy_0lwMd7ca9W0FWvJ8m4vJiQqhK6V5gg6wCFHBkeGS11qu-BXTX8WuhIjUQKUD_zxQ0wNFXlHnDT",
+    "cid": "13805037683398926902",
+    "fid": "0x88699e8cc0f8c299:0xbf9558a17ddfe236",
+    "placeId": "ChIJmcL4wIyeaYgRNuLffaFYlb8"
+}

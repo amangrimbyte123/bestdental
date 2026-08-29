@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "16205 S Military Trl, Delray Beach, FL 33484",
+    "latitude": 26.436460999999998,
+    "longitude": -80.12396869999999,
+    "rating": 3.9,
+    "ratingCount": 5049,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1589-delray-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(561) 495-8127",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9TveEKM9GfgSUGmUQXT_-cMz93WuW1_S-7HqcqYIUFvXrnWjkAkttT8qewIh2LamtoqHeUeQ3wqqx4gvsEiJUekdp-j_f2hPbYYe_CKyR14ZLkJgurbMNCPzlNKVHgQvuuaKiNA",
+    "cid": "8858791778936327228",
+    "fid": "0x88d91f9479ad93af:0x7af0c02fe2a68c3c",
+    "placeId": "ChIJr5OteZQf2YgRPIym4i_A8Ho"
+}

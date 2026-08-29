@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "North Dental",
+    "address": "1779 Willow Rd, Northfield, IL 60093",
+    "latitude": 42.1017039,
+    "longitude": -87.7700709,
+    "rating": 5,
+    "ratingCount": 241,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.mynorthdental.com/",
+    "phoneNumber": "(224) 328-1583",
+    "openingHours": {
+        "Thursday": "7 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–2 PM",
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://mynorthdental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntB_pATC8bxItFpdL6Pkpgc40md8WUEi_1Izm7_crj6jfFqkoCVsZ-58NFRRWf66dWt97AwgX-2Qoud-3iBtzLkXa5Y18llEEaSq5KJLsZBfi3Duwsc5vRHPIzyzhVWLftQBM",
+    "cid": "16926808581155404307",
+    "fid": "0x880fc42e9827e88d:0xeae81ab8f4cd3a13",
+    "placeId": "ChIJjegnmC7ED4gREzrN9Lga6Oo"
+}

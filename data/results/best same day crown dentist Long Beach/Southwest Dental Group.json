@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "Southwest Dental Group",
+    "address": "16600 107th Ct, Orland Park, IL 60467",
+    "latitude": 41.5887734,
+    "longitude": -87.879229,
+    "rating": 4.9,
+    "ratingCount": 266,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "http://southwestdentalgroupsmiles.com/",
+    "phoneNumber": "(708) 403-3355",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/southwestdentalgroup"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSnWySEaYxxXs_8_DRxJ7-3tzr3VT4ACErHTrwUgJziSW-ILQXLDoXemaqq1GY8dRL3WXPU76F5YEP_3fk8l1XiqgQhloXS-W8-Urx2mVVemz5CjKKuqYDdpEQnLVftuqs3NJU",
+    "cid": "16491193328222329565",
+    "fid": "0x880e40366d036105:0xe4dc7cf53afbdadd",
+    "placeId": "ChIJBWEDbTZADogR3dr7OvV83OQ"
+}

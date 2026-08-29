@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Hank Barreto, DMD",
+    "address": "135 San Lorenzo Ave Ste 640, Coral Gables, FL 33146",
+    "latitude": 25.731986799999998,
+    "longitude": -80.2575232,
+    "rating": 4.9,
+    "ratingCount": 55,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Holistic medicine practitioner",
+        "Dentist"
+    ],
+    "website": "https://www.drhankbarreto.com/",
+    "phoneNumber": "(305) 648-4998",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OOVBdwWIlZCxzAXr8fDHSw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=345.96378&pitch=0&thumbfov=100",
+    "cid": "4741178777778255310",
+    "fid": "0x88d9b7e97e5ce68f:0x41cc0cfa8217f5ce",
+    "placeId": "ChIJj-Zcfum32YgRzvUXgvoMzEE"
+}

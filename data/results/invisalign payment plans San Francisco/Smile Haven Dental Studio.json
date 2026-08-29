@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Smile Haven Dental Studio",
+    "address": "100 Illinois St Ste 260, St. Charles, IL 60174",
+    "latitude": 41.9118657,
+    "longitude": -88.3140997,
+    "rating": 5,
+    "ratingCount": 182,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.yoursmilehaven.com/",
+    "phoneNumber": "(630) 524-4252",
+    "openingHours": {
+        "Thursday": "9:30 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/online-schedule/index.html?realm=smilehavendentalstudio&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvNR_onxrL2jRQzlIFZQYPfEuCpCe-McBJms-0azKwU-InMsO2_DHz7GxKzvO6S4073daEG9bZ4CaOQ6SoiVSFb1P06Jb557A7bx2sgdktVfeyH9kxjcyCyHGoZVL_bVjuskn5",
+    "cid": "2577780614144551413",
+    "fid": "0x880f0309255258db:0x23c61dcf96f969f5",
+    "placeId": "ChIJ21hSJQkDD4gR9Wn5ls8dxiM"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "1932 Rees St, Breaux Bridge, LA 70517",
+    "latitude": 30.2930958,
+    "longitude": -91.9103818,
+    "rating": 4.1,
+    "ratingCount": 3006,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/402-breaux-bridge-la/?veh=seo_loc",
+    "phoneNumber": "(337) 332-1280",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmAeRSoRzZlLxLtNwGIyau0_QXc9QXKeu5c33TJLwQMX-vayOhylVo0JpQsamWpnWyBwDlytsxLmSFedxUJaAg8RnA84pqaIiccZLibfll5tvpADvonR6qC3Z4Qtfjwu2FtJxss",
+    "cid": "9938614928670173302",
+    "fid": "0x862485d7c64bff07:0x89ed0d9edec7a876",
+    "placeId": "ChIJB_9LxteFJIYRdqjH3p4N7Yk"
+}

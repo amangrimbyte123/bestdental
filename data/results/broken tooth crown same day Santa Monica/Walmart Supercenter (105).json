@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "2600 Plank Rd, Altoona, PA 16601",
+    "latitude": 40.455384699999996,
+    "longitude": -78.4057018,
+    "rating": 3.9,
+    "ratingCount": 4774,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2049-altoona-pa/?veh=seo_loc",
+    "phoneNumber": "(814) 949-8980",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEEtLnS1B3q4bqWOAzsIkEBMc8HG6FXTB4UEYE64pHS5vgG79UpQpxWBYFoQzDks6mLcfNO674OLLsYF5FNpFU4ym6-y8YcZVIhmNA4_bm92hLU5PF0ddwKa7sniUvWQgfuPM",
+    "cid": "14180728844726672039",
+    "fid": "0x89cb969b3d14e9bf:0xc4cc11c066119aa7",
+    "placeId": "ChIJv-kUPZuWy4kRp5oRZsARzMQ"
+}

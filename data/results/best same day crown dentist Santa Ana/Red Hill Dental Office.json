@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Red Hill Dental Office",
+    "address": "942 Main St, Red Hill, PA 18076",
+    "latitude": 40.3830678,
+    "longitude": -75.4866656,
+    "rating": 4.9,
+    "ratingCount": 1286,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "http://www.redhilldentaloffice.com/",
+    "phoneNumber": "(215) 679-8033",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.redhilldentaloffice.com/contact-us/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn338nU6a_RQVp94Ycg6ZIgJ1Gyyl14FfB7ATtgLWar7wcaQHvCSYbHt8NAREduwvxIDnKFxPiAVXAqUSCVQaMT-6rRxRpCaccYp4wqC1xlgdZuuZxPQBx6TWTm6jnVZqbpxZ8Aeg",
+    "cid": "6619406200489337165",
+    "fid": "0x89c427a219329ef1:0x5bdcdade442f614d",
+    "placeId": "ChIJ8Z4yGaInxIkRTWEvRN7a3Fs"
+}

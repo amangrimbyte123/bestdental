@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "NewGen Depot",
+    "address": "200 S Newman St Unit 3, Hackensack, NJ 07601",
+    "latitude": 40.873698399999995,
+    "longitude": -74.05648529999999,
+    "rating": 4.9,
+    "ratingCount": 120,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Building materials store",
+        "Building materials supplier",
+        "Construction material wholesaler",
+        "Fence supply store"
+    ],
+    "website": "https://www.newgendepot.com/",
+    "phoneNumber": "(201) 466-4612",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksqeHnG-Y0wleeRyBLvUIBeYAA2ER249SPceS8ou0_3kK3ZLoL-vHH60ZJtFU1yIh6ihw0qlThIP3kuqiiej1crnBafHfsuLVEnBjb9CLHOGoaFqeKgJL7VxVCHGXNM_m0qksB2uQfIGwE",
+    "cid": "5533494008293962704",
+    "fid": "0x89c2f9b345a588f3:0x4ccaeb7b9b1d33d0",
+    "placeId": "ChIJ84ilRbP5wokR0DMdm3vrykw"
+}

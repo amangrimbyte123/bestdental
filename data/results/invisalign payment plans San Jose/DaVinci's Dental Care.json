@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "DaVinci's Dental Care",
+    "address": "CC Plaza Mayor, 3rd Floor - Rohrmoser Blvd., San José, 10109, Costa Rica",
+    "latitude": 9.945018,
+    "longitude": -84.11829139999999,
+    "rating": 4.8,
+    "ratingCount": 16,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Periodontist"
+    ],
+    "website": "http://www.davincisdentalcare.com/",
+    "phoneNumber": "+506 2290 6062",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwj_-DyChlkjeJYHQQHNYPIbPPsGKyFoXbdEsxLDQ6MjMu65wC6acERpzfke0kr5qoZAVdKR93xjmTh0Kotj_aElo2rTaqlIDeSHU_xEPpQhijTuwVpsWPIRF2cbR-3ylt9pQU",
+    "cid": "10018866932301196836",
+    "fid": "0x8fa0fb5ea13b3e95:0x8b0a2a6487b86e24",
+    "placeId": "ChIJlT47oV77oI8RJG64h2QqCos"
+}

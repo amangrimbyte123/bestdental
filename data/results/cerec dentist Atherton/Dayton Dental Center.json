@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dayton Dental Center",
+    "address": "225 Main St #400, Dayton, TN 37321",
+    "latitude": 35.4916617,
+    "longitude": -85.0127828,
+    "rating": 4,
+    "ratingCount": 43,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.daytontndentistry.com/",
+    "phoneNumber": "(423) 428-9234",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQI22SLkAu42lpV3EvcupWOoHBBdCReUquyUauNChl9OF_e64Yn1j9S2vJPPC6ow54K3Lui8dSYAIAyO9JIHqpj-pEONuToVa8YjriXNYGGGMAevCvgmDMz48meGLsqga2BqjiTHMAJkKE",
+    "cid": "16285603388408749947",
+    "fid": "0x8860a191e7367111:0xe20215ff37005f7b",
+    "placeId": "ChIJEXE255GhYIgRe18AN_8VAuI"
+}

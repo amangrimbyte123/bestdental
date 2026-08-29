@@ -1,0 +1,30 @@
+{
+    "position": 3,
+    "title": "Davidson Dental Associates",
+    "address": "1112 16th St NW #340, Washington, DC 20036",
+    "latitude": 38.9042579,
+    "longitude": -77.0369714,
+    "rating": 4.6,
+    "ratingCount": 258,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dentist"
+    ],
+    "website": "http://www.davidsondentaldc.com/",
+    "phoneNumber": "(202) 775-0022",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sN_1deGRbFP5w6YJlrMHUg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=277.63293&pitch=0&thumbfov=100",
+    "cid": "17460944995028520477",
+    "fid": "0x89b7b7ba03c66f85:0xf251bcf5ff4f4e1d",
+    "placeId": "ChIJhW_GA7q3t4kRHU5P__W8UfI"
+}

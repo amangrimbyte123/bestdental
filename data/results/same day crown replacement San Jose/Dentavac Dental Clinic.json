@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Dentavac Dental Clinic",
+    "address": "San Rafael, 800m oeste del Centro Comercial Paco, Escazú, Costa Rica",
+    "latitude": 9.9345412,
+    "longitude": -84.1568477,
+    "rating": 4.9,
+    "ratingCount": 98,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental radiology"
+    ],
+    "website": "http://dentavac.com/",
+    "phoneNumber": "+506 2288 5959",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4jWnv8DcmLenlOCa3UD06a9K6fe9kKZzip5wiVNF4MDsxDCjJOOjpsI7KKtqIMZm8Z-l4MSmGKX10eLxZbj9erbhQXEDN0GGMEysu3VYGjE-f2jr6I3jJgscr5ZRL6TTjMvSF",
+    "cid": "16917578348691130974",
+    "fid": "0x8fa0fc70d3faa7c9:0xeac74fdffd930a5e",
+    "placeId": "ChIJyaf603D8oI8RXgqT_d9Px-o"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Dr. Eric Strouse",
+    "address": "573 N Dacie Point, Lecanto, FL 34461",
+    "latitude": 28.871530999999997,
+    "longitude": -82.48919289999999,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.strouseorthodontics.com/meet-dr-eric-strouse",
+    "phoneNumber": "(352) 527-9927",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=u0pWXTUJ17_PEw3P8jcQxw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=76.59072&pitch=0&thumbfov=100",
+    "cid": "3001562325582419712",
+    "fid": "0x88e86b6e29855531:0x29a7b1083b891700",
+    "placeId": "ChIJMVWFKW5r6IgRABeJOwixpyk"
+}

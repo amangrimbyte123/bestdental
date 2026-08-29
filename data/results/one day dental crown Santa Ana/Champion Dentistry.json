@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Champion Dentistry",
+    "address": "1170 N 63rd St, Philadelphia, PA 19151",
+    "latitude": 39.9831696,
+    "longitude": -75.2474273,
+    "rating": 4.7,
+    "ratingCount": 135,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://championdentistry.org/",
+    "phoneNumber": "(215) 473-4717",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "1–7 PM",
+        "Thursday": "11 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://championdentistry.org/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGRonl0_n7B14B2Cesw6CRcEmzX4W7JLzn0GqOE2nPzP-2o2zimPv_mimbs7W4EG08OW4lRsQ_C_SUuRCTd-UqekKxHyM1uxXyzAJkJhyat5ckv2vlnxylw4zjiIZKAyrJEIrMZA",
+    "cid": "17381526943706299578",
+    "fid": "0x89c6c7332eb89f83:0xf13796a9fd7ebcba",
+    "placeId": "ChIJg5-4LjPHxokRurx-_amWN_E"
+}

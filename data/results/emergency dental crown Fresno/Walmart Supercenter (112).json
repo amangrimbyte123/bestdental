@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1304 E Main St, Robinson, IL 62454",
+    "latitude": 39.008894,
+    "longitude": -87.7237263,
+    "rating": 3.9,
+    "ratingCount": 1193,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/422-robinson-il/?veh=seo_loc",
+    "phoneNumber": "(618) 546-5676",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3DWzUe-p1mJhuDCFOs__zfSCqm0AZgXBc_X5fshOIuFTNueT6QMIoOKPipGF038h_1chd9ImSFovbU0bn3FeSBKQ4LbaQoZ-zMygFRsBnZ9ffTKkyjS_BFCOjjoBw2V33Lh_DBw",
+    "cid": "1344875850397319488",
+    "fid": "0x88726d0840b1dffb:0x12a9f575e1ef0140",
+    "placeId": "ChIJ-9-xQAhtcogRQAHv4XX1qRI"
+}

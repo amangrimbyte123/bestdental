@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "4241 Lavista Rd, Tucker, GA 30084",
+    "latitude": 33.8450534,
+    "longitude": -84.2460244,
+    "rating": 3.9,
+    "ratingCount": 1591,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/northlake/1390",
+    "phoneNumber": "(770) 270-5375",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyS8tDk6JIQp83wstvR9ak0LzWrsJc82x0rFRaZKtRlOIJiA-7SfOQsAXbVimWAnK8_cNr2HuYWt6DjJ1BDrqFF3IJAF5ZzRs1wnIMcWS0d5xStQadI2T6OMaGxqsrCrXPR7M1",
+    "cid": "7773191273993621678",
+    "fid": "0x88f50642f2b17bab:0x6bdfec47918e50ae",
+    "placeId": "ChIJq3ux8kIG9YgRrlCOkUfs32s"
+}

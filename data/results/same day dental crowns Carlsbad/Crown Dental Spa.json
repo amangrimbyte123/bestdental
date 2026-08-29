@@ -1,0 +1,34 @@
+{
+    "position": 8,
+    "title": "Crown Dental Spa",
+    "address": "1533 Melpomene St, New Orleans, LA 70130",
+    "latitude": 29.9390461,
+    "longitude": -90.0746949,
+    "rating": 4.9,
+    "ratingCount": 44,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Facial spa"
+    ],
+    "website": "http://www.crowndentalspa.com/",
+    "phoneNumber": "(504) 334-1230",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.crowndentalspa.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljJSPK_CYSI4g_sUS9XL_Mf7cgzH-R9ijFuIwVo7qcuEZ6_RvNIFuokR4pKNh2epmHtTSE8uQJI2RxhwuC3dhaNGrxW6OhgxbJok668xbW81cnC5cPEDtAiUp6PZRN5KyoVCg",
+    "cid": "4486132612149593647",
+    "fid": "0x8620a60ad8b5c3f7:0x3e41f1d79a78c62f",
+    "placeId": "ChIJ98O12AqmIIYRL8Z4mtfxQT4"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Torrington Dental Care",
+    "address": "333 Kennedy Dr #105, Torrington, CT 06790",
+    "latitude": 41.8252788,
+    "longitude": -73.1015123,
+    "rating": 4.8,
+    "ratingCount": 455,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.torringtondentalcare.com/",
+    "phoneNumber": "(860) 259-4073",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://torringtondentalcare.com/contact/",
+        "https://schedule.jarvisanalytics.com/frame/42-north-dental?location_id=6597&rwg_token=AE37R_jJ-BPEAmrQ38NAyiHpOt_i327MIwcgiiCe1HTQpumqmMZlmXgCJu2lOsAe1F8LIHg_m6t_0mfzLOu9E_dg8iLi4-PzpQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3ASxpSQRoBC4m-3PlEnqEC9iSpoonqaYmaHBv374dzESi_niRLv7D_33lwiREBq-HQbU-AytgTGXH4qVWPfzki0X6bx3YMUlZjv_ZEGuEDnI6q3K2t2bAx6-FwMpo392cM02Y",
+    "cid": "925069142795781788",
+    "fid": "0x89e798bb68d42ab3:0xcd6817bf104869c",
+    "placeId": "ChIJsyrUaLuY54kRnIYE8XuB1gw"
+}

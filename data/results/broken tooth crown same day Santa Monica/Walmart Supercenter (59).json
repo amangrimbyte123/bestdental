@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "2021 E Independence St, Springfield, MO 65804",
+    "latitude": 37.1440255,
+    "longitude": -93.25848239999999,
+    "rating": 3.9,
+    "ratingCount": 7360,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2221-springfield-mo/?veh=seo_loc",
+    "phoneNumber": "(417) 886-8209",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKsAiWESQjSicf8LCS-GQBQ4Zg-vDBJS_UyvewfTQ88fbr3ZThVn5TeUCTcPa0IWeSCw1u62wv6fLikP07i5MOmRld97NLctpOaXvBImV9gQe_o9m9UYi7H_Bd5-1j1E0Y151eyo3_H7s",
+    "cid": "9546878649912447243",
+    "fid": "0x87cf7b34b663b617:0x847d538cf1cad10b",
+    "placeId": "ChIJF7ZjtjR7z4cRC9HK8YxTfYQ"
+}

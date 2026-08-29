@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "1618 W M 43, Hastings, MI 49058",
+    "latitude": 42.6478475,
+    "longitude": -85.32056829999999,
+    "rating": 3.7,
+    "ratingCount": 2722,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2620-hastings-mi/?veh=seo_loc",
+    "phoneNumber": "(269) 948-0470",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmI65Jfbx_Gz50hhtD4A2BuqeBx6eeBdL9x5wUzlwIodvxSC73AD1QIzqzLso-4uXudpBzOC1t1QmYbxljLv1xFUZFEVvm_fvlQA3bJDotSyo7Nvr64VF5CPNKKFdmbk5S3G5g8",
+    "cid": "8138125497496830593",
+    "fid": "0x88183caa3322c8db:0x70f06e05b7d90281",
+    "placeId": "ChIJ28giM6o8GIgRgQLZtwVu8HA"
+}

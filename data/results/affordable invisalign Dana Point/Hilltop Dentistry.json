@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Hilltop Dentistry",
+    "address": "1535 16th St E, Owen Sound, ON N4K 5Z9, Canada",
+    "latitude": 44.5741219,
+    "longitude": -80.9190598,
+    "rating": 3.6,
+    "ratingCount": 116,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hilltopdentistry.ca/",
+    "phoneNumber": "+1 519-376-5225",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZX_5XQG2UEJODfw2k_l6Fh-b1ZVlTcprNiobYHT8i38M-I0gJHKBsQ1K-uYjJlMSbSsWpbIQ5i2dUIs0V7Glji4obXNtYIZU_SHOAC8k__ZJQPPxXg6PPPv61PvmTtW99rq4w",
+    "cid": "16764861163364865748",
+    "fid": "0x8829fc751a2bdae5:0xe8a8c0676f1ad6d4",
+    "placeId": "ChIJ5dorGnX8KYgR1NYab2fAqOg"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Bath Dental Centre",
+    "address": "379 Queen St, Bath, ON K0H 1G0, Canada",
+    "latitude": 44.1825942,
+    "longitude": -76.777687,
+    "rating": 4.8,
+    "ratingCount": 15,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://bathdental.ca/",
+    "phoneNumber": "+1 613-352-5300",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://bathdental.ca/forms/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5JhRRHjmvDhvi8JFdt3oeDSkJRR0pmNqJ3ORQTHHux7pYldhUKWSNIa2860JJaJlNOnw8bHse5l1PuZh9KpBiYWOp0-duzI7MA9e-ISC_t8I0U-0AOHLhBLial9rsfM25qtp-sLF21cWa",
+    "cid": "17359362217088989523",
+    "fid": "0x89d7e11d2311a3e9:0xf0e8d7f66ced3953",
+    "placeId": "ChIJ6aMRIx3h14kRUzntbPbX6PA"
+}

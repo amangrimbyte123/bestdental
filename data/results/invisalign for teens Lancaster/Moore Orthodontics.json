@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Moore Orthodontics",
+    "address": "7156 Stenton Ave, Philadelphia, PA 19150",
+    "latitude": 40.068595599999995,
+    "longitude": -75.1817469,
+    "rating": 4.8,
+    "ratingCount": 115,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.moore-orthodontics.com/",
+    "phoneNumber": "(215) 242-5797",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZcEKgqYAHwkSgenB4N53Cxsehx8Ax6sgjaf6pCgO4a-xrR3_RHL1g3d_BcRjAIJhz6Y0fTBBcGx0SdiHozUua3qmiN1ZWHiYdWm6NflcCyRpi2uZwtPO1XoMmheqLG8WqB-el",
+    "cid": "12568444757674385172",
+    "fid": "0x89c6b993bc7bbe2d:0xae6c15eaa84d5f14",
+    "placeId": "ChIJLb57vJO5xokRFF9NqOoVbK4"
+}

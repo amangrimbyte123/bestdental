@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Downs Dental Care",
+    "address": "1825 Colonial Medical Ct, Virginia Beach, VA 23454",
+    "latitude": 36.8631781,
+    "longitude": -76.0301695,
+    "rating": 5,
+    "ratingCount": 381,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.downsfamilydentist.com/",
+    "phoneNumber": "(757) 428-8404",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXRF3hPrbB7XAdEb-n3vitO9evfO4PMOImWs7aJX6ga-BgwW1_hO0eKZJW7q-KrJgITZGDanWK7Y4N5VMUvHgOAmNduRCTAwPlwoLJAVw_Dagr_RVZzEPFbA-pw02Ek8SQ_Yc",
+    "cid": "623938258733165992",
+    "fid": "0x89baeba57c02e7fb:0x8a8ac8a6190eda8",
+    "placeId": "ChIJ--cCfKXruokRqO2QYYqsqAg"
+}

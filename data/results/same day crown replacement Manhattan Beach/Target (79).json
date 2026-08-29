@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "3248 Alpine Ave NW, Walker, MI 49544",
+    "latitude": 43.022324499999996,
+    "longitude": -85.686939,
+    "rating": 3.9,
+    "ratingCount": 570,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/grand-rapids-north/397",
+    "phoneNumber": "(616) 784-8311",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1AJbVePPv9bmHI3tps6yXDUmCvih_7IF0x1r8dHFik5OrBW5xK4iVi88afer3c8Va0POoxCR74eDRlJ_RUFSnwWxyqd8mhwGGPCEFq77eSVlMHxymMiyNtiRznCZAtzmxH60T8Q",
+    "cid": "11336741113379738089",
+    "fid": "0x8819a9568c749cbd:0x9d5431fa5d90d1e9",
+    "placeId": "ChIJvZx0jFapGYgR6dGQXfoxVJ0"
+}

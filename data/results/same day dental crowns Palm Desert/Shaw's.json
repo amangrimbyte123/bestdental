@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Shaw's",
+    "address": "8 Chapel View Blvd, Cranston, RI 02920",
+    "latitude": 41.754566,
+    "longitude": -71.4610916,
+    "rating": 4.2,
+    "ratingCount": 1304,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Deli",
+        "E-commerce service",
+        "Florist",
+        "Grocery delivery service",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://local.shaws.com/ri/cranston/8-chapel-view-blvd.html",
+    "phoneNumber": "(401) 464-8388",
+    "description": "Supermarket chain offering meat, produce & other staples, plus deli & bakery items.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMIYTLkpR-b6uWIAVmPXpfVnRJO9qXFX22_UdIF9Zg4WQ3pVzeLB7ww0sHkYjUP9tEBSG-wW1R28dMu3x_I2rh-FucxdbqWa_3LtpIkbYzg6-H0WnazFC_ofaK01zkT4wsVt0LBllnUeiG",
+    "cid": "8353091027378138821",
+    "fid": "0x89e44ec3fd038287:0x73ec240867606ec5",
+    "placeId": "ChIJh4ID_cNO5IkRxW5gZwgk7HM"
+}

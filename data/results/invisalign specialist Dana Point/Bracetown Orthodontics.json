@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Bracetown Orthodontics",
+    "address": "264 Union Ave, Holbrook, NY 11741",
+    "latitude": 40.8116382,
+    "longitude": -73.08441189999999,
+    "rating": 5,
+    "ratingCount": 165,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.nybracetown.com/",
+    "phoneNumber": "(631) 588-5600",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–1 PM"
+    },
+    "bookingLinks": [
+        "http://www.nybracetown.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNsiH1HODcsJaTgea4_pw8MAQJF49GdQefKs9EX716xqvyObLym-nZE3tr2R3NVTHre3KjYE2nRwNkReHEwVIpG5wnWhe9hqDByPLkVRgp-I1l0zpR2Q19eTDzVM1byGfVx48",
+    "cid": "16296436819601510346",
+    "fid": "0x89e848032f4155f1:0xe22892f1f8f1cfca",
+    "placeId": "ChIJ8VVBLwNI6IkRys_x-PGSKOI"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "3942 Brodhead Rd, Monaca, PA 15061",
+    "latitude": 40.6789943,
+    "longitude": -80.3015305,
+    "rating": 3.7,
+    "ratingCount": 3244,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1883-monaca-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 773-2929",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLirkaVmzYK_ED3v3s8krYF1lfQzBgluJ30t3N6fvtoJZjdGbMesXf-n7WnByeW2wYNGpvybJf9rrwsZuTHfI6o_c0omrhSSrKoY2VGA2IkMllKsXLziw_XtPXze-TBWVJG38GiR2-rLFb",
+    "cid": "11387859799605540035",
+    "fid": "0x88346560cdf6da93:0x9e09ce26fb7074c3",
+    "placeId": "ChIJk9r2zWBlNIgRw3Rw-ybOCZ4"
+}

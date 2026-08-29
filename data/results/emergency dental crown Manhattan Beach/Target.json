@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "1863 Broadway, New York, NY 10023",
+    "latitude": 40.7700324,
+    "longitude": -73.9824374,
+    "rating": 3.5,
+    "ratingCount": 341,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/upper-west-side-61st-and-broadway/3334",
+    "phoneNumber": "(646) 429-3934",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluOftcEmEZmZ2LpTnUQen_OGKXHPyUX1PpvRo0ayAGpCoZLfzgUrflts0IQWDuYatajokCbMJXrXKEEBE5m01BQzS7EUpN2fjm9He_kBuMaoXpJdxxWDlwcDClF3YF-5a6x52PIEmkFkVN",
+    "cid": "390992152097668769",
+    "fid": "0x89c2594ee636277b:0x56d154a6fbf3ea1",
+    "placeId": "ChIJeyc25k5ZwokRoT6_b0oVbQU"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "JC Deco Painting",
+    "latitude": 25.901836,
+    "longitude": -80.28424799999999,
+    "rating": 4.9,
+    "ratingCount": 58,
+    "type": "Painter",
+    "types": [
+        "Painter",
+        "Service establishment"
+    ],
+    "website": "https://www.jcdecopainting.com/",
+    "phoneNumber": "(786) 558-2177",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8:30 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlILCcHxCQQVlqmkryPOZJfHL8x-ZKHyrdXF_HYz3mtpjAVmMsgf9KNxQHTUixj_jZTiHsxwVihBt155kYe3ZY6hHivrIzs-eyg00MN5HuaN-nLIydIPl3MI12EVfWev2wcIYyk",
+    "cid": "11012158755859171383",
+    "fid": "0x88d9bca140552c73:0x98d30c0b25318837",
+    "placeId": "ChIJcyxVQKG82YgRN4gxJQsM05g"
+}

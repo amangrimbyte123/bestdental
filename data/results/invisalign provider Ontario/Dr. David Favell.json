@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Dr. David Favell",
+    "address": "273 Oxford St E, London, ON N6A 1V3, Canada",
+    "latitude": 42.996038299999995,
+    "longitude": -81.2506078,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://downtowndentalcentre.ca/",
+    "phoneNumber": "+1 519-679-1800",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:15 AM–5 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SLZTytxquLT-g_zvCUfHLw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=179.54843&pitch=0&thumbfov=100",
+    "cid": "6894327658641677517",
+    "fid": "0x405bc8d588dc7f3f:0x5fad927a527cdccd",
+    "placeId": "ChIJP3_ciNXIW0ARzdx8UnqSrV8"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Intrepid Museum",
+    "address": "Pier 86, W 46th St, New York, NY 10036",
+    "latitude": 40.7648801,
+    "longitude": -74.0008306,
+    "rating": 4.7,
+    "ratingCount": 47162,
+    "type": "Museum",
+    "types": [
+        "Museum",
+        "Historical place",
+        "Historical landmark",
+        "Tourist attraction"
+    ],
+    "website": "https://intrepidmuseum.org/",
+    "phoneNumber": "(212) 245-0072",
+    "description": "Flight museum on an aircraft carrier whose exhibits include a Concorde, submarine & space shuttle.",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "10 AM–6 PM",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNvM7MbjUKgaMxPckslur4couDc326iESOw6Ie6PQGM_HAWGyWqGbzVxkWEWdvDjkkEJG2s_5Uxoy0x8adwL-qz1hDanzcTr7lL87ZvZRZGOglWimDP7VGV7zXplwQyFzTx7ZE7Q",
+    "cid": "154075347467649009",
+    "fid": "0x89c2584ed560199f:0x22362b652743ff1",
+    "placeId": "ChIJnxlg1U5YwokR8T90UrZiIwI"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Palmer Orthodontics",
+    "address": "7270 Boynton Beach Blvd Ste B2, Boynton Beach, FL 33437",
+    "latitude": 26.527290299999997,
+    "longitude": -80.1600799,
+    "rating": 5,
+    "ratingCount": 242,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.palmerortho.com/",
+    "phoneNumber": "(561) 732-7666",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–3 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.palmerortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWml4WYWQvdA5KR1G2LuWYAGgMyEN0058j8wxwa_TeV2bS71lnRuUr1hdLXO0_XHI2fXwUFFAhCAEkylPorZbRde7j4l5JJtpPQU-r7OJ7MHReoFCf2iMa03OqPI8Jd4nprwfjHBXw",
+    "cid": "9869457109386408121",
+    "fid": "0x88d91e07173d92cf:0x88f75af34aee30b9",
+    "placeId": "ChIJz5I9Fwce2YgRuTDuSvNa94g"
+}

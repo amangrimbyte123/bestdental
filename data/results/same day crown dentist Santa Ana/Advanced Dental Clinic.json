@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Advanced Dental Clinic",
+    "address": "98 W Jersey St #2, Elizabeth, NJ 07202",
+    "latitude": 40.6641793,
+    "longitude": -74.2200082,
+    "rating": 4.9,
+    "ratingCount": 111,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.advanceddentalnj.com/",
+    "phoneNumber": "(908) 353-8989",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5 PM",
+        "Wednesday": "9:30 AM–5 PM",
+        "Thursday": "9:30 AM–12 PM",
+        "Friday": "9:30 AM–12:30 PM",
+        "Saturday": "8:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWls01WTeCIgWq2RTrSIwSr_VeIfCF4_34mrfzOZgVSbLGw8YPsBgdEQuHo0SAf2Drk4w-7yY_egZXpdNWsQgE5SQUJzmgTowV8W-4uwNKwz7pDMWV8tk_jEd4QRrVD0sVon90frVOwLkZ8",
+    "cid": "9508998306761875792",
+    "fid": "0x89c3b2ac9ab86c2f:0x83f6bf9444552150",
+    "placeId": "ChIJL2y4mqyyw4kRUCFVRJS_9oM"
+}

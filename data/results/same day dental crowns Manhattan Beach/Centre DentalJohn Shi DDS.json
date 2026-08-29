@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Centre Dental/John Shi DDS",
+    "address": "139 Centre St Ste 306, New York, NY 10013",
+    "latitude": 40.7175205,
+    "longitude": -74.00081449999999,
+    "rating": 4.9,
+    "ratingCount": 235,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental implants provider",
+        "Oral surgeon"
+    ],
+    "website": "https://www.centredent.com/",
+    "phoneNumber": "(212) 925-7066",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/3e043754334948beb790e0524d531b9e/all-bookings"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtT3FRY3hh_pDVVlgRqv6eNgahnwRY97g_PqDZZJS87Jr2VL7lycKCmycOhtCVALCEvHSUQSIkFbEw8Y-XwuN_izSmSpytZ_9FZk7Z_j-yWNcHspFJZkfOap4WD1-XiVDeZTzK",
+    "cid": "2797676790222572048",
+    "fid": "0x89c25b0b95599551:0x26d35837cd924a10",
+    "placeId": "ChIJUZVZlQtbwokREEqSzTdY0yY"
+}

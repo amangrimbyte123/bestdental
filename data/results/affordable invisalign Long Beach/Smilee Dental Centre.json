@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Smilee Dental Centre",
+    "address": "52 Front St S, Thorold, ON L2V 1W9, Canada",
+    "latitude": 43.123694,
+    "longitude": -79.2004364,
+    "rating": 4.8,
+    "ratingCount": 855,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "http://www.smileedental.ca/",
+    "phoneNumber": "+1 905-227-0303",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2:30 PM",
+        "Saturday": "8:30 AM–2:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7 PM",
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/smilee-dental-centre?lid=356093&rwg_token=AE37R_itI7SvnEx0XjLpYwQ3eRSYNowICmirn4Dws1wFOZfIEf83EYjmNCStBxrJkrEMdQDmCkg7Uq4KsUlBEwUicM-0HplMEw%3D%3D",
+        "https://app.nexhealth.com/appt/pine_street_dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwZdQrK3T0pDWrljIE-vr1zjt3p2tcOfZOLwOFgn8KYtmc63b29GRYVDovEVDBM8VASfr7soN4_EyuwtL6h5bYkYfRQawEgIB0RYKtw3tzAzCLm2KZU8RrOZHDJsDmcxvs0rU",
+    "cid": "18278159559453464997",
+    "fid": "0x89d34ffe56c765a3:0xfda91147092259a5",
+    "placeId": "ChIJo2XHVv5P04kRpVkiCUcRqf0"
+}

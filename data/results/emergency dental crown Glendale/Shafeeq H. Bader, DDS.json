@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Shafeeq H. Bader, DDS",
+    "address": "5430 S Kedzie Ave, Chicago, IL 60632",
+    "latitude": 41.794391999999995,
+    "longitude": -87.70390599999999,
+    "rating": 4.9,
+    "ratingCount": 30,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.dentalimpressionschicago.com/?utm_source=gmb_auth",
+    "phoneNumber": "(773) 295-2523",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "11 AM–7 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7Vh8nwUp3jDdyfhA1BL-Lg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=268.7099&pitch=0&thumbfov=100",
+    "cid": "11406293977756112153",
+    "fid": "0x880e31dc4914465d:0x9e4b4bf08bd49519",
+    "placeId": "ChIJXUYUSdwxDogRGZXUi_BLS54"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Animal Kingdom Veterinary Center",
+    "address": "9045 La Fontana Blvd #102, Boca Raton, FL 33434",
+    "latitude": 26.3809212,
+    "longitude": -80.1878315,
+    "rating": 4.4,
+    "ratingCount": 135,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://vetboca.com/",
+    "phoneNumber": "(561) 990-7414",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHDJ7XJuoubkWOZj3OlmDtVE8YD_KjrGvxP01aKUSwoKfZWY_WF7b7rCPtYNvusNL9Ck4kXyns-OT0QihisT-Q_jB77wTXRG_PzSqh5RrvrGUSSBwp3mYV0OT-n_BHjO8f6igz",
+    "cid": "15495204810576739792",
+    "fid": "0x88d9194ca9efb279:0xd70a06ad9859bdd0",
+    "placeId": "ChIJebLvqUwZ2YgR0L1ZmK0GCtc"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Marshfield Orthodontics",
+    "address": "462 Plain St Ste 106, Marshfield, MA 02050",
+    "latitude": 42.104784599999995,
+    "longitude": -70.7342762,
+    "rating": 4.5,
+    "ratingCount": 10,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.marshfieldorthodontics.com/",
+    "phoneNumber": "(781) 837-1351",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "8:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-nBiMzSDzOVLsrhYCkt4kVnXU3VZAQ7toUve-m_Mo09S5XtcHzQ2wtgqwwnEI4mb6951brIMbk35ilBO3lzjxdafM6dFZQrmZUWZisC7QYy4lUeEFMr_38NNYDWUSHTRxKzA1",
+    "cid": "5806223547074520829",
+    "fid": "0x89e4a120c342d577:0x5093d98da9e2a6fd",
+    "placeId": "ChIJd9VCwyCh5IkR_abiqY3Zk1A"
+}

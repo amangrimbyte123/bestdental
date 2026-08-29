@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Good Morning Dental",
+    "address": "218 Main St Fl 4, Hackensack, NJ 07601",
+    "latitude": 40.8851058,
+    "longitude": -74.0420863,
+    "rating": 4.9,
+    "ratingCount": 81,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://goodmorningdentalnj.com/",
+    "phoneNumber": "(201) 820-3600",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxGpd9Vd_4fQT5O0vq18RBmXfVXp8mU4avkddDPWTbOa0zmGOqGDH3eSa8zUDMy3so7b6tOExR38zyRmZGvksf-Uf_dNSFgkirvY4KMZ7L0ax_sKZiDD5_sGptutFk2LJKe0AA",
+    "cid": "1839422901145911123",
+    "fid": "0x89c2fa2196733dbb:0x1986f16206853f53",
+    "placeId": "ChIJuz1zliH6wokRUz-FBmLxhhk"
+}

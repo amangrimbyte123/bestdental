@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Discover Orthodontics",
+    "address": "3060 Mainway, Burlington, ON L7P 2R5, Canada",
+    "latitude": 43.357607,
+    "longitude": -79.809275,
+    "rating": 4.9,
+    "ratingCount": 16,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.discoverortho.ca/",
+    "phoneNumber": "+1 905-319-8440",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://discoverortho.televox.west.com/office/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSjTbbKo-25TV9wVpC1B_8Rmw42VHtcu0cOLgL26Pan6hdkrGuo4Hvyvzd7_IEL6gMonIj1ePT14K5P8CETfxfiEuiUcx349ez9sxIi0bcen8woNJeoLwA0e4OOQXaSO58I7Q",
+    "cid": "4184218205317488056",
+    "fid": "0x882b6195c105b8db:0x3a115449eeabddb8",
+    "placeId": "ChIJ27gFwZVhK4gRuN2r7klUETo"
+}

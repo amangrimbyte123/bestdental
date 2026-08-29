@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Parks Orthodontics",
+    "address": "211 Village Ave A, Yorktown, VA 23693",
+    "latitude": 37.1135769,
+    "longitude": -76.4638308,
+    "rating": 4.9,
+    "ratingCount": 653,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.parksorthodontics.com/",
+    "phoneNumber": "(757) 874-6655",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.parksorthodontics.com/newpatient/office/Yorktown-VillageAve?rwg_token=AE37R_g5aSL7iGSzAR-F-x61fZSTlAFdlVU02I-Mp8Lts1s2cwhqt8j_yEgiel8sK2prTpQQJ2E8HPGAmeYkWlqetM8r-SBTpA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlK8QRSdNegaZ1NlawZJdxU7QqEXX4HLRaN5q2seopyCQKbsO7yl2SWHw4qCOH8CsJ1jgVZPXAjLzBlK8wVv2J650pqc9-9NWz-bK2vI7rImmrQh5_O0lIgObaySbTENil4XcMyXiuSPHtm",
+    "cid": "1678392402774748788",
+    "fid": "0x89b07ec3a5f8b205:0x174ad8ff711a6e74",
+    "placeId": "ChIJBbL4pcN-sIkRdG4acf_YShc"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Downey Orthodontics",
+    "address": "1060 W Wooster St, Bowling Green, OH 43402",
+    "latitude": 41.3732032,
+    "longitude": -83.6703414,
+    "rating": 5,
+    "ratingCount": 21,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.downeybraces.com/",
+    "phoneNumber": "(419) 352-8453",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.downeyorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-iPeZHiv_vYrjigYB_FS7UuXoLbR0bjtqI308wshkxNa2q0AkP61AhEFeyik1usGlqgPMPvivN-lk3cxMaGT0gxFVCb7FeAqyAgvRAjayzg0W_O5_0pxthAOUak2nKDkB0FIBjA",
+    "cid": "9922800759151386629",
+    "fid": "0x883c0b83255743ad:0x89b4deb79a31e005",
+    "placeId": "ChIJrUNXJYMLPIgRBeAxmrfetIk"
+}

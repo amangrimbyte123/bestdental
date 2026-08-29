@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Samu Bar Sushi Hibachi",
+    "address": "27 Rahling Cir Ste a-1, Little Rock, AR 72223",
+    "latitude": 34.769884,
+    "longitude": -92.45605789999999,
+    "rating": 4.4,
+    "ratingCount": 330,
+    "priceLevel": "$10–20",
+    "type": "Japanese restaurant",
+    "types": [
+        "Japanese restaurant",
+        "Sushi restaurant"
+    ],
+    "website": "https://samubarsushihibachi.netlify.app/",
+    "phoneNumber": "(501) 448-2310",
+    "openingHours": {
+        "Tuesday": "11 AM–2 PM, 4:30–9:30 PM",
+        "Wednesday": "11 AM–2 PM, 4:30–9:30 PM",
+        "Thursday": "11 AM–2 PM, 4:30–9:30 PM",
+        "Friday": "11 AM–2 PM, 4:30–9:30 PM",
+        "Saturday": "11 AM–2 PM, 4:30–9:30 PM",
+        "Sunday": "11 AM–2 PM, 4:30–9:30 PM",
+        "Monday": "11 AM–2 PM, 4:30–9:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9puEyL4IXHIeGOb9uLlCLJqnvI2g1SiwEylbtOsYcm3_xMU2T-3EZ7gIF5qjbfmRS2ou54zFhODiEWhAp7sVijyaGr9blznNLPvHaFWBR3kq15J1wzpQNU2AyfU5bs_LrhAsU",
+    "cid": "258134081962338329",
+    "fid": "0x87d2a1765c57f471:0x395139473c96819",
+    "placeId": "ChIJcfRXXHah0ocRGWjJc5QTlQM"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Harmon Orthodontics",
+    "address": "10264 Lake Arbor Way, Mitchellville, MD 20721",
+    "latitude": 38.906787099999995,
+    "longitude": -76.82853229999999,
+    "rating": 4.8,
+    "ratingCount": 147,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.harmonorthodontics.com/",
+    "phoneNumber": "(301) 333-3900",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.getweave.com/4a5a1012-9721-4431-8ae8-5005abacac69/text-connect/contact-info"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNEu3S3Evw4JIZA0bvi1wuWvZpYgl5NKtO8O6S7RvVvViGdmq167ZlY5F0iS7CcJyM86Xn1Q8SONVtbtyaCrRLxlaPoU_QF4Q_YynA8ziw-3Kq_c96hzhZGl3jBHDDiuD2xLgx",
+    "cid": "1291644320499987395",
+    "fid": "0x89b7c00054c120c3:0x11ecd7aa838d73c3",
+    "placeId": "ChIJwyDBVADAt4kRw3ONg6rX7BE"
+}

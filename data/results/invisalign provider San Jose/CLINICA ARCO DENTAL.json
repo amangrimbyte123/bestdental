@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "CLINICA ARCO DENTAL",
+    "address": "C. 45, San José, Guadalupe, Esquivel Bonilla, Costa Rica",
+    "latitude": 9.948232599999999,
+    "longitude": -84.05932949999999,
+    "rating": 4.9,
+    "ratingCount": 117,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.arcodental.com/",
+    "phoneNumber": "+506 2253 0344",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://arcodental.com/#reservar"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlckvu6q3s7Tpg_C-q3fbwCYwVKfq5PlgP31CbUnLy7ohq8j_TgRjEeflwYBrrsrkEArT_MCg4tHHZkJCgffgfE8VMYUVwT2cVHcnag1iO5W-wJiokCyNPXIAvViFP3Y9fq2HZNExcfCz-g",
+    "cid": "42637508980476126",
+    "fid": "0x8fa0e487f3ebeddd:0x977a96a8e388de",
+    "placeId": "ChIJ3e3r84fkoI8R3ojjqJZ6lwA"
+}

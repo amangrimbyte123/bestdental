@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Manhattan Dental",
+    "address": "727 Manhattan Ave, New York, NY 10027",
+    "latitude": 40.80999,
+    "longitude": -73.95353399999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://manhattan.dental/",
+    "phoneNumber": "(212) 203-7461",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHTNbYG80UCbZuIjPDnnCii6-S97X00NheVlmDVVnEgnGFVrXcM6Ft4yGDYECzmBFwfQLfkJOOIxEr7lJz_Hrl_TnI4yvfyVLyxQW8mlaTl6nXc9CIrIMmvov49YQBpu_UBaMJ",
+    "cid": "7837657571430892579",
+    "fid": "0x89c2f617c33f3d9d:0x6cc4f409184a0423",
+    "placeId": "ChIJnT0_wxf2wokRIwRKGAn0xGw"
+}

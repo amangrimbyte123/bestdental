@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Hoffman Dental",
+    "address": "1600 Fishinger Rd, Columbus, OH 43221",
+    "latitude": 40.0248419,
+    "longitude": -83.05619349999999,
+    "rating": 5,
+    "ratingCount": 567,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://hoffmandentaloffice.com/?y_source=1_MjAxMjkzOTY5MC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(380) 333-9800",
+    "openingHours": {
+        "Thursday": "7 AM–2 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/hoffman-dental/g/google-schedule-link?rwg_token=AE37R_h8iiYPj6NeHK0mH7DFhLrPmewrf1i7ssYmcghJXANmo9ReuYhlKZq-jAQNbl73kikH0DV2t1frqFm_c_59_ANth__mSQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0eXNlgO8Q_BJwsR5RgdKZxnHkg3Mj_wIB59x2TF03q-87aiaULWacKtFuH29gi_0NBglYyo_YmQxvARc1BQsRoh4Guy37p1IARwqjuxz06fZ_OxQUdaw5tYf3Wri6ma7RfCrqEg",
+    "cid": "667487601904107618",
+    "fid": "0x88388dde17328c55:0x943646ffb78c062",
+    "placeId": "ChIJVYwyF96NOIgRYsB4-29kQwk"
+}

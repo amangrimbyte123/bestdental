@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Graham Dental Care",
+    "address": "78361 LA-25, Folsom, LA 70437",
+    "latitude": 30.566957499999997,
+    "longitude": -90.1562488,
+    "rating": 4.7,
+    "ratingCount": 54,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.grahamdentalcare.com/",
+    "phoneNumber": "(985) 796-9345",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmnXva35rQUa78KoJKo1Nb08sz-X8XuuwoYE9CBFHt7wEbEauZ3E5K7hyVeDphKpvso8gq6ulgvkY5azlv-lt27CiF4iuuUTn2GiRL0A8DIWrNkDJ3CUV8yz4t5qUJ1YnvuHIAsNYh99JS-",
+    "cid": "13523403634667115385",
+    "fid": "0x86275c07c63242d7:0xbbacc7f4a68f5379",
+    "placeId": "ChIJ10IyxgdcJ4YReVOPpvTHrLs"
+}

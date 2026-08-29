@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "375 18th St NW, Atlanta, GA 30363",
+    "latitude": 33.7932856,
+    "longitude": -84.39933669999999,
+    "rating": 3.9,
+    "ratingCount": 1055,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/atlanta-midtown/2137",
+    "phoneNumber": "(678) 954-4265",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlyuB2rkvXEb5J4ky5KHE0yUFLgaFeXzrhDB6rzOf53tsNn8sicVtO-WxoYu0IjUmtIIW71QWtKB0Msg3z_t_OHNW5sz4oUIzBRm00jpISxMAKEpkMY5hM9kVD6tjDaQSHWz88",
+    "cid": "3536171801797396388",
+    "fid": "0x88f504f802c43eb7:0x31130184aee307a4",
+    "placeId": "ChIJtz7EAvgE9YgRpAfjroQBEzE"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Howard Orthodontics",
+    "address": "2847 Willow Street Pike N, Willow Street, PA 17584",
+    "latitude": 39.974989099999995,
+    "longitude": -76.2745929,
+    "rating": 4.9,
+    "ratingCount": 61,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://howardorthodontics.com/",
+    "phoneNumber": "(717) 464-0177",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://howardorthodontics.com/free-consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmL2rEl06IogdCnx60vE5lF0bcaAQ43HiQmC77CA_GgG6gutvbbQx8_hHoAwg-36e9CRv3MnOzyZ5oTUyCSgpYeou0Axbo9CYJjYigWL5-HejouPEkqbNCRjmUw9Wm5dqDawlh3Vg",
+    "cid": "13877196243081462459",
+    "fid": "0x89c62548892f872f:0xc095b475634182bb",
+    "placeId": "ChIJL4cviUglxokRu4JBY3W0lcA"
+}

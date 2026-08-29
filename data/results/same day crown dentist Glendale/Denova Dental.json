@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Denova Dental",
+    "address": "660 E Roosevelt Rd, Lombard, IL 60148",
+    "latitude": 41.8609034,
+    "longitude": -88.00139449999999,
+    "rating": 4.9,
+    "ratingCount": 177,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://denovadentalcare.com/",
+    "phoneNumber": "(630) 627-7651",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/denova-dental?lid=355016&rwg_token=AE37R_jZzizQLgW03wEiY1vbJHw7ZF8PIRL7O8E5JCjTJzmUcJ4gix_OMCplED6tNrBx-swLk2NoySXy4oGs9viwdFWXLMlxoA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgXz51uLU491oRzacGu-gyP3l1CiREpZD9fXYaCFiIeV3xIBok791m2UfA-lJxP6DB_U2Xjr3s2mB0NOsFVkBK3o5dzuOJIDMgHdqFirSS48TCvmQF97SPRJ68BjsWOjlQGpBI",
+    "cid": "5793356960217272590",
+    "fid": "0x880e4d9d227aeadd:0x50662375f6c9910e",
+    "placeId": "ChIJ3ep6Ip1NDogRDpHJ9nUjZlA"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Carolina Smiles",
+    "address": "3818 N Elm St # A, Greensboro, NC 27455",
+    "latitude": 36.1424817,
+    "longitude": -79.7966047,
+    "rating": 4.7,
+    "ratingCount": 720,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.carolinasmilesdds.com/",
+    "phoneNumber": "(336) 286-5522",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZ2Bek-cX2U9ixWj-DN1oEYPddj52PxMRXnLhRe7e0TAM2bsIhpRazlCFkHSPBbXn5ypG91r0vmAapRXvuyGvBtv06gnRJpkVxAmkbAqT4wrIx6DpHmroE6JHWYOypZsW_5nXLZQ",
+    "cid": "484667358002095479",
+    "fid": "0x88531e45668d6701:0x6b9e264ebf12577",
+    "placeId": "ChIJAWeNZkUeU4gRdyXx62TiuQY"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Dean Dental Care",
+    "address": "4106 Mill St NE, Covington, GA 30014",
+    "latitude": 33.5999579,
+    "longitude": -83.8499145,
+    "rating": 4.6,
+    "ratingCount": 19,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.deandentalcare.com/",
+    "phoneNumber": "(770) 786-3915",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.deandentalcare.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldQNpoPbR9P4TU-clMIO4qncpYf8P04_5EVnjVyrQJ1R1Aezi773-7tp4yRtIcVlu6Ou2DFd9widnx1B4m3c22qbrtQuTyrdKXVq7MKnLNal3LhRwDKRQa7g8T8rDbvuIpdldq",
+    "cid": "2351519953712004218",
+    "fid": "0x88f4348087fce89b:0x20a246f0633f3c7a",
+    "placeId": "ChIJm-j8h4A09IgRejw_Y_BGoiA"
+}

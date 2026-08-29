@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Nuva Dental",
+    "address": "4000 Atlantic Blvd Ste 101, Vero Beach, FL 32960",
+    "latitude": 27.640000099999998,
+    "longitude": -80.4268712,
+    "rating": 5,
+    "ratingCount": 567,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://nuvadentalsmiles.com/",
+    "phoneNumber": "(772) 567-2132",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlytoFagX4cgDv7cJeDnHSq3JKf0_taB6K0vBs8OSCtPPKzNDuOXCjDTE95V2I1NQmRSOTlGTqcAvweaIOtzLGZHrKRAalXuTeglSaCWSjbkV_415zPaR_HtjCPLDvNgVIaV22dnA",
+    "cid": "7646128741599273426",
+    "fid": "0x88de5fd86d45a72d:0x6a1c81945dede1d2",
+    "placeId": "ChIJLadFbdhf3ogR0uHtXZSBHGo"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Norge Dental Center",
+    "address": "7450 Richmond Rd, Williamsburg, VA 23188",
+    "latitude": 37.369750499999995,
+    "longitude": -76.7717845,
+    "rating": 4.9,
+    "ratingCount": 2496,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://williamsburgdds.com/?utm_source=GBEprompt",
+    "phoneNumber": "(757) 564-0804",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://williamsburgdds.com/make-an-appointment/?utm_source=GBEprompt",
+        "https://schedule.jarvisanalytics.com/frame/timothy-k-johnston?location_id=10745&rwg_token=AE37R_gKtGur_MMG-Pgak_FvQvq3LKDTbHZ7iPUMI2E81tIxxvzdpZCOR5tw6ABIa_2lCBh_epxrNKw4yXQlnmc422V50iuJew%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTAel6i5t9uSOjyQLr3wXI14tZwjIc9CZp-XKRLLlW2b4ASewLdnDL3ZyYrCyNYjFKLntQJGc1HZdMQTjs7toHfmbixEBn6RsyvlrRSmilg16pelkqbjXA0DHN83E8uLlExY0",
+    "cid": "2793722619474753326",
+    "fid": "0x89b08daf7c6dc3b9:0x26c54bebaec4372e",
+    "placeId": "ChIJucNtfK-NsIkRLjfErutLxSY"
+}

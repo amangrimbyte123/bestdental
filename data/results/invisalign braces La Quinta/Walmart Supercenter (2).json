@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "8912 Veterans Memorial Blvd, Metairie, LA 70003",
+    "latitude": 30.003661599999997,
+    "longitude": -90.229303,
+    "rating": 4,
+    "ratingCount": 7420,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/989-metairie-la/?veh=seo_loc",
+    "phoneNumber": "(504) 465-0155",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5teEqYxiQYP23xt3HwRe0xmdmvf4R9PBZLxexl89EskCCpI99RZ6LsQhFUz39U-rCWDLyd3YncMcOMb8TgysJKWSanWuh0TgwX5MVesPntq9pAfyo-TGjfSdNZtdh_SV5q9VSeUUTO3A",
+    "cid": "1695985013964118226",
+    "fid": "0x8620b732c846bdf5:0x178959626db798d2",
+    "placeId": "ChIJ9b1GyDK3IIYR0pi3bWJZiRc"
+}

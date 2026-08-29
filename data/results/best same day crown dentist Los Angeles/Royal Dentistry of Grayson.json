@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "Royal Dentistry of Grayson",
+    "address": "2594 Loganville Hwy SW Ste 102, Grayson, GA 30017",
+    "latitude": 33.8835243,
+    "longitude": -83.9410937,
+    "rating": 4.7,
+    "ratingCount": 589,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(678) 672-1590",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/royal-dentistry-of-grayson/g/google-schedule-link?rwg_token=AE37R_gy457FEQ9yzROi2KLGf5hLBHepI2Mg1kSUtTxo_l6v32uAmfNySDpu60jhgEjgk0brl051iYi-I7SXzz2k2tgs1ToHmA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKJ0pKSFlACok7E2n0gpeskd-_aY7NiMGl_7yPtSC4Jyh3-PIqx-XTtd5PksqnEtKIditusUWe6BI0WApoKNVqBISccpq52Mi94Wd0DJNKmI_-SIcV4EUg5yyZvERJPyNIVaTOtF0kuFHD",
+    "cid": "7342687208350592077",
+    "fid": "0x88f5b8908cff8841:0x65e6771cde8aac4d",
+    "placeId": "ChIJQYj_jJC49YgRTayK3hx35mU"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Peachtree Corners Dentistry",
+    "address": "4025 Wetherburn Way NW suite 200, Peachtree Corners, GA 30092",
+    "latitude": 33.967782199999995,
+    "longitude": -84.25463289999999,
+    "rating": 4.9,
+    "ratingCount": 500,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.peachtreecornersdentistry.com/",
+    "phoneNumber": "(770) 202-0310",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/pcd?rwg_token=AE37R_gw-_A9tqqE-cLksTo5lX9acqsLAXYQJk7TmQLYWuCwuVFnuWcWmZ3OWwjrTUuHt2mG42vq2d4zC-LjMN67P4hVBKmy6w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpfCi743rnYZ1-quGiKVgyEx2mDa8r3O17k-Zmq-ui3URNhtGM2lzAnsMBjXJYVkpjZySutinM44nrFOdUZnbLThi6eV_aD9QUhI-mWEl-K_bvCO2VLL6Ohy4j_ZeOjvpbpYPiUw",
+    "cid": "3098832440899242267",
+    "fid": "0x88f5a08e98ddeb8f:0x2b0143afca41891b",
+    "placeId": "ChIJj-vdmI6g9YgRG4lByq9DASs"
+}

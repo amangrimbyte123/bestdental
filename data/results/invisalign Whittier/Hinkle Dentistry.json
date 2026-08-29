@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Hinkle Dentistry",
+    "address": "6711 Whittier Ave Ste 103, McLean, VA 22101",
+    "latitude": 38.931521,
+    "longitude": -77.1753593,
+    "rating": 5,
+    "ratingCount": 262,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.hinkledentistry.com/",
+    "phoneNumber": "(703) 356-4034",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnmF7wYTf4oeHxwLSYYxS9LX8nOShBpIgTzipfiUQiEwhy4REjozGxtgNcoFkjFwgoHCqLXYVkbVus2ajPUa82Ss5FhTsl9tHLXxuTUcXepBIFESjZpeSM4aYlyHSNlCSbG7XvhQ",
+    "cid": "587826725208808683",
+    "fid": "0x89b7b54331731969:0x828614ac98d5ceb",
+    "placeId": "ChIJaRlzMUO1t4kR61yNyUphKAg"
+}

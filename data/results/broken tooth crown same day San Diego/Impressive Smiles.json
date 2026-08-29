@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Impressive Smiles",
+    "address": "131 W Rand Rd, Arlington Heights, IL 60004",
+    "latitude": 42.1150083,
+    "longitude": -87.9852552,
+    "rating": 4.9,
+    "ratingCount": 629,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "https://www.impressivesmilesdental.com/",
+    "phoneNumber": "(847) 260-7993",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/Impressive_Smiles",
+        "https://nexhealth.info/book/appt/Imagen-Dental-Partners?lid=341421&rwg_token=AE37R_hR1JZ_mesfVGbgR4nXNkr3nMuTa8FBKYUBrv1G97X0ONndn6LGkz-HMVZVX1UqkEjjAxIpAOMJ16qI0fz98bQRDVw-xw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5kpb9EUNbWVRAhtUFLDxdgWbwisQVxixb2VbcoQceDssJCNuGcbD9NEfIHOZyt4CAsol5dXzOPLhYhecpZd8i1oIX1ahFHx8dkw7wi7QFuyG5VGIFG3VneYg5CdGkm1_NbCm0",
+    "cid": "15995553622654855635",
+    "fid": "0x880fbb02fa685b47:0xddfb9f45900e29d3",
+    "placeId": "ChIJR1to-gK7D4gR0ykOkEWf-90"
+}

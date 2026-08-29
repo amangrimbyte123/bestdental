@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "1201 CR 581, Wesley Chapel, FL 33544",
+    "latitude": 28.1735266,
+    "longitude": -82.3558694,
+    "rating": 4.1,
+    "ratingCount": 1068,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/new-tampa/1382",
+    "phoneNumber": "(813) 907-6687",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3tUiNWmhU4AIJxVJ-Bn52KGJV8CLBN4yiEwGdbC7z0Js_-syRjcbd0nBIqbvx3PoqZk9KVB2NeJAq6Knyg6fQ0f_R_x1WzS8BU2q04tmdJLfgh1fqH4PHMaeterwuenAmw1I6y45KqKA",
+    "cid": "1315150476937540182",
+    "fid": "0x88c2b0d235783f1b:0x12405a640c0c3256",
+    "placeId": "ChIJGz94NdKwwogRVjIMDGRaQBI"
+}

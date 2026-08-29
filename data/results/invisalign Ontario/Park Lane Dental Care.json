@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Park Lane Dental Care",
+    "address": "717 Bay St. Unit 1B, Toronto, ON M5G 2J9, Canada",
+    "latitude": 43.659224099999996,
+    "longitude": -79.3848514,
+    "rating": 4.9,
+    "ratingCount": 615,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.parklanedentalcare.ca/",
+    "phoneNumber": "+1 416-313-0000",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZ39CaMFq-xWy3-wUe0MkMb5HGuUa8RL_hS4uAKmfZCRGoZAfiFuIT5l5BDaT_-P2hdQYIg3Z5x8crWbMPXbsIN8PtnEU3KH8MmVCx44mCmTSRXEqmy4OZaC0My8qLxrl6dAIYrQ",
+    "cid": "9769757183184809967",
+    "fid": "0x882b35e3ef5970a7:0x879526654d8d2fef",
+    "placeId": "ChIJp3BZ7-M1K4gR7y-NTWUmlYc"
+}

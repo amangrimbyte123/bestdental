@@ -1,0 +1,35 @@
+{
+    "position": 18,
+    "title": "The Dental Team",
+    "address": "109 Federal Rd, Brookfield, CT 06804",
+    "latitude": 41.4361503,
+    "longitude": -73.4081929,
+    "rating": 4.9,
+    "ratingCount": 88,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://thedentalteamct.com/",
+    "phoneNumber": "(203) 775-1771",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.thedentalteamct.com/appointment-request?utm_source=GoogleOrganic&utm_medium=GMBappointment&utm_campaign=GMBAppointmentLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn78ONE6csb6DNj_XQ1rqvYW-kb1eUlhGErCtpgmZyOCO96zmAJ6jLPQjikaap0qlqE9h-F_sQZ5aur9LG3tpbwAttQ_W_f97QiQ4yhv4-oyTsq8OFoST7zrGCI2LGvJciXLwTKUg",
+    "cid": "17301761313826868775",
+    "fid": "0x89e7f92293ccad29:0xf01c343f0b3f0e27",
+    "placeId": "ChIJKa3MkyL554kRJw4_Cz80HPA"
+}

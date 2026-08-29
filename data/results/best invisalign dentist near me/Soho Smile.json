@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "Soho Smile",
+    "address": "206 Spring St 5th Floor, New York, NY 10012",
+    "latitude": 40.7252587,
+    "longitude": -74.0037653,
+    "rating": 4.9,
+    "ratingCount": 209,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.sohosmile.com/",
+    "phoneNumber": "(212) 334-7330",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMb5vMzjFEWzCmZStehxEzdLGXH0l-mc6Yb8cX8rplOtFqEmMGjZaVTMo_VTkMNtohqhcF3gwMTe4l-3eBmvurCac65p68WCfCGNMK2nvZeKeve3pLTG-MlvLeL3vLo0Ip3yxUjA",
+    "cid": "14264534355897339751",
+    "fid": "0x89c2598931c5837d:0xc5f5ce6b819dcf67",
+    "placeId": "ChIJfYPFMYlZwokRZ8-dgWvO9cU"
+}

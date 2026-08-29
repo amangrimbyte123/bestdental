@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "MUSC Orthodontics",
+    "address": "29 Bee St, Charleston, SC 29403",
+    "latitude": 32.7865083,
+    "longitude": -79.9487864,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://dentistry.musc.edu/about/administration/orthodontics",
+    "phoneNumber": "(843) 792-3366",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Cjjc_d7vSBAC7U4OD7B73w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=140.81706&pitch=0&thumbfov=100",
+    "cid": "6820299654526502431",
+    "fid": "0x88fe7a474d55120d:0x5ea6926679c5861f",
+    "placeId": "ChIJDRJVTUd6_ogRH4bFeWaSpl4"
+}

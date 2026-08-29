@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Durham Orthodontic Centre",
+    "address": "12 Baldwin St N, Whitby, ON L1M 1A2, Canada",
+    "latitude": 43.954343,
+    "longitude": -78.9622493,
+    "rating": 5,
+    "ratingCount": 126,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.docsmiles.ca/",
+    "phoneNumber": "+1 905-425-3005",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "http://www.docsmiles.ca/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5b7kuVAPDyCHWNtnt2L_goiFIFNtdyAvSPndm7tL7zMY63PTK6U78B0-TZpkxk2VdXLjBTMj8IsfwiT0p6CGWH3N9NKTqmUFqAX3retYVcUuO_xFs-LIGad9Nm_u1XQS99kK2",
+    "cid": "13563291570027335554",
+    "fid": "0x89d5193ca85992f7:0xbc3a7dd250878f82",
+    "placeId": "ChIJ95JZqDwZ1YkRgo-HUNJ9Orw"
+}

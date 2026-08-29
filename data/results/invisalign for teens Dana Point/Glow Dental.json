@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Glow Dental",
+    "address": "277 Closter Dock Rd Ste 7, Closter, NJ 07624",
+    "latitude": 40.971770299999996,
+    "longitude": -73.9598848,
+    "rating": 5,
+    "ratingCount": 131,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.theglowdental.com/",
+    "phoneNumber": "(201) 777-3277",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/j-park-dental?lid=194828&rwg_token=AE37R_gAWhu8DYM1IkQ-wmg69boUzfbpcuhEckJOgobDW_jy5AwpY7qnHKyNZYhfNac1-TImYqxnGrwwK80iIvqh67tywy32FdgodsTjTcfto7sWo_vXaSk%3D",
+        "https://theglowdental.com/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTjD_JTITL-8gMpEubeUE6DeCGK64gvf_GxYNPsSNvqUvrr7Pwb-U3zZyJ5QKsAlBjalxZt1Id-HltuhpI19S_debOd4p8mLnoiYZNAP9TqSu9bKLvgxWUabdfWSU2IqSPUgzxaA",
+    "cid": "3258541475272352449",
+    "fid": "0x89c2ef50c30767df:0x2d38aa350f7c62c1",
+    "placeId": "ChIJ32cHw1DvwokRwWJ8DzWqOC0"
+}

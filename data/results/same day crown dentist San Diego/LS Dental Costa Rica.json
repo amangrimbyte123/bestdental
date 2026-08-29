@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "LS Dental Costa Rica",
+    "address": "Playas del, Plaza Dos Palos, local 2, Guanacaste Province, Coco, 50503, Costa Rica",
+    "latitude": 10.551596499999999,
+    "longitude": -85.6928756,
+    "rating": 4.9,
+    "ratingCount": 178,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://lsdentalcostarica.com/",
+    "phoneNumber": "(833) 648-4745",
+    "openingHours": {
+        "Tuesday": "9 AM–12 PM, 1–6 PM",
+        "Wednesday": "9 AM–12 PM, 1–6 PM",
+        "Thursday": "9 AM–12 PM, 1–6 PM",
+        "Friday": "9 AM–12 PM, 1–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12 PM, 1–6 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=%2B50683541716&fbclid=IwAR1XSEW6pc1PZT4HOIqw0oapzENgjAoBF7NOakNWCzLn9Drv7xe_YzKPjJw"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPCQcU2IFZKsl7IbOYh6a8YjWF4jcIhN3m8duCrweuyeyJZgsiKM_J7zAcQvGWkMVGs0rLdNIn_t093Q9D9JhtAttr_uAy5mnKs9eB19q5eJ4qiTQzkKd3r_8l1u1mdtgj4w7xyg",
+    "cid": "14681099576814024157",
+    "fid": "0x8f9e2984eef12dbb:0xcbbdbe48042335dd",
+    "placeId": "ChIJuy3x7oQpno8R3TUjBEi-vcs"
+}

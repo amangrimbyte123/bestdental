@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "The Art of Dentistry",
+    "address": "2142 Great Neck Square, Virginia Beach, VA 23454",
+    "latitude": 36.8760008,
+    "longitude": -76.0381975,
+    "rating": 4.9,
+    "ratingCount": 1012,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://theartofdentistryvb.com/",
+    "phoneNumber": "(757) 481-3699",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://theartofdentistryvb.com/your-visit/set-up-dental-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8d9dUxaZMGF7xlB_KqVNiCMT_5-gY3NH2t5kxfN0MiZEkhfw3OzU8VHt6948IqvjXUbHSzBZnVswknyPOin_5xd3kAWlhRUZYjKDSEUCQaX6NLTFw2wsErpT2RvgzAR0s3ypb",
+    "cid": "3146694930677981264",
+    "fid": "0x89baeb70e49aba15:0x2bab4e5e17956050",
+    "placeId": "ChIJFbqa5HDruokRUGCVF15Oqys"
+}

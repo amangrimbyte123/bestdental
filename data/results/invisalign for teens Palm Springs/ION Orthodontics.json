@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "ION Orthodontics",
+    "address": "1813 SE Port St Lucie Blvd, Port St. Lucie, FL 34952",
+    "latitude": 27.271509199999997,
+    "longitude": -80.2970674,
+    "rating": 5,
+    "ratingCount": 406,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.ionortho.com/",
+    "phoneNumber": "(772) 777-8283",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.ionortho.com/book-consultat-ion"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWliQzAwoPH-og8rBP48cQ56sgqR5US7RWQG3oWPlFbVc2Tg3dUK4G-29xaRAbLM0a4nLBX7a2VBlnuuyoQumiTrKLtXJZA7aBAjBsIQ--yHwa03RxOT9EcQBxL_550G2pNh10EO2Q",
+    "cid": "8948007979906253410",
+    "fid": "0x88dee9ba9f320a21:0x7c2db5d961ac4262",
+    "placeId": "ChIJIQoyn7rp3ogRYkKsYdm1LXw"
+}

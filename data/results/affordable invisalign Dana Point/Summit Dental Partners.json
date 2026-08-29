@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Summit Dental Partners",
+    "address": "779 Springfield Ave, Summit, NJ 07901",
+    "latitude": 40.712797099999996,
+    "longitude": -74.38396759999999,
+    "rating": 4.9,
+    "ratingCount": 429,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.summitdentalpartnersnj.com/",
+    "phoneNumber": "(908) 499-8707",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://summitdentalpartnersnj.com/contact-us/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkslPymNVzSBtzC0opkj7p2676dQ0stI4UVpV7cxhzs1XSvlv-zLhkgp8cIAhqowByCJaKY0jpJ28_UQI4kU76_iWxFQH4N2Ttr1KI0bQ-WUSlVNE-54fAi7TV1npRxxLMO7WGe",
+    "cid": "6248549214640579089",
+    "fid": "0x89c3afb26c0c3a63:0x56b74e678c32a211",
+    "placeId": "ChIJYzoMbLKvw4kREaIyjGdOt1Y"
+}

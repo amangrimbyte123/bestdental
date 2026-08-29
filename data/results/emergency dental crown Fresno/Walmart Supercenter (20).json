@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1017 Mulberry Ave, Selmer, TN 38375",
+    "latitude": 35.1396684,
+    "longitude": -88.57419689999999,
+    "rating": 3.9,
+    "ratingCount": 1798,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/218-selmer-tn/?veh=seo_loc",
+    "phoneNumber": "(731) 645-7938",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmg9_ieJm4MM_y7Sh4oKxx4dlly7lwOmojBV--VYOe_2THj93v4P3EQGuIUmATotRIMZpxVzCQIHeY-fVo3pbC-SIhg9zkcTHh8YrpU5O4JNAtW4EldGwaFro14PSMDCt9jMNdv",
+    "cid": "15560897415719538770",
+    "fid": "0x887dcc14a4c26233:0xd7f369c12241d052",
+    "placeId": "ChIJM2LCpBTMfYgRUtBBIsFp89c"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "4125 Austell Rd, Austell, GA 30106",
+    "latitude": 33.8513729,
+    "longitude": -84.6026091,
+    "rating": 3.9,
+    "ratingCount": 526,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/austell/1164",
+    "phoneNumber": "(678) 945-4550",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlex8at1DvCg1kZYOK6kIkbTtnqpgZ3sXZHMx6Cat_PHBDCEsaf4yUjH4jwRO_QTaYUueIo9x4Y4Q-UMTHpWs4zFkvwGjraH3iuFtBvYGvpMje6l7FJYSQLn8ySALV9-V2Uu9W7uw",
+    "cid": "8443992799812074222",
+    "fid": "0x88f518012e47e703:0x752f16b696c13aee",
+    "placeId": "ChIJA-dHLgEY9YgR7jrBlrYWL3U"
+}

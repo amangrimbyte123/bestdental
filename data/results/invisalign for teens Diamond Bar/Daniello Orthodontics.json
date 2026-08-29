@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Daniello Orthodontics",
+    "address": "20 Prospect St #204, Ballston Spa, NY 12020",
+    "latitude": 43.0082473,
+    "longitude": -73.850296,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.danielloortho.com/",
+    "phoneNumber": "(518) 884-2511",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=W5GHdfJiD_7-_3Dsl-rS9Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=287.1331&pitch=0&thumbfov=100",
+    "cid": "13739354804636448704",
+    "fid": "0x89de40a5b2a7eb4b:0xbeabfe668d6977c0",
+    "placeId": "ChIJS-unsqVA3okRwHdpjWb-q74"
+}

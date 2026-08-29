@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "5054 NY-23, Oneonta, NY 13820",
+    "latitude": 42.4473705,
+    "longitude": -75.0390281,
+    "rating": 3.8,
+    "ratingCount": 3141,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2262-oneonta-ny/?veh=seo_loc",
+    "phoneNumber": "(607) 431-9557",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktdWtRYsiHVcX8kRCneCqs2UZpY5uYEN9FhxY3jckYfCKmMzWIfKlrO9IPp5nmcKOY5YL-hFONisVTl3gqX6g_uQeitDWlIsuyOMBbDWlTK5LAyyW_0qf_CDvx4Yut3Jt7Mo_f",
+    "cid": "15614623968672719712",
+    "fid": "0x89db8bbd684fec05:0xd8b249c50a09a360",
+    "placeId": "ChIJBexPaL2L24kRYKMJCsVJstg"
+}

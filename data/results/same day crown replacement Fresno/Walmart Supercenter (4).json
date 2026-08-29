@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "950 US-80, Clinton, MS 39056",
+    "latitude": 32.3261495,
+    "longitude": -90.30469649999999,
+    "rating": 4.1,
+    "ratingCount": 3275,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1710-clinton-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 924-9096",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnk3QzUpcXXt5Nnon4c7LkXvIGVVKnZmg5hAnT3eOvGR_X_YwWTyBm1t5-gISXu76hobGKgPBOZgwUssKAIZmBJo50R7KrrSGTdI7LN78xJjbkmUQciWrL-KkyVeoFKW0xbCjDiPg",
+    "cid": "5908466693854468945",
+    "fid": "0x86284a9bf722a31b:0x51ff1727566c1b51",
+    "placeId": "ChIJG6Mi95tKKIYRURtsVicX_1E"
+}

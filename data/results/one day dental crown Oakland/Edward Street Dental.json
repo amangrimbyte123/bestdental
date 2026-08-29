@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Edward Street Dental",
+    "address": "707 E 12 Mile Rd, Madison Heights, MI 48071",
+    "latitude": 42.5052422,
+    "longitude": -83.0996655,
+    "rating": 4.8,
+    "ratingCount": 227,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.edwardstreetdental.com/",
+    "phoneNumber": "(248) 548-6110",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=kPgLPFLeGukLBIkV3AzKQQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=80.71879&pitch=0&thumbfov=100",
+    "cid": "1952357945879352912",
+    "fid": "0x8824c55de3a298db:0x1b182b352e8cd650",
+    "placeId": "ChIJ25ii413FJIgRUNaMLjUrGBs"
+}

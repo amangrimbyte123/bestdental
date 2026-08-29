@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Dr. Robert J. Dornauer, DDS",
+    "address": "559 Bartson Rd, Fremont, OH 43420",
+    "latitude": 41.3408053,
+    "longitude": -83.1525664,
+    "rating": 3.1,
+    "ratingCount": 34,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon"
+    ],
+    "website": "https://www.drdornauer.com/",
+    "phoneNumber": "(419) 332-8011",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "10872761873446844440",
+    "fid": "0x883bc6c64620fc19:0x96e3cf514a35b818",
+    "placeId": "ChIJGfwgRsbGO4gRGLg1SlHP45Y"
+}

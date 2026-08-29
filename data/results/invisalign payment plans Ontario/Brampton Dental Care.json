@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Brampton Dental Care",
+    "address": "10 Kennedy Rd S, Brampton, ON L6W 3E1, Canada",
+    "latitude": 43.6954767,
+    "longitude": -79.7477418,
+    "rating": 4.3,
+    "ratingCount": 320,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://bramptondentalcare.ca/?nocache=1",
+    "phoneNumber": "+1 905-796-8838",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "10 AM–7 PM",
+        "Sunday": "10 AM–7 PM",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://can9.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=PcNa1RNUig7lVxa2NVKF1zYh6s_kOncea2iz"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZl0aWQ5dEs8mDaso2Jp_ExyuP4vndD5-UDhvZuTAoy7FfNK7gAhDCh5Odd3T4Z18V5F5dRBdFJRox9iu4LAanZPbOio05WrzGOfmH7GgW--8VYSExNufjHxOEZ2VnTrnDPy6pD1L4v9k",
+    "cid": "8938413324618322815",
+    "fid": "0x882b15f3ab1ae079:0x7c0b9f8f9d7e537f",
+    "placeId": "ChIJeeAaq_MVK4gRf1N-nY-fC3w"
+}

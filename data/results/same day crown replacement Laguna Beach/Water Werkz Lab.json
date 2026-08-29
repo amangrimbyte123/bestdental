@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Water Werkz Lab",
+    "address": "51 Sunrise Hwy, Lynbrook, NY 11563",
+    "latitude": 40.656510999999995,
+    "longitude": -73.659246,
+    "rating": 4.8,
+    "ratingCount": 244,
+    "type": "Vehicle wrapping service",
+    "types": [
+        "Vehicle wrapping service",
+        "Car detailing service",
+        "Car wash",
+        "Powder coating service",
+        "Window tinting service"
+    ],
+    "website": "https://www.waterwerkzli.com/",
+    "phoneNumber": "(516) 666-5947",
+    "openingHours": {
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "9:30 AM–6 PM",
+        "Saturday": "9:30 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM",
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.urable.com/virtual-shop/M0hAOqrzxK8JxylugkYV?rwg_token=AE37R_gEvY49ffNb7-6CyWnsvWM8X6M0Ha-msxCCt7BGXzY4P_xv2ilcx3PsGY4fRETWVUXr2pOIfL58mQkWUuyHLH45p1uo36CV4kJM1pjWhbr7UnvQwO8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlz-h9Uz0ZN4ulErQUb34Ahg6EZ95PscrlEV9aFBNtHxqGXgYsvPd0lh6hmRYUdTrvHE_zc-maMvgyeSAca9q4fy0O99QVTPxoeFjuTGtssRgRuAx9VnU-8Y0S4QipdKXN9z9M",
+    "cid": "4653010446012298854",
+    "fid": "0x89c264b3d4669703:0x4092d05912beb666",
+    "placeId": "ChIJA5dm1LNkwokRZra-ElnQkkA"
+}

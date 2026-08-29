@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "2939 W Addison St, Chicago, IL 60618",
+    "latitude": 41.945392,
+    "longitude": -87.702165,
+    "rating": 4.1,
+    "ratingCount": 896,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/chicago-mid-north/1437",
+    "phoneNumber": "(773) 604-7680",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_gD1Q4797o44ITgZTRsDe7xqSgRSJEcU0CCO49OV1pH-riIyCUk_SJjk1bvtrQixcItu01GsPCnXKeZfrX-c6Lm8KiJ2ZT9Vp8MjICiyx8WUq3KNw-BAplhZPMOjRI_Y2dWDUXmRopkTX",
+    "cid": "1601112874164880620",
+    "fid": "0x880fcd88a4245d7f:0x16384bad0de704ec",
+    "placeId": "ChIJf10kpIjND4gR7ATnDa1LOBY"
+}

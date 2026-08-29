@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "6065 Jonesboro Rd, Morrow, GA 30260",
+    "latitude": 33.5896044,
+    "longitude": -84.3402369,
+    "rating": 3.9,
+    "ratingCount": 8670,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1047-morrow-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 968-0774",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaKiMHSgUEXQxgGROJYvlEXiM57vfhbRqJqauODGIVaEkfzbylK-WgkAlIvjIso1HdkPvWTwMlLxPUC6YTjVOQVNc0AWmJiLVxgdgcY-NXzoTzLzNZtHke6pl713nI3ZFUFg_F",
+    "cid": "2131185718732370121",
+    "fid": "0x88f4feb9fb66fd2b:0x1d937e1ea36db0c9",
+    "placeId": "ChIJK_1m-7n-9IgRybBtox5-kx0"
+}

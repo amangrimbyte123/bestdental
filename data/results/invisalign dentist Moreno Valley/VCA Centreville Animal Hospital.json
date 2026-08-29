@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "VCA Centreville Animal Hospital",
+    "address": "13663 US-29, Centreville, VA 20121",
+    "latitude": 38.838149699999995,
+    "longitude": -77.4204431,
+    "rating": 4.5,
+    "ratingCount": 160,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Dog day care center",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "https://vcahospitals.com/centreville?utm_source=maps&utm_medium=organic&utm_campaign=AU_1099",
+    "phoneNumber": "(703) 830-1182",
+    "openingHours": {
+        "Thursday": "7 AM–6:30 PM",
+        "Friday": "7 AM–6:30 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6:30 PM",
+        "Tuesday": "7 AM–6:30 PM",
+        "Wednesday": "7 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/centreville/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au1099"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvs_F0CnM-zny12FQ8pBTvV7jvJ3wDaQSkUayXNIKNzwmWl4B8N1qN8Qe3bJvPC98t-ctdnZVOOoraVJsjy-x8QHgD6vGhUkzQOVNuPIc0L4fzkDH75IGyJQubxHDMzNxy6ds",
+    "cid": "5005134295381542249",
+    "fid": "0x89b64503099c61db:0x4575cf1f91578569",
+    "placeId": "ChIJ22GcCQNFtokRaYVXkR_PdUU"
+}

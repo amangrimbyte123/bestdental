@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "1257 Bellefontaine St, Wapakoneta, OH 45895",
+    "latitude": 40.5617485,
+    "longitude": -84.17781819999999,
+    "rating": 3.9,
+    "ratingCount": 2082,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3300-wapakoneta-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 738-0474",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9HXn1a4foTuGFrzZUNuCdD2QHqD9BBUKfaKyi7vRxe-8HS-HakWk5nK_abW-kEzcBc8GYL0a1QUVDO2hgvnDzU7dnNbfia7UTG6dTPKr6H1iOde5VYN1yMrdQfV9nnavrBYin",
+    "cid": "4605379411125400652",
+    "fid": "0x883efc05ada61f39:0x3fe9982c9006f44c",
+    "placeId": "ChIJOR-mrQX8PogRTPQGkCyY6T8"
+}

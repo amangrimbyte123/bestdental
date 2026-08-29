@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Kenneth R Brown Dental",
+    "address": "10960 Winds Crossing Dr STE 100, Charlotte, NC 28273",
+    "latitude": 35.1159514,
+    "longitude": -80.9592486,
+    "rating": 4.9,
+    "ratingCount": 35,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://charlottencdentalclinic.com/",
+    "phoneNumber": "(704) 588-7542",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FRGqfNKg2XkRkyWqktNIbQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=340.4385&pitch=0&thumbfov=100",
+    "cid": "14263780500773545608",
+    "fid": "0x88569a472a4f7bfd:0xc5f320caeec02688",
+    "placeId": "ChIJ_XtPKkeaVogRiCbA7sog88U"
+}

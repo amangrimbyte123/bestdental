@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "1040 Collinsville Crossing Blvd, Collinsville, IL 62234",
+    "latitude": 38.6751463,
+    "longitude": -90.0175845,
+    "rating": 3.8,
+    "ratingCount": 6025,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/361-collinsville-il/?veh=seo_loc",
+    "phoneNumber": "(618) 344-4480",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmwwG6WDi35FlHUDU15gYW-PxcyiNnTAktrgNoWAae0GMJHiMRA9fQmBBTKaUeDMyT9w-MNheNExsOCx586ymHavyRQlUmOeD3t-BYVWZPOuoKaCuOnLV6PwBlDplcjyDK2BCkWZobYrnd",
+    "cid": "2246241700822064250",
+    "fid": "0x87df556a94c8b9af:0x1f2c40ed012b1c7a",
+    "placeId": "ChIJr7nIlGpV34cRehwrAe1ALB8"
+}

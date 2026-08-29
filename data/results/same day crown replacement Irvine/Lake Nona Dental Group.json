@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Lake Nona Dental Group",
+    "address": "10429 Moss Park Rd, Orlando, FL 32832",
+    "latitude": 28.415028,
+    "longitude": -81.2412578,
+    "rating": 4.9,
+    "ratingCount": 1345,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lakenonadentalgroup.com/",
+    "phoneNumber": "(407) 833-6412",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lakenonadentalgroup.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljesCB4cogJTVo4nUHUEDDqqEZnFZqjZVlJSb-Gds-lGe0GdPF7LDdswqBuFKXY-2om-4I0lSimtVMjG1uJiHvzImLSIJ_xrzKYvUmdTepnVlhPtnXEBLUZMXSZlZ77usIpYPQ",
+    "cid": "436986527103942213",
+    "fid": "0x88e7618d5a390ba3:0x6107cee5fa97e45",
+    "placeId": "ChIJows5Wo1h54gRRX6pX-58EAY"
+}

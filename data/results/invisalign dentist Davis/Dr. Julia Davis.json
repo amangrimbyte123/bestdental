@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Dr. Julia Davis",
+    "address": "14253 Midlothian Turnpike, Midlothian, VA 23113",
+    "latitude": 37.5046945,
+    "longitude": -77.66610519999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.davisdentalgroup.com/",
+    "phoneNumber": "(804) 320-2009",
+    "openingHours": {
+        "Thursday": "9 AM–1 PM, 2–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–1 PM, 2–4 PM",
+        "Tuesday": "7 AM–1 PM, 2–4 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWyKT4KG41SDDv6fFu9DCCVmFEcNtsswVSBUwUzRU2Vz3JU1BDMR8B2aLFl5UIxxebI_D0PFdJ8D3NCw4vrVJm9WbqxKRd4NFg92HmMOdnLUM030rrvxTUD91AMGGaFEruL9a0",
+    "cid": "10518501706215307718",
+    "fid": "0x89b16e1ca6cf1c5f:0x91f93992884db9c6",
+    "placeId": "ChIJXxzPphxusYkRxrlNiJI5-ZE"
+}

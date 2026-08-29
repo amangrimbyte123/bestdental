@@ -1,0 +1,3 @@
+# Raw scrape input — not needed at deploy time; the app reads data/generated/ only.
+data/results/
+data/*.csv

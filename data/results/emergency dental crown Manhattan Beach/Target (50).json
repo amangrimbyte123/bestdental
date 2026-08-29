@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "1401 W Esplanade Ave Ste 200, Kenner, LA 70065",
+    "latitude": 30.016734099999997,
+    "longitude": -90.24776539999999,
+    "rating": 4.2,
+    "ratingCount": 377,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/kenner/2534",
+    "phoneNumber": "(504) 617-4859",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbLHjGesyiw0xHXAvwL0_lSNDLP8O7KMXD5HgOCrGjwyQt6h4Mxc_7-ajsFVcQK5M6w9MVH6AfKJyw1eMG9yOXI8dOpvOnR7fpjXWNfIWJHdp43hH6q_jCf_I_j2HT5TBSm7g",
+    "cid": "12739321494018630706",
+    "fid": "0x8620b71c0d8e6f7f:0xb0cb29672a7aa432",
+    "placeId": "ChIJf2-ODRy3IIYRMqR6Kmcpy7A"
+}

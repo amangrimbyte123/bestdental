@@ -1,0 +1,34 @@
+{
+    "position": 11,
+    "title": "Riverside Dental Center",
+    "address": "2028 E Riverside Blvd #210, Loves Park, IL 61111",
+    "latitude": 42.319004299999996,
+    "longitude": -89.01980019999999,
+    "rating": 4.8,
+    "ratingCount": 1060,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.riversidedentalrockford.com/",
+    "phoneNumber": "(815) 877-4300",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.riversidedentalrockford.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk67V3xyHBF1W5FbWPolZSgXcy87ztzo1AoANxw9vAnvWzVMVDmtWhqZCdCayqgv8AaIy_cqUPXkbXyajH0_cWyDnq9nucK2gNOyWAibWqUvbPyExPoWaKUKcAvsVXKIUbmehAfIGgh_OhV",
+    "cid": "8079856962584415348",
+    "fid": "0x8808bc07b0529cd7:0x70216b193acf8c74",
+    "placeId": "ChIJ15xSsAe8CIgRdIzPOhlrIXA"
+}

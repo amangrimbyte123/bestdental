@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "2951 S Blue Angel Pkwy, Pensacola, FL 32506",
+    "latitude": 30.360455499999997,
+    "longitude": -87.3616859,
+    "rating": 4.1,
+    "ratingCount": 5008,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3484-pensacola-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 458-5550",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnss82MvKGlMFpQhQHhYypNmC-S-6RdUjcFUglzBj7-PRy3cBcbt1dk_t2oppDEAo6vWlYj2aXSuhP06l9_nVePhRpynF50Zkq8Umw3rOozXcUmlWU9f0g6UwqWKqTiaxL1RFVYHNXa0KMP",
+    "cid": "13702157476482156575",
+    "fid": "0x8890badfd13b5b03:0xbe27d7a0b22e881f",
+    "placeId": "ChIJA1s70d-6kIgRH4gusqDXJ74"
+}

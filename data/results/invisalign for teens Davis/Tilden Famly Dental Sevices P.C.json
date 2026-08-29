@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Tilden Famly Dental Sevices P.C.",
+    "address": "5624 Tilden Ave, Brooklyn, NY 11203",
+    "latitude": 40.6484489,
+    "longitude": -73.9233849,
+    "rating": 3.6,
+    "ratingCount": 48,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 451-5012",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=o2vkLd9mzRp2Kq4-cZlJ-A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=192.8251&pitch=0&thumbfov=100",
+    "cid": "8738643822742963846",
+    "fid": "0x89c25c97ef81486b:0x7945e641e9418686",
+    "placeId": "ChIJa0iB75dcwokRhoZB6UHmRXk"
+}

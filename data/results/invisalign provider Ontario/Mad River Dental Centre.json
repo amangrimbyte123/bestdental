@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Mad River Dental Centre",
+    "address": "15 Elizabeth St E #2, Creemore, ON L0M 1G0, Canada",
+    "latitude": 44.325081999999995,
+    "longitude": -80.10338399999999,
+    "rating": 5,
+    "ratingCount": 46,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.madriverdental.com/",
+    "phoneNumber": "+1 705-466-3344",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEpU9ZncOwYfzWDndI3DNzNDlhrLkUwd0EAKNQ6mMsG3jxR2hdqIT7YRYfcNRnrIicESZILlzBe2kBvUa4UrdQC6mCd_JK7k6OdN_m4q3sfwb11XAem5Z7xDNCgH8QxJNoCptf",
+    "cid": "8810987403343822007",
+    "fid": "0x882a61de7a1fbad7:0x7a46ea5c58bffcb7",
+    "placeId": "ChIJ17ofet5hKogRt_y_WFzqRno"
+}

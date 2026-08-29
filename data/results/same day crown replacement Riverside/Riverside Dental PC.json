@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Riverside Dental PC",
+    "address": "424 Riverside Dr #200, Battle Creek, MI 49015",
+    "latitude": 42.3004679,
+    "longitude": -85.1901468,
+    "rating": 3.7,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(269) 964-7113",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ySNQFGXxfhR09sTqznoniA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=267.82925&pitch=0&thumbfov=100",
+    "cid": "13878265844474637422",
+    "fid": "0x8817f2029c571f2d:0xc09981415e58ec6e",
+    "placeId": "ChIJLR9XnALyF4gRbuxYXkGBmcA"
+}

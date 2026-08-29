@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "2333 63rd St, Woodridge, IL 60517",
+    "latitude": 41.7704197,
+    "longitude": -88.0387061,
+    "rating": 4.1,
+    "ratingCount": 774,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/woodridge/866",
+    "phoneNumber": "(630) 434-0909",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBu2lGuAoD5iJh2DFVSoi1-kOdTOWN6-JGA7Vh4esC5Vau6H8W4506RMhrTQtomcJvmpEv_FcCOM6mMyMl8XYrojREO2B5wdEOqvhrM1oPrkXoM9v8UHsc_lT_C2z8Bi3_Xxee0szhpemH",
+    "cid": "12776464314730120939",
+    "fid": "0x880e50450c20a58d:0xb14f1e9a04f186eb",
+    "placeId": "ChIJjaUgDEVQDogR64bxBJoeT7E"
+}

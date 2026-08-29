@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "174 Cypress Point Pkwy, Palm Coast, FL 32164",
+    "latitude": 29.5498305,
+    "longitude": -81.22520519999999,
+    "rating": 3.7,
+    "ratingCount": 6112,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1182-palm-coast-fl/?veh=seo_loc",
+    "phoneNumber": "(386) 446-8486",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmOvOzqOfYtwZxAkKW3xS65Lvir8iEqhKnmHGr2jmQLbN7aZStwk69WtW8PywZSRVHE07Pzi6mp8D5kFbKMqAMYyF6xSXmk3Kdy1B191ifrS9Q1i2tzSyr_Uq-q6Zj_NYbysL3N5Q",
+    "cid": "12476193153790442885",
+    "fid": "0x88e6945c2976c38d:0xad24579258d6fd85",
+    "placeId": "ChIJjcN2KVyU5ogRhf3WWJJXJK0"
+}

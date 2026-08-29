@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "TLC Dentistry",
+    "address": "3070 Harrodsburg Rd #100, Lexington, KY 40503",
+    "latitude": 38.0124741,
+    "longitude": -84.5549228,
+    "rating": 4.9,
+    "ratingCount": 793,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.tlcdentistry.net/",
+    "phoneNumber": "(859) 223-8987",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlP0rurpheZ10ZI9vX6vEIZgpHRu0eKGxuWrPTAw_GeiYGHY62MSK9g3hbwSgV1SCygo1WRBEJFtXhx0XmIjMxWhzxoOs9r90jbbyzRQwsGFdPdeECxTMF4w0ednozR14zyaEKjbQ",
+    "cid": "9043417041036154627",
+    "fid": "0x88425cd06ab6fd2d:0x7d80abe27eac9703",
+    "placeId": "ChIJLf22atBcQogRA5esfuKrgH0"
+}

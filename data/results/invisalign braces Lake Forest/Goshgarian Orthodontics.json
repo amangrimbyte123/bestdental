@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Goshgarian Orthodontics",
+    "address": "1400 N Western Ave Ste A, Lake Forest, IL 60045",
+    "latitude": 42.265204999999995,
+    "longitude": -87.84498579999999,
+    "rating": 5,
+    "ratingCount": 52,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.goshgarianortho.com/",
+    "phoneNumber": "(847) 295-3370",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.goshgarianortho.com/request-an-appointment-lake-forest/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwTB__Ctnompvr0yE5-G4K3imFTS94T2mizXI_r0l5xFY9dxjQJ926rD486Uz3kkvvtUbFkVAeEZRVpdUr5iPN5nVJ56A0Cq_qgunuLivCuKT9KoJeXAsbCajXPZ-_IyVe0f0",
+    "cid": "3678868140942110150",
+    "fid": "0x880feb2554581247:0x330df7152c5b2dc6",
+    "placeId": "ChIJRxJYVCXrD4gRxi1bLBX3DTM"
+}

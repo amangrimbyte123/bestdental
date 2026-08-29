@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Simply Orthodontics Derry",
+    "address": "8 Crystal Ave, Derry, NH 03038",
+    "latitude": 42.882963,
+    "longitude": -71.32493579999999,
+    "rating": 4.8,
+    "ratingCount": 288,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.simplyortho.com/derry.html",
+    "phoneNumber": "(603) 437-0331",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.simplyortho.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1oBoLkZNJb0QYmVi286Z-0v8j-0ubWqpyQ3dsl7Hb0Kt_gvkJkpr2XziFw9Tr2zlavX5hRTUJW554lPV0QqsfYT3ccR3gGpY06PkIo6XSjg8pc6K6MyNCpP6Gjz6aVa5gnpjN",
+    "cid": "14707081831943949194",
+    "fid": "0x89e253a5fd6e616b:0xcc1a0d01339ecb8a",
+    "placeId": "ChIJa2Fu_aVT4okRisueMwENGsw"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "250 Summit Park Dr, Pittsburgh, PA 15275",
+    "latitude": 40.4475708,
+    "longitude": -80.1761703,
+    "rating": 3.9,
+    "ratingCount": 7361,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2300-pittsburgh-pa/?veh=seo_loc",
+    "phoneNumber": "(412) 788-9079",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgRIpO7zAXlLyi0DUpqvVvrj6HcwgzI9iD1L-WJcUorfS0i3d9Tqg-FEV6FWvPrMS_eo1AbGPYjTuO8tNZvBPpsocJh95jzDTZLphAcvZ7ixWphwFidMiu1Q6b_PMOTp2ocnJK3DowlWJy",
+    "cid": "2417477592124832504",
+    "fid": "0x88345959dff01c19:0x218c9b0fcb113af8",
+    "placeId": "ChIJGRzw31lZNIgR-DoRyw-bjCE"
+}

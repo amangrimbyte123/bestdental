@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Miami Valley Hospital Dental Center",
+    "address": "1 Wyoming St, Dayton, OH 45409",
+    "latitude": 39.7455911,
+    "longitude": -84.1844589,
+    "rating": 2.4,
+    "ratingCount": 44,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://cdiohio.org/locations/dayton/",
+    "phoneNumber": "(937) 640-3388",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=v-xMrTMA3-roDYeA4qiB4Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=138.27332&pitch=0&thumbfov=100",
+    "cid": "9550802054016253209",
+    "fid": "0x884086a876e5f445:0x848b43dda5b5bd19",
+    "placeId": "ChIJRfTldqiGQIgRGb21pd1Di4Q"
+}

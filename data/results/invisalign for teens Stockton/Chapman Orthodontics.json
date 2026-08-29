@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Chapman Orthodontics",
+    "address": "1550 E Trinity Blvd, Montgomery, AL 36106",
+    "latitude": 32.3579801,
+    "longitude": -86.2337251,
+    "rating": 5,
+    "ratingCount": 442,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://chapmanortho.com/",
+    "phoneNumber": "(334) 272-9447",
+    "openingHours": {
+        "Thursday": "7:30 AM–12 PM, 1–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–12 PM, 1–4:30 PM",
+        "Tuesday": "7:30–11 AM, 12–4:30 PM",
+        "Wednesday": "7:30 AM–12 PM, 1–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.chapmanortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYOCIxqp22PVRYhHnq-sZU9L3YTacH5x57fOxMId_Pqig0rXTVLh6YQ1-9BNZxWGJatJQ0fXy39foOLF_rfYHKjZrBCeNRwuOExfLnoKdj1y6CKzZ5M6VzKNSDUw_qXtNXIEsx",
+    "cid": "3212307179812866602",
+    "fid": "0x888c2a42dfa303fb:0x2c94685c4a2eca2a",
+    "placeId": "ChIJ-wOj30IqjIgRKsouSlxolCw"
+}

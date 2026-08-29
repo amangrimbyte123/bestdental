@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Today's Dentistry",
+    "address": "6265 E Fowler Ave, Temple Terrace, FL 33617",
+    "latitude": 28.0537267,
+    "longitude": -82.3850058,
+    "rating": 4.7,
+    "ratingCount": 360,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.todaysdentistry.net/",
+    "phoneNumber": "(813) 989-3269",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPdcQy9BdoDAWoP5RIQxz6TNI36YUmxGJK6vM8I-oQlc5b-7mp0HP7NTHpbfZJ-grdftfWtwvPxl-Ke6Ypq3MBBkAwnsHjes8cQahCBGTIiOHNPPmEBkDKDcw__ySYAwxVdiaFpQ",
+    "cid": "14771525575699943803",
+    "fid": "0x88c2c87764598b91:0xccff003f8a31517b",
+    "placeId": "ChIJkYtZZHfIwogRe1Exij8A_8w"
+}

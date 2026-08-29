@@ -1,0 +1,35 @@
+{
+    "position": 11,
+    "title": "Arrowhead Dental Associates",
+    "address": "4995 S County Trail, Charlestown, RI 02813",
+    "latitude": 41.3867796,
+    "longitude": -71.6421975,
+    "rating": 4.9,
+    "ratingCount": 2120,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.arrowhead-dental.com/",
+    "phoneNumber": "(401) 364-6300",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.arrowhead-dental.com/email/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0WDgNVN9lbbGNi7g6NhO2YAXFxTPjb52vZw4bhNOjF8LuVMoUgNYYEKM-qkiVZem7yy1Q2Et9oXhMddG2zkWbSEX1NcbOkxCINGoPGLwrwKZTSCdx8CozvyevwqcOkE3wictK3Q",
+    "cid": "5250109106373045824",
+    "fid": "0x89e5c1c28cd225e7:0x48dc226a7d68ae40",
+    "placeId": "ChIJ5yXSjMLB5YkRQK5ofWoi3Eg"
+}

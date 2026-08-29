@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Beach Dental",
+    "address": "195 Montauk Hwy, Speonk, NY 11972",
+    "latitude": 40.8186927,
+    "longitude": -72.69794999999999,
+    "rating": 4.9,
+    "ratingCount": 393,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.hamptonsbeachdental.com/",
+    "phoneNumber": "(631) 325-0731",
+    "openingHours": {
+        "Tuesday": "1–7 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8–11 AM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.hamptonsbeachdental.com/our-services.html",
+        "https://nexhealth.info/book/appt/beachdental?lid=881&rwg_token=AE37R_j-TN691GWE-xy6hZeuNqo5INSv8PE5o8-Vr6D4bsmZjYf44x6IjZFYHg_rf6VgeHUs-x1bdmr0FgCgR20BStxhSVhbLw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksTeqYDausVNU6C4W7KuOsn5GtOwZ4PmDLKfPclF4IyfWN3gDfPG-mlWF0eaos6SEY23m5G9W06Zob6O82rRaFMdGnW2SHpyq3KMo8ooWZu3fc2mi1-eG0xB8m2b8bbOKiVA7L",
+    "cid": "10339645972950069139",
+    "fid": "0x89e8f622d5631711:0x8f7dcd3b08fcaf93",
+    "placeId": "ChIJERdj1SL26IkRk6_8CDvNfY8"
+}

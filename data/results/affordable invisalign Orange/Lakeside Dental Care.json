@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Lakeside Dental Care",
+    "address": "390 Jefferson Ave, Orange Park, FL 32065",
+    "latitude": 30.133388699999998,
+    "longitude": -81.7839442,
+    "rating": 4.9,
+    "ratingCount": 486,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://lakesidedentalcarefl.com/",
+    "phoneNumber": "(904) 736-6403",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://lakeside-dental.thedentalapp.com/portal/appointment/request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzPzZ39IPmE7eXr4M1Yg2NrXOjKlC9SWKCvn9NiaHoLwtN5R9a9vBgV99hK307TUBbWJ-wtN_kxETm-PLH_Du2JgGKQ6Yc5HuzMml535EnODHG841ZaeGicUu6icgN2k9F4cUuUQ",
+    "cid": "7108716577625065445",
+    "fid": "0x88e5c381f64031a7:0x62a73c105245c7e5",
+    "placeId": "ChIJpzFA9oHD5YgR5cdFUhA8p2I"
+}

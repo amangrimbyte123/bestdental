@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Dr. Mohammed Shahabuddin, DDS",
+    "address": "30-04 36th Ave, Astoria, NY 11106",
+    "latitude": 40.756769899999995,
+    "longitude": -73.9304516,
+    "rating": 2.2,
+    "ratingCount": 56,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 361-8677",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TfbJ15J-jLHM8LYT7th9Qg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=218.5181&pitch=0&thumbfov=100",
+    "cid": "10992703642973764956",
+    "fid": "0x89c25f2de46f8ab1:0x988dedb8b097fd5c",
+    "placeId": "ChIJsYpv5C1fwokRXP2XsLjtjZg"
+}

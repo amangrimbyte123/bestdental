@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Heritage Dental of South Georgia",
+    "address": "606 Ashburn Hwy, Sylvester, GA 31791",
+    "latitude": 31.5442243,
+    "longitude": -83.8235605,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(229) 567-3631",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5qxywDlSlONoRrBAZp-lXeYtdoMKJmXVuoPAGEqy0abZc_7mUdJXxrjDqCIQPY5TseXnJZNXJ1n3-OxWj9iIpuGx2nxJ8CKboTw5JBm6z_EvpNgxHG_JdEMCWG5762WxJpyhg",
+    "cid": "10785083089934994307",
+    "fid": "0x88f209eb66e0a7cb:0x95ac4fedb0a5cb83",
+    "placeId": "ChIJy6fgZusJ8ogRg8ulsO1PrJU"
+}

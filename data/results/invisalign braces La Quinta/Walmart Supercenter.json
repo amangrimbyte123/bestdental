@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "6225 Coliseum Blvd, Alexandria, LA 71303",
+    "latitude": 31.2919688,
+    "longitude": -92.51374349999999,
+    "rating": 3.9,
+    "ratingCount": 3164,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4295-alexandria-la/?veh=seo_loc",
+    "phoneNumber": "(318) 448-8881",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6JECnL3az5Wl6ppVxfrkyGPnjtLAGuUN8wE0wBMAQ-wwRYXYY_VKiPekrqw8xZAMO6P9hBOs7cUB34ZnH6C81Syaeru9sMo1ocoT_Cf36RyByiAbQ3Fv7IHS8Yp1_0P_kURyk",
+    "cid": "4719512435520792000",
+    "fid": "0x863ab447d766b6ef:0x417f138e184165c0",
+    "placeId": "ChIJ77Zm10e0OoYRwGVBGI4Tf0E"
+}

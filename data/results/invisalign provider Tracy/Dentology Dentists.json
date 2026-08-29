@@ -1,0 +1,40 @@
+{
+    "position": 13,
+    "title": "Dentology Dentists",
+    "address": "777 Guelph Line C5, Burlington, ON L7R 3N2, Canada",
+    "latitude": 43.3489778,
+    "longitude": -79.7927902,
+    "rating": 4.7,
+    "ratingCount": 201,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentologydentists.com/",
+    "phoneNumber": "+1 905-632-5881",
+    "openingHours": {
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dentologydentists.com/about-us/make-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJOhbH02PQBAXKIBEezHm2hr0AdI8ITjz1EkeDWmoOh0hooBL6XKL48vDGaEjaNEUa2FuG5NmbWS01u97-aE1cx88j_S3FLqNk-griKekWtW1wpzWhFZc9mPVY246o4xbS94Or",
+    "cid": "15596049069121266707",
+    "fid": "0x882c9e2f7e21c215:0xd8704bff3888e413",
+    "placeId": "ChIJFcIhfi-eLIgRE-SIOP9LcNg"
+}

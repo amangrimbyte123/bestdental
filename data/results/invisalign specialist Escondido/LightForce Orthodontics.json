@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "LightForce Orthodontics",
+    "address": "400 Research Dr, Wilmington, MA 01887",
+    "latitude": 42.605334,
+    "longitude": -71.1557661,
+    "rating": 4.4,
+    "ratingCount": 14,
+    "type": "Corporate office",
+    "types": [
+        "Corporate office"
+    ],
+    "website": "https://lf.co/",
+    "phoneNumber": "(800) 481-0185",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "cid": "2902459325974596952",
+    "fid": "0x89e371c1b8df7845:0x28479b610bbc4d58",
+    "placeId": "ChIJRXjfuMFx44kRWE28C2GbRyg"
+}

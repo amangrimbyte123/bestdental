@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "BaySmiles Dental",
+    "address": "207-12 Northern Blvd First Floor, Bayside, NY 11361",
+    "latitude": 40.7583742,
+    "longitude": -73.7761767,
+    "rating": 4.9,
+    "ratingCount": 119,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://baysmilesdental.com/",
+    "phoneNumber": "(718) 819-8202",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–4 PM",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/1563a36c-57bd-4b17-b62e-64db46dc627f/request-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlA0sS6w5_A4Jurqwvri5RQ4mj3KCV1S00vp0MiQZi8traETqzFIV_khfENwkWPSzxvzN_zkd8HEk_hcIUy02f-IrcjjtIpvvipRGvfy8lt45wO8pfjXdgaXs-TQq2XVcmQ3KA4",
+    "cid": "179091696471661458",
+    "fid": "0x89c2619ac4fc39ab:0x27c42f2f66a5b92",
+    "placeId": "ChIJqzn8xJphwokRkltq9vJCfAI"
+}

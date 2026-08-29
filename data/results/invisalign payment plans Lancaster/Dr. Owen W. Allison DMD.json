@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Dr. Owen W. Allison DMD",
+    "address": "100 S 18th St, Columbia, PA 17512",
+    "latitude": 40.0303341,
+    "longitude": -76.4772686,
+    "rating": 3.9,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.susquehannadentalarts.com/",
+    "phoneNumber": "(717) 684-3943",
+    "openingHours": {
+        "Thursday": "11 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zroLVJNHevLWVrq5-cHNFw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=232.9362&pitch=0&thumbfov=100",
+    "cid": "3707252647422509561",
+    "fid": "0x89c89d6cfefa6235:0x3372cea4163ec1f9",
+    "placeId": "ChIJNWL6_mydyIkR-cE-FqTOcjM"
+}

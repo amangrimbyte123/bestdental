@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Ocean Breeze Dental",
+    "address": "817 Westport Dr, Rockledge, FL 32955",
+    "latitude": 28.3176152,
+    "longitude": -80.7223235,
+    "rating": 4.8,
+    "ratingCount": 1282,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://oceanbreezedental.com/",
+    "phoneNumber": "(321) 433-1141",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmc9xcRDjuhXXCQlnqjl9cWoGpmYOcHucd4dNy9DfOklo85gVOG2pTOeC1MWEmTQQPb_f6GRg3bwBpKiQaltqdX1P8CaZGP3XAjOomJYnmwgKYqZT018650M8u8ozIBZePsY50TmQ",
+    "cid": "10643013752098499509",
+    "fid": "0x88de01876bba9301:0x93b3949e516dabb5",
+    "placeId": "ChIJAZO6a4cB3ogRtattUZ6Us5M"
+}

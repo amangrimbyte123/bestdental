@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "4341 Feedwire Rd, Dayton, OH 45440",
+    "latitude": 39.658209,
+    "longitude": -84.10472,
+    "rating": 4.1,
+    "ratingCount": 627,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/sugarcreek-township/1940",
+    "phoneNumber": "(937) 439-9301",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmAD8ntc5hpb6yC0FZzr9k3PYjYBi9025qm_Pdj8VVU85bvOE0y-Ly6msEkdc7TKX9MPul1VkZuO3UdhyJ5qFZ0Z_QrMMpiXET4sCpUvZwQy2DCEAdrJKbUNmd78_LuS9zlDOtxg",
+    "cid": "11952177510762051507",
+    "fid": "0x88408ffcc1fd8d3f:0xa5deaa1ee56277b3",
+    "placeId": "ChIJP439wfyPQIgRs3di5R6q3qU"
+}

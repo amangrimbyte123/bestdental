@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Dr. Nicholas Toscano",
+    "address": "8A E 63rd St, New York, NY 10065",
+    "latitude": 40.7663085,
+    "longitude": -73.9705489,
+    "rating": 4.4,
+    "ratingCount": 34,
+    "type": "Periodontist",
+    "types": [
+        "Periodontist",
+        "Dentist"
+    ],
+    "website": "http://www.manhattanperiodontist.com/",
+    "phoneNumber": "(212) 265-7724",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=crfFom1oKjU_HqivSpH9nA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=227.21301&pitch=0&thumbfov=100",
+    "cid": "89016558387937603",
+    "fid": "0x4065fd3939de633f:0x13c401695d74143",
+    "placeId": "ChIJP2PeOTn9ZUARQ0HXlRZAPAE"
+}

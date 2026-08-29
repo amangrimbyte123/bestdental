@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Vista Dental and Braces",
+    "address": "916 Deltona Blvd #100, Deltona, FL 32725",
+    "latitude": 28.8876577,
+    "longitude": -81.27729719999999,
+    "rating": 4.9,
+    "ratingCount": 194,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.vista.dental/",
+    "phoneNumber": "(386) 259-3092",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/vista?rwg_token=AE37R_jTvwNI-5j9kIzVg5BEopTuRVfwvj7HtRcylD7BEyH8sEj4rHI7rfSmwvMRPDBjWLrC9SKu_ROliL9lNLkCbC00oL_z7dr9hVhcIvTVjmkfgCwVrU0%3D"
+    ],
+    "cid": "8495496812993763224",
+    "fid": "0x88e71129069d25bb:0x75e6115720f4d798",
+    "placeId": "ChIJuyWdBikR54gRmNf0IFcR5nU"
+}

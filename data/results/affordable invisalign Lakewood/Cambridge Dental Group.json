@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Cambridge Dental Group",
+    "address": "2446 Church Rd, Toms River, NJ 08753",
+    "latitude": 40.017035299999996,
+    "longitude": -74.14705769999999,
+    "rating": 4.8,
+    "ratingCount": 208,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://cambridge-dental.com/",
+    "phoneNumber": "(732) 482-9982",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://cambridge-dental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7AzGh-qtMTaFI467DKMzJxBdcJDEXfjFvkP4mfFX-zQBSHQWNGDKTIJvoUx8mfzvt4wcOaGK0VR4vXD8OVk1TxUhrpwTn33Vm4vzRSPekEIQGa2tFqUjaQkMAw5VOnEmO9jeC",
+    "cid": "12576922266400654226",
+    "fid": "0x89c1838d9a153cf7:0xae8a342a78830392",
+    "placeId": "ChIJ9zwVmo2DwYkRkgODeCo0iq4"
+}

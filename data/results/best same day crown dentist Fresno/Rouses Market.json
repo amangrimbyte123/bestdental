@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Rouses Market",
+    "address": "1351 Sam Houston Jones Pkwy, Lake Charles, LA 70611",
+    "latitude": 30.2996715,
+    "longitude": -93.2208094,
+    "rating": 4.5,
+    "ratingCount": 1152,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Butcher shop",
+        "Deli",
+        "Liquor store",
+        "Produce market"
+    ],
+    "website": "https://www.rouses.com/",
+    "phoneNumber": "(337) 502-0120",
+    "description": "Supermarket chain offering produce, meat & seafood, plus grab-&-go dinners & beer.",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwpeY4WLuNJOtofuJHMt4mfk-q6JN9m64JPsIhvCt3PR2ie9Xchu1aeGEP0vb_VtlGFQOfawH388GLWXeaHVOuiAwIIV8F1sZCGaWvZVGXqp1vcf3CiGs1WMfbJNZ-xVekwpw7nRVwubw",
+    "cid": "10540156998741172655",
+    "fid": "0x863b850efdc59741:0x924628f23ad0a1af",
+    "placeId": "ChIJQZfF_Q6FO4YRr6HQOvIoRpI"
+}

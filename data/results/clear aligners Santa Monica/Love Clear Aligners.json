@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Love Clear Aligners",
+    "address": "1485 1st Ave, New York, NY 10075",
+    "latitude": 40.7714266,
+    "longitude": -73.9536167,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(516) 874-3751",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jgdiKxTvKyrozq7ZtmpWVA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=321.99548&pitch=0&thumbfov=100",
+    "cid": "11713675856060219218",
+    "fid": "0x89c258b8b3399e4d:0xa28f56211e89ff52",
+    "placeId": "ChIJTZ45s7hYwokRUv-JHiFWj6I"
+}

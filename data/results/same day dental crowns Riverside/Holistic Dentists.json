@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Holistic Dentists",
+    "address": "17 Park Pl, New York, NY 10007",
+    "latitude": 40.713231,
+    "longitude": -74.0085014,
+    "rating": 4.9,
+    "ratingCount": 343,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.holistic-dentists.com/",
+    "phoneNumber": "(212) 732-2200",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/holistic-dentists",
+        "https://nexhealth.info/book/appt/holistic-dentists?lid=133414&rwg_token=AE37R_hksKzoIGcHyu_M0QKbyv_SlYG4rNWufCVaBD8eZSWmkW2afvZivJCmp1mWwvnGH_dflqO7EyMCBY2R6eCvr6Om6-_X8w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkts8XHSOPmYBzH8uIM04JHiI6m3DB1Zlt2YgYMOv-BoDKEGvbv7DZp1v9Zl38x4VkqdtJo0vjUj9JOX-fSx0UNceo-awjtg2hg4BVYjkYiM8CwtXTMWVaFjcqLT3iiwP2Cy3Q",
+    "cid": "10760802545001685469",
+    "fid": "0x89c25a18c2f3338f:0x95560ce6c8f1e1dd",
+    "placeId": "ChIJjzPzwhhawokR3eHxyOYMVpU"
+}

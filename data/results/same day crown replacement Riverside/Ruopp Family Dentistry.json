@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Ruopp Family Dentistry",
+    "address": "1818 Broadway St, Cape Girardeau, MO 63701",
+    "latitude": 37.313050499999996,
+    "longitude": -89.5426974,
+    "rating": 4.9,
+    "ratingCount": 204,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.ruoppfamilydentistry.com/",
+    "phoneNumber": "(573) 334-8884",
+    "openingHours": {
+        "Tuesday": "7 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM",
+        "Thursday": "7 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7P_KI4xacemkU8E6YRW54Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=57.709026&pitch=0&thumbfov=100",
+    "cid": "7316666520990828960",
+    "fid": "0x887787e68775c025:0x658a056f7ba6c9a0",
+    "placeId": "ChIJJcB1h-aHd4gRoMmme28FimU"
+}

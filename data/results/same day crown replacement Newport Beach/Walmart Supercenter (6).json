@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1573 Main St, Palmyra, ME 04965",
+    "latitude": 44.8373906,
+    "longitude": -69.2945865,
+    "rating": 3.9,
+    "ratingCount": 2577,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2047-palmyra-me/?veh=seo_loc",
+    "phoneNumber": "(207) 368-2448",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjTWuGQoyJU0n8aWJSxVI501vFSzhPjM7tTZPC6T9bDAylMnA8Mot5b5t3-iOv1goM17wsH8a45tDVFUUbX5tAKFjYoGOdiqR3fAr72KOAKSm6A_ZG1fcRItip8QHNmTI0Zes",
+    "cid": "13001158056239968666",
+    "fid": "0x4cb1d5e1b9bf1bb3:0xb46d645e7ae4319a",
+    "placeId": "ChIJsxu_ueHVsUwRmjHkel5kbbQ"
+}

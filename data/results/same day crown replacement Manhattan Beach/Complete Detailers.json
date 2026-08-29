@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Complete Detailers",
+    "address": "238 NY-109, Farmingdale, NY 11735",
+    "latitude": 40.7193786,
+    "longitude": -73.4151205,
+    "rating": 5,
+    "ratingCount": 151,
+    "type": "Car detailing service",
+    "types": [
+        "Car detailing service",
+        "Auto window tinting service",
+        "Window tinting service"
+    ],
+    "website": "https://www.completedetailers.com/",
+    "phoneNumber": "(347) 427-9930",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://completedetailers.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmX390ITizaWbgbXSHGforCyQoqCq4Pand4cZGcREjRC52p9ON5kTATbvbg66jhfJ-UUUHoOWichEbcMa7vSvnXl5E9VshxkaYhQdx53dUhxV8jSP0ypT7fhOoGCwkfI_6csBRXZR04_ETu",
+    "cid": "17438021267749708175",
+    "fid": "0x89c26317fc20b457:0xf2004bf3d1eda18f",
+    "placeId": "ChIJV7Qg_BdjwokRj6Ht0fNLAPI"
+}

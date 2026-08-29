@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "601 Frank Sottile Blvd, Kingston, NY 12401",
+    "latitude": 41.9725488,
+    "longitude": -73.9861885,
+    "rating": 3.8,
+    "ratingCount": 3463,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2504-kingston-ny/?veh=seo_loc",
+    "phoneNumber": "(845) 336-4159",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWiS13T9OYdPpnn205cwEdxGnNc33tUmciDDqqRS17s6UZYCXEqTGlltPV7EASJrDJJDPKpGdnROTHxCyMdOfF8PKnHw8hGj3vddJBhDD8E7BGliNJxo0zgUuhmsCDsgp1lX8r",
+    "cid": "13406061773904170337",
+    "fid": "0x89dd0fa65e7c59a7:0xba0be627ae804d61",
+    "placeId": "ChIJp1l8XqYP3YkRYU2ArifmC7o"
+}

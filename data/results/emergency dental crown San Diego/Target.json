@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "1112 Woodruff Rd, Greenville, SC 29607",
+    "latitude": 34.830263099999996,
+    "longitude": -82.30872939999999,
+    "rating": 4,
+    "ratingCount": 1263,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/greenville/1182",
+    "phoneNumber": "(864) 286-3689",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1dH46dk4bWzUF1_l2OF-uZLZt1O4a8n9_PmMWrPlVMnj9TSpY9lvfCyG_oUD0Im5S-vbgJw1oGRMlIUAyMyLXtQjrxqC2ovjcz3WjguNgGtnnG8OzaOh5xtLufXE0YhTpa6PQ",
+    "cid": "8144559411961077059",
+    "fid": "0x88582f2e41612297:0x710749a22a011d43",
+    "placeId": "ChIJlyJhQS4vWIgRQx0BKqJJB3E"
+}

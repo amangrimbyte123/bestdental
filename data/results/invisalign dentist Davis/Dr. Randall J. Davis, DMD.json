@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Dr. Randall J. Davis, DMD",
+    "address": "30 Plaza 9, Manalapan Township, NJ 07726",
+    "latitude": 40.2996067,
+    "longitude": -74.3039782,
+    "rating": 4.9,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.daviscenterfordentistry.com/",
+    "phoneNumber": "(732) 303-0900",
+    "openingHours": {
+        "Thursday": "9 AM–2 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "8 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–9 PM",
+        "Tuesday": "9 AM–2 PM",
+        "Wednesday": "9 AM–9 PM"
+    },
+    "cid": "16783226658769194046",
+    "fid": "0x89c3d3e42b594aeb:0xe8e9ffb98ccdcc3e",
+    "placeId": "ChIJ60pZK-TTw4kRPszNjLn_6eg"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Dentistry of Indiana",
+    "address": "2727 N High School Rd, Indianapolis, IN 46224",
+    "latitude": 39.8052324,
+    "longitude": -86.26962449999999,
+    "rating": 5,
+    "ratingCount": 579,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentistryofindiana.com/",
+    "phoneNumber": "(317) 299-0706",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLRZReBBvDNYc0jiyvnYKl1Nt7G2NgWOwhHQMpMHx4qaH1qWsnWaiBmMWVsAyIW9CYDfyCPEE1ebyWZcNlIeEooeJzY8-FzTtgTsa2GruIzbppjmiCHJ3hnvtAgoImzVYEQE0j",
+    "cid": "15888533253745637233",
+    "fid": "0x886ca9cefaf2449b:0xdc7f68d02f7d7771",
+    "placeId": "ChIJm0Ty-s6pbIgRcXd9L9Bof9w"
+}

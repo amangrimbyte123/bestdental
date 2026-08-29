@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "Burlington Center Dental Associates",
+    "address": "30 Chestnut Ave 2nd floor, Burlington, MA 01803",
+    "latitude": 42.5192583,
+    "longitude": -71.2101701,
+    "rating": 4.9,
+    "ratingCount": 320,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency care service",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.burlingtoncenterdental.com/?utm_campaign=gmb",
+    "phoneNumber": "(781) 386-0489",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/burlington-center-dental-associates/g/google-schedule-link?rwg_token=AE37R_gx9YiqIZ8Dabig_mdo8jdk5G5B3BAr_g20NwNp4oGxqeRhNnzyhhP_SyXvbzqixPyOjd1kqHQ3I1MN4yUvjCktli3UGA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLmTjNlgdvhezLwefoRQC0AAJkbXktAth36wdAFkK98kYH4E50gHhI6Fbb5xJy889tMudENuu-x82ZH27kGumseJ6keIqlRutLg_5qmW7DoWApZyCph_48Vf-t64TYuYMipq3OaU-vyt2t",
+    "cid": "10985662459701914830",
+    "fid": "0x89e39fee753d9861:0x9874e9cd74e06cce",
+    "placeId": "ChIJYZg9de6f44kRzmzgdM3pdJg"
+}

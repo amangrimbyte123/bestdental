@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Smiles by Hart",
+    "address": "4700 Centre Ave, Pittsburgh, PA 15213",
+    "latitude": 40.4525321,
+    "longitude": -79.9493367,
+    "rating": 4.7,
+    "ratingCount": 357,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.smilesbyhart.com/",
+    "phoneNumber": "(412) 681-8011",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "7:30 AM–3:30 PM",
+        "Thursday": "8:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlFaDPn3HemU4vWeiGeCajoHVH-g714UdekxaPR2tJx8u1Vp8ZusvKRsXIq2J_92QlZdeGCQ8k1jJjZFZ_mgUzJ4K5x5o70lLT9PhrzZuFNgKdCdIcf2t_HW9A0uAuMFo5hgfkjw",
+    "cid": "5601547373606023236",
+    "fid": "0x8834f2252d756ca1:0x4dbcb1a8744f3044",
+    "placeId": "ChIJoWx1LSXyNIgRRDBPdKixvE0"
+}

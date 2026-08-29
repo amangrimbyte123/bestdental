@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "Mandarin Dental Care",
+    "address": "12058 San Jose Blvd Ste 102, Jacksonville, FL 32223",
+    "latitude": 30.151409899999997,
+    "longitude": -81.6330938,
+    "rating": 4.9,
+    "ratingCount": 1328,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://mandarindentalcare.com/?src=%20ocgbp",
+    "phoneNumber": "(904) 944-5909",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mandarindentalcare.com/schedule-your-appointment/?src=ocgbp"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1QPNd569AKoIG7b7YZCFVglCTnYAsupNBLYcWmVt9NF6zLWSbrcaLjy6QbIl_7QPYUZCGKpIQTzK0pJk1DtlLl9pV6zpBBO7mPciASTVmiiwShnozWmoQH9LBnXdSBdMeVgPPObijHKU",
+    "cid": "3202029419632295608",
+    "fid": "0x88e5cec483cda8b7:0x2c6fe4cac5887eb8",
+    "placeId": "ChIJt6jNg8TO5YgRuH6Ixcrkbyw"
+}

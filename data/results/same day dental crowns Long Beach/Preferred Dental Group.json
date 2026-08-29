@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Preferred Dental Group",
+    "address": "38000 Ann Arbor Trail, Livonia, MI 48150",
+    "latitude": 42.362679,
+    "longitude": -83.41645659999999,
+    "rating": 4.5,
+    "ratingCount": 228,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.preferreddentalgroup.com/",
+    "phoneNumber": "(734) 591-3636",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "12–8 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyrw4r1OZwyjgY1bY02Gfwb12ulcaBV7epIldKyvSwsItn1-u-NmEkKvo7fl7rGFHFKh0mi3KznOwj-eLWxjFVQzkoKHKiRxRpwxj8oFqdfdf2Ez3r0c6qtKWx1-UjEUdaMkzd",
+    "cid": "16561324346368879337",
+    "fid": "0x8824b2aca9d96039:0xe5d5a4bf53586ae9",
+    "placeId": "ChIJOWDZqayyJIgR6WpYU7-k1eU"
+}

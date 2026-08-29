@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "511 US-52, Moncks Corner, SC 29461",
+    "latitude": 33.210828,
+    "longitude": -79.9854603,
+    "rating": 3.9,
+    "ratingCount": 4015,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1146-moncks-corner-sc/?veh=seo_loc",
+    "phoneNumber": "(843) 899-5701",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKWKb8yZDA8WIkCxAr29Rqx-sUVacSlT47Klo1uwysS37CqaoAQi47vlcLyoestATtJK3WMEwExxKV_OB2hkg4MCcHpexUCDxEGCHGGoRPHdFcM-1M0FX32KDbn0G8IBbzE_An3Q",
+    "cid": "2945683119569726228",
+    "fid": "0x88fe5a7526d58583:0x28e12b30bad16b14",
+    "placeId": "ChIJg4XVJnVa_ogRFGvRujAr4Sg"
+}

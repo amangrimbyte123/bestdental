@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "915 Mills Dr, Irwin, PA 15642",
+    "latitude": 40.3163689,
+    "longitude": -79.68631859999999,
+    "rating": 3.9,
+    "ratingCount": 3128,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5241-north-huntingdon-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 382-3160",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJAhk6gbhiVXOryAvkh8-XEgkdJZ6Zuf_sFRN6T9uhQzSJcSmyUsqDIWKKa_8C-y0YYcaYAAaw86KKbwa7FhYc3iCpsHTt1PdXiwJBKBS3fvhSY_evL4iYrtiuVu0UTbOrrykAA0R8ziYN",
+    "cid": "15725113821018565738",
+    "fid": "0x8834e0dd5bf01b03:0xda3ad3b47a65ac6a",
+    "placeId": "ChIJAxvwW93gNIgRaqxlerTTOto"
+}

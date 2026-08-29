@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Friedman Orthodontics",
+    "address": "500 River Ave #210, Lakewood, NJ 08701",
+    "latitude": 40.076191,
+    "longitude": -74.21784099999999,
+    "rating": 3.8,
+    "ratingCount": 10,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.friedmanorthodontics.com/",
+    "phoneNumber": "(732) 523-0600",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "9 AM–1 PM",
+        "Monday": "Closed",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N4E0shwQ1ejEnDJBS3x3Jw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=61.14631&pitch=0&thumbfov=100",
+    "cid": "9632150686338914237",
+    "fid": "0x89c1791f75bd545f:0x85ac4604124417bd",
+    "placeId": "ChIJX1S9dR95wYkRvRdEEgRGrIU"
+}

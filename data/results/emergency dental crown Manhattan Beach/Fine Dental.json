@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Fine Dental",
+    "address": "265 Madison Ave 3rd floor, New York, NY 10016",
+    "latitude": 40.7508221,
+    "longitude": -73.9802059,
+    "rating": 5,
+    "ratingCount": 472,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://finedental.com/",
+    "phoneNumber": "(212) 768-7422",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/fine-dental/g/google-schedule-link?rwg_token=AE37R_gq0SFh90iJqwMFvf8UmMtydbYLQrWs4XYIPyiuPJ3xfNfZhyhQIFlNj52wjQ9aUIm4nc8U7L-OPVOLUyKLao3Rbunufg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfwY7d9pP5Y0XT2KA-g8aRvwmeu1b7juTHHWP0zskHfGt40sA3PeIL4264_pOeFYQlUUX7aB7_S2_XuUcvLJP1do5zgH6toqUWWvSFyzeELdAiMjjVy2uCZKMqicQ6vtMIEq4",
+    "cid": "11406306326756863611",
+    "fid": "0x89c25900307de965:0x9e4b572bc5a22e7b",
+    "placeId": "ChIJZel9MABZwokRey6ixStXS54"
+}

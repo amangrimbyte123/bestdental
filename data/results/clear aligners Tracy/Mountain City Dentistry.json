@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Mountain City Dentistry",
+    "address": "53 Gordon Rd suite 103, Jasper, GA 30143",
+    "latitude": 34.4668966,
+    "longitude": -84.44775349999999,
+    "rating": 4.9,
+    "ratingCount": 337,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.mountaincitydentistry.com/",
+    "phoneNumber": "(762) 337-6570",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1ULTlg2VoWq7-pXJrfkexjC22vM6NJWAvnljba2n7BTZwE4s_8t4NPmkKW4213AGCrPeIrNYmajPWhI2YsuR8xfU8c70x0KyFKwY3Ef7XEmOpdbj3Ynpk_4ECJ1phJ08p8Hz8IHuWVc8",
+    "cid": "17483503609325755824",
+    "fid": "0x885f890c32b9dd7d:0xf2a1e1e6af1f1db0",
+    "placeId": "ChIJfd25MgyJX4gRsB0fr-bhofI"
+}

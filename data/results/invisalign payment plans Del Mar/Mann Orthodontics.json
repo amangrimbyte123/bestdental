@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Mann Orthodontics",
+    "address": "5103 N Armenia Ave, Tampa, FL 33603",
+    "latitude": 27.9923465,
+    "longitude": -82.4839775,
+    "rating": 4.8,
+    "ratingCount": 599,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://mannmadesmiles.com/",
+    "phoneNumber": "(813) 877-2333",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:45 PM",
+        "Friday": "8:30 AM–4:45 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:45 PM",
+        "Tuesday": "8:30 AM–4:45 PM",
+        "Wednesday": "8:30 AM–4:45 PM"
+    },
+    "bookingLinks": [
+        "https://mannmadesmiles.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkB5AXL50Z0qb5PoqZ_TtzJkl-mEVKqdmjHVlYianpMuAXxJGTrRQ48R55_2x3pMGxYuJoF5bWVli0FRIX97DRmEECmBS-gmnpGs0oRWSjEBLnHuW5Ef08wLtyE42GNdwH7JncYrG_NzgM",
+    "cid": "14910159179838054297",
+    "fid": "0x88c2c3fb1ad3e521:0xceeb86c6d2c6df99",
+    "placeId": "ChIJIeXTGvvDwogRmd_G0saG684"
+}

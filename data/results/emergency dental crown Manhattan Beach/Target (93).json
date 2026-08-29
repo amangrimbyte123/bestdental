@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "2030 Hammond Square Dr, Hammond, LA 70403",
+    "latitude": 30.481143699999997,
+    "longitude": -90.46179479999999,
+    "rating": 4.3,
+    "ratingCount": 427,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/hammond/2531",
+    "phoneNumber": "(985) 277-3203",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjIANZeZD5AFuKSgMV6tezWA5bnr0tXwxTREuDinhyQk21w_VfWUHfvcKJn6KnENrQPsbKCwIb9e9ucMcASQIkCMz75hdi0iu5uiPd1DX2Vxns83Eir7qbGJ2RFKTirAIks2pmAm5zfts",
+    "cid": "6422040629826884758",
+    "fid": "0x862722d89bea962d:0x591fabed69f51496",
+    "placeId": "ChIJLZbqm9giJ4YRlhT1ae2rH1k"
+}

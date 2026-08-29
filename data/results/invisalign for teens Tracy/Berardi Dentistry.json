@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Berardi Dentistry",
+    "address": "2322 Wehrle Dr, Buffalo, NY 14221",
+    "latitude": 42.957001,
+    "longitude": -78.70774,
+    "rating": 5,
+    "ratingCount": 204,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.berardidentistry.com/",
+    "phoneNumber": "(716) 633-2327",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.berardidentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgORGe6I-LRKBfg6Mqpn9xJzFERUMeBzDiYLkOvDs2ChJyBswvvbvheqaIRe60Zwtw3pBRJhIMpwpz6Cubl-4LRkd7eQiu6qaC7tqeCk_3WmSRAiAhR0I9MvBaA82yQynPvZfs4w",
+    "cid": "15562594091352741848",
+    "fid": "0x89d374fc74322185:0xd7f970df36ac57d8",
+    "placeId": "ChIJhSEydPx004kR2FesNt9w-dc"
+}

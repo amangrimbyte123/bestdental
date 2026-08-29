@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Benoit Hebert DDS",
+    "address": "1314 Lasalle Blvd, Greater Sudbury, ON P3A 1Y8, Canada",
+    "latitude": 46.522351199999996,
+    "longitude": -80.9477149,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.benoithebertortho.com/",
+    "phoneNumber": "+1 705-524-0908",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=n6r9L4IzLoxssPST7v4I3w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=325.73398&pitch=0&thumbfov=100",
+    "cid": "13140216579892166280",
+    "fid": "0x4d2f009e346ec877:0xb65b6d5c0c2bbe88",
+    "placeId": "ChIJd8huNJ4AL00RiL4rDFxtW7Y"
+}

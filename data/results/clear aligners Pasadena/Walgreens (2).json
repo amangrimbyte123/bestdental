@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walgreens",
+    "address": "3400 Mountain Rd, Pasadena, MD 21122",
+    "latitude": 39.1252505,
+    "longitude": -76.53034079999999,
+    "rating": 3.4,
+    "ratingCount": 5,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-3400+mountain+rd-pasadena-md-21122/id=18160",
+    "phoneNumber": "(410) 360-1509",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ixo_qP5rA-0GrTdeI-rMWA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=59.909798&pitch=0&thumbfov=100",
+    "cid": "12078423855152611317",
+    "fid": "0x89b7feb9e6b0f51b:0xa79f2e8084f9bff5",
+    "placeId": "ChIJG_Ww5rn-t4kR9b_5hIAun6c"
+}

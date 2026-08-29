@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "The Weston FL Dentist",
+    "address": "1625 N Commerce Pkwy, Weston, FL 33326",
+    "latitude": 26.0984987,
+    "longitude": -80.36628,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Orthodontist"
+    ],
+    "website": "http://www.westonbraces.com/",
+    "phoneNumber": "(954) 246-4570",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8wNK6-t9OaoIuRmDXnIsQrB3Z8rjIf0mTYq0KaCObUh40mq__T1LWHZo7cz-uae6XaZ_0rc5XdjWg7OADJ6SKPKPi_NkcG-rC8Bjl2gCMM49CCumwEdrgXtxl_deCmVXEJLFz",
+    "cid": "291236512113933827",
+    "fid": "0x88d90a0026f4c611:0x40aae10922cbe03",
+    "placeId": "ChIJEcb0JgAK2YgRA74skhCuCgQ"
+}

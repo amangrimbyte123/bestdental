@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "1760 Palm Beach Lakes Blvd, West Palm Beach, FL 33401",
+    "latitude": 26.7222133,
+    "longitude": -80.08544429999999,
+    "rating": 4,
+    "ratingCount": 1340,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/west-palm-beach/2427",
+    "phoneNumber": "(561) 847-7480",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnvLBWrZYETnEpX3-Yf_LH36jlRZlK5xRu6W4ss76vnAMwFRz_KCyHFxeG6KXiH0GhRo89b9MRtUtrmKKXX47xx8-tTwKZ5JwSQgwM6ckMN1YMWD_UVm7VhHEBTTPCa7l0onDs",
+    "cid": "14518770025687145197",
+    "fid": "0x88d8d60f0c67c62d:0xc97d086a24abdaed",
+    "placeId": "ChIJLcZnDA_W2IgR7dqrJGoIfck"
+}

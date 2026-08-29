@@ -1,0 +1,41 @@
+{
+    "position": 9,
+    "title": "Designer Smiles",
+    "address": "636 Church St SUITE 200W, Evanston, IL 60201",
+    "latitude": 42.0480179,
+    "longitude": -87.6805332,
+    "rating": 4.9,
+    "ratingCount": 581,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency care service",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mydesignersmiles.com/",
+    "phoneNumber": "(847) 864-0822",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.mydesignersmiles.com/appointment/",
+        "https://book.modento.io/mydesignersmiles/g/google-schedule-link?rwg_token=AE37R_gAgbeaHj06O0q45pY3EuCCr87uG6frnq_gjw3NqKikEsYxmOqO15PAlaQ6cgNS28Ld_dOxX1DClYNL6BRMkn-HTOlpGw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmn5rt8jbfPhKioRIDhUKgkp58LirrVGAvDvAueSzsIYVvtXWs-lltO5WRuVE8lf7HzwXDC1l__EQxQmlwibmi2dNZjUmbIZ91QvaiKZw1AHfQotr_BIyuPJt8OZmPPUrG81ceFcXiB35Ty",
+    "cid": "15427722247623070555",
+    "fid": "0x880fd00c59af9933:0xd61a47a506f6d35b",
+    "placeId": "ChIJM5mvWQzQD4gRW9P2BqVHGtY"
+}

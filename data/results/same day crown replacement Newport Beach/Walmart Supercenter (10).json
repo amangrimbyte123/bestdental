@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "1911 W Parker Rd, Jonesboro, AR 72404",
+    "latitude": 35.815904599999996,
+    "longitude": -90.7343559,
+    "rating": 4.1,
+    "ratingCount": 3241,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/128-jonesboro-ar/?veh=seo_loc",
+    "phoneNumber": "(870) 972-6350",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYeMRjdBikZHRfD4Xr2hnrG48W5HNEsBZpSzIR1bRxpvDK06b1khIR6yKf4ET0lC1P6M4nQlP2FntLCfoNdIMRgOc8W7EvgKKRrHPdgphR8OPLQCvJA_eWVHPyhKo41yUaQ4WoiF0Dn3sr",
+    "cid": "14617770906919579084",
+    "fid": "0x87d42f37e8f5cc93:0xcadcc1310afb2dcc",
+    "placeId": "ChIJk8z16Dcv1IcRzC37CjHB3Mo"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "400 Lynn Fells Pkwy, Saugus, MA 01906",
+    "latitude": 42.481917599999996,
+    "longitude": -71.02432739999999,
+    "rating": 3.8,
+    "ratingCount": 582,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/saugus/1290",
+    "phoneNumber": "(781) 307-0000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmy_hnqYjlL2xvhgNEUDhL3twKuWVN9tgUUrKjqYNAFgUoEArT0i_xBHfi_dPEnlZSbAwZvVTBB8iTgaGGDMh-3x5fh-SOXgo6zvFhIwoI9CX4eeMsjP-Rh9-obC9r1adIIv6zlfGGUooe7",
+    "cid": "7467346307029002955",
+    "fid": "0x89e372bfc71f44df:0x67a157e70d49eacb",
+    "placeId": "ChIJ30Qfx79y44kRy-pJDedXoWc"
+}

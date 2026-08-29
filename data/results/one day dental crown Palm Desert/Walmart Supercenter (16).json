@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "434 S Columbia Ave, Rincon, GA 31326",
+    "latitude": 32.2745995,
+    "longitude": -81.2259249,
+    "rating": 3.8,
+    "ratingCount": 3894,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1011-rincon-ga/?veh=seo_loc",
+    "phoneNumber": "(912) 826-4030",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMJjql3JCFuqfo9TZ2Oj-xdwqX709rif4DfiZtfp0pV-lArY5qmXjaIpIgwZKRSjn6KX-d8Ig-InMiesRMcSbiG26I_f1elu8A7C7VMj0Ytp4rspkG0YtUTr4L37ycZxIbFkNCQQ",
+    "cid": "2718333439639242743",
+    "fid": "0x88fbbcf44b1419fd:0x25b975dc6ac347f7",
+    "placeId": "ChIJ_RkUS_S8-4gR90fDatx1uSU"
+}

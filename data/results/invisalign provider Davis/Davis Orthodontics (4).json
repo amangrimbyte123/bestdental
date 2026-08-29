@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Davis Orthodontics",
+    "address": "150 Sage Creek Way, Greer, SC 29650",
+    "latitude": 34.9031272,
+    "longitude": -82.2593941,
+    "rating": 5,
+    "ratingCount": 188,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.davisorthodontics.com/location/greer",
+    "phoneNumber": "(864) 392-3656",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://davisorthodontics.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmeDctftuZA3QHFnxGJVzqGjIHL0v392PYw5Kz9z8uuwptPRGfdzGuyfhOpG19zBG-4zp7WfVsPVjR4g91JQsbwUO2U0V_Y57zXCh78OfDvVvCRsuJmdcBG-K50--C8Y-OArEU",
+    "cid": "220653524531135893",
+    "fid": "0x88582bb5435b8399:0x30feb36241dc595",
+    "placeId": "ChIJmYNbQ7UrWIgRlcUdJDbrDwM"
+}

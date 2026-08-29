@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Alliance Orthodontics",
+    "address": "7200 GA-85, Riverdale, GA 30274",
+    "latitude": 33.558036799999996,
+    "longitude": -84.41333,
+    "rating": 4.6,
+    "ratingCount": 42,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "http://www.bracesingeorgia.com/",
+    "phoneNumber": "(404) 254-0149",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SUBjous17I762bMbZS5I5A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=110.41244&pitch=0&thumbfov=100",
+    "cid": "10817105393623836925",
+    "fid": "0x88f4fb14cf4f169f:0x961e140b44e928fd",
+    "placeId": "ChIJnxZPzxT79IgR_SjpRAsUHpY"
+}

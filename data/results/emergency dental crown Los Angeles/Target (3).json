@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "23555 Allen Rd, Woodhaven, MI 48183",
+    "latitude": 42.1372882,
+    "longitude": -83.2250028,
+    "rating": 4.3,
+    "ratingCount": 563,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/woodhaven/923",
+    "phoneNumber": "(734) 692-7200",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKzgleEu1cOUWw9P65uHR6gSN7w8q7QBpUilV69Quow6jCz_IbzAd60HPHlXtIeLUAZHnPqejKYYLDHwzZJXm9KCNnxpcmqQiukCpb0idco-Du9PmcB33IkYzAohgSouDLJCAUihz2uQ",
+    "cid": "913286035412021395",
+    "fid": "0x883b38ea52e7d22d:0xcaca4cf770ef093",
+    "placeId": "ChIJLdLnUuo4O4gRk_AOd8-krAw"
+}

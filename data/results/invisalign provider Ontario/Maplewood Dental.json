@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Maplewood Dental",
+    "address": "75 Barrie View Dr #105, Barrie, ON L4N 8V4, Canada",
+    "latitude": 44.336154,
+    "longitude": -79.6872635,
+    "rating": 4.8,
+    "ratingCount": 215,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://maplewooddentistry.ca/",
+    "phoneNumber": "+1 249-501-9660",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–3 PM",
+        "Saturday": "10 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://can6.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=hKeVt7ilPifw8gdb84JP02ho_c9SJ1dLR"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkF9wztUVjxqcf7gV01V955CBq1RjmCETvYpWV1YyZ0Ner6YdAg6-RNO6rk2OiKWssz3z-AFiVxqHvZovxT4loDF0M_2dn6ElT1NW22z9fR4HIUr0dZ1OqktYWAFgI3UWrj5GwW",
+    "cid": "6187135965149171488",
+    "fid": "0x882abc4e69efaaff:0x55dd1f6123c28f20",
+    "placeId": "ChIJ_6rvaU68KogRII_CI2Ef3VU"
+}

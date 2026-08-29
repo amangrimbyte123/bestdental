@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Dr. Hans Almanzar",
+    "address": "139 SW Port St Lucie Blvd, Port St. Lucie, FL 34984",
+    "latitude": 27.273774799999998,
+    "longitude": -80.3450422,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.stluciedentist.com/about-us",
+    "phoneNumber": "(772) 878-5000",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/dentist/hans-almanzar-dds-337444?LocIdent=157816&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pr_4Ln3beW6QkmrD9_ziIcaOB-lo_PBpagaFFtkiuZ8hO7yfHoB-entity&rwg_token=AE37R_irB-lA5LZHzWOfwY-RffiyvCH_OQkzYwxzCn4mclMPdVNNWmlrPKIbT1G8kF3T9KNx98fKfWvtQPS5QsqTZ8ClWYuXbClHhQgDL0tBABa-yvq6nmc%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Q0waLMMdyWQ9tmHPhGk8CQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=26.403904&pitch=0&thumbfov=100",
+    "cid": "5129712115517444642",
+    "fid": "0x88dee9729f71b5f3:0x473065fd9d6f5222",
+    "placeId": "ChIJ87Vxn3Lp3ogRIlJvnf1lMEc"
+}

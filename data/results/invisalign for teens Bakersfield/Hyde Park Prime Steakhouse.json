@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Hyde Park Prime Steakhouse",
+    "address": "569 N High St, Columbus, OH 43215",
+    "latitude": 39.974016299999995,
+    "longitude": -83.0031769,
+    "rating": 4.6,
+    "ratingCount": 1920,
+    "priceLevel": "$100+",
+    "type": "Steak house",
+    "types": [
+        "Steak house",
+        "Fine dining restaurant",
+        "Seafood restaurant"
+    ],
+    "website": "http://www.hydeparkrestaurants.com/",
+    "phoneNumber": "(614) 224-2204",
+    "description": "High-end steakhouse chain serving grilled meats, seafood & cocktails in a sophisticated setting.",
+    "openingHours": {
+        "Thursday": "4:30–9 PM",
+        "Friday": "4:30–10 PM",
+        "Saturday": "4:30–10 PM",
+        "Sunday": "4–8 PM",
+        "Monday": "4:30–9 PM",
+        "Tuesday": "4:30–9 PM",
+        "Wednesday": "4:30–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/275590?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/-BeocDTw-hU?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2zM6uz1axUJhdD06ToAQlfY9k8-aOUoOi7SkDey_pXIhNIxqlKf-3etTR3wGUgFL7yX7s5RcF3f18FbNOtPaVwAp--cmjmQC3qGhTpl2ddMGGNbrT3V2OplBag47GnafjnIo",
+    "cid": "937217903962852875",
+    "fid": "0x88388f2812c20039:0xd01aab7d2d78e0b",
+    "placeId": "ChIJOQDCEiiPOIgRC47X0reqAQ0"
+}

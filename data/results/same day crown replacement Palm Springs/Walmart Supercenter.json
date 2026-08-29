@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "2765 10th Ave N, Palm Springs, FL 33461",
+    "latitude": 26.6309471,
+    "longitude": -80.08369859999999,
+    "rating": 4.1,
+    "ratingCount": 6766,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5882-palm-springs-fl/?veh=seo_loc",
+    "phoneNumber": "(561) 223-4357",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_sDQ5ONwizfpd8B2x2iqKlUv6yIm3E5n7QdpIGlWY3Pr1YcAHlNWcFaS90DY8nMoJ7rU_eVLBl_Zqto5Fn0AgzNsdFg0IV2bDIDeGacTGWxDeZibDjtM9mvY87vB5qFHe9wlK",
+    "cid": "13671800908839588535",
+    "fid": "0x88d8d81ba18a6827:0xbdbbfe7d833f12b7",
+    "placeId": "ChIJJ2iKoRvY2IgRtxI_g33-u70"
+}

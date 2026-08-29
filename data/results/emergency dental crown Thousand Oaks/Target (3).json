@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "9525 Crosshill Blvd, Jacksonville, FL 32222",
+    "latitude": 30.1992852,
+    "longitude": -81.8251791,
+    "rating": 3.1,
+    "ratingCount": 89,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/jacksonville-west/2233",
+    "phoneNumber": "(904) 248-4366",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknrPzN4qv8T8pbJWn4RbVCf05MN9kFxO00oqgP74JQHpb9aMTQhtSOvAw4dPt1EZyIKqKXbMd4y8_13VeLUNtXIM0xsGye24UluUzaT5FfRE6ufOV8Ck4xjbrkTNnvgrDmQ7B8",
+    "cid": "15123907986958270478",
+    "fid": "0x88e5c1ab8abf2f49:0xd1e2ea2f2a57400e",
+    "placeId": "ChIJSS-_iqvB5YgRDkBXKi_q4tE"
+}

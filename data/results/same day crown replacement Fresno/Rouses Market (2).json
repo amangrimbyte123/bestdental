@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "Rouses Market",
+    "address": "5665 Nelson Rd, Lake Charles, LA 70605",
+    "latitude": 30.155242899999998,
+    "longitude": -93.2478027,
+    "rating": 4.5,
+    "ratingCount": 552,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Butcher shop",
+        "Deli",
+        "Liquor store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.rouses.com/",
+    "phoneNumber": "(337) 502-0115",
+    "description": "Supermarket chain offering produce, meat & seafood, plus grab-&-go dinners & beer.",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkUAw2QKcjuWu3Ry_SWo5GiFrYrUKsOXFMFMRingxDy7HeAXpJ2GyLcGIET1TX3sX9AE1Ac4DuirBVOTe5S9oP6gY6Q328p3bYLgZJ0eggqnw9bLqw8C3JdLhR_JOShAppNFIieT198VMj",
+    "cid": "9691715812446087882",
+    "fid": "0x863b87d03c89cad7:0x867fe42eb8e2aaca",
+    "placeId": "ChIJ18qJPNCHO4YRyqriuC7kf4Y"
+}

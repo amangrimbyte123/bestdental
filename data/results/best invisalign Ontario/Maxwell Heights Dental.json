@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Maxwell Heights Dental",
+    "address": "789 Taunton Rd E, Oshawa, ON L1K 1L1, Canada",
+    "latitude": 43.9382247,
+    "longitude": -78.8503494,
+    "rating": 5,
+    "ratingCount": 117,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://maxwellheightsdental.com/",
+    "phoneNumber": "+1 905-434-6222",
+    "openingHours": {
+        "Thursday": "8 am–6 pm",
+        "Friday": "9 am–3 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–5 pm",
+        "Tuesday": "10 am–7 pm",
+        "Wednesday": "8 am–5 pm"
+    },
+    "bookingLinks": [
+        "https://maxwellheightsdental.com/make-dental-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnuZlQ7vfpN3P3XcfYgCPBzJ1rFUIf9ns9cfKLssjNFTAUMGpvnUf6UbvtSZzfvTO8gGs7BSI_kEvzVfBJBveSGXMy5qQCeO4sffjAXBkcsRiewvbn_veikdfXu_tWugeNDPM",
+    "cid": "8626349213291546050",
+    "fid": "0x89d51b5ab052b9c1:0x77b6f2e7b6b685c2",
+    "placeId": "ChIJwblSsFob1YkRwoW2tufytnc"
+}

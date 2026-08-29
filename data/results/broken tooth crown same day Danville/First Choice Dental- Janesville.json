@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "First Choice Dental- Janesville",
+    "address": "631 Midland Rd, Janesville, WI 53546",
+    "latitude": 42.672385999999996,
+    "longitude": -88.9786625,
+    "rating": 5,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://firstchoicedental.com/",
+    "phoneNumber": "(608) 314-2080",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/first-choice-dental?location_id=10804&rwg_token=AE37R_gQhxhuVzZ-sPiSZyORmSECGByGROYx0ER7lDb4zhOG6Dz7XNODWOWaBMy-6Rn0jkLfb2ParRcf3pkiDczW2RoE-e8DM6cFlf21kP4-hRh1-rz_PfU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJEiXLTewNLYWUIElKdOiD_6w7X16_gYdA_ojutyIeLCxib_1uvvoDPk41FgJDgBoTq668oujngMU7e-xSdPC9T0kWrpgVLQbemNiNS87b_qUDZ8MvwjVhxMllUKnzW39mQYoSuPthvMw",
+    "cid": "3328782198090004123",
+    "fid": "0x88061be0af34e3ff:0x2e3235c5c3cc769b",
+    "placeId": "ChIJ_-M0r-AbBogRm3bMw8U1Mi4"
+}

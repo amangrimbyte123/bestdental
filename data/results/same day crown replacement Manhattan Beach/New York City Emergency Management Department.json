@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "New York City Emergency Management Department",
+    "address": "165 Cadman Plaza E, Brooklyn, NY 11201",
+    "latitude": 40.699044199999996,
+    "longitude": -73.9893167,
+    "rating": 4.4,
+    "ratingCount": 11,
+    "type": "Government office",
+    "types": [
+        "Government office",
+        "Public safety office"
+    ],
+    "website": "http://www.nyc.gov/oem",
+    "phoneNumber": "(212) 639-9675",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1v_zZ2icGpTyDjNTqAD9QSdvpyaMtOzH20v8dM3wyXrOxGHteXsxj22ApFxjUJzP5kPvhCQ0cSRqukvXoSFNneS6aHaaQHk3EdDaXbFwvrXqdsj1OgPsovEY9L53I9W8h3GYR",
+    "cid": "9698634849806253581",
+    "fid": "0x89c25a367db24281:0x86987902a4ecfe0d",
+    "placeId": "ChIJgUKyfTZawokRDf7spAJ5mIY"
+}

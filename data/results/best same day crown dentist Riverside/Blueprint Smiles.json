@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Blueprint Smiles",
+    "address": "4062 Peachtree Rd NE Ste b 603, Atlanta, GA 30319",
+    "latitude": 33.8623931,
+    "longitude": -84.33912749999999,
+    "rating": 5,
+    "ratingCount": 11,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental school",
+        "Dentist",
+        "Denture care center"
+    ],
+    "website": "https://www.blueprintsmiles.com/",
+    "phoneNumber": "(678) 288-4928",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://blueprintsmiles.com/contact/",
+        "https://blueprint-smiles.breezy.hr/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnmGqI6VX38ZtZDnitzX2Tdiczt4o2x1hk_WqODrYk4vZEVHLEEGk5cP0fCh5vmtgzpEtZRWkAypgIrKUzmq-eNcJVDQ3N0NLlDOA-X9ITR8pVo8lk59MTrVSv2gPN1HEgsYEa",
+    "cid": "16768307074538652742",
+    "fid": "0x88f50f53b67eeff1:0xe8b4fe71268bc446",
+    "placeId": "ChIJ8e9-tlMP9YgRRsSLJnH-tOg"
+}

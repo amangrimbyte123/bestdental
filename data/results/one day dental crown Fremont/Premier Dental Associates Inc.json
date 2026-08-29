@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Premier Dental Associates Inc",
+    "address": "29001 Cedar Rd #550, Cleveland, OH 44124",
+    "latitude": 41.5022004,
+    "longitude": -81.4756927,
+    "rating": 4.8,
+    "ratingCount": 212,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://www.clevelanddentistohio.com/",
+    "phoneNumber": "(440) 461-1170",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://clevelanddentistohio.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrSaOsDfMEwdzBKbBVOqC_1_jtSsxeEjlGgEL1Lv2w-LMEahGOj6xBvYkHmmPq8iowZhFWqFDMSVy41_DXp_jLLbwyP9ZbjJ5pypGOWqING9BQk2oh9n0I-V7LosrrrQNtbE2eWw",
+    "cid": "4800750612399759270",
+    "fid": "0x8831024a4bf4528f:0x429fb13f1b539fa6",
+    "placeId": "ChIJj1L0S0oCMYgRpp9TGz-xn0I"
+}

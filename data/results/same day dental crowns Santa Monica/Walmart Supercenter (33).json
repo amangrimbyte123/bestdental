@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1972 Hwy 431, Boaz, AL 35957",
+    "latitude": 34.2147228,
+    "longitude": -86.153328,
+    "rating": 4.1,
+    "ratingCount": 3966,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/298-boaz-al/?veh=seo_loc",
+    "phoneNumber": "(256) 593-0195",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5nkcnKm1J9o5xLszLAjEwORO1w1hxEvGNdBaN5j7U846av3182dXzYf5qvm4zpEaUQfnRbO_iyWXrbgbs3xGSaNLqsKrxpYcgW0X-ShgdhoOowO2NwgbKbr9c2RUxrycesxtVpg",
+    "cid": "17281284987366349307",
+    "fid": "0x888a1b9795cd5357:0xefd37522c64319fb",
+    "placeId": "ChIJV1PNlZcbiogR-xlDxiJ10-8"
+}

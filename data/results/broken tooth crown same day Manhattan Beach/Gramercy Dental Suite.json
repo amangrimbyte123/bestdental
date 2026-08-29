@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "Gramercy Dental Suite",
+    "address": "201 E 17th St Ofc 1, New York, NY 10003",
+    "latitude": 40.7351956,
+    "longitude": -73.9853559,
+    "rating": 5,
+    "ratingCount": 282,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://gramercydentalsuite.com/",
+    "phoneNumber": "(347) 903-7277",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/gramercy-dental-suite-61554?LocIdent=124630&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt___6LeD9JF0yNsEkGTgdVPx-lo_4jd2aIcoC0ipi8lLirgImB-entity&rwg_token=AE37R_iyoeoVdzpO7bH5dSHrFJhAl9aoic4w8aZFjCOvf-smVNzgg4bVZahfNuPJRq1aFTB_ebIJQJfi2OpJzY5lKxR2k-yxv5hZuQdaUty1uvoxO6bbnl4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcez1p02wkkSHjamEZnjB1SF93NDHMgXfyTUnIcFgfNzaKavRPnFcVaFsC1qS9tVjvigKViMnr4qEfDCGeHpCitSIxDNRpN5oQ5qUpaG9JGlVvz5d9xvSKvo8_K9l4gOOXW7wo9g",
+    "cid": "15804583578902625059",
+    "fid": "0x89c2599f8507aaa7:0xdb5529075b767b23",
+    "placeId": "ChIJp6oHhZ9ZwokRI3t2WwcpVds"
+}

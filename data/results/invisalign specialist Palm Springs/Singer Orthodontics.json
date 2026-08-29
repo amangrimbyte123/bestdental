@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Singer Orthodontics",
+    "address": "5481 N University Dr #101, Coral Springs, FL 33067",
+    "latitude": 26.296564999999998,
+    "longitude": -80.24903859999999,
+    "rating": 4.9,
+    "ratingCount": 201,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.singersmiles.com/",
+    "phoneNumber": "(954) 757-6453",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://singersmiles.televox.west.com/office/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1GS7Wif8llfyVfO8ocsKXI_pLPltCzR_ioWVCAuMVYJwLOPU9yjHASo3FpSWyoZhwCiCWUm8urgAR6lVOL4yyv3MDKae_94cBXA78Pp75B4QKgdykJDBuiN0pOLWJEdBQKqKs",
+    "cid": "3096506340815015622",
+    "fid": "0x88d91ac180ccf239:0x2af9001c69060ec6",
+    "placeId": "ChIJOfLMgMEa2YgRxg4GaRwA-So"
+}

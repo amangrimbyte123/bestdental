@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Rhee Orthodontics",
+    "address": "125 Strawberry Hill Ave, Stamford, CT 06902",
+    "latitude": 41.0645081,
+    "longitude": -73.53258699999999,
+    "rating": 5,
+    "ratingCount": 57,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://galloisortho.com/",
+    "phoneNumber": "(203) 348-7571",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "1:30–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://galloisortho.com/request-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkK6hUbfhIxJVrmmokOTSwAdzMU0oiaw-8REkjYQQm4KrThdZagW5259QIonbo-yoH66coq_kNEm4kivf1CZq1m0OBjvCnk6qzNCif9SDdsiYWEkgGpQ5lTwlgMJ3cl4WUbl99tMKeHVDU",
+    "cid": "8018943102588190318",
+    "fid": "0x89c2a1bf804a69bf:0x6f490243ffd67e6e",
+    "placeId": "ChIJv2lKgL-hwokRbn7W_0MCSW8"
+}

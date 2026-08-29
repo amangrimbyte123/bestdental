@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Oceanside Dental Associates",
+    "address": "440 Humphrey St #1, Swampscott, MA 01907",
+    "latitude": 42.4679682,
+    "longitude": -70.9089108,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(781) 598-0040",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HJYY9R9iKWDwVQ4T9_doKw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=359.46307&pitch=0&thumbfov=100",
+    "cid": "14099270448471504915",
+    "fid": "0x89e36ca7f28cae01:0xc3aaabc5914e7813",
+    "placeId": "ChIJAa6M8qds44kRE3hOkcWrqsM"
+}

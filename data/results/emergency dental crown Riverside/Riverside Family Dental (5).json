@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Riverside Family Dental",
+    "address": "400 Central Ave, Dover, NH 03820",
+    "latitude": 43.1963419,
+    "longitude": -70.87455299999999,
+    "rating": 4.7,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(603) 749-6053",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3RmcC-jya9txbJ1alTV36gqEA6I11fXejOY6vNEcJWgREZtpxpAIVcKrDe1Lmy-VE5lribEBsLkp2n76InuBwdwtZ_9J0kOCXyMuw0gtIvtv4iwDQw7slkBGSqVqmjVHWZnDs",
+    "cid": "11511536698337442816",
+    "fid": "0x89e2971a8a5da3a3:0x9fc131a2eb46bc00",
+    "placeId": "ChIJo6NdihqX4okRALxG66IxwZ8"
+}

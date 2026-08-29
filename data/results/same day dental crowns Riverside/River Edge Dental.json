@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "River Edge Dental",
+    "address": "130 Kinderkamack Rd #303, River Edge, NJ 07661",
+    "latitude": 40.9122723,
+    "longitude": -74.03583139999999,
+    "rating": 4.9,
+    "ratingCount": 542,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.riveredgedental.com/",
+    "phoneNumber": "(201) 989-0178",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/riveredgedental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1mx-dDkoO0bEdfmxyJg77CEKjfCtgTmUoxfGQWfx9vYterWE8ty3xzOFsoOcgCfkaVAMGQrcEeEPqbLx8qNWj9OX2AdzWNusPkN78rQL97SdiBtypWRuU62Uhwww4HH3ZIzT3",
+    "cid": "8172419412412997816",
+    "fid": "0x89c2fa7a26ed80eb:0x716a4428006220b8",
+    "placeId": "ChIJ64DtJnr6wokRuCBiAChEanE"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Englewood Dental",
+    "address": "370 Grand Ave #200, Englewood, NJ 07631",
+    "latitude": 40.881088899999995,
+    "longitude": -73.97922729999999,
+    "rating": 4.9,
+    "ratingCount": 220,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.englewooddental.com/",
+    "phoneNumber": "(201) 871-3555",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltb6nhRXqS1BNQ33vYfeKYz0m5atwS1ko5YuUPNtA_cwLR1dgfTfWW07E34MvzCf_tdXy4W8loYRKYSrXxFRPvFSSkhVQ9ztK3o4o7bbawvpW-ma_58pksiVvV3NH4AEQhMxme",
+    "cid": "3324743651434531745",
+    "fid": "0x89c2f128ef742d2d:0x2e23dcbc58fd8ba1",
+    "placeId": "ChIJLS107yjxwokRoYv9WLzcIy4"
+}

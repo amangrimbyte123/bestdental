@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "New Port Richey Dentistry",
+    "address": "5153 Marine Pkwy, New Port Richey, FL 34652",
+    "latitude": 28.232506599999997,
+    "longitude": -82.7285426,
+    "rating": 4.8,
+    "ratingCount": 553,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency care service",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://mynewportricheydentistry.com/",
+    "phoneNumber": "(727) 777-4630",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mynewportricheydentistry.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkw1tRNm33cpT63z5pSGWshqbdyV8mM288aRWcDvyhjsKlyudYxSZ7al4gPm-1Nhl9_0JmlWbrcKrfRjl2P5J_7Qjf9sq-8M2vxOpi3q3rIy6wcThevhjO_IkOiW0SXQ5txSgpfGA",
+    "cid": "12727261139565617309",
+    "fid": "0x88c291dfae3b2a97:0xb0a050931371209d",
+    "placeId": "ChIJlyo7rt-RwogRnSBxE5NQoLA"
+}

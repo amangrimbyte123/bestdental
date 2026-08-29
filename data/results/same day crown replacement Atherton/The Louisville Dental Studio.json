@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "The Louisville Dental Studio",
+    "address": "10212 Westport Rd, Louisville, KY 40241",
+    "latitude": 38.292522399999996,
+    "longitude": -85.5612106,
+    "rating": 4.9,
+    "ratingCount": 62,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "http://www.theloudentalstudio.com/",
+    "phoneNumber": "(502) 426-1022",
+    "openingHours": {
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJ6l6Wsk1fNvZYziN3dvPID2M0PN24sejWAmcihNKbK8I36ZOlFuRlUrEVURGF22IUV8GP1I002mMHO1_wsXcW31CgsGzQj70GIX2vg6W-iF_9LBHEWQwSGSsagHZmQvkeovEXATwmBAA",
+    "cid": "15538032754174055450",
+    "fid": "0x88699f00580007e9:0xd7a22e7744edd41a",
+    "placeId": "ChIJ6QcAWACfaYgRGtTtRHcuotc"
+}

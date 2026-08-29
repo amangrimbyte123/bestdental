@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "Mimosa Grill",
+    "address": "327 S Tryon St, Charlotte, NC 28202, United States",
+    "latitude": 35.224836599999996,
+    "longitude": -80.8455802,
+    "rating": 4.2,
+    "ratingCount": 1298,
+    "priceLevel": "$20–30",
+    "type": "Grill",
+    "types": [
+        "Grill",
+        "Restaurant"
+    ],
+    "website": "https://mimosagrill.com/",
+    "phoneNumber": "+1 704-343-0700",
+    "description": "New American fare with a Southern accent served in a stylish, contemporary setting.",
+    "openingHours": {
+        "Tuesday": "11 am–9 pm",
+        "Wednesday": "11 am–9 pm",
+        "Thursday": "11 am–9 pm",
+        "Friday": "11 am–9 pm",
+        "Saturday": "11 am–2 pm, 5–9 pm",
+        "Sunday": "11 am–2 pm",
+        "Monday": "11 am–9 pm"
+    },
+    "bookingLinks": [
+        "https://resy.com/cities/charlotte-nc/venues/mimosa-grill?rwg_token=AE37R_gyjmVcdRZXR25gROdOfV_tqKbRnF1JcOU3xnIGaMj25D4RTPG8tu6QzgHTR6G-f-VIl-35fHXT6Xj8vOY1PK0oVZ1aJQ%3D%3D",
+        "https://party-request.tripleseat.com/venues/X5MzpD4f/?rwg_token=AE37R_hzmMGs-YlhrF_q8WwzXSEPFCUOo2QSi1eggsAqaM4zCafy-85B6I3g1m0Jxm6Gi5lOKXHbRQ0ncGcNU2mAD6siXD6n3g%3D%3D",
+        "https://www.google.com/maps/reserve/v/dine/c/A77t1KjMsdY?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKnTYsNUI-ZmAy7zBGwcOSazjHpLagVDMfGOk6sqbBeKayjQ0EnV2saWyE4-gjnX_km8Ros2DYNhxcO90nfQYE54ay-bimfRjA4tt5bR6ZvtQIeFH9nG_qJpJ-HmyRlKhDmXhi",
+    "cid": "14458552959794463096",
+    "fid": "0x8856a028d2b53be1:0xc8a7194feeb8c178",
+    "placeId": "ChIJ4Tu10iigVogReMG47k8Zp8g"
+}

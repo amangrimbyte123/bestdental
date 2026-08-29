@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Northbrook Dentistry- Dr. David Turok & Dr. Emily Zall",
+    "address": "1500 Shermer Rd #123, Northbrook, IL 60062",
+    "latitude": 42.1255161,
+    "longitude": -87.8295983,
+    "rating": 5,
+    "ratingCount": 522,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.northbrookdentistry.com/",
+    "phoneNumber": "(847) 498-4555",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/northbrook-dentistry?lid=124155&rwg_token=AE37R_i5h1ksIZzWNF0sYQ2M0Bt8RdD0amgmu7RpLnK-RiC-RngROzOi41JGTi1ydq5Vr4-XGc6adaWhCW6gP3xEi-5JQsDdLA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnw7ukqRUTNmRiGCn6RNlrhsNIgB1GXazHQdWulSPIFXq7rSe8vMZ4M8Aews-OYhQYVDEmUCkdvDBvVm0AulOXsiATTKkmvIscwus1Mtw-AvzCZpQwqFWeFxD7q32EvfHmOVOwa",
+    "cid": "5011911981278112738",
+    "fid": "0x880fc73a3e9c6feb:0x458de364899b2be2",
+    "placeId": "ChIJ62-cPjrHD4gR4iubiWTjjUU"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Rock & Brews",
+    "address": "6897 S Semoran Blvd, Orlando, FL 32822",
+    "latitude": 28.4637,
+    "longitude": -81.3086806,
+    "rating": 4.5,
+    "ratingCount": 6225,
+    "priceLevel": "$20–30",
+    "type": "American restaurant",
+    "types": [
+        "American restaurant",
+        "Bar & grill",
+        "Sports bar"
+    ],
+    "website": "https://www.rockandbrews.com/orlando",
+    "phoneNumber": "(407) 367-2840",
+    "openingHours": {
+        "Tuesday": "11 AM–11 PM",
+        "Wednesday": "11 AM–11 PM",
+        "Thursday": "11 AM–11 PM",
+        "Friday": "11 AM–1 AM",
+        "Saturday": "11 AM–1 AM",
+        "Sunday": "11 AM–10:30 PM",
+        "Monday": "11 AM–11 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/1376569?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/AXO4s4ZN4gE?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgoANBBvlCHtnuS8HoUh2-1vqIaVlemmCo-BVub_1bopKhLrioNHSFXQpON2cgMVK3cilpGAbY2Q0Sd906KK2quQbSXZ-4LMI6N4hTRrOMKaxK4o4ZCclR39ob-FL1FzUrdR2X",
+    "cid": "17984152085034644695",
+    "fid": "0x88e76372a5bb63db:0xf9948b09871734d7",
+    "placeId": "ChIJ22O7pXJj54gR1zQXhwmLlPk"
+}

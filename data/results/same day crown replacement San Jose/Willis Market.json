@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Willis Market",
+    "address": "10079 Willis Rd, Willis, MI 48191",
+    "latitude": 42.1584746,
+    "longitude": -83.5598303,
+    "rating": 4.6,
+    "ratingCount": 245,
+    "type": "Liquor store",
+    "types": [
+        "Liquor store"
+    ],
+    "phoneNumber": "(734) 461-1313",
+    "openingHours": {
+        "Tuesday": "9 AM–10 PM",
+        "Wednesday": "9 AM–10 PM",
+        "Thursday": "9 AM–10 PM",
+        "Friday": "9 AM–11 PM",
+        "Saturday": "9 AM–11 PM",
+        "Sunday": "11 AM–10 PM",
+        "Monday": "9 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEryUsDCzxy4G6SZH1a5dUebSwyTYjEBx1F2sMALf4MaeNDDAZZmjIdm0-bEVOl08iZGe5dwKwJNB1rIUqqbDxSKxhfIHDFE7U99JY6HkI-XnjtgKIasHLnSU9xzu8SmDoln2F",
+    "cid": "1343221091900094736",
+    "fid": "0x883b58e61acb69db:0x12a4147765847910",
+    "placeId": "ChIJ22nLGuZYO4gREHmEZXcUpBI"
+}

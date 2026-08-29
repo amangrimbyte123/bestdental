@@ -1,0 +1,39 @@
+{
+    "position": 5,
+    "title": "Greenberg Dental & Orthodontics",
+    "address": "3338 US-19, Holiday, FL 34691",
+    "latitude": 28.2079052,
+    "longitude": -82.73795129999999,
+    "rating": 4.7,
+    "ratingCount": 532,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenbergdental.com/offices/holiday",
+    "phoneNumber": "(727) 359-0371",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenbergdental.com/appointments/?office=Holiday"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnh7z1DY6FT1c0tMwQv5e7RqMQHLkAOVyPke-cK1mUG81Rj303gLkFHeKBb5eRIim3G7ytwe6va6UW8BcROLclmn5So3G5ZwvLum6Yi2GIgE4HpuF-8JDN-vrN6XLhXCbbW_Gxrbw",
+    "cid": "8960563673436469275",
+    "fid": "0x88c28e038b580bc7:0x7c5a512f9673381b",
+    "placeId": "ChIJxwtYiwOOwogRGzhzli9RWnw"
+}

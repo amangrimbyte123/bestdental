@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "North Appleton Dentistry",
+    "address": "3521 Commerce Ct, Appleton, WI 54911",
+    "latitude": 44.2964699,
+    "longitude": -88.3769232,
+    "rating": 4.8,
+    "ratingCount": 125,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.northappletondentistry.com/",
+    "phoneNumber": "(920) 734-7730",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.northappletondentistry.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVgTc_tcLOY8pZJpxji06B4CZy3k9mnmxGPuQHaSZ799q_jtnbB7E2f4Mtt6YuayJi8c7yNpABWUZEtRsSVG-mxdXebapqkYnBpK92vt0gQMNDKXnoUrrMg9cx74jgmZnl-5C_ow",
+    "cid": "18079046670984979102",
+    "fid": "0x8803b16c71e9902f:0xfae5ad290dc4a29e",
+    "placeId": "ChIJL5DpcWyxA4gRnqLEDSmt5fo"
+}

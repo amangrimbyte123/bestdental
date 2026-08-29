@@ -1,0 +1,24 @@
+{
+    "position": 18,
+    "title": "Casa",
+    "latitude": 17.5369664,
+    "longitude": -94.9528524,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Service establishment"
+    ],
+    "phoneNumber": "+52 918 124 5425",
+    "openingHours": {
+        "Thursday": "3–6 am, 9 am–2 am",
+        "Friday": "3–6 am, 9 am–2 pm",
+        "Saturday": "9:30 am–2 pm",
+        "Sunday": "Closed",
+        "Monday": "9 am–2 pm, 3–6 pm",
+        "Tuesday": "3–6 am, 9 am–2 am",
+        "Wednesday": "3–6 am, 9 am–2 am"
+    },
+    "cid": "8799766212494507749",
+    "fid": "0xabb42fa177545a7d:0x7a1f0cbf42383ee5",
+    "placeId": "ChIJfVpUd6EvtKsR5T44Qr8MH3o"
+}

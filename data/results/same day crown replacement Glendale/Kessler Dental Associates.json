@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Kessler Dental Associates",
+    "address": "1150 Valley Forge Rd #101, Phoenixville, PA 19460",
+    "latitude": 40.1179676,
+    "longitude": -75.489267,
+    "rating": 4.9,
+    "ratingCount": 471,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://kesslerfamilydental.com/",
+    "phoneNumber": "(610) 933-3342",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/axler-kessler-dental-associates",
+        "https://nexhealth.info/book/appt/axler-kessler-dental-associates?lid=487&rwg_token=AE37R_gSTnVLnLSofqvaILCgmAbKNbX3AiYGZjp99zGqwojY5hOaZFn3usiFKHi3-CHbPBIzCYJHX-OQ7Qv6TFjUq0jYWOo70w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHtFoFbkbJ5QJF2Uc-6joouO_YEaxjN0zy8dOACRh3AD1ycziy5lk8IAZc0zmMGSDTb1XRegL2S07K-EPPW2atKUlugF8ndgk02jUeul7-8c_5HWwQZJtQ_Mc17Y_MQmApAWGg",
+    "cid": "353999836344224072",
+    "fid": "0x89c692292211b07d:0x4e9a8f9bfd80948",
+    "placeId": "ChIJfbARIimSxokRSAnYv_mo6QQ"
+}

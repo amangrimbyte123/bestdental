@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Abercorn Dental",
+    "address": "1310 Abercorn St, Savannah, GA 31401",
+    "latitude": 32.062308,
+    "longitude": -81.0955437,
+    "rating": 4.8,
+    "ratingCount": 276,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Medical spa"
+    ],
+    "website": "http://www.abercorndental.com/",
+    "phoneNumber": "(912) 234-0789",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFGXk97P_BjWsFmAqoMRVXvXZWdznH-uF1431sT2sPd9lv6w_KLNb4H_IVZ3dvdVt6r0QEAWyegW5_wXE3AD-_on5o0OZ-4Dbu2x55Yd_g2fDF4oqFPCA8xRz09UT-tLuhBEqwUK_6klvC",
+    "cid": "961773172748630902",
+    "fid": "0x88fb9e15a3f4e985:0xd58e79adc2ebb76",
+    "placeId": "ChIJhen0oxWe-4gRdrsu3JrnWA0"
+}

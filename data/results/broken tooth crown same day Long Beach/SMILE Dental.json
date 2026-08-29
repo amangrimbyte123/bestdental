@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "SMILE Dental",
+    "address": "9500 Bonita Beach Rd SE #301, Bonita Springs, FL 34135",
+    "latitude": 26.331171599999998,
+    "longitude": -81.79447929999999,
+    "rating": 4.4,
+    "ratingCount": 121,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.smiledentalbonita.com/",
+    "phoneNumber": "(239) 319-2440",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smiledentalbonita.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnEB55Q45iHL3w1HAqIevpPg2AmCxMtSrFazW0TPJVhRBTeowjtBn0LXyVEjxEzUp70EqgPbW66DoPdr_3EmM_GPYjFiCiLdVQByUc01OFxSDcrTihOrR5BHYKJNhfkM1KJlo",
+    "cid": "4638481074409331675",
+    "fid": "0x88db199c0564d253:0x405f31f6218a5bdb",
+    "placeId": "ChIJU9JkBZwZ24gR21uKIfYxX0A"
+}

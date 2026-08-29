@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1400 County Rd 64, Horseheads, NY 14845",
+    "latitude": 42.1567722,
+    "longitude": -76.8541827,
+    "rating": 3.9,
+    "ratingCount": 3865,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1976-horseheads-ny/?veh=seo_loc",
+    "phoneNumber": "(607) 739-1714",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDoHkEIH2WFnTBFxirT7zHeLZ9T0q13tZ6x-_ZzufuidNc-XwrOixDup0E8KmmPis21PDThUe5jaahx19kLxJciip3XsNxaQSQbKZ2WcZCCOQb8DbZX6BdmtQ-NbnncIPqT-Y",
+    "cid": "5893136822247760929",
+    "fid": "0x89d041a4b3d210cb:0x51c8a0b776da2421",
+    "placeId": "ChIJyxDSs6RB0IkRISTadregyFE"
+}

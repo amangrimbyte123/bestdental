@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Norwich Dental",
+    "address": "32 South Court St E, Norwich, ON N0J 1P0, Canada",
+    "latitude": 42.990835399999995,
+    "longitude": -80.5931536,
+    "rating": 4.1,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://norwichdental.ca/",
+    "phoneNumber": "+1 519-863-2639",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NAVb6ZRohgLkE5HF6PVFPw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=130.14363&pitch=0&thumbfov=100",
+    "cid": "6258425438674360428",
+    "fid": "0x882c3ae2a72078cb:0x56da64c72574186c",
+    "placeId": "ChIJy3ggp-I6LIgRbBh0Jcdk2lY"
+}

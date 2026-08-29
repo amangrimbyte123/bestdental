@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Whole Foods Market",
+    "address": "4 Union Sq E, New York, NY 10003",
+    "latitude": 40.7346935,
+    "longitude": -73.9912519,
+    "rating": 4.2,
+    "ratingCount": 5415,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Deli",
+        "Fresh food market",
+        "Grocery delivery service",
+        "Health food store",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.wholefoodsmarket.com/stores/unionsquare?utm_source=google&utm_medium=organic&utm_campaign=listings",
+    "phoneNumber": "(212) 673-5388",
+    "description": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPGO6BBzNUpfK-ROUS1UGg30TopkEi8KyWfpRa2tl6wQUIIFcLKvtShy4AoStmqQj7cblA_FzqhXgnR6wtXWKo3xc9FWetzgFhUvbIsLBteHJLe0iMiExqA6YnIBudnRx9wcZ1Z9bVVS2H",
+    "cid": "13317258891087985357",
+    "fid": "0x89c25998f7609195:0xb8d0686751363acd",
+    "placeId": "ChIJlZFg95hZwokRzTo2UWdo0Lg"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Kimps Ace Hardware",
+    "address": "2548 Glendale Ave, Green Bay, WI 54313",
+    "latitude": 44.565250999999996,
+    "longitude": -88.081704,
+    "rating": 4.6,
+    "ratingCount": 813,
+    "type": "Hardware store",
+    "types": [
+        "Hardware store",
+        "Home improvement store",
+        "Lawn equipment rental service",
+        "Lawn mower repair service",
+        "Lawn mower store",
+        "Paint store",
+        "Party equipment rental service",
+        "Tool store"
+    ],
+    "website": "https://kimpshardware.com/",
+    "phoneNumber": "(920) 434-1079",
+    "description": "Hardware store stocking household tools, garden supplies, home decor & more.",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–7 PM",
+        "Friday": "7:30 AM–7 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "9:30 AM–4 PM",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluWf9w8jRv4xWItsgAB__drvckLHzK1K0o5x3fBfjJPGM7MO1HBPRr_TTpxVXHI6rC8aNYzHcn8vtm02Ef8rbovp0CAr8Q3K7vWEpoy-T6x6wYpHBCpqN3zD_0liB5ddyN9-g",
+    "cid": "6316219392261660825",
+    "fid": "0x8802f0d101b4c775:0x57a7b8128f30a099",
+    "placeId": "ChIJdce0AdHwAogRmaAwjxK4p1c"
+}

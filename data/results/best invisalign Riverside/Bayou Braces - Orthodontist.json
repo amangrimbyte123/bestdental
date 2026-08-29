@@ -1,0 +1,34 @@
+{
+    "position": 14,
+    "title": "Bayou Braces - Orthodontist",
+    "address": "10980 I-10 Service Rd, New Orleans, LA 70128",
+    "latitude": 30.041127799999998,
+    "longitude": -89.96862139999999,
+    "rating": 4.5,
+    "ratingCount": 500,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.bayoubraces.com/",
+    "phoneNumber": "(504) 427-2237",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bayoubraces.com/lp/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYP3K8450dKx21P1pfgQvv-v-4NUyJuPs8752NK_J8w21tb133lwILFHFMpcQmxyQipYuk7-oE02wuLbdmdeJ6QMvjNBOxyL7ztbU7-srpU6mFjU-BPnMiBVJMJNNsZ8XkVgDCK_QZNOBg",
+    "cid": "14855799308529896772",
+    "fid": "0x8620a8597edf3813:0xce2a66c2ff6b0d44",
+    "placeId": "ChIJEzjfflmoIIYRRA1r_8JmKs4"
+}

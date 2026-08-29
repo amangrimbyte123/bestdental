@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Thai Orthodontics",
+    "address": "4166 Hoover Rd, Grove City, OH 43123",
+    "latitude": 39.8783202,
+    "longitude": -83.0692076,
+    "rating": 5,
+    "ratingCount": 180,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.thaiortho.com/grove-city-office/",
+    "phoneNumber": "(614) 808-8548",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://forms.formlync.com/thaiortho/registeriec"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnoLDAm-bBLjrlVBnAkCS1_pW4_OlIeqK5V7SCXCgWkNStY-Yl9NgBlLIMAyAWIxXXqoN4lvdt4Ta-u8E_nCt_H8h0k8Z3vml-TmjyqjC_0n09mNjLLb23txDHlWff6r-EO_gl193W6hj4",
+    "cid": "7152471289159578494",
+    "fid": "0x883884c86d46a373:0x6342aebdf889737e",
+    "placeId": "ChIJc6NGbciEOIgRfnOJ-L2uQmM"
+}

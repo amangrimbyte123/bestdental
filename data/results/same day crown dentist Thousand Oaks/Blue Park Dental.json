@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Blue Park Dental",
+    "address": "5470 Post Oak Blvd Unit 1, Wesley Chapel, FL 33544",
+    "latitude": 28.2361257,
+    "longitude": -82.3693844,
+    "rating": 4.9,
+    "ratingCount": 343,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.blueparkdental.com/",
+    "phoneNumber": "(813) 742-6227",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://blueparkdental.meetkasper.com/schedule-appointment?rwg_token=AE37R_j3d4IjZok6Q5OE5tVb9OWCiBVavoSA9uE7hWaYY78WhWDSK54__6mMbu7Xb1DjaZyhYSUtZmpwPCLSH1AWCHLxXM690uE_cdqyF20-ZU0mSLkvrq8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGeVjv28cncA4Rjmv1Q_on1JnbW6gMa0-qg35HoSJ12P2_eoy1tNn7ASffj-KXNyATQpZU1DfNCibOroZJVDKjPy7ZtHBAalvwXg_Tgn9ygtWAkB5zk4nynecnXZlIKMtUEufVgIb-0kqt",
+    "cid": "16436158017599688874",
+    "fid": "0x88c2b121268a1d15:0xe418f6a26f37d0aa",
+    "placeId": "ChIJFR2KJiGxwogRqtA3b6L2GOQ"
+}

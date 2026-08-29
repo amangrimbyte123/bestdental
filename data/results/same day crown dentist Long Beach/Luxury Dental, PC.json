@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Luxury Dental, PC",
+    "address": "2442 Ocean Ave, Brooklyn, NY 11229",
+    "latitude": 40.602091099999996,
+    "longitude": -73.952186,
+    "rating": 4.3,
+    "ratingCount": 91,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental insurance agency",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.brooklynluxurydental.com/",
+    "phoneNumber": "(718) 648-6969",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIF7iPKBHcjR5zcsAySs8FzxECSjeIq38wgDAbbMTPddsc26yvGknbw4VlovWeTF9bssrTIZ5DRRTo9_wKMyXgAsAUOfnduY_h9TPf2V8Ob_DYsKCJZirMaS8sw7z8uyUIBDUUA-WJHzvO",
+    "cid": "11455746539043861718",
+    "fid": "0x89c245f54f2e24ef:0x9efafcc8389eb4d6",
+    "placeId": "ChIJ7yQuT_VFwokR1rSeOMj8-p4"
+}

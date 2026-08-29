@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "5301 S 76th St, Greendale, WI 53129",
+    "latitude": 42.9478187,
+    "longitude": -88.01049929999999,
+    "rating": 3.9,
+    "ratingCount": 3461,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5668-greendale-wi/?veh=seo_loc",
+    "phoneNumber": "(414) 978-9016",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_cAroWccdWmSlUVKRFxF54Xp0YXVc0UnCwfFzpzqTtFbjQIG3OLNRMzVPWixZHAybjBjTNZMMVQb4ls4_Q3oGDKXaBP4l9waODehsMsQvMK9FTVyVnzH4R1Dfkn-nNkV5biOh8w",
+    "cid": "12155891261356944806",
+    "fid": "0x880511df3db55bbf:0xa8b266b29174ada6",
+    "placeId": "ChIJv1u1Pd8RBYgRpq10kbJmsqg"
+}

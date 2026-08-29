@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "150 Harrison Ave, Kearny, NJ 07032",
+    "latitude": 40.7475887,
+    "longitude": -74.1375757,
+    "rating": 4.1,
+    "ratingCount": 19545,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5447-kearny-nj/?veh=seo_loc",
+    "phoneNumber": "(201) 955-0280",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIYpBgO7xQWmuZNhlA3b5_Rk8TrSSAg7pU0p3wK4KIka2dslvdAgmU2tpiLgjUhnFT0_kwTQJ2ZWwYPj5tbtfC-OtB8hCFffhj-dQAQajFaszbjGz33OPcXhEl8GwP7IZvOCjfSiXITeBD",
+    "cid": "11827868868072876917",
+    "fid": "0x89c2541023959b43:0xa42508119b62ab75",
+    "placeId": "ChIJQ5uVIxBUwokRdatimxEIJaQ"
+}

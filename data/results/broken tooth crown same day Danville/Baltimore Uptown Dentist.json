@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Baltimore Uptown Dentist",
+    "address": "3900 N Charles St Ste 112, Baltimore, MD 21218",
+    "latitude": 39.3367691,
+    "longitude": -76.61870569999999,
+    "rating": 4.9,
+    "ratingCount": 862,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://baltimoreuptowndentist.com/",
+    "phoneNumber": "(410) 235-1233",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrxccjFER8n9Q1d3heJvANMRv1XvvPrj7xgDoQXzdkXz8c6QqfD3eJdMXTu6LsUuPi_WlXQp-5eHLcLLiAqnsMbsDLAhqsOEQdDXa6KeDpn1UizRM7OlhG29UAVzwe8BJ89jJ8NA",
+    "cid": "10055226065046849962",
+    "fid": "0x89c805227b104507:0x8b8b56d4cf5dc9aa",
+    "placeId": "ChIJB0UQeyIFyIkRqsldz9RWi4s"
+}

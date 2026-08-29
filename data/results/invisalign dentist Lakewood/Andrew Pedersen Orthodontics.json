@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Andrew Pedersen Orthodontics",
+    "address": "1589 Carlisle Rd, York, PA 17408",
+    "latitude": 39.9697726,
+    "longitude": -76.7802395,
+    "rating": 5,
+    "ratingCount": 161,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://pedersenorthodontics.com/",
+    "phoneNumber": "(717) 764-3854",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://pedersenorthodontics.com/free-consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJBEV944lX9VYJ740HJadZt84UmSKEvPvPQ0cWkiUUa3Kx-gUGOFhcYomMnltHVi3UTCuUyne7QHMDGtIeNMwTVyEGS5e36LhOohpfzuj2LJes-vaUEHxZCBysA08XGIEDUOoyaKmRdBrD",
+    "cid": "3168769173396327505",
+    "fid": "0x89c88c89d0dd0f31:0x2bf9bac63b7f0c51",
+    "placeId": "ChIJMQ_d0ImMyIkRUQx_O8a6-Ss"
+}

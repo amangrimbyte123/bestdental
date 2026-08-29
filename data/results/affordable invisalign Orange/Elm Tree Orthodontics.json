@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Elm Tree Orthodontics",
+    "address": "2989 Dixwell Ave Suite 1, Hamden, CT 06518",
+    "latitude": 41.3829689,
+    "longitude": -72.9008687,
+    "rating": 5,
+    "ratingCount": 551,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.elmtreeorthodontics.com/",
+    "phoneNumber": "(203) 281-1022",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://elmtreeorthodontics.com/free-consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqnQwgaFQxf6am5C1mYEPQtWgOWP_RWoH9rnDczYh57TU1jv-IYblNoBEcODFEjpxMfbPzsTm_6zqw9MfJo5JSywQP2iajZf2FZpmH6787fFSWt0-rbirC64Wb4NSlGbYlGCpe0KxshRQe",
+    "cid": "14879852752814475257",
+    "fid": "0x89e7da81b3c0bd13:0xce7fdb3de9a007f9",
+    "placeId": "ChIJE73As4Ha54kR-Qeg6T3bf84"
+}

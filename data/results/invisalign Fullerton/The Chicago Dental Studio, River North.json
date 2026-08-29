@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "The Chicago Dental Studio, River North",
+    "address": "443 W Huron St, Chicago, IL 60654",
+    "latitude": 41.8946131,
+    "longitude": -87.6402363,
+    "rating": 4.9,
+    "ratingCount": 750,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "https://thechicagodentalstudio.com/chicago-river-north/",
+    "phoneNumber": "(312) 267-1917",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/the-chicago-dental-studio?lid=155185",
+        "https://nexhealth.info/book/appt/the-chicago-dental-studio?lid=155185&rwg_token=AE37R_jrNp9wd4Ho8jrxY0rJgySj8miWbTQlMnMWOq48uh6GyHBZw8vWlKLs7EEuVDlnD829iMZ1s1LThIApO1k28SdDxFynCw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXb52dWwtIYj5z4eZ7J-ug6xxkaU7wtGxpBLrMNw8KdxpEJkWW2sZeCwgPy8gA6aJlJ49sapCqjsekjBDC0H4OMRc2De0Uy7JSZZC1HA82O9xZvsQ2_FDM4UzpRtqJCLLPmTKJ0A",
+    "cid": "11261346123242548841",
+    "fid": "0x880e2ccabcacd485:0x9c4856a248982e69",
+    "placeId": "ChIJhdSsvMosDogRaS6YSKJWSJw"
+}

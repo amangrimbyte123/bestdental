@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Watford Dental Office",
+    "address": "536 Simcoe St, Watford, ON N0M 2S0, Canada",
+    "latitude": 42.950527099999995,
+    "longitude": -81.8786926,
+    "rating": 4.9,
+    "ratingCount": 77,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.watforddentaloffice.ca/",
+    "phoneNumber": "+1 519-876-2403",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.watforddentaloffice.ca/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfeQNXV6Dalpc8nDWCOqw6oFhIBpnzlNxR6C1lRyF7DyA-5XUD6C7zFbcHXD7GIdC9g1sc0n2qASzrWjE9z3G78Lg6VsidpEx8ttltov1wyEvBweQHhr3x8-uuhIZfCHBXGw",
+    "cid": "5693195465747684850",
+    "fid": "0x882f74ba403f41a7:0x4f024b1cbcc15df2",
+    "placeId": "ChIJp0E_QLp0L4gR8l3BvBxLAk8"
+}

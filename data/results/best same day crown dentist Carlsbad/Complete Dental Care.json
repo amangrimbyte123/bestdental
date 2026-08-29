@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Complete Dental Care",
+    "address": "3727 Rosewood Dr, Columbia, SC 29205",
+    "latitude": 33.9881287,
+    "longitude": -80.9892398,
+    "rating": 4.9,
+    "ratingCount": 138,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental laboratory",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "https://completedentalcarecolumbia.com/",
+    "phoneNumber": "(803) 771-7695",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://completedentalcarecolumbia.com/book",
+        "https://d1.patientconnect365.com/Portal/Index/1df33254f1de466baea33d7b50dcac2f/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZJ6A-66wJomfFKYzWDQjQw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=57.53494&pitch=0&thumbfov=100",
+    "cid": "16404920831156161150",
+    "fid": "0x88f8baa7b86a26bd:0xe3a9fc9435780a7e",
+    "placeId": "ChIJvSZquKe6-IgRfgp4NZT8qeM"
+}

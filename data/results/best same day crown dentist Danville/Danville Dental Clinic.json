@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Danville Dental Clinic",
+    "address": "2166 E Main St, Danville, IN 46122",
+    "latitude": 39.762060999999996,
+    "longitude": -86.482219,
+    "rating": 4.9,
+    "ratingCount": 58,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.danvilledentalclinic.com/",
+    "phoneNumber": "(317) 745-7711",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlow-TUO983AozBSTnmtrR2k6ryvXLUiPOs5uBhWdQcqGbQYVoobbfLIa-aH0Fh-NoGQ3XYsJKCgcDFEXNLNz1x_9LaSq0OLtZ3-SHOJjLXLibrDBlesp-rscrDjWBQQodi3j243w",
+    "cid": "16304933246041929777",
+    "fid": "0x886cba0a5eb95147:0xe246c26668c93831",
+    "placeId": "ChIJR1G5Xgq6bIgRMTjJaGbCRuI"
+}

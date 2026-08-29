@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Dental House of Wellington",
+    "address": "12012 S Shore Blvd #211, Wellington, FL 33414",
+    "latitude": 26.651496599999998,
+    "longitude": -80.23687,
+    "rating": 4.9,
+    "ratingCount": 345,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dentalhouseofwellington.com/",
+    "phoneNumber": "(561) 721-9777",
+    "openingHours": {
+        "Thursday": "9:30 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5 PM",
+        "Tuesday": "9:30 AM–5 PM",
+        "Wednesday": "9:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmOy7ogtQ70qTdZRPl6qlUfjXOgDtyQj9fI4-hvOLJFuPw3jnRc5eufdGHjPH7XuUg-bBLvMVH1kKhZnjTgcd3RioDHmxcFIUk0L29GDUY8q8a9xcRwmdrj57u19r-d8lADfTK",
+    "cid": "135738193862410493",
+    "fid": "0x88d92f80c074bc79:0x1e23d2b0b9f40fd",
+    "placeId": "ChIJebx0wIAv2YgR_UCfCys94gE"
+}

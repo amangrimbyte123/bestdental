@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "3575 NJ-66, Neptune Township, NJ 07753",
+    "latitude": 40.224999,
+    "longitude": -74.0852701,
+    "rating": 3.9,
+    "ratingCount": 5709,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5142-neptune-nj/?veh=seo_loc",
+    "phoneNumber": "(732) 922-8084",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntVKhbS3v_lnuzCM1M0w8MCirxHE9cr5dub6wY9Lj2PZ4AUl2PdswjQIounYq88AzvFANRMfOcX9OcglbzIey3XCCBjjRO_HnZ0hRBT0MC9qWw-z8anaOo74jov_aj-F-Trd0E9tJprGIl",
+    "cid": "7239508512668435114",
+    "fid": "0x89c2291cbf9d03a7:0x6477e6a2be04c2aa",
+    "placeId": "ChIJpwOdvxwpwokRqsIEvqLmd2Q"
+}

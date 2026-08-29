@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Complete Dental Care",
+    "address": "165 Bedford St #2, Burlington, MA 01803",
+    "latitude": 42.5015376,
+    "longitude": -71.2315911,
+    "rating": 4.9,
+    "ratingCount": 196,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.completedentalcarema.com/",
+    "phoneNumber": "(781) 678-7600",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–7 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.completedentalcarema.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlGd46K-isE0rHkFLuXfeLwiWv5nSDyE99AT6rcnfTIr2V1p4mZb6Z-fAoz578027fQ-g6bfqeOsVEfNSLujqqzfg5jk42WC4Vfl9JZHqVu0hrRR40arfy0vqvzjeJ3aYeogTwIA",
+    "cid": "9943273966999787172",
+    "fid": "0x89e39faef3a858e3:0x89fd9afdc36956a4",
+    "placeId": "ChIJ41io866f44kRpFZpw_2a_Yk"
+}

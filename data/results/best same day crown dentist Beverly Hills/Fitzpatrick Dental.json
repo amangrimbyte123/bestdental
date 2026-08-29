@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Fitzpatrick Dental",
+    "address": "4560 W 103rd St, Oak Lawn, IL 60453",
+    "latitude": 41.7059399,
+    "longitude": -87.7351456,
+    "rating": 4.9,
+    "ratingCount": 28,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Periodontist"
+    ],
+    "website": "https://www.fitzdental.com/",
+    "phoneNumber": "(708) 422-6116",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "10:30 AM–6 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.fitzdental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjgQLUUMUi3KnjSxCdRI5L8PoVNMFhKj6ZDtkYUmTIgE-jkYER71e2qjphxBBKGJA61KHzHQAZZ74IDyrrsSbz7oSpXiIcdY1U3V-8_LprMnEfrHjzyr4A9YTe8PP6AadkAonv",
+    "cid": "4412299399292041342",
+    "fid": "0x880e3af8f6d8e53f:0x3d3ba2ed2178b87e",
+    "placeId": "ChIJP-XY9vg6DogRfrh4Ie2iOz0"
+}

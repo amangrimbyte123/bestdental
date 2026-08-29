@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Hosek Dentistry",
+    "address": "1357 N Great Neck Rd #101, Virginia Beach, VA 23454",
+    "latitude": 36.8774157,
+    "longitude": -76.0414802,
+    "rating": 5,
+    "ratingCount": 848,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://hosekdentistry.com/",
+    "phoneNumber": "(757) 481-5900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVIjAxHBDygTjnho6FawNwxZGljZk8bwvjEKQa7inQGs_73pK2xWA2gIkNuxpS0MBs2052b9lghIFBiseq282LIbVEOSLaXkd0N2lOHbBTkTRbR2-27izrxpuN-zsguu8X3e2VoqFgQGE",
+    "cid": "7126638669177875849",
+    "fid": "0x89baeb75072fd401:0x62e6e81c6ee8ed89",
+    "placeId": "ChIJAdQvB3XruokRie3obhzo5mI"
+}

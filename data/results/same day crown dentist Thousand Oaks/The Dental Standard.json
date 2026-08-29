@@ -1,0 +1,40 @@
+{
+    "position": 7,
+    "title": "The Dental Standard",
+    "address": "1545 W North Ave, Chicago, IL 60642",
+    "latitude": 41.9105254,
+    "longitude": -87.6667715,
+    "rating": 4.9,
+    "ratingCount": 261,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Medical spa",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://thedentalstandard.com/",
+    "phoneNumber": "(312) 584-0355",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/online-schedule/index.html?realm=thedentalstandard&univers=com&utm_source=local&utm_medium=organic&utm_campaign=gmb"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqM4dBhvUpBWEs4Qdzy9foInDnn-HrxKpvfA17w5cZNhUFOwZUuO3whqGlroX_wneps-xtf3LLA6kOYu7mumvxC7Vn8PZpigqR1IFqWEJhyYi3NJu-Gdfu0uelMA4UO7IBRTtlMw",
+    "cid": "2827480161634118660",
+    "fid": "0x880fd3083add53f1:0x273d3a39f3aa6c04",
+    "placeId": "ChIJ8VPdOgjTD4gRBGyq8zk6PSc"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 12,
+    "title": "Crownover Animal Clinic",
+    "address": "811 NW Atlantic St, Tullahoma, TN 37388",
+    "latitude": 35.3700778,
+    "longitude": -86.2172396,
+    "rating": 4.6,
+    "ratingCount": 170,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Pet store",
+        "Veterinarian"
+    ],
+    "website": "https://crownoveranimalclinic.com/",
+    "phoneNumber": "(931) 455-6886",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcJnsFCnfA1nRM7VxMD6vrd8m_bLQLKu1-3znT40fy2n-cL2pOqUCbFfPehWIpSQx5Te57uwmzbcl6pIdcEVCti5KwRSI6iScXRtqLf8y_Y87KRP1_2XR3GuvnPi6Vc_sCHjmxbA",
+    "cid": "7961823336388579563",
+    "fid": "0x886162fe74f85273:0x6e7e142411db50eb",
+    "placeId": "ChIJc1L4dP5iYYgR61DbESQUfm4"
+}

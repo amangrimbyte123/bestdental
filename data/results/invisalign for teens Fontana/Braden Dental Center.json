@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Braden Dental Center",
+    "address": "101 Broad St #203, Lake Geneva, WI 53147",
+    "latitude": 42.590653599999996,
+    "longitude": -88.4349289,
+    "rating": 5,
+    "ratingCount": 561,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://bradendental.com/",
+    "phoneNumber": "(262) 248-0120",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–1 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnd0f3P8EjRmZW91xuqICBEp1jwsaByA3uev1EmLvcUM5Sr10LKOgvaIezfDUn4_-wxNODu4VU3RjneV8fysiMtcOUP-DMhLnOboVxp1XDxtld4PjMNtyLLNDwXRElDtiLLCCCM",
+    "cid": "9373491036692820131",
+    "fid": "0x88058ba5de728d35:0x8215546f5b6230a3",
+    "placeId": "ChIJNY1y3qWLBYgRozBiW29UFYI"
+}

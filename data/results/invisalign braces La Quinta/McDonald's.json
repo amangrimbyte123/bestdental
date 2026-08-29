@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "McDonald's",
+    "address": "23073 Sandalfoot Plaza Dr, Boca Raton, FL 33428",
+    "latitude": 26.332777,
+    "longitude": -80.202169,
+    "rating": 3.4,
+    "ratingCount": 1453,
+    "priceLevel": "$10–20",
+    "type": "Fast food restaurant",
+    "types": [
+        "Fast food restaurant",
+        "Breakfast restaurant",
+        "Coffee shop",
+        "Hamburger restaurant",
+        "Restaurant",
+        "Sandwich shop"
+    ],
+    "website": "https://www.mcdonalds.com/us/en-us/location/FL/BOCA-RATON/23073-SANDALFOOT-PLAZA-DR/11055.html?cid=RF:YXT:GMB::Clicks",
+    "phoneNumber": "(561) 483-9676",
+    "description": "Classic, long-running fast-food chain known for its burgers & fries.",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAfsw9wLmsPZox2A1r5eB1zMehNZuKxJ88xde8Og3yIxABnKCSdRhkfXd0SZo7HtwSNmJ0Cacmq6FO5v8h8PoHRQWypA44ZZzooCOu6b0JchV2EnvXdv6NDV4ikey-wMcCBloTwg",
+    "cid": "17887445339305052180",
+    "fid": "0x88d91b90edc1e38d:0xf83cf8c3ac7e8814",
+    "placeId": "ChIJjePB7ZAb2YgRFIh-rMP4PPg"
+}

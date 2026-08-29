@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Eidman David DDS",
+    "address": "357 Mola Blvd, Elmwood Park, NJ 07407",
+    "latitude": 40.9062835,
+    "longitude": -74.1187324,
+    "rating": 5,
+    "ratingCount": 26,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://edpdentist.com/",
+    "phoneNumber": "(201) 791-1299",
+    "openingHours": {
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=g3xBuELuxTnZEuiQq08szw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=71.90914&pitch=0&thumbfov=100",
+    "cid": "9481512076329729485",
+    "fid": "0x89c2fbf6c825d5d3:0x839518ff8b35bdcd",
+    "placeId": "ChIJ09UlyPb7wokRzb01i_8YlYM"
+}

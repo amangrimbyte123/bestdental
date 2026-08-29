@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "3625 W Gandy Blvd, Tampa, FL 33611",
+    "latitude": 27.895068199999997,
+    "longitude": -82.5050741,
+    "rating": 4,
+    "ratingCount": 631,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/gandy/1051",
+    "phoneNumber": "(813) 835-8333",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKP1b12VLuZFRiummw1YGzeMGpQpOeYU1VTOSBBJ8JkjVZJRsqDLM-BYrIxW8F4yD1CL7CdXxL0E410zgCzQQ3aLQUGCOHWbfuA4JL2ZQz7uL9YsjfQhxTYG3E5qYHhYw3bYsjaA",
+    "cid": "9161589724553856102",
+    "fid": "0x88c2dcc50819cd19:0x7f24815075e6c466",
+    "placeId": "ChIJGc0ZCMXcwogRZsTmdVCBJH8"
+}

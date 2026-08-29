@@ -1,0 +1,26 @@
+{
+    "position": 18,
+    "title": "Prestige Dental Care",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 5,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(718) 539-4465",
+    "openingHours": {
+        "Thursday": "10 AM–6:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "cid": "5566100638076330572",
+    "fid": "0xae0686b93b1138f7:0x4d3ec30a349d624c",
+    "placeId": "ChIJ9zgRO7mGBq4RTGKdNArDPk0"
+}

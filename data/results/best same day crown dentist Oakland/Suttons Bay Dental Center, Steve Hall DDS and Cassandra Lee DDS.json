@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Suttons Bay Dental Center, Steve Hall DDS and Cassandra Lee DDS",
+    "address": "1299 S W Bay Shore Dr, Suttons Bay, MI 49682",
+    "latitude": 44.9642906,
+    "longitude": -85.6366271,
+    "rating": 5,
+    "ratingCount": 324,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.suttonsbaydental.com/",
+    "phoneNumber": "(231) 271-6700",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "cid": "13591582037839732525",
+    "fid": "0x4d4b2a4d57cf31e5:0xbc9effda25045f2d",
+    "placeId": "ChIJ5THPV00qS00RLV8EJdr_nrw"
+}

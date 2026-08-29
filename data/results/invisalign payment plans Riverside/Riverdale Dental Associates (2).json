@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Riverdale Dental Associates",
+    "address": "201 Plaza Dr #101, Lehigh Acres, FL 33936",
+    "latitude": 26.6069997,
+    "longitude": -81.653369,
+    "rating": 4.4,
+    "ratingCount": 274,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://riverdaledental.com/lehigh-acres/",
+    "phoneNumber": "(239) 303-2400",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/parkview-dental-partners?lid=123978&rwg_token=AE37R_jdxjMCwxyzIvJ7qwwCvAt1RqwiWB09sR3ogKqqj2xCer1Ll25ocTJo7prGy0R1cVkQDHrVCiEDeMGF_tEGEix0togj8A%3D%3D",
+        "https://app.nexhealth.com/appt/parkview-dental-partners?lid=123977,123978,123979,123980,123981"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkm15ObW0HziYBPCLZ51-OqZ3CSUrpQy6PJc9scf2aj3CSluiunxfv9DYwDRnbbD74y98lY2q56AyaAdmS4yxRbv_tsReNdlSL_UXPSKaKwGcg0GRI-A_RusB2kf0FcQTio82v8BYc8Uhbr",
+    "cid": "13409608380525119897",
+    "fid": "0x88db72517baae007:0xba187fc6624d0999",
+    "placeId": "ChIJB-Cqe1Fy24gRmQlNYsZ_GLo"
+}

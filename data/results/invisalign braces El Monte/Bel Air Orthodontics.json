@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Bel Air Orthodontics",
+    "address": "610 S Main St, Bel Air, MD 21014",
+    "latitude": 39.5301131,
+    "longitude": -76.34324459999999,
+    "rating": 5,
+    "ratingCount": 506,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.belairortho.com/",
+    "phoneNumber": "(410) 838-2244",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.belairortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkEp67xM_tfw4qll13642EkD9lvxnNtKvyPckrRL0kMHXIq3uW0oTECrlRK-nE2kzT01-S8ve68icK0g62pp1vtUATTDpYLlKqxJ0jFMNqKdUA5HwXCyOgwH5qYrTXrtxcetbTjA",
+    "cid": "8841065559259152185",
+    "fid": "0x89c7ddc7d27bff0b:0x7ab1c648bf94ff39",
+    "placeId": "ChIJC_970sfdx4kROf-Uv0jGsXo"
+}

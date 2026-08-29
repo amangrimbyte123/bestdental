@@ -1,0 +1,34 @@
+{
+    "position": 4,
+    "title": "Dr John Stone DDS",
+    "address": "2601 E Oakland Park Blvd #501 Ste 501, Fort Lauderdale, FL 33306",
+    "latitude": 26.167675199999998,
+    "longitude": -80.1140334,
+    "rating": 4.8,
+    "ratingCount": 137,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Prosthodontist"
+    ],
+    "website": "https://drstonedds.com/",
+    "phoneNumber": "(954) 568-9100",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://drstonedds.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlT9IzSnYzaqhJjRPLwwcz5vqbE1EgLVbXD974PCO8CQQ0PVQwSjE3yKXyzfhft0Io4JLCJZ9IZ9ZKA9oOamujL-aPwt3bP5FKbdbngwDhWXcaDFZfN0xOudF1FeAgTCcfv6g6F8Q",
+    "cid": "15541587386258251016",
+    "fid": "0x88d901f49bbc07c5:0xd7aecf628b9d5d08",
+    "placeId": "ChIJxQe8m_QB2YgRCF2di2LPrtc"
+}

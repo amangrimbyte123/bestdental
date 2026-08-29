@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Baybird Orthodontics",
+    "address": "100 S Main St Ste 310, Smyrna, DE 19977",
+    "latitude": 39.29988,
+    "longitude": -75.60435,
+    "rating": 5,
+    "ratingCount": 80,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.baybirdorthodontics.com/",
+    "phoneNumber": "(302) 659-9300",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMRFIg5aUKSJY7PvCwT54TRbCwY57ZUtfm1qZ2mLqPz9ZnFAoEbln8HA6gl1SkmY-hjCIf-sUr8STm0qiVxjJrtiyi83xj82jG-DFfduURgYFGRFeESTQ_Y-KlndFBYdBZeDI",
+    "cid": "15258671791853835087",
+    "fid": "0x89c771c3a801bb9b:0xd3c1b12699b8934f",
+    "placeId": "ChIJm7sBqMNxx4kRT5O4mSaxwdM"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Orthodontic Specialists",
+    "address": "12355 US-301, Parrish, FL 34219",
+    "latitude": 27.5892734,
+    "longitude": -82.42504,
+    "rating": 3.3,
+    "ratingCount": 4,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://www.drjeffreysthompson.com/",
+    "phoneNumber": "(941) 531-9059",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBXCK4bZuBIBjSGTUti-yA9Ix7paci2U1p1PXXTXfWF6_zyiG3HZGOrjdQ_D9nqttHuPx5LNF9bFzsVdSxzbLo6B947f6PBZwwiDpyQQDmmJrgnvM6KvfDCz64Z7IcYJVMVhnz",
+    "cid": "6555154050339125946",
+    "fid": "0x88c325360db0c869:0x5af895e0ca6d3aba",
+    "placeId": "ChIJaciwDTYlw4gRujptyuCV-Fo"
+}

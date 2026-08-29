@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Zundo George R DDS",
+    "address": "907 W Fairchild St, Danville, IL 61832",
+    "latitude": 40.1385041,
+    "longitude": -87.64309879999999,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(217) 431-1440",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–1 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QmmnhmJ3vFLEWshlkBex_g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=93.72933&pitch=0&thumbfov=100",
+    "cid": "6649470215240056891",
+    "fid": "0x880d5a6bc0c52479:0x5c47a9ee2bec803b",
+    "placeId": "ChIJeSTFwGtaDYgRO4DsK-6pR1w"
+}

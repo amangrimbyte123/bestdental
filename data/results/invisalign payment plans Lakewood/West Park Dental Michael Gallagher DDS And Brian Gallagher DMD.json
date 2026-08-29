@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "West Park Dental: Michael Gallagher DDS And Brian Gallagher DMD",
+    "address": "17001 Albers Ave, Cleveland, OH 44111",
+    "latitude": 41.4488062,
+    "longitude": -81.815535,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.westparksmiles.com/",
+    "phoneNumber": "(216) 941-5535",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–1 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IDjqKTc68YZPA407LONT4Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=196.29788&pitch=0&thumbfov=100",
+    "cid": "4005738241199819103",
+    "fid": "0x8830eda27373d19d:0x37973db501e9c95f",
+    "placeId": "ChIJndFzc6LtMIgRX8npAbU9lzc"
+}

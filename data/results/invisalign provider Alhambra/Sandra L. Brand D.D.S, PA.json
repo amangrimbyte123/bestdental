@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Sandra L. Brand D.D.S, PA",
+    "address": "299 Alhambra Cir #301, Coral Gables, FL 33134",
+    "latitude": 25.7523239,
+    "longitude": -80.2605762,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://mycoralgablesdentist.com/",
+    "phoneNumber": "(305) 445-9631",
+    "openingHours": {
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WSSCFQGZr69j33YFN3X2tQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=38.93393&pitch=0&thumbfov=100",
+    "cid": "15902308986854599614",
+    "fid": "0x88d9b79a301e38ed:0xdcb059c4fdf86bbe",
+    "placeId": "ChIJ7TgeMJq32YgRvmv4_cRZsNw"
+}

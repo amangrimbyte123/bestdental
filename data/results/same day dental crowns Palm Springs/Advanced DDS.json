@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Advanced DDS",
+    "address": "200 Garden City Plaza 101 Suite 101, Garden City, NY 11530",
+    "latitude": 40.7375608,
+    "longitude": -73.61649129999999,
+    "rating": 4.7,
+    "ratingCount": 816,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://advanceddds.com/",
+    "phoneNumber": "(516) 825-1100",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/select_dental_management?lid=72540&_gl=1*79hm1t*_ga*MjE4NjE3OTY2LjE3MDYxMjYyOTA.*_ga_HDY5ERQQLB*MTcwNjEyNjI4OS4xLjAuMTcwNjEyNjI4OS42MC4wLjA.",
+        "https://nexhealth.info/book/appt/select_dental_management?lid=72540&rwg_token=AE37R_jqJkWSHmQ200jQrsV_tMIOVpMlagveIByYcdAjuiFEGZ-U66QfYQAwZnSrQGRF_0s_KVpFPe6TgzVOSPvT-331_Ccgag%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkytECbhDra7kGg1LlLyQ6ilFYlBu_n_sSYKYSmaHswhY_34laD6orvc-c_c8wNqarVqtCK2uD9DqJYD1v6IFIyBYml6UI7664Gi1HfbZ5_3h2KZiaVYSPD88mrUPy85qUbAsUP",
+    "cid": "15097404292746044376",
+    "fid": "0x89c27d7c971cb6db:0xd184c136fb95e3d8",
+    "placeId": "ChIJ27Ycl3x9wokR2OOV-zbBhNE"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Oceanside Animal Clinic",
+    "address": "704 Kings Hwy, Brooklyn, NY 11223",
+    "latitude": 40.6059361,
+    "longitude": -73.9653993,
+    "rating": 4,
+    "ratingCount": 465,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Pet boarding service",
+        "Pet groomer",
+        "Pet supply store",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://oceansideanimalclinic.com/",
+    "phoneNumber": "(718) 975-6901",
+    "openingHours": {
+        "Tuesday": "9:30 AM–7 PM",
+        "Wednesday": "9:30 AM–7 PM",
+        "Thursday": "9:30 AM–7 PM",
+        "Friday": "9:30 AM–7 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.oceansideanimalclinic.com/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXLR88v7lrpEISHn_u8T_wPHavhw2BSusL07aEssbgX_PfxgGRL3eILGZ8oIfiKzfEEs_6fXKOR7EOKhgfL9Cx8LqTNxAzKDfeLyAXIqzyJw_TvcigUtp0HOxSbIqmToEZHP7k",
+    "cid": "3577652856691368637",
+    "fid": "0x89c244f48efc1867:0x31a6605164c022bd",
+    "placeId": "ChIJZxj8jvREwokRvSLAZFFgpjE"
+}

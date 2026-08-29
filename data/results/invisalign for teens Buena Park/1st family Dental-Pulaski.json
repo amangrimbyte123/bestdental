@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "1st family Dental-Pulaski",
+    "address": "4707 N Pulaski Rd, Chicago, IL 60630",
+    "latitude": 41.9668521,
+    "longitude": -87.7275066,
+    "rating": 4.6,
+    "ratingCount": 226,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://1stfamilydental.com/locations",
+    "phoneNumber": "(773) 604-5050",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "8:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal.carestack.com/?dn=1fd&ln=3013/#/online-appointments",
+        "https://onlineappointment.carestack.com/?dn=1fd&ln=3013&rwg_token=AE37R_gocUu-pfhqud-VuGjRrm1UQPTXkbjpcEdGO0ndiISSzWDiHAVbwJx1i7JN1Jdng9LHLA49mNM0rlgVePtUn4AQdZ9CUEyHZnEXk8U1h3B2F_PcZzs%3D#/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKfOfMHIaSSYzifceo-Gi9P8Kra6P2djk3e0y9Kp0AhwukUIf3n0ILxGqAhfHodcaOSI-3pyyI4s7y87pzpuZFfJkjScjQYq7uytlGwpXjbl55VNozohjpWWqzajcM6OPpdkXcDg",
+    "cid": "14904737433700882056",
+    "fid": "0x880fcdd003140be1:0xced843ba2e355688",
+    "placeId": "ChIJ4QsUA9DND4gRiFY1LrpD2M4"
+}

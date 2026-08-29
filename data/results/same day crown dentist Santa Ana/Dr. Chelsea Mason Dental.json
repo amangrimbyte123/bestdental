@@ -1,0 +1,41 @@
+{
+    "position": 11,
+    "title": "Dr. Chelsea Mason Dental",
+    "address": "4181 Shrestha Dr, Bay City, MI 48706",
+    "latitude": 43.61884,
+    "longitude": -83.909571,
+    "rating": 4.9,
+    "ratingCount": 800,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://mason.dental/",
+    "phoneNumber": "(989) 686-6110",
+    "openingHours": {
+        "Tuesday": "6:30 AM–5 PM",
+        "Wednesday": "6:30 AM–5 PM",
+        "Thursday": "6:30 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "6:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mason.dental/contact/",
+        "https://www.patientsreach.io/schedule/DrChelseaMasonDental/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gOetSbabm4cdqVDmkslEhSTwutw1qfGiE4Dw4GkpaAqPIRT2Hq4g8YIjqW_A5nIfGGq2H_PhPAWn4FjFjm9-QowqHKwbcgHM8n3R0A0sCfk6qTG9k%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpkAWWQ5G788OEcUzl9qnFbesHFMWyhUO6BhMehzcHOWflxD-KlCfyUNjdepxecvfE1SK8aDeO1aHqz0LrI2gidcJ25FSnrnFXbx0nxFdjl90e_IbTwx7EDY2sp6zsbUrPo3KG",
+    "cid": "8637057347140179107",
+    "fid": "0x8823e06f0bce2ea7:0x77dcfde568f7d4a3",
+    "placeId": "ChIJpy7OC2_gI4gRo9T3aOX93Hc"
+}

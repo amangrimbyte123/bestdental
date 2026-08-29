@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart Supercenter",
+    "address": "333 Boyd Blvd, La Porte, IN 46350",
+    "latitude": 41.6215456,
+    "longitude": -86.6924234,
+    "rating": 3.7,
+    "ratingCount": 3222,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2276-la-porte-in/?veh=seo_loc",
+    "phoneNumber": "(219) 325-3130",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1lWVmqNs-mtiVeRjiUgD8N9tOhJwI0setNo4k1ZmsrTRuc8wP1_m1x-iRdw2ykkL5U32eGca5t7sVDCpM8PeyosXGq6G6BvfutcwaybjxbTeEF0UU7pBEUK7xjXp7vma_Bcc",
+    "cid": "14504386787927333103",
+    "fid": "0x881113cf38205e3d:0xc949eeefa34718ef",
+    "placeId": "ChIJPV4gOM8TEYgR7xhHo-_uSck"
+}

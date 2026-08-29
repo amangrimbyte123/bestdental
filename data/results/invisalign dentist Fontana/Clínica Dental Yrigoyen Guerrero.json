@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Clínica Dental Yrigoyen Guerrero",
+    "address": "54 Calle Rotonda Suroeste, Managua, Nicaragua",
+    "latitude": 12.1049201,
+    "longitude": -86.2627964,
+    "rating": 4.2,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Orthodontist",
+        "Orthotics & prosthetics service"
+    ],
+    "phoneNumber": "+505 8560 1877",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPTpxD_dgdGXlY5DZLwYiVn9OipYlpiXCN-6wr3QJQB9H1Sr0Im7pIqSLXVl3wsbpbbii1TNUGw5UR3UbOI3-HVqS2rR4rIGipDzjMqLsOioHT53vJtTjZLMvCLVyJYEPOdQE",
+    "cid": "3473312218732975871",
+    "fid": "0x8f715467d693ba3b:0x3033af0f7f9a56ff",
+    "placeId": "ChIJO7qT1mdUcY8R_1aafw-vMzA"
+}

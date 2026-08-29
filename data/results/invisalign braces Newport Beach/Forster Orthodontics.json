@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Forster Orthodontics",
+    "address": "15 Old Beach Rd, Newport, RI 02840",
+    "latitude": 41.48618,
+    "longitude": -71.307284,
+    "rating": 5,
+    "ratingCount": 126,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://forsterorthodontics.com/",
+    "phoneNumber": "(401) 619-1888",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmG5_7sacTq14i4lfem3VIglmbugU3vDNHQ9BifRi6dsictU7m0hvhZJdgEgBWSWlMfEshSMLm58rH_XDiKsscTgJg0x3oY7OgZ6EkTEu2-Dv85e-QW74w_IcBGvMwZDY_s3tjs5A",
+    "cid": "3168631653556959656",
+    "fid": "0x89e5af4308d5e209:0x2bf93db3665239a8",
+    "placeId": "ChIJCeLVCEOv5YkRqDlSZrM9-Ss"
+}

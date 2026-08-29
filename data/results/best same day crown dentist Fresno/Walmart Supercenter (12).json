@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "2150 Chili Ave, Rochester, NY 14624",
+    "latitude": 43.1335735,
+    "longitude": -77.6889976,
+    "rating": 3.8,
+    "ratingCount": 5006,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2859-rochester-ny/?veh=seo_loc",
+    "phoneNumber": "(585) 429-9640",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGqgNKSLvk6xp_lT-S3_GVaJCAHru7yrzmgpeGfSJq-hqmZWmICqD-quKCKsR-WOWvSst9FCh44GRKr3IvfGmCLeMjw2BYcrofvzW21Dy6CiPD6-rNHDhqS3XKL9S_5nMyqkE",
+    "cid": "7058892700941448208",
+    "fid": "0x89d6b32fea0e9935:0x61f639830b367410",
+    "placeId": "ChIJNZkO6i-z1okREHQ2C4M59mE"
+}

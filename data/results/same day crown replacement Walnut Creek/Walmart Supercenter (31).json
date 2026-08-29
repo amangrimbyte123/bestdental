@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "1165 Walmart Way, Radcliff, KY 40160",
+    "latitude": 37.849109299999995,
+    "longitude": -85.9420244,
+    "rating": 3.9,
+    "ratingCount": 4743,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1165-radcliff-ky/?veh=seo_loc",
+    "phoneNumber": "(270) 352-2720",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9YnoYh3EMi01LB_9BAtnKUYeY-ULWlDt8kMgMoGyjECVuVT52zwBzAKlje6eJQ9JCLnC20Ti2Bm1BSl2KQ2_M0gGFiTiTjLSA4ONWW9daog1150GAdJgDM2tieiHMsx8Ly7sRGw",
+    "cid": "5476379932159596155",
+    "fid": "0x8868e8dc942749f5:0x4c0002887f73567b",
+    "placeId": "ChIJ9UknlNzoaIgRe1Zzf4gCAEw"
+}

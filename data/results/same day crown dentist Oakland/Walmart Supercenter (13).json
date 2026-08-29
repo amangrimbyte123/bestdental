@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "8400 US-64, Bartlett, TN 38133",
+    "latitude": 35.2072754,
+    "longitude": -89.7827332,
+    "rating": 3.9,
+    "ratingCount": 6166,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/950-bartlett-tn/?veh=seo_loc",
+    "phoneNumber": "(901) 382-6101",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPEzyql7TVkpIHUfPEaUAKQDW4bqFTjYJDeezN7n0x6uNrBBZCfYQy-t707m_64oePDmHD1caZovtOtnBjdts0C8vYejHLvZzadmhGSrMzxJdcyFyek_F5XU_yxyV2OlOeykg",
+    "cid": "6709448599869733127",
+    "fid": "0x887f9dfac676d3e1:0x5d1cbff411fa3907",
+    "placeId": "ChIJ4dN2xvqdf4gRBzn6EfS_HF0"
+}

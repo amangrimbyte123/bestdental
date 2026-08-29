@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Terry Willis",
+    "address": "127 Hunts Bridge Rd #1623, Greenville, SC 29617",
+    "latitude": 34.88789,
+    "longitude": -82.4571749,
+    "rating": 4.8,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://trailwestdentistry.com/",
+    "phoneNumber": "(864) 246-6471",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:15 PM",
+        "Friday": "8:30 AM–5:15 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:15 PM",
+        "Tuesday": "8:30 AM–5:15 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oWvOqOCQJc1lLra780xk9g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=264.62952&pitch=0&thumbfov=100",
+    "cid": "17953269057742122165",
+    "fid": "0x8858315e858b968f:0xf926d31667bb2cb5",
+    "placeId": "ChIJj5aLhV4xWIgRtSy7ZxbTJvk"
+}

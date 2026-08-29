@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "468 Trade Center Ln, Jonesville, VA 24263",
+    "latitude": 36.7250732,
+    "longitude": -83.1034629,
+    "rating": 4.3,
+    "ratingCount": 1464,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3772-jonesville-va/?veh=seo_loc",
+    "phoneNumber": "(276) 346-2860",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxs252mwUWmYHqOpKxi_LOMeZkA5FtUZ3puOCf_V5J8hnpytQ2ycNShCf4rRXzfixjfJPrO-Cir6-cfconl0zPTAMpA1w2mCSTMyMUDgsE_R_G4oxKjj7rMmgCLK6V4FRFpxR5qg",
+    "cid": "7863932263475674553",
+    "fid": "0x885b173d35ccb1d3:0x6d224cba8e337db9",
+    "placeId": "ChIJ07HMNT0XW4gRuX0zjrpMIm0"
+}

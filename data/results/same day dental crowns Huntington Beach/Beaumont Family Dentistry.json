@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Beaumont Family Dentistry",
+    "address": "3141 Beaumont Centre Cir #300, Lexington, KY 40513, United States",
+    "latitude": 38.0206138,
+    "longitude": -84.555032,
+    "rating": 4.9,
+    "ratingCount": 1341,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Oral surgeon",
+        "Paediatric Dentist"
+    ],
+    "website": "http://beaumontfamilydentistry.com/beaumont/?y_source=1_MjAxMjkzOTcwNi03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "+1 859-223-2120",
+    "openingHours": {
+        "Tuesday": "7 am–5 pm",
+        "Wednesday": "7 am–5 pm",
+        "Thursday": "7 am–5 pm",
+        "Friday": "7 am–4 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 am–5 pm"
+    },
+    "bookingLinks": [
+        "https://patient.modento.io/beaumont-family-dentistry/consult#existing-patient"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4mEDD31mr5115pfqUVeMmRZ-tjb5e4MOlQKg_jxsbALWnE4tPSxjirSR3q6keH5viFlIzGQdgu85i5ebIb2lANneouKUeZuQi8Qs7jcMXEiNEUILLAu6UPPEbZhJw2ZjpuN5Nwg",
+    "cid": "17962757963233715274",
+    "fid": "0x88425cd2c0006575:0xf948893260dd644a",
+    "placeId": "ChIJdWUAwNJcQogRSmTdYDKJSPk"
+}

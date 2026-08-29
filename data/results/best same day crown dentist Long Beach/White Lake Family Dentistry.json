@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "White Lake Family Dentistry",
+    "address": "116 W Colby St, Whitehall, MI 49461",
+    "latitude": 43.410109,
+    "longitude": -86.34906959999999,
+    "rating": 4.9,
+    "ratingCount": 138,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(231) 893-2915",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxr8a2WDMC_RpDy357SU1wz9SmoHoWnXLl8xG_ccrbPn5T2dkFB4Kb1eTkkb4zRn-ctHVYD9Vf-bQa04i1GhQYo2eakpXkWgERy150DOmcdjvsD-0HgNqXee4XStAmQFwNi3QdGw",
+    "cid": "3591995433178392104",
+    "fid": "0x881bdde6210c5c5d:0x31d954d0b56c6628",
+    "placeId": "ChIJXVwMIebdG4gRKGZstdBU2TE"
+}

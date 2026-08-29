@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Herremans Orthodontics",
+    "address": "100 S Greenville W Dr, Greenville, MI 48838",
+    "latitude": 43.180725599999995,
+    "longitude": -85.2775403,
+    "rating": 4,
+    "ratingCount": 20,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Oral surgeon",
+        "Dentist"
+    ],
+    "website": "https://www.herremansorthodontics.com/",
+    "phoneNumber": "(616) 225-2730",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=a-DqZrqnPpAf0rpHRum-_g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=322.53702&pitch=0&thumbfov=100",
+    "cid": "5585300556968342658",
+    "fid": "0x8818f331649a261b:0x4d82f943ade3b482",
+    "placeId": "ChIJGyaaZDHzGIgRgrTjrUP5gk0"
+}

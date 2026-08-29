@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Lowe's Home Improvement",
+    "address": "2842 S Western Ave, Marion, IN 46953",
+    "latitude": 40.5352736,
+    "longitude": -85.6763216,
+    "rating": 4.2,
+    "ratingCount": 1815,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Building materials supplier",
+        "Flooring store",
+        "Furniture store",
+        "Garden center",
+        "Hardware store",
+        "Outdoor furniture store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.lowes.com/store/IN-Marion/0211?cm_mmc=lod-_-c-_-lcl-_-awr-_-yxt-_-go-_-211-_-na-_-0-_-0&y_source=1_MTE4Mzk5NC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(765) 668-4000",
+    "description": "Home improvement chain for appliances & gardening supplies, plus tools & hardware.",
+    "openingHours": {
+        "Tuesday": "6 AM–9 PM",
+        "Wednesday": "6 AM–9 PM",
+        "Thursday": "6 AM–9 PM",
+        "Friday": "6 AM–9 PM",
+        "Saturday": "6 AM–9 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "6 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRowmKv2B0HLx_UjSqmwX9tmSKLFLoSGqCsYjHbbfmADLMglU-dYEl9X6Ngpw49q6mphnlRW4W2zfnd9-39Hj9S-7u6JD1UKop1YL5QHd36RDLMcJ06IaBMJd0iIvb4C0pWagg9X75MwJw",
+    "cid": "4654097524946996104",
+    "fid": "0x8814ff46197ecb09:0x4096ad0a5c7d8b88",
+    "placeId": "ChIJCct-GUb_FIgRiIt9XAqtlkA"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Dental Health Center of Monmouth Beach",
+    "address": "27 Beach Rd Ste 1, Monmouth Beach, NJ 07750",
+    "latitude": 40.331369099999996,
+    "longitude": -73.9800389,
+    "rating": 5,
+    "ratingCount": 225,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Oral surgeon"
+    ],
+    "website": "http://dhcmonmouthbeach.com/",
+    "phoneNumber": "(732) 870-9658",
+    "openingHours": {
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.getweave.com/c85e2bbf-1c08-49d7-b608-05b13191e23e/configuration/select-app",
+        "https://www.dhcmonmouthbeach.com/get-in-touch.html",
+        "https://flexbook.me/dhcmb?rwg_token=AE37R_gUqKNGpJIqd9r5w-hNiCpz63ByO7e94SGp4pXFcKVIG0csGpp-XDlziZgx0zulrI25WzUzPqyMl-5gYjNFmixQis9HbLSoVEjpCfF9Vf0smeOBoNs%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoHBi0L3nPlyi8rxu1YmreIijCwP3bfSH1l2u8iuQVXRicUVkUbnVX3ZakuHIuPz1vqZuAgHjhnS8Z6sLQm_r2HC8SnwtKRa3qRZdurrIz7C9Nd26mY-Eb7IhV6tuJ33JgSPtUERG_4uw",
+    "cid": "16845115974019129823",
+    "fid": "0x89c23bd3286308bf:0xe9c5dfbaa7ab21df",
+    "placeId": "ChIJvwhjKNM7wokR3yGrp7rfxek"
+}

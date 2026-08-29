@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "The Dental Specialists",
+    "address": "1109 E Moore Lake Dr, Minneapolis, MN 55432",
+    "latitude": 45.0817775,
+    "longitude": -93.24013959999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dental implants periodontist",
+    "types": [
+        "Dental implants periodontist",
+        "Orthodontist"
+    ],
+    "phoneNumber": "(763) 572-2224",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.thedentalspecialists.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKRFNnybeeYahu2z5UvkNyDFce2rmf0YGBH9LTMiV2Vfd2rKKhdofNqiBRM3nh0Arrw_OQ58wvSrv8RtGPrmlWJWI89fCv6LRKk4LTq8LNnGR2f9VNk0IFyESB7J3tMfsLXlXK",
+    "cid": "4441206084406586595",
+    "fid": "0x52b32f3c4997e25f:0x3da255673b5bace3",
+    "placeId": "ChIJX-KXSTwvs1IR46xbO2dVoj0"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Worthington Orthodontics",
+    "address": "159 W Lancaster Ave #2, Paoli, PA 19301",
+    "latitude": 40.0419619,
+    "longitude": -75.4900499,
+    "rating": 5,
+    "ratingCount": 95,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://worthingtonorthodontics.com/",
+    "phoneNumber": "(610) 722-9790",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://worthingtonorthodontics.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpMAMtRD56-IL4JXxFlYf2Nsq-kThbaqoPj-kAi46QZHzj_1w1p6iWyRyT4qpTdnDaInI1nvJFbTESeZJdKWWFsKqk62YgNX-YJEakKND50FVcBXBezxHoSu2GFcaCIMGFXgfBQKKuHUVk",
+    "cid": "7141863393696248207",
+    "fid": "0x89c692d32e04dd5f:0x631cfeead7a1718f",
+    "placeId": "ChIJX90ELtOSxokRj3Gh1-r-HGM"
+}

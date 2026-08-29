@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Saint City Dental",
+    "address": "1600 7th St W, St Paul, MN 55102",
+    "latitude": 44.9164582,
+    "longitude": -93.14238329999999,
+    "rating": 4.9,
+    "ratingCount": 820,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://saintcitydental.com/",
+    "phoneNumber": "(651) 224-0001",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://saintcitydental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMms-mWEPsAjcq0zg19JLKeHbdWkMMtXKk7tPElIIhp2UO0T9d4e7W9YLxP-ZBHb8AU3oLFF17rTH0sen3ZQjKIp5-Dy6vmBspO44O8ziSsbJdGEXfC7mKaw4tTsqTbZxO8z6b",
+    "cid": "1032676413207493760",
+    "fid": "0x87f62bb03212076b:0xe54cdb9f9283c80",
+    "placeId": "ChIJawcSMrAr9ocRgDwo-bnNVA4"
+}

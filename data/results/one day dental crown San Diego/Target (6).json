@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "500 Skyview Centre Pkwy, Rochester, NY 14622",
+    "latitude": 43.1975,
+    "longitude": -77.5743,
+    "rating": 4.1,
+    "ratingCount": 774,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/irondequoit/2211",
+    "phoneNumber": "(585) 797-0089",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcawOiQo9ZUFTbL2lbzoLE3Ixa5m1cbieHbvNOI8_FprCmw8bNI12dgc7zoKO-pk3eia6gik-Gy5mf4GvNVmnUq5iCuQaFzwv6Y3HzmrXhz5WLl2N509XZ1WWIVax_58bm8aUA",
+    "cid": "16706753693586938445",
+    "fid": "0x89d6b60feef87285:0xe7da4ff7d831da4d",
+    "placeId": "ChIJhXL47g-21okRTdox2PdP2uc"
+}

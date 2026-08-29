@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Bridgepointe Dental Studio",
+    "address": "230 Bridge St, Metuchen, NJ 08840",
+    "latitude": 40.5350901,
+    "longitude": -74.3775453,
+    "rating": 4.9,
+    "ratingCount": 467,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.bridgepointedentistry.com/",
+    "phoneNumber": "(732) 494-7877",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/bpdental?rwg_token=AE37R_j7vQe9O8JH8G-AM3fcPb6wOhUvAnLRhZr1HuioysF0TZuBHaJvPKnu729QhIeOcNs_0puEXWBWW39t_rHadG88rFnlDWJbfm2GIiF-o2x6rd9LsWk%3D",
+        "https://www.bridgepointedentistry.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgMtGK5e_Fi_C7EgM6cQJWDVxV22m00wt6nA46S1kWAGluXqHHgVKDx8JgA9JVb6LmLFERHsThFtCN0rvfh_tXNNgS7zJ5WiMi9o9vDSAyOCqZpo1RjVJckqUoN86AFCB-QoDD6IH2ADDN",
+    "cid": "12521646003010166430",
+    "fid": "0x89c3b7df219fb6d3:0xadc5d2b27c9c5e9e",
+    "placeId": "ChIJ07afId-3w4kRnl6cfLLSxa0"
+}

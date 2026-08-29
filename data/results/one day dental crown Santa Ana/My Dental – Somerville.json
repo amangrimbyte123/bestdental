@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "My Dental – Somerville",
+    "address": "128 Broadway, Somerville, MA 02145",
+    "latitude": 42.3879309,
+    "longitude": -71.0846691,
+    "rating": 4.5,
+    "ratingCount": 305,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.mydentalcares.com/",
+    "phoneNumber": "(617) 764-3032",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC6000000001347&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmocBM8ZmMYUH9vrDV8yJVyHa5wl53PuOthwGHgHw1RhPh2Wt8MGHuPj2EYh-z-N3rRLNU4adirdh6BNsjL4n32CzYfrzEMRUATm4f-Wm7vjd28IooX5YqLxn-6vzCYTc-rzD_V9A",
+    "cid": "11860076420725095313",
+    "fid": "0x89e376f917f1fa23:0xa49774aad24e3b91",
+    "placeId": "ChIJI_rxF_l244kRkTtO0qp0l6Q"
+}

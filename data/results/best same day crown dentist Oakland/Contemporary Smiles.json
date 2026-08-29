@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Contemporary Smiles",
+    "address": "4870 Adams Rd, Rochester, MI 48306",
+    "latitude": 42.7267422,
+    "longitude": -83.198647,
+    "rating": 4.9,
+    "ratingCount": 692,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://contemporarysmiles.net/",
+    "phoneNumber": "(248) 754-1111",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYftjjl61RlDiYRPelOAdAmpADzpou6jsE7CIMXQgmXeBi2P5zWARvm_53K8H39ZvqPMdq-TFRTMC9bx5oU2qNgFKmHqISOK9dqScANSK6fxtBuJK6otDH4zjOnxczGS-EP5SqO2HFHFNX",
+    "cid": "5262032898733109790",
+    "fid": "0x8824eb9a02d3c489:0x49067f0abd67f21e",
+    "placeId": "ChIJicTTAprrJIgRHvJnvQp_Bkk"
+}

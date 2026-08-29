@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "3390 N Hwy 67, Florissant, MO 63033",
+    "latitude": 38.81109,
+    "longitude": -90.2922213,
+    "rating": 3.5,
+    "ratingCount": 6504,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5927-florissant-mo/?veh=seo_loc",
+    "phoneNumber": "(314) 824-0023",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR305jqgVBag3ztlEfD-wI0s9DZmRCI3RiOuySC8wdnMwqTk5yhs-SAtckr-Hd3xeBQmjuVlrZOM3Kof-_577Hc94X_GyRj-Qj7JXgKres9zbh39Xp_Q1Ncn33Oo6_XGpj4GI",
+    "cid": "15356605991084881223",
+    "fid": "0x87df4804550609cf:0xd51d9fc93e3ff547",
+    "placeId": "ChIJzwkGVQRI34cRR_U_PsmfHdU"
+}

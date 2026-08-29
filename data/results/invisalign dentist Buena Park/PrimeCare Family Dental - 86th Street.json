@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "PrimeCare Family Dental - 86th Street",
+    "address": "8660 Purdue Rd #100, Indianapolis, IN 46268",
+    "latitude": 39.912982199999995,
+    "longitude": -86.2201972,
+    "rating": 4.9,
+    "ratingCount": 169,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://primecaredentalindy.com/",
+    "phoneNumber": "(317) 426-0299",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://api.leadconnectorhq.com/widget/group/oP7gndP4UJPTElnNk9uf?rwg_token=AE37R_iNehMMK2SX8iL0ZD7-MLWc2-Dua6sW83hz0JPdMZeK6yCYR3Rk8LRsrMbilRvc6s0f8FV_O0LAi0I0skhp6fXpFjWJuU3A3ZwswVCfm8aRFCI4Gmo%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm86qJ4ZvL1aZ2pu3JvsQl4D00u7yUMJSEzqBQU5RXl-fG6f_ukRNBQs6OqVK1K0st6H7yC7Y4DOkNGzoeqozUXf6ZCTSe6mM5RZMmRzc8obXy2UuhWsWPCL_kKhqAFQROeHXmnBOm-hIft",
+    "cid": "4447777483682380910",
+    "fid": "0x886b55950a5ec0d3:0x3db9ae0e5ade7c6e",
+    "placeId": "ChIJ08BeCpVVa4gRbnzeWg6uuT0"
+}

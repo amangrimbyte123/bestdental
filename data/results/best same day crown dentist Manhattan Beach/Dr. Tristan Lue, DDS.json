@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Dr. Tristan Lue, DDS",
+    "address": "70 W 36th St. #10a, New York, NY 10018",
+    "latitude": 40.750600299999995,
+    "longitude": -73.9862854,
+    "rating": 4.9,
+    "ratingCount": 101,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.drtristanlue.com/",
+    "phoneNumber": "(646) 866-7773",
+    "openingHours": {
+        "Thursday": "10 AM–4 PM",
+        "Friday": "12 AM–7 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "10 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://drtristanlue.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWls0sblmwSK80u_0mokfASS4D-mdqTVbWNDVq5m02w7jWNu9z5obsoeWASpoPQ8mW8XkTMrmdU8DnJydeHJfwvrALwpI86hWzWW7D7-moY800ZQU1lEVbvFKSWrcB0jCcs8DYoZ",
+    "cid": "16502248080108839150",
+    "fid": "0x89c259a97e0f6b13:0xe503c3323a4260ee",
+    "placeId": "ChIJE2sPfqlZwokR7mBCOjLDA-U"
+}

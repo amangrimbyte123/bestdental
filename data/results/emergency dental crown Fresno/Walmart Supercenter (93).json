@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "7430 Bell Creek Rd, Mechanicsville, VA 23111",
+    "latitude": 37.613880099999996,
+    "longitude": -77.3546952,
+    "rating": 3.8,
+    "ratingCount": 5192,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1525-mechanicsville-va/?veh=seo_loc",
+    "phoneNumber": "(804) 730-8877",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgr73uuYzogRD7YFjkwdugwKO3Vy6i0i7JQHz5T-yE3anki-dA1F93tvo7fhYIOq7w58EX4qnxbgE7dV5fEQWhNvqbjc4f20fT8OaQk40o7HTpr6LoR4JO1C629CEb54szIuYGKzlrWQnX",
+    "cid": "3173072817629488975",
+    "fid": "0x89b118400d5d8071:0x2c0904ea7d40e74f",
+    "placeId": "ChIJcYBdDUAYsYkRT-dAfeoECSw"
+}

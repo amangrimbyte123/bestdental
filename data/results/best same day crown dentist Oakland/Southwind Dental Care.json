@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Southwind Dental Care",
+    "address": "7842 Players Club Pkwy, Memphis, TN 38119",
+    "latitude": 35.0622022,
+    "longitude": -89.8012885,
+    "rating": 4.9,
+    "ratingCount": 390,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://southwinddentalcare.com/",
+    "phoneNumber": "(901) 751-1260",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://d1.patientconnect365.com/Portal/Index/1ce9d7ee48f74434a403f57645a00948/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBcgScfjVBFQmBHftix8XoSYvwECt77_0Q8PpWIBqnZCST9uZsrHBYYGmVWGlJ0MiuQsZCFzffwPOXjPoS8p68qTKDyImiIYNbjA9jmQabtsleMxaEzCoR0T7FVIGRiWcIYPQ",
+    "cid": "3581083515146516118",
+    "fid": "0x887f9a425f7cdabd:0x31b2907bcf50b696",
+    "placeId": "ChIJvdp8X0Kaf4gRlrZQz3uQsjE"
+}

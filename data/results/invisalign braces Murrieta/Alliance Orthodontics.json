@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Alliance Orthodontics",
+    "address": "31 Hwy 138 W Ste 160, Stockbridge, GA 30281",
+    "latitude": 33.552161,
+    "longitude": -84.2607393,
+    "rating": 4.5,
+    "ratingCount": 130,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.bracesingeorgia.com/",
+    "phoneNumber": "(404) 254-0149",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cP-DXZrG160BgbV1ln6jtg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=180.30145&pitch=0&thumbfov=100",
+    "cid": "15783816935511013292",
+    "fid": "0x88f456187545cad1:0xdb0b61e068edb7ac",
+    "placeId": "ChIJ0cpFdRhW9IgRrLftaOBhC9s"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Salud Dental",
+    "address": "334 S Neltnor Blvd g, West Chicago, IL 60185",
+    "latitude": 41.8811385,
+    "longitude": -88.1957549,
+    "rating": 4.9,
+    "ratingCount": 755,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Hospital department"
+    ],
+    "website": "http://www.mysaluddental.com/",
+    "phoneNumber": "(630) 520-0166",
+    "openingHours": {
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "7 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjAM-AGJrV5s24dN8G94tj0vF0Q-t4aCguyQMWPz5w4klfnnpSsYUuijagUoayTQxXCyN5qVCTC9KUm2vwI4COKRJ2Wf0rlppDh8KLlsAc2Q7xcI9T6waUchFERRaj0Qb6Q1c",
+    "cid": "15145283205356990077",
+    "fid": "0x880effb98ed9836d:0xd22edad505fe2e7d",
+    "placeId": "ChIJbYPZjrn_DogRfS7-BdXaLtI"
+}

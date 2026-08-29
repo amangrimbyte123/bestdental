@@ -1,0 +1,35 @@
+{
+    "position": 11,
+    "title": "Water Tower Dental Care",
+    "address": "845 N Michigan Ave #951W, Chicago, IL 60611",
+    "latitude": 41.897976799999995,
+    "longitude": -87.6238441,
+    "rating": 4.9,
+    "ratingCount": 425,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "http://www.watertowerdentalcare.com/",
+    "phoneNumber": "(312) 787-2131",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://leadsmanagementweb.revenuewell.com/6f6295d3-33fc-4330-a303-6ca83e850cd7",
+        "https://www.watertowerdentalcare.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXRpxRbSDxdFUY28cJmMs6g4kBM_lyA4jrjUAeLey7nIR_cyO2QhhEFTkEOpJJUnuJjJoewzy246ClpcXOEAQvGdEDYDSbCTDfZRj_0MvVGLGNGpprck68cz3NsBCK-kMQTOsx6RGhRFrZ",
+    "cid": "8695212700996068389",
+    "fid": "0x880fd35381303e47:0x78ab99e1e155e425",
+    "placeId": "ChIJRz4wgVPTD4gRJeRV4eGZq3g"
+}

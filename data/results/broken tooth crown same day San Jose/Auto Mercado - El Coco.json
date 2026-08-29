@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Auto Mercado - El Coco",
+    "address": "LIR to Playas Del, Provincia de Guanacaste, Coco, Costa Rica",
+    "latitude": 10.545966,
+    "longitude": -85.693294,
+    "rating": 4.6,
+    "ratingCount": 2683,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Bakery",
+        "Butcher shop deli",
+        "Cosmetics store",
+        "Fast food restaurant",
+        "Fish store",
+        "Fresh food market",
+        "Fruit and vegetable store",
+        "Grocery store",
+        "Organic food store"
+    ],
+    "website": "https://www.automercado.cr/",
+    "phoneNumber": "+506 2670 2232",
+    "openingHours": {
+        "Tuesday": "7 AM–9 PM",
+        "Wednesday": "7 AM–9 PM",
+        "Thursday": "7 AM–9 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–9 PM",
+        "Monday": "7 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkveLsUPXommRBrl-8w7_p3jGuHVLpqbjTIaRpFrAVPtUEDa_H8uayW8JuOXAxHCWeSsV9qW_NfcGijsQDpU2nfKZHoSAU4XObchUb2t_-kDlCfDWehjSCsDERsQF2dexTWmoPLRA",
+    "cid": "9098794364925322350",
+    "fid": "0x8f9e2982990c9677:0x7e45694475b3246e",
+    "placeId": "ChIJd5YMmYIpno8RbiSzdURpRX4"
+}

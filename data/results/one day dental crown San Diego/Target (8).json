@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "4 Centerton Rd, Mt Laurel Township, NJ 08054",
+    "latitude": 39.968032799999996,
+    "longitude": -74.9147567,
+    "rating": 4.3,
+    "ratingCount": 716,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mount-laurel/1917",
+    "phoneNumber": "(856) 533-1197",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgSXI0nfBWNG61QYQR5AjTaqlakjj5Z6gDDydHyvFI9yNNkMjxr0i_Yu1eKPf_5Q1jXRfqcszX8UasniB3NLx94f9wWpVltwO3oWMbXRkQVigJibgZRXAVXHlaeaW_D8fwK5AE",
+    "cid": "10919402099436415230",
+    "fid": "0x89c135e2c47e192b:0x9789825b208fe8fe",
+    "placeId": "ChIJKxl-xOI1wYkR_uiPIFuCiZc"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "Farnham Dentistry",
+    "address": "11528 San Jose Blvd, Jacksonville, FL 32223",
+    "latitude": 30.163560999999998,
+    "longitude": -81.63307329999999,
+    "rating": 4.8,
+    "ratingCount": 150,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.farnhamdentistry.com/",
+    "phoneNumber": "(904) 262-2551",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.farnhamdentistry.com/schedule-dental-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJdyNK0aBqsScZbmjytuBmTEhfCzhFgkJqxF82JLkVz9v_VTsw0760FwhvCEFv3YTmdqKCzFmt9dau4y9YWcH5i9iGDL4R4F19dDtbQsaelVHozemTySlC6FjQ4mAAoafesNni",
+    "cid": "7404122044084303342",
+    "fid": "0x88e5cecc2c42499f:0x66c0b9c53748b5ee",
+    "placeId": "ChIJn0lCLMzO5YgR7rVIN8W5wGY"
+}

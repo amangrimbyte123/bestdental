@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Person Family Medical & Dental Center",
+    "address": "702 N Main St, Roxboro, NC 27573",
+    "latitude": 36.4020596,
+    "longitude": -78.9779822,
+    "rating": 3.5,
+    "ratingCount": 53,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Medical Center",
+        "Pediatric dentist",
+        "Pediatrician"
+    ],
+    "website": "http://www.personfamilymedical.com/",
+    "phoneNumber": "(336) 599-9271",
+    "openingHours": {
+        "Thursday": "7:30 AM–5:30 PM",
+        "Friday": "7:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5:30 PM",
+        "Tuesday": "7:30 AM–5:30 PM",
+        "Wednesday": "7:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnehMmJAVaNfJTxNIRZKxQ3X_-bay0xk-uz1nTdWDIdXTIg-p9wFwdNescRoaK3f-Y72TCNoEyjFHWNUtKyRK29RkpPTT74-cNs6o6kFnAjfvGui2iMmVpAadBx2F8QFHbrrmBdmg",
+    "cid": "18310298735906632419",
+    "fid": "0x89ad1500e245c37d:0xfe1b3fb02cffb2e3",
+    "placeId": "ChIJfcNF4gAVrYkR47L_LLA_G_4"
+}

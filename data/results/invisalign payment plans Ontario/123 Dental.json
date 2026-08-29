@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "123 Dental",
+    "latitude": 43.7198354,
+    "longitude": -79.3776555,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Service establishment"
+    ],
+    "website": "https://www.0123dental.ca/",
+    "phoneNumber": "+1 416-977-0123",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.123-dental.com/book-online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmL80uAZtp1Ql-GLU0tkDryvpWL9kHO9m_JoTgkeB-85q1jKLdS4AuLR3DJmCr2PGR3vkUzUi94LPYuhssSlGnxDiHXPo5RSWM_Z88R0JQckS06sLNyYK570eMDfwTD8ztFpiU",
+    "cid": "5916838438613040505",
+    "fid": "0x89d4d3760accb5b1:0x521cd5360ee83d79",
+    "placeId": "ChIJsbXMCnbT1IkReT3oDjbVHFI"
+}

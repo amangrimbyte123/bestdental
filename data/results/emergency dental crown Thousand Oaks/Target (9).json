@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "55 US-9, Manalapan Township, NJ 07726",
+    "latitude": 40.2912967,
+    "longitude": -74.3020244,
+    "rating": 3.7,
+    "ratingCount": 508,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/manalapan/1184",
+    "phoneNumber": "(732) 294-5190",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnchB884S3kFVK53_H5Y1B7-3RSEO_i_riOKrHueuVKquoYDRlZE_pirlMC8BOiStAnUWE1VpmdS9Cwor7B8FBeFzLwm5dkfTTkH1qt4m8T_62nb_N2TPqm3AavQX2CAJ8ia9Y",
+    "cid": "4276241498770286145",
+    "fid": "0x89c3d3efde1669bb:0x3b5842fc93fca641",
+    "placeId": "ChIJu2kW3u_Tw4kRQab8k_xCWDs"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "DeMizio Dental Center",
+    "address": "4400 East-West Hwy, Bethesda, MD 20814",
+    "latitude": 38.984635399999995,
+    "longitude": -77.0898569,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.demiziodental.com/",
+    "phoneNumber": "(301) 652-3888",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lB0ObG0OBH5VAaoaQisSeA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=176.46883&pitch=0&thumbfov=100",
+    "cid": "12017275332957637122",
+    "fid": "0x89b7c96fef34dbf5:0xa6c5f03ebd010a02",
+    "placeId": "ChIJ9ds072_Jt4kRAgoBvT7wxaY"
+}

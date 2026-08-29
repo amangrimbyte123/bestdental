@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Forest Hills Dental",
+    "address": "102-10 66th Rd #1D, Forest Hills, NY 11375",
+    "latitude": 40.728355799999996,
+    "longitude": -73.851383,
+    "rating": 4.8,
+    "ratingCount": 534,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.foresthillsdental.com/",
+    "phoneNumber": "(718) 275-9792",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://rwl.io/2Y9liQx"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnq5IPtLgtL4SgIWHtrCne0ALJ5CeV-l927kp8jR_8sUMi3AF94E7nrmqlcFcYq-4Hw7JKC3q2WxWu4JVAWNag9MoaVTrwUX4sknvunUEJ2b7Xz6EllOqFwpXDKCW5pOk-PyathEdXaDbg",
+    "cid": "9709882521841272551",
+    "fid": "0x89c25e2fa9d339f7:0x86c06eb55d1f86e7",
+    "placeId": "ChIJ9znTqS9ewokR54YfXbVuwIY"
+}

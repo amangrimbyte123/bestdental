@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "30 Kingsland Rd, Clifton, NJ 07014",
+    "latitude": 40.824507,
+    "longitude": -74.1351664,
+    "rating": 4,
+    "ratingCount": 2302,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/clifton/1822",
+    "phoneNumber": "(973) 330-0002",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyym4Wb8ppnANch6xjclsYvoXNu4FdGZg2dumEdnHrGFtGIidAHcJB5Zq_MLBgewgSaSPWvf1Nydor4QalofDbjSyIbgAgmvXbloBQtn4QcQrUYiB0fyrb3OjSx7F-kWDp2nTolg",
+    "cid": "12701072739071262574",
+    "fid": "0x89c2ff507fd97f57:0xb043465ceebd7f6e",
+    "placeId": "ChIJV3_Zf1D_wokRbn-97lxGQ7A"
+}

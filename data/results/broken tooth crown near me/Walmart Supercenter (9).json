@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "3415 Gerstner Memorial Blvd, Lake Charles, LA 70607",
+    "latitude": 30.195595299999997,
+    "longitude": -93.1763182,
+    "rating": 3.9,
+    "ratingCount": 4159,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/469-lake-charles-la/?veh=seo_loc",
+    "phoneNumber": "(337) 477-7799",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxvqhb_3NwXfD0N3S-i3Hilo6fdScNW0UqN08NV1-QEyrMNxBehqpnWEgrJD1KyIQ_2kvidr5o-K9Hy9kyKhJtKSpntXK84hyqZmzRc2Oa3FsKBEiu3V81AhvPr0P0aQmwQWXf",
+    "cid": "17093591390083797095",
+    "fid": "0x863b80e7847dfe65:0xed38a2cdb59ed067",
+    "placeId": "ChIJZf59hOeAO4YRZ9Cetc2iOO0"
+}

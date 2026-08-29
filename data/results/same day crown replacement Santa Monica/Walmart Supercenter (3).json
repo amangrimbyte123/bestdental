@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "3999 Alpine Ave NW, Comstock Park, MI 49321",
+    "latitude": 43.036429399999996,
+    "longitude": -85.6942734,
+    "rating": 3.7,
+    "ratingCount": 7781,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1923-comstock-park-mi/?veh=seo_loc",
+    "phoneNumber": "(616) 784-2047",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlx8HHcx2YWD8YRQrnPv7YJQ0qWTjf1Cz9_WFAM4XphujmBXYAoLfb0FwAf5RxHVGbu0mHkYOFJhBpbLQYu5GUmzXb_sLOgAKrremIv7UbGUzvPl3sKPvNeaKo_UghXVLyCBHSl1Q",
+    "cid": "5884441355529724677",
+    "fid": "0x8819a9679af8bda3:0x51a9bc3c59f7a305",
+    "placeId": "ChIJo734mmepGYgRBaP3WTy8qVE"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Sanchez and Craig Orthodontics",
+    "address": "197 W Clinton St, Gray, GA 31032",
+    "latitude": 33.0067048,
+    "longitude": -83.54131559999999,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sanchezcraigsmiles.com/office-info/contact-us.aspx",
+    "phoneNumber": "(478) 452-7441",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fijMPdrkwnsLnC9IZlIpFQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=133.37286&pitch=0&thumbfov=100",
+    "cid": "11448926079096526128",
+    "fid": "0x88f6a97c8ecd0ce1:0x9ee2c19c24411530",
+    "placeId": "ChIJ4QzNjnyp9ogRMBVBJJzB4p4"
+}

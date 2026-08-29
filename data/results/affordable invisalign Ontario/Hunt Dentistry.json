@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Hunt Dentistry",
+    "address": "284 Queen St E #120, Brampton, ON L6V 1C2, Canada",
+    "latitude": 43.6996726,
+    "longitude": -79.7463475,
+    "rating": 4.8,
+    "ratingCount": 196,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental laboratory",
+        "Dental radiology",
+        "Dental supply store",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://huntdentistry.ca/?utm_source=GBP&utm_medium=Button&utm_campaign=Home",
+    "phoneNumber": "+1 905-456-3755",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnI4ZTrGWe0cRtaJpDA1VAtAP1n5kGxZlMSbOD4zca52G_0t3wLxHTVR0BokNQkLrJQLQx9xhIGS7PoYc3IZZ-c3elKnNLAuER_aWQup7J_uBnOTLeV7BmU9O2R43TDs_iwREa6vQ",
+    "cid": "783803840640051880",
+    "fid": "0x882b15f12c1693d5:0xae0a170b6efeaa8",
+    "placeId": "ChIJ1ZMWLPEVK4gRqOrvtnCh4Ao"
+}

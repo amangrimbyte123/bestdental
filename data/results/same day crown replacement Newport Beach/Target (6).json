@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "11100 Parkside Dr, Knoxville, TN 37934",
+    "latitude": 35.8999743,
+    "longitude": -84.15175769999999,
+    "rating": 4.2,
+    "ratingCount": 643,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/farragut/1370",
+    "phoneNumber": "(865) 675-8200",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbaL9zZlWG9Fuubf4XE_GO87WUEMzS--o5t7bzhwbNszDGM3cvsMLhQU9RN8XWgyXaoX5F1EPF7lWYTBHqDPVPpgZ33PPFG2zYTr8PFfjrFK8WwsmT59LpjeUN1AndvYeU9Lys",
+    "cid": "7300649859008884927",
+    "fid": "0x885c2ef9ae5b9b9b:0x65511e5dc3baf0bf",
+    "placeId": "ChIJm5tbrvkuXIgRv_C6w10eUWU"
+}

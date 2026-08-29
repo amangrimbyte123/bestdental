@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "4810 Lapalco Blvd, Marrero, LA 70072",
+    "latitude": 29.8787757,
+    "longitude": -90.0932225,
+    "rating": 3.9,
+    "ratingCount": 4522,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/911-marrero-la/?veh=seo_loc",
+    "phoneNumber": "(504) 341-0075",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlL55oFEnOYfvZZp52oj6hchMrGWNp413J2zCjoCUWH3vb9fPeoZP37RFYXlHdcyFJZKead_qb_-cd8D0vWhMTCy8F1x9w1J_76KMroy95eFzYmlupp3vjUz2d9-Oc2aDmQaY",
+    "cid": "1784177749403234171",
+    "fid": "0x8620a3f39f2abcf7:0x18c2ac35c955ef7b",
+    "placeId": "ChIJ97wqn_OjIIYRe-9VyTWswhg"
+}

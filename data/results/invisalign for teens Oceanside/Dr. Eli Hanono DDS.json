@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Dr. Eli Hanono DDS",
+    "address": "3253 Long Beach Rd, Oceanside, NY 11572",
+    "latitude": 40.6319273,
+    "longitude": -73.6405335,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(516) 442-2545",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–1:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xj5usRbTTMaDXNe7WdKkUw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=83.578514&pitch=0&thumbfov=100",
+    "cid": "5329559786815219019",
+    "fid": "0x89c27b25e22cecb1:0x49f666638e53e54b",
+    "placeId": "ChIJsews4iV7wokRS-VTjmNm9kk"
+}

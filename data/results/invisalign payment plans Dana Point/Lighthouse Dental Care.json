@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Lighthouse Dental Care",
+    "address": "88 Ryders Ln, Stratford, CT 06614",
+    "latitude": 41.243289999999995,
+    "longitude": -73.101585,
+    "rating": 4.9,
+    "ratingCount": 1209,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentiststratfordct.com/",
+    "phoneNumber": "(203) 308-5751",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "8:30 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "7 AM–7:30 PM",
+        "Wednesday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/dental-care-alliance-ct?location_id=8241&rwg_token=AE37R_iI7j8mIVFlRJjKQC2H-H_-TZT3Kt0P-4BlWL1673hZNzga-siMON_5n0tx-fAtbMJE-apumvlp7lczxXHxbciEiZQ5Sw%3D%3D",
+        "https://www.dentiststratfordct.com/dental-appointments-near-me"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkK4l9t1oHnYAmRMv-2s7oIFO_MqgFo9BK5FrAGYIts22lXfchsWPIEFSQLkhERU8F5CXV58HxtZteG-S0tsbhz1eadpcpC7m3ANB7CkH22GF4vTYN9LruPp7Y-tAWk2OKfRQT21wiTj2in",
+    "cid": "1185705997711723201",
+    "fid": "0x89e80b3b1f4d2e4b:0x10747952a1a84ac1",
+    "placeId": "ChIJSy5NHzsL6IkRwUqooVJ5dBA"
+}

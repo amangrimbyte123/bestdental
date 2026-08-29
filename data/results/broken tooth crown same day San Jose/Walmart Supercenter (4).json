@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "25 25th St SE, Rochester, MN 55904",
+    "latitude": 43.9866581,
+    "longitude": -92.4601811,
+    "rating": 3.8,
+    "ratingCount": 4574,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2812-rochester-mn/?veh=seo_loc",
+    "phoneNumber": "(507) 292-0909",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltZx5sWRU0ODLg9UphtkATLtSPTtxEIzdRidaf52wyw7PjW6hl8_7DcQoCW5TvswCEHByBrvZzdZH5mpxveTnlVHA13kk5gJdC7kw39pkx95NIc1I6wuj4VOYxG_DOhKrtZAg3mwpEov9_",
+    "cid": "142215281221015448",
+    "fid": "0x87f9e2077dccadcf:0x1f9400b76cf9798",
+    "placeId": "ChIJz63MfQfi-YcRmJfPdgtA-QE"
+}

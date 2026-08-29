@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "4375 Belvedere Rd, West Palm Beach, FL 33406",
+    "latitude": 26.6936228,
+    "longitude": -80.1091824,
+    "rating": 3.9,
+    "ratingCount": 8031,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5301-west-palm-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(561) 242-8889",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyXVMZY8viulqZCaxL0O-pNX18zU1TCKvMQ_HJetPEoewlXliRtXu-NTp3cTvWC27upsIZL4CrJMJ6hGYXw4v92p6kxuXN54oWGRXgrOc_qS4u9DQiH08Qi55iRfd84Bx4ZoHSL6AlrACQ",
+    "cid": "6417367595395222255",
+    "fid": "0x88d929d1f7d19df5:0x590f11d3cca28aef",
+    "placeId": "ChIJ9Z3R99Ep2YgR74qizNMRD1k"
+}

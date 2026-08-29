@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Centre Dental/中央牙科",
+    "address": "139 Centre St Ste 306, New York, NY 10013",
+    "latitude": 40.7175205,
+    "longitude": -74.00081449999999,
+    "rating": 4.8,
+    "ratingCount": 336,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.centredent.com/",
+    "phoneNumber": "(212) 925-7066",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9:30 AM–6:30 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://chat.gocloudgain.com/en/chatbot/share/0546aaa3-8c3d-4b59-a3a8-5b5d9b6439e8",
+        "https://book.modento.io/c/3e043754334948beb790e0524d531b9e/all-bookings"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE6nzvGbtNd2f1ZSHIfGxv1bhz2MF2lSS5-_bCPbk6XWjA4OBMUr8rm4qF34qNZCxYFAu12upCsap_kx4GHaaPPpUiwJUrLMsATQ_9hSek5pgOQOZvqKnmERah082xIQwkmSRq-g",
+    "cid": "13625656459867979352",
+    "fid": "0x89c25a27569553d5:0xbd180e5bc1effe58",
+    "placeId": "ChIJ1VOVVidawokRWP7vwVsOGL0"
+}

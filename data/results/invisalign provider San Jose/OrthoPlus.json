@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "OrthoPlus",
+    "address": "C. 23, San José, La California, 10101, Costa Rica",
+    "latitude": 9.9332167,
+    "longitude": -84.06833189999999,
+    "rating": 4.6,
+    "ratingCount": 19,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Dental radiology",
+        "Dental supply store",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "https://www.facebook.com/OrthoPlusOrthodontics",
+    "phoneNumber": "+506 2222 7350",
+    "openingHours": {
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM",
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNGn2n7aUlbVNMKQaLQPhQ5mOpm9e3SaDngwXkmSgMwMqBN2vUVPL6fjPJXHSpKtPZV1CDNe71hLQNeBYqxtpTv7Fjb92PUw_rilgiXCoLIv62aiPxMNdSOSEvZNFz9DCKlCNM",
+    "cid": "3411625927511158764",
+    "fid": "0x8fa0e37b5fee40c1:0x2f5887b49bd0afec",
+    "placeId": "ChIJwUDuX3vjoI8R7K_Qm7SHWC8"
+}

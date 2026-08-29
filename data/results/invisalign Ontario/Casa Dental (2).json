@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "Casa Dental",
+    "address": "192 Dupont St, Toronto, ON M5R 2E6, Canada",
+    "latitude": 43.675584699999995,
+    "longitude": -79.4041235,
+    "rating": 5,
+    "ratingCount": 228,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.casadental.ca/",
+    "phoneNumber": "+1 416-923-3312",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2rPETeWI5AbvpZID9KdZx0lxb9KiY-zyInEJ5bVrldyF1-HMv5fkU9BWgvDlieG74xfC5ldWCZuMZL76Pq4o3kSEyHeQvnre5r3nMyyL9fGZPJoBoSs_qdaHVf4wougFKAwqPZA",
+    "cid": "18151118404941712326",
+    "fid": "0x882b35f34f5e93c3:0xfbe5ba05429b0bc6",
+    "placeId": "ChIJw5NeT_M1K4gRxgubQgW65fs"
+}

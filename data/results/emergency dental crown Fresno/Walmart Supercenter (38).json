@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1317 N Main St a1, Summerville, SC 29483",
+    "latitude": 33.0349048,
+    "longitude": -80.1533307,
+    "rating": 3.6,
+    "ratingCount": 6928,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1037-summerville-sc/?veh=seo_loc",
+    "phoneNumber": "(843) 821-1991",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8rPNTbD64kiTHyJ-_VG89cUd5nzv_Sl8Fu49urMF5uH9js-0qFuBimC7K6BjVjUoCxFPS4RdwS54uhcmVy4G_B6wZKZHByodmM9gg2KLSnQ1mfJMHeg3FMrQAPTNaa87DsD3Z",
+    "cid": "11506643305817474547",
+    "fid": "0x88fe8b253b539897:0x9fafcf1f306085f3",
+    "placeId": "ChIJl5hTOyWL_ogR84VgMB_Pr58"
+}

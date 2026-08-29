@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "My Dentist of Fort Lauderdale",
+    "address": "2500 E Oakland Park Blvd, Fort Lauderdale, FL 33306",
+    "latitude": 26.1668715,
+    "longitude": -80.1150505,
+    "rating": 5,
+    "ratingCount": 343,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.mydentistftl.com/",
+    "phoneNumber": "(954) 408-9282",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/3fe5f040-be48-4364-8de3-4be3870bad0c/request-appointment?source=GOOGLE_BUSINESS_PROFILE"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQSnMHc8c00OPp--1kJmaat5MDjqz8J2UgGR_J6wzvc0nrvb1IfYSsgWV_B5gtMm1S7a7j_lTb001gfWbwlNMdjvoO5Mvr5zBlVjC4j8NC0HonKXdAibozsyqoDMs4gxKXYzsPirzjzuVy",
+    "cid": "5688184032344442303",
+    "fid": "0x88d9017bbb871f21:0x4ef07d3d78f085bf",
+    "placeId": "ChIJIR-Hu3sB2YgRv4XweD198E4"
+}

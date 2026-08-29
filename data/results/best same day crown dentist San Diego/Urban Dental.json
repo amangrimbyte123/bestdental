@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Urban Dental",
+    "address": "1111 Sixth Ave #510, San Diego, CA 92101",
+    "latitude": 32.7169817,
+    "longitude": -117.1591007,
+    "rating": 5,
+    "ratingCount": 85,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.urbandentalsandiego.com/",
+    "phoneNumber": "(619) 696-0510",
+    "openingHours": {
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/kim?rwg_token=AE37R_iizV5IepCwOiwB40YEZzwyNo18pNVAsPCACgYt0E67TrM0tCwLmI4VQ3edwo1tTgF0ExAXbFdQjrsZHwLG4jjZ1S_QIA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmoUkR5j6kZlViaKikj1JPxP8SF__-MeQMxVJqPZ1nBFpAUjFVITvBiRodVwsf_hWM7_8Fj53TFuVcBCVPqbPcKyrDc0EkCFkZjygFKveiE2eeeojZU65wfgbEYyEvEMqOWivTc",
+    "cid": "3224094191440089764",
+    "fid": "0x80c353309b92d2e5:0x2cbe4895cb2fd2a4",
+    "placeId": "ChIJ5dKSmzBTw4ARpNIvy5VIviw"
+}

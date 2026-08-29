@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Sawgrass Orthodontics",
+    "address": "175 NW 136th Ave, Sunrise, FL 33325",
+    "latitude": 26.1231632,
+    "longitude": -80.3307947,
+    "rating": 5,
+    "ratingCount": 342,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://sawgrassortho.com/",
+    "phoneNumber": "(954) 514-2111",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://sawgrassortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpZje5Ii400k3pNiyhyzueLIuBJms_Ob72cut2piaydKX5yrdijVT6krNpwDAy7kwuxopUGkwWNog4CVNqz5KAPLoLp3V-BhEJnPqaW8iKQSwOxmm34UfNO1mYdVvnwmkIPIcnPw",
+    "cid": "3298472342602828926",
+    "fid": "0x88d906f155555555:0x2dc6871e9a4acc7e",
+    "placeId": "ChIJVVVVVfEG2YgRfsxKmh6Hxi0"
+}

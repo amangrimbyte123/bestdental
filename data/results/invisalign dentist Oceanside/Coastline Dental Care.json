@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Coastline Dental Care",
+    "address": "18 Davison Ave, Oceanside, NY 11572",
+    "latitude": 40.6415796,
+    "longitude": -73.6393081,
+    "rating": 5,
+    "ratingCount": 185,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://coastlinedentalcare.com/",
+    "phoneNumber": "(516) 766-5250",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "2–8 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnP5E7Q94GanCJx_vfDIRQmZbUXURvL-ICfxdLC6rDPXR4pd4ny7EP_oa6m6R4yEFaPAMpNZoT5yhlC4DkvGNT8OGJDSP9koxvQkptap_o9PVbE3o2v5r33iB9vmcykReLMS0hMcuQg5N6B",
+    "cid": "16753560241060433953",
+    "fid": "0x89c260931d725e6d:0xe8809a466b83d021",
+    "placeId": "ChIJbV5yHZNgwokRIdCDa0aagOg"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "3274 Inner Perimeter Rd, Valdosta, GA 31602",
+    "latitude": 30.8810291,
+    "longitude": -83.28769679999999,
+    "rating": 3.9,
+    "ratingCount": 5403,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2615-valdosta-ga/?veh=seo_loc",
+    "phoneNumber": "(229) 253-0312",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk64nr9eFrkD9jb7KhamiVK6yCi0GdUkKO4ymIxnqv_FEzUKsfkRVDTNUPac2tedJhbn2k_19ZiE9TOySJGM7UfFI7ciLshl88-LltuRjAlohp6Rqg9OHTbE_cfJbAGSZe84OqM",
+    "cid": "6848612077284605480",
+    "fid": "0x88ee67b60ad8500d:0x5f0b286616ffbe28",
+    "placeId": "ChIJDVDYCrZn7ogRKL7_FmYoC18"
+}

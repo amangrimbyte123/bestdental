@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Brooklyn College",
+    "address": "2900 Bedford Ave, Brooklyn, NY 11210",
+    "latitude": 40.6308935,
+    "longitude": -73.951458,
+    "rating": 4,
+    "ratingCount": 610,
+    "type": "College",
+    "types": [
+        "College"
+    ],
+    "website": "https://www.brooklyn.edu/",
+    "phoneNumber": "(718) 951-5000",
+    "description": "Botanic Garden store offering books, garden items, terrariums, jewelry & other souvenirs & gifts.",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnegTogi05krtsRihYwCBVKT0LjrTZG3z0lg9BGJuNt8Yfj-vn0GeEuvGd9l-AsObhxPuFQuBlqOdBVUyAxh7XYpYQrQVXOBDzDxs1Xw6nVKiSt6iy0Xg_MtSFOHNgHRAtQjGrs",
+    "cid": "5222704976181774212",
+    "fid": "0x89c25b0e68bf8bc1:0x487ac68137fac784",
+    "placeId": "ChIJwYu_aA5bwokRhMf6N4HGekg"
+}

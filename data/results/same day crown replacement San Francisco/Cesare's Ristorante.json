@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Cesare's Ristorante",
+    "address": "1407 Radcliffe St, Bristol, PA 19007",
+    "latitude": 40.1028509,
+    "longitude": -74.8430678,
+    "rating": 4.4,
+    "ratingCount": 1024,
+    "priceLevel": "$20–30",
+    "type": "Italian restaurant",
+    "types": [
+        "Italian restaurant",
+        "Pizza restaurant"
+    ],
+    "website": "http://www.cesaresristorante.com/",
+    "phoneNumber": "(215) 788-3831",
+    "openingHours": {
+        "Tuesday": "11 AM–10 PM",
+        "Wednesday": "11 AM–10 PM",
+        "Thursday": "11 AM–10 PM",
+        "Friday": "11 AM–10 PM",
+        "Saturday": "11 AM–10 PM",
+        "Sunday": "3–10 PM",
+        "Monday": "11 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYoKTRYLs8BVkn_9mZz3X_qLlLAofifWHLvr0gzDg7ZHEKT-skjdOIh0IEufzn7GMBMmKY8c6ZItZXn4uPuAmviqQKp0FrI82g3vfuTWWz_gp4jznBk3gcOFQ7q3dEeIUe5lyO",
+    "cid": "5334817364974028831",
+    "fid": "0x89c14e3bd94e84ed:0x4a091420dcdcc81f",
+    "placeId": "ChIJ7YRO2TtOwYkRH8jc3CAUCUo"
+}

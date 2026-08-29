@@ -1,0 +1,34 @@
+{
+    "position": 19,
+    "title": "San Diego Dental Parlor",
+    "address": "7676 Jackson Dr #2, San Diego, CA 92119",
+    "latitude": 32.805952,
+    "longitude": -117.04862539999999,
+    "rating": 5,
+    "ratingCount": 126,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental radiology"
+    ],
+    "website": "https://dentistsd.com/",
+    "phoneNumber": "(619) 582-3600",
+    "openingHours": {
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjG894wBSKMbNaeody0flJ8TfWPYF06ldvBoNdlwibxZNeYegdIk6WoYpRHwFHMOgGFL7mm0Gv4Ilnlfew22fvObB6-U0RfdPg1hpfRADOl6RNZcDNMhlpx7pjO71diWB9BuBVVxd4swyE",
+    "cid": "17116804935264563962",
+    "fid": "0x80d9577f1f2bcef1:0xed8b1b666018f2fa",
+    "placeId": "ChIJ8c4rH39X2YAR-vIYYGYbi-0"
+}

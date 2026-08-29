@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Health Mart",
+    "address": "22191 Powerline Rd #22C, Boca Raton, FL 33433, United States",
+    "latitude": 26.3470022,
+    "longitude": -80.15549949999999,
+    "rating": 1,
+    "ratingCount": 1,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy"
+    ],
+    "website": "https://www.healthmart.com/",
+    "phoneNumber": "+1 561-544-8997",
+    "openingHours": {
+        "Thursday": "9 am–6 pm",
+        "Friday": "9 am–6 pm",
+        "Saturday": "9 am–3 pm",
+        "Sunday": "Closed",
+        "Monday": "9 am–6 pm",
+        "Tuesday": "9 am–6 pm",
+        "Wednesday": "9 am–6 pm"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8kNZLDfGPxw5Xe0Bp8PY8g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=258.6314&pitch=0&thumbfov=100",
+    "cid": "15090287420200797630",
+    "fid": "0x88d91c3a65a4d7bd:0xd16b7874f79d45be",
+    "placeId": "ChIJvdekZToc2YgRvkWd93R4a9E"
+}

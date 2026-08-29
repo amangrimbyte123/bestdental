@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Hunter Neill, DMD",
+    "address": "616 Dr Calvin Jones Hwy #200, Wake Forest, NC 27587",
+    "latitude": 35.9662486,
+    "longitude": -78.5220087,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://myorthodontistus.com/",
+    "phoneNumber": "(919) 240-7280",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=J2c8cde_iQqreT4Ow4bSkQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=177.89577&pitch=0&thumbfov=100",
+    "cid": "10708248903316275780",
+    "fid": "0x89ac517f482fffff:0x949b57a490a20244",
+    "placeId": "ChIJ__8vSH9RrIkRRAKikKRXm5Q"
+}

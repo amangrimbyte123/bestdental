@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Mynt Dental of Franklin Park",
+    "address": "2731 Mannheim Rd, Franklin Park, IL 60131",
+    "latitude": 41.9285316,
+    "longitude": -87.8837051,
+    "rating": 4.9,
+    "ratingCount": 1373,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.myntdental.com/",
+    "phoneNumber": "(312) 999-9995",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=13422&elid=13000000000655",
+        "https://www.myntdental.com/pre-schedule-page-fp"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxt9gNthi0KWOBI1APWt0VuV9K_lGu625gYEg6uESZFLO7rzJdxflEtZh7Jutjpb2HkypR3S4-xLPlHNgS0Giyz5KG6rv2_iOnYFUvqq7fHR4x04hNfaEh_ePPO0zLfFiOLgzr",
+    "cid": "7216159050084534048",
+    "fid": "0x880fb5106c785409:0x6424f26c57024720",
+    "placeId": "ChIJCVR4bBC1D4gRIEcCV2zyJGQ"
+}

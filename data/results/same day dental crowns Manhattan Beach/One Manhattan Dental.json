@@ -1,0 +1,40 @@
+{
+    "position": 14,
+    "title": "One Manhattan Dental",
+    "address": "800A 5th Ave #501, New York, NY 10065",
+    "latitude": 40.7657125,
+    "longitude": -73.9715764,
+    "rating": 5,
+    "ratingCount": 251,
+    "type": "Prosthodontist",
+    "types": [
+        "Prosthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Endodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://onemanhattandental.com/",
+    "phoneNumber": "(212) 223-3632",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/onemanhattandental",
+        "https://nexhealth.info/book/appt/onemanhattandental?lid=151102&rwg_token=AE37R_hjxAhUZJ-5izxOuLMlAYWreE9NIIbeXIAzwzGiLZRS0QAxQcqVX-gDDuc8KCKB8LQSsD8rPjdTejLNYa0LJTuAmBDhubhXKYQLm2_KGqk_-dk5N-Q%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGPRaPjhBVl-v6_JQF68I0wYAybovd7UEbQE05RyNSO2ijCS5sGVYbzzcKyox58luE9WJCRmRmeGR9l39BLyVAFNTBniIxFTdHk_taKgowLDk2HaBVre6akGFAMd8v97e72aZXeEUxRgpo",
+    "cid": "9543755389465254539",
+    "fid": "0x89c259ac6c4ec3a7:0x84723af6344bda8b",
+    "placeId": "ChIJp8NObKxZwokRi9pLNPY6coQ"
+}

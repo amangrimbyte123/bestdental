@@ -1,0 +1,41 @@
+{
+    "position": 6,
+    "title": "McCormick & Schmick's Seafood & Steaks",
+    "address": "777 Harrah's Blvd, Atlantic City, NJ 08401",
+    "latitude": 39.3852468,
+    "longitude": -74.42694159999999,
+    "rating": 4.2,
+    "ratingCount": 1957,
+    "priceLevel": "$40–100",
+    "type": "Restaurant",
+    "types": [
+        "Restaurant",
+        "American restaurant",
+        "Bar & grill",
+        "Fine dining restaurant",
+        "Takeout Restaurant",
+        "Seafood restaurant",
+        "Steak house"
+    ],
+    "website": "https://www.mccormickandschmicks.com/location/mccormick-schmicks-atlantic-city-nj/",
+    "phoneNumber": "(609) 441-5579",
+    "description": "Upscale steak & seafood chain known for its clubby environs & happy hour.",
+    "openingHours": {
+        "Tuesday": "3–10 PM",
+        "Wednesday": "11:30 AM–10 PM",
+        "Thursday": "11:30 AM–10 PM",
+        "Friday": "11:30 AM–10 PM",
+        "Saturday": "11:30 AM–10 PM",
+        "Sunday": "11:30 AM–10 PM",
+        "Monday": "3–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.mccormickandschmicks.com/",
+        "https://www.opentable.com/restaurant/profile/22849?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/7zkzqORGqnw?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5zfvebCIlxWJB9lBwJgFnDIGT8mq5hvAPwopNNc9gb9innSrVRo7vF1GemoxpqOc9yTkXl-qaKwLS4K5VD3_AWA4yDIRcHlTGBoxRnqLlm0YGcLzLlYFs9iL9EC8eBTBvUjBq",
+    "cid": "10259222654461211041",
+    "fid": "0x89c0efc9b0b3fe8f:0x8e6014a606ccf1a1",
+    "placeId": "ChIJj_6zsMnvwIkRofHMBqYUYI4"
+}

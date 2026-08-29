@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "3519 Clemson Blvd, Anderson, SC 29621",
+    "latitude": 34.549388799999996,
+    "longitude": -82.6798706,
+    "rating": 4.2,
+    "ratingCount": 798,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/anderson/1198",
+    "phoneNumber": "(864) 224-9772",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcxk3QsEVaSV1QDjPjpe3Adug5ptIdWVJMxnPj0bzdDN5gEyy6m3VmPU9xnHL3rIbu8C78OJ6cq5RPx-9K_5v1s5HKu5OJSPs96xhFdtU9eBBRx4DmHR_KDwyLnaro6k9F2PpYJQ",
+    "cid": "7925387406272018877",
+    "fid": "0x88586ecbf67a9dc7:0x6dfca1db0232b9bd",
+    "placeId": "ChIJx5169stuWIgRvbkyAtuh_G0"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Smile By Design of Virginia Beach",
+    "address": "272 Bendix Rd, Virginia Beach, VA 23452",
+    "latitude": 36.8347586,
+    "longitude": -76.1260958,
+    "rating": 4.9,
+    "ratingCount": 953,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.smilebydesignva.com/",
+    "phoneNumber": "(757) 499-9639",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilebydesignva.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAJhsxQszMa_rIfC077UBBvgSuCZbU1zcR9rF6IqBJmkRCuKIhcbaYp-uqwF-oGJcMTXQdbpI4rZaEe_y4ZD1gPuELF1WM964EB34Au5o5bYXM5ztwCe6qDWKPW5ej8GTgCpQxcQ",
+    "cid": "11870336566206060791",
+    "fid": "0x89ba95a18d415e5b:0xa4bbe837190ad8f7",
+    "placeId": "ChIJW15BjaGVuokR99gKGTfou6Q"
+}

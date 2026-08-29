@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "First Dental Center",
+    "address": "4108 N Sheridan Rd, Chicago, IL 60613",
+    "latitude": 41.956956999999996,
+    "longitude": -87.654859,
+    "rating": 4.9,
+    "ratingCount": 1177,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.firstdentalchicago.com/?utm_source=google&utm_medium=gbp&utm_campaign=google_business",
+    "phoneNumber": "(773) 549-6116",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/fdc?rwg_token=AE37R_id2U7i_QJ3Dq7JuJFMjSMAJ19-RIIuJA7LXM40FWLt4477_6xyYAdoqp5x8W2eHxFFiPxt4toGiIQ0E7-ftFF3nueaww%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnj4zgPMFKL-efLwoZKJaF-hGGxsJG2A8n7xyXCyurWkjQfEBbl8WD9A5GxnsXOobl90pYfw-u2KqdI1FspIw2EfN7xjmuUBTLuZA9ff2iXuuub-gkWOPh_40h7sEdWByqThid_",
+    "cid": "2304868161589884945",
+    "fid": "0x880fd3ca44179e0d:0x1ffc896199ac3811",
+    "placeId": "ChIJDZ4XRMrTD4gRETismWGJ_B8"
+}

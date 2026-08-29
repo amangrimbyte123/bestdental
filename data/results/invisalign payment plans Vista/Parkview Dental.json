@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Parkview Dental",
+    "address": "728 S Main St, Columbia, IL 62236",
+    "latitude": 38.4390857,
+    "longitude": -90.191456,
+    "rating": 4.9,
+    "ratingCount": 47,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.myparkviewdental.com/",
+    "phoneNumber": "(618) 281-1888",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmC9lQzlo6m8uJ872wtbvqQlCiy0SFp1A1Qp8LreAZ3uLKp8EEmSnxyZUiNqDyLDNKUUz1LJllfkC9u1dR2zMJbOazEYF5dlS_ZhpOtcjRSY6_iHY7V6BLtvvSVYfGNY0lOTlfY1Q",
+    "cid": "3761492186474177649",
+    "fid": "0x87d8ba25ce253bfb:0x34338136e0336471",
+    "placeId": "ChIJ-zslziW62IcRcWQz4DaBMzQ"
+}

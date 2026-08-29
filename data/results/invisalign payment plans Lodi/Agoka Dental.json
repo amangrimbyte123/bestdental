@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Agoka Dental",
+    "address": "3306 W Kennedy Blvd, Tampa, FL 33609",
+    "latitude": 27.9445989,
+    "longitude": -82.4976275,
+    "rating": 4.9,
+    "ratingCount": 563,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.agokadental.com/",
+    "phoneNumber": "(813) 879-9000",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/851d13ae-378f-4049-abfe-f7f6452c6810?rwg_token=AE37R_jhleQpYAGHC8disfQhF4SVznejT4wfwzH32CBs2KIuzwlfpquIVkA2LGbG68SVB8pJTMTDJ0QfnZ_oqzenL2fX56BKrA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaANoyRm2odMuZQ5CM3Mh406DA-8aJEKCARt0n1F3RwURMBqsj2Yz_TySPGID57VPSMsVRbsQOP6sbEBFzDX5Qug8YQ04BnQZDHdbcX6Z_NOMM57CLbvX92tngeJ69rWzoIRFW",
+    "cid": "11761487257374622206",
+    "fid": "0x88c2c30d39cb2d85:0xa3393258761901fe",
+    "placeId": "ChIJhS3LOQ3DwogR_gEZdlgyOaM"
+}

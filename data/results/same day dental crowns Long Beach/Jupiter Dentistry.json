@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Jupiter Dentistry",
+    "address": "2151 FL A1AAlt #1300, Jupiter, FL 33477",
+    "latitude": 26.915366199999998,
+    "longitude": -80.092795,
+    "rating": 5,
+    "ratingCount": 429,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://jupiterdentistry.com/",
+    "phoneNumber": "(561) 575-5599",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://jupiterdentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleusZhwI_rnOlo1ZbBgpfa2bkbdRkWQko-AGfJ9rRIcYCS3xogLaJIT9a0SG2qIywWwelR0LVRh-6UpW5RAqFsdvYg6IPzGdmZUtFqTikqNOzoRNoBgb-ShoDwGc5nTXTMCT95",
+    "cid": "15758661210773638699",
+    "fid": "0x88df2a0175aa7ced:0xdab202e0d3e3ce2b",
+    "placeId": "ChIJ7XyqdQEq34gRK87j0-ACsto"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Union Square Dental",
+    "address": "29 W 19th St #1, New York, NY 10011",
+    "latitude": 40.7399383,
+    "longitude": -73.9928676,
+    "rating": 4,
+    "ratingCount": 388,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.unionsquaredentalny.com/",
+    "phoneNumber": "(212) 675-7877",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkx77A82tryFmv-maN8emHgX8iNfUBJESaEblwI_IGyZX0NyomcOE0S77Zc5J7E6x5A5AFlTr8WO5e886sBSavUJ-W0_O7TTd_SuvYyyCd0H1Rt5bOuucHi2m3xOfdnS0uXsKnf1Q",
+    "cid": "9277637198340878337",
+    "fid": "0x89c259a31a066065:0x80c0c9e07a0ef001",
+    "placeId": "ChIJZWAGGqNZwokRAfAOeuDJwIA"
+}

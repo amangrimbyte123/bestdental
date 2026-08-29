@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Mercer Street Dentistry",
+    "address": "22 Mercer St, Toronto, ON M5V 1H3, Canada",
+    "latitude": 43.645866,
+    "longitude": -79.39053899999999,
+    "rating": 5,
+    "ratingCount": 76,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mercerstreetdentistry.com/",
+    "phoneNumber": "+1 416-205-0029",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4gX2lGRhHUooGkDRGMPRSHTfCyhJ6DUiLT8y0x_nl1at9zEtUezMkfhL5qSWOH3DH1CgcHDyyixc04raLDE52XrH8pSoDMeXiQoVyQ25FUghISrsVDL3AJrigMsZJi2qPwMIc1Q",
+    "cid": "17542642791639131679",
+    "fid": "0x882b34d0b98ad4f3:0xf373fcac9137a61f",
+    "placeId": "ChIJ89SKudA0K4gRH6Y3kaz8c_M"
+}

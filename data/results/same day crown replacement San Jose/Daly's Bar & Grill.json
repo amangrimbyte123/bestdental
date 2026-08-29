@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Daly's Bar & Grill",
+    "address": "1086 Emerald Terrace, Sun Prairie, WI 53590",
+    "latitude": 43.1864445,
+    "longitude": -89.23219069999999,
+    "rating": 4.5,
+    "ratingCount": 991,
+    "priceLevel": "$10–20",
+    "type": "Bar & grill",
+    "types": [
+        "Bar & grill",
+        "Bar",
+        "Chicken wings restaurant",
+        "Hamburger restaurant",
+        "Lounge bar",
+        "Pizza Takeout",
+        "Restaurant",
+        "Taco restaurant"
+    ],
+    "website": "http://dalysbarandgrill.com/",
+    "phoneNumber": "(608) 837-6016",
+    "description": "Hearty American grub & craft brews in an easygoing place with live entertainment & arcade games.",
+    "openingHours": {
+        "Tuesday": "11 AM–12 AM",
+        "Wednesday": "11 AM–12 AM",
+        "Thursday": "11 AM–12 AM",
+        "Friday": "11 AM–12 AM",
+        "Saturday": "11 AM–12 AM",
+        "Sunday": "11 AM–10 PM",
+        "Monday": "11 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhNeLkSPo5L1v3toZTPI7l75BCLHAMrPGlXIiTzTlB-sj6s-scwEbqbyiQo09HmMhS23POvvgR2JFzHkLoD17w4cSogG6Gp56lk2C7L1kxoLH_JRncDYpuFywIgHLw9AAoAM7WyA",
+    "cid": "6745246607226903591",
+    "fid": "0x8806f7e955ca146b:0x5d9bee0d2a2b1c27",
+    "placeId": "ChIJaxTKVen3BogRJxwrKg3um10"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "4424 W Wendover Ave, Greensboro, NC 27407",
+    "latitude": 36.0576262,
+    "longitude": -79.9019323,
+    "rating": 3.9,
+    "ratingCount": 8913,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1842-greensboro-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 292-5070",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2p0NSzahMrV1Xnz2PRxCOwfTNeeuJIs-JNTeaHuRVIIR3ioGasMP93RNcuo3VZOM8G4XuuK20yGeDT6xwqQBsrriV1SnV1UBFMS82oEkv814c-PsC3VR9PqOUVh_mSKpVtcbd5AHr5ljP",
+    "cid": "10521275861138909465",
+    "fid": "0x88531b217180e9db:0x920314a6cf13a919",
+    "placeId": "ChIJ2-mAcSEbU4gRGakTz6YUA5I"
+}

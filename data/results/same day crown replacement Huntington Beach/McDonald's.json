@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "McDonald's",
+    "address": "441 E Mall Rd, Barboursville, WV 25504",
+    "latitude": 38.420806999999996,
+    "longitude": -82.2634968,
+    "rating": 3.7,
+    "ratingCount": 799,
+    "priceLevel": "$1–10",
+    "type": "Fast food restaurant",
+    "types": [
+        "Fast food restaurant",
+        "Breakfast restaurant",
+        "Coffee shop",
+        "Hamburger restaurant",
+        "Restaurant",
+        "Sandwich shop"
+    ],
+    "website": "https://www.mcdonalds.com/us/en-us/location/WV/BARBOURSVILLE/10-RING-ROAD/5986.html?cid=RF:YXT:GMB::Clicks",
+    "phoneNumber": "(304) 733-0455",
+    "description": "Classic, long-running fast-food chain known for its burgers & fries.",
+    "openingHours": {
+        "Tuesday": "5 AM–12 AM",
+        "Wednesday": "5 AM–12 AM",
+        "Thursday": "5 AM–12 AM",
+        "Friday": "5 AM–12 AM",
+        "Saturday": "5 AM–12 AM",
+        "Sunday": "5 AM–11 PM",
+        "Monday": "5 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKzJ2RyeuPJpOGNLjM25CkMmV5A8ec-40wvHmvTLSWCde8OG0hSjh2jJsOG6QRqZ7PkB81OqyDz_wKTQ8dmFFftuJuQUOfq2LJnobGp-b19KHbLpEwReixFaveRh5ArF_-PsRC",
+    "cid": "14128917428482747",
+    "fid": "0x884600f48a68e9b7:0x32322cf062b2bb",
+    "placeId": "ChIJt-loivQARogRu7Ji8CwyMgA"
+}

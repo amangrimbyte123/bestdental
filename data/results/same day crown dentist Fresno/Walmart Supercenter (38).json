@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "3360 Front St, Winnsboro, LA 71295",
+    "latitude": 32.180931,
+    "longitude": -91.72924619999999,
+    "rating": 3.9,
+    "ratingCount": 1436,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/976-winnsboro-la/?veh=seo_loc",
+    "phoneNumber": "(318) 435-3438",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBAYvLirRS92jWFghLDXGtsIIKwbg2wfFM8bTQel74CLUgb7fxdjIqB-RnO0ih3w_0PC7V6-JOoW0nkIlpckFAfIyewCrWNH57y8GE_6as6JyEeruRxOQTnsoB99lza1iCF469",
+    "cid": "7733243155872208473",
+    "fid": "0x862f059723513311:0x6b51ffad837bd659",
+    "placeId": "ChIJETNRI5cFL4YRWdZ7g63_UWs"
+}

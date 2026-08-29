@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "The Dental Specialists Orthodontics & Pediatric Dentistry",
+    "address": "1835 County Rd C West Ste 290, Roseville, MN 55113",
+    "latitude": 45.0217394,
+    "longitude": -93.17833949999999,
+    "rating": 3.7,
+    "ratingCount": 6,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.thedentalspecialists.com/location/roseville-orthodontics-pediatric-dentistry/",
+    "phoneNumber": "(651) 777-0320",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.thedentalspecialists.com/request-an-appointment/"
+    ],
+    "cid": "9543345195017584377",
+    "fid": "0x52b32b9b263be90b:0x8470c5e45df43ef9",
+    "placeId": "ChIJC-k7Jpsrs1IR-T70XeTFcIQ"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Wasson Orthodontics",
+    "address": "6490 Stage Rd, Memphis, TN 38134",
+    "latitude": 35.2051071,
+    "longitude": -89.8468202,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "1–4:30 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XX6GV6Jqmzo1uzp54s_buw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=0.09384494&pitch=0&thumbfov=100",
+    "cid": "7909991391545235433",
+    "fid": "0x887f9d523e2130af:0x6dc5ef42fd7397e9",
+    "placeId": "ChIJrzAhPlKdf4gR6Zdz_ULvxW0"
+}

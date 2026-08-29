@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "100 N Main St, Manville, NJ 08835",
+    "latitude": 40.546575999999995,
+    "longitude": -74.5836899,
+    "rating": 4,
+    "ratingCount": 5271,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2651-manville-nj/?veh=seo_loc",
+    "phoneNumber": "(908) 575-8997",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlw1_nGP2WECTjcB0JZSoCL-Qeo7JgR5TMkRvO3RfuCFL97vBYb7TSVr9bQ2uS7N_h3IOThkvPtruqENTIrC66mrtRrLJg5636Z2OXmw0kQFxk_6kf0o7yIvLtbK2oeI-A2KqU",
+    "cid": "8953078579128296933",
+    "fid": "0x89c3c01948292721:0x7c3fb9884319e5e5",
+    "placeId": "ChIJIScpSBnAw4kR5eUZQ4i5P3w"
+}

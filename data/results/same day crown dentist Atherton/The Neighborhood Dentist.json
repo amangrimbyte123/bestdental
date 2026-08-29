@@ -1,0 +1,30 @@
+{
+    "position": 3,
+    "title": "The Neighborhood Dentist",
+    "address": "21051 Watertown Rd, Waukesha, WI 53186",
+    "latitude": 43.040419299999996,
+    "longitude": -88.17566599999999,
+    "rating": 4.9,
+    "ratingCount": 326,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.theneighborhooddentist.com/",
+    "phoneNumber": "(262) 784-5757",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrR2v4An_HCN3PDQGWqwW1AdWWJMpYI1eAh1642UO525E0KHAvlJSTgpGjw_6Dv2_-iy1yGw_Jg-e5l12j4n_klYcmF2djWjxbd975AY3JEVBLod5kpvwtxTJvlnKYSH419Mhl",
+    "cid": "13719639507335104679",
+    "fid": "0x8805a82c47045b03:0xbe65f371311fc8a7",
+    "placeId": "ChIJA1sERyyoBYgRp8gfMXHzZb4"
+}

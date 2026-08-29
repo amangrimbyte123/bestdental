@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1155 Winneconne Ave, Neenah, WI 54956",
+    "latitude": 44.177376599999995,
+    "longitude": -88.4916933,
+    "rating": 3.8,
+    "ratingCount": 3428,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2986-neenah-wi/?veh=seo_loc",
+    "phoneNumber": "(920) 722-0782",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxxzMD27zqrdLGykibXyc3YSaG70xH9mTM1Dl9qDp7D89Wo5U6enB-2PeIwAdDH8mhOGVKxbewLeAN3Ts78AuBvSKI200A_mOxI8ndgbmpj8WcFmZL78sc7ym50YNgs4mdCAw",
+    "cid": "10391703883664685519",
+    "fid": "0x8803c74466f36071:0x9036bf9fe4e179cf",
+    "placeId": "ChIJcWDzZkTHA4gRz3nh5J-_NpA"
+}

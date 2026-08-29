@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Providence Dental Deltona",
+    "address": "1674 Providence Blvd, Deltona, FL 32725",
+    "latitude": 28.9058212,
+    "longitude": -81.22751149999999,
+    "rating": 4.7,
+    "ratingCount": 129,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://providencedentaldeltona.com/",
+    "phoneNumber": "(386) 789-5100",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZUoOQOAKD7E_Et09Vs5tWg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=91.429886&pitch=0&thumbfov=100",
+    "cid": "5717760648204551998",
+    "fid": "0x88e717a195a02967:0x4f599103faf0873e",
+    "placeId": "ChIJZymglaEX54gRPofw-gORWU8"
+}

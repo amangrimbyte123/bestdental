@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Orthodontics Center of NYC",
+    "address": "263 West End Ave Fl 1, New York, NY 10023",
+    "latitude": 40.7800807,
+    "longitude": -73.9845136,
+    "rating": 4.7,
+    "ratingCount": 12,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.orthodonticscenternyc.com/",
+    "phoneNumber": "(646) 491-7133",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEZHz-TZ7XB5IqwNZydhrjz_9H7eQjBOgiSc2VJ9xns3EMaYInHTXdQTQdeRX4aJ5zA3A26TRj6zzAPQX5-jjHsOnvjhmMA0U-HlrNwooxy3iz02RfHmxF71XWFO8RorlG9G5V",
+    "cid": "11945148077377365986",
+    "fid": "0x89c258ef820b2d51:0xa5c5b0e36584a7e2",
+    "placeId": "ChIJUS0Lgu9YwokR4qeEZeOwxaU"
+}

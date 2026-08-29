@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Boca Dentist",
+    "address": "1865 NW Boca Raton Blvd Ste 101, Boca Raton, FL 33432",
+    "latitude": 26.3668504,
+    "longitude": -80.09055029999999,
+    "rating": 5,
+    "ratingCount": 225,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist"
+    ],
+    "website": "http://www.bocadentist.com/",
+    "phoneNumber": "(561) 394-2668",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.bocadentist.com/contact/#form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn68aYY-oLDR06vZpAaZSAvlz_WBpP0QVWqFI2T5N02MarlEr9dTbFwtW69EuS_QUnGMO4I8UIA_ZzU6-ju1SNmod0JtDCi19BuBtgbkcFdb-czNF5QZHo8GPhEWg4VH7Yu_YY",
+    "cid": "10309166980980970887",
+    "fid": "0x88d8e1fba8aaa0c3:0x8f1184bfb78e9587",
+    "placeId": "ChIJw6CqqPvh2IgRh5WOt7-EEY8"
+}

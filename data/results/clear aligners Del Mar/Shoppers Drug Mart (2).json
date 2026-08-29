@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Shoppers Drug Mart",
+    "address": "565 Sherbourne St Unit 40, Toronto, ON M4X 1W7, Canada",
+    "latitude": 43.670158,
+    "longitude": -79.375637,
+    "rating": 3.2,
+    "ratingCount": 218,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Beauty supply store",
+        "Cosmetics store",
+        "Drug store",
+        "Gift shop",
+        "Lottery retailer",
+        "Medical supply store",
+        "Passport photo processor",
+        "Travel clinic"
+    ],
+    "website": "https://www.shoppersdrugmart.ca/en/stores/1322-shoppers-drug-mart-sherbourne-and-howard/?utm_source=G&utm_medium=lpm&utm_campaign=LPM_SDM",
+    "phoneNumber": "+1 416-963-9495",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://shoppersdrugmart.medmeapp.com/1322/schedule?utm_source=google&utm_medium=rwg&global=true&rwg_token=AE37R_i92w6n-M4CMoS_x9pW2nq8dObX-Wwaimc6ba8E8SP0MWLHdNw_j6M5V0Ru8FW6btB7jK6f-Rd11kCv7Sqm7uGb7WOHtw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvQchimN8O2R5A0SywJ-SgVTNS3Igx6t_ixMTxZ6IkWNZJL6hM3JIvO41QdoirXoIbiu5_e75DTDGdlr2P5L6ZQv1NEJg60uMhVCMqHW8lubW432EVTodNTtG7UQIR_YFnKGWy6b7iS-13",
+    "cid": "8485841480529907203",
+    "fid": "0x89d4cb53ca321b73:0x75c3c3dddb428e03",
+    "placeId": "ChIJcxsyylPL1IkRA45C293Dw3U"
+}

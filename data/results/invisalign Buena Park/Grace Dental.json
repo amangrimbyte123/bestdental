@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Grace Dental",
+    "address": "1480 W Fairbanks Ave Suite 100, Winter Park, FL 32789",
+    "latitude": 28.59281,
+    "longitude": -81.3691039,
+    "rating": 4.9,
+    "ratingCount": 299,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Oral surgeon"
+    ],
+    "website": "https://thegracedental.com/",
+    "phoneNumber": "(407) 220-1400",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://thegracedental.com/contact-grace-dental/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPVc4Qi_XnMIX6HNIIYNK-PXRkoUfxN4oeQg-ZMhU_2c36RyaFfjvHydzRLUWJnqkD8ww4JSBD2sytMeHkR5ZLZYJxap7M6h5chv-ztdj9uatjbiY3yfnTjpvLMqXRYpRNYlM",
+    "cid": "15325632919590677221",
+    "fid": "0x88e77113395bbe53:0xd4af95f1123c2ae5",
+    "placeId": "ChIJU75bORNx54gR5So8EvGVr9Q"
+}

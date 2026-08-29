@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "2656 N Elston Ave, Chicago, IL 60647",
+    "latitude": 41.928475999999996,
+    "longitude": -87.6850778,
+    "rating": 4.2,
+    "ratingCount": 1822,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/chicago-near-north-elston/942",
+    "phoneNumber": "(773) 252-1994",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnT7zPiEc1j6l7BjfjKopaOOd4BlDTCHxoH8bOULWJM6L6A_9VylV7y9kbPPo27-H1umbMfn_YwgO3ArDHgAhKI5kjVD_o-B8emsqwcuE990o36K1yEFPFSegbtUyp7_UcvrWBcyTFN7QEm",
+    "cid": "5533147544618836926",
+    "fid": "0x880fd28ee8f7e835:0x4cc9b0603ed4a3be",
+    "placeId": "ChIJNej36I7SD4gRvqPUPmCwyUw"
+}

@@ -1,0 +1,41 @@
+{
+    "position": 10,
+    "title": "Bright Smiles",
+    "address": "78 Dawson Village Way N Ste 170, Dawsonville, GA 30534",
+    "latitude": 34.3624255,
+    "longitude": -84.0338302,
+    "rating": 4.7,
+    "ratingCount": 231,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://www.brightsmilesga.com/",
+    "phoneNumber": "(706) 525-7127",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC13000000000541&mode=externalLink",
+        "https://www.brightsmilesga.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhu1_L4TzusBSIQP0EeD1vGj1PTNcLYdE2UMM9Rp1R3jxHG9r6RKOiD0dVGZ4ij8iTToqqlHrHm9nFf8dKNARW4JKYH2rPPgh7T3m4DevkuoBkW0TckBYPHU-NiaSDiEaB7j0",
+    "cid": "16228492945834984023",
+    "fid": "0x88f589b8815865bb:0xe137305a1c6d4257",
+    "placeId": "ChIJu2VYgbiJ9YgRV0JtHFowN-E"
+}

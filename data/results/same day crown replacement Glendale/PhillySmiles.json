@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "PhillySmiles",
+    "address": "1804 Rittenhouse Square, Philadelphia, PA 19103",
+    "latitude": 39.948375999999996,
+    "longitude": -75.1713722,
+    "rating": 4.8,
+    "ratingCount": 283,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "http://www.phillysmiles.com/",
+    "phoneNumber": "(267) 551-6445",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1RPFwWb3UUyXUCICryvC-NaAwq3hPV-CV6TNuLW4s2k_nD0q3w_XfAkpR9R34BUxLG8sAwIQlaFIOaElqb7s3N8FN5EztHL7wA6y_NK3pJ6foQut5Mwr9xQnG_QIXOaCdQg4kHA",
+    "cid": "10609484225610227767",
+    "fid": "0x89c6c63a255c6511:0x933c75b1159ba037",
+    "placeId": "ChIJEWVcJTrGxokRN6CbFbF1PJM"
+}

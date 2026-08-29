@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Riverside South Animal Hospital",
+    "address": "4184 Spratt Rd, Gloucester, ON K1V 0Z6, Canada",
+    "latitude": 45.2832496,
+    "longitude": -75.68591409999999,
+    "rating": 4.2,
+    "ratingCount": 199,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.rsah.ca/",
+    "phoneNumber": "+1 613-822-6009",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6dUofMpqkrIC2X1Hjc-c0CjgCwvkjztGxGekjbAFHzlAbIQGTtZ9eF_rODLj4KgFMmJ5Fl0KZ3Ul6RoZS-DQgLzlhC_GfnvlC3s_Ek50Jhz1K62rijHfMEr5ajslUC6npRHZs",
+    "cid": "10925054943162487900",
+    "fid": "0x4ccde2ece805b77b:0x979d97965ed3545c",
+    "placeId": "ChIJe7cF6OzizUwRXFTTXpaXnZc"
+}

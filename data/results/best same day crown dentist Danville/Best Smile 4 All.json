@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "Best Smile 4 All",
+    "latitude": 26.1264894,
+    "longitude": -80.263724,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://bestsmile4all.com/",
+    "phoneNumber": "(954) 577-8736",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "5:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM"
+    },
+    "cid": "12167767238073017717",
+    "fid": "0x8357a812b789dbbf:0xa8dc97d5defa6575",
+    "placeId": "ChIJv9uJtxKoV4MRdWX63tWX3Kg"
+}

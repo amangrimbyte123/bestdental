@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "436 Retail Commons Pkwy, Martinsburg, WV 25403",
+    "latitude": 39.4374629,
+    "longitude": -77.9926007,
+    "rating": 4.2,
+    "ratingCount": 635,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/martinsburg/2538",
+    "phoneNumber": "(304) 264-5200",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXcacddWugeDHjVygIbeYGMcdypqwmMBIrN1smSyCVtDpsAAlSsBtPLO8ruW5R5B90mQ5Q0jj08iWFEePAB-EYsv09wky1rJ_bCDHWXYoKmwO_t3nc-LHuUnzlvlJWoMhV4Nw-fQ",
+    "cid": "15708641868857230492",
+    "fid": "0x89ca03df2e186acd:0xda004e8d4110449c",
+    "placeId": "ChIJzWoYLt8DyokRnEQQQY1OANo"
+}

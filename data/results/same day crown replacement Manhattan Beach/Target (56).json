@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "2975 Horseblock Road, Medford, NY 11763",
+    "latitude": 40.8249741,
+    "longitude": -72.9892295,
+    "rating": 4.1,
+    "ratingCount": 872,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/medford/1948",
+    "phoneNumber": "(631) 286-0287",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRFG_AA1xog0IfpzvwbsGExXTyd6C6N-1ZPrEex10TGIS4J1BJeZ-XkHmxuwuqogXHHJDBOoJAP8i8uSSoTVCc4GPvYxdEhgFF93NJvgYy1z3utRbEK0azHdAGMVumRIBEGxBd",
+    "cid": "2114809227314007163",
+    "fid": "0x89e845de1cbe6087:0x1d594fc999c50c7b",
+    "placeId": "ChIJh2C-HN5F6IkRewzFmclPWR0"
+}

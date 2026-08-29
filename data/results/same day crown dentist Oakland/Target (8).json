@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "18855 N Market Pl Dr, Aurora, OH 44202",
+    "latitude": 41.3570181,
+    "longitude": -81.3865094,
+    "rating": 3.9,
+    "ratingCount": 495,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bainbridge/2161",
+    "phoneNumber": "(330) 995-6549",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmffnFheHmMRREHtJCAGQBJrhol8Ezm4zoLsDhTmgy-wIOjGJoB1AGdjgpciwlZgXhCzaxAbQJUB2ZNzoSFNgljONHoKNwrX320HiYALoWDQg9cEQFx8VoXeRbdxvtoT8zZsJZZ",
+    "cid": "2760089528288269628",
+    "fid": "0x8831197e4a43a097:0x264dcecd69e5d53c",
+    "placeId": "ChIJl6BDSn4ZMYgRPNXlac3OTSY"
+}

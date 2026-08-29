@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Riverstone Dental",
+    "address": "234 N 1st St, Decatur, IN 46733",
+    "latitude": 40.832678699999995,
+    "longitude": -84.923091,
+    "rating": 4.9,
+    "ratingCount": 312,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Esthetics service",
+        "Teeth whitening service"
+    ],
+    "website": "https://riverstonedental.net/",
+    "phoneNumber": "(260) 724-7032",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "12–6 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://riverstonedental.net/decatur?utm_source=Next&utm_medium=Google_Appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUTzNO74R5dq9_BeQQ0MU0aLGUSA-G9tRCRS0mWAf_IPZfKE7nLdBJCoJAq5cEFSQubKkHM8a5LfXvvwHoAlnlvqP7oi2_C5jGVVTvkYI2-M8kR8TyzMbI0XxbSIiaHJsGdwyr",
+    "cid": "15219280310979275086",
+    "fid": "0x883e201699d2ad17:0xd335becec104294e",
+    "placeId": "ChIJF63SmRYgPogRTikEwc6-NdM"
+}

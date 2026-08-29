@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "The Dental Store",
+    "address": "1061 S Roselle Rd, Schaumburg, IL 60193",
+    "latitude": 42.007869,
+    "longitude": -88.078364,
+    "rating": 4.7,
+    "ratingCount": 1178,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Endodontist",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.dentalstore.com/?utm_source=google&utm_medium=google_business_profile&utm_campaign=website_click",
+    "phoneNumber": "(847) 301-0400",
+    "openingHours": {
+        "Thursday": "8 AM–7:30 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:30 PM",
+        "Tuesday": "8 AM–7:30 PM",
+        "Wednesday": "8 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://dentalstore.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8cgPpXgRrC2AICSgu-smRFkNtgMwl-o51ieHP8G57DgpRXyr1ow4HnTZoj1iZMFThYNkXvntcRqTgy5_qaQUtnZ9qB18pzSm8wHA2YVIDBz_VyCfzwUDoTi1w81muT4wAxZio5QNsoy8",
+    "cid": "7259818188137913885",
+    "fid": "0x880faec606a661ab:0x64c00e2d8de15e1d",
+    "placeId": "ChIJq2GmBsauD4gRHV7hjS0OwGQ"
+}

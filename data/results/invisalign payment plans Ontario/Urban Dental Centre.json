@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Urban Dental Centre",
+    "address": "137 Bank St, Ottawa, ON K1P 5N7, Canada",
+    "latitude": 45.4191509,
+    "longitude": -75.6994009,
+    "rating": 4.8,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://urbandentalcentre.com/",
+    "phoneNumber": "+1 613-232-8000",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "9 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6ane-2ItOzXFXQ-qhyX_GDlteIA5zR0tTaCWYjOQmZb6Fgh59D3PdFtAp5uPkDerWjIrA-vfj0Nc9o0gsOuYb5btBcs16mf9LVNBwXQiGr4XvWGIBsHi_M4As-H8g-0cCrvWy",
+    "cid": "1762675189363085814",
+    "fid": "0x4cce045494dd25d1:0x187647bee46191f6",
+    "placeId": "ChIJ0SXdlFQEzkwR9pFh5L5Hdhg"
+}

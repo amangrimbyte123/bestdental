@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Dr. Steven Sutter",
+    "address": "202 W Park Ave, Long Beach, NY 11561",
+    "latitude": 40.588845,
+    "longitude": -73.67004399999999,
+    "rating": 5,
+    "ratingCount": 31,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Oral surgeon"
+    ],
+    "website": "http://www.drstevensutter.com/",
+    "phoneNumber": "(516) 442-7722",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXQz_6YwNz4qJNXSkO5uBQYNM3fQmU-Jyw9FCNAHogWwcA0dOw9eCK5WsUXc7ZzW2m1-KRfnV5lXYno1W-KYERPd-T278SQ3qdhNoVCezOhH6XptlE9ogSXdx8bnaSwSR05PoIIw",
+    "cid": "13284952956874418541",
+    "fid": "0x89c26ff692fc4cd3:0xb85da253dc46696d",
+    "placeId": "ChIJ00z8kvZvwokRbWlG3FOiXbg"
+}

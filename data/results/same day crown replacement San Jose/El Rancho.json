@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "El Rancho",
+    "address": "12659 Riley St, Holland, MI 49424",
+    "latitude": 42.8281731,
+    "longitude": -86.0952137,
+    "rating": 4.4,
+    "ratingCount": 1573,
+    "priceLevel": "$10–20",
+    "type": "Mexican restaurant",
+    "types": [
+        "Mexican restaurant"
+    ],
+    "website": "https://elranchoriley.com/",
+    "phoneNumber": "(616) 786-9505",
+    "openingHours": {
+        "Tuesday": "11 AM–10 PM",
+        "Wednesday": "11 AM–10 PM",
+        "Thursday": "11 AM–10 PM",
+        "Friday": "11 AM–10:30 PM",
+        "Saturday": "11 AM–10:30 PM",
+        "Sunday": "11 AM–9 PM",
+        "Monday": "11 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://elrancho4holland.onlineordering.io/en/order",
+        "https://elranchoriley.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIIRwWL3FlQXPRzLX7gR5KFXuhoO9uD99z-8nLQT6FhQ1aSyQ3JloW1vPQcCgUqDgxsuR7oovKc5B1lT26XGefhNoxZ75edjp7Y1hXOOm4ah4FDImgyUEeChYsryZQos77P4RnMw",
+    "cid": "3483511574022148794",
+    "fid": "0x88198d62ca94d063:0x3057eb51f48d52ba",
+    "placeId": "ChIJY9CUymKNGYgRulKN9FHrVzA"
+}

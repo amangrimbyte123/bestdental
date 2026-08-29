@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Yonge & Merton Dental",
+    "address": "1835 Yonge St #301, Toronto, ON M4S 1X8, Canada",
+    "latitude": 43.696804,
+    "longitude": -79.39574429999999,
+    "rating": 4.9,
+    "ratingCount": 50,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.yongemertondental.com/",
+    "phoneNumber": "+1 416-440-0380",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://yongemertondental.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgti0832tFm75tfEAt8FWH3JLfBAYHnbHR6SqYcIuE9ufmFJkG-FebIyn9QiVwzJB61eoSyCg7pgjqJuJcmvd-TF3-C0g2d88-ek8wsaVBDINX0Hu320Q02_mW61zXMmTwWFoZUw",
+    "cid": "4752039691077284262",
+    "fid": "0x882b33476acf25a3:0x41f2a2ebf137f1a6",
+    "placeId": "ChIJoyXPakczK4gRpvE38eui8kE"
+}

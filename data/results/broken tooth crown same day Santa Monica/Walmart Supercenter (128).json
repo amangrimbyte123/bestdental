@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2850 Maysville Pike, Zanesville, OH 43701",
+    "latitude": 39.891748899999996,
+    "longitude": -82.0409198,
+    "rating": 3.9,
+    "ratingCount": 3083,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3581-zanesville-oh/?veh=seo_loc",
+    "phoneNumber": "(740) 452-3282",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWrlIzXSrqKCAUIRyhjuTb3sTmCrsms7DGKluKh8jZmPtlMz5jRCsFsqJLjtjA-RyvFZwpRGl99wveCFEA-QSSsC3rOuTSuj5ShgvmQMgktlLhzL4wj4l4-rHl_21uoj8N9UsEzA",
+    "cid": "5919611966698876361",
+    "fid": "0x8837f01f63ac1827:0x5226afb8633cedc9",
+    "placeId": "ChIJJxisYx_wN4gRye08Y7ivJlI"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 2,
+    "title": "Comfort Smiles Dentistry",
+    "address": "1204 N Broad St, New Orleans, LA 70119",
+    "latitude": 29.9745562,
+    "longitude": -90.0790914,
+    "rating": 4.9,
+    "ratingCount": 253,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist"
+    ],
+    "website": "https://comfortsmilesdentistry.com/",
+    "phoneNumber": "(504) 821-2545",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://comfortsmilesdentistry.com/schedule-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7v_j8fNLURXqL5u83-WGnPNZUg3oqpYlOQHT6_JZsexbnnfhugVSYfQ7hCzL2cfvcqdTBeXTUsUCRVkAKg2MgerprjdR48BsxdDg5gXSSeSqPDebT8dXM8O_zl5ufgxq6U6Yr3w",
+    "cid": "5411119002541950102",
+    "fid": "0x8620af55fc7cc943:0x4b1828103fe10496",
+    "placeId": "ChIJQ8l8_FWvIIYRlgThPxAoGEs"
+}

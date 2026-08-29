@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Rouses Market",
+    "address": "91 Westbank Expy Suite 600, Gretna, LA 70056",
+    "latitude": 29.9188251,
+    "longitude": -90.0508222,
+    "rating": 4.5,
+    "ratingCount": 1803,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Butcher shop",
+        "Deli",
+        "Liquor store",
+        "Produce market"
+    ],
+    "website": "https://www.rouses.com/",
+    "phoneNumber": "(504) 267-9090",
+    "description": "Supermarket chain offering produce, meat & seafood, plus grab-&-go dinners & beer.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjTT9esTDYlqrc-nnseQBvzIQ6xikq1nseEGlAhdtjxuoeshzri0xfpQ_JBi-qum2snoPjD9ALJP6XxCAtZb4siQs68QrhBgv2PK996XPquzp27J6IO7vBvkJr2KpdeFM3p-2X",
+    "cid": "6981252950127112458",
+    "fid": "0x8620a6f1999149db:0x60e26491e379710a",
+    "placeId": "ChIJ20mRmfGmIIYRCnF545Fk4mA"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Lowe's Home Improvement",
+    "address": "201 Riverside Dr, East Peoria, IL 61611",
+    "latitude": 40.680549,
+    "longitude": -89.58391,
+    "rating": 4.1,
+    "ratingCount": 2078,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Building materials supplier",
+        "Flooring store",
+        "Furniture store",
+        "Garden center",
+        "Hardware store",
+        "Outdoor furniture store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.lowes.com/store/IL-East-Peoria/1193?cm_mmc=lod-_-c-_-lcl-_-awr-_-yxt-_-go-_-1193-_-na-_-0-_-0&y_source=1_MTE4MzA3NC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(309) 694-0774",
+    "description": "Home improvement chain for appliances & gardening supplies, plus tools & hardware.",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0h32u2dR5YhxJrk_M8jGH2Gz_gxCi1uwckDGa224FH3uTQxrHgePfdLDLoyiV5sODR7XJoS46GFPLRmL31M5HHdCJTF3l0wtTUMm5kDBA9qzSOpgp-1y-8NdoZ3CDm70nhPHAeraU6ik9",
+    "cid": "2366739243217670787",
+    "fid": "0x880a59a9421ccc83:0x20d858cd5bf75283",
+    "placeId": "ChIJg8wcQqlZCogRg1L3W81Y2CA"
+}

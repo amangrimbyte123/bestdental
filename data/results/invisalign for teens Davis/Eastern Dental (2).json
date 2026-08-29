@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Eastern Dental",
+    "address": "1228 NJ-37 West, Toms River, NJ 08755",
+    "latitude": 39.9803891,
+    "longitude": -74.2498932,
+    "rating": 4.2,
+    "ratingCount": 1155,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "http://www.easterndental.com/",
+    "phoneNumber": "(732) 474-6983",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.easterndental.com/offices/toms-river-nj/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNnPi1giGGCfwvnef5V6BAuhyJEr9NggwnIF5ofSBCreuKF5BZbo-F_R6ZXEW8JD3I56Q_XUamFq7gARo-ZFcEfNzwugb890Mr6DNfePnBizKmQWQOxzvZGE-9syGJiawdhDX7",
+    "cid": "4149839720040793902",
+    "fid": "0x89c176439f124981:0x3997313d13d6872e",
+    "placeId": "ChIJgUkSn0N2wYkRLofWEz0xlzk"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "St. Mary's Hospital - Kankakee",
+    "address": "500 W Court St, Kankakee, IL 60901",
+    "latitude": 41.120394399999995,
+    "longitude": -87.8720068,
+    "rating": 4.2,
+    "ratingCount": 551,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://stmaryshospitalkankakee.org/",
+    "phoneNumber": "(815) 937-2400",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqyHjzM5e-Pqj-KqDyrHACJZtQgmiwXIhMXJtlI8zP8fjUOXEKQCnqTzP1aTgDIcbHDc_g5r9-aVibevg3w-PQj3EoV8nXX9oakyTrf8sWmPtGhviVE5kdHph0FShzUn_PHkr6J7MTB9Bt",
+    "cid": "8822912854308283605",
+    "fid": "0x880ddd6a8037f443:0x7a71487ec545e4d5",
+    "placeId": "ChIJQ_Q3gGrdDYgR1eRFxX5IcXo"
+}

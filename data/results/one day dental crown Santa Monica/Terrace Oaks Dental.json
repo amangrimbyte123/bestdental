@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Terrace Oaks Dental",
+    "address": "11426 N 53rd St, Temple Terrace, FL 33617",
+    "latitude": 28.051966,
+    "longitude": -82.395883,
+    "rating": 4.7,
+    "ratingCount": 345,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.terraceoaksdental.com/",
+    "phoneNumber": "(813) 985-6606",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.terraceoaksdental.com/request_appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnowE4sxRGW0oLddiwK3sgEAFTzECIgPsSc7ZmrI2YS7OzsEqeaj13-YKPqjwbQUrz1tcFhKkvp9Tq_1pF0Ux2Xi77YUOKERenzdm7u0eeFklZ8Vk_OdhpDV_pTcZ8Il2Sn4xup",
+    "cid": "18253594601167959782",
+    "fid": "0x88c2c7da7cd79825:0xfd51cb93fc9ab6e6",
+    "placeId": "ChIJJZjXfNrHwogR5raa_JPLUf0"
+}

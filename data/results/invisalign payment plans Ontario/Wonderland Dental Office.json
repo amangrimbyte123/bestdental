@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Wonderland Dental Office",
+    "address": "1061 Wonderland Rd S, London, ON N6K 3X4, Canada",
+    "latitude": 42.9394,
+    "longitude": -81.2824,
+    "rating": 4.7,
+    "ratingCount": 263,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://wonderlanddental.ca/contact-us/",
+    "phoneNumber": "+1 519-649-1108",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9:30 AM–3 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://wonderlanddental.ca/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZz0Mx_tUWzQgAZcrIfMAq1T-0kTYJZ5x_vgiKfBCdmU-kimGs1_OUz8SbYJIJFa0pjFPr4nzgXyaUK7ROM49vI0Q028FtFP-2hvushmS7qRVU82FBbgejuwq961Q-zOEZARwX",
+    "cid": "13815250717660631670",
+    "fid": "0x882ef13d8630d7dd:0xbfb9a154d51f5276",
+    "placeId": "ChIJ3dcwhj3xLogRdlIf1VShub8"
+}

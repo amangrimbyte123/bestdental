@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Miller Family Dentistry",
+    "address": "4301 Hillsboro Pike #221, Nashville, TN 37215",
+    "latitude": 36.099098,
+    "longitude": -86.82238559999999,
+    "rating": 5,
+    "ratingCount": 690,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.millerfamilydentistrytn.com/",
+    "phoneNumber": "(629) 310-0441",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://platform.swellcx.com/3_0/appointment-request/webpage/5cae479a-af3a-4d57-933b-0a5bd14f72a5"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbz2g3ArL-sGif3YEPGmv_j2fd8hnkQ2q3QcE22gsfWCeC3Auq3I17tN_VBrxe-6m-f_5UHQOOK6VLw--2S8HHZHTpTbvUqCetTi4oc8Prs-D4Qvn3ZgFGNLyEhWSRz-U5vDU_",
+    "cid": "9203501248525126717",
+    "fid": "0x8864638781788f67:0x7fb9679f90344c3d",
+    "placeId": "ChIJZ494gYdjZIgRPUw0kJ9nuX8"
+}

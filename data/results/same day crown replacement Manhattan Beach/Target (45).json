@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "1850 Jonesboro Rd, McDonough, GA 30253",
+    "latitude": 33.467817499999995,
+    "longitude": -84.21687,
+    "rating": 3.9,
+    "ratingCount": 1065,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mcdonough/1461",
+    "phoneNumber": "(678) 583-2184",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTtXZfyk2aWrgP_g9K3gqTNB6mhEVnV9gQPBFo013Y4mpV0bpVfc6XjXxeyqjcgzJ2KOOLWP8tvO35NhbHX0rr9C-kdmlRgMOWsnOs1i_NKSt3UQmKpvdNFkaw1nH6AWEzXfP-",
+    "cid": "18300261389606504147",
+    "fid": "0x88f459c58cd13219:0xfdf796c6604ac6d3",
+    "placeId": "ChIJGTLRjMVZ9IgR08ZKYMaW9_0"
+}

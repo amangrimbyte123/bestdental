@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "2107 S 11th St, Niles, MI 49120",
+    "latitude": 41.7893183,
+    "longitude": -86.2466512,
+    "rating": 3.7,
+    "ratingCount": 4410,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2010-niles-mi/?veh=seo_loc",
+    "phoneNumber": "(269) 683-2773",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQJPpSQlMsgdc8dOefV1HyYkicG4UXeh6PFf9GPkro5162Is4-QDXw7Qibr2LP4ZkgaBxtBrjZhIDj8RbspwTrqWil3TM1UjvVDw8Cjxvru_gZcXXUrfy6YYWurz6jWZ_hm4E9",
+    "cid": "7746423117915438643",
+    "fid": "0x8816d4b1b0b78989:0x6b80d2c88f393e33",
+    "placeId": "ChIJiYm3sLHUFogRMz45j8jSgGs"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Lake Forest Dental",
+    "address": "7937 Clayton Rd, St. Louis, MO 63117",
+    "latitude": 38.6378409,
+    "longitude": -90.3413131,
+    "rating": 4.9,
+    "ratingCount": 332,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lakeforestdental.net/",
+    "phoneNumber": "(314) 725-2232",
+    "openingHours": {
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM",
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://lakeforestdental.net/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYgWDpE7aMhuDgrlvI390wSCMY8fhwKO9hDV_aicYpqoYA48W98i7GAGnJqvar1vD6M6ARahVPxNrsz1oX5IV8Hp7NbF0IOspfHNv4j1-GsF-TuFwhdk5RqANpEk4TpGLJOZ-_LGuVa9M",
+    "cid": "1447299301137061107",
+    "fid": "0x87d8cb26a4a6aa4f:0x1415d70bd7f214f3",
+    "placeId": "ChIJT6qmpCbL2IcR8xTy1wvXFRQ"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Bright Starr Pediatric Dentistry",
+    "address": "10201 Martin Luther King Jr Hwy Suite 240A, Bowie, MD 20720",
+    "latitude": 38.9550682,
+    "longitude": -76.8280829,
+    "rating": 4.7,
+    "ratingCount": 505,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Pediatric dentist"
+    ],
+    "website": "http://brightstarrpediatricdental.com/",
+    "phoneNumber": "(240) 764-5753",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/7e7c14fc-a73b-4512-a577-8a39ba4d59f6/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVJtQAM1gU8NYqkBetjpj5xxtMEhhY3Yyc8TBdnBwp7Cy9B9W988MFHP8Fo_qxFWvirIp_92GZF7Gh3T7dUQzp3i7d73cPXK2n8Rj47kbTp9MFUZWHZikoucEEVR9AddeYAP9fhQ",
+    "cid": "6533265887082605698",
+    "fid": "0x89b7c1d8235fb693:0x5aaad2b5a6bc6c82",
+    "placeId": "ChIJk7ZfI9jBt4kRgmy8prXSqlo"
+}

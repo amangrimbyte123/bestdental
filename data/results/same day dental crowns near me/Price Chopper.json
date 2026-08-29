@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Price Chopper",
+    "address": "152 Harte Haven Plaza, Massena, NY 13662",
+    "latitude": 44.9199847,
+    "longitude": -74.8859749,
+    "rating": 4.2,
+    "ratingCount": 395,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "ATM",
+        "Bakery",
+        "Butcher shop deli",
+        "Deli",
+        "Grocery delivery service",
+        "Grocery store",
+        "Organic food store",
+        "Produce market"
+    ],
+    "website": "https://www.pricechopper.com/stores/ny/massena/price-chopper-32.html",
+    "phoneNumber": "(315) 769-0042",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-J5xyvm7pMop5tfKpvyH0lJ4ojCAWC5Pu5tUjbs-MtOw8lW9RzoAAvFArE6uNuW80dRc5wIyrzJTLf5D_MCJ8vIIV0NplWSc58W9ZAqBc7qH9ZjtkD1FHXj_RHFWeTNySotWI",
+    "cid": "17327168681443786192",
+    "fid": "0x4ccc3fd982a0d9af:0xf076781cccbafdd0",
+    "placeId": "ChIJr9mggtk_zEwR0P26zBx4dvA"
+}

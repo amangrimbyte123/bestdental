@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "eTeam Inc.",
+    "address": "285 Davidson Ave Ste 406, Somerset, NJ 08873",
+    "latitude": 40.5334077,
+    "longitude": -74.5290382,
+    "rating": 4.4,
+    "ratingCount": 1512,
+    "type": "Employment agency",
+    "types": [
+        "Employment agency"
+    ],
+    "website": "http://www.eteaminc.com/",
+    "phoneNumber": "(732) 248-1900",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zCB_9hFjnD6QysbIIQXfvA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=99.209&pitch=0&thumbfov=100",
+    "cid": "17314500030820132254",
+    "fid": "0x89c3b81c833d8e65:0xf049760ab886259e",
+    "placeId": "ChIJZY49gxy4w4kRniWGuAp2SfA"
+}

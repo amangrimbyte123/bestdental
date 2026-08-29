@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "861 Hanover St, Manchester, NH 03104",
+    "latitude": 42.985228899999996,
+    "longitude": -71.4278715,
+    "rating": 4.4,
+    "ratingCount": 781,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/new-hampshire/manchester/",
+    "phoneNumber": "(603) 232-2266",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2465&rwg_token=AE37R_gbu5Z6SS004cgBFZf9EVdpqTaOEh9ZD5wqD5KvBEfnRddobKazf8ORNS-j83fxkRSF_msZze45AsvSPCntGfWPzoJ42w%3D%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2465,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbExGDylrQWT82Dz7gRjmr2PDujXkN_6FeU14qK8jc7paQn1GYCnqsjwWjr3Cr8RRc0Uqn9xQmKjuCBcvhCNgEC_64ay4HZS320bkgSUPohUCZ0Nre4jKhwKifktAbYFaQLxVg",
+    "cid": "13039962252410637641",
+    "fid": "0x89e24fa99f2f5399:0xb4f7409473704d49",
+    "placeId": "ChIJmVMvn6lP4okRSU1wc5RA97Q"
+}

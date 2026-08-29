@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Coshocton Dentistry",
+    "address": "448 Main St #204, Coshocton, OH 43812",
+    "latitude": 40.273795299999996,
+    "longitude": -81.8636781,
+    "rating": 4.9,
+    "ratingCount": 250,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.coshoctondentistry.com/",
+    "phoneNumber": "(740) 622-5774",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM",
+        "Tuesday": "9 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkO3UNewXGBRhRQp0VqvGx2TKCkdox54_5gtdHjGNl1O2KW-6PyalcqCVEIcDysPv0fadgGklTqOft_kusZbYcA70fT2qbHXgiMzVlqfy-8uxL4u4en3vEB1bheJqhIKoomRNRACQ",
+    "cid": "16830288227392547321",
+    "fid": "0x8837a1fdb4266f27:0xe99131f8dd2be9f9",
+    "placeId": "ChIJJ28mtP2hN4gR-ekr3fgxkek"
+}

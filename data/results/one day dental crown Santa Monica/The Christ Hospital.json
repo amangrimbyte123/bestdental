@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "The Christ Hospital",
+    "address": "2139 Auburn Ave, Cincinnati, OH 45219",
+    "latitude": 39.1211246,
+    "longitude": -84.5103073,
+    "rating": 3.2,
+    "ratingCount": 614,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.thechristhospital.com/locations/locations-hospital",
+    "phoneNumber": "(513) 585-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnf9ULqSWYKQrNzGqJxhyUgMcJzFGJbf_n-Rxy6bDC2bF7x0kOa1Uf-i2p4_Qp4G2-m2FdQF-ywtSjJ3DVQGJmomHwqlEqe8yfB2fMqQtlxVPD3x-eSC3VH-MpRMsdBX6DbhytFhgQOsFhg",
+    "cid": "4067038433083315335",
+    "fid": "0x8841b3efa06bfc2d:0x387105e823cad487",
+    "placeId": "ChIJLfxroO-zQYgRh9TKI-gFcTg"
+}

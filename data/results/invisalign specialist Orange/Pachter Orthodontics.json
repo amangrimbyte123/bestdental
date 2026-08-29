@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Pachter Orthodontics",
+    "address": "465 E Main St, Middletown, NY 10940",
+    "latitude": 41.444688,
+    "longitude": -74.389175,
+    "rating": 5,
+    "ratingCount": 687,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://pachterortho.com/",
+    "phoneNumber": "(845) 343-8212",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwPsjwJlrDKO0C0TlJoLOu24-vgwHbWKFAX92DnRjqEYSVaf1qqn2xomfL1SzEpNpoPWlcB9tnWxt798fAf_tNLbSLcdzWxTDJaGMNaXYPlXz5SIaXL58c83sJLvPnWP7xl2oY",
+    "cid": "18388162092415196396",
+    "fid": "0x89c32d7695fff529:0xff2fdfff96b61cec",
+    "placeId": "ChIJKfX_lXYtw4kR7By2lv_fL_8"
+}

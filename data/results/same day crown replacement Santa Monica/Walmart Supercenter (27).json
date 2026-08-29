@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "5555 S US Hwy 41, Terre Haute, IN 47802",
+    "latitude": 39.3996011,
+    "longitude": -87.4053623,
+    "rating": 3.9,
+    "ratingCount": 4703,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1310-terre-haute-in/?veh=seo_loc",
+    "phoneNumber": "(812) 299-4677",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklwPUOIb8iKW9Lj8f3FC-Fs2Uf4u0yW_PpSgWDGQ0sek0jw14vjZxv9Sbfm_mgaPMKcje9zrm_QCgwG-A1SqYRRnE8fmrwrIjp7y-918k_tERkZVXA9MlEjoAal3KgHILpKhhhxA",
+    "cid": "13877044697272534033",
+    "fid": "0x886d7a418f9c2387:0xc0952aa0e125c411",
+    "placeId": "ChIJhyOcj0F6bYgREcQl4aAqlcA"
+}

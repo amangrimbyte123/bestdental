@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Dental Dreams",
+    "address": "1725 E Sherman Blvd, Muskegon, MI 49444",
+    "latitude": 43.2045069,
+    "longitude": -86.201707,
+    "rating": 3.6,
+    "ratingCount": 816,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.dentaldreams.com/",
+    "phoneNumber": "(231) 737-0037",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/dental-dreams-muskegon"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLLAE7xLFa99wZSGLgP6KadYjYXvv0oslKfrHQBfJuD9cZQIWIFZApJNyq3mK_iGlu3Qq_eR6skapR4oidtezo1r7ftlGrMG2Zxa2EcjvyxIUp3EJmlKE2nsUuNBPb4XV_xHoo8w",
+    "cid": "1915685023074722136",
+    "fid": "0x88197c3e34549e8d:0x1a95e160f5e7a158",
+    "placeId": "ChIJjZ5UND58GYgRWKHn9WDhlRo"
+}

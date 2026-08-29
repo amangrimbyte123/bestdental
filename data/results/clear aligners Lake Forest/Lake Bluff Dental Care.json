@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Lake Bluff Dental Care",
+    "address": "32 E Scranton Ave, Lake Bluff, IL 60044",
+    "latitude": 42.279848,
+    "longitude": -87.84439979999999,
+    "rating": 4.9,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "General practitioner",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "http://lakebluffdentalcare.com/",
+    "phoneNumber": "(847) 234-0557",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lakebluffdentalcare.net/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_6gtti3kDRLEscFjBWrDdfPlWKBGFkfHDe2TdjTS612alkWl4d-NFna68vC-PW0FOWOs1jHieFAHAep0fNyGKWPu8AR-TyYRLmstkTm2J6CFY6y-s7lCBlb0kNZsUnC5-lTCbgKncAZs",
+    "cid": "17782301649498743452",
+    "fid": "0x880feb4608fcb7f5:0xf6c76d22b337229c",
+    "placeId": "ChIJ9bf8CEbrD4gRnCI3syJtx_Y"
+}

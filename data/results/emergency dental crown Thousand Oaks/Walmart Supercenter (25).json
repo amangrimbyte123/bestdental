@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "23605 Airport Rd, Coshocton, OH 43812",
+    "latitude": 40.2952362,
+    "longitude": -81.85078109999999,
+    "rating": 3.8,
+    "ratingCount": 2705,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1937-coshocton-oh/?veh=seo_loc",
+    "phoneNumber": "(740) 622-1278",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQ5fS4Q_mpPX5sXoqWSDDVRrd3N98vNdezQTdVV2AfkNXc7jzWnKhTjv1bxve98omqsQdq1tu5OVrhOpY0FgSyho35r2vpFmHyEilqFp72nvxDJ9LldVwKvR_YW_7ueKNsoSUk",
+    "cid": "466800752850376638",
+    "fid": "0x8837a1c5c7a50cbb:0x67a68cfbe8817be",
+    "placeId": "ChIJuwylx8WhN4gRvheIvs9oegY"
+}

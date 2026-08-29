@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Girgis Dental Care",
+    "address": "1385 Bank St #203, Ottawa, ON K1H 8N4, Canada",
+    "latitude": 45.3844329,
+    "longitude": -75.6719383,
+    "rating": 5,
+    "ratingCount": 210,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.girgisdentalcare.ca/",
+    "phoneNumber": "+1 613-738-1113",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNN56u10TMTydADc__STddxZIJBipMuLHVS6JgpxCjAnFk4pq349Q1czMwpNEa0z0_EBO2tQNpGBCSMk3iVqNXmW0qUf0EPZzBhsI6dRl1z8vaAMqFSJVEZJEaHCvi9j4U4QjI",
+    "cid": "546143865267350748",
+    "fid": "0x4cce05fc3f8ae0c7:0x7944af3ad84ecdc",
+    "placeId": "ChIJx-CKP_wFzkwR3OyErfNKlAc"
+}

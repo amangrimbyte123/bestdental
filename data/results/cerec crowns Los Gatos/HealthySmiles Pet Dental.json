@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "HealthySmiles Pet Dental",
+    "address": "3066 Grand Ave, Miami, FL 33133",
+    "latitude": 25.727924299999998,
+    "longitude": -80.2431994,
+    "rating": 4.9,
+    "ratingCount": 236,
+    "type": "Pet groomer",
+    "types": [
+        "Pet groomer",
+        "Dental clinic"
+    ],
+    "website": "http://www.healthysmiles.pet/",
+    "phoneNumber": "(305) 882-9804",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://healthysmiles.pet/locations/miami-store"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnm1fYNQmDMGISVyqctmgBXxKmaKW9nb8P6yKzMpL4IzhcE0Lr9kRvWK_zPtSSoiA9HUtdvJTMrlK7xidpjNl5GHGHNg6bxSjVDu8cOFPLg5Gs28c1jzAVpiUt5VX_DCm7ewps5Gw",
+    "cid": "4206146287936066348",
+    "fid": "0x88d9b7edb86b8439:0x3a5f3bc385c1d32c",
+    "placeId": "ChIJOYRruO232YgRLNPBhcM7Xzo"
+}

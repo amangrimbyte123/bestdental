@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Crown Town Animal Hospital",
+    "address": "413 Dalton Ave Ste e, Charlotte, NC 28206",
+    "latitude": 35.2392153,
+    "longitude": -80.8353618,
+    "rating": 4.9,
+    "ratingCount": 212,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "http://www.crowntownvet.com/?utm_source=gmb&utm_medium=organic",
+    "phoneNumber": "(704) 741-9997",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–12 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://crowntownvet.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMb92w2ERbzmHNnpGnSze4uhCL4FAENei68Yf0ZytYW8Ff24_1snOjA6g3v4tv9_OYeldanXC3U6mI5e9lImU3jZ7HMH4CKs3yDiJroFioCOIzUvryVBOgFfuqJoMulXid8L_q",
+    "cid": "10022995315720991951",
+    "fid": "0x8856a1cb46e6f14b:0x8b18d522b2f434cf",
+    "placeId": "ChIJS_HmRsuhVogRzzT0siLVGIs"
+}

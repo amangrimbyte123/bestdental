@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "Seneca Smiles",
+    "address": "1025 Seneca Rd Ste B, Great Falls, VA 22066",
+    "latitude": 39.0016365,
+    "longitude": -77.3434371,
+    "rating": 4.9,
+    "ratingCount": 243,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://senecasmilesva.com/",
+    "phoneNumber": "(571) 306-7676",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/seneca?rwg_token=AE37R_gRGVSOcCLdgdnjL5AgAS7Lvxj4S30XgX7Ijb8dUmKtf4DQvoNRkmYQxL8QmZZdULiEyq3dT9fwf9HNHmw_4EBDCbduCQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqk63rTtde9iwqGlhV7xLfhILrCVNeuf0_xasJx_-NW3XkUUG7ZF6q5q9T1gg0F4SffXlaboRpkyVtIixDOsKLDCNy4EZfLpKRi7NTDy6OHpTfMNCILxLRp_Fq0M6wFCqz7Mo",
+    "cid": "4307950814935987953",
+    "fid": "0x89b637a81b70b77d:0x3bc8ea71121d36f1",
+    "placeId": "ChIJfbdwG6g3tokR8TYdEnHqyDs"
+}

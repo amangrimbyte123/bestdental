@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Tompkins Orthodontics",
+    "address": "1305 S Woodstream Rd, Columbia, SC 29212",
+    "latitude": 34.0745435,
+    "longitude": -81.1775926,
+    "rating": 5,
+    "ratingCount": 91,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.tompkinsortho.com/",
+    "phoneNumber": "(803) 781-5253",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "8:45 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneDIkf1-sXP1Y4tJA1xzz47uwOJnJg1fUhvnJmOqyXZx1SA6GgvlsWvS84BSogd4pFbM-AFhWTWaozVfoOkZSc-qAjB1uMyV8YLWFN6l_oTleryIDKADO3UWMhPvkkGj5DbHPggg",
+    "cid": "6039358820867235530",
+    "fid": "0x88f8989129ed6fe3:0x53d01cd984e9deca",
+    "placeId": "ChIJ42_tKZGY-IgRyt7phNkc0FM"
+}

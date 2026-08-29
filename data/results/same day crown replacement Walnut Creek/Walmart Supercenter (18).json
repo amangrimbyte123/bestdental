@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "2500 S Adams Rd, Rochester Hills, MI 48309",
+    "latitude": 42.6434813,
+    "longitude": -83.1980555,
+    "rating": 3.7,
+    "ratingCount": 7298,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2354-rochester-hills-mi/?veh=seo_loc",
+    "phoneNumber": "(248) 853-0433",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7HboHMS2O-lWCFjvP_1Xd9dweAHrOGFjfZQ7Jin8tfQujB9tipvABbMqt9lLxkvj1NFwzlrUWnrzrJBpAbSgma9OIUQKp4Tl2jDncuD07_EcW_AMtS7PlDMWnfS7grcbebbv1Jkn4Erjb",
+    "cid": "8662224225686687396",
+    "fid": "0x8824c1c804b8032b:0x78366709f0d68ea4",
+    "placeId": "ChIJKwO4BMjBJIgRpI7W8AlnNng"
+}

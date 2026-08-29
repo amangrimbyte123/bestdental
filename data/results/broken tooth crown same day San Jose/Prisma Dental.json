@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Prisma Dental",
+    "address": "300 metros Este de Plaza Mayor, San José, Rohrmoser, 1000, Costa Rica",
+    "latitude": 9.9429135,
+    "longitude": -84.11434489999999,
+    "rating": 4.7,
+    "ratingCount": 186,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Periodontist"
+    ],
+    "website": "https://prismadental.com/",
+    "phoneNumber": "+506 2291 5151",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkobr2lHrQ0Wh0ujHm17r7sFmF_Vr7owgkki_s8aGch7fe8aPsGg_lO81_FdqC0alEcEWxRPO68oM0m0rVaO_I2iPIROfpwvjs_fg0q7QtNLFyFQrhgI1oRkcO1CSYtP-nQRVbB",
+    "cid": "5340804003178748166",
+    "fid": "0x8fa0fb59a8641865:0x4a1e58f1b0741906",
+    "placeId": "ChIJZRhkqFn7oI8RBhl0sPFYHko"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Dr. Ella Dekhtyar",
+    "address": "372 Stockton St, Brooklyn, NY 11206",
+    "latitude": 40.6973391,
+    "longitude": -73.9369507,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.broadwayfamilydentalpc.com/dentist-brooklyn-ella-dekhtyar-dds/",
+    "phoneNumber": "(718) 455-4400",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.broadwayfamilydentalpc.com/contact/",
+        "https://app.nexhealth.com/appt/BroadwayFamilyDental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhCgyXZ2xn_rK-GR1EUNIUJvg1cNFyraslJ_f_fhDU15PoTAtzT-3uFT4KnCgEX9b3fyybhC7YQHGWMWaIVkaJWAHijeGvHY0V_vvb4wtOEGYBI4Bz8U4t2_cCEk9hkz15aZGEyL31uLwB",
+    "cid": "76515149527834347",
+    "fid": "0x89c25c0c1fd02bf5:0x10fd61f838adeeb",
+    "placeId": "ChIJ9SvQHwxcwokR696Kgx_WDwE"
+}

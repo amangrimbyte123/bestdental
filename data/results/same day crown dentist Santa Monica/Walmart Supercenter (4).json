@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "2812 Main St, Newberry, SC 29108",
+    "latitude": 34.280232999999996,
+    "longitude": -81.5924082,
+    "rating": 3.6,
+    "ratingCount": 2755,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/624-newberry-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 276-4411",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndaGC8Xcn1pBpNGDBs6g0PZm1NDHfLUzln2noDlEal89EydqGfslfafqUX1Ijc2xO4RPkrcO_05EYDnALBed30F_ailqF-w2E6qtFPTc3jSPdB5d7MwEW21MM0_PfJ9w4wOFRH",
+    "cid": "807815474193545949",
+    "fid": "0x8857d4233ef0637d:0xb35efe4cf5ebadd",
+    "placeId": "ChIJfWPwPiPUV4gR3bpez-TvNQs"
+}

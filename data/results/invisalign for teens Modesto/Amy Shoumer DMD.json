@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Amy Shoumer DMD",
+    "address": "919 Conestoga Rd Bldg One Suite 100, Bryn Mawr, PA 19010",
+    "latitude": 40.025462,
+    "longitude": -75.3353132,
+    "rating": 4.9,
+    "ratingCount": 80,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Sleep clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dramyshoumer.com/?utm_source=gmb&utm_medium=url&utm_campaign=website",
+    "phoneNumber": "(610) 234-3881",
+    "openingHours": {
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM",
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–2:30 PM"
+    },
+    "bookingLinks": [
+        "https://dramyshoumer.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgIaSBQwK71_ja9aVFqudio55SfnLpUdMC3rYKQYsYbI5wajBH1upF_XHUqphF-ZXRVTnCKvzcjIU-YAJ7D35fzO2r8ze-ItnaZ3Ci6ZTKKDhrp_I5EJ5G9Cpnadaxilv6d_snUeK8Zv0",
+    "cid": "16500209360942804100",
+    "fid": "0x89c6bffecf5c41c5:0xe4fc84fdee922c84",
+    "placeId": "ChIJxUFcz_6_xokRhCyS7v2E_OQ"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Fountain City Dental Care",
+    "address": "3248 Tazewell Pike #102, Knoxville, TN 37918",
+    "latitude": 36.0286854,
+    "longitude": -83.91906379999999,
+    "rating": 4.8,
+    "ratingCount": 111,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://stanpozegadds.net/",
+    "phoneNumber": "(865) 689-5850",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=hwobYgREXYBQJSOTVWGuMQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=60.395443&pitch=0&thumbfov=100",
+    "cid": "17286393645522430535",
+    "fid": "0x885c15f4e17a5c3b:0xefe59b6ef0ef2a47",
+    "placeId": "ChIJO1x64fQVXIgRRyrv8G6b5e8"
+}

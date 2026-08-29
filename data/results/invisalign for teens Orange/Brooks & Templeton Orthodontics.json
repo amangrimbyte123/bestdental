@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Brooks & Templeton Orthodontics",
+    "address": "718 Thompson Ln #123, Nashville, TN 37204",
+    "latitude": 36.1124252,
+    "longitude": -86.7647784,
+    "rating": 5,
+    "ratingCount": 82,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://nashvilleorthodontists.com/",
+    "phoneNumber": "(615) 800-3101",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://leads.greyfinch.com/45d4ef3c-8566-4cca-9733-259619305eef"
+    ],
+    "cid": "4957770403049785745",
+    "fid": "0x8864659f4379a593:0x44cd89ea07ba4991",
+    "placeId": "ChIJk6V5Q59lZIgRkUm6B-qJzUQ"
+}

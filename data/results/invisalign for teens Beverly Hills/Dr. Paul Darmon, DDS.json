@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Dr. Paul Darmon, DDS",
+    "address": "31815 Southfield Rd #20, Beverly Hills, MI 48025",
+    "latitude": 42.523357,
+    "longitude": -83.2242916,
+    "rating": 5,
+    "ratingCount": 246,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.drdarmon.com/",
+    "phoneNumber": "(248) 645-8800",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCVsDRd1DuXD9poa4V65K9P37072q8e26PMF37UR6u4Yx26Wlxx0ePvEM-FtS8v0PMciVOCwiATFy0c8M8fIUKDViPHTu3w6uusrtGaz79uWc1BRrisVotUF60V9zhxv2pDwk",
+    "cid": "5545938490490053054",
+    "fid": "0x8824c7c149af8f33:0x4cf721ac67d361be",
+    "placeId": "ChIJM4-vScHHJIgRvmHTZ6wh90w"
+}

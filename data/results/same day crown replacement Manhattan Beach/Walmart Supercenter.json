@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "160 Pooler Pkwy, Pooler, GA 31322",
+    "latitude": 32.1438926,
+    "longitude": -81.2437948,
+    "rating": 3.7,
+    "ratingCount": 8429,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2860-pooler-ga/?veh=seo_loc",
+    "phoneNumber": "(912) 748-2677",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsXy2fXle1BGFFCeTW2NZKxFAXS6c-Q_flLm_z9_v-n0dDrEojRWVfeRF8uEma-mcZGQfy_KFbpKuTS9iASCM2E4WSOVmz3MSIzcOa6lykgZCzeMrQIQvgpnEdc77zB1ZEG6u8ZnMLUfTI",
+    "cid": "6536698602092404169",
+    "fid": "0x88fba3fd7fa6fab1:0x5ab704bee5829dc9",
+    "placeId": "ChIJsfqmf_2j-4gRyZ2C5b4Et1o"
+}

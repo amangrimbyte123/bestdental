@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Stoller Medical Group",
+    "address": "515 Madison Ave #1205, New York, NY 10022",
+    "latitude": 40.759806,
+    "longitude": -73.973762,
+    "rating": 4.6,
+    "ratingCount": 46,
+    "type": "Hair replacement service",
+    "types": [
+        "Hair replacement service",
+        "Plastic surgeon"
+    ],
+    "website": "https://hairdoctornyc.com/",
+    "phoneNumber": "(212) 920-4499",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hello.chatnow.live/DrRoystoller"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl87UX4u5VDuGttx8XyyZFmIb1oBa1wutG_2s5zB8gwDNj1xOChMe0Vr0WoyX5TvRIRUPhozda1z7fsT_61M42Ne1LaJF6jzTFb-FWSi0qtNKHB0W17zU6zdT-Ey71aiPihjNBT",
+    "cid": "17561140725873423805",
+    "fid": "0x89c6fac735af2bfb:0xf3b5b4728054b5bd",
+    "placeId": "ChIJ-yuvNcf6xokRvbVUgHK0tfM"
+}

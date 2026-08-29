@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "9248 Parkway E, Birmingham, AL 35206",
+    "latitude": 33.5901883,
+    "longitude": -86.7004457,
+    "rating": 3.8,
+    "ratingCount": 5971,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Men's clothing store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/762-birmingham-al/?veh=seo_loc",
+    "phoneNumber": "(205) 833-7676",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkI8sB-IUyJM_yy2F9IoXypIfryDUPz-4jQL3QJaDp7cFCriuXYnY17wMF_HDBCVpU_dnRKHs-W92ureUssBhjt14jnvybWzSeLaywuMQN55Y0H_r069BTrZTYI37nOjluAaKds",
+    "cid": "7247450404487716064",
+    "fid": "0x88890e32cb167465:0x64941dbe86c05ce0",
+    "placeId": "ChIJZXQWyzIOiYgR4FzAhr4dlGQ"
+}

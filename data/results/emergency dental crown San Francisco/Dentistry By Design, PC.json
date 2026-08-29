@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Dentistry By Design, PC",
+    "address": "315 Walt Whitman Rd suite # 205, HUNTINGTN STA, NY 11746",
+    "latitude": 40.8162337,
+    "longitude": -73.41116319999999,
+    "rating": 5,
+    "ratingCount": 80,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://dentistrybydesignny.com/",
+    "phoneNumber": "(631) 823-1004",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwZ1puSu2VXjCDKuxSVptwPlUjtFa1P5QS2aZmURnJFDg46DrqQgmUfl82BAAsFH0RvtvMoqajQ8AN8gKv5nGHq-yIERpGqmctONuDgCuGxfAmWGS_LvpxBgVN8nXjrKpm7Jmj",
+    "cid": "3648248052459630204",
+    "fid": "0x89e82906a8412299:0x32a12e46435dee7c",
+    "placeId": "ChIJmSJBqAYp6IkRfO5dQ0YuoTI"
+}

@@ -1,0 +1,42 @@
+{
+    "position": 15,
+    "title": "Expert Dental - Midtown",
+    "address": "110 E 40th St #104, New York, NY 10016",
+    "latitude": 40.7503706,
+    "longitude": -73.9780354,
+    "rating": 4.5,
+    "ratingCount": 2252,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.expertdentalnyc.com/",
+    "phoneNumber": "(212) 763-3383",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/expertdentalpc",
+        "http://www.expertdentalnyc.com/",
+        "https://nexhealth.info/book/appt/expertdentalpc?lid=74015&rwg_token=AE37R_jWrAbpWV3RsznuTDmrtcukuQLQHVpvUF1VOod2o9gC8S_2AZhhTOpAN-nfhhS8YubwupWakq4odIMe7hs1OW_mBDh6xw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbaqzEP_H0XrkAnr4Fg2LzorUuTxCUlFA9OqK8_VgRVBSraqgbBkXft79cw-96L8RfEygLjtjVkipfTeNLI9T-3NaxoiCaGVy_1-7i8StcFAztNPhCz9w5YzyTGDIow8eeWJTkYg",
+    "cid": "5133162999205027864",
+    "fid": "0x89c2590424ca2b81:0x473ca88d15cb6018",
+    "placeId": "ChIJgSvKJARZwokRGGDLFY2oPEc"
+}

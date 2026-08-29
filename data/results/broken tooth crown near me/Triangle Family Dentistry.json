@@ -1,0 +1,40 @@
+{
+    "position": 7,
+    "title": "Triangle Family Dentistry",
+    "address": "3415 Rogers Rd, Wake Forest, NC 27587",
+    "latitude": 35.950817,
+    "longitude": -78.51179619999999,
+    "rating": 4.6,
+    "ratingCount": 791,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.trianglefamilydentistry.com/locations/wake-forest-rogers-road/",
+    "phoneNumber": "(919) 396-5657",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/Za7NobhJp/booking/locations/d3pogkB1J/services?rwg_token=AE37R_gBH5m6VQk9tzmINsWueuT0fzLevvpuUPSa-Gk4W3BhsG4kLp4PqZUtwkCmjScAlj5xFPxy42J0x1GDJSjJx90AEMOItQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfnQTp6BVWcfHvIe6_GcsVJvgeVeMxC2FSkFDBuXMN3M2wG4lUpiwqkuzqgNZ85gvOAYw61SX6owJdIXuR2pBNmSROclmJ14D_stAkOl1s0MIBRWLQoanYQD4bUm6Gct1ekl2Kzot9nBHZ",
+    "cid": "5096110803773971051",
+    "fid": "0x89ac51985655890f:0x46b905c692fa5a6b",
+    "placeId": "ChIJD4lVVphRrIkRa1r6ksYFuUY"
+}

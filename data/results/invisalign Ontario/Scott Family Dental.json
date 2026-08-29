@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Scott Family Dental",
+    "address": "276 Park Ave, Thunder Bay, ON P7B 1C5, Canada",
+    "latitude": 48.435560699999996,
+    "longitude": -89.2238612,
+    "rating": 4.9,
+    "ratingCount": 458,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Prosthodontist"
+    ],
+    "website": "https://www.scottfamilydental.ca/",
+    "phoneNumber": "+1 807-345-6331",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.scottfamilydental.ca/contactus"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmnZbKr0Dcs62kgNhTIWz7YxoextbPrdbnBAGWK47FKvDIvH_5gvz5uZYuGiO3U4WWLZP6vF_B9BPJ44XOFRdVXdyvkGn5ESoJUfREco--meeOZUVzP3gVnnTGiq_UbQOWWucJuKIVtih_c",
+    "cid": "3932047956219244265",
+    "fid": "0x4d592232c7dcbeab:0x369170c8863faee9",
+    "placeId": "ChIJq77cxzIiWU0R6a4_hshwkTY"
+}

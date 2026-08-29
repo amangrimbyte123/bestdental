@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "2209 State St, New Albany, IN 47150",
+    "latitude": 38.305037999999996,
+    "longitude": -85.8417619,
+    "rating": 4.2,
+    "ratingCount": 604,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/new-albany/139",
+    "phoneNumber": "(812) 945-5046",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_VMCsX9PRslV8fOsxtwuevlEJdJrls1MS4MeIlTNyWLvFE4LC-wWwERzc714ES6pbTxUL8HYDXdXlomY8kRVHaf485Bc1iktAUNIloLKdQocrAbnlj28dsbrsL_oAGwYLIj2n",
+    "cid": "10778374917147091357",
+    "fid": "0x88696c5f417eea41:0x95947ae18088619d",
+    "placeId": "ChIJQep-QV9saYgRnWGIgOF6lJU"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Ocean Dental Center",
+    "address": "735 Fitzwatertown Rd #3, Willow Grove, PA 19090",
+    "latitude": 40.1595207,
+    "longitude": -75.1135528,
+    "rating": 4.7,
+    "ratingCount": 122,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Endodontist"
+    ],
+    "website": "http://www.soceandental.com/",
+    "phoneNumber": "(215) 672-8588",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkeY7Lf2P-3Bbe_ny_mhlus8TUKw7b66QdOjpm0S874H54SNOMtCkP2iU6TnHfRYaqaAA5UBpW8OqKTwMLL-Jj3BTDWFQUKbcwjFXAauxBGgcItGpEWGcW2BS_i7WkoHWRXmoAz",
+    "cid": "10522741470054459771",
+    "fid": "0x89c6afb9f0499bd1:0x9208499d79de297b",
+    "placeId": "ChIJ0ZtJ8LmvxokReyneeZ1JCJI"
+}

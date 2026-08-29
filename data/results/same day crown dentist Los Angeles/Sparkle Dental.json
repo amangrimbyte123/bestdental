@@ -1,0 +1,35 @@
+{
+    "position": 14,
+    "title": "Sparkle Dental",
+    "address": "1405 S Hiawassee Rd C, Orlando, FL 32835",
+    "latitude": 28.5251821,
+    "longitude": -81.46970449999999,
+    "rating": 4.5,
+    "ratingCount": 156,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.sparkledentalfl.com/",
+    "phoneNumber": "(407) 294-6009",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://scheduling.simplifeye.co/#key=ks0VUi8IedB7hErSAe5qP1Vv3xEZ1h9&gaID=null"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTNekWvnmy820Y_hXxk5r75F4VWQvwmE1KMhMB2k-fEbMRZghjpGK0bw85rR2BVB5HGyeoS02F8J9s4gENOs_TPcOxUPohRXH9n7h3aFKnUxdqeVfG6RmvCtIk_5Zr5UKt0N7Dvol12lPb",
+    "cid": "16782940851580677243",
+    "fid": "0x88e7791e30d1fbd1:0xe8e8fbc8e0dbac7b",
+    "placeId": "ChIJ0fvRMB5554gRe6zb4Mj76Og"
+}

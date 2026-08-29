@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Winona Dental",
+    "address": "1262 ON-8, Stoney Creek, ON L8E 5K3, Canada",
+    "latitude": 43.20755,
+    "longitude": -79.6517999,
+    "rating": 4.8,
+    "ratingCount": 18,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://winonadental.com/",
+    "phoneNumber": "+1 289-656-0599",
+    "openingHours": {
+        "Thursday": "10 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://winonadental.com/patient-resources/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQcoxxIYU0DYATlJiIpGzuQVhV0mzwwVrnGFVJW6UbfpHG0TMH-pP_kTUBfyfxK9b8dCwuxSrAIfuOogHePCHOWLOlPbpv0AGhqChhHLlCER1p27WXJLe9aJHtFS1w6JwU6Jcu",
+    "cid": "4095820590307026494",
+    "fid": "0x882ca38015ded57f:0x38d7472054fb263e",
+    "placeId": "ChIJf9XeFYCjLIgRPib7VCBH1zg"
+}

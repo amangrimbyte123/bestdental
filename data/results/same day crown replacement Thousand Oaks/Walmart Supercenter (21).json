@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "4620 Black Horse Pike, Mays Landing, NJ 08330",
+    "latitude": 39.452245999999995,
+    "longitude": -74.6528536,
+    "rating": 4,
+    "ratingCount": 5154,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Supermarket",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2108-mays-landing-nj/?veh=seo_loc",
+    "phoneNumber": "(609) 625-8200",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpvj5dnGN7dDVlApjvZheXwUefBcKhIW_JmQAkf_PGCl-5hSEjYvTE31d1C2YHzyeS5EnczB6kvjBv8cm_JDdg64DtUS6dPsgfN8WzHe2w3wreedQU11TUPFP_R2fXHW7xB6qSEZhjU8s4",
+    "cid": "18121016658144669847",
+    "fid": "0x89c0dccdf329b48f:0xfb7ac8a42da63097",
+    "placeId": "ChIJj7Qp883cwIkRlzCmLaTIevs"
+}

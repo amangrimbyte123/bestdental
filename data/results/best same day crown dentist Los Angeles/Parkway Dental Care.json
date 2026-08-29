@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Parkway Dental Care",
+    "address": "1600 Golf Rd #140, Rolling Meadows, IL 60008",
+    "latitude": 42.053068599999996,
+    "longitude": -88.00180189999999,
+    "rating": 4.8,
+    "ratingCount": 255,
+    "type": "Dental implants provider",
+    "types": [
+        "Dental implants provider",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.smilewithparkwaydental.com/",
+    "phoneNumber": "(847) 259-5600",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/parkway_dental_care_IL",
+        "https://nexhealth.info/book/appt/parkway_dental_care_IL?lid=153297&rwg_token=AE37R_grLW2C0pt9ClrXpXFbQsB5TvFdoAK50HwbwkiaFKjq29eD5qzkp_honjiQDkoqsgc5FkMMLDa6VFqxkc7Ajd7Rtc4Z-Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQE1E-PCGcoA2gXjTWZKvB8Yzk6NUTUED77cz0NnvGo3lQ47Iy4ydnOwgBMhanP875Taua5y8_1hQVBCo11jEg_izaXfCG4zEmtISry1RgjAPEFqQlP0ijyHq4Z9XyYUzjc32b0jtxkxM",
+    "cid": "10954684807307619904",
+    "fid": "0x880fbbd7ffe0ef67:0x9806dbcab5f06e40",
+    "placeId": "ChIJZ-_g_9e7D4gRQG7wtcrbBpg"
+}

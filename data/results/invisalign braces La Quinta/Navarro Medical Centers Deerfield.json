@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Navarro Medical Centers Deerfield",
+    "address": "2001 W Sample Rd #100, Pompano Beach, FL 33064",
+    "latitude": 26.275267499999998,
+    "longitude": -80.1505435,
+    "rating": 4.6,
+    "ratingCount": 154,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "General practitioner",
+        "Medical Center"
+    ],
+    "website": "http://www.navarromedicalcenters.com/deerfield.com",
+    "phoneNumber": "(954) 697-9292",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "7 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "12 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://bit.ly/Contact-Bocawell"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmiYWSm39AUkeN9HYVyUYUK8UshtdiQmvRrFbnP8xFtDhR2FFU7tC56RJl2uOUa2aNh8ORtJb35-JDTCe4Gf8EYsxMY_cnuveN_eBkTalnw9145vsrOTemtScgKNfHLvQkEg5QvP3lJoXr3",
+    "cid": "5354745230446898131",
+    "fid": "0x88d8e1637905c4e9:0x4a4fe06a9b812bd3",
+    "placeId": "ChIJ6cQFeWPh2IgR0yuBm2rgT0o"
+}

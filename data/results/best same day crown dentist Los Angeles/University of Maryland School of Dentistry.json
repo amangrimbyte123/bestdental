@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "University of Maryland School of Dentistry",
+    "address": "650 W Baltimore St, Baltimore, MD 21201",
+    "latitude": 39.2893712,
+    "longitude": -76.6255358,
+    "rating": 3.4,
+    "ratingCount": 297,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental school",
+        "Dental hygienist",
+        "Dentist",
+        "Emergency dental service",
+        "Research institute"
+    ],
+    "website": "https://www.dental.umaryland.edu/",
+    "phoneNumber": "(410) 706-7101",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVu5IVCF2yONTFAI-uRXEcGGP1EYCokOCIGRRdqct4dE1k9is-HbO-2liyH8bhC1iBsjMnElC9F0ruy8jd4e5Ow2VYoz7Bf36A0KOz44iCRHb85Fmv2maZ1s5dso7XX4iyzYJh",
+    "cid": "6859817126353190290",
+    "fid": "0x89c804a7645fe02b:0x5f32f754e06c3d92",
+    "placeId": "ChIJK-BfZKcEyIkRkj1s4FT3Ml8"
+}

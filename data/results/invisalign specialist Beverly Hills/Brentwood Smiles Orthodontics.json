@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Brentwood Smiles Orthodontics",
+    "address": "1895 Brentwood Rd, Brentwood, NY 11717",
+    "latitude": 40.7803883,
+    "longitude": -73.2433914,
+    "rating": 5,
+    "ratingCount": 49,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://brentwoodsmilesortho.com/",
+    "phoneNumber": "(631) 388-7717",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "9 AM–4 PM",
+        "Monday": "Closed",
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://brentwoodsmilesortho.com/ScheduleanAppointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmujbo2YsrnjBy7w0VMv_uFUth8p0t0dgHRLex6UCWadROys8-LQNNoDkQsQOfRcp9cBIRfr80KV4mJ3lg3C-MvM_YEop5vaCPjMXnVlQguEKoBu1gEbcsVkdyySNtnTaMVG7yexonx9xIt",
+    "cid": "15082176339501586789",
+    "fid": "0x8c464e8c58b71201:0xd14ea778d3cb1965",
+    "placeId": "ChIJARK3WIxORowRZRnL03inTtE"
+}

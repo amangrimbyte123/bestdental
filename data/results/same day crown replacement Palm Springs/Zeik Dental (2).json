@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "Zeik Dental",
+    "address": "179 Maple Ave, Red Bank, NJ 07701",
+    "latitude": 40.344817,
+    "longitude": -74.0677755,
+    "rating": 4.7,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.zeikdental.com/",
+    "phoneNumber": "(732) 747-7470",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "8:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFCdThzzqSJol9ech1afGPZglR4oyyEgHu9MEDRi3LtniJxoBp-6yGASAh4I-OsTl4TMbQQtIwOm_l0kGdQGQdO5Afskt7zutBKZf2CNC_58cZ70IeBR1Tl1TZOJ3ax2b3XL50Vw",
+    "cid": "16248596375432849722",
+    "fid": "0x89c23030dbdfa187:0xe17e9c50905fe93a",
+    "placeId": "ChIJh6Hf2zAwwokROulfkFCcfuE"
+}

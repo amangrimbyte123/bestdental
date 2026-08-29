@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Thrive Dental Care",
+    "address": "9347 Baymeadows Rd #105, Jacksonville, FL 32256",
+    "latitude": 30.221398899999997,
+    "longitude": -81.5651503,
+    "rating": 5,
+    "ratingCount": 390,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.thrivedentaljax.com/",
+    "phoneNumber": "(904) 878-2340",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/thrivedc?rwg_token=AE37R_hZCIA4_A5qbI0YIQfgTdGuCX1tIdYNslAShhL3cvCouFPKJGA7ctEQl5CFXpvcYlvJ_2FdHaEhrX-nZr79hnTwKP18EnVjp93JNtcmnDT3U6oI8jk%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8145Y4L_257UFFnHfBnhsk60zfM4JL1Ke0xELyZmNnIzzCJH4UKnMK6rSv_ERF0X1daLWdSMni1EFUEe1S1LMxjxw9rmz5dBw4LOg9FA4i4OOXt5Y6MSN5r-iQqcvsjcjIXEkRU5cDZu3",
+    "cid": "2774275822417211313",
+    "fid": "0x88e5cb3ab5a641b3:0x268035296821efb1",
+    "placeId": "ChIJs0GmtTrL5YgRse8haCk1gCY"
+}

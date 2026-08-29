@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Viva Orthodontics",
+    "address": "1151 Lorne Park Rd, Mississauga, ON L5H 3A6, Canada",
+    "latitude": 43.5315095,
+    "longitude": -79.6155982,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "+1 437-777-8482",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8 AM–4 PM",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.vivaortho.ca/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEmHK3kFrCPjaaeBMixr4F0BtalU_DW0b-_XYnzgbo1c8Jsamvqa2p1WvxgYhqxR30o80KbTgURO-mU18cYodPh6DXC4frJ-T36JJc6hOeQ3NsCJYDR1xrogbpb4doJ8en-pxk",
+    "cid": "13786524198665284996",
+    "fid": "0x882b4563aec0e623:0xbf5392b6ecc56d84",
+    "placeId": "ChIJI-bArmNFK4gRhG3F7LaSU78"
+}

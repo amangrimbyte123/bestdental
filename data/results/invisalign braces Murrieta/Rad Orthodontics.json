@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Rad Orthodontics",
+    "address": "125 Eagles Pointe Pkwy Ste 220, Stockbridge, GA 30281",
+    "latitude": 33.5074387,
+    "longitude": -84.2253684,
+    "rating": 4.9,
+    "ratingCount": 229,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://stockbridgeorthodontics.com/",
+    "phoneNumber": "(770) 474-7177",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://goodgrins.com/#requestappointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMhLrUD_CHDQVSUvttYS8HUbJbK4P7fAZamILxQjpc1JxJtNQhtOj9pbXq58-x1bVElTEMesNubWrYB2WKRvwW4Kg1sPnOOwMnaoa0rdXsTa8ZjcLUUvQV2muNZOj9KmYVCM4",
+    "cid": "3183678790859778715",
+    "fid": "0x88f4570ae3d5b61f:0x2c2eb2fe10246a9b",
+    "placeId": "ChIJH7bV4wpX9IgRm2okEP6yLiw"
+}

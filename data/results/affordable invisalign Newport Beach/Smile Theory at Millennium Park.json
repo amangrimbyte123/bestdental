@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Smile Theory at Millennium Park",
+    "address": "30 N Michigan Ave #1625, Chicago, IL 60602",
+    "latitude": 41.8829584,
+    "longitude": -87.62471049999999,
+    "rating": 5,
+    "ratingCount": 180,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.smiletheorymp.com/",
+    "phoneNumber": "(312) 263-0880",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smiletheorymp.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvuf5RM3mbxURhli9l-xpNNaZYIjKUXadiTjVyZSh8cBBg5pe3DrirSqFKDA1b3s21caOtGtSATTTDP1NNOR2nI8gmTGwiJQfXqLAz7sTGKaN12EYoFvWf950_-qIrx8TTCUVfRPiylKaz",
+    "cid": "16054435231368189930",
+    "fid": "0x880e2ca4340b8d93:0xdecccfc86b3797ea",
+    "placeId": "ChIJk40LNKQsDogR6pc3a8jPzN4"
+}

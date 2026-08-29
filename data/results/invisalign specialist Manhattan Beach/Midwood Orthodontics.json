@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Midwood Orthodontics",
+    "address": "977 E 12th St, Brooklyn, NY 11230",
+    "latitude": 40.6253911,
+    "longitude": -73.9639899,
+    "rating": 4.8,
+    "ratingCount": 166,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.midwoodorthodontics.com/",
+    "phoneNumber": "(718) 336-6112",
+    "openingHours": {
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "8:30 AM–2 PM",
+        "Monday": "9:30 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.midwoodorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltO40mHYhca7p6gMdemneq4rAT6yBr8a9X03LtuDB47qyYlkcBnRMyYQ_HQOvHWJjjb580Rp-jVxVBGiKjBc5NDdLqODjmoNMwib0UaSjtIZYmCLvM0Rb2n7IpOzVSWioGwq1KBQ",
+    "cid": "9225468862777330878",
+    "fid": "0x89c244e999b5a035:0x8007730d54450cbe",
+    "placeId": "ChIJNaC1melEwokRvgxFVA1zB4A"
+}

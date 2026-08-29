@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Bayside Dentistry",
+    "address": "219 S Main St, Barnegat, NJ 08005",
+    "latitude": 39.745067,
+    "longitude": -74.2312214,
+    "rating": 4.9,
+    "ratingCount": 144,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.baysidedentistrynj.com/",
+    "phoneNumber": "(609) 698-1155",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–2:30 PM",
+        "Thursday": "9:30 AM–5:30 PM",
+        "Friday": "8:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–2:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFPWJD66drj1LlIhZ3ui7ikdT-h81wYBNbD3tnTvBdIyOF9h-NhTiGZvisRjyTK9fUEBGUYpK9nimPkhY4b2DHGMjks0GsJVn0lSUArKxniRXuWrjKic0cR1kXHJQuPn7Au7G8vQ",
+    "cid": "16907819386077830835",
+    "fid": "0x89c108304864df39:0xeaa4a42671a1deb3",
+    "placeId": "ChIJOd9kSDAIwYkRs96hcSakpOo"
+}

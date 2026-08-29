@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Perez Orthodontics",
+    "address": "1906 S MacDill Ave, Tampa, FL 33629",
+    "latitude": 27.926875199999998,
+    "longitude": -82.4933066,
+    "rating": 4.9,
+    "ratingCount": 297,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.perezorthodontics.com/",
+    "phoneNumber": "(813) 374-2007",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.perezorthodontics.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWx2Cg_z1cN9kgLTCMRNAa0YSI6SZfqc79arF_B7vOC1e-FkH_vR5bZWtYaq0znS4RzoBD5Bch_L40YE0ABFsBFzsGy0rJSzCZuDXOyyCdK2M_agOWVmUh0xqooaSyLf3d_ti9",
+    "cid": "17526299408208567980",
+    "fid": "0x88c2c34116128485:0xf339ec7415691eac",
+    "placeId": "ChIJhYQSFkHDwogRrB5pFXTsOfM"
+}

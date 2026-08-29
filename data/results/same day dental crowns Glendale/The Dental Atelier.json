@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "The Dental Atelier",
+    "address": "66-11 99th St Ste 1E, Rego Park, NY 11374",
+    "latitude": 40.7280763,
+    "longitude": -73.8543392,
+    "rating": 4.9,
+    "ratingCount": 232,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dentalateliernyc.com/",
+    "phoneNumber": "(718) 896-4240",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "11 AM–4 PM",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.dentalateliernyc.com/locations/book-rego-park-new-york",
+        "https://www.zocdoc.com/practice/the-dental-atelier-116148?LocIdent=274369&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_A5vbXBIdgUucTT6H0AdgIh-lo_9-5hu3qqHkyhI_Z2zIp6yB-entity&rwg_token=AE37R_iyzGtqwJCUl_MY7qpkiREAyl3DNkFUnv0-09jR9viKGVzOxmwEgHynKDFQIbxtY6jOT8XbNbx6a_W9obKBvwW41PpEYaI37Mjwddwi3mILtjcD_0A%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnc8IrZRp2w_NwCaCyYoL2zIUnnOEIDtkxGP1dXfC3Z01pReSuClBeX-SjcGj9jJcYMvnGnUlhocjA93KSZEtjbuPrv3d7X0Vao-d8iPIefkduSN3PW0ur6DzynXiS4A76uSiPw",
+    "cid": "11344353957180735523",
+    "fid": "0x89c25f450d39b033:0x9d6f3dd1b00e0023",
+    "placeId": "ChIJM7A5DUVfwokRIwAOsNE9b50"
+}

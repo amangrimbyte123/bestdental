@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart Supercenter",
+    "address": "205 House Carlson Dr, Batesville, MS 38606",
+    "latitude": 34.3078765,
+    "longitude": -89.91616049999999,
+    "rating": 4,
+    "ratingCount": 2517,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1468-batesville-ms/?veh=seo_loc",
+    "phoneNumber": "(662) 563-3100",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaM_jOiv2C_tyWUxOOqIxtsaJXMnzKSAmAykcrNytImlApy9Bi33fv24lF5tJi4rWF6rgsBeLBlUyXNOvUUcARKMNWe9mr430_u-NAW7QV9LFChNBHoXyxAqjae-yBr1AJ5dqG",
+    "cid": "15233052495871455103",
+    "fid": "0x88801b6423dd02b7:0xd366ac896d4baf7f",
+    "placeId": "ChIJtwLdI2QbgIgRf69LbYmsZtM"
+}

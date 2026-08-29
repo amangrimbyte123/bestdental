@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "6300 W Brown Deer Rd, Brown Deer, WI 53223",
+    "latitude": 43.1791787,
+    "longitude": -87.9882325,
+    "rating": 3.6,
+    "ratingCount": 4537,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/6394-brown-deer-wi/?veh=seo_loc",
+    "phoneNumber": "(414) 410-2548",
+    "openingHours": {
+        "Tuesday": "6 AM–9:30 PM",
+        "Wednesday": "6 AM–9:30 PM",
+        "Thursday": "6 AM–9:30 PM",
+        "Friday": "6 AM–9:30 PM",
+        "Saturday": "6 AM–9:30 PM",
+        "Sunday": "6 AM–9:30 PM",
+        "Monday": "6 AM–9:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNsbNV1OkdLxu3PNtIcfXDP_WBRLTrwkxqk6__gXl4cuHSHgpes_hsW4J8nrF0veWZBoZpLyEjIhPrMy5-Vg1dNIfyBbvkP_PwiLeooyib1jmDWdBf4FpA5UCA9oGg6CMZYOvD",
+    "cid": "5556270884750016341",
+    "fid": "0x8804e2eb61041f7f:0x4d1bd6ee695ebf55",
+    "placeId": "ChIJfx8EYeviBIgRVb9eae7WG00"
+}

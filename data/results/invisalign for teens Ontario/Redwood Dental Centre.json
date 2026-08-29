@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Redwood Dental Centre",
+    "address": "2833 Redwood Ave E, Thunder Bay, ON P7C 1Z1, Canada",
+    "latitude": 48.3939507,
+    "longitude": -89.2765888,
+    "rating": 4.9,
+    "ratingCount": 486,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://redwoodcentredentistry.ca/",
+    "phoneNumber": "+1 807-300-9590",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://redwoodcentredentistry.ca/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneIwTBHqkGd5ObSzveGVNywPZslG6ZKPx2uBx0CBrqSTp2MyESJPF9ZSuAJGWdvb5VDp1JpZgEQTBsqMZCRWPVZziBSIWWS0bVgPc3P-86QIVY4fd78Vi-BKN6XcWu6VHrr61m",
+    "cid": "17269347106996996151",
+    "fid": "0x4d591f7e91216349:0xefa90bb26779c837",
+    "placeId": "ChIJSWMhkX4fWU0RN8h5Z7ILqe8"
+}

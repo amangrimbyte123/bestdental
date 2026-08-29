@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Studio Dentaire Montréal",
+    "address": "5777 Boul Gouin O #360, Montreal, Quebec H4J 1E3, Canada",
+    "latitude": 45.532413399999996,
+    "longitude": -73.7201639,
+    "rating": 4.8,
+    "ratingCount": 120,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://studiodentairemontreal.com/",
+    "phoneNumber": "+1 514-334-8837",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://studiodentairemontreal.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4EVu2-0K1GcdXRwhk3TEpISj34fHAKfV_QdyIMrUc1NoSvJ5i8_OOrSkxcMSkcJbz5XaHvDdPn5nl7PjJZDzb38k2a6GFjXloN_J8t1tkdaQTPhFBcWQXf8V6NvyCRsGSR7wQ",
+    "cid": "11400013010961499414",
+    "fid": "0x4cc9228c851c794d:0x9e34fb6f01310516",
+    "placeId": "ChIJTXkchYwiyUwRFgUxAW_7NJ4"
+}

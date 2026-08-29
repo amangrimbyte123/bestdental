@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "3222 State St #11, Malone, NY 12953",
+    "latitude": 44.845554299999996,
+    "longitude": -74.3295059,
+    "rating": 4,
+    "ratingCount": 1738,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3334-malone-ny/?veh=seo_loc",
+    "phoneNumber": "(518) 483-5968",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnI-KBZUEpbi9JeGgQtKnyxjxSb532u2rLZFZZ6di-BbDwkMlgTvFk07dtvhByneOHOLUtRUGDe_2rp85hCWqio1lNYddH_M4WsS9o8wJTQ4pS6NjGWdTuLVIxh_n96NAMznh1N",
+    "cid": "2033337379928949067",
+    "fid": "0x4ccbf2ed5adc6fbd:0x1c37dd92ef30414b",
+    "placeId": "ChIJvW_cWu3yy0wRS0Ew75LdNxw"
+}

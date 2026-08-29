@@ -1,0 +1,39 @@
+{
+    "position": 20,
+    "title": "North Queen Dental",
+    "address": "165 N Queen St Unit H4, Etobicoke, ON M9C 1A7, Canada",
+    "latitude": 43.6187665,
+    "longitude": -79.5558774,
+    "rating": 5,
+    "ratingCount": 330,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.nqdental.com/",
+    "phoneNumber": "+1 647-503-4939",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://nqdental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMqPR1eEHdFAjiFy3QC_Z1W4PH-SoUqSSbPMBoUD6H-qaGy4D0MNhcXfLnrW173-w3YJqSOHFv1-vE494ml59OmS2pYFUdetHoAtNIHT61dQo1PW7d8CEMRs8PO01X4bsevdaFhe8uiYZr",
+    "cid": "6662592713336026115",
+    "fid": "0x882b379ea3ab334b:0x5c7648c5d97ff403",
+    "placeId": "ChIJSzOro543K4gRA_R_2cVIdlw"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Keystone Dental Group",
+    "address": "7255 N Keystone Ave Suite B, Indianapolis, IN 46240",
+    "latitude": 39.886814199999996,
+    "longitude": -86.12146969999999,
+    "rating": 4.9,
+    "ratingCount": 246,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.keystonedentalgroup.com/",
+    "phoneNumber": "(317) 222-4102",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkx26LGpnPnwqxtlfPRFWRozjPPLPwApncZPW7Mlw80jNWh3RuA0iVOiotqp1OluumoVFsuKCd7TzNWv2kVnWJK_xwtQl2ZHlzhsOj3qWaGl70_Tk_1c_uoaDJyesBqxTWBUuiH",
+    "cid": "7597686979896893489",
+    "fid": "0x886b52efd26cdd4b:0x6970680dcf5d6031",
+    "placeId": "ChIJS91s0u9Sa4gRMWBdzw1ocGk"
+}

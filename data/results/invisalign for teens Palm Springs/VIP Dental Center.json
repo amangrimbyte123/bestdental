@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "VIP Dental Center",
+    "address": "32919 US Hwy 19 N, Palm Harbor, FL 34684",
+    "latitude": 28.0718408,
+    "longitude": -82.7379323,
+    "rating": 4.1,
+    "ratingCount": 324,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.vipdentalcenter.com/",
+    "phoneNumber": "(727) 787-2424",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "7:30 AM–5 PM",
+        "Sunday": "10 AM–4 PM",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "7:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQDfWXR_pzFOkYbXO46mprL4EjuWzpH8qphhiKpcboCYIAHsREiI0gWh8UNPfSJj3ccA7OTMCR4jcdilAvIzm2vPFOL7RiBXW30PY2H698wnru3v4Ra7nR_Barta7vKaklq79t",
+    "cid": "13716573621735821191",
+    "fid": "0x88c2f2832e08ec97:0xbe5b0f09130e8f87",
+    "placeId": "ChIJl-wILoPywogRh48OEwkPW74"
+}

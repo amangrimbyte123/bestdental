@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Major Smiles",
+    "address": "2632 St Andrews Dr, Murfreesboro, TN 37128",
+    "latitude": 35.8138961,
+    "longitude": -86.4592895,
+    "rating": 4.9,
+    "ratingCount": 673,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.drmajorsmiles.com/",
+    "phoneNumber": "(615) 396-3227",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/majorsmile?rwg_token=AE37R_gspU-PvjJy0whnZz0qpkosZHUE_xJSA2q5IpTw-ELVexuYiaQ4u9sa92mmCNyccFsJb7QfW2gi4hMjpXv1h9TtuzT6yloB2PHO7KKBQu5lviIHfZg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIdVAGCaHAMYCy_vpj6CFlb0HaKHeYG2FpbUFHeWZo9lNt5Z7Gbf3dwZ_WtzC0SVgF-UYO0H2oaELXmCoPoq2XMv2ueLu-UcMmT5RBlMLTKTrGSlgYDNJVty3Augxgh0dItouI9A",
+    "cid": "12805182241442915408",
+    "fid": "0x8863f71fca1487c3:0xb1b5256761586450",
+    "placeId": "ChIJw4cUyh_3Y4gRUGRYYWcltbE"
+}

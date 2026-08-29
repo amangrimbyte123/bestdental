@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Garden State Smiles of Brick",
+    "address": "525 NJ-70 Ste 1A, Brick Township, NJ 08723",
+    "latitude": 40.0563687,
+    "longitude": -74.1521509,
+    "rating": 4.9,
+    "ratingCount": 1135,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.gardenstatesmilesofbrick.com/",
+    "phoneNumber": "(732) 477-5770",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://gardenstatesmilesofbrick.com/makeappointment.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlF2OnjcpXF9puSHHJuIF66TjR5UC6Az2A6BduJ6EZxkdBs8eKoKCXo7KBZ0M7Ae0-nwwyMbhGaKDxH1K5fGDymBJVCbayy5vl9KHXLQdh7q-WdIwns8apXToK4ryChAxt_6p-Lo5u-ARxT",
+    "cid": "1328324480723891069",
+    "fid": "0x89c1830c3834d7e9:0x126f2813d400b37d",
+    "placeId": "ChIJ6dc0OAyDwYkRfbMA1BMobxI"
+}

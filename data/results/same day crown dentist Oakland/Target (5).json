@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "8000 Oak Point Rd, Amherst, OH 44001",
+    "latitude": 41.4131195,
+    "longitude": -82.242541,
+    "rating": 4.1,
+    "ratingCount": 501,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/amherst/2351",
+    "phoneNumber": "(440) 985-7100",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBTjKfK7ZDtSTdo9CvaTvJU3Jam2YKiDaqX-dy809RRLCgENprd58Hfkp7bWRQcgh_I0a6BmlZlx5ieWMoZe0-Y2p_uJhqC9XV2R_QK1Ue-7BNpr0yNkwkYqUAdVXlHbnXfQa-",
+    "cid": "15050877618444820747",
+    "fid": "0x883a75dc749deca9:0xd0df75737547e10b",
+    "placeId": "ChIJqeyddNx1OogRC-FHdXN139A"
+}

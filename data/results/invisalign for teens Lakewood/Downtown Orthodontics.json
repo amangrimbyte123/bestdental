@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Downtown Orthodontics",
+    "address": "825 Nicollet Mall #531, Minneapolis, MN 55402",
+    "latitude": 44.9749826,
+    "longitude": -93.2733794,
+    "rating": 4.9,
+    "ratingCount": 48,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.minneapolisbraces.com/",
+    "phoneNumber": "(612) 332-4344",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlOdOuq46mWNbiZ98jVTv-KqmGqCqjYqh5vFgWfS8VcJc0RUiLpb4EV0EP74sZQAdJSXqnCTJ5j2cO8V2O0l1tx_F8TaBPTR7XuwcSKEbmzJL7poh_jUFkHPfg7YYmFdbKxbUn",
+    "cid": "1226069298760962956",
+    "fid": "0x52b332971c52dfad:0x1103df87fea8d38c",
+    "placeId": "ChIJrd9SHJcys1IRjNOo_offAxE"
+}

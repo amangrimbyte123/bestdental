@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Central Park Boat House",
+    "address": "72 E 72nd St, New York, NY 10021",
+    "latitude": 40.7752428,
+    "longitude": -73.9688067,
+    "rating": 4.1,
+    "ratingCount": 116,
+    "type": "Park",
+    "types": [
+        "Park"
+    ],
+    "website": "https://www.thecentralparkboathouse.com/",
+    "phoneNumber": "(718) 973-9339",
+    "openingHours": {
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "8 AM–9 PM",
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/1294132?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/O-WUk8_HdmA?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3ylY7R_VTzkSFzLPS0ynCE_5ingYsQiSY2GUT8ns1F7-Lt-lH80CsQkOVyZU_DYc1NS2UvugkaNxeZKLnVn09NHMWCWKsjDSSIOM2usPPem1LiK_Ntbq8l0WUe6bZWTq7eYY",
+    "cid": "5337675798475851267",
+    "fid": "0x89c259ceff905c17:0x4a133bdbc65a4603",
+    "placeId": "ChIJF1yQ_85ZwokRA0Zaxts7E0o"
+}

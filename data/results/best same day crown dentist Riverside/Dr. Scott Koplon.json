@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Dr. Scott Koplon.",
+    "address": "8125 Parkway Dr, Leeds, AL 35094",
+    "latitude": 33.5430579,
+    "longitude": -86.5413006,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://koplondmd.com/dr-scott-koplon/",
+    "phoneNumber": "(833) 205-2558",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "9655864680642331704",
+    "fid": "0x88896d0a40276565:0x860085c4a0ed4438",
+    "placeId": "ChIJZWUnQAptiYgROETtoMSFAIY"
+}

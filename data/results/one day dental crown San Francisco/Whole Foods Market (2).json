@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Whole Foods Market",
+    "address": "214 3rd St, Brooklyn, NY 11215",
+    "latitude": 40.674892799999995,
+    "longitude": -73.98878789999999,
+    "rating": 4.4,
+    "ratingCount": 4832,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Deli",
+        "Fresh food market",
+        "Grocery delivery service",
+        "Health food store",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://www.wholefoodsmarket.com/stores/thirdand3rd?utm_source=google&utm_medium=organic&utm_campaign=listings",
+    "phoneNumber": "(718) 907-3622",
+    "description": "Eco-minded chain with natural & organic grocery items, housewares & other products (most sell wine).",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVmsTNv5M1jfT5ZU9rL04Wn4rtpR97MZM-95XHGXhjh134rqHKbn4niM_amVSwlt9AoXQfU1m7zBelDmZvmlelPSHQwewQtuLK_BSyRR4QByg8SKOsEmO_mTencYG8uh9te93mWFkcTsxS",
+    "cid": "17088167381079113977",
+    "fid": "0x89c25aff33852b0b:0xed255db233a340f9",
+    "placeId": "ChIJCyuFM_9awokR-UCjM7JdJe0"
+}

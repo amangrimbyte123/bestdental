@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Edward T. Graham, DDS",
+    "address": "N Stockton Dr, Stockton, IL 95207",
+    "latitude": 41.9293301,
+    "longitude": -87.6387855,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://smilesbyus.com/",
+    "phoneNumber": "(209) 477-4089",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM",
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=d0JtNocHAzE4yewjM14edg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=28.582924&pitch=0&thumbfov=100",
+    "cid": "3459764335256176578",
+    "fid": "0x880fd30cb1168371:0x30038d55118287c2",
+    "placeId": "ChIJcYMWsQzTD4gRwoeCEVWNAzA"
+}

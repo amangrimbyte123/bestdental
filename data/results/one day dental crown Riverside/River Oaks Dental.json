@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "River Oaks Dental",
+    "address": "6120 San Jose Blvd, Jacksonville, FL 32217",
+    "latitude": 30.258812799999998,
+    "longitude": -81.6445703,
+    "rating": 4.9,
+    "ratingCount": 403,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://riveroaksdentaljax.com/new-patients",
+    "phoneNumber": "(904) 348-0416",
+    "openingHours": {
+        "Tuesday": "12–7 PM",
+        "Wednesday": "7 AM–2:30 PM",
+        "Thursday": "7 AM–2:30 PM",
+        "Friday": "7 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–2:30 PM"
+    },
+    "bookingLinks": [
+        "https://riveroaksdentaljax.com/new-patients",
+        "https://book.modento.io/river-oaks-dental-fl/g/google-schedule-link?rwg_token=AE37R_j73jOwRmnoigfXLRTGT4oV0x1qrynpuhh7vUYBNvS0z7LnrMKBktb3PT-ylzDJ0lFLPpwY61wqSS3JogkIXCGG8Yt7OZalJh9SbKJgQFfysm1IEzo%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsT1pgE-gxKseLMJ5FJ6s9lgEU35AehcRyC2hwsmNqB7rUkSd3-DVqIpbuiL0Evu7d_s4ZUeylmQadbry77j-TbrGtyHhKAQfzrhIygqBLRLIjYW9tSSF0KA4Jx5yrOnWfVciAcYJ6zu0",
+    "cid": "10969764136317441681",
+    "fid": "0x88e5c9e424c5a29d:0x983c6e5c97055691",
+    "placeId": "ChIJnaLFJOTJ5YgRkVYFl1xuPJg"
+}

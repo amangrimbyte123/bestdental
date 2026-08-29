@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "590 E Jackson Blvd, Erwin, NC 28339",
+    "latitude": 35.3205552,
+    "longitude": -78.6480297,
+    "rating": 3.8,
+    "ratingCount": 4339,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1237-erwin-nc/?veh=seo_loc",
+    "phoneNumber": "(910) 892-0445",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmO9SRnNK7TEihkzBn-KOdUAccHE8q09_X2vR3LIi7ZQztCbGt2yDP7M2KeNqOCLXdwlt-RLIWR77ki79yFWxA-qybjaDfcwBz42sKDHp8YtSzGBqGfGIt3UZU741bTrcEYJ6em",
+    "cid": "5585440446170269488",
+    "fid": "0x89ab81db0cc3d4c3:0x4d83787e2c140730",
+    "placeId": "ChIJw9TDDNuBq4kRMAcULH54g00"
+}

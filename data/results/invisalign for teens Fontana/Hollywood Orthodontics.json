@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Hollywood Orthodontics",
+    "address": "175-15 Jamaica Ave 2nd Floor, Jamaica, NY 11432",
+    "latitude": 40.7081991,
+    "longitude": -73.78527179999999,
+    "rating": 4.9,
+    "ratingCount": 242,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.hollywoodorthodontics.com/",
+    "phoneNumber": "(718) 595-0050",
+    "openingHours": {
+        "Thursday": "11 AM–5 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM",
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "http://www.hollywoodorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSd2Ev8xsV-ZosX57Ox896uCtjZi2mgjsoeaVlU5RpMrtHwBfaUyA65oIs0kj54l9R0lFHoeEq_aODQROXDwCOinBJhylmtBHsoPrCf4oINw2Q9V5zbvlKjDZpEVK-kARyrNnVHg",
+    "cid": "15057594604806839897",
+    "fid": "0x89c25e4a0eae272f:0xd0f75283b7599e59",
+    "placeId": "ChIJLyeuDkpewokRWZ5Zt4NS99A"
+}

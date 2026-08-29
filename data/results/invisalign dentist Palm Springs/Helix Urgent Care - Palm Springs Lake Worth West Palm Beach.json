@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Helix Urgent Care - Palm Springs / Lake Worth / West Palm Beach",
+    "address": "2720 10th Ave N, Palm Springs, FL 33461",
+    "latitude": 26.6287541,
+    "longitude": -80.08334579999999,
+    "rating": 4.1,
+    "ratingCount": 626,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Emergency care physician",
+        "Family practice physician",
+        "General practitioner",
+        "Medical clinic",
+        "STD testing service",
+        "Walk-in clinic",
+        "Wellness center"
+    ],
+    "website": "https://helixcares.com/",
+    "phoneNumber": "(561) 540-4446",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8 AM–4 PM",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://my.helixvm.com/partner-channel?partnerid=1104"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrMgcC4gsvnEt6BDYeL95aYBV-9zV4gfNtBBYOtQAR12ygSRhp2fo-l2OPEwPs4QLcdkcLFabzW1q-NpPwb_GlGGOA9kaQAphx63LyGHIC5CA20FTPcgS6Sx6TCOwnYiSXcdVFYQ",
+    "cid": "1652208635407159059",
+    "fid": "0x88d8d8185ef62663:0x16edd3000846cf13",
+    "placeId": "ChIJYyb2XhjY2IgRE89GCADT7RY"
+}

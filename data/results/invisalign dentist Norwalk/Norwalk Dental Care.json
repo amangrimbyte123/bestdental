@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Norwalk Dental Care",
+    "address": "5 Eversley Ave, Norwalk, CT 06851",
+    "latitude": 41.1113948,
+    "longitude": -73.40646439999999,
+    "rating": 4.9,
+    "ratingCount": 209,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://norwalkdentalcare.com/",
+    "phoneNumber": "(203) 853-6626",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://norwalkdentalcare.com/patient-contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmttHIAp-YzcM87kKGY-vIIedXSYEnU1QGx9W1jIk1igbDipMQ4-j99oL-TEpUWGlMEF9IXUwMiyX8Pvcnz5HDCZJs7mSb6SPhAtwgHEWVd5lccgFV548riH4NIZU0n1tu0IHREkx3s0QXK",
+    "cid": "1640651099268086856",
+    "fid": "0x89e81c2f642e56bf:0x16c4c37b743a7c48",
+    "placeId": "ChIJv1YuZC8c6IkRSHw6dHvDxBY"
+}

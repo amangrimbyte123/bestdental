@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "3034 Rhea County Hwy, Dayton, TN 37321",
+    "latitude": 35.4604181,
+    "longitude": -85.0439777,
+    "rating": 3.9,
+    "ratingCount": 3090,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/619-dayton-tn/?veh=seo_loc",
+    "phoneNumber": "(423) 775-4448",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaiN5y8wRlF20ylG-rzvav7BG9yjDhYVokHm70wlC5cdRHoD1EXG02txSReYtMPiNL4yi7TtKZ0836ZKgi5x4wAPDjJ4U_jtweYP_6H6zkHjgMnvbL6sVquiDtqBG7si_hka8c",
+    "cid": "839826175927001935",
+    "fid": "0x8860989f500ea081:0xba7a9751934234f",
+    "placeId": "ChIJgaAOUJ-YYIgRTyM0GXWppws"
+}

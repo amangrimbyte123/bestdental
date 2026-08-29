@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Polished Dental Group",
+    "address": "6808 Greenwood St, Pittsburgh, PA 15206",
+    "latitude": 40.4861557,
+    "longitude": -79.9272,
+    "rating": 4.9,
+    "ratingCount": 360,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://polisheddentalgroup.com/",
+    "phoneNumber": "(412) 362-5677",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGWcc0nNe3EFx_SQHzQ9cWY-HBrKUnAGX44ho6NxWy0JVru-ObGqKFghlTn2-VUQIS0NFEfWgpV5hqgtX2SdoEIfHRpk_utl-QPfckaIr1NA_xOLrF95AGkW85k9u4R1B7PXQ",
+    "cid": "4776464944755201550",
+    "fid": "0x8834f284f25624ab:0x4249698f7a3d560e",
+    "placeId": "ChIJqyRW8oTyNIgRDlY9eo9pSUI"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "Cahill Dental Care",
+    "address": "6105 Cahill Ave E, Inver Grove Heights, MN 55076",
+    "latitude": 44.8605267,
+    "longitude": -93.0454778,
+    "rating": 4.8,
+    "ratingCount": 455,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.cahilldental.com/",
+    "phoneNumber": "(651) 451-9101",
+    "openingHours": {
+        "Thursday": "7 AM–4:30 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM",
+        "Tuesday": "7 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.cahilldental.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5B6hjDUKUwhanlg5xHs4NMJ6c2mITXYKwZE77yxu2AANMqXAzBkkH9ZXBh6n972nksw3zDn5ydyEJ1BIxZ9OHUhiqn211DfyY6pd7s_nQb-0V9uBnDdJwqU-3tNtYD4IV-2_f",
+    "cid": "9220106506359928911",
+    "fid": "0x87f7d3ba55128983:0x7ff466046ed9f84f",
+    "placeId": "ChIJg4kSVbrT94cRT_jZbgRm9H8"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 19,
+    "title": "Triangle Family Dentistry",
+    "address": "7860 Brier Creek Pkwy Ste 100, Raleigh, NC 27617",
+    "latitude": 35.9157325,
+    "longitude": -78.7799934,
+    "rating": 4.6,
+    "ratingCount": 255,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.trianglefamilydentistry.com/brier-creek-office/",
+    "phoneNumber": "(919) 626-9977",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/Za7NobhJp/booking/locations/0V5Yjkw5H/services?rwg_token=AE37R_hIHKYrxZBn1C0DAFMPYy19vm5J0UXgFPQ3NCxg78WYkCbOh9JDhPPHutxQpFQhm9xt5enEiyu9nCeNWLXhIybE9lqB_aBeUqT-RIrCooU0qwz5lEc%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmp9RP5i4dTKhJZvHrSnZU7CzFIHjF1H5yN02buhzI1EMgaglwiQRtE-u7QIt8fiqtdXnzeCezJaGzXgmTqNb6YOnfbUDQZxACwn7oSbf1y8vI3f3e5A-FYQVCoyXbtnZC71U0U",
+    "cid": "16489230031496960499",
+    "fid": "0x89acfb963ebcbc8b:0xe4d58359971459f3",
+    "placeId": "ChIJi7y8Ppb7rIkR81kUl1mD1eQ"
+}

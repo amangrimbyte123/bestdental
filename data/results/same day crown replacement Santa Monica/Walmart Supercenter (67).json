@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "2525 US Hwy 70 SE, Hickory, NC 28602",
+    "latitude": 35.7034132,
+    "longitude": -81.2871531,
+    "rating": 3.9,
+    "ratingCount": 6861,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/948-hickory-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 326-7060",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUs256hsG3LCE4A9ui5jxzoT9MTLhOdwa6M_pFwo5pJqpKJ-9oRJtZ0olnlwVN0GaNRU-Vl7WMD2usz3VfOp3asT1UKltZ6EVIUlsKVoWDrihEK_tqB5ZeGzv6rHsb1AhsOeuV",
+    "cid": "3723819889667535947",
+    "fid": "0x885131715617f6bd:0x33adaa75c32af44b",
+    "placeId": "ChIJvfYXVnExUYgRS_Qqw3WqrTM"
+}

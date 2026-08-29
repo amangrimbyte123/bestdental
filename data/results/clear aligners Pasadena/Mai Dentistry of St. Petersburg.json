@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "Mai Dentistry of St. Petersburg",
+    "address": "495 31st St N, St. Petersburg, FL 33713",
+    "latitude": 27.7770977,
+    "longitude": -82.6748886,
+    "rating": 4.4,
+    "ratingCount": 216,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "https://maidentistry.com/",
+    "phoneNumber": "(727) 800-0022",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://maidentistry.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIRCF7JAP_oPIcYd9AyghmYw9edSEVTM_soAJS8mgDY5JD_O4KXCItHFZWi6TvKymbExnyplFcvrAfgqejB3gtt9cDBy1C3ycam4XlaGWGqcsuLLRFcWi08vzJHU84TM46299HZLAE0hSe",
+    "cid": "14249219462223100147",
+    "fid": "0x88c2e392a36ac54f:0xc5bf659af463f8f3",
+    "placeId": "ChIJT8Vqo5LjwogR8_hj9Jplv8U"
+}

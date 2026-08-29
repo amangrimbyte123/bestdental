@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "4040 N Newton St, Jasper, IN 47546",
+    "latitude": 38.427243499999996,
+    "longitude": -86.9347963,
+    "rating": 3.8,
+    "ratingCount": 2649,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/870-jasper-in/?veh=seo_loc",
+    "phoneNumber": "(812) 634-1233",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3VY6PGsMNtp1ju2dehv2DfZ-WnorIOFSCoje8hbKj37LiyaJ6j0f0v5PAYmQh4HQfQWxd95z0c_XEcXpbj5qfqFVauF61V4oYftCjXBfXY7f8DCXmbRTexd_LWlxHKrC2LT5E",
+    "cid": "13528321608900029750",
+    "fid": "0x886e62dc59fe38c5:0xbbbe40d3c1ba2d36",
+    "placeId": "ChIJxTj-WdxibogRNi26wdNAvrs"
+}

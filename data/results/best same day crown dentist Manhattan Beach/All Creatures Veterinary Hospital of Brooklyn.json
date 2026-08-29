@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "All Creatures Veterinary Hospital of Brooklyn",
+    "address": "643 Washington Ave, Brooklyn, NY 11238",
+    "latitude": 40.678179,
+    "longitude": -73.963546,
+    "rating": 4.6,
+    "ratingCount": 247,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "https://www.allcreaturesvetbrooklyn.com/",
+    "phoneNumber": "(347) 915-1420",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://practices.allydvm.com/online-booking?practice=allcreatures"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3IPXrSxiid6UYsVLxhMTJqvRoDq9oBRPkibW3aA_bF8i_9k2ZCuq2qtIvkweGCZ0xZ_u9EJ6vis1uLBzo8ADZG78Ttl2OxEAwoZgy7KKm2L4by9cqb6tMTtoWgiPBrGTzyfmpjw",
+    "cid": "3816578462475151786",
+    "fid": "0x89c25ba161eedfe5:0x34f735e3f93ce9aa",
+    "placeId": "ChIJ5d_uYaFbwokRquk8-eM19zQ"
+}

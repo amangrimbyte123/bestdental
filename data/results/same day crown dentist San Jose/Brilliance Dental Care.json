@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Brilliance Dental Care",
+    "address": "52 Skytop St Ste 40, San Jose, CA 95134",
+    "latitude": 37.404546599999996,
+    "longitude": -121.94178199999999,
+    "rating": 4.9,
+    "ratingCount": 335,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.brilliancedentalcare.com/",
+    "phoneNumber": "(408) 755-9800",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/8942f7d2-3f15-41b2-8972-881789a3c566?rwg_token=AE37R_jWUCSdKqWrWRS6UiOGADfSm8Ugcs9DTilO7w2dWM79OMJCBpRG0C8XuXcSmVxymCazDfOfMLx1wqMkJXUJk7ayaYLx3A%3D%3D",
+        "https://patient.archy.com/self-booking/8942f7d2-3f15-41b2-8972-881789a3c566"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmH1qvfommKKSkI1fodS6leXBKO2qTfGYGiuqklVEHjtWjQJN1DKvWP8YV58IdVZzo9NIRcrPIBPFr6YCCUNJCENt3S_WylEhaEaKTODpN9J56qcFPx1vTa6Zo8PuTBnnecksb5",
+    "cid": "10226187707868165086",
+    "fid": "0x808fc90b89400001:0x8deab78a25f2b3de",
+    "placeId": "ChIJAQBAiQvJj4AR3rPyJYq36o0"
+}

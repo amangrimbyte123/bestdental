@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Nik The Handyman",
+    "latitude": 42.623149999999995,
+    "longitude": -83.207916,
+    "rating": 4.7,
+    "ratingCount": 19,
+    "type": "Handyman/Handywoman/Handyperson",
+    "types": [
+        "Handyman/Handywoman/Handyperson",
+        "Service establishment",
+        "Painter"
+    ],
+    "website": "https://nikthehandyman.com/",
+    "phoneNumber": "(248) 534-8962",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbackbhO5Qm-rnRXaFatsakQjApdTvrQ0bvr2Lxqr76yxq5AcYmv2VqpiLfcAMFUWS1R2rk37M2Hfmg_y4UYRqVwYC-orogMWEHq_pl8AS5P-7ooU_nZRmkzkkdLzQ2uXzU4hm",
+    "cid": "6888064023368487342",
+    "fid": "0x8824c1868fdf558d:0x5f9751bc1706d1ae",
+    "placeId": "ChIJjVXfj4bBJIgRrtEGF7xRl18"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Manole Dentistry",
+    "address": "248 S Summit Ave, Hackensack, NJ 07601",
+    "latitude": 40.876248,
+    "longitude": -74.0643936,
+    "rating": 4.8,
+    "ratingCount": 71,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.manoledentistry.com/",
+    "phoneNumber": "(201) 342-0770",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXkJnlH3S8DmiM4o78bxlWHX4WOfxpevanNvZDcm4byNCL-aqsjxS4njyTA7l43v_hVB5sFB2zfPPxbnohn_dW2_2LOUrhbAZBt7sKNPvXps373xeUk66UKW7pMPXyQQnB0fvV",
+    "cid": "11019297086031370497",
+    "fid": "0x89c2f98ff49bd13d:0x98ec685127659901",
+    "placeId": "ChIJPdGb9I_5wokRAZllJ1Fo7Jg"
+}

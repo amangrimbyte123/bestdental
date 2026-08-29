@@ -1,0 +1,26 @@
+{
+    "position": 6,
+    "title": "Canton Orthodontist",
+    "address": "4412 Whipple Ave NW, Canton, OH 44718",
+    "latitude": 40.847678599999995,
+    "longitude": -81.422904,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://canton-orthodontist.com/",
+    "phoneNumber": "(330) 492-7920",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=hBVi-0nfOCPeUU8DW_HnXQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=81.720375&pitch=0&thumbfov=100",
+    "cid": "17701281302042643496",
+    "fid": "0x8836d12c3dcfbd3b:0xf5a7958f0d840c28",
+    "placeId": "ChIJO73PPSzRNogRKAyEDY-Vp_U"
+}

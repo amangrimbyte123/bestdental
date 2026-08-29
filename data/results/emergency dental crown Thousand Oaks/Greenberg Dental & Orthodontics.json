@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Greenberg Dental & Orthodontics",
+    "address": "1515 S Nova Rd, Daytona Beach, FL 32114",
+    "latitude": 29.1767783,
+    "longitude": -81.026816,
+    "rating": 3.9,
+    "ratingCount": 866,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenbergdental.com/offices/daytona-beach",
+    "phoneNumber": "(386) 947-9318",
+    "openingHours": {
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "7:30 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–3:30 PM",
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenbergdental.com/appointments/?office=Daytona%20Beach"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmk6jOtbaM9DOPDes6hhWxhM-9z92ItEnlkCiwhf78qT92Ih1YdJmQ2MDkKxRa3s-3NLC_GyrB3ZmKBYHUEaXO8FVxTtkE5ghzkL9Nk3zfNXFj2JpwD0mPke42rByaUiVzJBR8yZQ",
+    "cid": "11722222029381941320",
+    "fid": "0x88e6d9a7ac634875:0xa2adb2d42791b848",
+    "placeId": "ChIJdUhjrKfZ5ogRSLiRJ9SyraI"
+}

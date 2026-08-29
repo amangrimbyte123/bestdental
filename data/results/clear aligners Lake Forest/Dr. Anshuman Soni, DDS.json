@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Dr. Anshuman Soni, DDS",
+    "address": "1418 S Milwaukee Ave Ste 4, Libertyville, IL 60048",
+    "latitude": 42.2600894,
+    "longitude": -87.9469755,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://greatlakesdental.net/",
+    "phoneNumber": "(847) 984-2548",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://greatlakesdental.net/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUPYP9tF9NTi4-LeTfZlivQ58aWHpuV90L2p9YeUBOkpTbCJgaS515jnF1ehKm-YlfdAbI4AHXrDIprN_BYk7ln6VCnGjbaGKMjy8pgYywOdUgnavguUhzsCDFFzK9KzqPZM3bMw",
+    "cid": "13085408040058057201",
+    "fid": "0x880e5333a4a4e5e9:0xb598b54870b371f1",
+    "placeId": "ChIJ6eWkpDNTDogR8XGzcEi1mLU"
+}

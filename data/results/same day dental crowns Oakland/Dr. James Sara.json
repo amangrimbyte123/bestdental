@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Dr. James Sara",
+    "address": "393 Ramapo Valley Rd, Oakland, NJ 07436",
+    "latitude": 41.0258782,
+    "longitude": -74.2409737,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.oaklanddentalcare.com/james-sara-dds/",
+    "phoneNumber": "(201) 337-7733",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=r-vaWyWHzn0t90V91cIyxw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=271.15506&pitch=0&thumbfov=100",
+    "cid": "11907947997866515331",
+    "fid": "0x89c3af725dff5c71:0xa541879cf0a85b83",
+    "placeId": "ChIJcVz_XXKvw4kRg1uo8JyHQaU"
+}

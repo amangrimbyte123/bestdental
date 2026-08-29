@@ -1,0 +1,41 @@
+{
+    "position": 5,
+    "title": "Bartram Dental Center",
+    "address": "55 Jaidev Rd, St Johns, FL 32259",
+    "latitude": 30.0683224,
+    "longitude": -81.496754,
+    "rating": 4.8,
+    "ratingCount": 368,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Sleep clinic"
+    ],
+    "website": "https://bartramdental.com/",
+    "phoneNumber": "(904) 297-2444",
+    "openingHours": {
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://bartramdental.com/request-an-appointment/?submissionGuid=0e4848da-455e-4d74-b295-7d14c7ba5269",
+        "https://truelark.com/bookonline/#/location?businessId=83056"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWli9w1ccJk3-jkv7UNq1M3Ll5HzNP-9I8IG3gfNmObh5aXc1o2qWhsjRlBuECp8IbB5e9DzWiWqC5g1pIolZYKP9xIJfPn6EBFUrEO-6BKLhT5sd0enA7jYkUPVoouDwKmy0HYvo1zaci2e",
+    "cid": "14982032766730617461",
+    "fid": "0x88e42d5733c7e099:0xcfeadf6c523dc275",
+    "placeId": "ChIJmeDHM1ct5IgRdcI9Umzf6s8"
+}

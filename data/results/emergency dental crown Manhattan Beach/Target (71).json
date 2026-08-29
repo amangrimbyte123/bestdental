@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "1400A S Tamiami Trl, Port Charlotte, FL 33948",
+    "latitude": 27.0132579,
+    "longitude": -82.1424179,
+    "rating": 4.3,
+    "ratingCount": 819,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/port-charlotte/690",
+    "phoneNumber": "(941) 255-1181",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHmev8RcSX_A0a_uYiXuVcTxmMu_o3AkH96AonkfWJoGEXgN1XL8EaWn4vKLTd6RKOJVPPbicRIeEG7CJIPzO9gZTr7wU0neetxjIFNLNYZJaSHUnq6rUO_-SQwxuuxRkszoQQzw",
+    "cid": "14813327466450696979",
+    "fid": "0x88dcabcf7636f863:0xcd9382d8ab54bb13",
+    "placeId": "ChIJY_g2ds-r3IgRE7tUq9iCk80"
+}

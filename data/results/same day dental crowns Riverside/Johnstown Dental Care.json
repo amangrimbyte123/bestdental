@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Johnstown Dental Care",
+    "address": "370 W Coshocton St, Johnstown, OH 43031",
+    "latitude": 40.150711,
+    "longitude": -82.69372299999999,
+    "rating": 5,
+    "ratingCount": 345,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.johnstowndentalcare.com/",
+    "phoneNumber": "(740) 967-6046",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcEwrvHZH-JJ35r77YBP2N0RZV4eLc_CjNa8JiqxlRWi7gIzD3hDOY3Y-XB-nRTPGsdYozdd2Ng5C0RHKQ-n2Hwf-WsfXMSUUe4oKZdaezQc5aifRnF5RcMKztSGHTcp3B9OSnhOBzOrNG",
+    "cid": "2735854099262268056",
+    "fid": "0x8838437830559a17:0x25f7b4cedfd2e298",
+    "placeId": "ChIJF5pVMHhDOIgRmOLS38609yU"
+}

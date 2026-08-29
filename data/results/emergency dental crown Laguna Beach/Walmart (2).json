@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Walmart",
+    "address": "Calzada Roosevelt 26-95, Cdad. de Guatemala, Guatemala",
+    "latitude": 14.625043499999999,
+    "longitude": -90.55842009999999,
+    "rating": 4.3,
+    "ratingCount": 15540,
+    "type": "Department store",
+    "types": [
+        "Department store"
+    ],
+    "website": "http://www.walmart.com.gt/",
+    "phoneNumber": "+502 1801 009 6722",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnn_Z5r9pYE24PVFnIVjWgiBqcAathPwuE7Elv4MqIwxqPPg-hGA7Bxv8kJM3WP0bOU7pi5j-1Mj-WsxVKrZfO3budlixf6aBCQjFW0AvE3VkHy629VuQ9NyAuH5ZuFxfayIXRIw",
+    "cid": "9482129936242565201",
+    "fid": "0x8589a1b1922e47d9:0x83974af043d5e051",
+    "placeId": "ChIJ2UcukrGhiYURUeDVQ_BKl4M"
+}

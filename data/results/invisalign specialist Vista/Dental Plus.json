@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Dental Plus",
+    "address": "11352 Quail Roost Dr, Miami, FL 33157",
+    "latitude": 25.592563,
+    "longitude": -80.3768078,
+    "rating": 4.8,
+    "ratingCount": 736,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentalplusmiami.com/",
+    "phoneNumber": "(305) 969-2651",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/dental-plus/g/google-schedule-link?rwg_token=AE37R_j0d0qhjLCVao3jK8iKFXPh1FmYLdzCQBjgLNOZle1dzDUO52svx3Mg--z-ZWUd9-WgowZQDA4lbS1XA5NbV5GxUmzGKg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcj-ssEqEG8605LZzov3U-7XlIgyJ26Bb0Z07nvfzxJ1VI44I3vL1CEagThJo5yIEFEQNA2-1SJP9RaI-bADIPeAetu5bK9wBtQF5vBPG2_S21HumaKm9-FPiSMNTIjHLlBGvNpQ",
+    "cid": "9640326725667624418",
+    "fid": "0x88d9c38fef71e135:0x85c95214921f95e2",
+    "placeId": "ChIJNeFx74_D2YgR4pUfkhRSyYU"
+}

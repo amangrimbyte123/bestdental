@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "50 Holyoke St, Holyoke, MA 01040",
+    "latitude": 42.1676917,
+    "longitude": -72.6421371,
+    "rating": 4,
+    "ratingCount": 651,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/holyoke/1232",
+    "phoneNumber": "(413) 532-0240",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–9 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJ5pippQ2lTAo6O9vvo_HZfy9PVxgqK97SW33HtIACcUOh9EmyGzn-6tNK_X9d8VMDRC_Z0nATOLdkkJ5MZ9G7MrplHHdkIc_G7B00ZpLmsReM4qBcL3kUlD0IAq5vSDEP2SAwf2FGdTh5",
+    "cid": "7123727789724840623",
+    "fid": "0x89e6de3e0d9dd8a7:0x62dc90ae7f20b2af",
+    "placeId": "ChIJp9idDT7e5okRr7Igf66Q3GI"
+}

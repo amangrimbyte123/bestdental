@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercentre",
+    "address": "2277 Riverside Dr., Ottawa, ON K1A 0P5, Canada",
+    "latitude": 45.3853437,
+    "longitude": -75.679906,
+    "rating": 3.9,
+    "ratingCount": 2029,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/1200?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 613-737-6897",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7nL_0tC5XqY-1YoFq4Iq_d-mNO1kZQZamn_JOoJPiZ7EpgdJTDgGHXg9SuUzNv8yGm2qI87VqPn-t_53DSt4nc_aBC9e8vSbk7Ty3IyPX0lV4ytNhFUAJrXkxrmjUGloN7Xj2m8Na35k",
+    "cid": "15711383707294680199",
+    "fid": "0x4cb89637dcbb4e47:0xda0a0c3d4328c487",
+    "placeId": "ChIJR0673DeWuEwRh8QoQz0MCto"
+}

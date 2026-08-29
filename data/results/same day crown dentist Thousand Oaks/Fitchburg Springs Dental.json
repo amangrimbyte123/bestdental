@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Fitchburg Springs Dental",
+    "address": "3070 Fish Hatchery Rd, Fitchburg, WI 53713",
+    "latitude": 43.024564999999996,
+    "longitude": -89.4148388,
+    "rating": 4.8,
+    "ratingCount": 340,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.fitchburgspringsdental.com/",
+    "phoneNumber": "(608) 274-4701",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/mercy-dental-group?location_id=7641&rwg_token=AE37R_jx9OFRd0FPtMxXIVuKzZrl8DCA3zGNE3ulrXwSO44vbFyPR_ev3_q6-psiAMQMWi33peQb9wRGGqqp_KRe_AADqnDYMw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTaUJOcc7Geyo6QcG-1HJJPRk0G9xFActMsB-3s7Yn35YCbwWtmhm9qXO1MYkwU10O1osfqdwlNx1AmoPmJKQEEOFYhOC_B1uDXzme3BAuEZqTfImlgLYp6VAb66axTB84HTrUtQ",
+    "cid": "3278602212265772884",
+    "fid": "0x8807b2830c495555:0x2d7fef575de94754",
+    "placeId": "ChIJVVVJDIOyB4gRVEfpXVfvfy0"
+}

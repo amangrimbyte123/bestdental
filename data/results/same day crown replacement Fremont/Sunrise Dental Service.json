@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Sunrise Dental Service",
+    "address": "1604 Lakeland Ave, Bohemia, NY 11716",
+    "latitude": 40.783865999999996,
+    "longitude": -73.1140415,
+    "rating": 4.8,
+    "ratingCount": 168,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.sunrisedentalservice.com/",
+    "phoneNumber": "(631) 567-5566",
+    "openingHours": {
+        "Tuesday": "9:30 AM–7 PM",
+        "Wednesday": "9:30 AM–7 PM",
+        "Thursday": "9:30 AM–7 PM",
+        "Friday": "9:30 AM–7 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.sunrisedentalservice.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpcDzsQOgju1zJW9Noh-GbRfVi6-B-4SSK98O1aUyjNK4gmm8oY47MT6e-nZ2GLBQaO1BN1jeHtZ9R4iTkiExPKsvKH9jJS6b7si4wbySAs7dSlJyOvTtf1ct1Lnl-6shBeX-VSmTmUvoh",
+    "cid": "3276826288325903218",
+    "fid": "0x89e8364afa09c62b:0x2d79a025da53c372",
+    "placeId": "ChIJK8YJ-ko26IkRcsNT2iWgeS0"
+}

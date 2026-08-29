@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Dr. Melinda R. Davis, DMD",
+    "address": "850 Beaver Grade Rd Ste 202, Coraopolis, PA 15108",
+    "latitude": 40.5151122,
+    "longitude": -80.2197589,
+    "rating": 4.3,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(412) 262-2370",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "8 AM–1 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EyS8meri49RdxySLrw51Cg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=142.80531&pitch=0&thumbfov=100",
+    "cid": "9431905075147474921",
+    "fid": "0x88345dbac1840def:0x82e4dbb1875e87e9",
+    "placeId": "ChIJ7w2EwbpdNIgR6Ydeh7Hb5II"
+}

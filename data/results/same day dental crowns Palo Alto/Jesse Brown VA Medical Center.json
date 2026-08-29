@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Jesse Brown VA Medical Center",
+    "address": "820 S Damen Ave, Chicago, IL 60612",
+    "latitude": 41.8705356,
+    "longitude": -87.67749959999999,
+    "rating": 3.9,
+    "ratingCount": 457,
+    "type": "Veterans hospital",
+    "types": [
+        "Veterans hospital",
+        "Nutritionist",
+        "Physical therapy clinic"
+    ],
+    "website": "http://www.chicago.va.gov/",
+    "phoneNumber": "(312) 569-8387",
+    "openingHours": {
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL-wT-bjfYHQFAJjkqAWuhPbh6fgqt6JMyFa8TgVfHewWXe6TkCKUYOycty-xFAi7iBfqbqE8hEEXWnY5U00UqL_6rnPKWgxLi8I0rRyTQlEg4HYSOQF3__pJK1QI91FeEKgIn",
+    "cid": "8121421762414621120",
+    "fid": "0x880e2d6cddcf2205:0x70b5161053d9b1c0",
+    "placeId": "ChIJBSLP3WwtDogRwLHZUxAWtXA"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Eastview Dental",
+    "address": "477 Grove St E Unit 14, Barrie, ON L4M 6M3, Canada",
+    "latitude": 44.4047032,
+    "longitude": -79.6564288,
+    "rating": 5,
+    "ratingCount": 813,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://eastviewdental.ca/",
+    "phoneNumber": "+1 705-302-1967",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://eastviewdental.ca/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGKm_RG8---dq_fokyQzeDMUpc5KV5WI22t0y88Tx8tebQLfAXWtUwlhmaq2UKkOqApO30OzIsIyW8ulmfhwW0OlwKIcEiFx1dqBMTJf1KSFZDDXMDHyAYmqdb6DhLojncTqEd",
+    "cid": "14879256150240187755",
+    "fid": "0x882aa2d89ae4a0c9:0xce7dbca28d1cd56b",
+    "placeId": "ChIJyaDkmtiiKogRa9UcjaK8fc4"
+}

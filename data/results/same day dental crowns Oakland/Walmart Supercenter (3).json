@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "3001 N State Rd 7, Lauderdale Lakes, FL 33313",
+    "latitude": 26.1623001,
+    "longitude": -80.2055285,
+    "rating": 3.9,
+    "ratingCount": 8147,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3625-lauderdale-lakes-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 733-7473",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-0tAG6Qjd0h-L6yHovG7BnnwxM0qCa8KZnKGwyCBOWnACM9tLAj-JNiahaOCDzEjvqBnGK4mOkzAxTo8J2qcRDQrvDzHmQS8aT23bdFjl3mMQ_9AmvqZoBYUD3qlHa6DCyYRn9A",
+    "cid": "12669965823374878142",
+    "fid": "0x88d906bc0fc5a4bf:0xafd4c2c9ba9965be",
+    "placeId": "ChIJv6TFD7wG2YgRvmWZusnC1K8"
+}

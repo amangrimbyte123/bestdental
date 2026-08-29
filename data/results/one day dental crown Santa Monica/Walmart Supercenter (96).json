@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "15445 AL-24, Moulton, AL 35650",
+    "latitude": 34.4954417,
+    "longitude": -87.2769098,
+    "rating": 4,
+    "ratingCount": 2344,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/394-moulton-al/?veh=seo_loc",
+    "phoneNumber": "(256) 974-1128",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgjKoyKomAPJ_BE9JlYn6WQ1z2PuM9AQ8jezuCvM_wlavvdGT8k7tPH1bQOImqgPWoQKNiahE9FSwBZeIZn730qLegUcho8AGLvAC-Defj_QEAqxPJLKhPbjiu1nFQJDe7UkRJuw",
+    "cid": "7775955857068111083",
+    "fid": "0x8862a091a38bc863:0x6be9bea739a9b4eb",
+    "placeId": "ChIJY8iLo5GgYogR67SpOae-6Ws"
+}

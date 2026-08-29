@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Clinique Dentaire Galeria Parc",
+    "address": "3575 Av. du Parc #5207, Montréal, QC H2X 3P9, Canada",
+    "latitude": 45.5103589,
+    "longitude": -73.57505789999999,
+    "rating": 4.4,
+    "ratingCount": 151,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://galeriadentaire.ca/",
+    "phoneNumber": "+1 514-849-2037",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://galeriadentaire.ca/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8iNxL4cjUTuBpi7uVA34pSQ-31hNX0vHBIMwVExUCCq1OvoT76Mx42PcdzhMGuyEYS-rLMVObgTIqwUF-GlOrZ2TWkHEkQaMyPPmco38UyTg0ln5GpKzIn0Spl3SuwjwMoy-Y",
+    "cid": "15181208297744127130",
+    "fid": "0x4cc91a3623aa6151:0xd2ae7c836840549a",
+    "placeId": "ChIJUWGqIzYayUwRmlRAaIN8rtI"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Angola Dental Center",
+    "address": "205 E Harcourt Rd, Angola, IN 46703",
+    "latitude": 41.657551,
+    "longitude": -84.99824339999999,
+    "rating": 4.8,
+    "ratingCount": 2093,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://angoladentalcenter.com/",
+    "phoneNumber": "(260) 665-5767",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://angoladentalcenter.com/schedule-an-appt",
+        "https://d1.patientconnect365.com/Portal/Index/049f09d751344859ae755c951ab8fc74/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZu4uI77dcSvJ401Q1vndEXPo908f5wDYxSSTh-XB08QYs67QtI7SdF4GESZWYQZ8Avc3MCP4pBk1K4bEK2dOdNVm9DCY-VANAODaEyZ9gEmdndIUugPqMZfjYxCmiq0T0oMYDiwdnnok",
+    "cid": "12612950308778300138",
+    "fid": "0x881628992e35d1eb:0xaf0a337ac46252ea",
+    "placeId": "ChIJ69E1LpkoFogR6lJixHozCq8"
+}

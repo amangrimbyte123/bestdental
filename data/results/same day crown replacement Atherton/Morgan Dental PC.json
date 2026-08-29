@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Morgan Dental PC",
+    "address": "100 Millburn Ave, Millburn, NJ 07041",
+    "latitude": 40.7224072,
+    "longitude": -74.2877374,
+    "rating": 5,
+    "ratingCount": 66,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.drmorgandental.com/",
+    "phoneNumber": "(973) 232-5953",
+    "openingHours": {
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-T7KSnYLQhbmeHtJPyheXCTCQGSVlt1j0IqO1T7vO8EK7r30bVHQGCwD94uwREFMAqa4bpPOvIs29ltoXm1uGhra8akboDi8r4GnnTPa46RSiEreALuJI_mNO6cpwQ22vSQFtCw",
+    "cid": "10365072920391149793",
+    "fid": "0x89c3ac4a72fbad7f:0x8fd822e792ef68e1",
+    "placeId": "ChIJf637ckqsw4kR4Wjvkuci2I8"
+}

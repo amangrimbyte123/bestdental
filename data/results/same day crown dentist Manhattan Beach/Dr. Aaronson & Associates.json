@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Dr. Aaronson & Associates",
+    "address": "305 E 55th St #204, New York, NY 10022",
+    "latitude": 40.7579421,
+    "longitude": -73.96508779999999,
+    "rating": 4.7,
+    "ratingCount": 225,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.aaronsondds.com/",
+    "phoneNumber": "(212) 688-7722",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/dentist/theodore-aaronson-dds-391398?LocIdent=194983&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pr_xB1pae92kU238GzbjQ5HPR-lo_SSV27Mmlx0CKNrm3SdXXJR-entity&rwg_token=AE37R_gnWCkS9j5XfjXkGFv1f8TtmklSVLby_PGxfK9LdaAxjVqh2RBiNLkoU9B11KtXjUOa9uL94L_MdzQ1oS17K0hArW5Lrg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljzPOQSOVTvJwWGjUSC2Gw5b5KUAox5pNxZsGlwr5lJHCva74rPhOKrvns71rpF7cjjLskQXwJwx4sqyfHLPJEkDLz_iL9utURTifUcQPo4Q6R2i8GELJC0-nLOtTXYwuTEYMb3w",
+    "cid": "17383332311312422220",
+    "fid": "0x89c258e4060b1d33:0xf13e00a2e458d54c",
+    "placeId": "ChIJMx0LBuRYwokRTNVY5KIAPvE"
+}

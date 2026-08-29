@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "2434 N Sacramento Ave, Chicago, IL 60647",
+    "latitude": 41.925866899999995,
+    "longitude": -87.70253749999999,
+    "rating": 3.3,
+    "ratingCount": 164,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/chicago-logan-square-milwaukee/3317",
+    "phoneNumber": "(773) 634-2396",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8NEVLyJJ_f0eF-99D23yE8Cr255lT8Y91v4qsBgd6MCfjV0bsC25dYvaaJ04qCJseuIoOKYVjHrJ4Hfy1RgpxOi4869oNJRk5YwBFBDMn7SP77VlXOnDI9Y3z6OV6g51pex8T",
+    "cid": "564979582839649459",
+    "fid": "0x880fcdf40c319fbf:0x7d735efec8174b3",
+    "placeId": "ChIJv58xDPTND4gRs3SB7O811wc"
+}

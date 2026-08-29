@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "1550 Scenic Hwy N, Snellville, GA 30078",
+    "latitude": 33.886631,
+    "longitude": -84.0079269,
+    "rating": 4,
+    "ratingCount": 6158,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1720-snellville-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 979-2447",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmx5Cyjch5QytoGTOsjpuIplxqYqkBOikzxXoWUh3ASyKPSA1vw2n6jCm1-rQmaAw_DKQuCqlbA0ri1Ai_2vcLtJiI-catfMVRD3aDDhFc9eDrUzkLSUWVSBRvTjAJiEuzN7t8gmv1V5J1f",
+    "cid": "7266029073875747216",
+    "fid": "0x88f5b964fe5b0c17:0x64d61ef214064190",
+    "placeId": "ChIJFwxb_mS59YgRkEEGFPIe1mQ"
+}

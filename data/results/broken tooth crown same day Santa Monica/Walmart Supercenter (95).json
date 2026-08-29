@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "26 W Merritt Blvd, Fishkill, NY 12524",
+    "latitude": 41.5305736,
+    "longitude": -73.8973848,
+    "rating": 4,
+    "ratingCount": 7441,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1810-fishkill-ny/?veh=seo_loc",
+    "phoneNumber": "(845) 896-8192",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyUg7bQV6KUZnLdKP2ou59f3TaBp54Ey5qJjVxFKl0LYorK5PuuZlKjE38XwU9AwM_mUdz65a9RediHTz2ELf-zo4_Ed24tR0H98YS-1PIWpX9tM2VuB8qyqYFQivdtIoIBMPm",
+    "cid": "16078432777859261234",
+    "fid": "0x89dd3703b84afcf3:0xdf22116c9d4c6332",
+    "placeId": "ChIJ8_xKuAM33YkRMmNMnWwRIt8"
+}

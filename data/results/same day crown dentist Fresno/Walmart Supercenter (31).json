@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1215 S Main St, Bryan, OH 43506",
+    "latitude": 41.46002,
+    "longitude": -84.5467898,
+    "rating": 3.8,
+    "ratingCount": 2341,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2191-bryan-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 636-1535",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0GCY-0Qm4qs5PDrV4wpFCBux52et5iEYjoIqPXu3CWSHh-IuDH4BPQJc33OXKa0uXkFJ4aadnLudO_5dH2cK6lbrxS-xW-H4OLqJ6NKLv1saxSgE177a0CItBTuD1JkJufG5V",
+    "cid": "3980701149099881974",
+    "fid": "0x883dc096fe91ee05:0x373e4a9abd1675f6",
+    "placeId": "ChIJBe6R_pbAPYgR9nUWvZpKPjc"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "The Home Depot",
+    "address": "86 Jericho Tpke, Jericho, NY 11753",
+    "latitude": 40.7803302,
+    "longitude": -73.5612254,
+    "rating": 4.2,
+    "ratingCount": 2224,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Bathroom supply store",
+        "Flooring store",
+        "Garden center",
+        "Hardware store",
+        "Kitchen supply store",
+        "Lumber store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.homedepot.com/l/Jericho/NY/Jericho/11753/1213?emt=MSGoogleMaps",
+    "phoneNumber": "(516) 997-9595",
+    "description": "Chain home improvement retailer for tools, appliances & other products (some offer truck rentals).",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyIwPWgX85Xaa43e6C26vuWKihVSrM0_w0UaTlQSIEVlcJ8COKWSWqGVe-XYWsmFi1Mb2hOAQd2degS5p8v9CbIOLbSUuEAxI1SvpS34leS23OQjodX5HqjKABp-O6khUUnXe3huKjSoUw",
+    "cid": "17171013219379533212",
+    "fid": "0x89c286d310b6339f:0xee4bb18c0ea7559c",
+    "placeId": "ChIJnzO2ENOGwokRnFWnDoyxS-4"
+}

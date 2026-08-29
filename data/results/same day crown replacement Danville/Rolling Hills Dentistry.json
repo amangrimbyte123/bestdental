@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Rolling Hills Dentistry",
+    "address": "53 North St, Danbury, CT 06810",
+    "latitude": 41.405937,
+    "longitude": -73.456741,
+    "rating": 4.9,
+    "ratingCount": 343,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://rollinghillsdentistry.com/",
+    "phoneNumber": "(203) 743-0783",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://rollinghillsdentistry.com/contact-a-danbury-dentist"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJxtd5f6eYunGZNIqtG_bMkLVHeqr8yb4o7stdKpuaKcQhELAoYDvnYm2kfWFgAiSdNZ9zLq5kpzRIayVgX9bxLmFpsYCL1ts6RsdUzsAOBjZt93jqssygtxzGLMMlOuT-7SgBtA",
+    "cid": "17274797681257307956",
+    "fid": "0x89c2590875de291d:0xefbc68f71e155f34",
+    "placeId": "ChIJHSnedQhZwokRNF8VHvdovO8"
+}

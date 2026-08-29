@@ -1,0 +1,30 @@
+{
+    "position": 17,
+    "title": "Dent Leslieville",
+    "address": "875 Queen St E, Toronto, ON M4M 1J2, Canada",
+    "latitude": 43.6602508,
+    "longitude": -79.3431853,
+    "rating": 5,
+    "ratingCount": 542,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://dentleslieville.ca/",
+    "phoneNumber": "+1 647-947-1113",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8:30 AM–7 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-SJrOfUqTINyXmhMdfoOOFkPc-7hKicVAzA4e7TkAklZKWulHMdEWnvM7_SldTtXuzjr9ndz2VfkBXCctzprk96srVCsNrkbIHLXgXpK18oaYiaE0i_DSqjgJGP-ueLLXqj3CMA",
+    "cid": "15768761525181957011",
+    "fid": "0x89d4cb0569b0a3bd:0xdad5e50f88514393",
+    "placeId": "ChIJvaOwaQXL1IkRk0NRiA_l1do"
+}

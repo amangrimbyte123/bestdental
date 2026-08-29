@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Lake Forest Family Dentistry",
+    "address": "5300 W State Rd 46 #1000, Sanford, FL 32771",
+    "latitude": 28.811894199999998,
+    "longitude": -81.3539286,
+    "rating": 4.9,
+    "ratingCount": 355,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.smileorlando.com/sanford-dental-practice/",
+    "phoneNumber": "(407) 328-9398",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5dw8WEgvLPY3-saye5EiWX5s4IJC4XWN0RHrYAPvSQNgHihc5sOqssUBw9-77Jz7gYCt6h6A0cgXD4jCbYvLx34ZLpsP8UpiONi8hZWLU7d4DaYXulLqL46htlcTGu3PoN0A",
+    "cid": "8069885891367638962",
+    "fid": "0x88e70d7691100e57:0x6ffdfe764ce797b2",
+    "placeId": "ChIJVw4QkXYN54gRspfnTHb-_W8"
+}

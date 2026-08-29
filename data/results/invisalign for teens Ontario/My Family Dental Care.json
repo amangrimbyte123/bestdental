@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "My Family Dental Care",
+    "address": "16 Base Line Rd W, London, ON N6J 1V2, Canada",
+    "latitude": 42.9589912,
+    "longitude": -81.2655647,
+    "rating": 4.9,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.myfamilydentalcare.ca/",
+    "phoneNumber": "+1 519-679-9081",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.myfamilydentalcare.ca/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1i4CmDEXEPHEeoB50LG9zYWtH1HJGsS1Vb4wVVdp5DiyHC053rv29DyXuuZ_WzCes0eR89MoBxLg9TMYempz6BKua6r3orF3NKz2RQqB7WUMLzEwqaymc-hY8n4qRINJi3aYz",
+    "cid": "1616786802412642409",
+    "fid": "0x882ef182cff3d0fd:0x166ffb07db586069",
+    "placeId": "ChIJ_dDzz4LxLogRaWBY2wf7bxY"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "10500 Campus Way S, Upper Marlboro, MD 20774",
+    "latitude": 38.896232399999995,
+    "longitude": -76.82722679999999,
+    "rating": 3.8,
+    "ratingCount": 607,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/largo/1006",
+    "phoneNumber": "(301) 324-7080",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYiTrk4fHsS1KYI1xsuqXyDAzQUMR1H25agfgcvByNvOikAVJpoGD2XsPLwDFTxR-dA47SvJ0b9d75UAwi7rw_fu2tZPe3sWpuWr69Y7uX5ZdS0SrGjlhsxJtT84xB0lqPXpAc",
+    "cid": "2638481545778114917",
+    "fid": "0x89b795562792a19d:0x249dc4fc92873165",
+    "placeId": "ChIJnaGSJ1aVt4kRZTGHkvzEnSQ"
+}

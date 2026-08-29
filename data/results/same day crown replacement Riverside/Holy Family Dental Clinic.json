@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Holy Family Dental Clinic",
+    "address": "2680 Belvidere Rd, Waukegan, IL 60085",
+    "latitude": 42.3514019,
+    "longitude": -87.8693088,
+    "rating": 4.3,
+    "ratingCount": 290,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.holyfamilydental.com/",
+    "phoneNumber": "(847) 360-3045",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.holyfamilydental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgA1JJHsc0O2H_f7HsIQ__QmJfDkcDK8QHmx42p8JS6326AawAeBc_PJpV9AVg-PsvBzp0L4rF1_qtnlBheTwuSzq-PpaAAb1khsXr1DVeDeE8OodJW38S0tk2PE0KRKoaETEp",
+    "cid": "14977276179730286188",
+    "fid": "0x880f92c69bf5cdff:0xcfd9f9551bbe466c",
+    "placeId": "ChIJ_831m8aSD4gRbEa-G1X52c8"
+}

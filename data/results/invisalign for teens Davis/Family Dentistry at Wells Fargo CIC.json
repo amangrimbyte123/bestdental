@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Family Dentistry at Wells Fargo CIC",
+    "address": "1525 W W.T.Harris Blvd, Charlotte, NC 28262",
+    "latitude": 35.312312,
+    "longitude": -80.772695,
+    "rating": 4.9,
+    "ratingCount": 255,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://wfcicdental.com/",
+    "phoneNumber": "(704) 427-0277",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://wfcicdental.com/"
+    ],
+    "cid": "11573260350501369396",
+    "fid": "0x88541dce17d45343:0xa09c7af894bf3634",
+    "placeId": "ChIJQ1PUF84dVIgRNDa_lPh6nKA"
+}

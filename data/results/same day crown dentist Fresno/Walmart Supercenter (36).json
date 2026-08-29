@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "2701 Cloverdale Rd, Florence, AL 35633",
+    "latitude": 34.843019,
+    "longitude": -87.6917016,
+    "rating": 4.2,
+    "ratingCount": 2630,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4187-florence-al/?veh=seo_loc",
+    "phoneNumber": "(256) 712-6410",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5rv62G9K2YBnG5nJnqmcSs9twGxCaVb2ezhHMfLqO2Z_WX-xfYaDDSkbs2-9wwUjsHS6vP3Vj32HI0puzA_tsfo1k8RWMnNmxT3klBCXwxwOTcBNeoEgjwLHvUoKApj5RYaOTkw",
+    "cid": "8136887151885129593",
+    "fid": "0x887d37fc5608a9e7:0x70ec07c0e98d9779",
+    "placeId": "ChIJ56kIVvw3fYgReZeN6cAH7HA"
+}

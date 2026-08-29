@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Timbercreek Smiles",
+    "address": "1926 Dickinson Rd, De Pere, WI 54115",
+    "latitude": 44.4384544,
+    "longitude": -88.0345067,
+    "rating": 4.8,
+    "ratingCount": 227,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.smileseasttowest.com/",
+    "phoneNumber": "(920) 434-3900",
+    "openingHours": {
+        "Tuesday": "7 AM–2 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.smileseasttowest.com/appointment-request",
+        "https://nexhealth.info/book/appt/Imagen-Dental-Partners?lid=119512&rwg_token=AE37R_gxyxNHy-7wiiNJpBk4NoR9qMS-bmpQuaE1a2xF5qkl_ar0pR1YLJobMUSM0nyWrXxOBqE00sNoBlYqrCVQnawkkfl85LHLFMSF2AXJ0Now2EzzNac%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HpUq87yvtjKu8zcqsMwHTQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=189.52759&pitch=0&thumbfov=100",
+    "cid": "18230882015254625856",
+    "fid": "0x8802fd45d8077881:0xfd011a99fd4f3e40",
+    "placeId": "ChIJgXgH2EX9AogRQD5P_ZkaAf0"
+}

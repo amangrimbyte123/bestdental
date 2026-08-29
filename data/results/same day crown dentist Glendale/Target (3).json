@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "1250 N Port Washington Rd, Grafton, WI 53024",
+    "latitude": 43.3193899,
+    "longitude": -87.9215553,
+    "rating": 4.2,
+    "ratingCount": 436,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/grafton/1212",
+    "phoneNumber": "(262) 375-6395",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhM9Zog6B7P-wZ3c4EnQBUjBJFB4NgGlQFMO1xqGQSJ1-Xh10S820diDg0DTvpAo4yNBwTcH_2bxtXsL_f9hHYve7vu6WP5nMobBv-BdnpEerbFqJx8t24EGQIOAT562h6fcqVpQ",
+    "cid": "13366339179325882311",
+    "fid": "0x8804e8a538c4d2af:0xb97ec6aa6b1affc7",
+    "placeId": "ChIJr9LEOKXoBIgRx_8aa6rGfrk"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Advanced Dentistry of Queens",
+    "address": "95-31 156th Ave, Howard Beach, NY 11414",
+    "latitude": 40.6642492,
+    "longitude": -73.8376727,
+    "rating": 4.9,
+    "ratingCount": 354,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.advanceddentistryofqueens.com/",
+    "phoneNumber": "(718) 848-7878",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://txt.care/35rPG6E"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSweeLsab0pU0RjXhI9FY5_BsZMRInl9g_pO-bptjd0CqGwMpOil6f2Xi_0AVe_UBhI48ivILGywZReK_4n4gROir1gXJUH258XMqbcP74vOQTAo_z3KuSIWs0q4hGs_SxpQ",
+    "cid": "15016731868266133900",
+    "fid": "0x89c2677cc1cbf9bf:0xd0662612774a798c",
+    "placeId": "ChIJv_nLwXxnwokRjHlKdxImZtA"
+}

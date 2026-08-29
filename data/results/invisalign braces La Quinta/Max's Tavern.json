@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Max's Tavern",
+    "address": "1000 Hall of Fame Ave, Springfield, MA 01105",
+    "latitude": 42.0937005,
+    "longitude": -72.5850076,
+    "rating": 4.3,
+    "ratingCount": 1489,
+    "priceLevel": "$20–60",
+    "type": "American restaurant",
+    "types": [
+        "American restaurant",
+        "Bar",
+        "Fine dining restaurant",
+        "Restaurant",
+        "Steak house"
+    ],
+    "website": "http://www.maxtavern.com/",
+    "phoneNumber": "(413) 746-6299",
+    "description": "Chophouse fare in polished, wood-trimmed space next to Connecticut River & Basketball Hall of Fame.",
+    "openingHours": {
+        "Thursday": "11 AM–9 PM",
+        "Friday": "11 AM–10 PM",
+        "Saturday": "11 AM–10 PM",
+        "Sunday": "11 AM–8 PM",
+        "Monday": "11 AM–9 PM",
+        "Tuesday": "11 AM–9 PM",
+        "Wednesday": "11 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.opentable.com/restaurant/profile/1347589?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/Eqeg7ByX2KM?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_e2tEu2mLcpo7icPV9tUs3fIBi4rkqN-_AhLtGo2zmpl9zS_lZ1Z0w47-F0IODfgS7pSHR_ebpDcLwVh00EV9X3FxxPq9sLcgBzM8OnKXj_AU28UE91n-jwWuNUctAcS6NMf3",
+    "cid": "6201314137778380187",
+    "fid": "0x89e6e6ef52a625d7:0x560f7e5a32e35d9b",
+    "placeId": "ChIJ1yWmUu_m5okRm13jMlp-D1Y"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Quest Orthodontics: Dr. Arjun Patel",
+    "address": "6065 Roswell Rd Ste 140, Atlanta, GA 30328",
+    "latitude": 33.9201354,
+    "longitude": -84.3781484,
+    "rating": 5,
+    "ratingCount": 856,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://questorthodontics.com/",
+    "phoneNumber": "(470) 440-7330",
+    "openingHours": {
+        "Thursday": "7 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM",
+        "Tuesday": "7 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://patients.doctor.com/directAppointment?partner=google&practice=7539107&provider=3607610"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn67A7K_T0NbnAjPScU2cf0r8T1T5hHvq1gIZFuYMDhQowpa27Wlp5o03PepSxWTcLP53daJDeDzclDNiVaa92UnLw7WFrfQd2N4AZS3_tzzArHTANqOq9Cc5gIDW-Li1oAcLem",
+    "cid": "18368763583461997785",
+    "fid": "0x88f50e9165bb516d:0xfeeaf52843623cd9",
+    "placeId": "ChIJbVG7ZZEO9YgR2TxiQyj16v4"
+}

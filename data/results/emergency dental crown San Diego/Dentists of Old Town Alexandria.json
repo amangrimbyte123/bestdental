@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Dentists of Old Town Alexandria",
+    "address": "1438 Duke St, Alexandria, VA 22314",
+    "latitude": 38.803737,
+    "longitude": -77.056709,
+    "rating": 4.4,
+    "ratingCount": 147,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentistsofoldtownalexandria.com/",
+    "phoneNumber": "(703) 212-0602",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/e1aacf93-a5d1-4864-8f6b-cdfacf32ad5e/",
+        "https://chatnow.getdeardoc.com?t=3af607a1-4961-4f68-893a-1066323aac91"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfHm03DNd9rHi-d3Yvj1bViVzdo1oT1MRJkeP1QKubdwL3HkX1Ah7capfSyOlDhP9Af6Df0bZCJs4qVr5K297w8dmTflxnpLOq0OsV5lmtllf9FO_ektS2jRMJqYaJ1uq5dtFz",
+    "cid": "5590019367831853570",
+    "fid": "0x89b7b19dec9d5fb3:0x4d93bcff732bda02",
+    "placeId": "ChIJs1-d7J2xt4kRAtorc_-8k00"
+}

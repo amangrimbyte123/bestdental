@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "201 Montgomery Crossing, Biscoe, NC 27209",
+    "latitude": 35.3571832,
+    "longitude": -79.7978224,
+    "rating": 4,
+    "ratingCount": 1652,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2908-biscoe-nc/?veh=seo_loc",
+    "phoneNumber": "(910) 428-1851",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnop3oh6Rz12l2LbXdYO-M3LNsulTGXY0W4ijWnFbqVPU4AbmIaa2pmktDZofZyz7Nme3NunoSa7daCRNuwDmZggGrsaTvH_SdUivxk6Q_lzJIqM89LpBT_F1Wq3J11eBfzP3jNMA",
+    "cid": "5193029942861566494",
+    "fid": "0x8854990ed8415f7d:0x481159381c3b121e",
+    "placeId": "ChIJfV9B2A6ZVIgRHhI7HDhZEUg"
+}

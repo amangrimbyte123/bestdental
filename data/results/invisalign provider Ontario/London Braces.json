@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "London Braces",
+    "address": "99 Horton St W Unit 100, London, ON N6J 4Y6, Canada",
+    "latitude": 42.97647,
+    "longitude": -81.26369,
+    "rating": 4.6,
+    "ratingCount": 67,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.londonbraces.ca/",
+    "phoneNumber": "+1 519-675-0330",
+    "openingHours": {
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://londonbraces.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqCKlP3j6Bj9Qu2YRzObwmXgpXUPN06TeyDmuVLHH59CEMRknNrqIe2xvnkLByK5YzYEgwonz52ZBoDbPUyfESXy-moC3XKBOyhBYqxTGFoJA87LWX25t5eKmS7fQALSuJ8JfDxEl-lCI",
+    "cid": "3934257422811698906",
+    "fid": "0x882ef19356abc4f5:0x36994a480da296da",
+    "placeId": "ChIJ9cSrVpPxLogR2paiDUhKmTY"
+}

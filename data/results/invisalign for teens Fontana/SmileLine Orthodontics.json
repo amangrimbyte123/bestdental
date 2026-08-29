@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "SmileLine Orthodontics",
+    "address": "35-22 154th St, Flushing, NY 11354",
+    "latitude": 40.765429999999995,
+    "longitude": -73.81121,
+    "rating": 4.9,
+    "ratingCount": 109,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://smilelineorthodonticsny.com/",
+    "phoneNumber": "(718) 460-1802",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "1–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "1–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=eISn_JJ4ZSWNIaDCIIKFTQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=263.34567&pitch=0&thumbfov=100",
+    "cid": "4540512083317680421",
+    "fid": "0x89c26026a181fb49:0x3f0323aee084e925",
+    "placeId": "ChIJSfuBoSZgwokRJemE4K4jAz8"
+}

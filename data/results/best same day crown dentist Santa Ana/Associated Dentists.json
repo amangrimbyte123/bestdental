@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Associated Dentists",
+    "address": "1371 W, 1371 7th St W, St Paul, MN 55102",
+    "latitude": 44.9208426,
+    "longitude": -93.1373862,
+    "rating": 4.8,
+    "ratingCount": 551,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.adentists.com/",
+    "phoneNumber": "(651) 222-0351",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.adentists.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUmUbHQpjwX4ucoN0TFNBdm2uORAug9Ot31kmjvBqpwIkwv7bJsJLvhnedubtKvKZhgYMCFcGLBMHQgmS71Z6z38AlN6r3F6LNZrXSMnVr12fPCzkALGmQM4qKCqk-RRNCDODnQw",
+    "cid": "999873710495399487",
+    "fid": "0x87f62afff311612f:0xde043d796547e3f",
+    "placeId": "ChIJL2ER8_8q9ocRP35UltdD4A0"
+}

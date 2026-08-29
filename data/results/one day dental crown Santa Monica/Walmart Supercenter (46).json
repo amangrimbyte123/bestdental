@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "201 Hillcrest Pkwy, Chesapeake, VA 23322",
+    "latitude": 36.653911199999996,
+    "longitude": -76.2336089,
+    "rating": 4,
+    "ratingCount": 2239,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3644-chesapeake-va/?veh=seo_loc",
+    "phoneNumber": "(757) 421-3689",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcHoIcnF7jYzncNFrXmB2ojdwn4JHkPspFsSG7zM6NJT6tzQaHw1JR_t97400Kc33wt4hFBB4J-djjuOJtymCn3j34L68jgw3afCP6_QAERcM9F6BLxlUdY8hAkEYyTlM1-si1czIKW7FX",
+    "cid": "5280135000559478711",
+    "fid": "0x89bab0652ac091ad:0x4946cecec27467b7",
+    "placeId": "ChIJrZHAKmWwuokRt2d0ws7ORkk"
+}

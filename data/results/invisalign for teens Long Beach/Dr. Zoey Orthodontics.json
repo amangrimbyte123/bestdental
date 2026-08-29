@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Dr. Zoey Orthodontics",
+    "address": "2145 Indian River Blvd Ste A, Vero Beach, FL 32960",
+    "latitude": 27.6410184,
+    "longitude": -80.3812315,
+    "rating": 5,
+    "ratingCount": 313,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://drzoeyorthodontics.com/",
+    "phoneNumber": "(772) 571-6938",
+    "openingHours": {
+        "Thursday": "7 AM–2 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://drzoeyorthodontics.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDkGBGH2efUAoqHf6aeCsxARf2zis3ItHTOpMrDb3JuSRUz9qqQWBAGNYdjRwV_TlhF7luxuI_uZtcsd5OJrgFsqxSmVgmtayxy6zl6bxImFHw56qW6KLQnPJC2XcA9CFKMbw",
+    "cid": "10921944264990652943",
+    "fid": "0x88de6926371e408b:0x97928a712b61fa0f",
+    "placeId": "ChIJi0AeNyZp3ogRD_phK3GKkpc"
+}

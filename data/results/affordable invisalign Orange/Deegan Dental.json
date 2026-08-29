@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Deegan Dental",
+    "address": "23 Old Short Hills Rd, West Orange, NJ 07052",
+    "latitude": 40.7691665,
+    "longitude": -74.2995535,
+    "rating": 4.9,
+    "ratingCount": 70,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://deegandental.com/",
+    "phoneNumber": "(973) 736-4432",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://deegandental.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3hp3nHF1826VNSGyh2K-vRHkoRxQ8RyQeUGa1WluURQ3chxBbYOwAAo5pMXlyQszG_Gdb2MncC5_FZ4wHH4qoR8SmZuG2kGMzuWd8hn6sj4HXeT6-DEmsELMe75YMRW8sttbYcg",
+    "cid": "10589446278486940255",
+    "fid": "0x89c3abf00fa75b51:0x92f54548f54bda5f",
+    "placeId": "ChIJUVunD_Crw4kRX9pL9UhF9ZI"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 12,
+    "title": "CMB Family Dentistry",
+    "address": "7 Davis Ave, Broomall, PA 19008",
+    "latitude": 39.9817355,
+    "longitude": -75.36346569999999,
+    "rating": 5,
+    "ratingCount": 379,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.cmbdental.com/",
+    "phoneNumber": "(610) 353-5990",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLYkOwa-Wih9UqVGR7qm-rpa7ZrnkF40c7wfCowJJR-IOikVE9s4-F9T_i-q_EvepG73m1-Glh8vkTo0eQB_iDeYYkGjvAHdir710BjpPRgHJybp5rnnDrRoV0kqx78Jr0-Q",
+    "cid": "1595446595057567592",
+    "fid": "0x89c6ea6090112291:0x16242a39a4834768",
+    "placeId": "ChIJkSIRkGDqxokRaEeDpDkqJBY"
+}

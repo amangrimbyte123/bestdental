@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Oakwood Family Dentists",
+    "address": "4700 Schaefer Rd Ste 190, Dearborn, MI 48126",
+    "latitude": 42.322096699999996,
+    "longitude": -83.1755877,
+    "rating": 4.7,
+    "ratingCount": 500,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://oakwoodfamilydentist.com/",
+    "phoneNumber": "(313) 945-8900",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–4 PM",
+        "Saturday": "11 AM–7 PM",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "10 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmUDbQD8UMeLdgASCZesnAv25iQi2kmY6y8rgiZcvDEPlMBf8UI-qsmyiqnrSKQzuwO3AUCsjrRxHtVJHs4zkPR1lruvRSJ_Capve4In4o6CFLcdyvoACFbNqxFE_ioaMMUDoxq",
+    "cid": "10531403673691469723",
+    "fid": "0x883b349a75f31535:0x92270fd7ec9fb79b",
+    "placeId": "ChIJNRXzdZo0O4gRm7ef7NcPJ5I"
+}

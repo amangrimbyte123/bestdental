@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "John B Fontana Jr DDS/.",
+    "address": "1708 Lovering Ave, Wilmington, DE 19806",
+    "latitude": 39.7613196,
+    "longitude": -75.56210759999999,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(302) 656-2434",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=i6u2HLzVO82qkxckYEq1jA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=340.3977&pitch=0&thumbfov=100",
+    "cid": "2776076853141489140",
+    "fid": "0x89c6fd1af99e3bf9:0x26869b308caec5f4",
+    "placeId": "ChIJ-Tue-Rr9xokR9MWujDCbhiY"
+}

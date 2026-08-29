@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "360 Dental",
+    "address": "102A Molynes Rd, Kingston, Jamaica",
+    "latitude": 18.0274124,
+    "longitude": -76.8225806,
+    "rating": 4.4,
+    "ratingCount": 22,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://360dentaljamaica.com/",
+    "phoneNumber": "+1 876-449-4581",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn73x6heRKEtFoffypUn3PyEBJJoGqyarpPLq59SYALfa8n7OvsjyHBlLDtRZUGTyRFj6xZv6WW3b-xj9drILXUhaLjFRdwRQ6kdSU5igqYoBY-3MNoN-7vrFUTaWoNr6PbcZVg",
+    "cid": "15378236099245011467",
+    "fid": "0x8edb3fa6b54d6edd:0xd56a78413f96720b",
+    "placeId": "ChIJ3W5NtaY_244RC3KWP0F4atU"
+}

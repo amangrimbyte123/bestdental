@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "340 E Meighan Blvd, Gadsden, AL 35903",
+    "latitude": 34.0127352,
+    "longitude": -85.98736459999999,
+    "rating": 3.9,
+    "ratingCount": 4651,
+    "type": "Hypermarket",
+    "types": [
+        "Hypermarket",
+        "Bakery",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/301-gadsden-al/?veh=seo_loc",
+    "phoneNumber": "(256) 547-2637",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfl-AlXhFLQU8gpYq5LrCSl4L4JKn7G3kEFkBNn4ccJ9SskmdMJ2JxdAc4OVDFc2UsX6M4oBK7g06onaVg-tLcARqb7pa-Vr1VtrCKwpZZ_r3hTwAHB95wBa1lNjo04h_fMCt1xA",
+    "cid": "6528380284445939101",
+    "fid": "0x888a3ec6645bee03:0x5a997747a510559d",
+    "placeId": "ChIJA-5bZMY-iogRnVUQpUd3mVo"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 10,
+    "title": "Six Flags New England",
+    "address": "1623 Main St, Agawam, MA 01001",
+    "latitude": 42.0380332,
+    "longitude": -72.6135054,
+    "rating": 4.2,
+    "ratingCount": 21995,
+    "type": "Theme park",
+    "types": [
+        "Theme park",
+        "Amusement park",
+        "Concert hall",
+        "Roller coaster",
+        "Tourist attraction",
+        "Water park"
+    ],
+    "website": "https://www.sixflags.com/newengland",
+    "phoneNumber": "(413) 786-9300",
+    "description": "Amusement park with classic & modern rides, plus a water park with slides, wave pools & a beach.",
+    "openingHours": {
+        "Thursday": "11 AM–8 PM",
+        "Friday": "11 AM–8 PM",
+        "Saturday": "11 AM–9 PM",
+        "Sunday": "11 AM–9 PM",
+        "Monday": "11 AM–8 PM",
+        "Tuesday": "11 AM–8 PM",
+        "Wednesday": "11 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkd6ULABNnTIFqy3tkD_4CnoTTSXpD-aAB-9UN0eIFr6FWomRlMC3nCFOPvrg-6iOqGpKgq156_uWOmgP2M4oTyfax3eUqwJTdzqmvE9Oxb_Bxqc2fs4xF_z8omU6tPRoZJMd8",
+    "cid": "4416317893627770201",
+    "fid": "0x89e6e478b4d82339:0x3d49e9b9c0e27559",
+    "placeId": "ChIJOSPYtHjk5okRWXXiwLnpST0"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Dr. Carlos Sierra, DDS",
+    "address": "3101 N Federal Hwy Ste 501, Oakland Park, FL 33306",
+    "latitude": 26.1675315,
+    "longitude": -80.1177658,
+    "rating": 4.8,
+    "ratingCount": 45,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://sierrasmile.com/dental-services/",
+    "phoneNumber": "(954) 351-6980",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WYm5auT9O8KQQbil2eonSA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=3.0347931&pitch=0&thumbfov=100",
+    "cid": "4386093213861004697",
+    "fid": "0x88d8fdf80eea3983:0x3cde888a1befc599",
+    "placeId": "ChIJgznqDvj92IgRmcXvG4qI3jw"
+}

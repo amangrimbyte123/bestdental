@@ -1,0 +1,39 @@
+{
+    "position": 17,
+    "title": "Illumination Dentistry",
+    "address": "16506 Pointe Village Dr Ste 101, Lutz, FL 33558",
+    "latitude": 28.189082199999998,
+    "longitude": -82.5418792,
+    "rating": 5,
+    "ratingCount": 193,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "http://www.illuminationdentistry.com/",
+    "phoneNumber": "(813) 906-5668",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://illuminationdentistry.com/appointment/",
+        "https://flexbook.me/illum1?rwg_token=AE37R_ge2Wz56OIDfB-9dIz7Flik4PYavPFqIvpd8436Ot7UhPIWrLMhdR7k-wYydvd_ZvTsY40GgRr5t3lz_VLEBBXZjFHXbsk2cU5fvZgi6oC8rMXu4FA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncJvdqmxuFCJhH9aQgz4H0wkgkqdc5GEDYF-Qpm3AeRRZpo2i0syYDGlYlIhxDkxesDsge3D6Pn03Ao7tU8DncCfqznSvelCpxJXYOIq18fVKOMcEl5y0_oBQotOA_37X1Oxv_POwKm4IB",
+    "cid": "14160929020248244733",
+    "fid": "0x88c2b79fea52d0ab:0xc485b9ea856ac1fd",
+    "placeId": "ChIJq9BS6p-3wogR_cFqheq5hcQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "33501 S Dixie Hwy, Florida City, FL 33034",
+    "latitude": 25.4574689,
+    "longitude": -80.4726639,
+    "rating": 4.1,
+    "ratingCount": 10010,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2727-florida-city-fl/?veh=seo_loc",
+    "phoneNumber": "(305) 242-4447",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaJzBwHGNZo08ti1uunAyFr9w6H0hCBGE6DPjDG5FK8FsHtZgE-MhI2z-Po4YVgMDAtvnxcUAE5xe8xLv6O_aCtvIZSbCMgBGVsutJSy1Jd1JtAUPpcpf1IRh0GK9en6h-OLsNBw",
+    "cid": "1404153319348431345",
+    "fid": "0x88d9e748c806d919:0x137c8e0121f2e9f1",
+    "placeId": "ChIJGdkGyEjn2YgR8enyIQGOfBM"
+}

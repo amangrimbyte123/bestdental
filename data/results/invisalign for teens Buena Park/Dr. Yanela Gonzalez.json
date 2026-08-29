@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr. Yanela Gonzalez",
+    "address": "6085 W Commercial Blvd, Tamarac, FL 33319",
+    "latitude": 26.194439,
+    "longitude": -80.232288,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.smile-practice.com/",
+    "phoneNumber": "(754) 222-4874",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5QLLoZed2UVCqFlZetPrvw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=7.685366&pitch=0&thumbfov=100",
+    "cid": "3852918015438242209",
+    "fid": "0x88d9a0b1dd0a4c21:0x357850857ae641a1",
+    "placeId": "ChIJIUwK3bGg2YgRoUHmeoVQeDU"
+}

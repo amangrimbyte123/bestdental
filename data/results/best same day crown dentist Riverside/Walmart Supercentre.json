@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercentre",
+    "address": "1870 Riverside Dr, Timmins, ON P4R 1N7, Canada",
+    "latitude": 48.4748525,
+    "longitude": -81.3932208,
+    "rating": 3.8,
+    "ratingCount": 3410,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/3104?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 705-267-6451",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm929itUKfEzm3F6EJq3psSGizz7UjMjG6bT03gmVhfrGXODiKcB4qEEPqB0fYwf56dy1urilZhdrApg7z4EAa_ny83Fn775vO4hKaIHE0ZJcW1BQ3uxI-KaDA6vxrLCnEP6KAZu_e6hx-t",
+    "cid": "4203467874315919959",
+    "fid": "0x882b3161311498c7:0x3a55b7c2c15de257",
+    "placeId": "ChIJx5gUMWExK4gRV-JdwcK3VTo"
+}

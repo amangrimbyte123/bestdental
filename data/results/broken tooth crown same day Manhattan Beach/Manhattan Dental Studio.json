@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Manhattan Dental Studio",
+    "address": "358 5th Ave #1005, New York, NY 10001",
+    "latitude": 40.7488002,
+    "longitude": -73.9847357,
+    "rating": 4.9,
+    "ratingCount": 144,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.manhattandentalstudio.com/",
+    "phoneNumber": "(212) 685-2476",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgGdLNcKwZxKMjHlkmsDUH2NKjcHyhIGs0kZYeQz-4OoRdmxK1cdcrsZMX0CMMpsuhB9G11mrIdzQZ9sKxdomxomU6j2YJLb9Tk5ImaSb6Ojck0geNX1mLGNV_kjz5APCtVfM",
+    "cid": "16635222863128691703",
+    "fid": "0x89c259a9b92fccdd:0xe6dc2f0e8c3e03f7",
+    "placeId": "ChIJ3cwvualZwokR9wM-jA4v3OY"
+}

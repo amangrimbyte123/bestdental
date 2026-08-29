@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "6674 Winchester Blvd, Canal Winchester, OH 43110",
+    "latitude": 39.8525657,
+    "longitude": -82.82411189999999,
+    "rating": 3.9,
+    "ratingCount": 4935,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5184-canal-winchester-oh/?veh=seo_loc",
+    "phoneNumber": "(614) 833-3930",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-vvheR8T_WhP0OU1qmRO0eJ0FBFFqN08IMykQOJaneH5RO9hr2cyXUGf12eLQzRFrHugtBgWJKsGysGtKG5C6TpGGMBiH9IjdZaqORmOerlny3VJLel8tySsBK6y_kCW_GUOQbdPMb5NH",
+    "cid": "14193622697638055867",
+    "fid": "0x88387c09261dc457:0xc4f9e0a478a34fbb",
+    "placeId": "ChIJV8QdJgl8OIgRu0-jeKTg-cQ"
+}

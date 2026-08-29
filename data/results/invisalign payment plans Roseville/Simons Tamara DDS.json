@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Simons Tamara DDS",
+    "address": "1912 Lexington Ave N Ste 100, Roseville, MN 55113",
+    "latitude": 44.9988276,
+    "longitude": -93.14579739999999,
+    "rating": 5,
+    "ratingCount": 154,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.simonsteeth.com/",
+    "phoneNumber": "(651) 489-1900",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4jAfgKqcxb0LFVv8C6KMWA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=93.31179&pitch=0&thumbfov=100",
+    "cid": "10010479453237538533",
+    "fid": "0x52b32bac0aba7a21:0x8aec5e066191eee5",
+    "placeId": "ChIJIXq6Cqwrs1IR5e6RYQZe7Io"
+}

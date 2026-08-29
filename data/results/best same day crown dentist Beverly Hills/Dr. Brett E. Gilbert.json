@@ -1,0 +1,39 @@
+{
+    "position": 6,
+    "title": "Dr. Brett E. Gilbert",
+    "address": "350 S NW Hwy #116, Park Ridge, IL 60068",
+    "latitude": 42.0070895,
+    "longitude": -87.8237759,
+    "rating": 4.9,
+    "ratingCount": 440,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Dental laboratory",
+        "Dental radiology",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pain control clinic"
+    ],
+    "website": "https://www.northwestdentalspecialists.com/about/meet-dr-gilbert/",
+    "phoneNumber": "(847) 588-7890",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.northwestdentalspecialists.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0bZ7bURorUWmtNhW5rMnaLQY7iUCphv6XbYUjq2_ulR_1vrkg7GqUDOA5jbf854wXhQqj3-FjhddibwoYCGYu_dbiFYzgJ0_QPQIzVV9ETLfttef4ANXRWIrRDDMEaRtLDlNwfzPV5zqM",
+    "cid": "2159540444236101374",
+    "fid": "0x880fc93db6b7d421:0x1df83a97a0c836fe",
+    "placeId": "ChIJIdS3tj3JD4gR_jbIoJc6-B0"
+}

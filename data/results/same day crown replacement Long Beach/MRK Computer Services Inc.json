@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "MRK Computer Services Inc",
+    "address": "327 Rogers Ave, Brooklyn, NY 11225",
+    "latitude": 40.665248299999995,
+    "longitude": -73.95356199999999,
+    "rating": 4.7,
+    "ratingCount": 138,
+    "type": "Computer repair service",
+    "types": [
+        "Computer repair service",
+        "Copy shop",
+        "Internet cafe",
+        "Print shop",
+        "Screen repair service",
+        "Security system installation service",
+        "Video conferencing service",
+        "Website designer"
+    ],
+    "website": "https://www.mrknyc.com/",
+    "phoneNumber": "(800) 595-3564",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–8 PM",
+        "Saturday": "10 AM–8 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://mrk24.com/page/contactus"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjhdFnQ7GEUuE5yHtV0Hf2LpLmnfgBmJ2agyGlI-lqUjG8zGpAZLthiqhAFtL4XAnVgOncJyW2GWlM52yY1HXeUBdr_0MYUbfjHVNNN6_Vq9nuhBiaUlHKNJRR_t7LLyWcGtw",
+    "cid": "372490468799701064",
+    "fid": "0x89c25b766736b67d:0x52b5a1b9b066048",
+    "placeId": "ChIJfbY2Z3ZbwokRSGAGmxtaKwU"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Ries Orthodontics",
+    "address": "355 Ozark Trail Dr #3, Ellisville, MO 63011",
+    "latitude": 38.6042166,
+    "longitude": -90.5900056,
+    "rating": 5,
+    "ratingCount": 195,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://riesortho.com/",
+    "phoneNumber": "(636) 230-6100",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://ellisvilleinvisalign.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmnEyPYkGYJI7qbV0NbADvgz0rigOni8YA4Vmvo627yyrLmU4Ji5OJwk51T8CqtiW_lA9Uc-Lt0vLHipbdeATrMTkVPyNUlM1PxMu4XWSJL2SA9SV3qdpn0aH9QlCJfbkd4_mk",
+    "cid": "1962525984693698876",
+    "fid": "0x87d8d59b779d3fed:0x1b3c4afc3424413c",
+    "placeId": "ChIJ7T-dd5vV2IcRPEEkNPxKPBs"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "2645 Blairs Ferry Rd NE, Cedar Rapids, IA 52402",
+    "latitude": 42.0317246,
+    "longitude": -91.68199129999999,
+    "rating": 3.7,
+    "ratingCount": 5025,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1528-cedar-rapids-ia/?veh=seo_loc",
+    "phoneNumber": "(319) 393-0444",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnX7mJa_QjE5yNRtWEPJ0DbwYXkTQN8KwAEjb-ytYy-NS7DK0LZu2-_TSaCVpL24kq0pQ2HIsOS9wsDWM_NpuQPxBnSLI4CaVCXARFdLC7uAUBksFRTNeR2UB9DRZu-cSAHLTL1",
+    "cid": "14642131189182823638",
+    "fid": "0x87e4fa8519336cad:0xcb334cbd3de8fcd6",
+    "placeId": "ChIJrWwzGYX65IcR1vzoPb1MM8s"
+}

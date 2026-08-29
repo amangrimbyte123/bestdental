@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2900 SW 42nd St, Gainesville, FL 32608",
+    "latitude": 29.627311799999998,
+    "longitude": -82.3882394,
+    "rating": 3.8,
+    "ratingCount": 8056,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1081-gainesville-fl/?veh=seo_loc",
+    "phoneNumber": "(352) 371-3171",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmW6Fv-v918KLgSRqAwGDhbp30iZ6NV7u68B77HsoN3MkUtoAEFivJRo0fjC7vnfNcKEMZ3RvtAnKHYbekKOYOaz7Dr7OLzSOIe0OQdGp0gOTH2PkGe3yuLlbikAxEsMyyyc3hX",
+    "cid": "17772070156269503144",
+    "fid": "0x88e8a32d502ea3b7:0xf6a313a58bc3c2a8",
+    "placeId": "ChIJt6MuUC2j6IgRqMLDi6UTo_Y"
+}

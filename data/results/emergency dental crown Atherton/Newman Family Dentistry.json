@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Newman Family Dentistry",
+    "address": "10425 Commerce Dr #130, Carmel, IN 46032",
+    "latitude": 39.9368966,
+    "longitude": -86.2304789,
+    "rating": 4.9,
+    "ratingCount": 909,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.newmanfamilydentistry.com/",
+    "phoneNumber": "(317) 218-9102",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.newmanfamilydentistry.com/request-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn16Zp_6g8E8NnuRl7DYpLD2wfO2m1BxoG7ApYTx1ZvWBq7Y_tabhGEWMtmkhSR1EoqtyXBIgx_fFgKHsJmxEOFCdORpncB5yumsG2mH2fk6hBmKavjJiwrjXDO5JXwa9nAwEo7",
+    "cid": "17649141135426958993",
+    "fid": "0x8814aac3e5d5efe1:0xf4ee585a7fdbb691",
+    "placeId": "ChIJ4e_V5cOqFIgRkbbbf1pY7vQ"
+}

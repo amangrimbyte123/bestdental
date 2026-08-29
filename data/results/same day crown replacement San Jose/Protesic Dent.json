@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Protesic Dent",
+    "address": "5 de Mayo 66, Barrio de Mexicanos, 29240 San Cristóbal de las Casas, Chis., Mexico",
+    "latitude": 16.7428159,
+    "longitude": -92.6399656,
+    "rating": 4.8,
+    "ratingCount": 62,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "+52 967 165 2300",
+    "openingHours": {
+        "Tuesday": "9 AM–2 PM, 4–8 PM",
+        "Wednesday": "9 AM–2 PM, 4–8 PM",
+        "Thursday": "9 AM–2 PM, 4–8 PM",
+        "Friday": "9 AM–2 PM, 4–8 PM",
+        "Saturday": "9 AM–2 PM, 4–8 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–2 PM, 4–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJee7M2Z4Rz96kOKpedPGTZPtzudAJYJCfUXyPVMfn9uHjRO-V1N44Rf97Wn6KkqqDhoHfbDKacelTIey8F7JMAN6IkOktcqdFtgfVgZG_T9OHrwNIDU-GdgrF1rJ0xOi4HOslBA",
+    "cid": "9754741622922204784",
+    "fid": "0x85ed451818424d3f:0x875fcdd2bdfed670",
+    "placeId": "ChIJP01CGBhF7YURcNb-vdLNX4c"
+}

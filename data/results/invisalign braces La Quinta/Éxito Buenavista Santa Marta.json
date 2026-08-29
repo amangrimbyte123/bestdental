@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Éxito Buenavista Santa Marta",
+    "address": "Cra. 29 A #9A-14 Local 56, Santa Marta, Magdalena, Colombia",
+    "latitude": 11.2262797,
+    "longitude": -74.1736586,
+    "rating": 4.5,
+    "ratingCount": 10426,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Bakery",
+        "Butcher shop",
+        "Clothing store",
+        "Fish store",
+        "Fresh food market",
+        "Fruit and vegetable store",
+        "Hardware store",
+        "Home goods store",
+        "Toy store"
+    ],
+    "website": "https://www.exito.com/",
+    "phoneNumber": "+57 1 800 0428800",
+    "openingHours": {
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "8:30 AM–9 PM",
+        "Monday": "8 AM–9 PM",
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgSUWuXoBBu7ISlG6hkqT69VXaQD-X1TJAYEtn004RGCFZwk8_LzBYgQBHuYU206tX43nX4NOXQNRd9H4k7h8OYVOninR7f_qwkP6XSM1ZxvLq5JvRZlLxXrW49K2qNd_pk4MG",
+    "cid": "18221569994788875471",
+    "fid": "0x8ef4f5aae291dccf:0xfce0055e454eaccf",
+    "placeId": "ChIJz9yR4qr19I4Rz6xORV4F4Pw"
+}

@@ -1,0 +1,25 @@
+{
+    "position": 11,
+    "title": "Dental Career Connect",
+    "latitude": 39.1365839,
+    "longitude": -84.540972,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "4584804312497407904",
+    "fid": "0x6e0aedb1ecdfb497:0x3fa07f3b1b1647a0",
+    "placeId": "ChIJl7Tf7LHtCm4RoEcWGzt_oD8"
+}

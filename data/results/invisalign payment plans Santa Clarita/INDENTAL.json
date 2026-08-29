@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "INDENTAL",
+    "address": "La Vista de San Eduardo. Edificio 100B. Of 113 Av del Bombero Km 6.5, 090112 Guayaquil, Ecuador",
+    "latitude": -2.1800886999999998,
+    "longitude": -79.9443773,
+    "rating": 4.9,
+    "ratingCount": 80,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Denture care center"
+    ],
+    "website": "http://www.indental.ec/",
+    "phoneNumber": "+593 98 735 7878",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "http://bit.ly/Agendar-cita-InDental",
+        "https://walink.co/5518c5"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4Dlu61RaCUPURb5P85nf7j8-Jps83nAzscSZAnk38G0OQM_VXwNSLW6XJxEGZh0PZDVWQkdLiKaCishwQQ-yGWBKRnDM69cXwqavA6YEa7N0t2pDm7pNA6H1d55fwspHiWZBy",
+    "cid": "4754467658020592343",
+    "fid": "0x902d726b4c0664e9:0x41fb43250c669ad7",
+    "placeId": "ChIJ6WQGTGtyLZAR15pmDCVD-0E"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Bayshore Dental",
+    "address": "400 E Silver Spring Dr, Whitefish Bay, WI 53217",
+    "latitude": 43.1187611,
+    "longitude": -87.9051222,
+    "rating": 5,
+    "ratingCount": 501,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.bayshoredds.com/",
+    "phoneNumber": "(414) 234-5792",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "7:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bayshoredds.com/contact-us/",
+        "https://nexhealth.info/book/appt/Imagen-Dental-Partners?lid=317866&rwg_token=AE37R_jp5ZdVPCDI6LEbf3Ku3aj-a8nMWLcyHnT49lp2Mw2JJMnFezYU4SuXKPyf-uMoMIp3oW78sRK4pM54V9em1Q9aGCfg_w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4XeP6OOJxZsy6NB34B9UbBh_3F8IXhSG-o_IWpsd3i2BfFD4GQDLexRSCvg6t_N-khCZEx3M_Og2m8ukSIn8BKtP7DxLmgs9p8Tumwn_PSFNgDhPD-znIywwfDCbJ347BQWuiCQ",
+    "cid": "11256695430005418081",
+    "fid": "0x88051e584faf3b63:0x9c37d0da623c6861",
+    "placeId": "ChIJYzuvT1geBYgRYWg8YtrQN5w"
+}

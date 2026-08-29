@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Dental Library",
+    "address": "240 S 40th St, Philadelphia, PA 19104",
+    "latitude": 39.9527238,
+    "longitude": -75.2034259,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Library",
+    "types": [
+        "Library"
+    ],
+    "website": "https://www.library.upenn.edu/dental",
+    "phoneNumber": "(215) 898-8969",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRbYH1EqTkoQiJzfTBJVEvrTb9FZAqnqKf1nffcGF42-1XuuVfpiOJighjl4uz6okjV_PpDQfKMhJS43x6MlWArMN1ZLxkFQ_951mJsfOei_MoAV09_bkv0HGDFofY2r0h_HDG",
+    "cid": "15543694545801021676",
+    "fid": "0x89c6c6f7bed2c6ad:0xd7b64bd5dba588ec",
+    "placeId": "ChIJrcbSvvfGxokR7Iil29VLttc"
+}

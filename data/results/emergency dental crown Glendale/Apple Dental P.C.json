@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Apple Dental P.C.",
+    "address": "1120 N Main St #2, Glendale Heights, IL 60139",
+    "latitude": 41.9002913,
+    "longitude": -88.06417239999999,
+    "rating": 3.5,
+    "ratingCount": 55,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.appledentalpc.com/",
+    "phoneNumber": "(630) 545-1500",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-UggR_iflKRPHXdmHfROhcAfQAK7KOp-Kmq4qT-IOtYt-r-Q95XWoAPrgBXNNP3btpZa7UkypchQR7JXhhxoMTNkSD3a9OUcbYiPRsugNAOU_zlPw2xNTcukhMbOSa3VO1t5Dsg",
+    "cid": "6472934634556563651",
+    "fid": "0x880e5333a4a4e5e9:0x59d47bc14b1120c3",
+    "placeId": "ChIJ6eWkpDNTDogRwyARS8F71Fk"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Ethan Ake, DDS",
+    "address": "7924 Cantrell Rd Ste B, Little Rock, AR 72227",
+    "latitude": 34.775725699999995,
+    "longitude": -92.3616749,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mylittlerockdentist.com/",
+    "phoneNumber": "(501) 225-0113",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.ident.ws/template_include/new_patient_sign_in.do?site=8384&practiceId=31060&page=New+Patient+Sign+In"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKQE11hc4uGQYjcairvalTDaGP03CK4hnEusKU_eTKwXcJMWh-I9omkRckxYJ5D4HRiCPsXxjH9WrhytlqOWvtnEEeilY7BSyH893Z_Smm6VTme79WzUPZEcxjZ-hbi3az_Nu_",
+    "cid": "5430068589988269531",
+    "fid": "0x87cd7dfaa7f9f5ed:0x4b5b7a9ce441cddb",
+    "placeId": "ChIJ7fX5p_p9zYcR281B5Jx6W0s"
+}

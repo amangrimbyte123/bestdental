@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Birmingham VA Health Care System",
+    "address": "700 19th St S, Birmingham, AL 35233",
+    "latitude": 33.5042537,
+    "longitude": -86.8013615,
+    "rating": 3.4,
+    "ratingCount": 338,
+    "type": "Veterans hospital",
+    "types": [
+        "Veterans hospital",
+        "Medical Center",
+        "Military hospital",
+        "Veterans center"
+    ],
+    "website": "https://www.va.gov/birmingham-health-care/",
+    "phoneNumber": "(205) 933-8101",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnW1gsYx-WBIlhGK3GRFB4-zBcDh-ajqWomqjA6P0xovFJKbLmHCCLcaHH3f-YW15ilIx1BE-_UoL-I6DnevRByWJU9TS6BOBxN87jHpCOSKPEDRk50jKfigUwTRY2Z55ODWR65",
+    "cid": "3240265143628172906",
+    "fid": "0x88891bc1e90f6aab:0x2cf7bbfb00098e6a",
+    "placeId": "ChIJq2oP6cEbiYgRao4JAPu79yw"
+}

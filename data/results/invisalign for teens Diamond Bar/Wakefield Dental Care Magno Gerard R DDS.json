@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Wakefield Dental Care Magno Gerard R DDS",
+    "address": "2800 Wakefield Pines Dr, Raleigh, NC 27614",
+    "latitude": 35.9435922,
+    "longitude": -78.560642,
+    "rating": 5,
+    "ratingCount": 82,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.wakefielddental.com/",
+    "phoneNumber": "(919) 570-8338",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4dOwjXAqNMY8idZCdNsTFw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=62.433582&pitch=0&thumbfov=100",
+    "cid": "15709062457197574964",
+    "fid": "0x89ac51321b83931d:0xda01cd131bafbb34",
+    "placeId": "ChIJHZODGzJRrIkRNLuvGxPNAdo"
+}

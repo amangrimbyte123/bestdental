@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "5555 W Atlantic Blvd, Margate, FL 33063",
+    "latitude": 26.2373361,
+    "longitude": -80.2030233,
+    "rating": 4.1,
+    "ratingCount": 5195,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5325-margate-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 975-8682",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2PlKcyPJAL4VfvYo9sz6tYVmlj_h-1GWOtULLoYvH35JzdbykVgb_QD9M99h5ebJ3jqfrHF3ymkjq0TgCoFce0NiweSff_shL-cwfNKCA4SLnqrBeD0Mbr4B-fgeZfDjjA8kjiw",
+    "cid": "12003743864131898844",
+    "fid": "0x88d9048e19b66cb3:0xa695dd72245b4ddc",
+    "placeId": "ChIJs2y2GY4E2YgR3E1bJHLdlaY"
+}

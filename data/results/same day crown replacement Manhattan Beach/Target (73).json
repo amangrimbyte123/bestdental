@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Target",
+    "address": "20100 Haggerty Rd, Livonia, MI 48152",
+    "latitude": 42.434221799999996,
+    "longitude": -83.4314394,
+    "rating": 4.1,
+    "ratingCount": 804,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/northville/872",
+    "phoneNumber": "(734) 953-6620",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhlpHfEQd4kZDSdW8EqU5CbZqLO79B1HUH0FANuGGXj-444MDVE6q4EaRXVSlZS1XKxO7YuqZ_rOHDQZ9CkVtxaVCb4KqWd615OBAd9zAFQj3E-M5ePrElaDMcwRHKfldsHmg4",
+    "cid": "17548120344931201309",
+    "fid": "0x8824adfaed067fb9:0xf387727ad36df11d",
+    "placeId": "ChIJuX8G7fqtJIgRHfFt03pyh_M"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Kriger Orthodontics",
+    "address": "7780 Cambridge Manor Pl Ste A, Fort Myers, FL 33907",
+    "latitude": 26.5603429,
+    "longitude": -81.8833356,
+    "rating": 4.9,
+    "ratingCount": 239,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.bonitaortho.com/",
+    "phoneNumber": "(239) 689-5515",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://api.leadconnectorhq.com/widget/bookings/service-kriger-ft-myersvuyq99"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlA_yRBd8fE76ooqJyIGKDBenysFfTOrAsWcPDGO6Ml5mJBfGDF665lN3K4U96_63HOg1RLFLrNTeLaH1bq5b1ZoG_Gy_gd1Q9tbvA2795kYl-OtqsbR6YBIbhABqcyUiOgyeVkhwWZzhLx",
+    "cid": "14035528668245933434",
+    "fid": "0x88db3f75741bd7cf:0xc2c836f5d99c3d7a",
+    "placeId": "ChIJz9cbdHU_24gRej2c2fU2yMI"
+}

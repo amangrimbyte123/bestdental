@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Dr. Jeri Coffey, DDS",
+    "address": "24 Woodside Rd #1, Riverside, IL 60546",
+    "latitude": 41.8284368,
+    "longitude": -87.8202195,
+    "rating": 5,
+    "ratingCount": 92,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drjericoffey.com/",
+    "phoneNumber": "(708) 442-0115",
+    "openingHours": {
+        "Tuesday": "2–6 PM",
+        "Wednesday": "1–6 PM",
+        "Thursday": "9 AM–2 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UJQe_HFfXsJ0xYc6ZDFmaw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=241.7504&pitch=0&thumbfov=100",
+    "cid": "8159821394496486560",
+    "fid": "0x880e35d218e1e4e7:0x713d825361987ca0",
+    "placeId": "ChIJ5-ThGNI1DogRoHyYYVOCPXE"
+}

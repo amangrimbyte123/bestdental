@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "1 Hilltop Plaza, Kittanning, PA 16201",
+    "latitude": 40.814567499999995,
+    "longitude": -79.5421142,
+    "rating": 3.8,
+    "ratingCount": 1719,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1820-kittanning-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 543-2023",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRs9AWwbhEcyKkb2NwIWezoMpE1CRgMnUTmnvC-Jk4cXoq2oEN0wG-CdUsAxMOhAe_81ULUg_7As2Ak822Of35jYevnoZvEQUKsy_Bm-iCKm_Ky0vHt8e9KKJ7kG0SjO51QJ8",
+    "cid": "13699261213117791791",
+    "fid": "0x883357e4b1193755:0xbe1d8d7dd52c3e2f",
+    "placeId": "ChIJVTcZseRXM4gRLz4s1X2NHb4"
+}

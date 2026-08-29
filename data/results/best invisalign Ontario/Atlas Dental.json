@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Atlas Dental",
+    "address": "2 Bloor St W #1903, Toronto, ON M4W 3E2, Canada",
+    "latitude": 43.6705396,
+    "longitude": -79.38706189999999,
+    "rating": 4.9,
+    "ratingCount": 866,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "https://www.atlasdental.ca/",
+    "phoneNumber": "+1 416-597-0534",
+    "openingHours": {
+        "Thursday": "7:30 AM–10 PM",
+        "Friday": "7:30 AM–10 PM",
+        "Saturday": "7:30 AM–10 PM",
+        "Sunday": "7:30 AM–10 PM",
+        "Monday": "7:30 AM–10 PM",
+        "Tuesday": "7:30 AM–10 PM",
+        "Wednesday": "7:30 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.atlasdental.ca/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6W0eY3HOLBtxS39y9Y-GmEjXXkTiRu7VKIHqDCIGVahYSK-ku_Jq1yoCTKefmuiy8a1QQ9E9O-sZ1P1cxaodVFGlbnhKF2JJ5MUn8l-Ul0rAyAcJCWQmxOI75tgetP-cXenIMKQ",
+    "cid": "5616205804634874432",
+    "fid": "0x882b34c968e04bcd:0x4df0c56c62bfa240",
+    "placeId": "ChIJzUvgaMk0K4gRQKK_YmzF8E0"
+}

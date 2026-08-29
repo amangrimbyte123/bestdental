@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Breezy Bay Dental",
+    "address": "3202 Palm Harbor Blvd, Palm Harbor, FL 34683",
+    "latitude": 28.0986084,
+    "longitude": -82.7720899,
+    "rating": 4.6,
+    "ratingCount": 75,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.breezybaydental.com/",
+    "phoneNumber": "(727) 781-4867",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "1289441069048475706",
+    "fid": "0x88c2f2d74a4d08d5:0x11e503d20f6f303a",
+    "placeId": "ChIJ1QhNStfywogROjBvD9ID5RE"
+}

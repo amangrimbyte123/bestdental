@@ -1,0 +1,26 @@
+{
+    "position": 17,
+    "title": "Dr. Gino A. Brino, DMD",
+    "address": "954 S Main St, Plantsville, CT 06479",
+    "latitude": 41.5824646,
+    "longitude": -72.8945396,
+    "rating": 5,
+    "ratingCount": 26,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(844) 595-2660",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "6403326139930836188",
+    "fid": "0x89e7b7f9902c9d29:0x58dd2f32af8cfcdc",
+    "placeId": "ChIJKZ0skPm354kR3PyMrzIv3Vg"
+}

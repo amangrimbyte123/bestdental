@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "Gramercy Dental Group",
+    "address": "344 3rd Ave, New York, NY 10010",
+    "latitude": 40.7404705,
+    "longitude": -73.9822956,
+    "rating": 5,
+    "ratingCount": 241,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://gramercydentalgroup.com/",
+    "phoneNumber": "(212) 889-0999",
+    "openingHours": {
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM",
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/10037/index.html?mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-MbUtSKaH1qI15NHEWlCGYselgViU2TOIbMq8mXMHdPtKDF-yBSRih2JmMVGZ3oqPew3hTOorjfd3KKDNoB7HbtG6hf-GBEItQbMXktvCUbFsDhi_Z-Vi4sX-FmmK8WEuxJzNcZf61mTU",
+    "cid": "15609582315767881929",
+    "fid": "0x4ef82b71b91622d9:0xd8a06069bf9060c9",
+    "placeId": "ChIJ2SIWuXEr-E4RyWCQv2lgoNg"
+}

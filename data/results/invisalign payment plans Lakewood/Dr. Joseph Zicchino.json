@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Dr. Joseph Zicchino",
+    "address": "2407 Bridge Ave, Point Pleasant, NJ 08742",
+    "latitude": 40.0733392,
+    "longitude": -74.0746952,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://coastaldentalnj.com/",
+    "phoneNumber": "(732) 714-1030",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–1 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dSnc5NKwFYCU3nRf2ize6Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=35.512302&pitch=0&thumbfov=100",
+    "cid": "2347359575445942133",
+    "fid": "0x89c185ca8dc15555:0x20937f18d6912f75",
+    "placeId": "ChIJVVXBjcqFwYkRdS-R1hh_kyA"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Les Dentistes De La Place Vertu (Entrance 6)",
+    "address": "3131 Boulevard Cote-Vertu Ouest Suite J12A, Saint-Laurent, Quebec H4R 1Y8, Canada",
+    "latitude": 45.4997173,
+    "longitude": -73.7061169,
+    "rating": 4.7,
+    "ratingCount": 264,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.lesdentistesdelaplacevertu.com/",
+    "phoneNumber": "+1 514-332-5012",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://lesdentistesdelaplacevertu.com/rendez-vous"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6qN2IwlFAAxwGTicF6W2hhb-ADsZlYfaiI51vpPKE7zx9AEs9chbs42bWWXXq_639xfOfIsjkPyNcn-KwTkT4PcpLrlFu_EOx_JuQqv2HynDA7gvu2eDu-wU5hIh7XktfGQfhhg",
+    "cid": "8493741747134650585",
+    "fid": "0x4cc91802988a9685:0x75dfd51e03ddd8d9",
+    "placeId": "ChIJhZaKmAIYyUwR2djdAx7V33U"
+}

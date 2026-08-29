@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Publix Super Market at Las Olas",
+    "address": "601 S Andrews Ave, Fort Lauderdale, FL 33301",
+    "latitude": 26.1142601,
+    "longitude": -80.1438332,
+    "rating": 4.4,
+    "ratingCount": 3467,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Bakery",
+        "Beer store",
+        "Deli",
+        "Florist",
+        "Grocery store",
+        "Seafood market",
+        "Wine store"
+    ],
+    "website": "https://www.publix.com/?setstorenumber=850&utm_medium=maps&utm_source=extendednetwork&utm_content=psm_website_url",
+    "phoneNumber": "(954) 728-8330",
+    "description": "Supermarket chain with a wide selection of groceries, plus deli & bakery departments.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKanRm2EKAYoZYhuYXBnVChl06U4BfolksmIMa5lr9voVSBsQsaLpWk799AOOV7xVA7m1B4e0bcbO-0mdzmukDz3Zc05yPFFshM7gEUpFjrN5yO-gROpKJbNgeeP7D7Kcmn2aHdpmfJkg",
+    "cid": "3623862772506596315",
+    "fid": "0x88d900f7db896143:0x324a8bfdd60493db",
+    "placeId": "ChIJQ2GJ2_cA2YgR25ME1v2LSjI"
+}

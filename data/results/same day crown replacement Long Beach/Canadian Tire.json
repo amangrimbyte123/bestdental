@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "Canadian Tire",
+    "address": "400 Weber St N, Waterloo, ON N2J 3J2, Canada",
+    "latitude": 43.4852414,
+    "longitude": -80.5226235,
+    "rating": 4.1,
+    "ratingCount": 2602,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Auto parts store",
+        "Garden center",
+        "Home goods store",
+        "Home improvement store",
+        "Oil change service",
+        "Party store",
+        "Sporting goods store",
+        "Tire shop"
+    ],
+    "website": "https://www.canadiantire.ca/en/store-details/on/waterloo-on-251.html?utm_source=google&utm_medium=lss&utm_content=251",
+    "phoneNumber": "+1 519-885-1050",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–7 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwN0wgxe4hxjYSUiR_29gv6WKm-F_Ig6SGAwhNq4B667UDURqdb2P-1DzRHvwXlqEj1_hLFuMgivXUaA2JS2S_95AJgI0VOGC5NNHFHCVYXpwhKtqCJGd7x7ZTw2P2ay5TJPhyC31ZXQ6B",
+    "cid": "6603798289696263669",
+    "fid": "0x882bf3ed9735d36b:0x5ba5678e59ad8df5",
+    "placeId": "ChIJa9M1l-3zK4gR9Y2tWY5npVs"
+}

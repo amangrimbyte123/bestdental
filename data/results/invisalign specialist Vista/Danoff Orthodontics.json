@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Danoff Orthodontics",
+    "address": "160 Middle Neck Rd Apt 1, Great Neck, NY 11021",
+    "latitude": 40.7919185,
+    "longitude": -73.7326746,
+    "rating": 5,
+    "ratingCount": 87,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://danoffortho.com/",
+    "phoneNumber": "(516) 773-4133",
+    "openingHours": {
+        "Thursday": "9:30 AM–6:30 PM",
+        "Friday": "9:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–4:30 PM",
+        "Tuesday": "9:30 AM–6:30 PM",
+        "Wednesday": "9:30 AM–1:30 PM"
+    },
+    "bookingLinks": [
+        "https://danoffortho.com/free_ortho_consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaN-z7_SzArFui682TuJDXb8k-rjuBo0DUmkEBUCwov8T0e7lURiR9T-_8zFdZl-LrTca8QYRviATyoanbTGsK9P-Rr7xBtaLkLncVPzBG3CGn5jSxslGMk5OH68fQboSZ2iUSDtL9CPA",
+    "cid": "10559233480213053192",
+    "fid": "0x89c2899b1ecf52bf:0x9289eee7b082bf08",
+    "placeId": "ChIJv1LPHpuJwokRCL-CsOfuiZI"
+}

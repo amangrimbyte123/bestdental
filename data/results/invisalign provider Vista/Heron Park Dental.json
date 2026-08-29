@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Heron Park Dental",
+    "address": "1440 Bank St #8, Ottawa, ON K1H 8A7, Canada",
+    "latitude": 45.3821756,
+    "longitude": -75.6709461,
+    "rating": 4.8,
+    "ratingCount": 431,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://heronparkdental.com/",
+    "phoneNumber": "+1 613-680-3310",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmeGOG80VLz2qVWxokT807qDrBlVzB74WrL7XsP0zBZJ65qpfc2qdf09iWOT-kdiIZirCNIC8N69ODfOBtAFtxz0QsMro51EbU_cdZTCYxM_1VcALt-gPiNa7rDNxq9a3UJ38c",
+    "cid": "207763889944736939",
+    "fid": "0x4cce05fe78826d87:0x2e22028394f34ab",
+    "placeId": "ChIJh22CeP4FzkwRqzRPOSgg4gI"
+}

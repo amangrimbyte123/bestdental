@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "HPU Health - Franklin Street Dental",
+    "address": "1525 E Franklin St #2, Chapel Hill, NC 27514",
+    "latitude": 35.933593699999996,
+    "longitude": -79.0314941,
+    "rating": 4.7,
+    "ratingCount": 329,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.hpuhealth.com/locations/franklin-street-dental",
+    "phoneNumber": "(919) 968-6211",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilegenerationmychart.com/ConnectMyChart/OpenScheduling/standalone?vt=117209000&dept=810000801&specialtyid=67"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldWCB-daxRSadtlV3qTYQld32ECmnA8Uxi1Sy_9IU9oGuGQgc59s2KMrnKKuZZ7DLrn8xjv0q26BwK0ENDtYXSZ7bmd-kuPfulb8UmfZQJajqHSpeotRpsnYtsrTvkLzHidl0",
+    "cid": "1373964680431703897",
+    "fid": "0x89acc2b2b6f9f059:0x13114d98e7109759",
+    "placeId": "ChIJWfD5trLCrIkRWZcQ55hNERM"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Coral Springs Dental Center",
+    "address": "1700 N University Dr STE 101, Coral Springs, FL 33071",
+    "latitude": 26.251809299999998,
+    "longitude": -80.2540741,
+    "rating": 4.6,
+    "ratingCount": 2579,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.coralspringsdentalcenter.com/",
+    "phoneNumber": "(954) 335-2726",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/fl-coral-springs-dental-center"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhqII3sMDaymfNeNzvI6m9Vtd4WIDuY1JivSOHEGAdOMz1xb1kT7kVsHgC_HaPC8yxhy2ArX4sCGvR3sBAcaDetoOoYuMqNQSFG50ODTik1KeOUSxAcVy-3gpCeEIcNoESjdWxgQ",
+    "cid": "11037857432664972068",
+    "fid": "0x88d905154dea849d:0x992e58da9b669b24",
+    "placeId": "ChIJnYTqTRUF2YgRJJtmm9pYLpk"
+}

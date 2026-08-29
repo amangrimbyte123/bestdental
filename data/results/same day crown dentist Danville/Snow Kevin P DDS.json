@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Snow Kevin P DDS",
+    "address": "4035 Riverside Dr #111, Danville, VA 24541",
+    "latitude": 36.579902,
+    "longitude": -79.4337637,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://riverviewdental-va.com/",
+    "phoneNumber": "(434) 793-2045",
+    "openingHours": {
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM",
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IQ8J4sxUDiR2wx5lzb3IKw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=213.87697&pitch=0&thumbfov=100",
+    "cid": "365958764478317640",
+    "fid": "0x8852b39c90e6e273:0x514258eaf2bc448",
+    "placeId": "ChIJc-LmkJyzUogRSMQrr44lFAU"
+}

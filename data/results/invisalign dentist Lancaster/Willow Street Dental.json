@@ -1,0 +1,27 @@
+{
+    "position": 18,
+    "title": "Willow Street Dental",
+    "address": "222 Willow Valley Lakes Dr #1400, Willow Street, PA 17584",
+    "latitude": 39.9865229,
+    "longitude": -76.2747309,
+    "rating": 4.9,
+    "ratingCount": 240,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://willowstreetdental.net/",
+    "phoneNumber": "(717) 464-4585",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "cid": "13733513607110078402",
+    "fid": "0x89c6255242af6301:0xbe973ddcc5ca2fc2",
+    "placeId": "ChIJAWOvQlIlxokRwi_Kxdw9l74"
+}

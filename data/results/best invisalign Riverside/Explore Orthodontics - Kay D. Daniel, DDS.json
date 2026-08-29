@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Explore Orthodontics - Kay D. Daniel, DDS",
+    "address": "4061 Behrman Hwy, New Orleans, LA 70114",
+    "latitude": 29.9082127,
+    "longitude": -90.0187459,
+    "rating": 4.6,
+    "ratingCount": 103,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.exploreortho.com/",
+    "phoneNumber": "(504) 368-0690",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HmBhfTaFmDbWY6sP0kA3nA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=282.9127&pitch=0&thumbfov=100",
+    "cid": "17327540048039686368",
+    "fid": "0x8620a7733990927f:0xf077c9de52c2b0e0",
+    "placeId": "ChIJf5KQOXOnIIYR4LDCUt7Jd_A"
+}

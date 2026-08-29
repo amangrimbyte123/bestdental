@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "1991 M L King Jr Expy, Andalusia, AL 36420",
+    "latitude": 31.3217544,
+    "longitude": -86.4451402,
+    "rating": 4.1,
+    "ratingCount": 2906,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1091-andalusia-al/?veh=seo_loc",
+    "phoneNumber": "(334) 222-6561",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlyLkx9SRx2OkqEawgcoK2kAjSSaryLBW9UsZj92pCmRczDmdzdFU5g8oHu6alKFkmt7wB3FWVyo3BVo2WerwAgGIsmKhhnJMCrSBlGWs2ZeJbX-h7diMgPV78RAmuD1SsGBXEnA",
+    "cid": "7206449162033087542",
+    "fid": "0x8891eebd0616cd75:0x64027354dae4c436",
+    "placeId": "ChIJdc0WBr3ukYgRNsTk2lRzAmQ"
+}

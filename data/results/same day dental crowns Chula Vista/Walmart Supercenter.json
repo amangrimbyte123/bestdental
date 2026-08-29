@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "130 Commerce St, Wisconsin Dells, WI 53965",
+    "latitude": 43.5848655,
+    "longitude": -89.8121571,
+    "rating": 3.8,
+    "ratingCount": 8152,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3505-wisconsin-dells-wi/?veh=seo_loc",
+    "phoneNumber": "(608) 253-3490",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlz8c83_7_Vw9UdV1OT0Cc5I7Im6DzcnXSuIn8Q-GP2HARnPgdoX19HsR7zhv2XG7QPtU6d7YjVcNHKK9PUKCAQtsPpshw9pukRFvx-I5U0206I99UQoHJ9QFGLWHJFxgMMhXP8XQ",
+    "cid": "15492234344180156412",
+    "fid": "0x88074458a55b7c43:0xd6ff790dfdf707fc",
+    "placeId": "ChIJQ3xbpVhEB4gR_Af3_Q15_9Y"
+}

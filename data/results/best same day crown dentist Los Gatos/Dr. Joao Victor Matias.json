@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Dr. Joao Victor Matias",
+    "latitude": 25.972386999999998,
+    "longitude": -80.175569,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "https://instagram.com/matiashealthydentistry?igshid=YmMyMTA2M2Y=",
+    "phoneNumber": "(305) 756-7602",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKM3fn0uu2iJTBQK1MSBSZUdIccvovRmmQ_WP5vXqanLP5i1L_w2eNnG02XRj1mlyo6nmmwegnZx7hESlMTAaR3r3zhRp9pEUGKKPcCMPgwmQk24qhH8FcDXtDBUfkCMeWcIt4",
+    "cid": "8502464380178495698",
+    "fid": "0x88d9b12e80ddf039:0x75fed24e47f378d2",
+    "placeId": "ChIJOfDdgC6x2YgR0njzR07S_nU"
+}

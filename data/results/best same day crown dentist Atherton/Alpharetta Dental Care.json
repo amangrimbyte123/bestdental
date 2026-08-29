@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Alpharetta Dental Care",
+    "address": "4640 Valais Ct Unit 102, Johns Creek, GA 30022",
+    "latitude": 34.0473089,
+    "longitude": -84.2253996,
+    "rating": 4.8,
+    "ratingCount": 618,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Pediatric dentist"
+    ],
+    "website": "https://alpharettadentalcare.com/",
+    "phoneNumber": "(770) 642-4711",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://patient.modento.io/alpharetta-dental-care/consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhTkjBgiDsZ6Vh3YQY9u_qR204VMi6k8yGE78N4GJkzyb0gQMvRNrX8_Xecw6GAlWzu1K-GU6m55-XUB7S5MGF2EXMj_3lgyhgEVywghiXD7CI0w62AUPYMPx__KfMD_NG0SmSpg",
+    "cid": "2173859149430098729",
+    "fid": "0x88f59f09a0dfa523:0x1e2b1960f9838b29",
+    "placeId": "ChIJI6XfoAmf9YgRKYuD-WAZKx4"
+}

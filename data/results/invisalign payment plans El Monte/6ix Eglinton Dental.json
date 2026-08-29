@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "6ix Eglinton Dental",
+    "address": "6 Eglinton Ave E Unit 306, Toronto, ON M4P 1A6, Canada",
+    "latitude": 43.7070584,
+    "longitude": -79.3979799,
+    "rating": 4.7,
+    "ratingCount": 177,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://6ixeglintondental.ca/",
+    "phoneNumber": "+1 416-220-0404",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6:30 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://can5.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=2Vv4qc4uZ9i1i7S67lZi6q6O_hc8qOxr1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFlVX9bSKPtGg_TeTgpL_EjqfiEKA3dU0pEfx7oei4bSh8_wqxzeU6P-THafGdxhr_-gqaD9EASQvPOWwUt9GQ16ZbsZZWBz-LOElnTNiOi1dGnR-i_NPCylvwkjuHPFBWZ2rW9G_zXMc",
+    "cid": "8713905257883013609",
+    "fid": "0x882b33dabb2c44f1:0x78ee02a9ee8691e9",
+    "placeId": "ChIJ8UQsu9ozK4gR6ZGG7qkC7ng"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "1157 US-46, Parsippany, NJ 07054",
+    "latitude": 40.861725199999995,
+    "longitude": -74.3882532,
+    "rating": 4,
+    "ratingCount": 689,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/parsippany/3290",
+    "phoneNumber": "(862) 286-3568",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnB5fD7lfGo1vFusouxP8h_IdJWgdjitel8JLIscssJei-AsD9BsxJ09i_Pkqr7-KxBPUMOHdvMMgnm4y0XJelIRcTVqpgFJ-cVcQECueboUdwpGHfU1Zv239f1VEdffybJ-Nf_",
+    "cid": "8871293682873907663",
+    "fid": "0x89c307edfcbbd5eb:0x7b1d2a9a39ddb9cf",
+    "placeId": "ChIJ69W7_O0Hw4kRz7ndOZoqHXs"
+}

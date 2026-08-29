@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Konstantine Trichas DDS",
+    "address": "31 S Fullerton Ave, Montclair, NJ 07042",
+    "latitude": 40.8126515,
+    "longitude": -74.2177434,
+    "rating": 4.3,
+    "ratingCount": 51,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.ddaofmontclair.com/",
+    "phoneNumber": "(973) 746-7771",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5F6-7qrSWt0AG0kWGWKmHQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=93.81657&pitch=0&thumbfov=100",
+    "cid": "11626766506156190141",
+    "fid": "0x89c3aaac6857b9f1:0xa15a92893dd969bd",
+    "placeId": "ChIJ8blXaKyqw4kRvWnZPYmSWqE"
+}

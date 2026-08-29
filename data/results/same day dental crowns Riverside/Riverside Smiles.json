@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Riverside Smiles",
+    "address": "19415 Deerfield Ave #212, Leesburg, VA 20176",
+    "latitude": 39.079476,
+    "longitude": -77.4774522,
+    "rating": 5,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.riversidesmiles.us/",
+    "phoneNumber": "(703) 936-4445",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/riversidesmiles/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmoLeebG55cuvnkKViFKFtFooo2mf65yHbHNxygzXuiPLzMlFhP1TSP46-omWA0ykp1fU1Ama72VqQHRu_NhMtWWvbOEg4JCfVSLNjE5wT1AUGK0LETyEimP31YZxrTuwcEqPP0ZbcEyp0",
+    "cid": "11685357442361013285",
+    "fid": "0x89b63d0059f9bd07:0xa22abaaea1653425",
+    "placeId": "ChIJB735WQA9tokRJTRloa66KqI"
+}

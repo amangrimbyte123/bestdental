@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Detroit Dental Spa",
+    "address": "2130 Trumbull, Detroit, MI 48216",
+    "latitude": 42.3325756,
+    "longitude": -83.0673669,
+    "rating": 4.9,
+    "ratingCount": 162,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.detroitdentalspa.com/",
+    "phoneNumber": "(313) 216-4232",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlH5BD0ej-SA8x3EnxrmOdBeAn90R1-kKkY9wo_wm3VB1j4kO60b-JGskpqjKc_Nft_Td-Bv1swmvyUb8dHzk8OZSyx1OEswLv_WmGMLCsPWDCG4Mir8bJiGiJULnabkWBntrk",
+    "cid": "14412738292252557174",
+    "fid": "0x883b2d917126421f:0xc804551d66623f76",
+    "placeId": "ChIJH0ImcZEtO4gRdj9iZh1VBMg"
+}

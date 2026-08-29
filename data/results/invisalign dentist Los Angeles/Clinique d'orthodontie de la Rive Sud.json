@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Clinique d'orthodontie de la Rive Sud",
+    "address": "3500 Ch. de Chambly Bureau 201, Longueuil, Quebec J4L 0B1, Canada",
+    "latitude": 45.513261299999996,
+    "longitude": -73.44376989999999,
+    "rating": 4.8,
+    "ratingCount": 86,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.orthodontisterivesud.com/",
+    "phoneNumber": "+1 450-670-2269",
+    "openingHours": {
+        "Thursday": "7:30–11:30 AM, 12:30–4 PM",
+        "Friday": "7:30–11:30 AM, 12:30–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30–11:30 AM, 12:30–4 PM",
+        "Tuesday": "7:30–11:30 AM, 12:30–4 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.orthodontisterivesud.com/prendre-rendez-vous.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2OAtQntZZJJPGEG-fmwajYy2ntME3actgymfSIBdn0cPgq39O4XgfUwjiEbmmOg7Zw4TviyBA9qKJow7KoyVQHz4Id53n7SlqWKFZe2O26oDCT7H-hETRWt4p_RJTp_sR-E4",
+    "cid": "7199007841644681509",
+    "fid": "0x4cc904f4437505c1:0x63e8037d707b9925",
+    "placeId": "ChIJwQV1Q_QEyUwRJZl7cH0D6GM"
+}

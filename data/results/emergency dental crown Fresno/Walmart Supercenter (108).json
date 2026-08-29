@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "2101 2nd Ave SE, Cambridge, MN 55008",
+    "latitude": 45.5705184,
+    "longitude": -93.198143,
+    "rating": 3.8,
+    "ratingCount": 3877,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2352-cambridge-mn/?veh=seo_loc",
+    "phoneNumber": "(763) 689-0606",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnG9Zq6Wmb8OzJ7ZLuOF0rREzI3QEx907GnBO6nKysVdxHLPFbS1CyGKRXbwcbkhnjy6TJ8OA2FHNrW1FnGn7XGGSHvgpekUmAJtDui-AiI_J5onEbl3j6FnEZoUofj27e8VJgUOQ",
+    "cid": "10524412173390220913",
+    "fid": "0x52b3aa8dcc8a9747:0x920e391c68b88e71",
+    "placeId": "ChIJR5eKzI2qs1IRcY64aBw5DpI"
+}

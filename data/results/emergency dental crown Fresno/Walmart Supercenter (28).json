@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "366 Georgia Hwy 26 E, Cochran, GA 31014",
+    "latitude": 32.4005016,
+    "longitude": -83.3365932,
+    "rating": 4.1,
+    "ratingCount": 1340,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/7246-cochran-ga/?veh=seo_loc",
+    "phoneNumber": "(478) 934-4919",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6TkJWno3JMaY-y0VsmVcymY_Hi29MjgVtb0on8bgwtOvd-EOZm6rNwdc8j0UVfOIBcZI2wuoQB5qBpNo9f3xWT2hC7ebquieX6CNQtPrIvKuKZ11AMfehNRzLWsaIgePlOL2xbQ",
+    "cid": "18436699343725691121",
+    "fid": "0x88f16e78d01fd4e9:0xffdc505f0d7280f1",
+    "placeId": "ChIJ6dQf0Hhu8YgR8YByDV9Q3P8"
+}

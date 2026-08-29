@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Dr. Jocelyn Davis",
+    "address": "4310 Leonard St NW #202, Grand Rapids, MI 49534",
+    "latitude": 42.9864603,
+    "longitude": -85.7749578,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.carrollfamilydentistry.com/",
+    "phoneNumber": "(616) 453-6323",
+    "openingHours": {
+        "Thursday": "8:10 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM",
+        "Tuesday": "8:10 AM–5 PM",
+        "Wednesday": "8:10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpmbmyarnvA1i1vgBedk5ZDRFZOIPsxCEFYe1mxUexkcphyk9AMhvC3fx50ikYL-fLoYyNQ2ApnL6yKoyaAA2IeeCb2I9nISOVkHYiCdkqyF2imhU63ASGPP80JDgMw5cRXSzhDbhfK7c",
+    "cid": "10436546822965528430",
+    "fid": "0x8819a5848d84bb6b:0x90d6100a5097876e",
+    "placeId": "ChIJa7uEjYSlGYgRboeXUAoQ1pA"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Iglesias Dental Group",
+    "address": "8890 Royal Palm Blvd, Coral Springs, FL 33065",
+    "latitude": 26.258317899999998,
+    "longitude": -80.2442398,
+    "rating": 4.7,
+    "ratingCount": 100,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.dentistrycoralsprings.com/",
+    "phoneNumber": "(954) 341-0500",
+    "openingHours": {
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistrycoralsprings.com/request-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmA94FPTYjdGAuMJ_dGgF0Sj9KwWOHcyMPplv9lHDLkEXJmOTan-D0-6wtlrgvqtCfMoiHaqYEwuXnJ6Pcud7Kktdh9repUCD55LmnEpLd49MXzYd2Xg4tqhvmRG0Y_gx9U84w2zZrHV-S8",
+    "cid": "5207317616423709637",
+    "fid": "0x88d9053503ac28d3:0x48441bc85791abc5",
+    "placeId": "ChIJ0yisAzUF2YgRxauRV8gbREg"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Toothology",
+    "address": "114 Danforth Ave, Toronto, ON M4K 1N1, Canada",
+    "latitude": 43.676531499999996,
+    "longitude": -79.3582091,
+    "rating": 1,
+    "ratingCount": 1,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://toothology.com/about-us/",
+    "phoneNumber": "+1 647-905-0384",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_SibuA-BJsxuGRKssAwavQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=2.6415029&pitch=0&thumbfov=100",
+    "cid": "8566036768713463545",
+    "fid": "0x89d4cca018afc475:0x76e0ad0e6c19d6f9",
+    "placeId": "ChIJdcSvGKDM1IkR-dYZbA6t4HY"
+}

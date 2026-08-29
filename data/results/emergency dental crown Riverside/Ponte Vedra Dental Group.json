@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Ponte Vedra Dental Group",
+    "address": "200 Solana Rd A, Ponte Vedra Beach, FL 32082",
+    "latitude": 30.2271251,
+    "longitude": -81.3874435,
+    "rating": 4.9,
+    "ratingCount": 565,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.pvdentalgroup.com/",
+    "phoneNumber": "(904) 273-8881",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkUOlunN_voEjWa_otJnD1nvwPHJnAH7IP-fx7IgSy2cuZ7MPAck8MDtJHmmPaw0YUci0XqVxBBj2OZHGyGBKuruduGGf4xIQxo-vzidv-BPstlN3T9WY7QQHiDrC8g_u7L2E",
+    "cid": "17851951864854951179",
+    "fid": "0x88e4362c555e77a1:0xf7bedfa32c0d350b",
+    "placeId": "ChIJoXdeVSw25IgRCzUNLKPfvvc"
+}

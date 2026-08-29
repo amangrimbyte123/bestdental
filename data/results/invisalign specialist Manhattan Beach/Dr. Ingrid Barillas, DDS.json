@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Dr. Ingrid Barillas, DDS",
+    "address": "476 48th St 4th Floor, Brooklyn, NY 11220",
+    "latitude": 40.6462612,
+    "longitude": -74.00954229999999,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "https://www.dentalspecialistsofny.com/",
+    "phoneNumber": "(718) 439-2822",
+    "openingHours": {
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "http://sunsetparksmiles.com/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9enO6fZs0lX6F71AXKu98A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=200.12642&pitch=0&thumbfov=100",
+    "cid": "1876697771852798819",
+    "fid": "0x89c25ab6f5159611:0x1a0b5eae2a0d9b63",
+    "placeId": "ChIJEZYV9bZawokRY5sNKq5eCxo"
+}

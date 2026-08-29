@@ -1,0 +1,40 @@
+{
+    "position": 9,
+    "title": "River Park Dental and Esthetics",
+    "address": "6605 Longshore St #220, Dublin, OH 43017",
+    "latitude": 40.1021206,
+    "longitude": -83.1097611,
+    "rating": 5,
+    "ratingCount": 466,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Esthetics service",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.riverparkdental.com/",
+    "phoneNumber": "(614) 689-8686",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/f0307f99-0076-439a-beb9-03bba896fe90?rwg_token=AE37R_jpvRXJsisA7xPW7nY9qR8kjupohj669MynXuGqoxQnVbCedP0hY0ZaJUFzUIit81FqUET_iK5GG0S-t9HY36OGiH1h8A6HxoVMRFiBw6m3OCVPvVg%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJUCTQQNBmQq2qnDG_iiqTFPY-iH3VwOvXDZLQ_ttTDp8s_pkBLNW3fPUa8hRyMrInLl8y-wlD0EOJWlQIOUV80FriTQ57Kj3ELOPyUzqOu-j5tXdHi1wqy6dy2QGHMRbTEd5xOg",
+    "cid": "13549398366279765685",
+    "fid": "0x883892cd142f125d:0xbc092206be5d0eb5",
+    "placeId": "ChIJXRIvFM2SOIgRtQ5dvgYiCbw"
+}

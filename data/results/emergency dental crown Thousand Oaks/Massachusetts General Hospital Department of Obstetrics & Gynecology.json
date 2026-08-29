@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Massachusetts General Hospital Department of Obstetrics & Gynecology",
+    "address": "55 Fruit St #4f, Boston, MA 02114",
+    "latitude": 42.3631671,
+    "longitude": -71.0687306,
+    "rating": 2.6,
+    "ratingCount": 42,
+    "type": "Women's health clinic",
+    "types": [
+        "Women's health clinic",
+        "Family planning center",
+        "Fertility clinic",
+        "Hospital department",
+        "Lactation service",
+        "Pregnancy care center"
+    ],
+    "website": "http://www.massgeneral.org/",
+    "phoneNumber": "(617) 724-2229",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Ux9UDkJVbu8uoLdcWz5U_w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=351.94696&pitch=0&thumbfov=100",
+    "cid": "12927565264231099551",
+    "fid": "0x89e37099bea5d153:0xb367f01d592c6c9f",
+    "placeId": "ChIJU9Glvplw44kRn2wsWR3wZ7M"
+}

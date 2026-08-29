@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "632 US-46 E, Fairfield, NJ 07004",
+    "latitude": 40.8897081,
+    "longitude": -74.2720403,
+    "rating": 3.9,
+    "ratingCount": 1199,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/fairfield/1175",
+    "phoneNumber": "(973) 396-0069",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoDMQTfMsfSR83YrPXFvwsAkXR8A0gg8fsuigt6vx9yVSFuP8yBnHk91TheZkaQxEVR5lsV3C5LykIduObbHlDxtWvJsq5lw2qKKUFl8RJJ5yXUlcPZPfO73j99zEDWjDopKgTJzG-TdY",
+    "cid": "4310816563662077848",
+    "fid": "0x89c3010c2bb4637d:0x3bd318d330f2bf98",
+    "placeId": "ChIJfWO0KwwBw4kRmL_yMNMY0zs"
+}

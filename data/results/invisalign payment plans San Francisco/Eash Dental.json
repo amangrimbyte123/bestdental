@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Eash Dental",
+    "address": "1330 Beacon St #261, Brookline, MA 02446",
+    "latitude": 42.3421273,
+    "longitude": -71.1222173,
+    "rating": 4.8,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://eashdental.com/",
+    "phoneNumber": "(617) 566-0103",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0337kVqnVOuzwwsGvny8dZ0bEXZ_SdIVu2DIpWnFPEubKUTXyKPF5sk_2HXL7onWVs7oLU5895wtRpDatpIUODY-YRZFQHi_l7eBcVvVT_txmOzGywSUJ6CcQa4l9hZKDFw-XCg",
+    "cid": "13862767481414394013",
+    "fid": "0x89e37950d9bf761d:0xc0627193858aa09d",
+    "placeId": "ChIJHXa_2VB544kRnaCKhZNxYsA"
+}

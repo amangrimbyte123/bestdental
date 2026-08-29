@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "2500 S Kirkman Rd, Orlando, FL 32811",
+    "latitude": 28.5154993,
+    "longitude": -81.46274369999999,
+    "rating": 4,
+    "ratingCount": 11460,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1220-orlando-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 290-6977",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXyciYUeQAlYF8ql1vSP11g0MJubxefuSSCkoHe07eH7R0HO8EhDTQzcqk5feetw6N-Gw4kpNlVyL2E3P110xKO9YDuJRIIyoWtTl9T1mPtVpYwC4O8rPUBiwIRaGEUIlYDGWPrw",
+    "cid": "11903804438079064228",
+    "fid": "0x88e779235e021137:0xa532cf113f6bc8a4",
+    "placeId": "ChIJNxECXiN554gRpMhrPxHPMqU"
+}

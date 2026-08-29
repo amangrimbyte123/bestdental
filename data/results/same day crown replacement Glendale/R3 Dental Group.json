@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "R3 Dental Group",
+    "address": "14301 Layhill Rd #102, Silver Spring, MD 20906",
+    "latitude": 39.0910594,
+    "longitude": -77.04425049999999,
+    "rating": 4.2,
+    "ratingCount": 325,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist"
+    ],
+    "website": "https://www.r3dental.com/",
+    "phoneNumber": "(301) 438-1200",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–3 PM, 4–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPXsWE_do2GdrIEVJhpMZEmtYMIZQQszhbIh8OHENW2pfjy2R688ytoWj5GWVf_9MmdeyvKy6dcecLDzozRwQAyWDLoCvhMFrvji-KcGe87JB9qAXOzm6byMzZuXmS-uxKvEgK2w",
+    "cid": "5294263429593389323",
+    "fid": "0x89b7cfd81a8b16b3:0x49790089fc41590b",
+    "placeId": "ChIJsxaLGtjPt4kRC1lB_IkAeUk"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "401 E Capitol Dr, Milwaukee, WI 53212",
+    "latitude": 43.0876133,
+    "longitude": -87.90575539999999,
+    "rating": 3.5,
+    "ratingCount": 7085,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2452-milwaukee-wi/?veh=seo_loc",
+    "phoneNumber": "(414) 967-7804",
+    "openingHours": {
+        "Tuesday": "6 AM–9:30 PM",
+        "Wednesday": "6 AM–9:30 PM",
+        "Thursday": "6 AM–9:30 PM",
+        "Friday": "6 AM–9:30 PM",
+        "Saturday": "6 AM–9:30 PM",
+        "Sunday": "6 AM–9:30 PM",
+        "Monday": "6 AM–9:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaTdjje9t4JV1z9aWyInN_BHODiGZLA_Wn_ZG5-xEkV1vatOJOX4iOTTNbdCMNsPrAVDH9UFS1HXouajnuacD4BKa1blge7c3pyZ5SdDKhwiMvTFqjsX1NzwdUnKr5q_-7M0zR",
+    "cid": "18419954767886679869",
+    "fid": "0x88051936aaaaaaab:0xffa0d344aea5ff3d",
+    "placeId": "ChIJq6qqqjYZBYgRPf-lrkTToP8"
+}

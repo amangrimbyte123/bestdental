@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "1000 Chestnut Commons Dr, Elyria, OH 44035",
+    "latitude": 41.351012999999995,
+    "longitude": -82.067101,
+    "rating": 3.8,
+    "ratingCount": 5457,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4255-elyria-oh/?veh=seo_loc",
+    "phoneNumber": "(440) 365-0135",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhmh4mX8UWkAVZK-NZOL5nSluERE2NDoU3GA-xzJ5oP7AClfHBWRinBo9JvZGNkUSy7bxlvZYutTJdtDxIlh0iOYhHH9H8LpmqJSnW7EekqvM3SeGQ2qciJ7zsQQ_563ZnwhJ6",
+    "cid": "8372153352190553272",
+    "fid": "0x88309841c16316b5:0x742fdd1dc269ecb8",
+    "placeId": "ChIJtRZjwUGYMIgRuOxpwh3dL3Q"
+}

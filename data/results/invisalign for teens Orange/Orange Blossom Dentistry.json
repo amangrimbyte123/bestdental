@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Orange Blossom Dentistry",
+    "address": "1725 Village Way, Orange Park, FL 32073",
+    "latitude": 30.1641244,
+    "longitude": -81.7297694,
+    "rating": 4.9,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "https://www.orangeblossomdentistry.com/",
+    "phoneNumber": "(904) 293-1636",
+    "openingHours": {
+        "Thursday": "7 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM",
+        "Tuesday": "7 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8UO8DMxP78QDErjxrbO8qBrM6ae3hPdNiwi5qEFMcaglmj6Qr3I3tciRulnP77lUo2BO65-Mxe3rf1gkdTZEdhsrSbrPMhBqzyZnu7FrWUIDzP1p8AXzXtpt0Fwa8UBr3OV3jWYaF9HE",
+    "cid": "9619861908328432699",
+    "fid": "0x88e5c50bcfb3bcab:0x85809d6ffa3a443b",
+    "placeId": "ChIJq7yzzwvF5YgRO0Q6-m-dgIU"
+}

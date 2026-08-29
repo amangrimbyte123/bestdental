@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Presto Dental",
+    "address": "26 Belden Ave Ste E, Norwalk, CT 06850",
+    "latitude": 41.1187177,
+    "longitude": -73.4169161,
+    "rating": 4.6,
+    "ratingCount": 16,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.prestodental.com/",
+    "phoneNumber": "(203) 694-3313",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn48FtWx5-9Ub-cktxJOS2or87ol8sRXiwfeqyHlnElNWDyPkqKTlQVy8ErRuMuyRuBNH-TT1JrVjb1IrKrF_HM0MouvJWG_9hLdt855Vv9OZc4CMSl-EcEQguAFTL4Dnegxor1K9iUH6Po",
+    "cid": "2994014783701936258",
+    "fid": "0x89e81dc0f84f8841:0x298ce09532d26882",
+    "placeId": "ChIJQYhP-MAd6IkRgmjSMpXgjCk"
+}

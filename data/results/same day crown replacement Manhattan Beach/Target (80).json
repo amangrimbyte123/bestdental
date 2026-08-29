@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "5300 Durand Ave, Racine, WI 53406",
+    "latitude": 42.699132899999995,
+    "longitude": -87.8431572,
+    "rating": 4.3,
+    "ratingCount": 425,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/racine/152",
+    "phoneNumber": "(262) 554-6998",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlXnCo25Wr08bWwIjzk36a1_Earmpc4ZbMvKK5O4PwE1n-K2L8aJ0sQNWg4m8znhfBTKPRNgMLpxPfakHZbaeoeMsrTRzj0ja1E25PDxcveCPw2fgoW8gOoyuMKMvYWgrQ6S6p",
+    "cid": "7587902441262907649",
+    "fid": "0x880542baecfa2acb:0x694da51161cb8101",
+    "placeId": "ChIJyyr67LpCBYgRAYHLYRGlTWk"
+}

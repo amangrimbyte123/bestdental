@@ -1,0 +1,39 @@
+{
+    "position": 9,
+    "title": "Ivanov Orthodontics",
+    "address": "12866 Biscayne Blvd, North Miami, FL 33181",
+    "latitude": 25.8956871,
+    "longitude": -80.16286339999999,
+    "rating": 5,
+    "ratingCount": 902,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://ivanovortho.com/",
+    "phoneNumber": "(786) 249-7548",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/ortho?rwg_token=AE37R_g2AEeZumiQzbnIwaR4oEgZ09IFsP5CTPSNkNxlYqxvY88e65k60p9Fc5UrR_RktKC-hhRHdyKgvTsfUP7gKvUIEUymj50BNJdx3FF0ODKgaAX9ZfA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSpnXKkrcTzz4jQIcyzBohL29ubE2jzISZyeChVApHwJh8Gc55QEyN8wg2HtUMuC9nrTzLPyoJUXZOwcyL5QO5CIdAEnrHm5lI4G5Xlwgthf3PBniDeLL_dp7qWxW6ecC0Nmk6",
+    "cid": "154326063970645489",
+    "fid": "0x88d9b2756f859c4f:0x22446bcce8df5f1",
+    "placeId": "ChIJT5yFb3Wy2YgR8fWNzrxGJAI"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Glen Ridge Dental Arts",
+    "address": "200 Highland Ave #260, Glen Ridge, NJ 07028",
+    "latitude": 40.810083899999995,
+    "longitude": -74.2049523,
+    "rating": 5,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.doctorpauldionne.com/",
+    "phoneNumber": "(973) 748-7790",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "Closed"
+    },
+    "cid": "7991509442274591104",
+    "fid": "0x89c2554615be030b:0x6ee78b7f35f50180",
+    "placeId": "ChIJCwO-FUZVwokRgAH1NX-L524"
+}

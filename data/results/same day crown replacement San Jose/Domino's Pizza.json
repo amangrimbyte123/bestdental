@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Domino's Pizza",
+    "address": "10031 San Jose Blvd, Jacksonville, FL 32257",
+    "latitude": 30.1949643,
+    "longitude": -81.6219599,
+    "rating": 3.4,
+    "ratingCount": 394,
+    "priceLevel": "$10–20",
+    "type": "Pizza delivery",
+    "types": [
+        "Pizza delivery",
+        "Chicken wings restaurant",
+        "Pizza restaurant",
+        "Pizza Takeout"
+    ],
+    "website": "https://www.dominos.com/en/?utm_source=google&utm_medium=loclist&utm_campaign=localmaps",
+    "phoneNumber": "(904) 268-5069",
+    "description": "Delivery, carryout & dine-in chain offering a wide range of pizzas, plus a variety of other dishes & sides.",
+    "openingHours": {
+        "Tuesday": "10 AM–12 AM",
+        "Wednesday": "10 AM–12 AM",
+        "Thursday": "10 AM–12 AM",
+        "Friday": "10 AM–1 AM",
+        "Saturday": "10 AM–1 AM",
+        "Sunday": "10 AM–12 AM",
+        "Monday": "10 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7DB3CWbGAa3xMSZOo48Nxp_B7-X2D0eCPCjcym-u4lLXe0rR-YVlAHf3ryPdqZvn1keJLiYf_h7fTHvHWsfi3XEGap-lGKrld2MT8xxBfd9nOc3o4p7mB5pLIFzSiTh1oNEDK",
+    "cid": "2058578741099786992",
+    "fid": "0x88e5c96b755c5d87:0x1c918a754d6c72f0",
+    "placeId": "ChIJh11cdWvJ5YgR8HJsTXWKkRw"
+}

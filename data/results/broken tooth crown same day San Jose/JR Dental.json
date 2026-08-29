@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "JR Dental",
+    "address": "12276 San Jose Blvd #313, Jacksonville, FL 32223",
+    "latitude": 30.146573099999998,
+    "longitude": -81.6362168,
+    "rating": 4.8,
+    "ratingCount": 191,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://jrdentalcare.com/locations/san-jose/",
+    "phoneNumber": "(904) 807-8744",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEzuvx0oxfUywQGNaG_n7JC6xJjtVIf3bUaSDqPpj-71q0NaPsd6Ykk-3KHolpwf3H3Oe7TBouiYyJ6xKKqLZrs3ZaCoyVCxN3It77RW9mHx1Hq4JzNWkio_7LFW2zX9MiuFc",
+    "cid": "8332989941813730796",
+    "fid": "0x88e5cec29960793d:0x73a4ba33b6b5ddec",
+    "placeId": "ChIJPXlgmcLO5YgR7N21tjO6pHM"
+}

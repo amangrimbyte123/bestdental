@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Yorkshire Family Dentistry",
+    "address": "3212 Hampton Hwy, Yorktown, VA 23693",
+    "latitude": 37.0994202,
+    "longitude": -76.4125931,
+    "rating": 4.9,
+    "ratingCount": 750,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://yorkshiredentistry.com/",
+    "phoneNumber": "(757) 209-2786",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/yorkshire?rwg_token=AE37R_gAXOiIHTJ2K826uaFhWAzc1tqgIHKllb-TqWy7U7thTo6GtXMM-5vMbdxoH_mgCbz5S3WqmtduvIc665b9tvmm2XxsuA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6lJSX-UQqczIVb7jM5QxRYijqSGf1BEKfG_NqHoSHr0zoHeoqtjlkTdQyo1wpBZR95GhmleDtijoEelR-QiEYdhWX2SUaMbBEqJy6QV9JGqKm9KJvJe7JwmLAYYYmjzPGqUXrwBDcF3BL",
+    "cid": "1637040504972926976",
+    "fid": "0x89ba822d09a6856f:0x16b7efaa75d66000",
+    "placeId": "ChIJb4WmCS2CuokRAGDWdarvtxY"
+}

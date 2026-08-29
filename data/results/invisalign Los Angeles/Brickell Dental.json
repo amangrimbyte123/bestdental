@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Brickell Dental",
+    "address": "848 Brickell Ave #1020, Miami, FL 33131",
+    "latitude": 25.7648926,
+    "longitude": -80.1913991,
+    "rating": 4.2,
+    "ratingCount": 230,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.brickelldental.com/",
+    "phoneNumber": "(305) 377-8004",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/bda?rwg_token=AE37R_gr_fYQ-50jx8CFJGVv8e-CMHSh3V_h1k35V8-XbPa27tKzbwR5NJamHfTkjFEROsqLeLpXAYYf9xK0WE_BNFR3CnTLPg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbN05sSCLT0s7Z9bD4KPcpOx7q3y9XraY6DcXe0UPTe257t4BrvbeXTCU-kcN-YuArgZhjIHWWGx3EQJvoOCFSCiA8bmMAvBDErm3eECWK4Zw_Ei4S5GMffaSEWWjLEUznOQaW",
+    "cid": "1313875286943225016",
+    "fid": "0x88d9b683a3407a17:0x123bd29cbd6a54b8",
+    "placeId": "ChIJF3pAo4O22YgRuFRqvZzSOxI"
+}

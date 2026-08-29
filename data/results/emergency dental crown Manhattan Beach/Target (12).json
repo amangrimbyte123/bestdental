@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "2661 E U.S. Hwy 30, Merrillville, IN 46410",
+    "latitude": 41.469126599999996,
+    "longitude": -87.3032947,
+    "rating": 4.2,
+    "ratingCount": 851,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/lake-county/870",
+    "phoneNumber": "(219) 942-0402",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkM1Sr_Jr_eSb5hiRv0tgC3szvIDu24Z2oviOlsZvT9Yg1bSHaPOLJa2FYPc553vnpSQhPYgXz1zF-ele88jxwhVRG0D6404jPz_x5elyCyDBPOEnYa7i-L5MuTY5KzSUGe8sQZrA",
+    "cid": "5554475039021780995",
+    "fid": "0x8811ef682ed1b823:0x4d15759e7eaad003",
+    "placeId": "ChIJI7jRLmjvEYgRA9Cqfp51FU0"
+}

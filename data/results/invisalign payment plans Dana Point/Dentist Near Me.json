@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Dentist Near Me",
+    "address": "1603 South St, Philadelphia, PA 19146",
+    "latitude": 39.9441831,
+    "longitude": -75.1689694,
+    "rating": 4.5,
+    "ratingCount": 238,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentistnearmepllc.com/",
+    "phoneNumber": "(215) 392-9178",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJouGohiqlj4tgfahZavO1fCgOtSnsH1lR_pYJ3M8uesb68NVK5nWno_wjDQdeKTqWxWx3jJh65JGvF0wNARHbb69vD-sTF_EdIRLzMpXKTm4UEO6dMsJMq_zBrWw8VZiXNofU",
+    "cid": "14751422938741170496",
+    "fid": "0x89c6c76c944a2b33:0xccb79501a3376140",
+    "placeId": "ChIJMytKlGzHxokRQGE3owGVt8w"
+}

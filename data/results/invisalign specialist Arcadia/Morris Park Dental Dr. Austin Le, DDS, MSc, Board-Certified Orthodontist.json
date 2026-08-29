@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Morris Park Dental: Dr. Austin Le, DDS, MSc, Board-Certified Orthodontist",
+    "address": "960 Morris Park Ave, Bronx, NY 10462",
+    "latitude": 40.847418999999995,
+    "longitude": -73.8572748,
+    "rating": 5,
+    "ratingCount": 14,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.drleortho.com/",
+    "phoneNumber": "(516) 962-2785",
+    "openingHours": {
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=F2Ml3w6tlhYxlMu1stf5Xg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=130.77667&pitch=0&thumbfov=100",
+    "cid": "5768489053092530373",
+    "fid": "0x89c2f5ed8f400de1:0x500dca3b244f48c5",
+    "placeId": "ChIJ4Q1Aj-31wokRxUhPJDvKDVA"
+}

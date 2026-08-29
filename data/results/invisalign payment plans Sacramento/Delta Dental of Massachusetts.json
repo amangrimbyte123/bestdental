@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Delta Dental of Massachusetts",
+    "address": "465 Medford St Ste 400, Boston, MA 02129",
+    "latitude": 42.3843915,
+    "longitude": -71.0684871,
+    "rating": 1.4,
+    "ratingCount": 323,
+    "type": "Insurance agency",
+    "types": [
+        "Insurance agency"
+    ],
+    "website": "https://deltadentalma.com/",
+    "phoneNumber": "(800) 872-0500",
+    "openingHours": {
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM",
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM"
+    },
+    "cid": "5890885871060293538",
+    "fid": "0x89e370e5e59ff7b5:0x51c0a17d0cea97a2",
+    "placeId": "ChIJtfef5eVw44kRopfqDH2hwFE"
+}

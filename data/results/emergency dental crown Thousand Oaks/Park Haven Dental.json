@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Park Haven Dental",
+    "address": "150 Oak Park Blvd #9, Oakville, ON L6H 3P2, Canada",
+    "latitude": 43.480622499999996,
+    "longitude": -79.7187861,
+    "rating": 4.7,
+    "ratingCount": 834,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Medical clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://parkhavendental.ca/",
+    "phoneNumber": "+1 905-257-2555",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "7 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.parkhavendental.ca/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXQlaEKDyvpKD5iJoHDaDhQTkhvEMAN-hSOP0Xkbib2Xs0prK-M9oZD0OIhylGWXlXPebBupIqsZRlCJzkTPeCSShnTEUQjtLZUjubYZx3xlOnINiL_KJ9XSN_HG8DlVrpWzc",
+    "cid": "184035947066133209",
+    "fid": "0x882b42b54e63c641:0x28dd3b802c78ad9",
+    "placeId": "ChIJQcZjTrVCK4gR2YrHArjTjQI"
+}

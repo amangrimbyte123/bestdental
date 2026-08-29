@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Milton Dental Town",
+    "address": "980 Birmingham Rd #507, Milton, GA 30004",
+    "latitude": 34.1663834,
+    "longitude": -84.3319593,
+    "rating": 4.7,
+    "ratingCount": 126,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dentaltownsmiles.com/index.html",
+    "phoneNumber": "(678) 352-1033",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlrCKRxmv2fnMfND-dNDhHU75BALqYS8pzub75dwtIhShluivD7oxSHa1rnitlIXKosF78F8kod9g6iBACAP9P0HdovQdapmwKrgE50_9qveu9Af8a9-hDF8UK5EKWtdVtUKKwcQ",
+    "cid": "10996802876562936216",
+    "fid": "0x88f577a852611ff9:0x989c7df3e2871198",
+    "placeId": "ChIJ-R9hUqh39YgRmBGH4vN9nJg"
+}

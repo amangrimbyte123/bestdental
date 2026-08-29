@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Nola Periodontics",
+    "address": "3300 Canal St Ste 250, New Orleans, LA 70119",
+    "latitude": 29.9690972,
+    "longitude": -90.0934051,
+    "rating": 4,
+    "ratingCount": 8,
+    "type": "Periodontist",
+    "types": [
+        "Periodontist",
+        "Dental implants periodontist",
+        "Dentist"
+    ],
+    "website": "http://nolaperio.com/",
+    "phoneNumber": "(504) 287-4257",
+    "openingHours": {
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-EnQBIfdBG_FxE0ThzCzrAHm8xERfmmJ_qlrFu_OSPKivWMU3WyLuQ6TJUsGbiDCeaYXNcny1j106EujSTMBXIDRFQQlR73Wa6AoRO2GyaljMgXHjip7NbafI01pLHJ_6VSkJ6Q",
+    "cid": "1336317662006784428",
+    "fid": "0x8620af667260e8fd:0x128b8dd55efeb1ac",
+    "placeId": "ChIJ_ehgcmavIIYRrLH-XtWNixI"
+}

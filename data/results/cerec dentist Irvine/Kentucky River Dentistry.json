@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Kentucky River Dentistry",
+    "address": "161 Richmond Rd, Irvine, KY 40336",
+    "latitude": 37.6953041,
+    "longitude": -83.9800427,
+    "rating": 4.8,
+    "ratingCount": 130,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.kentuckyriverdentistry.com/",
+    "phoneNumber": "(606) 723-4112",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngtIyNKM8cdR5OrV77ncJGSakfc4IYOFucTl0Ogf7YjHfJQ8PYCXjPdf3NzS0mwmZ3OyP_MlH-_eF1JMcCRWijbdRqQ60McG9hn_w7tIjGWCpm2PVJx3ua5mMt4h4giuxGTwU",
+    "cid": "10756336148087004972",
+    "fid": "0x88430e844b386575:0x95462ebcb76b5f2c",
+    "placeId": "ChIJdWU4S4QOQ4gRLF9rt7wuRpU"
+}

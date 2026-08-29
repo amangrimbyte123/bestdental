@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "SKS Orthodontics",
+    "address": "404 E Genesee St, Fayetteville, NY 13066",
+    "latitude": 43.0293193,
+    "longitude": -76.0062761,
+    "rating": 4.9,
+    "ratingCount": 168,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://sksorthodontics.com/",
+    "phoneNumber": "(315) 458-0020",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://sksorthodontics.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrolN9podQX3bvp2PgOt9ipzicsXBs7AQBJG8sjWj6Ptogt-s7In-A4NYxuns2Q--N8JtQdT4aHNnRBk6XynZqU4aVyqwYasXsPwZQ1vFMQAxDRgAY7TiIQxLbBdNLfLQoOyDR",
+    "cid": "15616554478583029895",
+    "fid": "0x89d98c23459b2989:0xd8b9258ee77a2087",
+    "placeId": "ChIJiSmbRSOM2YkRhyB6544ludg"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "250 New Rd, Somers Point, NJ 08244",
+    "latitude": 39.3251542,
+    "longitude": -74.5952631,
+    "rating": 3.6,
+    "ratingCount": 219,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/somers-point/2878",
+    "phoneNumber": "(609) 365-3542",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdS-QbOVGTV-hLWpLClMsFoKZnwNdUNL7LAPGQkHdbOMcoGamV-Bm3hL45WYuuKX_hNwOZDWZyiS8f9Ke5564oGMdoLnA2J2rx6JkavzviHbCe9DxtwexMbV0efwZICHq-LESynw",
+    "cid": "2057371973040949347",
+    "fid": "0x89c0c19f9b4e6d0d:0x1c8d40e8b7f34863",
+    "placeId": "ChIJDW1Om5_BwIkRY0jzt-hAjRw"
+}

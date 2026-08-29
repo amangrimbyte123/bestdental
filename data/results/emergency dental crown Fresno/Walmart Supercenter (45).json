@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "3581 Richland Ave W, Aiken, SC 29801",
+    "latitude": 33.561119,
+    "longitude": -81.7669219,
+    "rating": 4,
+    "ratingCount": 4753,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4487-aiken-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 648-5551",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnBBTbNlLFn4NxpvS52ZstoGRWcLXIs5ogL8xVnIrtPhiejoGK9_JSZBbGdKYHA6jicHVdS5UpB92xa-AVfy_DbC_zZY3ru-G07GJDUYXpJFNbWlLI1Vxz2XLCioNp31FKMX8",
+    "cid": "11768871382933533148",
+    "fid": "0x88f84c889c8d371b:0xa3536e2b2b0371dc",
+    "placeId": "ChIJGzeNnIhM-IgR3HEDKytuU6M"
+}

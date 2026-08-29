@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "painting G&G inc.",
+    "latitude": 34.868360599999995,
+    "longitude": -76.58716299999999,
+    "rating": 4.9,
+    "ratingCount": 29,
+    "type": "Painting",
+    "types": [
+        "Painting",
+        "Bathroom remodeler",
+        "Deck builder",
+        "Service establishment",
+        "Painter"
+    ],
+    "website": "https://www.paintgg.com/",
+    "phoneNumber": "(252) 222-8820",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEZx-biWhYHK5dLAjJz2-vF9G_SIqUDX6GI_FsedSgpBYCEG7V_RFDCkV0GJUdfJTHf1q6c-zYuXim63NYX018_3eLA-1aI7BsAb7R-E1hIaHUYQdpV5jhyBRQvugyG-lmB3oF",
+    "cid": "17722778156867420889",
+    "fid": "0x89a893442add6469:0xf5f3f4d5992282d9",
+    "placeId": "ChIJaWTdKkSTqIkR2YIimdX08_U"
+}

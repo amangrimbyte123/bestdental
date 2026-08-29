@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "308 N Center St 55 W, Mt Olive, NC 28365",
+    "latitude": 35.210578,
+    "longitude": -78.0714558,
+    "rating": 4,
+    "ratingCount": 2368,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3701-mount-olive-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 658-1701",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0JE8H7pg3LP3BhoO5_P4hFvhz8T-hmlVSPCOZfHd4Z2uU99j6XfBK3LDhQUPC7ppPyb008QP81UN60qgX8teUFHbGqjQ3nba0QcSyKxzmhfGxQYws4Pv4qBXrLrDJsCHC6XNu",
+    "cid": "8244864101106243712",
+    "fid": "0x89abfa4691408685:0x726ba4377fced880",
+    "placeId": "ChIJhYZAkUb6q4kRgNjOfzeka3I"
+}

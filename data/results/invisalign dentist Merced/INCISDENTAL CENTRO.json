@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "INCISDENTAL CENTRO.",
+    "address": "Edificio, Torres de la Merced, Córdova 812 y, Junín 090313, piso 12, oficina 3, 090313 Guayaquil, Ecuador",
+    "latitude": -2.1901995,
+    "longitude": -79.8813088,
+    "rating": 5,
+    "ratingCount": 60,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.incisdental.com/",
+    "phoneNumber": "+593 98 890 2798",
+    "openingHours": {
+        "Thursday": "9 AM–1 PM, 2–7 PM",
+        "Friday": "9 AM–1 PM, 2–7 PM",
+        "Saturday": "9 AM–1 PM, 2–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–1 PM, 2–7 PM",
+        "Tuesday": "9 AM–1 PM, 2–7 PM",
+        "Wednesday": "9 AM–1 PM, 2–7 PM"
+    },
+    "bookingLinks": [
+        "https://wa.me/593963147376"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcJvIinA2AHSQFkBy3QbSaeezU8S4rqW6bAWAm_JUn5gZYFHtrEoMafgTTRuzMuATRs0JabNYF3Ju4aO2bWLKJSpsQy78eWBSroc1uMB8U4-7BlEvAyvPh__fc-UQs5_JJPKtVVABoLZ5C",
+    "cid": "10835668228872198859",
+    "fid": "0x902d6d3dccda22c1:0x966006d825e9dacb",
+    "placeId": "ChIJwSLazD1tLZARy9rpJdgGYJY"
+}

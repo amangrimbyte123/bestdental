@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Towne Dental",
+    "address": "55 Ontario St S a5, Milton, ON L9T 2M3, Canada",
+    "latitude": 43.5178897,
+    "longitude": -79.8749717,
+    "rating": 4.9,
+    "ratingCount": 148,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.miltondentist.com/?utm_source=GMB_Listing&utm_medium=organic&utm_campaign=GMB",
+    "phoneNumber": "+1 905-876-1188",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.miltondentist.com/?cc=book&utm_source=GMB_Listing&utm_medium=organic&utm_campaign=Appointment_GMB"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGT53EJVt52PGb149bGvLpdOOV0HZte-W6NkDchn0hvR7Y15PM4n5mfUT-nMX9XAVimqBe1mBFhAD0RlpMzL9NQ-DxVamXdusHkgej7HnEUFMkwQRyMGlDOYmTwhtQcenGO8gMxeaR17eq",
+    "cid": "5996929845428434589",
+    "fid": "0x882b6fa0b2f3c049:0x53395febdbb3369d",
+    "placeId": "ChIJScDzsqBvK4gRnTaz2-tfOVM"
+}

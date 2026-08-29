@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "100 Lincoln Ave, Beardstown, IL 62618",
+    "latitude": 39.996786,
+    "longitude": -90.394504,
+    "rating": 4,
+    "ratingCount": 1102,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1451-beardstown-il/?veh=seo_loc",
+    "phoneNumber": "(217) 323-1340",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQyHftJhEn_sUpcFmkKQcT_CUHddHgNL8k-oh70pTrRm1QZz9QYvS_r7eyipq9MIVruxK1ji7Z2fY0SCCDXaAOnLhk0SJiiBZZCWyN65zjno_n0njV4joMB1Rw4I4a4BBIAar9",
+    "cid": "18310358656324406791",
+    "fid": "0x87e077a660263307:0xfe1b762f7c370e07",
+    "placeId": "ChIJBzMmYKZ34IcRBw43fC92G_4"
+}

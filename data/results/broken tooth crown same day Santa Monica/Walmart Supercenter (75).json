@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "3451 Nelson Rd, Lake Charles, LA 70605",
+    "latitude": 30.1950351,
+    "longitude": -93.24610609999999,
+    "rating": 4,
+    "ratingCount": 4548,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1204-lake-charles-la/?veh=seo_loc",
+    "phoneNumber": "(337) 477-3785",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQPumpbS4rywIqwoVzFsIAkYg92wsalnfeMCL_ZvkEEo_y2P7VVQ7XWYt84WzHpnLMw1hH3rE2LPxJtOVv3UM79O-eXD6N7sxRTmkfrSVAWYCV5iRHbhqNdGY1G7E5kqADvAo5",
+    "cid": "13425069368009085829",
+    "fid": "0x863b861094524217:0xba4f6d760d28d385",
+    "placeId": "ChIJF0JSlBCGO4YRhdMoDXZtT7o"
+}

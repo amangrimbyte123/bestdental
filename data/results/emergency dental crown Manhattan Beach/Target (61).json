@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "1727 Martin Luther King Jr Blvd, Houma, LA 70360",
+    "latitude": 29.6106378,
+    "longitude": -90.7572915,
+    "rating": 4.3,
+    "ratingCount": 405,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/houma/1450",
+    "phoneNumber": "(985) 223-2575",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqW49cGKxfdSyoF5ZZarDoIn52QYnYLhXw3rCLj-30-ureoX42i_5q0JqmlfQex1e90L-ygZQFquePF4FGWJMgS0OiWtFD6pGq7qZMZubiboaXCSuxHDK7_REoo59uEidrDH8",
+    "cid": "12763325832561227543",
+    "fid": "0x8621052957dacf91:0xb1207138c260f717",
+    "placeId": "ChIJkc_aVykFIYYRF_dgwjhxILE"
+}

@@ -1,0 +1,20 @@
+{
+    "position": 10,
+    "title": "Dr. George Smiley",
+    "address": "500 Lentz Dr #90a, Madison, TN 37115",
+    "latitude": 36.2479431,
+    "longitude": -86.7372122,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.smileytoothspa.com/",
+    "phoneNumber": "(615) 321-5600",
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=I7fmH0CiKcqWtPaLKttwDw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=174.17029&pitch=0&thumbfov=100",
+    "cid": "4222429627023410761",
+    "fid": "0x886442cc2ffa8315:0x3a99155fd7d0c649",
+    "placeId": "ChIJFYP6L8xCZIgRScbQ118VmTo"
+}

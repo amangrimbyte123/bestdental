@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Manhattan Watch Service",
+    "address": "42 W 48th St #1702, New York, NY 10036",
+    "latitude": 40.7579177,
+    "longitude": -73.9801391,
+    "rating": 4.8,
+    "ratingCount": 952,
+    "type": "Watch repair service",
+    "types": [
+        "Watch repair service",
+        "Clock repair service",
+        "Clock and watch maker",
+        "Jewelry appraiser",
+        "Jewelry engraver",
+        "Jewelry repair service",
+        "Repair service",
+        "Watch store"
+    ],
+    "website": "https://www.watchrepairny.com/",
+    "phoneNumber": "(212) 840-0441",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrrWoszdyN63xb4AdCz0tINdT55l__JRqQyAJ61xQWY8y_1RNH0aksgGq9xzm57qc5F-Fd7eur851p5zZJimJPHH1hB4nKhPQ5JI7zNLbvt1xx1_VNOiind349_O_QZ99ufgEpoQ",
+    "cid": "15128941375245553409",
+    "fid": "0x89c258fe4c1d331f:0xd1f4cc0633388f01",
+    "placeId": "ChIJHzMdTP5YwokRAY84MwbM9NE"
+}

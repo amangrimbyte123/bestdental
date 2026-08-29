@@ -1,0 +1,40 @@
+{
+    "position": 12,
+    "title": "Long's Jewelers",
+    "address": "150 Granite St, Braintree, MA 02184",
+    "latitude": 42.223903799999995,
+    "longitude": -71.03041859999999,
+    "rating": 4.9,
+    "ratingCount": 791,
+    "type": "Jewelry store",
+    "types": [
+        "Jewelry store",
+        "Diamond buyer",
+        "Jeweler",
+        "Jewelry appraiser",
+        "Jewelry buyer",
+        "Jewelry engraver",
+        "Jewelry repair service",
+        "Watch repair service",
+        "Watch store"
+    ],
+    "website": "https://www.longsjewelers.com/",
+    "phoneNumber": "(781) 356-5300",
+    "description": "Designer pieces are offered at this branch of a local, high-end jewelry store established in 1878.",
+    "openingHours": {
+        "Tuesday": "11 AM–6 PM",
+        "Wednesday": "11 AM–6 PM",
+        "Thursday": "11 AM–6 PM",
+        "Friday": "11 AM–6 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "http://longsjewelers.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKRk0ohsTzyy--NmYWOMnqkYGheEDpHv4wcAMCxsoz8fvwnP_rkdMjENw2agircCddxjhRINgegULKPUsz54Jpo3IbJ1ZhI1zbOSXcNi1xE0CL283TGQqpPvrxrfAgYqeXE_6GSWjGE2xx",
+    "cid": "6910655155659185896",
+    "fid": "0x89e37d3d226b4f15:0x5fe7943ff6499ee8",
+    "placeId": "ChIJFU9rIj1944kR6J5J9j-U518"
+}

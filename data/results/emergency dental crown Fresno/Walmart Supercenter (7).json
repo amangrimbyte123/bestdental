@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "1300 Des Plaines Ave, Forest Park, IL 60130",
+    "latitude": 41.8616063,
+    "longitude": -87.8176683,
+    "rating": 3.8,
+    "ratingCount": 7313,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2204-forest-park-il/?veh=seo_loc",
+    "phoneNumber": "(708) 771-2270",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL3mOBT1qOgvLUcpNfQ39IBXgHH4wb7HUp0tVnn66tfHW0QvlHyJqrMHAsuyH_J9we9LUCrxrL3tMuCConi6uwKY1Mf7kwKDNhBYE3P4Cp3ELG9i0ojp4ARR2f5QDSZgxABg-gOg",
+    "cid": "7023674097335387779",
+    "fid": "0x880e350110c63155:0x61791a60e5c9c683",
+    "placeId": "ChIJVTHGEAE1DogRg8bJ5WAaeWE"
+}

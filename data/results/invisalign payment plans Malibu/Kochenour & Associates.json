@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Kochenour & Associates",
+    "address": "3005 Enterprise Rd E, Clearwater, FL 33759",
+    "latitude": 28.011475599999997,
+    "longitude": -82.71269219999999,
+    "rating": 4.8,
+    "ratingCount": 4,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.drkochenourandassociates.com/why-choose-kochenour-associates",
+    "phoneNumber": "(727) 796-2456",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=g_qj6WnrIU83Om8imXK18Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=194.93959&pitch=0&thumbfov=100",
+    "cid": "12564698081538709566",
+    "fid": "0x88c2ee75526965f3:0xae5ec655a425983e",
+    "placeId": "ChIJ82VpUnXuwogRPpglpFXGXq4"
+}

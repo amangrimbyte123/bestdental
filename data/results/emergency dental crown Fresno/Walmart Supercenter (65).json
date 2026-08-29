@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "3400 55th St NW, Rochester, MN 55901",
+    "latitude": 44.0771302,
+    "longitude": -92.51143839999999,
+    "rating": 3.7,
+    "ratingCount": 3947,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1971-rochester-mn/?veh=seo_loc",
+    "phoneNumber": "(507) 280-7733",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlY2LbcIuFxSHBvpFkOb-01cKjoLHbWM2BjaywQMKipQm4GoYKh_VXI4o4yBGCNyVnbGU3oViopRaGbPeHy3Cd_NuLFJwdtuqq-YntPjjr5MhB0lCBHe8Wb7NuLjUhsYn-TYHNY",
+    "cid": "4852964822689514186",
+    "fid": "0x87f7609a9a0c7d83:0x435931cb4be002ca",
+    "placeId": "ChIJg30Mmppg94cRygLgS8sxWUM"
+}

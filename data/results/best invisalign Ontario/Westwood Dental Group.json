@@ -1,0 +1,40 @@
+{
+    "position": 7,
+    "title": "Westwood Dental Group",
+    "address": "530 Willow Rd #2, Guelph, ON N1H 7G4, Canada",
+    "latitude": 43.5326194,
+    "longitude": -80.2884971,
+    "rating": 4.7,
+    "ratingCount": 291,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Sleep clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.westwooddentalgroup.ca/",
+    "phoneNumber": "+1 519-836-4650",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://can2.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=3oW0k8HTxjsHNCBOa3sEnba36Y_bYExkZPd"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHMgvbeLnKgybcSel4NUV8vezl479i4fT-gVSfqF3O_Q6LZxfsK6lC9u2_RlzetGiVdFSwKFT7D3M8Ev9_n5S8fIButGA8D7jnfemPFR1f8FZNgYNInSH9hMaF0QEexO2_-yTL3MbuJIM",
+    "cid": "12907288829069182098",
+    "fid": "0x882b9aa3d5073c8f:0xb31fe6cde6094492",
+    "placeId": "ChIJjzwH1aOaK4gRkkQJ5s3mH7M"
+}

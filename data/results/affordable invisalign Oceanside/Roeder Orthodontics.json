@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Roeder Orthodontics",
+    "address": "22 Medical Park Dr, Asheville, NC 28803",
+    "latitude": 35.5537182,
+    "longitude": -82.520986,
+    "rating": 5,
+    "ratingCount": 680,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://www.roederorthodontics.com/",
+    "phoneNumber": "(828) 274-2500",
+    "openingHours": {
+        "Thursday": "8 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.roederorthodontics.com/schedule-your-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqySbv_b4E7D2ZAdpGV53P5Gnj4xcNHScu7w6sp4nzdITNyE3AlqWo-kRQ3FUgGBOqDByN469gR_azrbfGF-sltiu60Nq-nblPby9i7Ehyg9JwvMycl6sPeeso2u7abuA4VdZpKg",
+    "cid": "5801559664863698570",
+    "fid": "0x8859f30036f2310b:0x508347c6f76f5e8a",
+    "placeId": "ChIJCzHyNgDzWYgRil5v98ZHg1A"
+}

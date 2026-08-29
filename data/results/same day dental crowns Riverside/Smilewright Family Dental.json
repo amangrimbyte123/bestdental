@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Smilewright Family Dental",
+    "address": "303 Continental Dr, Salem, OH 44460",
+    "latitude": 40.9043121,
+    "longitude": -80.8264389,
+    "rating": 3.5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(330) 332-0366",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sOT7C32VJcY3jsVZBR0Wsw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=355.32565&pitch=0&thumbfov=100",
+    "cid": "14624317296127841578",
+    "fid": "0x8836aaba109c7fc7:0xcaf403190e4d152a",
+    "placeId": "ChIJx3-cELqqNogRKhVNDhkD9Mo"
+}

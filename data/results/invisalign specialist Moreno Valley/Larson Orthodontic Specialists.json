@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Larson Orthodontic Specialists",
+    "address": "2966 Meadowlark Ln, Altoona, WI 54720",
+    "latitude": 44.8197148,
+    "longitude": -91.4584689,
+    "rating": 4.9,
+    "ratingCount": 222,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://larsonsmiles.com/",
+    "phoneNumber": "(715) 514-3333",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.larsonsmiles.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmy9peLae7zhP5Z1FXNNh2_BGnmbo51evxhYxNzhrg_svTlSRfvYTtp0biHD_IP9LBZENvNe1YGBC6jrLWcvHM-btV6_XiCyeWayMneRP0QVBwLHv_m4xipVNKQwY6DN3ODyoA",
+    "cid": "8806736416267362741",
+    "fid": "0x87f8bdb038dbd9ef:0x7a37d01c4a1ce1b5",
+    "placeId": "ChIJ79nbOLC9-IcRteEcShzQN3o"
+}

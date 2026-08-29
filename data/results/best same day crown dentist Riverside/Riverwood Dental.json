@@ -1,0 +1,34 @@
+{
+    "position": 11,
+    "title": "Riverwood Dental",
+    "address": "3350 Riverwood Pkwy #2120, Atlanta, GA 30339",
+    "latitude": 33.877849,
+    "longitude": -84.458041,
+    "rating": 4.9,
+    "ratingCount": 1550,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://riverwooddental.com/",
+    "phoneNumber": "(770) 955-2505",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/riverwooddental/g/google-schedule-link?rwg_token=AE37R_is2NVRLBKv4vmeDfzcAUb9zd0pv6PTHm7mmG_zvUc4DEwU_HC_ftIsL_YlWusQCfy2fmhmWfVeGKhmRHcbKq87_ZJsamqQBd4VLsG1yMFmtVn5eyc%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6JjA7YZzC52HQ9XDKs6D8MU5wNCjFM5S9e6bfp-c20GPnCWQMH8Jko0knJJWwkj1c9Jl7f2jSuW4pFfArDodOGbIzezSfCO2uiHsJ4SEnI6FkLc8qrDsDgf5LbYiAmhdgqDnPuw",
+    "cid": "169125995677577513",
+    "fid": "0x88f5103f4874abf1:0x258db326ea57129",
+    "placeId": "ChIJ8at0SD8Q9YgRKXGlbjLbWAI"
+}

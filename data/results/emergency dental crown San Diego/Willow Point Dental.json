@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Willow Point Dental",
+    "address": "7189 Moon Rd, Columbus, GA 31909",
+    "latitude": 32.5567352,
+    "longitude": -84.9283792,
+    "rating": 4.9,
+    "ratingCount": 1030,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://willowpointdental.com/",
+    "phoneNumber": "(706) 327-3364",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1:30–5 PM",
+        "Wednesday": "8 AM–12 PM, 1:30–5 PM",
+        "Thursday": "8 AM–12 PM, 1:30–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1:30–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=72025&rwg_token=AE37R_hTykYcxtZud0YE5zpmMb15iMC3xF6h2TycSgzbF-vn--A5_x_nkGXjQAzYR4xGM8kWMnVuER9bAxfxeCYR4ThFrcXIPw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGX_45ux5Aa85-l4s8WWuElj3TvRw-uIzYYcMXVi6L6v2ToBy45FWX_w8SluZikDHTRxdF7IQ5eDA2IJkBBUL8C4c71aUYRd_jW7xw6s5EF8YwvzqlGBrYQohPsL-3BCan0LTpMg",
+    "cid": "2236218605380406917",
+    "fid": "0x88f334c59eca814d:0x1f08a4f93dd18e85",
+    "placeId": "ChIJTYHKnsU084gRhY7RPfmkCB8"
+}

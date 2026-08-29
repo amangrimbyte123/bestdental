@@ -1,0 +1,39 @@
+{
+    "position": 11,
+    "title": "Picture Perfect Smile",
+    "address": "81 Newark Pompton Turnpike, Little Falls Township, NJ 07424",
+    "latitude": 40.8848316,
+    "longitude": -74.2450982,
+    "rating": 5,
+    "ratingCount": 477,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://apictureperfectsmile.com/",
+    "phoneNumber": "(973) 256-2222",
+    "openingHours": {
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–6 PM",
+        "Saturday": "8:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/picture-perfect-smile?lid=156453&rwg_token=AE37R_g6B_0HsGG_eVM_CZcGk0uNqqKs23VWRBmKjcFTzkCbnYQIit3TLqzPSR5ehLaM-oX6OOCPYqs7ki43xytjx4Pi-HO3oA%3D%3D",
+        "https://app.nexhealth.com/appt/picture-perfect-smile"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSsCFGa9H0Y1mNcEsryvJad50ozaYyKSqM-YwrhWEZJYBQiz3OzuEh8H5LMrB8Eovz6rtv18azr_u3ChS4DYpakcghyHrjRIPRnegeOBDL2pIvj0JOL9OVgku1MP_yAzgu4ULuZUQDWAB8",
+    "cid": "10860826197067146125",
+    "fid": "0x89c301b924a2f6cf:0x96b967e21371a38d",
+    "placeId": "ChIJz_aiJLkBw4kRjaNxE-JnuZY"
+}

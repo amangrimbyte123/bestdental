@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "2351 Century Dr, West Mifflin, PA 15122",
+    "latitude": 40.3415743,
+    "longitude": -79.9462118,
+    "rating": 3.7,
+    "ratingCount": 7631,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2281-west-mifflin-pa/?veh=seo_loc",
+    "phoneNumber": "(412) 655-3404",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1n7-9JcrzKsn6kyRuCKxFPFrDhDRzEn1MI1JC04721Y0B72dcLIdM1iziXulH08ngyxAkpDWZSRyeAiqQbL0vHqBxFKQ5w62YCi2yiVvERcJaRKsg_vrPwsTygWiMsuEN-D_0",
+    "cid": "6599704864529835483",
+    "fid": "0x8834fa946f959603:0x5b96dc9b88b7e5db",
+    "placeId": "ChIJA5aVb5T6NIgR2-W3iJvclls"
+}

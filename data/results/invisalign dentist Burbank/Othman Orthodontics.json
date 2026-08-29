@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Othman Orthodontics",
+    "address": "5600 W 87th St, Burbank, IL 60459",
+    "latitude": 41.734590399999995,
+    "longitude": -87.76084209999999,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.othmanorthodontics.com/",
+    "phoneNumber": "(708) 221-7000",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://othmanorthodontics.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnbazYnWFXwT6EEKrV7MZWdBGagzLQtcCkCusuLggtYBqCONzWmolKIx82LFpNNoIw-2NS-goLErVtXsBX_g2Rm8p6g7sP--e_E4szkJgjDlRu7vQT6reSmoxERgZYc1ccHPD1Kg",
+    "cid": "13784448741403333451",
+    "fid": "0x880e3a0bedd1c403:0xbf4c3318dfed134b",
+    "placeId": "ChIJA8TR7Qs6DogRSxPt3xgzTL8"
+}

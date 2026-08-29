@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Riverside Holistic Dentistry",
+    "address": "3035 John F. Kennedy Blvd Unit C5, Jersey City, NJ 07306",
+    "latitude": 40.736788499999996,
+    "longitude": -74.0630808,
+    "rating": 4.8,
+    "ratingCount": 78,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Orthodontist"
+    ],
+    "website": "https://www.riversideholisticdentistry.com/",
+    "phoneNumber": "(201) 333-7575",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=rhd&ln=1#/home"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJQaRYTD-NsBVWAgjdkUTE-2FV6DPXyvUAPma2MybrwWiFp77aDQX73_4f4h2OrCFmhITiSZ1Ie9jjWw6dbzwDboG5MYdy0gGZeit7HcSs-te8QlV5_-9rQgQpdDXXt0kYXTGeR0DSb2g",
+    "cid": "9992167306353961958",
+    "fid": "0x89c2576e5fa49f05:0x8aab4f396f7febe6",
+    "placeId": "ChIJBZ-kX25XwokR5ut_bzlPq4o"
+}

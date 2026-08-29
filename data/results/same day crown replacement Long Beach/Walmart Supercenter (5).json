@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "2681 Ct Switzer Sr Dr, Biloxi, MS 39531",
+    "latitude": 30.392371899999997,
+    "longitude": -88.99503229999999,
+    "rating": 4.1,
+    "ratingCount": 5487,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1088-biloxi-ms/?veh=seo_loc",
+    "phoneNumber": "(228) 385-1046",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneGFif8YS8AyxRME5oywec9xubi0Bb62xLnkZu_3aQHPUh-TDeCxMbpnIATqHa1mCzdd9-NXmQII-LmdSZk1UStaU_08lyeaHDi-fS_E-2asQkSSFWQK6asSffWHy5-HoQT2w",
+    "cid": "15003229957185518704",
+    "fid": "0x889c11a42ae16f71:0xd0362e27d18abc70",
+    "placeId": "ChIJcW_hKqQRnIgRcLyK0ScuNtA"
+}

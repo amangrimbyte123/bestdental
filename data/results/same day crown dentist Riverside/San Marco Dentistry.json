@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "San Marco Dentistry",
+    "address": "1925 Hendricks Ave, Jacksonville, FL 32207",
+    "latitude": 30.3060823,
+    "longitude": -81.65352109999999,
+    "rating": 4.8,
+    "ratingCount": 111,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sanmarcodentistry.com/",
+    "phoneNumber": "(904) 398-1247",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8zV2fTjRiBRgds7VmrkxZfM0t3XCS7yVT6pMPw3GdiCl2YJApbMmdXOazfrE3ut4KdtZHu8OkQlggHXZGlt-yputpSrvVIIbu3Hv_LvQlc5WdPCCSAAADZG8K9XVjqXGnjRY",
+    "cid": "13927070244726447266",
+    "fid": "0x88e5b7a9ed612bb7:0xc146e4994ad51ca2",
+    "placeId": "ChIJtyth7am35YgRohzVSpnkRsE"
+}

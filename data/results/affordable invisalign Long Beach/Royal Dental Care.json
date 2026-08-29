@@ -1,0 +1,39 @@
+{
+    "position": 19,
+    "title": "Royal Dental Care",
+    "address": "7601 W Montrose Ave #2, Norridge, IL 60706",
+    "latitude": 41.959480299999996,
+    "longitude": -87.81739329999999,
+    "rating": 4.9,
+    "ratingCount": 1162,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.royaldentalcare.com/",
+    "phoneNumber": "(773) 589-1062",
+    "openingHours": {
+        "Thursday": "8 AM–7:30 PM",
+        "Friday": "7 AM–7:30 PM",
+        "Saturday": "7:45 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7:30 PM",
+        "Tuesday": "7:45 AM–7:30 PM",
+        "Wednesday": "10 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://royaldentalcare.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlO2u3a4PG_DvYjczGHZAqxSCXsER4QWy3ux7q9FqYXq98qHi6f_nzcVeNYM5-WJmVb8dNXoumxEEnpMQM5ibeC9zBr30lW2OlNLuslL6VVtrcosSSNXs7R6QT7pjJ9ZN4U3k2YIEIidsNb",
+    "cid": "13044177359614193167",
+    "fid": "0x880fcb8662c1a529:0xb5063a3292ff2e0f",
+    "placeId": "ChIJKaXBYobLD4gRDy7_kjI6BrU"
+}

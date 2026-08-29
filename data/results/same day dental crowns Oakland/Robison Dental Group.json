@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Robison Dental Group",
+    "address": "8504 N Canton Center Rd, Canton Township, MI 48187",
+    "latitude": 42.348267,
+    "longitude": -83.48843169999999,
+    "rating": 5,
+    "ratingCount": 275,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.robisondentalgroup.com/",
+    "phoneNumber": "(734) 453-6320",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.robisondentalgroup.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleWZOF5JKTHBhZ9gmemy4-rm6M4khEScoAKsBiNju-RCnyD-YFKmtO1IEb6v9nbEW2MuKG27ax_r7d2W2F0WmvByh6GhudhnoAiXMcO-V8zeNTVq7__Gmo9IVZccs8F5mN3DDO",
+    "cid": "318514977285986816",
+    "fid": "0x883b5341ba0b2e33:0x46b97af2cc5da00",
+    "placeId": "ChIJMy4LukFTO4gRANrFLK-XawQ"
+}

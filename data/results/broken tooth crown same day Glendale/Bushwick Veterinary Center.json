@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Bushwick Veterinary Center",
+    "address": "4 Porter Ave, Brooklyn, NY 11237",
+    "latitude": 40.7051441,
+    "longitude": -73.9285398,
+    "rating": 4.2,
+    "ratingCount": 411,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.bushwickveterinarycenter.com/",
+    "phoneNumber": "(347) 725-3900",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://bushwickveterinarycenter.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6MB57yWrPnDdoBiQLINlli_AnoK6JSVtr0OwXs6W3qJODRuQnZ9iRFLvwEMkjIlARnP0z9XwVaJ__dEWUq530xHlANV8he399yvgG0xN--Gk_xBKoW1fEeWdaarqWhJ8Wt8lBvA",
+    "cid": "7898527774235984806",
+    "fid": "0x89c25d08a156104d:0x6d9d352997e483a6",
+    "placeId": "ChIJTRBWoQhdwokRpoPklyk1nW0"
+}

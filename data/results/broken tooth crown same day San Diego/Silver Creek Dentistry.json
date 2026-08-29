@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Silver Creek Dentistry",
+    "address": "1209 W Fond Du Lac St, Ripon, WI 54971",
+    "latitude": 43.855863,
+    "longitude": -88.86616049999999,
+    "rating": 4.8,
+    "ratingCount": 628,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.silvercreekdentistry.com/",
+    "phoneNumber": "(920) 748-7200",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.silvercreekdentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5ZTdr2CQhXUgl-B2FrJ_eV6aNpGzvoqhRT33Fsyy_ETXrnfzbm6pnGsYqemPhHicBrAmVmt4qXITJ1DJz2NzvzA-LzjmOAFXL3tcGDCCXhmCNJ0r-IvGDVoEu8QouWcCKZ53f",
+    "cid": "6786120481974867713",
+    "fid": "0x880153f8c0b877eb:0x5e2d249fbb1d5701",
+    "placeId": "ChIJ63e4wPhTAYgRAVcdu58kLV4"
+}

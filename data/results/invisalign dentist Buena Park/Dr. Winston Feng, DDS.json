@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Dr. Winston Feng, DDS",
+    "address": "4108 N Sheridan Rd, Chicago, IL 60613",
+    "latitude": 41.956983099999995,
+    "longitude": -87.6549101,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.firstdentalchicago.com/",
+    "phoneNumber": "(773) 549-6116",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrxwwhR2Xg-a0PxeVIVK-W64IiXm2m_0jb6zAmpeQi6KAvTS-dMcGBwkcH6v3rXchnLp7sE1ujVmeUipMNj09HhXuqVLLDRGlpKBHLu4wpll8nrwA9EkINwmm8P6NKHPl22nH-rQ",
+    "cid": "70417482999013379",
+    "fid": "0x880fd3ca44179e0d:0xfa2c53e4222003",
+    "placeId": "ChIJDZ4XRMrTD4gRAyAi5FMs-gA"
+}

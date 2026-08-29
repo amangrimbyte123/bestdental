@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "High Point Dental Group",
+    "address": "46 S Weber Rd, Romeoville, IL 60446",
+    "latitude": 41.6221343,
+    "longitude": -88.1259001,
+    "rating": 4.8,
+    "ratingCount": 644,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.highpointdentalgroup.com/",
+    "phoneNumber": "(815) 293-1500",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM",
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.highpointdentalgroup.com/appointment-request",
+        "https://book.modento.io/highpointdentalgroup/g/google-schedule-link?rwg_token=AE37R_iGBoO_PlAqMx7w-Z_liaFt9FJyfc3lyPbmaaPfMFDSCGSa05Jo6zI7Oe3YMIaKiQ8Ja2sM0llosi41M0HO78KpoxXjsg%3D%3D",
+        "https://www.localmed.com/provider-dashboard/online-scheduling"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhHPMnNMU7KPuHjYU5Y-bP6_JxHBJq_rx30S9uO_Y5m_7eW5syeURF76MlEHm1q_JL1htvK6xFRfkIPMBBoTlgxR8fIo15wH4t4Rkey8o60ZnOQ0HLQvwtFHkHG9DIfhq9l0ZR",
+    "cid": "2604225131185456047",
+    "fid": "0x880e5e5684d8bb0b:0x242410f5837443af",
+    "placeId": "ChIJC7vYhFZeDogRr0N0g_UQJCQ"
+}

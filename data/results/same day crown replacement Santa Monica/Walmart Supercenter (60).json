@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "6435 Bells Ferry Rd, Woodstock, GA 30189",
+    "latitude": 34.1128055,
+    "longitude": -84.58460869999999,
+    "rating": 4.1,
+    "ratingCount": 4390,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5275-woodstock-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 926-2606",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtGRvgxJPdioZxRBGx1VTxrk_VNQTWbq3p4HPjIW743O_8kohN5H2UmqYpNQehax0-MAq1HxZHXlFibwET4DfGqlK6sbpuI5g_EqEoA1GfWQhb9FfBJzu-0mXOqLBe3J_2J8o",
+    "cid": "10063419017882741667",
+    "fid": "0x88f56a22bb2514ad:0x8ba872474acfaba3",
+    "placeId": "ChIJrRQluyJq9YgRo6vPSkdyqIs"
+}

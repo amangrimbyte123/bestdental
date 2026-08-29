@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Oak Street Health",
+    "address": "525 W Monroe St 5th Floor, Chicago, IL 60661",
+    "latitude": 41.880412299999996,
+    "longitude": -87.6403333,
+    "rating": 2.9,
+    "ratingCount": 157,
+    "type": "Corporate office",
+    "types": [
+        "Corporate office"
+    ],
+    "website": "https://www.oakstreethealth.com/?utm_source=listings&utm_vpf=rioseo&utm_campaign=location&clinic_id=Treehouse",
+    "phoneNumber": "(855) 932-2073",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VobQHZgTcdTQxsHRcwa-IA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=226.03714&pitch=0&thumbfov=100",
+    "cid": "4375063787744210703",
+    "fid": "0x880e2cd789a50dd3:0x3cb75955ba2b2f0f",
+    "placeId": "ChIJ0w2lidcsDogRDy8rulVZtzw"
+}

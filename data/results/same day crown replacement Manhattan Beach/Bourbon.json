@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Bourbon",
+    "address": "1214 Main St, Columbia, SC 29201",
+    "latitude": 34.0018822,
+    "longitude": -81.0335149,
+    "rating": 4.6,
+    "ratingCount": 2150,
+    "type": "Restaurant",
+    "types": [
+        "Restaurant",
+        "Bar",
+        "Cajun restaurant",
+        "Cocktail bar"
+    ],
+    "website": "http://www.bourboncolumbia.com/",
+    "phoneNumber": "(803) 403-1404",
+    "description": "Industrial haunt in historic digs with Cajun & Creole bites, an ample whiskey menu & weekend brunch.",
+    "openingHours": {
+        "Thursday": "4:30–11 PM",
+        "Friday": "4:30–11 PM",
+        "Saturday": "4:30–11 PM",
+        "Sunday": "Closed",
+        "Monday": "4:30–11 PM",
+        "Tuesday": "4:30–11 PM",
+        "Wednesday": "4:30–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxVAp2O2BvWeZPXb-U8jDx0QYOnz8FiYCjSl_c_E58jFqbalG0fJkIi_42h5cU80usaJUMWKdanhARfgfhuwFjb0mpM8BGbeV-YQ9dBCNbIJ5-74AzyafOVU2AArhwwjDCsrZTf_jz8WeP",
+    "cid": "14203418486820125123",
+    "fid": "0x88f8bb2ae5c8ff9b:0xc51caddc5f2139c3",
+    "placeId": "ChIJm__I5Sq7-IgRwzkhX9ytHMU"
+}

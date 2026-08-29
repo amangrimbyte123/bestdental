@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "First Class Orthodontics",
+    "address": "380 Dogwood Ave, Franklin Square, NY 11010",
+    "latitude": 40.697452299999995,
+    "longitude": -73.6668321,
+    "rating": 5,
+    "ratingCount": 201,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://linktr.ee/firstclassorthodonticsny",
+    "phoneNumber": "(516) 292-6484",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://firstclassorthodonticsny.com/appointment-request-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5mTYTnKOcJJAl6kq23xmd4OXeIvLe7stLaPLizKCHVvV6ewcy61Yfdj_QUa0_80Fezm-MC1UFQfz4rtdmakJ4Xa2zlWQ7BvEDprSKvoeEUR85Wo1kuDacwsAUDBIKmSmhv1OdweUoUiC_",
+    "cid": "6366193543866849637",
+    "fid": "0x89c2633af5175d71:0x5859434c71919965",
+    "placeId": "ChIJcV0X9TpjwokRZZmRcUxDWVg"
+}

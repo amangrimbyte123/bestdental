@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "6303 Richmond Hwy, Alexandria, VA 22306",
+    "latitude": 38.780007,
+    "longitude": -77.0766457,
+    "rating": 3.8,
+    "ratingCount": 5912,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5753-alexandria-va/?veh=seo_loc",
+    "phoneNumber": "(703) 253-9901",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJgU82nIbYdzy-GcZ0yc1qDp0a7ja2aChBTBZZgT9rqQKMBQJO6KxrGmckw2u6wTxtGVDfjRjZJoAnIZa5xjtcec0Io6ZjPTRdWx2BgPPFUAn2kjE-OaTmOLaMu8HaWGCKza5-FA",
+    "cid": "3029253478760651023",
+    "fid": "0x89b7b1c3ad2ba113:0x2a0a11fd4025190f",
+    "placeId": "ChIJE6ErrcOxt4kRDxklQP0RCio"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Roger Daron Sheline, D.D.S.",
+    "address": "415 Waterfall Dr, Elkhart, IN 46516",
+    "latitude": 41.6850363,
+    "longitude": -85.96386129999999,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.drsheline.com/",
+    "phoneNumber": "(574) 293-8744",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patients.doctor.com/directAppointment?partner=google&provider=173482"
+    ],
+    "cid": "5357241518633576564",
+    "fid": "0x8816c2d3f98c92d7:0x4a58bec6fe20e874",
+    "placeId": "ChIJ15KM-dPCFogRdOgg_sa-WEo"
+}

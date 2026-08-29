@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Wayne Dental Arts",
+    "address": "95 Packanack Lake Rd, Wayne, NJ 07470",
+    "latitude": 40.9328132,
+    "longitude": -74.27154689999999,
+    "rating": 5,
+    "ratingCount": 270,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "https://www.waynedentalarts.com/",
+    "phoneNumber": "(973) 694-8625",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.waynedentalarts.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlFjd3LEgfmzzsg0vw-PD80Tixmw4U9CAwM0yrFBTlMcKZ0oHLoIvAufy3Vlzip_pYme-79tBOKGhgTLq1tzqzPzLq8ssFtvFrFkcHeCnx3hhiTrSQG--XGKt5uxzlPoLtxyo2",
+    "cid": "5940970335955346740",
+    "fid": "0x89c303c9ed946be1:0x5272910b3fc06534",
+    "placeId": "ChIJ4WuU7ckDw4kRNGXAPwuRclI"
+}

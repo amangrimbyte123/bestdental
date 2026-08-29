@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Davis Theresa B DDS",
+    "address": "307 E Stroop Rd, Dayton, OH 45429",
+    "latitude": 39.6897698,
+    "longitude": -84.165042,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.stroopsmiles.com/",
+    "phoneNumber": "(937) 299-6766",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BFz_ZRG983qY05MbygbbTw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=14.244341&pitch=0&thumbfov=100",
+    "cid": "14211307033309624684",
+    "fid": "0x884085eab63bf627:0xc538b473ba6e396c",
+    "placeId": "ChIJJ_Y7tuqFQIgRbDluunO0OMU"
+}

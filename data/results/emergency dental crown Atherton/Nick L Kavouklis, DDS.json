@@ -1,0 +1,34 @@
+{
+    "position": 14,
+    "title": "Nick L Kavouklis, DDS",
+    "address": "6421 Sheldon Rd, Tampa, FL 33615",
+    "latitude": 28.008392599999997,
+    "longitude": -82.5827891,
+    "rating": 4.5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.tampadental.com/",
+    "phoneNumber": "(813) 888-9004",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.tampadental.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=iaBYDSh1pP9HKuZG8o0Pkg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=142.66785&pitch=0&thumbfov=100",
+    "cid": "15161504590219173158",
+    "fid": "0x88c2ea1f90db68fd:0xd2687c188077dd26",
+    "placeId": "ChIJ_WjbkB_qwogRJt13gBh8aNI"
+}

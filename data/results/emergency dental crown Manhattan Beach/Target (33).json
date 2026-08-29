@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "543 River Rd, Edgewater, NJ 07020",
+    "latitude": 40.8140101,
+    "longitude": -73.9817174,
+    "rating": 4.1,
+    "ratingCount": 1131,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/edgewater/1263",
+    "phoneNumber": "(201) 402-0252",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkibLMQr2JOJqnVrY95tea4KRMdunqlvv_FDx7yYwq3DAEaw4rZsqq-U1x0ecc34FP8hgsUekDdHo7zvav1LU7yWnH8X9LkY5EJ95aIlNlrf-ajCtaESPJ2218JNH1bXp6M56xIU1fjnbsh",
+    "cid": "4098159754290206175",
+    "fid": "0x89c2f64ab79eac67:0x38df9695634515df",
+    "placeId": "ChIJZ6yet0r2wokR3xVFY5WW3zg"
+}

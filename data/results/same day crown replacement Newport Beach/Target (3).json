@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "5001 Holt Ave, Hampton, VA 23666",
+    "latitude": 37.0418374,
+    "longitude": -76.3909714,
+    "rating": 4,
+    "ratingCount": 784,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/hampton/2501",
+    "phoneNumber": "(757) 951-2300",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM",
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlH0mzAiZmUvwXDlvtJ8IkxcH1OVE-fQ2gZRcXRtTcK0JgT7qH_Rek4VIj47e0PVR8gVt98eqhrhXJvCZJj6mg3xLPscZLfyQZJMgAKZUvmUQd-W48K1Q0rWQAPjd5mCqbH-VgRFqCAncgf",
+    "cid": "14657099254617591865",
+    "fid": "0x89ba833e0f0ca819:0xcb687a1d8d1fd039",
+    "placeId": "ChIJGagMDz6DuokROdAfjR16aMs"
+}

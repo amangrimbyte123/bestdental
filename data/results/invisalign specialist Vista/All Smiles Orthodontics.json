@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "All Smiles Orthodontics",
+    "address": "232 Orinoco Dr, Brightwaters, NY 11718",
+    "latitude": 40.720123699999995,
+    "longitude": -73.2685877,
+    "rating": 4.9,
+    "ratingCount": 121,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.drcainortho.com/",
+    "phoneNumber": "(631) 666-7008",
+    "openingHours": {
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NBy8Rp7T3DKhY1BqUwiP9A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=332.91046&pitch=0&thumbfov=100",
+    "cid": "9470205736904067924",
+    "fid": "0x89e8329b32250c5d:0x836cedf142088b54",
+    "placeId": "ChIJXQwlMpsy6IkRVIsIQvHtbIM"
+}

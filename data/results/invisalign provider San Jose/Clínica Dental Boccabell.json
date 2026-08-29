@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Clínica Dental Boccabell",
+    "address": "C. Fundadores Cooperativa, 18, 38639 Las Chafiras, Santa Cruz de Tenerife, Spain",
+    "latitude": 28.0525886,
+    "longitude": -16.611570699999998,
+    "rating": 4.5,
+    "ratingCount": 164,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Endodontist",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://boccabell.com/",
+    "phoneNumber": "+34 922 73 56 61",
+    "openingHours": {
+        "Thursday": "10 AM–2 PM, 3–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–2 PM, 3–6 PM",
+        "Tuesday": "10 AM–2 PM, 3–7 PM",
+        "Wednesday": "10 AM–2 PM, 3–6 PM"
+    },
+    "bookingLinks": [
+        "https://boccabell.com/contacto"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqQAgSKb3xQVLPJgPziBziD76afpxci9FfPbC2SX9dNI1TioODMqExfCj9qZCeUoK12EIklCQ_Fw__9Ca8dbtSBpz7VLWb1lm6T6ttueiemuIbaPYx2JgqD0HmT4J_3OkpqoiD",
+    "cid": "4358718828579957502",
+    "fid": "0xc6a9f3b7f996351:0x3c7d47ae5d50aafe",
+    "placeId": "ChIJUWOZfzufagwR_qpQXa5HfTw"
+}

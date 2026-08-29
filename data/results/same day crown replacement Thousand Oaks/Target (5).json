@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "100 Parsonage Rd, Edison, NJ 08837",
+    "latitude": 40.5516548,
+    "longitude": -74.3325653,
+    "rating": 4.1,
+    "ratingCount": 1316,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/menlo-park/1055",
+    "phoneNumber": "(732) 744-1100",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdQ_mAVuNqbrW7IWFMxVIaya3Pns0pUiaTTCuK24ZsFTB7saFYgcVuWiYxqpdXbhATltSMvLDU3zwqjSs4pOupqJIJcK_qXmgN_Fo_YQeC9I3S7G4a58eXBuaMO3Q0k62axshrzw",
+    "cid": "1289460052786122696",
+    "fid": "0x89c3b66a7595ba13:0x11e515160e5f8fc8",
+    "placeId": "ChIJE7qVdWq2w4kRyI9fDhYV5RE"
+}

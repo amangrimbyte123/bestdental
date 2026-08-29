@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Riverside Dental Studio",
+    "address": "2 Oswego St #200, Baldwinsville, NY 13027",
+    "latitude": 43.1572866,
+    "longitude": -76.3321172,
+    "rating": 4.9,
+    "ratingCount": 119,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://riversideds.com/",
+    "phoneNumber": "(315) 638-2288",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk80WorT-JTLT3RiaJIdGagPfxZgNKU0SP2M7jjan2JKmRf2P6wFgGT_D_Pk_iwO7TW19oLD0TfVgbVmQekBzOO-SUtOHk084j_3sloJjKnSbTBZyxtO0t_DdztMshLbFK1JxLUoBlj1snv",
+    "cid": "17069435951844303844",
+    "fid": "0x89d9e57505e6ff37:0xece2d18f79f623e4",
+    "placeId": "ChIJN__mBXXl2YkR5CP2eY_R4uw"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "4283 Carter St, Vidalia, LA 71373",
+    "latitude": 31.5773692,
+    "longitude": -91.462351,
+    "rating": 4.1,
+    "ratingCount": 1549,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1106-vidalia-la/?veh=seo_loc",
+    "phoneNumber": "(318) 336-8996",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNhpqVL4l8ezS2ii3Lm0ksMlY1yBx_NDFlil00SmeJj6KwzSoOuyfL2QEhN9aXLeN23CxJv6NnYBmCRxj4b8B9e2wJQbeJRyAtET6dOE14V7oxm1dH9MUiTMNQFUh9HzJDURf6",
+    "cid": "12941069743314034282",
+    "fid": "0x8625f681a887afb1:0xb397ea5de7c9de6a",
+    "placeId": "ChIJsa-HqIH2JYYRat7J513ql7M"
+}

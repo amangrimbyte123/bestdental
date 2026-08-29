@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "The Town Dentist",
+    "address": "115 Grand Ave #2, Englewood, NJ 07631",
+    "latitude": 40.889236,
+    "longitude": -73.9755916,
+    "rating": 4.9,
+    "ratingCount": 224,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://thetowndentist.com/?UTM_source=GBP_Listing&UTM_medium=Organic",
+    "phoneNumber": "(551) 303-7512",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://thetowndentist.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmOtQ7ttVJlRNiJnhvBBeHzr7tfgr8p1kwQT-7S_mDPO5vktxhrSRaVkRCWwcZOgLOcOCobX_NMoromtpH16QTZfMjYVfpmNorkcIfsaQewzOT-fr6LUPi_E1RRxyAE88F67f87Gg",
+    "cid": "7146032039635263225",
+    "fid": "0xa8ede4e21ba4271f:0x632bce475c051ef9",
+    "placeId": "ChIJHyekG-Lk7agR-R4FXEfOK2M"
+}

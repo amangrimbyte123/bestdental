@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Bellingham Dental Arts",
+    "address": "27 Mendon St, Bellingham, MA 02019",
+    "latitude": 42.0875002,
+    "longitude": -71.4782319,
+    "rating": 4.6,
+    "ratingCount": 34,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.bellinghamdentalarts.com/",
+    "phoneNumber": "(508) 966-3000",
+    "openingHours": {
+        "Thursday": "1–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMP-8xaAGVib90nraKhU66S6krOjvejG5GZPl9edhDI9bXD33tMf_26Wep0sBR1odFFB4bdiLLqfjjRKFQTJdFaz9Al2InnUN5j-Gf42Vo24aeQegtQAgAXnU6-nQK5RJ9Krg",
+    "cid": "1922673088668002223",
+    "fid": "0x89e46dd7ce22d85d:0x1aaeb4fcc54267af",
+    "placeId": "ChIJXdgiztdt5IkRr2dCxfy0rho"
+}

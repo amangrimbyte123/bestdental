@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "A.R.V. Remodeling Corp",
+    "latitude": 40.8521095,
+    "longitude": -72.9490754,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Construction company",
+    "types": [
+        "Construction company",
+        "Service establishment",
+        "Remodeler"
+    ],
+    "website": "http://www.arvremodeling.com/",
+    "phoneNumber": "(631) 412-3613",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Closed",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmO3w4K8d7AzjFpm0nzXIdXYnu95hMJndYOeXAUP0qL52OIcMb30FgaoQyp9VkuBjMaJ8u2OkLxD_-ax_QqE3L76qaY4NJ_R_nkrcJNe4PrwjawYiRmiO5nFCsQnyMowF7RMA",
+    "cid": "17177316928974757258",
+    "fid": "0x89e82b4058608d25:0xee6216bcd1d81d8a",
+    "placeId": "ChIJJY1gWEAr6IkRih3Y0bwWYu4"
+}

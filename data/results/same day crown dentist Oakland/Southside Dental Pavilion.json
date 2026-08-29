@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Southside Dental Pavilion",
+    "address": "1408 E Carson St, Pittsburgh, PA 15203",
+    "latitude": 40.4286394,
+    "longitude": -79.98376139999999,
+    "rating": 4.2,
+    "ratingCount": 88,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://southsidedentalpavilion.com/",
+    "phoneNumber": "(412) 431-6631",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwAYGCUqEmHPOqvnLK_8HoxRhVpJeBEgtWooTcYs-UlVWUM1m44fliqkUJegriYAB58VKqLWGeXGdQfCM1JAPVQeXhIAnNLRcYSvldD7F3ngAbjTwr3XxFoqjO-p9wZ0GpoqfHGQ",
+    "cid": "4587504699757186985",
+    "fid": "0x8834f1699c2a4887:0x3faa173802764fa9",
+    "placeId": "ChIJh0gqnGnxNIgRqU92AjgXqj8"
+}

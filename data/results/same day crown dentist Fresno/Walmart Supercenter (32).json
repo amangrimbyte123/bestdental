@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "1505 N Dale Mabry Hwy, Tampa, FL 33607",
+    "latitude": 27.9572184,
+    "longitude": -82.5025842,
+    "rating": 4.1,
+    "ratingCount": 11097,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1960-tampa-fl/?veh=seo_loc",
+    "phoneNumber": "(813) 872-6992",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3EAPEmTGRW008gbAvjw-COw2-mvBjYDZNbKbeHPktoTTwK2kmkvOHCKrUm0cpwT9e7m8CBXK7cQrpPZycdk1O-TQ5ts5YzPNfxh8pSVo5o2QlI9FSRGMuCo3m8eQyDpM3oMHx",
+    "cid": "795670517559970958",
+    "fid": "0x88c2c3a723690f5d:0xb0aca1ebd69cc8e",
+    "placeId": "ChIJXQ9pI6fDwogRjsxpvR7KCgs"
+}

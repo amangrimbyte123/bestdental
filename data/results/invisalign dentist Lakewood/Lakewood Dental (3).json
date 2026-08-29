@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Lakewood Dental",
+    "address": "167 Lakewood Dr, Batesville, MS 38606",
+    "latitude": 34.3106327,
+    "longitude": -89.9247449,
+    "rating": 4.9,
+    "ratingCount": 345,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "http://drthompsondmd.com/",
+    "phoneNumber": "(662) 561-0100",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRQk8tHrdq-wb3Bse6BmZ_TeLhZvPEQyxc-2OdWoJTlY5rz2OKwt45yLCpP4_etKoBHdW4ShYDlfBELyDGSbwY8avjN17mv8j0BJtmKh2ct9lpfOEXrsvrhMAy43uhSXr774w",
+    "cid": "4248071690873707696",
+    "fid": "0x88801b5fddfd9375:0x3af42eb212eb9cb0",
+    "placeId": "ChIJdZP93V8bgIgRsJzrErIu9Do"
+}

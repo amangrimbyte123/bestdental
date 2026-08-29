@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Joy Orthodontics",
+    "address": "3600 Cardinal Point Dr, Jacksonville, FL 32257",
+    "latitude": 30.2066603,
+    "longitude": -81.6187217,
+    "rating": 4.8,
+    "ratingCount": 224,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://joyorthodontics.com/",
+    "phoneNumber": "(904) 737-4626",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.joyorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyyiAdo27l_-xtilqNpffBepl9v5mUbjnINIO1tB_jUwjlE0rarzMaGYeUxDmob-HiRuSGa6nzBpuNDerI9rUPnnhVRo0srz4rsTpAhZ9G4fJHPKTSPrDGIf-hPSep4pszr08A",
+    "cid": "17600908910170582177",
+    "fid": "0x88e5c9714141b349:0xf442fd6672b9aca1",
+    "placeId": "ChIJSbNBQXHJ5YgRoay5cmb9QvQ"
+}

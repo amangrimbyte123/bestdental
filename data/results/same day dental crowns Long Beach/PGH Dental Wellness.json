@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "PGH Dental Wellness",
+    "address": "9066 Perry Hwy, Pittsburgh, PA 15237",
+    "latitude": 40.5716812,
+    "longitude": -80.0365076,
+    "rating": 4.9,
+    "ratingCount": 135,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.pghdentalwellness.com/",
+    "phoneNumber": "(412) 367-1808",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.pghdentalwellness.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlOpV34U9bsyoBlehTS2dmXZVjmMHIpv7cc0sfY0Py4Oz141TKK61-LWhwjzUHayQ_zH5xyV8O8qwL-pQrpd3q4TL6H4jBVP1ovaPNmuVlYF3TMcEWa1m95cl1G8KI3tAhLju0sSA",
+    "cid": "6848525527726279111",
+    "fid": "0x88348b9a4096b17b:0x5f0ad9aeb351c9c7",
+    "placeId": "ChIJe7GWQJqLNIgRx8lRs67ZCl8"
+}

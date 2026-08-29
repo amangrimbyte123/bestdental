@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Schindel Orthodontics",
+    "address": "378 Larkfield Rd, East Northport, NY 11731",
+    "latitude": 40.8672338,
+    "longitude": -73.3221879,
+    "rating": 5,
+    "ratingCount": 132,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.schindelortho.com/",
+    "phoneNumber": "(631) 368-3044",
+    "openingHours": {
+        "Thursday": "8:45 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:45 AM–6 PM",
+        "Tuesday": "8:45 AM–6 PM",
+        "Wednesday": "8:45 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://schindelortho.televox.west.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmON5Qnc0vKXfV7Gv9w5kvBRrx7Nh9qZfvIRHz1aI_LskkpqFPKkWBhJVdn9KWadGtt58PD5p1nY4PDQxnt4qq7LusmEKXXt6GStk7K_0ImxO_uTkH2i8VyFrkcxP-XCCVpHckc",
+    "cid": "13367672387164007242",
+    "fid": "0x89e82577ecaa1779:0xb98383360eb56b4a",
+    "placeId": "ChIJeReq7Hcl6IkRSmu1DjaDg7k"
+}

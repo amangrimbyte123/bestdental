@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "ASAP Dental Care",
+    "address": "7451 103rd St Ste 18, Jacksonville, FL 32210",
+    "latitude": 30.248806,
+    "longitude": -81.769933,
+    "rating": 4.7,
+    "ratingCount": 4196,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.asapdentalcare.com/",
+    "phoneNumber": "(904) 777-4622",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–7 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/asap103rd?rwg_token=AE37R_iRHBqLVoG6lZYP4mZgH-SvQIejqK7eDGVHgmVvTEFTY2AjbZBPwVoOy4DoKVm5Ok6BO_f0aOYdcJocw1sHx3WIHJWe0w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWniAYdt5SMjHmQqzeMdI99xa0VNkYiYmiHXxyqF38vP85uDRp35QACC8ic69r0Sa7DpUGlPsU6utNvJgCRGpqYz6ZU23lkhNZ5LIB3k4fcZtl_bRFokT79KyF06Gs3JZms47Ao_zg",
+    "cid": "10889844960392954073",
+    "fid": "0x88e5c748526aa0e7:0x9720804b6b4cc0d9",
+    "placeId": "ChIJ56BqUkjH5YgR2cBMa0uAIJc"
+}

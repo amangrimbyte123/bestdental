@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Advanced Oakdale Dental",
+    "address": "77 Cedar St, Dedham, MA 02026",
+    "latitude": 42.241014899999996,
+    "longitude": -71.1554579,
+    "rating": 4.8,
+    "ratingCount": 234,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://advancedoakdaledental.com/",
+    "phoneNumber": "(781) 326-0026",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://advancedoakdaledental.com/"
+    ],
+    "cid": "16840979197578539159",
+    "fid": "0x89e37fb0cf552b0d:0xe9b72d5a55697097",
+    "placeId": "ChIJDStVz7B_44kRl3BpVVott-k"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Premiere Dental Care",
+    "address": "600 S Dixie Hwy Apt 105, West Palm Beach, FL 33401",
+    "latitude": 26.708433,
+    "longitude": -80.052944,
+    "rating": 4.7,
+    "ratingCount": 574,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.premieredentalcare.com/",
+    "phoneNumber": "(561) 820-8898",
+    "openingHours": {
+        "Thursday": "9:30 AM–5 PM",
+        "Friday": "9:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5 PM",
+        "Tuesday": "9:30 AM–8 PM",
+        "Wednesday": "9:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.premieredentalcare.com/contact-us/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkykQG52FCSSSl5vkP1770RTB6Iu_jRpANpBIpnN3bNMvRlFs5hLnEhnClMzWmZj6-TF1LceDV1zQT850e3LCwXjytIDUZ1xdMizHhwubyt4iZRXHh9Xx12fuBXM2rKOvXuY0s6JQ",
+    "cid": "4168425117588320342",
+    "fid": "0x88d8d68a82fa9c07:0x39d9388f26aaf056",
+    "placeId": "ChIJB5z6gorW2IgRVvCqJo842Tk"
+}

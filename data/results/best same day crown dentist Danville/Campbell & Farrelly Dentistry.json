@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Campbell & Farrelly Dentistry",
+    "address": "355 Village Walk Dr, Holly Springs, NC 27540",
+    "latitude": 35.6414609,
+    "longitude": -78.8385521,
+    "rating": 4.8,
+    "ratingCount": 389,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hollyspringsdentist.com/",
+    "phoneNumber": "(919) 567-7484",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/campbell-and-farrelly-dentistry"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoDsRqJl7R_c1ddWcn236xQmblEN3wqiYPHIpTDRIMruqp3A0XvMSQb9NuKxD0ic4qNVab38ZVIv3QqKMfp6PdtPovJvkFoI0tWmeZk79lLGs3g4KJokL3hJ2WTKMrvfEu-7Kp",
+    "cid": "18250872477805502357",
+    "fid": "0x89ac8e1df9f207d3:0xfd481fd2408cdf95",
+    "placeId": "ChIJ0wfy-R2OrIkRld-MQNIfSP0"
+}

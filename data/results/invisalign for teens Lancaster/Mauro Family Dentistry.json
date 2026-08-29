@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Mauro Family Dentistry",
+    "address": "45 Darby Rd # C, Paoli, PA 19301",
+    "latitude": 40.0411728,
+    "longitude": -75.48114369999999,
+    "rating": 5,
+    "ratingCount": 416,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.paolidentistry.com/",
+    "phoneNumber": "(610) 644-6858",
+    "openingHours": {
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM",
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zMVXg02NLZQM7WBlWaRM5A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=247.15958&pitch=0&thumbfov=100",
+    "cid": "7740220425554885547",
+    "fid": "0x89c692d559ef0c19:0x6b6ac977b46bfbab",
+    "placeId": "ChIJGQzvWdWSxokRq_trtHfJams"
+}

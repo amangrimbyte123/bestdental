@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Emergency Dentist of Chicago",
+    "address": "4703 W Lawrence Ave, Chicago, IL 60630",
+    "latitude": 41.9678764,
+    "longitude": -87.7456108,
+    "rating": 4.9,
+    "ratingCount": 178,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "https://emergencydentistchicago.com/",
+    "phoneNumber": "(773) 461-1973",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "Closed",
+        "Tuesday": "Closed",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmP2ee7hrlDPLBOiilKuja3RHh8M6DO8LfhiYgk6CP4TShdBoPUqXfdruC8t635jwumFURd0HN2CQwUvVOjhFQ7FGvFOkvTx9GB8_LZh7gtKExg4GLNV3axPwRlwS8Vz4fBDE__wPgpx8Z6",
+    "cid": "9254818295603693284",
+    "fid": "0x880fcd00656d3dc5:0x806fb834aa3e86e4",
+    "placeId": "ChIJxT1tZQDND4gR5IY-qjS4b4A"
+}

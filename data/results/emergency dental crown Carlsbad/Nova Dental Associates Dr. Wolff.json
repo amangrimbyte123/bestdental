@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Nova Dental Associates Dr. Wolff",
+    "address": "4600 Liberty Ave, Pittsburgh, PA 15224",
+    "latitude": 40.4624629,
+    "longitude": -79.9508432,
+    "rating": 4,
+    "ratingCount": 148,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Anesthesiologist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.nova-dental.com/",
+    "phoneNumber": "(412) 681-9900",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6:30 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGUuA5jVuUyzCnfLo4XtraJXExjhHL__ce2l-MVF-acNuJkFvEYYYe7fhqa9bWBvj2NxrftDss5T8pcIIzI6DPkYqDzKFsibIVl2LkNmTSlhhG25onoLaXxn_37MvSPE7766mO",
+    "cid": "190512628590864692",
+    "fid": "0x8834f247b19da575:0x2a4d639f0626934",
+    "placeId": "ChIJdaWdsUfyNIgRNGli8DnWpAI"
+}

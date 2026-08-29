@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Salt and Smile Dental Co.",
+    "address": "591 Camino De La Reina Ste 412, San Diego, CA 92108",
+    "latitude": 32.7656347,
+    "longitude": -117.1615676,
+    "rating": 4.9,
+    "ratingCount": 312,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://saltandsmile.com/",
+    "phoneNumber": "(619) 220-7475",
+    "openingHours": {
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed"
+    },
+    "bookingLinks": [
+        "https://patient.modento.io/cassell-dentistry/consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgQNv8HfmSWPx9xyT2GehvuqhFj7yT3jlQnp319NIwnEwyEV1s7aOamY5mVmmFS1c0Jk9IOSTkTPFQgkQ9jRdvpkeJGXJ1lHoU-wdvkW6QieflJTyXIq81WK7DeEAjbE6CSCklVrFsm9M",
+    "cid": "9930645570319677922",
+    "fid": "0x80d95525682a97e3:0x89d0bd880935f9e2",
+    "placeId": "ChIJ45cqaCVV2YAR4vk1CYi90Ik"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "Southern Dental Care",
+    "address": "7301 Westbank Expy, Marrero, LA 70072",
+    "latitude": 29.8933143,
+    "longitude": -90.1277716,
+    "rating": 4.9,
+    "ratingCount": 1137,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.southerndentaldds.com/",
+    "phoneNumber": "(504) 347-1014",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.southerndentaldds.com/request-appointment-southern-dental-care-in-marrero-la/",
+        "https://flexbook.me/4b48762e?rwg_token=AE37R_gZR2zgKchgl0doE_J-rUxuJG3frZfCuU1xtviVXA0p0uDMe5K2xuTDVEMsMK5ILI9UzmXadQN8KO1elPxC3kmbGBaqRA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltiNf87ROnzPb0-C9UXMr7rhmjaXcBOg-xMKQc_2cWGfx7lz05NSRGgehOzzAqug1J6s7cX_2RKhc0M0zXelHTsb_icxT7StqDiTUaGZlqRO-wo_BK389ckb76ULb86DegfvxLqQ",
+    "cid": "8624732541480674824",
+    "fid": "0x8620a4976467553d:0x77b1348cf9b52608",
+    "placeId": "ChIJPVVnZJekIIYRCCa1-Yw0sXc"
+}

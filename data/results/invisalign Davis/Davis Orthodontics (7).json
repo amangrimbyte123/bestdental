@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Davis Orthodontics",
+    "address": "111 Powell Mill Rd B, Spartanburg, SC 29301",
+    "latitude": 34.9391136,
+    "longitude": -81.9766159,
+    "rating": 4.9,
+    "ratingCount": 120,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.davisorthodontics.com/location/spartanburg",
+    "phoneNumber": "(864) 576-2828",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://davisorthodontics.com/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyH4xj1VELTxaPrs8we1KHZfscX0UlJwJMnssMOthGJ0W0PJhcDjlM8af2M716KCXnxvM2CGKepJSAMCPUrG2SJjTy08y4LUfa4D7WtjEFbMPS0197OX4vjb0DNOBQkfYTFSA6",
+    "cid": "17016085134731148370",
+    "fid": "0x88579d1cb041acff:0xec25474663747c52",
+    "placeId": "ChIJ_6xBsBydV4gRUnx0Y0ZHJew"
+}

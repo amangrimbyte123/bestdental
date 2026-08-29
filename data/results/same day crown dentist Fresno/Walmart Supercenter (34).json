@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "2793 Taylor Rd Ext, Reynoldsburg, OH 43068",
+    "latitude": 39.9389298,
+    "longitude": -82.7851168,
+    "rating": 3.7,
+    "ratingCount": 6657,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2726-reynoldsburg-oh/?veh=seo_loc",
+    "phoneNumber": "(614) 367-1015",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjjr4YlMqJa59gpbKNkBQwF0sbKLjR_MUE6wsmeYpd2fjrtHiCzQrMdk0d0TFe8u-Qmgvr_bPJtJ2nvMm2LaJkZeIPv-zZmJsZV8RW637yO1EVTHOJ5XlgqtdnnE91OVuPKtXegM7x8OPi",
+    "cid": "17025773510333253085",
+    "fid": "0x883865aef0ebb627:0xec47b2cd1dab45dd",
+    "placeId": "ChIJJ7br8K5lOIgR3UWrHc2yR-w"
+}

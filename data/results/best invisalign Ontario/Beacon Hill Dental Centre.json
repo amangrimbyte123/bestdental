@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Beacon Hill Dental Centre",
+    "address": "2501 Guelph Line, Burlington, ON L7M 2A3, Canada",
+    "latitude": 43.375974799999995,
+    "longitude": -79.836109,
+    "rating": 4.9,
+    "ratingCount": 608,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://beaconhilldentalcentre.ca/",
+    "phoneNumber": "+1 905-336-2496",
+    "openingHours": {
+        "Thursday": "9 AM–6:30 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "7:30 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6:30 PM",
+        "Tuesday": "9 AM–6:30 PM",
+        "Wednesday": "9 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://beaconhilldentalcentre.ca/b/?cc=book"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoavMfP8LK54H_MVlu1_Nff2G5LNGcecnGOp_imKU7uqc5prYouDMG8nODOOMdOTsTgH4lnnw_0ZLckeqZrSiOmXpPM7wdcIodrzdalsES9qpHz8O4jD784zYeSLT0YY1UjLbE8dyvBPA",
+    "cid": "15489240749122454728",
+    "fid": "0x882b622c966bc711:0xd6f4d66553f304c8",
+    "placeId": "ChIJEcdrlixiK4gRyATzU2XW9NY"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Denver Dentistry",
+    "address": "2226 NC-16 Bus, Denver, NC 28037",
+    "latitude": 35.5024124,
+    "longitude": -80.9986108,
+    "rating": 4.9,
+    "ratingCount": 1032,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.denverdentistrync.com/",
+    "phoneNumber": "(704) 489-9100",
+    "openingHours": {
+        "Thursday": "7 AM–2 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/denverdent?rwg_token=AE37R_iuugBfOcgcE4YnHqB4DkoeksUX16iXLHypWdhHdC2oiDSPbC4sfR7c7QR9CCCTSS1i2lyrvV2qxbVMcHyl-v8Kb56V6dmuF3YdOgu_GZzRddgkz6o%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6y53p__HEAnFTmRSrdofdUZ5MZcz_w2ANZyobxG2jMbbpIwnOXbxmxbaB0IgtLlEkdatQCUNEWVglCjbmjSKYpzM5y7_SW5Hosm7jN-LdUoeVjY-wloOQcmZIItyISSW629jsYw",
+    "cid": "12844275039091175795",
+    "fid": "0x8856b21aa5e2dea9:0xb24008189e723173",
+    "placeId": "ChIJqd7ipRqyVogRczFynhgIQLI"
+}

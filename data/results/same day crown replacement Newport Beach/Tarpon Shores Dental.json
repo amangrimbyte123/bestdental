@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Tarpon Shores Dental",
+    "address": "1428 S Tamiami Trl, Sarasota, FL 34239",
+    "latitude": 27.320480699999997,
+    "longitude": -82.53002409999999,
+    "rating": 5,
+    "ratingCount": 581,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://tarponshoresdental.com/",
+    "phoneNumber": "(941) 282-7748",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/divergent-dental?gei=TF0UZuKyAdiHkvQP-P-n0Ag&hl=en-US&lid=109300&rwg_token=AAh05qbt2nfLcIj4MCetWX4jOWiR7Ud2SoKcWhinnj6DtJeBdzgPnMw4tj7OtXOfC-RbEMUjjPI1na_wxRoVczfpHJfwE8jDgg%3D%3D",
+        "https://tarponshoresdental.com/locations/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3zHSkoAQQz27B9CEmtcT43TnVvnqdD9kNvskhUW1AcOYQoEuov-2c5izAkYz7g2Lja0dSzw6St3NOQ9gliLPJAsrhXtA5uLogPYPzp3svjN_vnrfqQaZ72ckftlppKOhkqDqT",
+    "cid": "3537618323218592435",
+    "fid": "0x88c36a91b3c1f9e9:0x3118251f325b72b3",
+    "placeId": "ChIJ6fnBs5Fqw4gRs3JbMh8lGDE"
+}

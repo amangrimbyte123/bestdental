@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "700 James Madison Hwy, Warrenton, VA 20186",
+    "latitude": 38.6972151,
+    "longitude": -77.7899051,
+    "rating": 3.9,
+    "ratingCount": 2071,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2437-warrenton-va/?veh=seo_loc",
+    "phoneNumber": "(540) 341-3568",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPEJrZMp1afzs_Sk_SHV8nGcQzIc74gXPjMxDZnnrcTCzbMr8ArpvryCr97HBgYDs0j5v8-7kyot9kOKodSZ-834EuD1F4VWLedTkDRvnw2Q_nzrWENm7shvdhjt1GNMNqVnaG4CQYrUbO",
+    "cid": "8081209943354439128",
+    "fid": "0x89b67d7455fbcca1:0x702639a09cfef5d8",
+    "placeId": "ChIJocz7VXR9tokR2PX-nKA5JnA"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Island Dental Spa",
+    "address": "3909 E Bay Dr #205, Holmes Beach, FL 34217",
+    "latitude": 27.496177199999998,
+    "longitude": -82.706848,
+    "rating": 4.9,
+    "ratingCount": 131,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.islanddentalspa.com/",
+    "phoneNumber": "(941) 778-2204",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://islanddentalspa.com/contact-page/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsLZIRps1AncHfoykNn3McnL8XjKWsdQF6LDxRYj4cqFigndliRbjTrTiNaitwgT7nMJJ9Wd-BdfDFT4Vk-egpRptE4SKmLUDQCPVG3rtPxt0z32s3g6zyVvzD9do2Saq0cpff",
+    "cid": "11468759171693931587",
+    "fid": "0x88c311b37f25314b:0x9f2937b3db51ec43",
+    "placeId": "ChIJSzElf7MRw4gRQ-xR27M3KZ8"
+}

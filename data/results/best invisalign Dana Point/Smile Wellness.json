@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Smile Wellness",
+    "address": "1080 Stelton Rd Ste 201, Piscataway, NJ 08854",
+    "latitude": 40.5479621,
+    "longitude": -74.4294341,
+    "rating": 5,
+    "ratingCount": 124,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://smilewellnessdental.com/",
+    "phoneNumber": "(732) 572-8888",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilewellnessdental.com/book-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIHxJ1afF-fKBQeh9iKMiyQLIAZrQkgyHD8o2OZJZx3o6EfqJ5v2J_MhbQ0CpH75XSKsp6zhNlWPzHcJkRwWYCSM4GasS_6F26TggkNZ47LTFRKwatgXM_bwnw-XGocxgksC_bm3eIFjnK",
+    "cid": "18233247951780328703",
+    "fid": "0x89c3b872d3efffff:0xfd098268837c34ff",
+    "placeId": "ChIJ___v03K4w4kR_zR8g2iCCf0"
+}

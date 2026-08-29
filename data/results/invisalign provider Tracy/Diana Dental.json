@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Diana Dental",
+    "address": "273 Delrex Blvd, Georgetown, ON L7G 4G4, Canada",
+    "latitude": 43.642675499999996,
+    "longitude": -79.8937636,
+    "rating": 5,
+    "ratingCount": 745,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://dianadental.ca/",
+    "phoneNumber": "+1 905-873-6485",
+    "openingHours": {
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM",
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://can1.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=a3VhOXx4lirEFNY5UmKvW9v67_zLEQnUm1"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xGrYW_n2U26KCMEoKb_4Lg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=194.97552&pitch=0&thumbfov=100",
+    "cid": "17818602630354687143",
+    "fid": "0x882b6d2153b25d21:0xf74864af7021d4a7",
+    "placeId": "ChIJIV2yUyFtK4gRp9QhcK9kSPc"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "12000 Iron Bridge Rd, Chester, VA 23831",
+    "latitude": 37.3502388,
+    "longitude": -77.482924,
+    "rating": 3.9,
+    "ratingCount": 5496,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1524-chester-va/?veh=seo_loc",
+    "phoneNumber": "(804) 768-0060",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkddwowK_gtEZbzWx_zMHBbxcMNKRX_E1ukH8ZOx7-TmH9dYD22tJ2lzPOS5v9xBL4qFiOagjZaTA0_7VnHidMDcEXFwAvheER90MB6ZL7q9oB9BnTs-jyidzhAemEjlcqtRriD",
+    "cid": "7681495473562152161",
+    "fid": "0x89b10a327c95e5af:0x6a9a276f55716ce1",
+    "placeId": "ChIJr-WVfDIKsYkR4WxxVW8nmmo"
+}

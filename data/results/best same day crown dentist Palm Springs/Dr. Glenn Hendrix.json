@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Dr. Glenn Hendrix",
+    "address": "2113 Government St Ste K1, Ocean Springs, MS 39564",
+    "latitude": 30.4141837,
+    "longitude": -88.81480069999999,
+    "rating": 4.6,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "phoneNumber": "(228) 826-3811",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM",
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0oPrdjqOjMuATJYT9i5-RQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=279.177&pitch=0&thumbfov=100",
+    "cid": "12775359263146507240",
+    "fid": "0x889c0990db640001:0xb14b319025d7fbe8",
+    "placeId": "ChIJAQBk25AJnIgR6PvXJZAxS7E"
+}

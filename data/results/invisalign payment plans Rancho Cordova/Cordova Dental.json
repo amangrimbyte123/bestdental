@@ -1,0 +1,34 @@
+{
+    "position": 1,
+    "title": "Cordova Dental",
+    "address": "8333 Cordova Rd, Cordova, TN 38016",
+    "latitude": 35.157306999999996,
+    "longitude": -89.78532799999999,
+    "rating": 4.8,
+    "ratingCount": 281,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center"
+    ],
+    "website": "http://www.cordovadental.com/",
+    "phoneNumber": "(901) 759-0999",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://cordovadental.com/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsrfBbbb7kUK0Xlmr_woWxQOGl3B-oGxv20lPnTO6Rn2sUfV3Wu32keFVbHsTgPi6ssVhuei88DMI4qh54jv9K1US9NgDDeUibDRhFLjeHp_gpTN9C2U24hlheM-IQI2VXE8rIfw",
+    "cid": "32156562797034072",
+    "fid": "0x887f9c3ad41e3ae5:0x723e3936b6fa58",
+    "placeId": "ChIJ5Toe1Dqcf4gRWPq2Njk-cgA"
+}

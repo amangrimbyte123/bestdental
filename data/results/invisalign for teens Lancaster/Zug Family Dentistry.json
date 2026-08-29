@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Zug Family Dentistry",
+    "address": "92 Doe Run Rd, Manheim, PA 17545",
+    "latitude": 40.1705997,
+    "longitude": -76.3832434,
+    "rating": 4.4,
+    "ratingCount": 52,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.zugdental.com/",
+    "phoneNumber": "(717) 665-6040",
+    "openingHours": {
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NjWMrinm-ylPPq-ZpBx23A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=138.49829&pitch=0&thumbfov=100",
+    "cid": "1073568884356631752",
+    "fid": "0x89c61f6f85f50edd:0xee6153659fd4cc8",
+    "placeId": "ChIJ3Q71hW8fxokRyEz9WTYV5g4"
+}

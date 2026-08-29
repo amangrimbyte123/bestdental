@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Petco",
+    "address": "10235 Indianapolis Blvd, Highland, IN 46322",
+    "latitude": 41.528439,
+    "longitude": -87.4689659,
+    "rating": 4.3,
+    "ratingCount": 1458,
+    "type": "Pet store",
+    "types": [
+        "Pet store",
+        "Fish store",
+        "Goldfish store",
+        "Pet supply store",
+        "Reptile store",
+        "Tropical fish store"
+    ],
+    "website": "https://stores.petco.com/in/highland/pet-supplies-highland-in-860.html?utm_source=google&utm_campaign=locallist_860_pcc",
+    "phoneNumber": "(219) 924-9219",
+    "description": "Chain with pet food & supplies such as toys, beds & pet technology products, plus medication.",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "8:30 AM–9:30 PM",
+        "Saturday": "8:30 AM–9:30 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.petco.com/webapp/wcs/stores/servlet/PetcoServicesBookGroomingView?catalogId=10051&langId=-1&storeId=10151&store_number=860&ref=groom-gmb&cm_mmc=GMAPSPET-_-GMB-_-CCY-_-CCO-_-PM-_-AQU-_-NA-_-PM_GMB_Evergreen_InStoreGen_IN_Highland_860-_-GMB-_-MainBookNow"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmptkOd8y4LfraMbv4wETwWIR4f35dwMQAadLgV6_cLUXwvZNqMw8SrM3eBxIxUuZRm5WnSMXv9e7tMS9XPCC_yuiztVt34-d1YnSxPnsysGAUqDQR2lYKF2I66tv_sm_d9cx-O",
+    "cid": "4023807146030741879",
+    "fid": "0x8811e125e2fea447:0x37d76f47bfd73977",
+    "placeId": "ChIJR6T-4iXhEYgRdznXv0dv1zc"
+}

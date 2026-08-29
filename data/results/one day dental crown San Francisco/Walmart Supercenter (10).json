@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "5802 Plaza Canovanas Hwy 3 Int New Rt 66, Canovanas, 00729, Puerto Rico",
+    "latitude": 18.3804393,
+    "longitude": -65.8895177,
+    "rating": 4.5,
+    "ratingCount": 8815,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5802-canovanas-pr?veh=seo_loc",
+    "phoneNumber": "+1 787-957-2700",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6UzF73gRLhxIDm0-RjTg3ci7FVo-ef58_l8K6Pr32iI7wLj3XDDMAen1PoTXelpeXWmzRQt-nASPj5Fki8xvuyo7HzZOggM0A-tdPY9NqpsjvNgmJtOjasSvGgxLNQkeTRjInMw",
+    "cid": "587837725042293899",
+    "fid": "0x8c036054c2821ae7:0x8286b4be2b83c8b",
+    "placeId": "ChIJ5xqCwlRgA4wRizy44ktrKAg"
+}

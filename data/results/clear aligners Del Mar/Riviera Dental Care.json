@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Riviera Dental Care",
+    "address": "7951 Riviera Blvd Suite 102, Miramar, FL 33023",
+    "latitude": 25.974674699999998,
+    "longitude": -80.2450123,
+    "rating": 4.8,
+    "ratingCount": 244,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.rivieradentalmiramar.com/",
+    "phoneNumber": "(954) 404-8057",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.rivieradentalmiramar.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUifPKlKeTZA6BOz7RJ9wqMoj90xdpFBlGQTXQdFpl--7fkn3kdyU46Yk5FPyw892rMlc9JeUlt8jYP-y9cj3o2u0HGraCnLkiBGmglhy8ZJViEqeY5g77_pm1suCBxIlVAfN6nTbMMZNP",
+    "cid": "13021262233923635223",
+    "fid": "0x88d9ae93cf588d29:0xb4b4d1031c3a4817",
+    "placeId": "ChIJKY1Yz5Ou2YgRF0g6HAPRtLQ"
+}

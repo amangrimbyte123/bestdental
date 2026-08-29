@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "2887 S Arlington Rd, Akron, OH 44312",
+    "latitude": 40.9926659,
+    "longitude": -81.4896399,
+    "rating": 3.8,
+    "ratingCount": 8055,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1911-akron-oh/?veh=seo_loc",
+    "phoneNumber": "(330) 645-9556",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsY2cDED2_LzIbkBBpwSZtX203aB7kT3_Y1sSKTNKlTnMRi-7DEQsusL4EV_DfZRQU9hmscl2iIDOjZtvE_vF3apupynRLEh6WgF5h6RrKIef-P3IYtUuov_Jk2x0WNqZ7sKPYSTkygmM",
+    "cid": "5126460337095692431",
+    "fid": "0x88312aec96742e91:0x4724d883f3b7d08f",
+    "placeId": "ChIJkS50luwqMYgRj9C384PYJEc"
+}

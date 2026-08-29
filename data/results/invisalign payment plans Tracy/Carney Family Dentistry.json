@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Carney Family Dentistry",
+    "address": "100 Avalon Ct A, Brandon, MS 39047",
+    "latitude": 32.3746164,
+    "longitude": -90.04634349999999,
+    "rating": 5,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.carneyfamilydentistry.com/",
+    "phoneNumber": "(601) 992-3351",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.carneyfamilydentistry.com/schedule-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzlMNmAWoKIvgh9hOK1rIIS4bLLd1m2N7C20uM2pEKygAKWWdx8VcVQ-9qpRuCnmPOF3wjqfqlqxcahT_V58mPSNvjdIEPlR5oqCmT0vv2vpn2hqBD4BjyBYBN72-Cu8Jcs5N0cg",
+    "cid": "7894576024059321671",
+    "fid": "0x8629d4dcc9af08bb:0x6d8f2b110e5f1d47",
+    "placeId": "ChIJuwivydzUKYYRRx1fDhErj20"
+}

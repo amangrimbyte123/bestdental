@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Spygold",
+    "address": "451 10th Ave, New York, NY 10018",
+    "latitude": 40.7556046,
+    "longitude": -73.99868579999999,
+    "rating": 4.4,
+    "ratingCount": 79,
+    "priceLevel": "$30–50",
+    "type": "Cocktail bar",
+    "types": [
+        "Cocktail bar",
+        "Bar",
+        "Event venue"
+    ],
+    "website": "https://www.spygoldnyc.com/",
+    "phoneNumber": "(347) 252-4012",
+    "openingHours": {
+        "Thursday": "5–10 PM",
+        "Friday": "5–11 PM",
+        "Saturday": "5–11 PM",
+        "Sunday": "Closed",
+        "Monday": "5–10 PM",
+        "Tuesday": "5–10 PM",
+        "Wednesday": "5–10 PM"
+    },
+    "bookingLinks": [
+        "https://resy.com/cities/new-york-ny/venues/spygold?rwg_token=AE37R_iEWp8PM8r72iNBBbG4Z4VVB1zd8WtnZLw9TZRdt3QvHBif1bDAqC7di9LtysENpcnu3TxsYur6_XAk-OxNQnJ8IJg2BCtqyPcRdkWHpqH-HNHwdp0%3D",
+        "https://www.google.com/maps/reserve/v/dine/c/3dYzr69P3kE?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqoSTlpywJ90mS2y8gnj2B6St9GfZ9HFIyieQSpfestnYIcH1HoUZbEowJf9GA39eAf4mJODKMbdQ1j9YnFQtC4udqGxwVawDb8Job0ca2dlawWrpAi-JVHFHZOjKJ7GUbtoTn",
+    "cid": "18361012670383508824",
+    "fid": "0x89c2596b63759a71:0xfecf6bbe2ea7cd58",
+    "placeId": "ChIJcZp1Y2tZwokRWM2nLr5rz_4"
+}

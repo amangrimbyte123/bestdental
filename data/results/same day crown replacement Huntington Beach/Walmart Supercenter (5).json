@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "965 Broadhollow Rd, Farmingdale, NY 11735",
+    "latitude": 40.7266578,
+    "longitude": -73.4207,
+    "rating": 4,
+    "ratingCount": 8832,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5295-farmingdale-ny/?veh=seo_loc",
+    "phoneNumber": "(631) 752-8768",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfKsRNESHIJcyk26Ep1Y9Ho2W219AiEniAybMJ6-z68s_1XMhb89pyg3VZ0IfEUfMq53aNnQuafYUFzZhVlVbOvXNgfAcFfvgxFDukP8f9rxSticsMFWovQiLHNSTNBgJZ3dIp2Yopz_1R",
+    "cid": "16523309971113937178",
+    "fid": "0x89e82ae0c8c7d119:0xe54e96dfddea891a",
+    "placeId": "ChIJGdHHyOAq6IkRGonq3d-WTuU"
+}

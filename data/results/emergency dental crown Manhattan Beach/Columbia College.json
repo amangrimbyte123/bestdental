@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Columbia College",
+    "address": "1130 Amsterdam Ave, New York, NY 10027",
+    "latitude": 40.8067968,
+    "longitude": -73.9616628,
+    "rating": 4.5,
+    "ratingCount": 51,
+    "type": "College",
+    "types": [
+        "College"
+    ],
+    "website": "http://www.college.columbia.edu/",
+    "phoneNumber": "(212) 854-2441",
+    "openingHours": {
+        "Thursday": "7:30 AM–8 PM",
+        "Friday": "7:30 AM–8 PM",
+        "Saturday": "7:30 AM–8 PM",
+        "Sunday": "7:30 AM–8 PM",
+        "Monday": "7:30 AM–8 PM",
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "7:30 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJDmekuC-ZQytp64Qw1hPxM6mvi9WQuL-xjgAe8BCULTIaJFr_ypOpDmuOQhnEFLOZn3xVfcnop5O2kEy1E6KSMc3MBNtdqYe2HNGKIWng9VvVogg40W48amPrTtZiSHwMeDA29Q",
+    "cid": "1752467896300184004",
+    "fid": "0x89c2f63e709ae301:0x18520444473fa1c4",
+    "placeId": "ChIJAeOacD72wokRxKE_R0QEUhg"
+}

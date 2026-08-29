@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2355 US-1, St. Augustine, FL 32086",
+    "latitude": 29.8562254,
+    "longitude": -81.3251688,
+    "rating": 3.7,
+    "ratingCount": 7577,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/579-st-augustine-fl/?veh=seo_loc",
+    "phoneNumber": "(904) 797-3309",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYPH2pgzMNq_QzzC9OfE-QAnZzybcsTkfvQm-JgrpYBQ_iru30J1BTaKri65Qu_iBBTSVHyy_wjh6yNEch3dKmbSP7J7agPRUhdeTDQ1DIOXYbKHJk_0Pz2nroBazqbMEilU_KVoewNKGY",
+    "cid": "6878345218091570620",
+    "fid": "0x88e69d3ee7cbc131:0x5f74ca8866dad5bc",
+    "placeId": "ChIJMcHL5z6d5ogRvNXaZojKdF8"
+}

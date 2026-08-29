@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "WCB Nova Scotia",
+    "address": "137 Venture Run #200, Dartmouth, NS B3B 0L9, Canada",
+    "latitude": 44.7051452,
+    "longitude": -63.5881866,
+    "rating": 3,
+    "ratingCount": 108,
+    "type": "Insurance company",
+    "types": [
+        "Insurance company",
+        "Occupational safety and health"
+    ],
+    "website": "https://wcb.ns.ca/",
+    "phoneNumber": "(800) 870-3331",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "cid": "2748229269502763230",
+    "fid": "0x4b5a22374013ec2f:0x2623abf5ba0b20de",
+    "placeId": "ChIJL-wTQDciWksR3iALuvWrIyY"
+}

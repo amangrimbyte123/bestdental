@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Nelson Orthodontics",
+    "address": "10940 Raven Ridge Rd Ste 204, Raleigh, NC 27614",
+    "latitude": 35.9077676,
+    "longitude": -78.5899548,
+    "rating": 4.7,
+    "ratingCount": 127,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://nelsonorthodontics.com/",
+    "phoneNumber": "(919) 845-2900",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nelsonorthodontics.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRCJhufFZLakQwY2Vu27EctmZjW4vo7zqVDo0FZZwfX0cWoy67zASY89_KtsDscIjHSRZxZWAn0boB__XeFutbSzc5nvsPmdNON7O1qIdzU7OONEgRdnvOUuuOR3u5_RY7xZo",
+    "cid": "15543794763332930300",
+    "fid": "0x89ac576a1f09704b:0xd7b6a6fb92094afc",
+    "placeId": "ChIJS3AJH2pXrIkR_EoJkvumttc"
+}

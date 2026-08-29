@@ -1,0 +1,39 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "900 South, 900 IL-83, Villa Park, IL 60181",
+    "latitude": 41.8717928,
+    "longitude": -87.96278029999999,
+    "rating": 3.9,
+    "ratingCount": 5793,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Convenience store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Supermarket",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1737-villa-park-il/?veh=seo_loc",
+    "phoneNumber": "(630) 530-2550",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBNdLOmotQvvXZF-H_4QqE6rnOzJvEGYBB-wat9qQLOPMeRiTAcIrfW7DT67v-xzRC8w56K4-Q6N60dYJMAUJAvwR8QhHMFuSF224Qw2ytADWKjUrKXLIXQ0iEVMSvqeDVgGR8",
+    "cid": "6679535531287241545",
+    "fid": "0x880e4cef15751555:0x5cb27a2d0ef9e349",
+    "placeId": "ChIJVRV1Fe9MDogRSeP5Di16slw"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "3701 Broadway St, Quincy, IL 62305",
+    "latitude": 39.936382699999996,
+    "longitude": -91.3563112,
+    "rating": 3.8,
+    "ratingCount": 119,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/quincy/2896",
+    "phoneNumber": "(217) 506-3307",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhtLJnQ8QklHwwQuA2PAgIWCyZrQrq7Z-OyXCmFiENjKjnS4aBFHGBSrR1_-W4xhJecNWsruuLtx52JoAs2NKeBTGGxXK1PwSitEJk-5i3W-fHDs5IQgO0HWrRvQQdeGi3eylt",
+    "cid": "13700924851015192838",
+    "fid": "0x87ddf9b661b851eb:0xbe23768fb7151106",
+    "placeId": "ChIJ61G4Ybb53YcRBhEVt492I74"
+}

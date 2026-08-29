@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "970 Gehringer Dr, Fowlerville, MI 48836",
+    "latitude": 42.648153699999995,
+    "longitude": -84.07712959999999,
+    "rating": 3.8,
+    "ratingCount": 2343,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4540-fowlerville-mi/?veh=seo_loc",
+    "phoneNumber": "(517) 223-8605",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkuSkO40IdDL6QYb6SXDZh10bD5zVPhOBgUe1Jo2f2fV7lMF7XTxU_yEvlOh08wn5rvreoVAqsf4v5wyXA3jVlOz8R3Qc36k4H4KtmC_26IrlLJwKrCXU0uM7StqCFZfV-qijU",
+    "cid": "15771510983800915399",
+    "fid": "0x88233c95cdf3c385:0xdadfa9adc0a005c7",
+    "placeId": "ChIJhcPzzZU8I4gRxwWgwK2p39o"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Delray Beach Smile Design",
+    "address": "16244 S Military Trl STE 170, Delray Beach, FL 33484",
+    "latitude": 26.4357106,
+    "longitude": -80.12174949999999,
+    "rating": 4.8,
+    "ratingCount": 140,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.delraybeachsmiledesign.com/",
+    "phoneNumber": "(561) 404-4804",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "9 AM–9 PM",
+        "Sunday": "9 AM–9 PM",
+        "Monday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC64000000021958&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4IkpAor7eo8DPSbN9AJOaKrSQqy7HPdnPcqDjLQ_95XvTjkKSAkhlzBSZdsR5t_9rjzTZ9eE4Lo6OQcnJfvGlSzJMex1OP_vmNQtbt5xrVcvYWecUk3xXxX2gujFi1fl7_zRP_w",
+    "cid": "5848926053008107513",
+    "fid": "0x88d91f7149304e57:0x512b8f419b1367f9",
+    "placeId": "ChIJV04wSXEf2YgR-WcTm0GPK1E"
+}

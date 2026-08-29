@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Midwestern University",
+    "address": "555 31st St, Downers Grove, IL 60515",
+    "latitude": 41.8280186,
+    "longitude": -87.9993831,
+    "rating": 4.1,
+    "ratingCount": 77,
+    "type": "Private university",
+    "types": [
+        "Private university",
+        "Graduate school",
+        "Medical school",
+        "University"
+    ],
+    "website": "https://www.midwestern.edu/",
+    "phoneNumber": "(630) 971-6080",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKK0oXmhMSS5LA6KlQFgeKe9fBmbsjAfW6QqFpXlBQd4GD8vYfClhOqjmwYLcTKdbwK_TiP07jt7DsCtLYGM4aQBRHxpTWZVGAujxh0mXc-M5Jv2d1u_o2hta2UbQeqnaPPbtetuF41jY",
+    "cid": "15850281193655496755",
+    "fid": "0x880e4de509dd0c51:0xdbf782c469e3f033",
+    "placeId": "ChIJUQzdCeVNDogRM_DjacSC99s"
+}

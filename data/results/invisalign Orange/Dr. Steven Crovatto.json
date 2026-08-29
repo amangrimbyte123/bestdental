@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Dr. Steven Crovatto",
+    "address": "105 Foxridge Rd, Orange Park, FL 32065",
+    "latitude": 30.1465353,
+    "longitude": -81.76206739999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.crovattoandedwards.com/cosmetic-dentistry.html",
+    "phoneNumber": "(904) 272-1009",
+    "openingHours": {
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BHy6fxfU0R2u_a_TacxicA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=265.42892&pitch=0&thumbfov=100",
+    "cid": "1168077422058182797",
+    "fid": "0x88e5c46934440001:0x1035d83a03ee988d",
+    "placeId": "ChIJAQBENGnE5YgRjZjuAzrYNRA"
+}

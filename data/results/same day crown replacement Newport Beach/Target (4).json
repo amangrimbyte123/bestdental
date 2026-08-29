@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "1245 N Military Hwy, Norfolk, VA 23502",
+    "latitude": 36.8655714,
+    "longitude": -76.21296629999999,
+    "rating": 4.1,
+    "ratingCount": 1111,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/norfolk/1048",
+    "phoneNumber": "(757) 461-9369",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_Qmh_yHdWIrEJXcnsw3QyJ81BRu36_aY69MOU1URMTMlfKbzOUbCq28xCrk0BBonlrfFmPlB1lrLeD8-mBu-g5-ClhgoEyBAyX8NGNno0HiEIvfWiQgSaq1iIjsU7vXnRiQjOm7Uh2TU",
+    "cid": "14528547973263169186",
+    "fid": "0x89ba965af9a2ebcb:0xc99fc567f89296a2",
+    "placeId": "ChIJy-ui-VqWuokRopaS-GfFn8k"
+}

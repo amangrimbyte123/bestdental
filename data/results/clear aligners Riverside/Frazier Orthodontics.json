@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Frazier Orthodontics",
+    "address": "1340 SC-14, Simpsonville, SC 29681",
+    "latitude": 34.791340399999996,
+    "longitude": -82.25684439999999,
+    "rating": 5,
+    "ratingCount": 356,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://frazierortho.com/",
+    "phoneNumber": "(864) 686-6202",
+    "openingHours": {
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://frazierortho.com/schedule-a-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLy303Ia9coOp5X1KsQk21Q5ZNcOAXWNUFXesDtdKgwnoKbOWORem1D3ExmeVliMw-wxglccuqCrlHuiiM1Y8_gh0Jd3R8mdgu5L6G6S408N8ymeSiihM3u9CtzK5fETyTmfENZ_dsO3Lz",
+    "cid": "231980920292184597",
+    "fid": "0x885827d0db5b5079:0x338296afcaf1215",
+    "placeId": "ChIJeVBb29AnWIgRFRKv_GopOAM"
+}

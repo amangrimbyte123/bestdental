@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Blair Dental",
+    "address": "10218 Chestnut Plaza Dr, Fort Wayne, IN 46814",
+    "latitude": 41.076556599999996,
+    "longitude": -85.2755414,
+    "rating": 5,
+    "ratingCount": 111,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency care service",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://blairdental.com/",
+    "phoneNumber": "(260) 616-1003",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://blairdental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzM-02F1FyRg7rMCPHYggh6hrxZ9ClHA_hidT-Fp9jbHC3qNtdNh03SiHIFkCReDjiKWkASnXJMwHm6FpTASzSYDPpsYRxBsnfeWd4bjSmV8W_gEL6ryJKZopAPi9CsqBJ0FXv9MNS3RDT",
+    "cid": "2682985822921843174",
+    "fid": "0x8815ddd70edee2b9:0x253be16410aa61e6",
+    "placeId": "ChIJueLeDtfdFYgR5mGqEGThOyU"
+}

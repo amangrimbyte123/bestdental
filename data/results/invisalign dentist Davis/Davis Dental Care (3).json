@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Davis Dental Care",
+    "address": "606 Spring St, Macon, GA 31201",
+    "latitude": 32.8363957,
+    "longitude": -83.63577389999999,
+    "rating": 4.9,
+    "ratingCount": 196,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.davisdentalcarega.com/",
+    "phoneNumber": "(478) 746-4578",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–1 PM, 2–5 PM",
+        "Tuesday": "8:30 AM–1 PM, 2–5 PM",
+        "Wednesday": "8:30 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.davisdentalcarega.com/dentist-macon.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkdUXklYjGm_fFPfgeGlRZEKbdIqt6nS4o4z7b1aMRyK5uR1YniUyAP-wWJxs7ztdLyTatWGoe__FwGViNml6P4ghXMAmyZnbHPdUJlBsdDrroVmbZdt-bpmOvRp1XDxxkj_uA",
+    "cid": "6682736805577138194",
+    "fid": "0x88f3fe8797a6babb:0x5cbdd9b7cfdaa012",
+    "placeId": "ChIJu7qml4f-84gREqDaz7fZvVw"
+}

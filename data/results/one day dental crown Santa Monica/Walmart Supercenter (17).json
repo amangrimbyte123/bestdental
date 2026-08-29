@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "850 County Rd E E, Vadnais Heights, MN 55127",
+    "latitude": 45.0491439,
+    "longitude": -93.0644114,
+    "rating": 3.6,
+    "ratingCount": 5943,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2087-vadnais-heights-mn/?veh=seo_loc",
+    "phoneNumber": "(651) 486-7001",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqrANiUvyfLN2_1oPI-ocd7gjfFAZy4z3SixLy8sOGeP0_gR_p_HDr2i1NBjWyREB1ZhciIpZxXHHSHYN_3Gyg6v3Ml5-lt36gNGzAwu2xoFv6BWrSbJ1ubg35wFh1i5NXG1o",
+    "cid": "11676854665382687895",
+    "fid": "0x52b2d68b837f9211:0xa20c857397ff7497",
+    "placeId": "ChIJEZJ_g4vWslIRl3T_l3OFDKI"
+}

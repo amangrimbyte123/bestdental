@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "344 Loudon Rd, Concord, NH 03301",
+    "latitude": 43.227332499999996,
+    "longitude": -71.4800034,
+    "rating": 3.8,
+    "ratingCount": 4541,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2055-concord-nh/?veh=seo_loc",
+    "phoneNumber": "(603) 226-9312",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNUY50mVcvdLncTyBZ-3r_8tHMKZ0hjIt7ZYWFocwRYYPx6u0QOUKtHf5HHGvciZYMJxoczFfQCf_T8I54249fVnIRtUvUYH71c_raHeMHB4fxEGUwpTkt3Yb2alB1hIsjhE0c",
+    "cid": "16181903615277403784",
+    "fid": "0x89e26bd9071606e7:0xe091ab9a4a380e88",
+    "placeId": "ChIJ5wYWB9lr4okRiA44SpqrkeA"
+}

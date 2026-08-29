@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Dental Esthetics Studio",
+    "address": "855 Juniper St NE, Atlanta, GA 30308",
+    "latitude": 33.7780667,
+    "longitude": -84.382662,
+    "rating": 4.9,
+    "ratingCount": 661,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://www.dentalestheticsstudio.com/",
+    "phoneNumber": "(678) 661-5299",
+    "openingHours": {
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM",
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.doctible.com/providers/book_online/dental-esthetics-studio-midtown-dental-esthetics-studio-midtown-atlanta-ga"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnH1NJSZM1z6lqPFUf2elhA3IjFLxUIMcFXT8cPpFOeewoDacygGXNLLK2cBbVvFce2GgwJZaPohgahmt78fv89NSId8TuYePEOOrL4D08E-DbmsOlANb_13zEp84Oc-8XETw_N",
+    "cid": "4374867856468397892",
+    "fid": "0x88f505174f514677:0x3cb6a722ec12cf44",
+    "placeId": "ChIJd0ZRTxcF9YgRRM8S7CKntjw"
+}

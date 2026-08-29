@@ -1,0 +1,39 @@
+{
+    "position": 4,
+    "title": "The Richmond Dental Centre",
+    "address": "294 Richmond St E #101, Toronto, ON M5A 1P5, Canada",
+    "latitude": 43.6534659,
+    "longitude": -79.3692817,
+    "rating": 4.9,
+    "ratingCount": 1275,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.therichmonddentalcentre.com/",
+    "phoneNumber": "+1 416-214-0508",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://can2.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=MViPwXe678Cpnb1xe9urHjCG_EtU6Bv1F"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpy8YALXNEwzryPStdXTeFqGIRIrzPqaUJMYIKOORv1QvxMgqMc5TasOmXNEiyeixV6qbsOgZCn1VEXyXttVs3jU17yVaou4i1kARc2WooATy21wNXHc-3Uh0dTks9cXYjDhw",
+    "cid": "17929780688762978477",
+    "fid": "0x89d4cb375989d7d9:0xf8d3608a566040ad",
+    "placeId": "ChIJ2deJWTfL1IkRrUBgVopg0_g"
+}

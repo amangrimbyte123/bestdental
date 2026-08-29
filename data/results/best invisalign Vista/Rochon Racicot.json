@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Rochon Racicot",
+    "address": "381 Kent St, Ottawa, ON K2P 2A8, Canada",
+    "latitude": 45.412775499999995,
+    "longitude": -75.69689559999999,
+    "rating": 4.5,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.downtownottawasmiles.com/",
+    "phoneNumber": "+1 613-235-4211",
+    "openingHours": {
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM",
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X09mRXKw_v_v0PXKmyI7cQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=64.21263&pitch=0&thumbfov=100",
+    "cid": "4142633217090582462",
+    "fid": "0x4cce05b112f3adab:0x397d96f65b6af7be",
+    "placeId": "ChIJq63zErEFzkwRvvdqW_aWfTk"
+}

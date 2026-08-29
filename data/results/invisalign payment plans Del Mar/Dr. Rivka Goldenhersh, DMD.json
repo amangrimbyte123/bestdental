@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Dr. Rivka Goldenhersh, DMD",
+    "address": "620A N McKnight Rd #2a, Olivette, MO 63132",
+    "latitude": 38.6614132,
+    "longitude": -90.3564121,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Denture care center"
+    ],
+    "website": "https://www.delmarfamilydental.com/",
+    "phoneNumber": "(314) 432-5988",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFUuwaTKXxUyqYhOvuG8D7LACSmw-Fhpf7XjnjkhLFMewWljtK11lgyNftSAxnZXRTSvAVZtFEYPhJjKJzb4wcFsfGLxQxwIs4EXLkJh394rzv3Gr7TDzovK8GHaqN44L73kxq",
+    "cid": "7262497514052163020",
+    "fid": "0x87df34d4dbe82b09:0x64c99302bb3c95cc",
+    "placeId": "ChIJCSvo29Q034cRzJU8uwKTyWQ"
+}

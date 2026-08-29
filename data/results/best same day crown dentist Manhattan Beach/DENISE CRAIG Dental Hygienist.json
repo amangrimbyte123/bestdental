@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "DENISE CRAIG Dental Hygienist",
+    "address": "488 Madison Ave #1712, New York, NY 10022",
+    "latitude": 40.7588851,
+    "longitude": -73.9751898,
+    "rating": 5,
+    "ratingCount": 153,
+    "type": "Dental hygienist",
+    "types": [
+        "Dental hygienist"
+    ],
+    "phoneNumber": "(917) 848-0529",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaHs8oSa6CXBMzWnF3XaOfB5uJtG6iefISAzGH6xFo3pT75T5CefsbIVNw9ZGKzMfhCPzTAyBJqUYoetH9Pn7aIXSJnuIGF6BiUp2ypg9vrRHiMJSMzYtYLVgwnAVtGaaK9xA",
+    "cid": "11820354903629132919",
+    "fid": "0x89c258e16abbf45b:0xa40a56286ddc7477",
+    "placeId": "ChIJW_S7auFYwokRd3TcbShWCqQ"
+}

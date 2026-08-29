@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Spring Lake Dental Group",
+    "address": "103 Superior Dr, Spring Lake, NC 28390",
+    "latitude": 35.1782397,
+    "longitude": -78.9843503,
+    "rating": 4.8,
+    "ratingCount": 933,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental radiology",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.springlakedental.com/",
+    "phoneNumber": "(910) 497-3200",
+    "openingHours": {
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM",
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.springlakedental.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_B92rn5TRbB7jq6fx-q5NoKzTWj_q57n6GI_7mKoPkIzw5PbOKadiGpQPJiNvi_2iwaqrQJKFsU1iPzHSYEIk4LbA9SVSwfhqqMeN0_kEz1vW_VzZuWmLbpuvtNh8mhldc-2b",
+    "cid": "3188049591974686347",
+    "fid": "0x89ab690b8f876719:0x2c3e3a367ffaee8b",
+    "placeId": "ChIJGWeHjwtpq4kRi-76fzY6Piw"
+}

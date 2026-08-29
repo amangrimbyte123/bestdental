@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Rubin Orthodontics",
+    "address": "8-33 Central Ave, Far Rockaway, NY 11691",
+    "latitude": 40.609731499999995,
+    "longitude": -73.7449759,
+    "rating": 4.9,
+    "ratingCount": 272,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.drrubinortho.com/",
+    "phoneNumber": "(718) 868-1497",
+    "openingHours": {
+        "Thursday": "10:30 AM–6 PM",
+        "Friday": "10:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "10:30 AM–7 PM",
+        "Wednesday": "10:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXU7twLZWddGJAAdusoLAQE3qpBJCQFtcsaVnn4jEo6Ujln1ok5dIFme_JyLv_SEJ8eNQ43uYlRnrCJOpv5NrAdB-UQeIvWTYijDNPDbH9gdX-4_TxWY2C_4SV4blZ8978rL4",
+    "cid": "7596803250720706096",
+    "fid": "0x89c265fcfe7b2507:0x696d444e93bd8e30",
+    "placeId": "ChIJByV7_vxlwokRMI69k05EbWk"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "JGBoss Dental Care",
+    "address": "8441 Heritage Green Way, Bradenton, FL 34212",
+    "latitude": 27.4884049,
+    "longitude": -82.4559871,
+    "rating": 4.9,
+    "ratingCount": 79,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.jgbossdental.com/",
+    "phoneNumber": "(941) 741-8888",
+    "openingHours": {
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7tPV0VjPVZRrTVAa7w6hsDYt9fw4DDVJOoj3k6AZYs7n_0pAa9DgJNaeTZHQta0xBaShwnU_0RavE8eajP2YBshPqlPl0TrhG3fZ-OTeCI48WbdyZDt8unBe3l87c-PSfzxil",
+    "cid": "15085982389259936128",
+    "fid": "0x88c33bd3fbddcc6b:0xd15c2d0dd7a32180",
+    "placeId": "ChIJa8zd-9M7w4gRgCGj1w0tXNE"
+}

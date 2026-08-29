@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "2592 N Columbia St, Milledgeville, GA 31061",
+    "latitude": 33.117157899999995,
+    "longitude": -83.2656118,
+    "rating": 4,
+    "ratingCount": 3519,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1121-milledgeville-ga/?veh=seo_loc",
+    "phoneNumber": "(478) 453-0667",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4cL4lX8k9uMQQI4SAeJHxaijZomjhXTLQunvlOelY6WrLvxxYuKXg-5Fl7ThcgwmI-3A_d4XT8RXnEsTryIHOjqErz_o0N_KoxhgArBwjZCdJBs-Av17fZZUb_CQbcUqfx4H_",
+    "cid": "13298668654973162591",
+    "fid": "0x88f6b862f116a1bb:0xb88e5caead4c145f",
+    "placeId": "ChIJu6EW8WK49ogRXxRMra5cjrg"
+}

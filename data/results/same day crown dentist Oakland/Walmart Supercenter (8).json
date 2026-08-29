@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "7900 W McNab Rd, North Lauderdale, FL 33068",
+    "latitude": 26.2052519,
+    "longitude": -80.2297667,
+    "rating": 4.1,
+    "ratingCount": 7390,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1851-north-lauderdale-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 726-3388",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmf6ak67YHKa8DBnGgTgC7--Qm8gL62CjZqZvwEu0ePmMG0uUQqQVJR8cuCabgZwKFWYH8IeEvLUyOi6SQsvjiHX_Qrrn-FehHZfiFLizl6VJUWukfd-2h5cknnYH26zFJ7oV-5",
+    "cid": "17409253116798457399",
+    "fid": "0x88d905b4c2e1c873:0xf19a1778b7a25637",
+    "placeId": "ChIJc8jhwrQF2YgRN1ait3gXmvE"
+}

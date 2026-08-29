@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "15885 SW 88th St, Miami, FL 33196",
+    "latitude": 25.6853242,
+    "longitude": -80.4488191,
+    "rating": 4.3,
+    "ratingCount": 11335,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1680-kendall-fl/?veh=seo_loc",
+    "phoneNumber": "(305) 383-3611",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmMaoiv_FCB7iZfeFLqdSdBUpMJHz-v5TkEvsO7UPyg3MFAAvze8R9X-G5-0umTdp7g4sDo4wH0Mav2NqbsdIiGSBnlVkhILQM_4eh0Y4XaT8SN71aLyUH6RFcUWaCuvSBt1UE",
+    "cid": "17384398491054308633",
+    "fid": "0x88d9c0e0acec9817:0xf141ca523520fd19",
+    "placeId": "ChIJF5jsrODA2YgRGf0gNVLKQfE"
+}

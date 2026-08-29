@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "2500 W Broward Blvd, Fort Lauderdale, FL 33312",
+    "latitude": 26.119425,
+    "longitude": -80.1752605,
+    "rating": 3.9,
+    "ratingCount": 12483,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2946-fort-lauderdale-fl/?veh=seo_loc",
+    "phoneNumber": "(954) 453-6538",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnY7xm3JRTaCpRzvzs7obBcoJ5D2ImdL0xUQ33L8ydcDLn-ZJlAZ3co1pMXd5zxRCSrmLQqV1lwIvegc6HuBhfjJgqE4lyGOlCJ4cXN22MluZIWWuDp83yLak0rvn8bzHQzjFtX-EH6AU7s",
+    "cid": "16622688920120171414",
+    "fid": "0x88d900e460eefd55:0xe6afa78087959b96",
+    "placeId": "ChIJVf3uYOQA2YgRlpuVh4Cnr-Y"
+}

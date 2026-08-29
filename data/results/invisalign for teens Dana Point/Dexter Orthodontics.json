@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Dexter Orthodontics",
+    "address": "7200 Dan Hoey Rd Ste B, Dexter, MI 48130",
+    "latitude": 42.327568,
+    "longitude": -83.8741455,
+    "rating": 5,
+    "ratingCount": 582,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://dexterortho.com/",
+    "phoneNumber": "(734) 426-5220",
+    "openingHours": {
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM",
+        "Tuesday": "8:30 AM–4 PM",
+        "Wednesday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://dexterortho.com/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6wbTB_0-3CFeXQfGTwOBf6onYXi6PIsOkQz5ZcFMbND6DVGt6y5I7e-12GGdxsPwRsRL8ifG5nT6daEgKYELW1pvncvjbpyIaaboIQrjhS_guKEwgzuFtKguGsfoXk1UWy685",
+    "cid": "17937622961301579096",
+    "fid": "0x883cb438b50832df:0xf8ef3d0bb3456558",
+    "placeId": "ChIJ3zIItTi0PIgRWGVFsws97_g"
+}

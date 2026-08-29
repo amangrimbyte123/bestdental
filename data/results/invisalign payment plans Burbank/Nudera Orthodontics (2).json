@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Nudera Orthodontics",
+    "address": "7310 W North Ave Ste 2A, Elmwood Park, IL 60707",
+    "latitude": 41.9090199,
+    "longitude": -87.8089578,
+    "rating": 4.5,
+    "ratingCount": 23,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.nuderaorthodontics.com/",
+    "phoneNumber": "(708) 456-5454",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "12–7 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6jDCIBvboYycVKLwWh66vwP7CR3JGbJXWpm99r6vfqvFmVUbBa-pKG4i91ulvNJVWjbAJm1-5RxDSSOr5m94QI_lel0cXDBGspulkhMYxxw26_jcPLhCuL_2yyCJp8sAAUUH-",
+    "cid": "6418451965733293120",
+    "fid": "0x880fcb2588fe8123:0x5912ec0e7170cc40",
+    "placeId": "ChIJI4H-iCXLD4gRQMxwcQ7sElk"
+}

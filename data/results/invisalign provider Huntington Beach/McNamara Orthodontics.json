@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "McNamara Orthodontics",
+    "address": "321 N Ingalls St, Ann Arbor, MI 48104",
+    "latitude": 42.2837824,
+    "longitude": -83.7388653,
+    "rating": 4.9,
+    "ratingCount": 200,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://mcnamaraorthodontics.com/",
+    "phoneNumber": "(734) 668-8288",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mcnamaraorthodontics.com/locations/office-information/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn97Q8X1fvBIZY40E_Da7p2kU_J0m0V-FvzxgGHbLIHg9kz8uTB6L-_iQ_lvYKleObFRqaiGVQ3HyrIxlEF2MzGyO93OQm5_DJSSxuoXqwf_0daCLSqTwBm4Y8Peb_Yp5ezctC_8Q",
+    "cid": "8766973055465774827",
+    "fid": "0x883cae6a8a91abf1:0x79aa8b8b66755eeb",
+    "placeId": "ChIJ8auRimquPIgR6151ZouLqnk"
+}

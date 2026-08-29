@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1601 18th Ave, Silvis, IL 61282",
+    "latitude": 41.4942941,
+    "longitude": -90.4022801,
+    "rating": 3.9,
+    "ratingCount": 3097,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4511-silvis-il/?veh=seo_loc",
+    "phoneNumber": "(309) 796-3526",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsSE_a0kaGoJv20nmKeH8ti1NMQf0aoEElyFI0L6qgClKuueB0W3orfn-QqlHZa4Ti8gWLvZJw3YPPgHdsr8ZzEdOvBgctF091sf9yBqiGAM40wLQEVnj6-epZ2gXjSuFva29LEg",
+    "cid": "15410922666454707870",
+    "fid": "0x87e23bba0d22e577:0xd5de9883bb0c6e9e",
+    "placeId": "ChIJd-UiDbo74ocRnm4Mu4OY3tU"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Target",
+    "address": "1188 W Boughton Rd, Bolingbrook, IL 60440",
+    "latitude": 41.7052246,
+    "longitude": -88.12212219999999,
+    "rating": 4,
+    "ratingCount": 491,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bolingbrook/867",
+    "phoneNumber": "(630) 378-5544",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM",
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1975dqBUXZ-JQDq1BKxIXFizg_E166QnngwWOioLQxpqJN9uLtd5Fv9Ribj08GOUzhn9v41q-zwRXM246E0Vu1ff2o5Yur3-u3Rf4sPVwylexe1cYheMv4dVFJ7eWsrtmSTVdyQ",
+    "cid": "11670763412632257642",
+    "fid": "0x880e59079d9c50a3:0xa1f6e17d4b92446a",
+    "placeId": "ChIJo1CcnQdZDogRakSSS33h9qE"
+}

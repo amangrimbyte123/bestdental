@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "19301 Cantrell Rd, Little Rock, AR 72223",
+    "latitude": 34.8095236,
+    "longitude": -92.4866447,
+    "rating": 4,
+    "ratingCount": 2223,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5244-little-rock-ar/?veh=seo_loc",
+    "phoneNumber": "(501) 868-4659",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLNp7ggjGs4mqO-vaLslBVPmKm2KfFWIKG2uoqEhGRBLLSbxDFRuR_lXy7k089rGPXtjzGKeQRE_mrHZisPUt6ZV43ONqo8BfQVA2xHWz7ET0pJvNps9pyl3hwK3v_CgsZWCXg",
+    "cid": "2393611235070461422",
+    "fid": "0x87cd5fbe8db03d91:0x2137d0bc84c245ee",
+    "placeId": "ChIJkT2wjb5fzYcR7kXChLzQNyE"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 10,
+    "title": "Dr Arnold Funk DMD",
+    "address": "71 Lincoln Ave Ste 1, Rockville Centre, NY 11570",
+    "latitude": 40.658178799999995,
+    "longitude": -73.6354716,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.thesmilist.com/",
+    "phoneNumber": "(516) 764-7222",
+    "openingHours": {
+        "Thursday": "8 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM",
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=i6NGfbTAcFP7v-AR6nBi0g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=170.43848&pitch=0&thumbfov=100",
+    "cid": "12984069420273345239",
+    "fid": "0x89c27b5c8713e9b9:0xb430ae585e67a2d7",
+    "placeId": "ChIJuekTh1x7wokR16JnXliuMLQ"
+}

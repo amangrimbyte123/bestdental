@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Eringate Dental Clinic",
+    "address": "450 Rathburn Rd, Etobicoke, ON M9C 3S6, Canada",
+    "latitude": 43.6533766,
+    "longitude": -79.5724018,
+    "rating": 4.8,
+    "ratingCount": 250,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.eringatedental.com/",
+    "phoneNumber": "+1 416-695-9372",
+    "openingHours": {
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRLYSNVs549yjqxJMpUY9QmyBlyPLRf0uPe_5-pCoK8Y-9wYu5Mkyw-clJgMSWXhibhTiI6Vv1ysqlANwAjODafzeh__UZUL6wx4k2rX0D5-FPs7GmC96FkdkwMLGFiVEcSYOp3A",
+    "cid": "2170428832043900090",
+    "fid": "0x882b39b599a0989b:0x1e1ee985f83e1cba",
+    "placeId": "ChIJm5igmbU5K4gRuhw--IXpHh4"
+}

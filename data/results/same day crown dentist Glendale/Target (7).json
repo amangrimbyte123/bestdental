@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Target",
+    "address": "50 E North Ave, Villa Park, IL 60181",
+    "latitude": 41.9070062,
+    "longitude": -87.97737339999999,
+    "rating": 4.2,
+    "ratingCount": 753,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/villa-park/957",
+    "phoneNumber": "(630) 833-7411",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktaZ4GpfpBwMaAZ67TmJioo_wgwdRmsMLn5Vj3On783AgOK1RKyHjggCVTcvyQpsWlp_-Hebt_mBTgUx_vQsDW0RzlInHXItpQOMNsIumvw0OpBwwAZVX-JsE4_GT9A18HvlM_okizlcs8",
+    "cid": "18098093002266364060",
+    "fid": "0x880fb2d275a5dfed:0xfb2957b2a011c89c",
+    "placeId": "ChIJ7d-lddKyD4gRnMgRoLJXKfs"
+}

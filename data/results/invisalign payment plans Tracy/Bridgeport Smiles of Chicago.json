@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Bridgeport Smiles of Chicago",
+    "address": "3014 S Halsted St, Chicago, IL 60608",
+    "latitude": 41.8390893,
+    "longitude": -87.6469625,
+    "rating": 3.4,
+    "ratingCount": 348,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dentistbridgeportchicago.com/",
+    "phoneNumber": "(312) 827-6464",
+    "openingHours": {
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM",
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/smile_partners_usa?lid=72003",
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=72003&rwg_token=AE37R_gR3xO_d8At9Kl1E4GcTd7bvzw9OgzfZWoBjopFQ6BdXsV9w04nYLjMvwT0lAglxgFFSxTe4MANYQmLZH_UVkH1liJ9jw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwbPlU-RT7cDu7IkjMEWlQtgAbfe7ufxAsXwEZvY3Sp_xykFtYj9jDHWWcpW42J_y_PGS4hmMHcO19U3aXDAXz_gf-GyOgfj_A9dr1LzRkPyIDoB7R9eRZ9EzZvy6uvCbI0H5wUQ",
+    "cid": "17064858299046142627",
+    "fid": "0x880e2c465cc2b167:0xecd28e35a105a2a3",
+    "placeId": "ChIJZ7HCXEYsDogRo6IFoTWO0uw"
+}

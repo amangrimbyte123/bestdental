@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Target",
+    "address": "139 Flatbush Ave, Brooklyn, NY 11217",
+    "latitude": 40.6845887,
+    "longitude": -73.9769192,
+    "rating": 4,
+    "ratingCount": 2560,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/atlantic-terminal/1849",
+    "phoneNumber": "(718) 290-1109",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM",
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR8-JS-zPuV0i7eNY56ZIWOdZHOeJYHeaWetiYqIwKGy2R79njWw3Bql95qlvmj3nInZrBamgxFbSM-iCwX_GsBhEpplvNOcqJbR6rgQ2ipMuG1Qp4pjHVWqdXrCt2SXGuSJdzs0t2RCNt",
+    "cid": "1497947405500016779",
+    "fid": "0x89c25bade200a8e1:0x14c9c73a950be88b",
+    "placeId": "ChIJ4agA4q1bwokRi-gLlTrHyRQ"
+}

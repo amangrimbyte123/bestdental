@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Victor Family Dentistry",
+    "address": "277 W Main St, Victor, NY 14564",
+    "latitude": 42.9865761,
+    "longitude": -77.41862979999999,
+    "rating": 4.9,
+    "ratingCount": 79,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://victorfamilydentistry.com/",
+    "phoneNumber": "(585) 924-3240",
+    "openingHours": {
+        "Thursday": "7:30 AM–2:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGR3TTZ6ldDpW48fhL_m-GCO_LVWpNJXfny1Mh5W1D990-eHnMOLJYRkF8nursHHuaIbQHi9G_82K1ovxtiV6uWCGgdqjdRrn2fDsSoFtg1X4tmC5BlRvFig5ELgJaVN0787vR",
+    "cid": "12283435934525762514",
+    "fid": "0x89d131a94cbb3415:0xaa7787e6eaad2bd2",
+    "placeId": "ChIJFTS7TKkx0YkR0iut6uaHd6o"
+}

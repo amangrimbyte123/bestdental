@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "100 Walton Ave, Danville, KY 40422",
+    "latitude": 37.6145309,
+    "longitude": -84.77178699999999,
+    "rating": 3.9,
+    "ratingCount": 3344,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/692-danville-ky/?veh=seo_loc",
+    "phoneNumber": "(859) 236-9572",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlt8Y4wDivYbKLL4PRYkJkSUkgSiGUmzwIn9aqlcVa62motAjpHPTfB9tFryyG7AYXIK6sT69LbOirDiSepDngtpGj38aea1sDSWAmIIRfMyTvsQF5WDxeF3KrpoMma7WqMmW6ohurgypiK",
+    "cid": "10464125096794417552",
+    "fid": "0x884290a9fbfb9a9f:0x91380a558fae6990",
+    "placeId": "ChIJn5r7-6mQQogRkGmuj1UKOJE"
+}

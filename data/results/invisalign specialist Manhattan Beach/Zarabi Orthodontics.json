@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Zarabi Orthodontics",
+    "address": "124 E 84th St #1a, New York, NY 10028",
+    "latitude": 40.778193,
+    "longitude": -73.9571311,
+    "rating": 5,
+    "ratingCount": 18,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.aboutbraces.com/",
+    "phoneNumber": "(212) 753-1811",
+    "openingHours": {
+        "Thursday": "Closed",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM",
+        "Tuesday": "Closed",
+        "Wednesday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmP-q__ezgZf8-UCe6KnV3IUiS0VvZp84jrndnxB6CnJ15KOhz7Vn1IfnplE5mqjid47LDzmVHruZFoMtvNYT9KCt745bLaKlPw9hh-B6bOYSJxHFhv0n2ff-E1AxUX6LMJo4W9",
+    "cid": "8328506928189978502",
+    "fid": "0x89c258fab8c8c681:0x7394ccecc424b786",
+    "placeId": "ChIJgcbIuPpYwokRhrckxOzMlHM"
+}

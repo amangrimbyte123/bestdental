@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Jesse L Westbrook, DDS",
+    "address": "910 Madison Ave, Memphis, TN 38103",
+    "latitude": 35.1405398,
+    "longitude": -90.02966359999999,
+    "rating": 4.8,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.jessewestbrookdental.com/",
+    "phoneNumber": "(901) 526-3322",
+    "openingHours": {
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM",
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=U4wazBDxbvVVPGbZqS4XXw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=346.5854&pitch=0&thumbfov=100",
+    "cid": "2354069206989464591",
+    "fid": "0x87d57e64ffadad61:0x20ab5578ab4ae40f",
+    "placeId": "ChIJYa2t_2R-1YcRD-RKq3hVqyA"
+}

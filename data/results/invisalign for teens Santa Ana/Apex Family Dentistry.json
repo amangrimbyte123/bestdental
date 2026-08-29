@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Apex Family Dentistry",
+    "address": "1001 W Williams St Ste 105, Apex, NC 27502",
+    "latitude": 35.7409326,
+    "longitude": -78.8687546,
+    "rating": 4.9,
+    "ratingCount": 453,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.apexfamilydentistry.com/",
+    "phoneNumber": "(919) 362-7878",
+    "openingHours": {
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM",
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://apexfamilydentistry.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_1rja12ET0WslilD68drFvbHaKfEMPdbKWAM3emSVK_HM_a1xOov4dxQFLoKyoTMwtjWVzdA8MMy8eLkudv10N71mFfm6OFEkXYTizXuT1SiLUOyBh5ZNtF6Q8MFIribPdypcnjpeLNyT",
+    "cid": "4866585890440586841",
+    "fid": "0x89ac932ff0b92a29:0x4389961544a3a659",
+    "placeId": "ChIJKSq58C-TrIkRWaajRBWWiUM"
+}

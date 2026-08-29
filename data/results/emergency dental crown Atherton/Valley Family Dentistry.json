@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Valley Family Dentistry",
+    "address": "16 Medical Park, Valley, AL 36854",
+    "latitude": 32.827079499999996,
+    "longitude": -85.1694643,
+    "rating": 4.9,
+    "ratingCount": 16,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://vfdwebsite.com/",
+    "phoneNumber": "(334) 756-2118",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSk7R5cpPgKiEfmXACHbg6xY7cNSwaHObJPkF17Q8ZrNVQF_XhjujdpSbzFldqloilUvCrxcEh6LU1b9xmcw3qQ6rbTt-7U8wNsNawg_CJDx4OKMCAEbzXuael1FkU7aBTQCo",
+    "cid": "3209009343085661305",
+    "fid": "0x888ca4bfeaaf0727:0x2c88b0fed787cc79",
+    "placeId": "ChIJJwev6r-kjIgRecyH1_6wiCw"
+}

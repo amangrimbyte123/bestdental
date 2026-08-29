@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "My Dental Smile",
+    "address": "4068 Forest Hill Blvd #6, Palm Springs, FL 33406",
+    "latitude": 26.6501655,
+    "longitude": -80.1049336,
+    "rating": 4.8,
+    "ratingCount": 206,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://mydentalsmile.net/",
+    "phoneNumber": "(561) 966-6404",
+    "openingHours": {
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.mydentalsmile.net/",
+        "https://wa.me/15615159564?text=Hi%20I%20would%20like%20to%20schedule%20a%20dental%20appointment",
+        "https://www.patientviewer.com/?RSID=3235323435&CID=30&C=1349"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlFZJykN_COWAzdLWDDNiFUpkoUzyZwWL4SK7Y6l_dROaau2cSN4w-UEBXbtEbW03KBylmWNILN7Mx-sAFg_nbHmISh0AOatNS_60ygvHKtI-CnMGNXuE3-1F6FsLtageZt5Y7",
+    "cid": "14834072932828347786",
+    "fid": "0x88d929d1e64e1ce1:0xcddd36bcf5787d8a",
+    "placeId": "ChIJ4RxO5tEp2YgRin149bw23c0"
+}

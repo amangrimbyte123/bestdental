@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "8107 Governor Ritchie Hwy, Pasadena, MD 21122",
+    "latitude": 39.1271133,
+    "longitude": -76.58750909999999,
+    "rating": 3.8,
+    "ratingCount": 4871,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5382-pasadena-md/?veh=seo_loc",
+    "phoneNumber": "(410) 689-1509",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGjITkUOj8BwzME_gBIj8ky18GeLBjmujzeK1r4CqDvRmCcuBnW36DQ1gSC5neQKlGmhdUYECD87xJv8zH18eQ7__MW2aaHrAQprx24Hx6rWL_8lZZNFs8e3a5v22hE_P1OaVWBFGs4S6Z",
+    "cid": "7500358099502895680",
+    "fid": "0x89b7fc7bd5930671:0x68169ff3f1181240",
+    "placeId": "ChIJcQaT1Xv8t4kRQBIY8fOfFmg"
+}

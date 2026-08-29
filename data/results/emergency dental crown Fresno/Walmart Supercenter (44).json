@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2900 S Rutherford Blvd, Murfreesboro, TN 37130",
+    "latitude": 35.8315944,
+    "longitude": -86.346231,
+    "rating": 3.9,
+    "ratingCount": 3971,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5057-murfreesboro-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 896-4650",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjWeV-js-__6Ib47-Yn9aNSYW9Oj2D6UhNXvSDAsw5bfgRfXnK1MMBsCmPcl7OHmJL31KWZyXqBtTuK2pKtL5JShiNFvfjmkFd_XS8BZCz8BCX8jdOxEh1dOqcYT0Nt-YxRbgH",
+    "cid": "4946216204007693410",
+    "fid": "0x8863f8cf4427a9e7:0x44a47d6e6e28dc62",
+    "placeId": "ChIJ56knRM_4Y4gRYtwobm59pEQ"
+}

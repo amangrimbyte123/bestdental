@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Dr. Edward C. Davis, DDS",
+    "address": "143 Medical Cir, West Columbia, SC 29169",
+    "latitude": 34.0022928,
+    "longitude": -81.11308869999999,
+    "rating": 3.9,
+    "ratingCount": 7,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.dobraces.com/",
+    "phoneNumber": "(803) 739-1600",
+    "openingHours": {
+        "Thursday": "8 AM–12:30 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12:30 PM, 2–5 PM",
+        "Tuesday": "8 AM–12:30 PM, 2–5 PM",
+        "Wednesday": "8 AM–12:30 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9JF2fL2ZSpNJ-n8qlusMBA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=209.31532&pitch=0&thumbfov=100",
+    "cid": "15537640654680348740",
+    "fid": "0x88f8bcd5f53ce0eb:0xd7a0c9da7de3d844",
+    "placeId": "ChIJ6-A89dW8-IgRRNjjfdrJoNc"
+}

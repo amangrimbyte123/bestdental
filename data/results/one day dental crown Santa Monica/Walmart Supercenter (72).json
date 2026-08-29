@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "5211 Broadway St, Quincy, IL 62305",
+    "latitude": 39.9379888,
+    "longitude": -91.3321607,
+    "rating": 3.8,
+    "ratingCount": 3438,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1454-quincy-il/?veh=seo_loc",
+    "phoneNumber": "(217) 223-9930",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkGltnObN5xJi32mScDGodnQZHNqtgA_5eC3x3U6qu6YjgCjKqAe-8iDElRopSkNbqxFjtRPSejb-q_6aNC63BSDBfwrLxXVH4Y7JB-ZY7jWUQ1paqZkfFC5VEFWDpGal58rZt6Gmc3qyT",
+    "cid": "13328213467250609378",
+    "fid": "0x87ddf8521bdc0fbf:0xb8f75388560ccce2",
+    "placeId": "ChIJvw_cG1L43YcR4swMVohT97g"
+}

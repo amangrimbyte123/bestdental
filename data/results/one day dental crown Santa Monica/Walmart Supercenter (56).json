@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "501 N 9th St, Kalamazoo, MI 49009",
+    "latitude": 42.292910299999996,
+    "longitude": -85.68554069999999,
+    "rating": 3.7,
+    "ratingCount": 4981,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5065-kalamazoo-mi/?veh=seo_loc",
+    "phoneNumber": "(269) 544-0718",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1y4INMEABSbQrrDMWOLjb3fvfsVLH_AabrdTgfR3QTdKWGRyWk7Z9R3JSpI11O-llpzi3pNc6UZIeSo4r8TqEIY-A7F54gXGfjUuFDEIX_BJJWz4h4QGJxYCmZ03K6RtMY3oZ",
+    "cid": "2168342958155953404",
+    "fid": "0x88177731eaf5fefd:0x1e17806e9c1af4fc",
+    "placeId": "ChIJ_f716jF3F4gR_PQanG6AFx4"
+}

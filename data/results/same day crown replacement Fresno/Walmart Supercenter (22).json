@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2500 W 95th St, Evergreen Park, IL 60805",
+    "latitude": 41.7218551,
+    "longitude": -87.6859588,
+    "rating": 3.9,
+    "ratingCount": 8603,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5485-evergreen-park-il/?veh=seo_loc",
+    "phoneNumber": "(708) 229-0611",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNubvMmBFJ3j9gyglUos_sDHuOW9MPnLpNJaeXEH5FaE9P2ynIOZdG2KVHP5wp-aRoHur4JPFmzvSLa319sbabTrMaRirZnkX7zklsQoamDquIe9xuBJF-FmIX54oerxqg_YNBoFNy7K2R",
+    "cid": "4708971070339873596",
+    "fid": "0x880e2546e95788dd:0x4159a03d4132fb3c",
+    "placeId": "ChIJ3YhX6UYlDogRPPsyQT2gWUE"
+}

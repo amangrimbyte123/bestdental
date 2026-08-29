@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Germantown Dental",
+    "address": "1324 4th Ave N, Nashville, TN 37208",
+    "latitude": 36.1785846,
+    "longitude": -86.7883327,
+    "rating": 4.9,
+    "ratingCount": 389,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://germantown.dental/",
+    "phoneNumber": "(615) 742-5578",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM",
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/Germantown_Dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrEJqZ89DmwN-SNtSQvrEemieQm6SQv5Ycqv9D6IfgbYOOORr970U9e14_swTVbbYu0e0AdJIbFVfDOrenOTSCvmYn1fhgWY8JA08-6vOrVti4HKfqESmGE2WbZiu7hLvpOnTXKh7v9HQ",
+    "cid": "1190867868506852471",
+    "fid": "0x8864670247bdf655:0x1086d00454c70c77",
+    "placeId": "ChIJVfa9RwJnZIgRdwzHVATQhhA"
+}

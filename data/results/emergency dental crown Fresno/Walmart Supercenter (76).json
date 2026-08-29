@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart Supercenter",
+    "address": "1040 Malabar Rd SW, Palm Bay, FL 32907",
+    "latitude": 27.996931099999998,
+    "longitude": -80.6416386,
+    "rating": 3.9,
+    "ratingCount": 6492,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5455-palm-bay-fl/?veh=seo_loc",
+    "phoneNumber": "(321) 723-2171",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6d1WMglDChbG8Do8y0fzd99RSxNG4S_rb43kWCclhEuENxke4e1lQGks6_34HfRuy7U8mBcfdR-2A6D3rBofORsHfVP1qBrS5lmnhlH3Mjyr9rB2YkT9NpdKOOm3HsahIbvou",
+    "cid": "16446372387964810964",
+    "fid": "0x88de0d5b788bbac3:0xe43d408cdc6f76d4",
+    "placeId": "ChIJw7qLeFsN3ogR1HZv3IxAPeQ"
+}

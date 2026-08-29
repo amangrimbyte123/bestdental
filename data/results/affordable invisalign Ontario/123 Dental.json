@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "123 Dental",
+    "address": "180 Dundas St W Ste 208, Toronto, ON M5G 1Z8, Canada",
+    "latitude": 43.655349199999996,
+    "longitude": -79.386675,
+    "rating": 4.8,
+    "ratingCount": 502,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.123-dental.com/",
+    "phoneNumber": "+1 416-977-0123",
+    "openingHours": {
+        "Thursday": "11 AM–6 PM",
+        "Friday": "11 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed",
+        "Tuesday": "11 AM–6 PM",
+        "Wednesday": "11 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.123-dental.com/book-online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkdQWb2TEvma7K2I-Crrvtw7w-MAXaGewSJQw-TiP5wgPp8X5EKKyi3_3pK8DQBtKwP7mlH0vEW2xX23Wrpic_x_0H3lXjYCtpKV_nDr24Pm42S1Y_Hnpf-Gq6Uy4vIgMQ9tNb",
+    "cid": "12791594424266694292",
+    "fid": "0x882b358364003c3b:0xb184df5b29489e94",
+    "placeId": "ChIJOzwAZIM1K4gRlJ5IKVvfhLE"
+}

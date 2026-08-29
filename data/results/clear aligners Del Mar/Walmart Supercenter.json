@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "Plaza Del Mar Shopping Center, Hatillo, 00659, Puerto Rico",
+    "latitude": 18.4842548,
+    "longitude": -66.79527879999999,
+    "rating": 4.5,
+    "ratingCount": 9019,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1854-hatillo-pr?veh=seo_loc",
+    "phoneNumber": "+1 787-544-4851",
+    "openingHours": {
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM",
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-srty5gvmur6S1CchlZDx42b8vcQSv5eJAZgOyWdtExi2O14Bi98pYNjEIqzecSFMPelbtrqykH_4T8ez6iELcCsyapSGZHu_Cm0qvr6REvkWuLVKgaOiMABs-1L4qGfJq-40",
+    "cid": "17572466941752539380",
+    "fid": "0x8c02e7afc3efb913:0xf3ddf194a27478f4",
+    "placeId": "ChIJE7nvw6_nAowR9Hh0opTx3fM"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "London Bridge Smiles",
+    "address": "1635 Laskin Rd, Virginia Beach, VA 23451",
+    "latitude": 36.850814199999995,
+    "longitude": -76.01874389999999,
+    "rating": 4.9,
+    "ratingCount": 421,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://londonbridgesmiles.com/",
+    "phoneNumber": "(757) 208-4379",
+    "openingHours": {
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM",
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://londonbridgesmiles.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmoEZYO0X1Mt_Y-paJjuXQmEXYDOZjxYB1ACdDr0YEYpiCSmetkNBwUtGovp0ofc0jZ5FnwmMSkMR9Zl7tLRvtr97bHEvCgONkpMCxJAhT59JZLNo02aWdwe1GbNGY-XbqxnPcWVA",
+    "cid": "7727867889634065257",
+    "fid": "0x89baeaeda2ee46a1:0x6b3ee6e6d0c93b69",
+    "placeId": "ChIJoUbuou3quokRaTvJ0ObmPms"
+}

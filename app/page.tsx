@@ -27,7 +27,9 @@ export default async function Home() {
   const siteData = basicInfo || {};
   const siteUrl = await getSiteUrl();
 
-  const heroCities = cities.slice(0, 60).map((c) => ({ name: c.name, slug: c.slug, state: c.state }));
+  const heroCities = [...cities]
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((c) => ({ name: c.name, slug: c.slug, state: c.state }));
   const heroTopics = topics.map((t) => ({ topic: t.topic, slug: t.slug }));
 
   return (
@@ -45,7 +47,7 @@ export default async function Home() {
       <RecentSearches basicInfo={siteData} examples={exampleSearches} />
       <PopularTreatments basicInfo={siteData} topics={topics} />
       <FeaturedDentists basicInfo={siteData} listings={featured} />
-      <PopularCities basicInfo={siteData} cities={cities.slice(0, 12)} />
+      <PopularCities basicInfo={siteData} cities={cities.slice(0, 18)} />
       <HowItWorks basicInfo={siteData} />
       <WhyBestDental basicInfo={siteData} />
       <Testimonials basicInfo={siteData} />

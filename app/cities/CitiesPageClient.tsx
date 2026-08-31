@@ -27,7 +27,7 @@ export default function CitiesPageClient({
       <div className="pt-[112px] pb-12 text-white" style={{ background: `linear-gradient(135deg, ${primaryColor}, ${primaryColor}cc)` }}>
         <div className="container mx-auto px-4">
           <h1 className="text-3xl md:text-5xl font-extrabold mb-3">Find a Dentist by City</h1>
-          <p className="text-white/90 mb-6">{cities.length.toLocaleString()} California cities with listed dental practices.</p>
+          <p className="text-white/90 mb-6">{cities.length.toLocaleString()} California cities in the directory.</p>
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
@@ -44,7 +44,11 @@ export default function CitiesPageClient({
             <Link key={c.slug} href={`/cities/${c.slug}`} className="group flex items-center justify-between border border-gray-200 rounded-xl p-4 hover:shadow-md hover:-translate-y-0.5 transition-all">
               <div>
                 <h2 className="font-semibold text-black group-hover:underline">{c.name}</h2>
-                <p className="text-xs text-gray-500">{c.listingCount} {c.listingCount === 1 ? 'dentist' : 'dentists'}</p>
+                <p className="text-xs text-gray-500">
+                  {c.listingCount > 0
+                    ? `${c.listingCount} ${c.listingCount === 1 ? 'dentist' : 'dentists'}`
+                    : 'Coverage expanding'}
+                </p>
               </div>
               <svg className="w-4 h-4" style={{ color: secondaryColor }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

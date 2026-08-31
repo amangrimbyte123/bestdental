@@ -7,7 +7,7 @@ export default function CityStats({ city, listings, primaryColor, secondaryColor
     : '—';
 
   const stats = [
-    { label: 'Practices listed', value: city.listingCount.toLocaleString(), icon: '🦷' },
+    { label: 'Practices listed', value: city.listingCount > 0 ? city.listingCount.toLocaleString() : '—', icon: '🦷' },
     { label: 'Average rating', value: `${avgRating}★`, icon: '⭐' },
   ];
   return (

@@ -18,7 +18,11 @@ export default function PopularCities({ basicInfo, cities }: { basicInfo: Partia
             <Link key={c.slug} href={`/cities/${c.slug}`} className="group flex items-center justify-between bg-white border border-gray-200 rounded-xl p-5 hover:shadow-lg hover:-translate-y-1 transition-all">
               <div>
                 <h3 className="font-bold text-black group-hover:underline">{c.name}</h3>
-                <p className="text-sm text-gray-500">{c.listingCount.toLocaleString()} {c.listingCount === 1 ? 'dentist' : 'dentists'}</p>
+                <p className="text-sm text-gray-500">
+                  {c.listingCount > 0
+                    ? `${c.listingCount.toLocaleString()} ${c.listingCount === 1 ? 'dentist' : 'dentists'}`
+                    : 'Coverage expanding'}
+                </p>
               </div>
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform" style={{ color: primaryColor }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />

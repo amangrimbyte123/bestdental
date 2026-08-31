@@ -41,7 +41,7 @@ export default async function KeywordPage({ params }: PageProps) {
   const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
   const siteUrl = await getSiteUrl();
 
-  const related = (await getKeywords(400))
+  const related = (await getKeywords(5000))
     .filter((k) => k.topic === kw.topic && k.slug !== kw.slug)
     .slice(0, 8);
 
@@ -92,7 +92,8 @@ export default async function KeywordPage({ params }: PageProps) {
                 <div className="flex flex-wrap gap-3">
                   {related.map((k) => (
                     <Link key={k.slug} href={`/${k.slug}`} className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
-                      {k.name} <span className="text-gray-400">({k.listingCount})</span>
+                      {k.name}
+                      {k.listingCount > 0 && <span className="text-gray-400"> ({k.listingCount})</span>}
                     </Link>
                   ))}
                 </div>

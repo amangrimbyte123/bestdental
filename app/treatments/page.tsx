@@ -36,18 +36,29 @@ export default async function TreatmentsPage() {
 
       <section className="py-12">
         <div className="container mx-auto px-4 max-w-5xl space-y-12">
-          {topics.map((t) => (
-            <div key={t.slug}>
-              <h2 className="text-2xl font-bold text-black mb-4">{t.topic}</h2>
-              <div className="flex flex-wrap gap-2">
-                {(byTopic.get(t.topic) || []).slice(0, 60).map((k) => (
-                  <Link key={k.slug} href={`/${k.slug}`} className="px-3 py-1.5 rounded-lg border border-gray-200 text-sm hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
-                    {k.name} <span className="text-gray-400">({k.listingCount})</span>
-                  </Link>
-                ))}
+          {topics.map((t) => {
+            const list = byTopic.get(t.topic) || [];
+            return (
+              <div key={t.slug}>
+                <h2 className="text-2xl font-bold text-black mb-1">{t.topic}</h2>
+                <p className="text-sm text-gray-500 mb-4">
+                  {list.length.toLocaleString()} {list.length === 1 ? 'search' : 'searches'}
+                  {t.listingCount > 0 && ` · ${t.listingCount.toLocaleString()} listings`}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {list.slice(0, 72).map((k) => (
+                    <Link key={k.slug} href={`/${k.slug}`} className="px-3 py-1.5 rounded-lg border border-gray-200 text-sm hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
+                      {k.name}
+                      {k.listingCount > 0 && <span className="text-gray-400"> ({k.listingCount})</span>}
+                    </Link>
+                  ))}
+                  {list.length > 72 && (
+                    <span className="px-3 py-1.5 text-sm text-gray-400">+{(list.length - 72).toLocaleString()} more</span>
+                  )}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
     </div>

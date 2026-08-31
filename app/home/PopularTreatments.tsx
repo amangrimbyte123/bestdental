@@ -1,7 +1,5 @@
 import Link from 'next/link';
-import type { BasicInfo } from '../lib/database';
-
-interface Topic { topic: string; slug: string; listingCount: number }
+import type { BasicInfo, Topic } from '../lib/database';
 
 const ICONS: Record<string, string> = {
   Invisalign: '😁',
@@ -33,7 +31,11 @@ export default function PopularTreatments({ basicInfo, topics }: { basicInfo: Pa
             <Link key={t.slug} href={`/${t.slug}`} className="group bg-white border border-gray-200 rounded-xl p-6 text-center hover:shadow-lg hover:-translate-y-1 transition-all">
               <div className="text-4xl mb-3">{ICONS[t.topic] || '🦷'}</div>
               <h3 className="font-bold text-black group-hover:underline" style={{ textDecorationColor: primaryColor }}>{t.topic}</h3>
-              <p className="text-sm text-gray-500 mt-1">{t.listingCount.toLocaleString()} listings</p>
+              <p className="text-sm text-gray-500 mt-1">
+                {t.listingCount > 0
+                  ? `${t.listingCount.toLocaleString()} listings`
+                  : `${t.keywordCount.toLocaleString()} local searches`}
+              </p>
             </Link>
           ))}
         </div>

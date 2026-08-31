@@ -266,16 +266,48 @@ export async function getListingsByKeywordSlug(slug: string, limit = 500): Promi
   return (store().listingsByKeywordSlug.get(slug) || []).slice().sort(byRating).slice(0, limit);
 }
 
-/** Distinct topics with a representative (highest-count) keyword page for each. */
-export async function getTopics(): Promise<{ topic: string; slug: string; listingCount: number }[]> {
+/** Preferred display order for treatment topics; unlisted topics sort after. */
+const TOPIC_ORDER = [
+  'Invisalign', 'Clear Aligners', 'Same-Day Crowns', 'CEREC Crowns', 'Emergency Dentistry',
+  'Dental Implants', 'Veneers', 'Teeth Whitening', 'Dentures', 'Orthodontics', 'General Dentistry',
+];
+const topicRank = (t: string) => {
+  const i = TOPIC_ORDER.indexOf(t);
+  return i === -1 ? TOPIC_ORDER.length : i;
+};
+
+export interface Topic {
+  topic: string;
+  slug: string;
+  listingCount: number;
+  keywordCount: number;
+}
+
+/**
+ * Distinct treatment topics, each pointing at its highest-listing keyword page.
+ * Topics that actually have listings sort first, then by the curated order above.
+ */
+export async function getTopics(): Promise<Topic[]> {
   const best = new Map<string, Keyword>();
+  const keywordCount = new Map<string, number>();
   for (const k of store().keywords) {
+    keywordCount.set(k.topic, (keywordCount.get(k.topic) || 0) + 1);
     const cur = best.get(k.topic);
     if (!cur || k.listingCount > cur.listingCount) best.set(k.topic, k);
   }
   return [...best.values()]
-    .map((k) => ({ topic: k.topic, slug: k.slug, listingCount: k.listingCount }))
-    .sort((a, b) => b.listingCount - a.listingCount);
+    .map((k) => ({
+      topic: k.topic,
+      slug: k.slug,
+      listingCount: k.listingCount,
+      keywordCount: keywordCount.get(k.topic) || 0,
+    }))
+    .sort(
+      (a, b) =>
+        Number(b.listingCount > 0) - Number(a.listingCount > 0) ||
+        topicRank(a.topic) - topicRank(b.topic) ||
+        a.topic.localeCompare(b.topic),
+    );
 }
 
 export interface ExampleSearch {
@@ -287,14 +319,27 @@ export interface ExampleSearch {
 }
 
 /**
- * A diversified set of real keyword searches for the homepage "Recent searches"
+ * A diversified set of real keyword searches for the homepage "Popular searches"
  * strip. Round-robins across topics and de-dupes by target city so the sample
- * stays varied, and only surfaces pages with enough listings to be useful.
+ * stays varied. Pages that already have listings are preferred; when there aren't
+ * enough of those (the California scrape is thin), the pool is topped up with the
+ * highest-priority city searches so the strip still shows a useful spread.
  */
 export async function getExampleSearches(limit = 12): Promise<ExampleSearch[]> {
+  const all = store().keywords;
+  const withListings = all.filter((k) => (k.listingCount || 0) >= 5);
+  const topUp = all
+    .filter((k) => (k.listingCount || 0) < 5 && !!k.targetCity)
+    .sort(
+      (a, b) =>
+        (a.priority || 'P9').localeCompare(b.priority || 'P9') ||
+        a.rawKeyword.length - b.rawKeyword.length ||
+        a.name.localeCompare(b.name),
+    );
+  const pool = withListings.length >= limit ? withListings : [...withListings, ...topUp];
+
   const byTopic = new Map<string, Keyword[]>();
-  for (const k of store().keywords) {
-    if ((k.listingCount || 0) < 5) continue;
+  for (const k of pool) {
     if (!byTopic.has(k.topic)) byTopic.set(k.topic, []);
     byTopic.get(k.topic)!.push(k);
   }
@@ -304,7 +349,8 @@ export async function getExampleSearches(limit = 12): Promise<ExampleSearch[]> {
   const out: ExampleSearch[] = [];
   const seenCity = new Set<string>();
   let i = 0;
-  while (out.length < limit && queues.some((q) => q.length)) {
+  let guard = 0;
+  while (out.length < limit && queues.some((q) => q.length) && guard++ < 20000) {
     const q = queues[i % queues.length];
     i++;
     const k = q.shift();

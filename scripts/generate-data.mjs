@@ -40,6 +40,35 @@ const SCOPE_STATE_CODES = new Set(['CA']);
 /* Brand name — kept here so the generated copy stays in sync with site.json. */
 const BRAND = 'Best Dental';
 
+/* Browse-order hints. The scrape is thin — very few California listings survive
+   the address filter — so cities and keyword pages are seeded from the CSV plan
+   and rendered with an "expanding coverage" state where no listing exists yet.
+   These lists surface the recognisable entries first; everything else falls back
+   to alphabetical order. */
+const CA_METRO_ORDER = [
+  'Los Angeles', 'San Diego', 'San Jose', 'San Francisco', 'Fresno', 'Sacramento',
+  'Long Beach', 'Oakland', 'Bakersfield', 'Anaheim', 'Santa Ana', 'Riverside',
+  'Stockton', 'Irvine', 'Chula Vista', 'Fremont', 'San Bernardino', 'Modesto',
+  'Fontana', 'Oxnard', 'Moreno Valley', 'Huntington Beach', 'Glendale', 'Santa Clarita',
+  'Garden Grove', 'Santa Rosa', 'Oceanside', 'Rancho Cucamonga', 'Ontario', 'Elk Grove',
+  'Corona', 'Pasadena', 'Pomona', 'Torrance', 'Escondido', 'Sunnyvale', 'Palmdale',
+  'Fullerton', 'Orange', 'Santa Barbara', 'Thousand Oaks', 'Berkeley', 'Concord',
+  'Beverly Hills', 'Santa Monica', 'Palo Alto', 'Carlsbad', 'Temecula', 'Murrieta',
+];
+const metroRank = (name) => {
+  const i = CA_METRO_ORDER.indexOf(name);
+  return i === -1 ? CA_METRO_ORDER.length : i;
+};
+
+const TOPIC_ORDER = [
+  'Invisalign', 'Clear Aligners', 'Same-Day Crowns', 'CEREC Crowns', 'Emergency Dentistry',
+  'Dental Implants', 'Veneers', 'Teeth Whitening', 'Dentures', 'Orthodontics', 'General Dentistry',
+];
+const topicRank = (t) => {
+  const i = TOPIC_ORDER.indexOf(t);
+  return i === -1 ? TOPIC_ORDER.length : i;
+};
+
 /* `--if-missing` (used by predev/prebuild): do nothing if generated data is already present */
 if (process.argv.includes('--if-missing') && fs.existsSync(path.join(OUT_DIR, 'listings.json'))) {
   console.log('data/generated/listings.json already present — skipping generation.');
@@ -402,24 +431,65 @@ for (const l of listings) {
   if (l.longitude != null) s._lng.push(l.longitude);
 }
 
+/* Seed every California city named in the CSV plan, plus any city a keyword
+   folder targets, so the directory stays browsable where the scrape came back
+   empty. Seeded cities carry listingCount 0 and the pages render an "expanding
+   coverage" state. Only runs while California is in scope. */
+const caInScope = !SCOPE_STATE_CODES || SCOPE_STATE_CODES.has('CA');
+if (caInScope) {
+  const seedCityNames = new Set(knownCities);
+  for (const folder of folders) {
+    const g = guessTargetCity(folder);
+    if (g) seedCityNames.add(g);
+  }
+  for (const cityName of seedCityNames) {
+    const citySlug = `${slugify(cityName)}-ca`;
+    if (!cityMap.has(citySlug)) {
+      cityMap.set(citySlug, {
+        name: cityName, slug: citySlug, state: 'California', stateSlug: 'california',
+        _lat: [], _lng: [], listingCount: 0,
+      });
+    }
+    let caS = stateMap.get('california');
+    if (!caS) {
+      caS = { name: 'California', slug: 'california', _lat: [], _lng: [], _cities: new Set(), listingCount: 0 };
+      stateMap.set('california', caS);
+    }
+    caS._cities.add(citySlug);
+  }
+}
+
 const avg = (arr) => (arr.length ? Number((arr.reduce((x, y) => x + y, 0) / arr.length).toFixed(5)) : null);
 
-const cities = [...cityMap.values()].map((c) => ({
-  name: c.name,
-  slug: c.slug,
-  state: c.state,
-  stateId: c.stateSlug,
-  stateSlug: c.stateSlug,
-  latitude: avg(c._lat),
-  longitude: avg(c._lng),
-  listingCount: c.listingCount,
-  description: `${c.name}, ${c.state} has ${c.listingCount} dental ${c.listingCount === 1 ? 'practice' : 'practices'} listed on ${BRAND} — including general dentists, orthodontists and cosmetic dentists. Compare ratings, reviews, hours and services, then book directly.`,
-  seoTitle: `Dentists in ${c.name}, ${c.state} — Reviews, Hours & Booking | ${BRAND}`,
-  seoDescription: `Find and compare ${c.listingCount} trusted ${c.name}, ${c.state} dentists. Read patient reviews, check opening hours and services, and contact a practice near you.`,
-  h1Title: `Dentists in ${c.name}, ${c.state}`,
-  introText: `Browse ${c.listingCount} dental ${c.listingCount === 1 ? 'practice' : 'practices'} in ${c.name}. Filter by rating, verification and availability to find the right dentist for you.`,
-  $id: c.slug,
-})).sort((a, b) => a.slug.localeCompare(b.slug));
+const cities = [...cityMap.values()].map((c) => {
+  const n = c.listingCount;
+  const practices = n === 1 ? 'practice' : 'practices';
+  return {
+    name: c.name,
+    slug: c.slug,
+    state: c.state,
+    stateId: c.stateSlug,
+    stateSlug: c.stateSlug,
+    latitude: avg(c._lat),
+    longitude: avg(c._lng),
+    listingCount: n,
+    description: n
+      ? `${c.name}, ${c.state} has ${n} dental ${practices} listed on ${BRAND} — including general dentists, orthodontists and cosmetic dentists. Compare ratings, reviews, hours and services, then book directly.`
+      : `${BRAND} is building its list of dentists in ${c.name}, ${c.state}. Coverage is expanding — check back soon, or browse a nearby city or a treatment page in the meantime.`,
+    seoTitle: `Dentists in ${c.name}, ${c.state} — Reviews, Hours & Booking | ${BRAND}`,
+    seoDescription: n
+      ? `Find and compare ${n} trusted ${c.name}, ${c.state} dentists. Read patient reviews, check opening hours and services, and contact a practice near you.`
+      : `Looking for a dentist in ${c.name}, ${c.state}? ${BRAND} is adding local practices now — browse nearby cities and dental treatments while coverage grows.`,
+    h1Title: `Dentists in ${c.name}, ${c.state}`,
+    introText: n
+      ? `Browse ${n} dental ${practices} in ${c.name}. Filter by rating, verification and availability to find the right dentist for you.`
+      : `We're adding dental practices in ${c.name}. Explore nearby cities and treatment pages below while our ${c.name} coverage grows.`,
+    $id: c.slug,
+  };
+}).sort((a, b) =>
+  b.listingCount - a.listingCount ||
+  metroRank(a.name) - metroRank(b.name) ||
+  a.name.localeCompare(b.name));
 
 const states = [...stateMap.values()].map((s) => ({
   name: s.name,
@@ -429,21 +499,23 @@ const states = [...stateMap.values()].map((s) => ({
   listingCount: s.listingCount,
   cityCount: s._cities.size,
   featured: s.slug === 'california',
-  description: `${s.name} has ${s.listingCount} dental practices across ${s._cities.size} cities listed on ${BRAND}. From routine checkups to Invisalign, same-day crowns and emergency dental care, find a rated dentist near you.`,
+  description: `${BRAND} lists ${s.listingCount} dental practices in ${s.name} with directory pages for ${s._cities.size} cities. From routine checkups to Invisalign, same-day crowns and emergency dental care, find a rated dentist near you.`,
   seoTitle: `Dentists in ${s.name} — Find a Dentist Near You | ${BRAND}`,
-  seoDescription: `Compare ${s.listingCount} dentists across ${s.name}. Patient reviews, opening hours, services and direct contact for practices in ${s._cities.size} cities.`,
+  seoDescription: `Compare ${s.listingCount} dentists across ${s.name}, with city pages for ${s._cities.size} ${s.name} cities. Patient reviews, opening hours, services and direct contact.`,
   h1Title: `Dentists in ${s.name}`,
-  introText: `Explore ${s.listingCount} dental practices in ${s.name}. Choose a city to see local dentists, or search by treatment.`,
+  introText: `Explore ${s.listingCount} dental practices across ${s._cities.size} ${s.name} cities. Choose a city to see local dentists, or search by treatment.`,
   $id: s.slug,
 })).sort((a, b) => a.slug.localeCompare(b.slug));
 
-/* keywords — one per folder that kept at least one dental listing */
+/* keywords — one page per scrape folder. Folders whose scraped results were all
+   out-of-scope keep a page with listingCount 0; the route renders an "expanding
+   coverage" state and points to related searches and nearby cities. */
 const keywords = [];
-const droppedFolders = [];
+const emptyFolders = [];
 for (const folder of folders) {
   const slug = keywordSlug(folder);
   const count = folderKept.get(slug) || 0;
-  if (count === 0) { droppedFolders.push(folder); continue; }
+  if (count === 0) emptyFolders.push(folder);
   const meta = keywordMeta.get(folder.toLowerCase()) || {};
   const targetCity = guessTargetCity(folder);
   const topic = inferTopic(folder);
@@ -457,14 +529,23 @@ for (const folder of folders) {
     intent: meta.intent || null,
     priority: meta.priority || null,
     listingCount: count,
-    seoTitle: `${name} — ${count} Dentists Reviewed | ${BRAND}`,
-    seoDescription: `Compare ${count} dentists for ${folder}. Patient reviews, ratings, opening hours and direct contact details.`,
+    seoTitle: count
+      ? `${name} — ${count} Dentists Reviewed | ${BRAND}`
+      : `${name} — California Dentist Directory | ${BRAND}`,
+    seoDescription: count
+      ? `Compare ${count} dentists for ${folder}. Patient reviews, ratings, opening hours and direct contact details.`
+      : `${BRAND} is expanding its California listings for "${folder}". Browse related ${topic} searches and nearby cities in the meantime.`,
     h1Title: name,
-    introText: `We found ${count} dental ${count === 1 ? 'practice' : 'practices'} matching "${folder}". Compare ratings and reviews, check hours, and reach out directly.`,
+    introText: count
+      ? `We found ${count} dental ${count === 1 ? 'practice' : 'practices'} matching "${folder}". Compare ratings and reviews, check hours, and reach out directly.`
+      : `We're adding California practices for "${folder}". Explore related ${topic} searches and nearby cities below while our coverage grows.`,
     $id: slug,
   });
 }
-keywords.sort((a, b) => a.slug.localeCompare(b.slug));
+keywords.sort((a, b) =>
+  topicRank(a.topic) - topicRank(b.topic) ||
+  b.listingCount - a.listingCount ||
+  a.slug.localeCompare(b.slug));
 
 /* ------------------------------------------------------------------ stats + write */
 
@@ -537,9 +618,9 @@ console.log(`  dropped out-of-scope .. ${outOfScope}  (scope: ${SCOPE_STATE_CODE
 console.log(`  unique listings ....... ${listings.length}`);
 console.log(`  addresses unparsed .... ${noAddr}`);
 console.log(`  listings w/o parsed city ${listings.filter((l) => !l.citySlug).length}`);
-console.log(`  cities ................ ${cities.length}`);
+console.log(`  cities ................ ${cities.length}  (${cities.filter((c) => c.listingCount > 0).length} with listings, rest seeded from CSV)`);
 console.log(`  states ................ ${states.length}`);
-console.log(`  keyword pages ......... ${keywords.length}  (dropped ${droppedFolders.length} empty folders)`);
+console.log(`  keyword pages ......... ${keywords.length}  (${emptyFolders.length} awaiting listings)`);
 console.log(`  avg rating ............ ${stats.avgRating}`);
 console.log('');
 console.log('  top non-dental types dropped:');
@@ -549,7 +630,7 @@ console.log('');
 console.log('  top states by listing count:');
 [...states].sort((a, b) => b.listingCount - a.listingCount).slice(0, 12)
   .forEach((s) => console.log(`    ${String(s.listingCount).padStart(6)}  ${s.name}`));
-if (droppedFolders.length) {
+if (emptyFolders.length) {
   console.log('');
-  console.log(`  empty keyword folders (first 20): ${droppedFolders.slice(0, 20).join(' | ')}`);
+  console.log(`  keyword pages awaiting listings (first 20): ${emptyFolders.slice(0, 20).join(' | ')}`);
 }

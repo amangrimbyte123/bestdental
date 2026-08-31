@@ -99,7 +99,9 @@ export default function RecentSearches({ basicInfo, examples }: Props) {
                 <SearchIcon />
               </span>
               <span className="text-black">{e.label}</span>
-              <span className="text-gray-400">· {e.listingCount.toLocaleString()} dentists</span>
+              {e.listingCount > 0 && (
+                <span className="text-gray-400">· {e.listingCount.toLocaleString()} {e.listingCount === 1 ? 'dentist' : 'dentists'}</span>
+              )}
             </Link>
           ))}
         </div>

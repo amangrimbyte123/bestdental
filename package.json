@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "data": "node scripts/generate-data.mjs",
+    "images": "node scripts/download-images.mjs",
     "predev": "node scripts/generate-data.mjs --if-missing",
     "prebuild": "node scripts/generate-data.mjs --if-missing",
     "dev": "next dev",

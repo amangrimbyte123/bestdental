@@ -69,6 +69,20 @@ const topicRank = (t) => {
   return i === -1 ? TOPIC_ORDER.length : i;
 };
 
+/* Local thumbnail mirror (see scripts/download-images.mjs). Maps a listing's
+   dedup key (placeId || cid) to a "/listings/<id>.<ext>" path under public/.
+   Absent until the first `npm run images` run — listings then fall back to the
+   remote scrape URL. */
+const IMAGE_MAP_FILE = path.join(OUT_DIR, 'image-map.json');
+let imageMap = {};
+if (fs.existsSync(IMAGE_MAP_FILE)) {
+  try {
+    imageMap = JSON.parse(fs.readFileSync(IMAGE_MAP_FILE, 'utf8'));
+  } catch {
+    console.warn('  ! could not parse data/generated/image-map.json — using remote thumbnails');
+  }
+}
+
 /* `--if-missing` (used by predev/prebuild): do nothing if generated data is already present */
 if (process.argv.includes('--if-missing') && fs.existsSync(path.join(OUT_DIR, 'listings.json'))) {
   console.log('data/generated/listings.json already present — skipping generation.');
@@ -391,7 +405,7 @@ for (const [key, draft] of byPlace) {
     zip: parsed?.zip || null,
     website: r.website || null,
     phone: r.phoneNumber || null,
-    thumbnail: r.thumbnailUrl || null,
+    thumbnail: imageMap[key] || r.thumbnailUrl || null,
     placeId: r.placeId || null,
     cid: r.cid || null,
     fid: r.fid || null,

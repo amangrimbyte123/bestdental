@@ -6,14 +6,14 @@ import type { City } from '@/app/lib/database';
 export default function CityFAQ({ city, primaryColor }: { city: City; primaryColor: string }) {
   const [open, setOpen] = useState<number | null>(0);
   const faqs = [
-    { q: `How many dentists are listed in ${city.name}?`, a: `BestDental currently lists ${city.listingCount} dental ${city.listingCount === 1 ? 'practice' : 'practices'} in ${city.name}, ${city.state}. New listings are added as the directory is refreshed.` },
-    { q: `How do I book an appointment with a ${city.name} dentist?`, a: `Open a practice's page and use its phone number or website to book directly. BestDental is a directory and does not schedule appointments.` },
+    { q: `How many dentists are listed in ${city.name}?`, a: `Best Dental currently lists ${city.listingCount} dental ${city.listingCount === 1 ? 'practice' : 'practices'} in ${city.name}, ${city.state}. New listings are added as the directory is refreshed.` },
+    { q: `How do I book an appointment with a ${city.name} dentist?`, a: `Open a practice's page and use its phone number or website to book directly. Best Dental is a directory and does not schedule appointments.` },
     { q: `Are emergency dentists available in ${city.name}?`, a: `Some ${city.name} practices list emergency dental services and weekend hours. Check each listing's hours and services, or browse the Emergency Dentistry treatment page.` },
     { q: `Is the information on ${city.name} listings accurate?`, a: `Details are aggregated from public sources like Google Maps and can change. Always confirm hours, services and insurance with the practice before visiting.` },
   ];
   return (
     <section className="mb-12">
-      <h2 className="text-2xl font-bold text-black mb-6">{city.name} dentist FAQs</h2>
+      <h2 className="text-2xl font-bold text-black mb-6">{city.name} Dentist FAQs</h2>
       <div className="space-y-3">
         {faqs.map((f, i) => (
           <div key={i} className="bg-white rounded-xl border border-gray-100 overflow-hidden">

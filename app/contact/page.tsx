@@ -7,8 +7,8 @@ export const revalidate = false;
 export async function generateMetadata(): Promise<Metadata> {
   const basicInfo = await getBasicInfo();
   return {
-    title: `Contact | ${basicInfo?.siteName || 'BestDental'}`,
-    description: 'Contact BestDental with questions or listing corrections.',
+    title: `Contact | ${basicInfo?.siteName || 'Best Dental'}`,
+    description: 'Contact Best Dental with questions or listing corrections.',
     alternates: { canonical: '/contact' },
   };
 }

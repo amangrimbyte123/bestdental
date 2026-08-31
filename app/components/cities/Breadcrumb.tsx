@@ -9,8 +9,6 @@ export default function Breadcrumb({ city }: { city: City }) {
         <li>/</li>
         <li><Link href="/cities" className="hover:text-black">Cities</Link></li>
         <li>/</li>
-        <li><Link href={`/states/${city.stateSlug}`} className="hover:text-black">{city.state}</Link></li>
-        <li>/</li>
         <li className="text-black font-medium">{city.name}</li>
       </ol>
     </nav>

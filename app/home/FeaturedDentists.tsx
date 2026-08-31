@@ -11,7 +11,7 @@ export default function FeaturedDentists({ basicInfo, listings }: { basicInfo: P
     <section className="py-16 md:py-20 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-black mb-3">Top-rated dental practices</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-black mb-3">Top-Rated Dental Practices</h2>
           <div className="w-20 h-1 mx-auto mb-4" style={{ backgroundColor: secondaryColor }} />
           <p className="text-gray-600 max-w-2xl mx-auto">Highly reviewed practices from across the directory.</p>
         </div>

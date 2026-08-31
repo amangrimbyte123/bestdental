@@ -1,13 +1,13 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { getBasicInfo, getTopics, getStates } from '../lib/database';
+import { getBasicInfo, getTopics, getCities } from '../lib/database';
 
 export default async function Footer() {
   const basicInfo = await getBasicInfo();
   const topics = (await getTopics()).slice(0, 6);
-  const states = (await getStates(8));
+  const cities = (await getCities(8));
 
-  const siteName = basicInfo?.siteName || 'BestDental';
+  const siteName = basicInfo?.siteName || 'Best Dental';
   const tagline = basicInfo?.tagline || 'Find a trusted dentist near you.';
   const supportEmail = basicInfo?.supportEmail || 'hello@bestdental.example.com';
   const businessAddress = basicInfo?.businessAddress || 'California, United States';
@@ -20,7 +20,6 @@ export default async function Footer() {
     { href: '/', label: 'Home' },
     { href: '/treatments', label: 'Treatments' },
     { href: '/cities', label: 'Cities' },
-    { href: '/states', label: 'States' },
     { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
   ];
@@ -61,7 +60,7 @@ export default async function Footer() {
           </div>
 
           <div>
-            <h4 className="text-lg font-semibold mb-4">Popular treatments</h4>
+            <h4 className="text-lg font-semibold mb-4">Popular Treatments</h4>
             <ul className="space-y-3">
               {topics.map((t) => (
                 <li key={t.slug}>
@@ -72,11 +71,11 @@ export default async function Footer() {
           </div>
 
           <div>
-            <h4 className="text-lg font-semibold mb-4">Top states</h4>
+            <h4 className="text-lg font-semibold mb-4">Cities</h4>
             <ul className="space-y-3">
-              {states.map((s) => (
-                <li key={s.slug}>
-                  <Link href={`/states/${s.slug}`} className="text-gray-400 hover:text-white transition-colors text-sm">{s.name}</Link>
+              {cities.map((c) => (
+                <li key={c.slug}>
+                  <Link href={`/cities/${c.slug}`} className="text-gray-400 hover:text-white transition-colors text-sm">{c.name}</Link>
                 </li>
               ))}
             </ul>

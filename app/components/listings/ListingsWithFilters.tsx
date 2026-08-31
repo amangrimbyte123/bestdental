@@ -135,7 +135,7 @@ export default function ListingsWithFilters({ listings, primaryColor, cityName }
           ) : (
             <div className="bg-gray-50 rounded-xl p-12 text-center">
               <div className="text-6xl mb-4">🔍</div>
-              <h3 className="text-xl font-semibold text-black mb-2">No listings found</h3>
+              <h3 className="text-xl font-semibold text-black mb-2">No Listings Found</h3>
               <p className="text-gray-600">
                 Try adjusting your filters to see more results
               </p>

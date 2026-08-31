@@ -7,8 +7,8 @@ export const revalidate = false;
 export async function generateMetadata(): Promise<Metadata> {
   const basicInfo = await getBasicInfo();
   return {
-    title: `Find a Dentist by City | ${basicInfo?.siteName || 'BestDental'}`,
-    description: 'Browse dentists by city across the United States. Compare ratings, hours and services for practices near you.',
+    title: `Find a Dentist by City | ${basicInfo?.siteName || 'Best Dental'}`,
+    description: 'Browse dentists by city across California. Compare ratings, hours and services for practices near you.',
     alternates: { canonical: '/cities' },
   };
 }

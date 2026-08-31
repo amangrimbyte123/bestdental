@@ -13,16 +13,15 @@ interface HeroSectionProps {
   basicInfo: Partial<BasicInfo>;
   cities: HeroCity[];
   topics: HeroTopic[];
-  stats?: { listingCount?: number; cityCount?: number; stateCount?: number };
+  stats?: { listingCount?: number; cityCount?: number };
 }
 
 export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSectionProps) {
   const router = useRouter();
   const primaryColor = basicInfo.primaryColor || '#0E7C7B';
   const secondaryColor = basicInfo.secondaryColor || '#F4A259';
-  const siteName = basicInfo.siteName || 'BestDental';
-  const tagline = basicInfo.tagline || 'Find a trusted dentist near you';
-  const defaultState = basicInfo.defaultState || 'California';
+  const siteName = basicInfo.siteName || 'Best Dental';
+  const tagline = basicInfo.tagline || 'Find a trusted California dentist near you';
   const bannerImage = basicInfo.bannerImage || '';
   const bannerAlt = basicInfo.bannerAlt || `${siteName} — ${tagline}`;
 
@@ -37,7 +36,7 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
     if (city && selectedCity) {
       // The city page lists every practice in the city; label it for what it shows.
       pushRecentSearch({
-        label: `Dentists in ${selectedCity.name}, ${selectedCity.state}`,
+        label: `Dentists in ${selectedCity.name}`,
         href: `/cities/${city}`,
       });
       router.push(`/cities/${city}`);
@@ -73,23 +72,22 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
           <div className="text-center md:text-left space-y-6">
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full backdrop-blur-md border border-white/30 text-xs font-bold text-white" style={{ backgroundColor: `${secondaryColor}44` }}>
-              Trusted dentist directory · {defaultState} &amp; nationwide
+              Trusted California dentist directory
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight">{siteName}</h1>
             <p className="text-lg md:text-xl text-white/95 font-medium max-w-lg md:max-w-none">{tagline}</p>
             <p className="text-base text-white/90 max-w-lg md:max-w-none">
-              Compare {stats?.listingCount?.toLocaleString() || 'thousands of'} dental practices across {stats?.stateCount || 30}+ states — reviews, hours, services and direct contact.
+              Compare {stats?.listingCount?.toLocaleString() || 'hundreds of'} California dental practices — reviews, hours, services and direct contact.
             </p>
             <div className="flex flex-wrap gap-6 pt-4 border-t border-white/20 justify-center md:justify-start">
               <Stat value={stats?.listingCount?.toLocaleString() || '—'} label="Practices listed" />
               <Stat value={stats?.cityCount?.toLocaleString() || '—'} label="Cities covered" />
-              <Stat value={`${stats?.stateCount || '—'}`} label="States" />
             </div>
           </div>
 
           <div className="w-full">
             <form onSubmit={submit} className="bg-white rounded-3xl shadow-2xl p-8 md:p-10 border border-gray-100">
-              <h2 className="text-2xl font-bold mb-6" style={{ color: primaryColor }}>Find a dentist now</h2>
+              <h2 className="text-2xl font-bold mb-6" style={{ color: primaryColor }}>Find a Dentist Now</h2>
               <div className="space-y-4">
                 <div>
                   <label htmlFor="treatment" className="block text-sm font-semibold mb-2" style={{ color: primaryColor }}>Treatment</label>
@@ -100,11 +98,11 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
                   </select>
                 </div>
                 <div>
-                  <label htmlFor="city" className="block text-sm font-semibold mb-2" style={{ color: primaryColor }}>City (optional)</label>
+                  <label htmlFor="city" className="block text-sm font-semibold mb-2" style={{ color: primaryColor }}>City (Optional)</label>
                   <select id="city" value={city} onChange={(e) => setCity(e.target.value)} className="w-full px-4 py-3.5 rounded-xl text-gray-800 bg-gray-50 border-2 border-gray-200 focus:outline-none focus:border-gray-400 font-medium">
-                    <option value="">Anywhere in the US</option>
+                    <option value="">California Cities</option>
                     {cities.map((c) => (
-                      <option key={c.slug} value={c.slug}>{c.name}, {c.state}</option>
+                      <option key={c.slug} value={c.slug}>{c.name}</option>
                     ))}
                   </select>
                 </div>

@@ -53,7 +53,6 @@ export default async function CityPage({ params }: PageProps) {
       <JsonLd data={breadcrumbList([
         { name: 'Home', url: `${siteUrl}/` },
         { name: 'Cities', url: `${siteUrl}/cities` },
-        { name: city.state, url: `${siteUrl}/states/${city.stateSlug}` },
         { name: city.name, url: `${siteUrl}/cities/${city.slug}` },
       ])} />
       <JsonLd data={itemList(city.h1Title, listings.slice(0, 25).map((l) => `${siteUrl}/dentist/${l.slug}`))} />
@@ -66,15 +65,15 @@ export default async function CityPage({ params }: PageProps) {
             <Breadcrumb city={city} />
             <CityAbout city={city} />
             <CityListings listings={listings} city={city} primaryColor={primaryColor} />
-            <CityStats city={city} primaryColor={primaryColor} secondaryColor={secondaryColor} />
+            <CityStats city={city} listings={listings} primaryColor={primaryColor} secondaryColor={secondaryColor} />
             <div className="my-12">
-              <Link href={`/states/${city.stateSlug}`} className="text-sm font-semibold hover:underline" style={{ color: primaryColor }}>
-                ← All dentists in {city.state}
+              <Link href="/cities" className="text-sm font-semibold hover:underline" style={{ color: primaryColor }}>
+                ← All California cities
               </Link>
             </div>
             <CityWhyChoose city={city} primaryColor={primaryColor} />
             <CityFAQ city={city} primaryColor={primaryColor} />
-            <CityCTA city={city} secondaryColor={secondaryColor} />
+            <CityCTA secondaryColor={secondaryColor} />
           </div>
         </div>
       </section>

@@ -16,25 +16,25 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(siteUrl),
     title: {
-      default: basicInfo?.metaTitle || "BestDental — Find a Trusted Dentist Near You",
+      default: basicInfo?.metaTitle || "Best Dental — Find a Trusted California Dentist Near You",
       template: `%s`,
     },
     description:
       basicInfo?.metaDescription ||
-      "BestDental helps you find and compare trusted dentists across the United States — Invisalign, same-day crowns, emergency dental care, implants and more.",
+      "Best Dental helps you find and compare trusted dentists across California — same-day crowns, Invisalign, emergency dental care, implants and more.",
     keywords: basicInfo?.metaKeywords,
-    applicationName: basicInfo?.siteName || "BestDental",
+    applicationName: basicInfo?.siteName || "Best Dental",
     openGraph: {
       type: "website",
-      siteName: basicInfo?.siteName || "BestDental",
-      title: basicInfo?.ogTitle || "BestDental",
-      description: basicInfo?.ogDescription || "Find and compare trusted dentists near you.",
+      siteName: basicInfo?.siteName || "Best Dental",
+      title: basicInfo?.ogTitle || "Best Dental",
+      description: basicInfo?.ogDescription || "Find and compare trusted California dentists near you.",
       images: basicInfo?.ogImage ? [basicInfo.ogImage] : [],
     },
     twitter: {
       card: "summary_large_image",
-      title: basicInfo?.twitterTitle || "BestDental",
-      description: basicInfo?.twitterDescription || "Find and compare trusted dentists near you.",
+      title: basicInfo?.twitterTitle || "Best Dental",
+      description: basicInfo?.twitterDescription || "Find and compare trusted California dentists near you.",
       images: basicInfo?.twitterImage ? [basicInfo.twitterImage] : [],
     },
   };

@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const where = listing.city ? `${listing.city}, ${listing.state}` : listing.state || '';
   const title = `${listing.title}${where ? ` — ${where}` : ''}`;
   return {
-    title: `${title} | ${basicInfo?.siteName || 'BestDental'}`,
+    title: `${title} | ${basicInfo?.siteName || 'Best Dental'}`,
     description: `${listing.title} is a ${formatTypes(listing.types)} ${where ? `in ${where}` : ''}. ${
       listing.rating ? `Rated ${listing.rating}/5 from ${listing.ratingCount || 0} reviews. ` : ''
     }See hours, services and contact details.`,
@@ -98,7 +98,7 @@ export default async function DentistPage({ params }: PageProps) {
       <JsonLd
         data={breadcrumbList([
           { name: 'Home', url: `${siteUrl}/` },
-          ...(listing.state ? [{ name: listing.state, url: `${siteUrl}/states/${listing.stateSlug}` }] : []),
+          { name: 'Cities', url: `${siteUrl}/cities` },
           ...(listing.citySlug ? [{ name: listing.city!, url: `${siteUrl}/cities/${listing.citySlug}` }] : []),
           { name: listing.title, url: `${siteUrl}/dentist/${listing.slug}` },
         ])}
@@ -132,12 +132,8 @@ export default async function DentistPage({ params }: PageProps) {
               <ol className="flex flex-wrap items-center gap-2 text-gray-600">
                 <li><Link href="/" className="hover:text-black">Home</Link></li>
                 <li>/</li>
-                {listing.state && (
-                  <>
-                    <li><Link href={`/states/${listing.stateSlug}`} className="hover:text-black">{listing.state}</Link></li>
-                    <li>/</li>
-                  </>
-                )}
+                <li><Link href="/cities" className="hover:text-black">Cities</Link></li>
+                <li>/</li>
                 {listing.citySlug && (
                   <>
                     <li><Link href={`/cities/${listing.citySlug}`} className="hover:text-black">{listing.city}</Link></li>
@@ -151,7 +147,7 @@ export default async function DentistPage({ params }: PageProps) {
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
               <div className="lg:col-span-2 space-y-6">
                 <div className="bg-white rounded-xl shadow-md p-6 border border-gray-100">
-                  <h2 className="text-2xl font-bold text-black mb-4">About this practice</h2>
+                  <h2 className="text-2xl font-bold text-black mb-4">About This Practice</h2>
                   {listing.description && <p className="text-gray-700 mb-4">{listing.description}</p>}
                   <div className="space-y-4">
                     {listing.address && (
@@ -185,7 +181,7 @@ export default async function DentistPage({ params }: PageProps) {
 
                 {openingHours && (
                   <div className="bg-white rounded-xl shadow-md p-6 border border-gray-100">
-                    <h2 className="text-2xl font-bold text-black mb-4">Opening hours</h2>
+                    <h2 className="text-2xl font-bold text-black mb-4">Opening Hours</h2>
                     <div className="space-y-2">
                       {['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map((day) => (
                         <div key={day} className="flex justify-between py-2 border-b border-gray-100 last:border-0">
@@ -217,7 +213,7 @@ export default async function DentistPage({ params }: PageProps) {
 
                 {related.length > 0 && (
                   <div className="mt-6 bg-white rounded-xl shadow-md p-6 border border-gray-100">
-                    <h3 className="text-xl font-bold text-black mb-4">More dentists in {listing.city}</h3>
+                    <h3 className="text-xl font-bold text-black mb-4">More Dentists in {listing.city}</h3>
                     <div className="space-y-3">
                       {related.map((r) => (
                         <Link key={r.slug} href={`/dentist/${r.slug}`} className="block p-3 border border-gray-200 rounded-lg hover:shadow-md transition-shadow">

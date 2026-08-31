@@ -4,7 +4,7 @@ import { useState } from 'react';
 import type { BasicInfo } from '../lib/database';
 
 export default function ContactPageClient({ basicInfo }: { basicInfo: Partial<BasicInfo> | null }) {
-  const siteName = basicInfo?.siteName || 'BestDental';
+  const siteName = basicInfo?.siteName || 'Best Dental';
   const supportEmail = basicInfo?.supportEmail || 'hello@bestdental.example.com';
   const businessAddress = basicInfo?.businessAddress || 'California, United States';
   const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
@@ -43,7 +43,7 @@ export default function ContactPageClient({ basicInfo }: { basicInfo: Partial<Ba
               <a href={`mailto:${supportEmail}`} className="text-lg font-medium" style={{ color: primaryColor }}>{supportEmail}</a>
             </div>
             <div>
-              <h2 className="text-sm font-semibold text-gray-500 mb-1">Based in</h2>
+              <h2 className="text-sm font-semibold text-gray-500 mb-1">Based In</h2>
               <p className="text-lg text-gray-800">{businessAddress}</p>
             </div>
             <div className="p-5 rounded-xl bg-gray-50 border border-gray-100 text-sm text-gray-600">

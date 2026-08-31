@@ -19,7 +19,7 @@ export default function Header({ basicInfo }: HeaderProps) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
-  const siteName = basicInfo?.siteName || 'BestDental';
+  const siteName = basicInfo?.siteName || 'Best Dental';
   const logo = basicInfo?.logo || '';
   const logoMark = basicInfo?.logoMark || '';
   const logoAlt = basicInfo?.logoAlt || `${siteName} logo`;
@@ -36,7 +36,6 @@ export default function Header({ basicInfo }: HeaderProps) {
     { href: '/', label: 'Home' },
     { href: '/treatments', label: 'Treatments' },
     { href: '/cities', label: 'Cities' },
-    { href: '/states', label: 'States' },
     { href: '/about', label: 'About' },
     { href: '/contact', label: 'Contact' },
   ];
@@ -81,7 +80,7 @@ export default function Header({ basicInfo }: HeaderProps) {
 
           <div className="flex items-center gap-4">
             <Link href="/cities" className="hidden md:flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-white shadow-md hover:shadow-lg transform hover:scale-105 transition-all" style={{ backgroundColor: secondaryColor }}>
-              Find a dentist
+              Find a Dentist
             </Link>
             <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)} className="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-100" aria-label="Toggle menu">
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

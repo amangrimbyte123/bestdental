@@ -53,7 +53,7 @@ export default function RecentSearches({ basicInfo, examples }: Props) {
         <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
           <div>
             <h2 className="text-2xl md:text-3xl font-bold text-black">
-              {hasRecent ? 'Recent searches' : 'Popular searches'}
+              {hasRecent ? 'Recent Searches' : 'Popular Searches'}
             </h2>
             <p className="text-gray-600 text-sm mt-1">
               {hasRecent

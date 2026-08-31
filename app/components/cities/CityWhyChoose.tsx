@@ -9,7 +9,7 @@ export default function CityWhyChoose({ city, primaryColor }: { city: City; prim
   ];
   return (
     <section className="mb-12">
-      <h2 className="text-2xl font-bold text-black mb-6">Why search {city.name} dentists on BestDental</h2>
+      <h2 className="text-2xl font-bold text-black mb-6">Why Search {city.name} Dentists on Best Dental</h2>
       <div className="grid sm:grid-cols-2 gap-5">
         {reasons.map((r) => (
           <div key={r.title} className="p-5 rounded-xl border border-gray-100 bg-white">

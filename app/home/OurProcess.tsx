@@ -14,7 +14,7 @@ export default function HowItWorks({ basicInfo }: { basicInfo: Partial<BasicInfo
     <section className="py-16 md:py-20 bg-white">
       <div className="container mx-auto px-4">
         <div className="text-center mb-14">
-          <h2 className="text-3xl md:text-4xl font-bold text-black mb-3">How BestDental works</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-black mb-3">How Best Dental Works</h2>
           <div className="w-20 h-1 mx-auto" style={{ backgroundColor: secondaryColor }} />
         </div>
         <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">

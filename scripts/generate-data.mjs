@@ -1,8 +1,9 @@
 /**
- * generate-data.mjs — BestDental data pipeline
+ * generate-data.mjs — Best Dental data pipeline
  *
  * Reads the raw Google-Maps scrape under  bestdental/data/results/<keyword>/<business>.json
- * and produces clean, deduped, US-only JSON under  bestdental/data/generated/ :
+ * and produces clean, deduped, California-only JSON under  bestdental/data/generated/
+ * (scope is controlled by SCOPE_STATE_CODES below) :
  *
  *   listings.json  — every unique dental business (deduped by Google placeId)
  *   cities.json    — one row per city+state that has >=1 listing
@@ -30,6 +31,14 @@ const CSV_FILES = [
 
 /* pipeline run date — build/commit time, passed in via env for reproducible sitemaps */
 const RUN_DATE = (process.env.DATA_RUN_DATE || '2026-08-29').slice(0, 10);
+
+/* Directory scope. This is a California-only directory: any listing whose parsed
+   address is outside CA is dropped, and cities/states/keywords roll up from what
+   remains. Set to null (or add more codes) to widen coverage. */
+const SCOPE_STATE_CODES = new Set(['CA']);
+
+/* Brand name — kept here so the generated copy stays in sync with site.json. */
+const BRAND = 'Best Dental';
 
 /* `--if-missing` (used by predev/prebuild): do nothing if generated data is already present */
 if (process.argv.includes('--if-missing') && fs.existsSync(path.join(OUT_DIR, 'listings.json'))) {
@@ -220,7 +229,7 @@ console.log(`Scanning ${folders.length} keyword folders under data/results/ ...`
 
 const byPlace = new Map();       // placeId -> merged listing draft
 const droppedTypes = new Map();  // non-dental type -> count
-let totalFiles = 0, nonDental = 0, nonUS = 0, noAddr = 0;
+let totalFiles = 0, nonDental = 0, nonUS = 0, noAddr = 0, outOfScope = 0;
 
 for (const folder of folders) {
   const dir = path.join(RESULTS_DIR, folder);
@@ -292,6 +301,11 @@ for (const [key, draft] of byPlace) {
     // no usable US state -> try the keyword folder's target CA city as a last resort,
     // otherwise drop (Canada / Latin America / unparseable)
     nonUS++;
+    continue;
+  }
+  if (SCOPE_STATE_CODES && !SCOPE_STATE_CODES.has(stateCode)) {
+    // outside the directory's scope (California only) -> drop
+    outOfScope++;
     continue;
   }
   if (!city) {
@@ -399,8 +413,8 @@ const cities = [...cityMap.values()].map((c) => ({
   latitude: avg(c._lat),
   longitude: avg(c._lng),
   listingCount: c.listingCount,
-  description: `${c.name}, ${c.state} has ${c.listingCount} dental ${c.listingCount === 1 ? 'practice' : 'practices'} listed on BestDental — including general dentists, orthodontists and cosmetic dentists. Compare ratings, reviews, hours and services, then book directly.`,
-  seoTitle: `Dentists in ${c.name}, ${c.state} — Reviews, Hours & Booking | BestDental`,
+  description: `${c.name}, ${c.state} has ${c.listingCount} dental ${c.listingCount === 1 ? 'practice' : 'practices'} listed on ${BRAND} — including general dentists, orthodontists and cosmetic dentists. Compare ratings, reviews, hours and services, then book directly.`,
+  seoTitle: `Dentists in ${c.name}, ${c.state} — Reviews, Hours & Booking | ${BRAND}`,
   seoDescription: `Find and compare ${c.listingCount} trusted ${c.name}, ${c.state} dentists. Read patient reviews, check opening hours and services, and contact a practice near you.`,
   h1Title: `Dentists in ${c.name}, ${c.state}`,
   introText: `Browse ${c.listingCount} dental ${c.listingCount === 1 ? 'practice' : 'practices'} in ${c.name}. Filter by rating, verification and availability to find the right dentist for you.`,
@@ -415,8 +429,8 @@ const states = [...stateMap.values()].map((s) => ({
   listingCount: s.listingCount,
   cityCount: s._cities.size,
   featured: s.slug === 'california',
-  description: `${s.name} has ${s.listingCount} dental practices across ${s._cities.size} cities listed on BestDental. From routine checkups to Invisalign, same-day crowns and emergency dental care, find a rated dentist near you.`,
-  seoTitle: `Dentists in ${s.name} — Find a Dentist Near You | BestDental`,
+  description: `${s.name} has ${s.listingCount} dental practices across ${s._cities.size} cities listed on ${BRAND}. From routine checkups to Invisalign, same-day crowns and emergency dental care, find a rated dentist near you.`,
+  seoTitle: `Dentists in ${s.name} — Find a Dentist Near You | ${BRAND}`,
   seoDescription: `Compare ${s.listingCount} dentists across ${s.name}. Patient reviews, opening hours, services and direct contact for practices in ${s._cities.size} cities.`,
   h1Title: `Dentists in ${s.name}`,
   introText: `Explore ${s.listingCount} dental practices in ${s.name}. Choose a city to see local dentists, or search by treatment.`,
@@ -443,7 +457,7 @@ for (const folder of folders) {
     intent: meta.intent || null,
     priority: meta.priority || null,
     listingCount: count,
-    seoTitle: `${name} — ${count} Dentists Reviewed | BestDental`,
+    seoTitle: `${name} — ${count} Dentists Reviewed | ${BRAND}`,
     seoDescription: `Compare ${count} dentists for ${folder}. Patient reviews, ratings, opening hours and direct contact details.`,
     h1Title: name,
     introText: `We found ${count} dental ${count === 1 ? 'practice' : 'practices'} matching "${folder}". Compare ratings and reviews, check hours, and reach out directly.`,
@@ -476,12 +490,12 @@ write('stats.json', stats);
 const SITE_FILE = path.join(OUT_DIR, 'site.json');
 if (!fs.existsSync(SITE_FILE)) {
   fs.writeFileSync(SITE_FILE, JSON.stringify({
-    siteName: 'BestDental',
+    siteName: BRAND,
     tagline: 'Find a trusted dentist near you',
     domain: 'bestdental.example.com',
     logo: '',
     logoMark: '/logo-mark.png',
-    logoAlt: 'BestDental',
+    logoAlt: BRAND,
     bannerImage: '/hero.jpg',
     bannerAlt: 'Bright, modern dental office reception area',
     aboutImage: '/about.jpg',
@@ -490,22 +504,22 @@ if (!fs.existsSync(SITE_FILE)) {
     secondaryColor: '#F4A259',
     supportEmail: 'hello@bestdental.example.com',
     contactPhone: '(000) 000-0000',
-    metaTitle: 'BestDental — Find a Trusted Dentist Near You',
-    metaDescription: 'BestDental helps you find and compare trusted dentists across the United States — Invisalign, same-day crowns, emergency dental care, implants and more. Reviews, hours and direct booking.',
-    metaKeywords: 'dentist near me, invisalign, same day crowns, emergency dentist, dental implants, cosmetic dentist, California dentist',
-    ogTitle: 'BestDental — Find a Trusted Dentist Near You',
-    ogDescription: 'Compare dentists across the U.S. Reviews, hours, services and direct contact.',
+    metaTitle: `${BRAND} — Find a Trusted California Dentist Near You`,
+    metaDescription: `${BRAND} helps you find and compare trusted dentists across California — Invisalign, same-day crowns, emergency dental care, implants and more. Reviews, hours and direct booking.`,
+    metaKeywords: 'california dentist, dentist near me, invisalign, same day crowns, emergency dentist, dental implants, cosmetic dentist',
+    ogTitle: `${BRAND} — Find a Trusted California Dentist Near You`,
+    ogDescription: 'Compare dentists across California. Reviews, hours, services and direct contact.',
     ogImage: '/og.jpg',
-    twitterTitle: 'BestDental',
-    twitterDescription: 'Find and compare trusted dentists near you.',
+    twitterTitle: BRAND,
+    twitterDescription: 'Find and compare trusted California dentists near you.',
     twitterImage: '/og.jpg',
     defaultCity: 'San Diego',
     defaultState: 'California',
-    defaultService: 'Invisalign',
+    defaultService: 'Same-Day Crowns',
     schemaOrgType: 'Dentist',
-    businessName: 'BestDental',
+    businessName: BRAND,
     businessAddress: 'California, United States',
-    footerText: `© ${RUN_DATE.slice(0, 4)} BestDental. All rights reserved. Listings are aggregated from public sources; contact each practice to confirm details.`,
+    footerText: `© ${RUN_DATE.slice(0, 4)} ${BRAND}. All rights reserved. Listings are aggregated from public sources; contact each practice to confirm details.`,
     isLive: true,
     generatedAt: RUN_DATE,
   }, null, 2));
@@ -519,6 +533,7 @@ console.log('Done.');
 console.log(`  scanned files ......... ${totalFiles}`);
 console.log(`  dropped non-dental .... ${nonDental}`);
 console.log(`  dropped non-US ........ ${nonUS}`);
+console.log(`  dropped out-of-scope .. ${outOfScope}  (scope: ${SCOPE_STATE_CODES ? [...SCOPE_STATE_CODES].join(',') : 'nationwide'})`);
 console.log(`  unique listings ....... ${listings.length}`);
 console.log(`  addresses unparsed .... ${noAddr}`);
 console.log(`  listings w/o parsed city ${listings.filter((l) => !l.citySlug).length}`);

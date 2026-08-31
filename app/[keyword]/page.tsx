@@ -81,14 +81,14 @@ export default async function KeywordPage({ params }: PageProps) {
               <ListingsWithFilters listings={listings} primaryColor={primaryColor} cityName={kw.h1Title} />
             ) : (
               <div className="bg-gray-50 rounded-xl p-12 text-center">
-                <h2 className="text-xl font-semibold text-black mb-2">We&apos;re expanding coverage for this search</h2>
+                <h2 className="text-xl font-semibold text-black mb-2">We&apos;re Expanding Coverage for This Search</h2>
                 <p className="text-gray-600">No practices are listed yet for &ldquo;{kw.rawKeyword}&rdquo;. Try a nearby city or a related treatment below.</p>
               </div>
             )}
 
             {related.length > 0 && (
               <div className="mt-16">
-                <h2 className="text-2xl font-bold text-black mb-6">Related {kw.topic} searches</h2>
+                <h2 className="text-2xl font-bold text-black mb-6">Related {kw.topic} Searches</h2>
                 <div className="flex flex-wrap gap-3">
                   {related.map((k) => (
                     <Link key={k.slug} href={`/${k.slug}`} className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>

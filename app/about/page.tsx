@@ -22,9 +22,9 @@ export default async function AboutPage() {
   const aboutImage = basicInfo?.aboutImage || basicInfo?.bannerImage || '';
 
   const statCards = [
-    { number: Number(stats.listingCount || 0).toLocaleString(), label: 'Dental practices' },
-    { number: Number(stats.cityCount || 0).toLocaleString(), label: 'Cities covered' },
-    { number: `${stats.avgRating || '—'}★`, label: 'Average rating' },
+    { number: Number(stats.listingCount || 0).toLocaleString(), label: 'Dental Practices' },
+    { number: Number(stats.cityCount || 0).toLocaleString(), label: 'Cities Covered' },
+    { number: `${stats.avgRating || '—'}★`, label: 'Average Rating' },
   ];
 
   return (
@@ -38,7 +38,7 @@ export default async function AboutPage() {
         )}
         <div className="container mx-auto px-4 max-w-3xl relative z-10">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">About {siteName}</h1>
-          <p className="text-xl text-white/90">A free, no-nonsense directory for finding a dentist in California.</p>
+          <p className="text-xl text-white/90">A Free, No-Nonsense Directory for Finding a Dentist in California.</p>
         </div>
       </section>
 

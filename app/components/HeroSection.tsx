@@ -21,7 +21,7 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
   const primaryColor = basicInfo.primaryColor || '#0E7C7B';
   const secondaryColor = basicInfo.secondaryColor || '#F4A259';
   const siteName = basicInfo.siteName || 'Best Dental';
-  const tagline = basicInfo.tagline || 'Find a trusted California dentist near you';
+  const tagline = basicInfo.tagline || 'Find a Trusted California Dentist Near You';
   const bannerImage = basicInfo.bannerImage || '';
   const bannerAlt = basicInfo.bannerAlt || `${siteName} — ${tagline}`;
 
@@ -72,7 +72,7 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
           <div className="text-center md:text-left space-y-6">
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full backdrop-blur-md border border-white/30 text-xs font-bold text-white" style={{ backgroundColor: `${secondaryColor}44` }}>
-              Trusted California dentist directory
+              Trusted California Dentist Directory
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight">{siteName}</h1>
             <p className="text-lg md:text-xl text-white/95 font-medium max-w-lg md:max-w-none">{tagline}</p>
@@ -80,8 +80,8 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
               Compare {stats?.listingCount?.toLocaleString() || 'hundreds of'} California dental practices — reviews, hours, services and direct contact.
             </p>
             <div className="flex flex-wrap gap-6 pt-4 border-t border-white/20 justify-center md:justify-start">
-              <Stat value={stats?.listingCount?.toLocaleString() || '—'} label="Practices listed" />
-              <Stat value={stats?.cityCount?.toLocaleString() || '—'} label="Cities covered" />
+              <Stat value={stats?.listingCount?.toLocaleString() || '—'} label="Practices Listed" />
+              <Stat value={stats?.cityCount?.toLocaleString() || '—'} label="Cities Covered" />
             </div>
           </div>
 

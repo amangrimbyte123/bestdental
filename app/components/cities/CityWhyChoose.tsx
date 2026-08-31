@@ -2,10 +2,10 @@ import type { City } from '@/app/lib/database';
 
 export default function CityWhyChoose({ city, primaryColor }: { city: City; primaryColor: string }) {
   const reasons = [
-    { icon: '⭐', title: 'Top-rated first', text: `Practices in ${city.name} are sorted by Google rating so the best-reviewed offices are easy to find.` },
-    { icon: '🕒', title: 'Hours upfront', text: 'See opening hours before you call — including which offices open evenings or weekends.' },
-    { icon: '🦷', title: 'Every specialty', text: 'General dentists, orthodontists, cosmetic and emergency dental services all in one list.' },
-    { icon: '📞', title: 'Contact direct', text: 'Phone numbers and websites link straight to the practice. No booking fees, no sign-up.' },
+    { icon: '⭐', title: 'Top-Rated First', text: `Practices in ${city.name} are sorted by Google rating so the best-reviewed offices are easy to find.` },
+    { icon: '🕒', title: 'Hours Upfront', text: 'See opening hours before you call — including which offices open evenings or weekends.' },
+    { icon: '🦷', title: 'Every Specialty', text: 'General dentists, orthodontists, cosmetic and emergency dental services all in one list.' },
+    { icon: '📞', title: 'Contact Direct', text: 'Phone numbers and websites link straight to the practice. No booking fees, no sign-up.' },
   ];
   return (
     <section className="mb-12">

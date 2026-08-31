@@ -10,12 +10,12 @@ export default function DentalFAQ({ basicInfo }: { basicInfo: Partial<BasicInfo>
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   const faqs = [
-    { q: `Is ${siteName} free to use?`, a: 'Yes. Searching and browsing the directory is completely free. You contact each practice directly.' },
-    { q: 'Where does the listing information come from?', a: 'Practice names, addresses, phone numbers, ratings and hours are aggregated from public sources such as Google Maps. Always confirm details with the practice before your visit.' },
-    { q: `Does ${siteName} book appointments for me?`, a: 'No. We are a directory, not a booking service. Use the phone number or website on a practice’s page to schedule.' },
-    { q: 'Which areas do you cover?', a: 'California, with directory pages for 140+ cities. Listings are live now in San Diego, San Jose and Anaheim, and coverage is expanding to the rest. Use the city pages to see what’s available near you.' },
-    { q: 'How are practices rated?', a: 'The star rating and review count shown are the values reported on Google Maps at the time the data was collected.' },
-    { q: 'A listing is wrong or out of date — what should I do?', a: 'Email us using the address in the footer and we’ll review it. Listings are refreshed periodically.' },
+    { q: `Is ${siteName} Free to Use?`, a: 'Yes. Searching and browsing the directory is completely free. You contact each practice directly.' },
+    { q: 'Where Does the Listing Information Come From?', a: 'Practice names, addresses, phone numbers, ratings and hours are aggregated from public sources such as Google Maps. Always confirm details with the practice before your visit.' },
+    { q: `Does ${siteName} Book Appointments for Me?`, a: 'No. We are a directory, not a booking service. Use the phone number or website on a practice’s page to schedule.' },
+    { q: 'Which Areas Do You Cover?', a: 'California, with directory pages for 140+ cities. Listings are live now in San Diego, San Jose and Anaheim, and coverage is expanding to the rest. Use the city pages to see what’s available near you.' },
+    { q: 'How Are Practices Rated?', a: 'The star rating and review count shown are the values reported on Google Maps at the time the data was collected.' },
+    { q: 'A Listing Is Wrong or Out of Date — What Should I Do?', a: 'Email us using the address in the footer and we’ll review it. Listings are refreshed periodically.' },
   ];
 
   return (

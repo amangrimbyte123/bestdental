@@ -6,12 +6,12 @@ import type { City } from '@/app/lib/database';
 export default function CityFAQ({ city, primaryColor }: { city: City; primaryColor: string }) {
   const [open, setOpen] = useState<number | null>(0);
   const faqs = [
-    { q: `How many dentists are listed in ${city.name}?`, a: city.listingCount > 0
+    { q: `How Many Dentists Are Listed in ${city.name}?`, a: city.listingCount > 0
       ? `Best Dental currently lists ${city.listingCount} dental ${city.listingCount === 1 ? 'practice' : 'practices'} in ${city.name}, ${city.state}. New listings are added as the directory is refreshed.`
       : `Best Dental is still building its list of dental practices in ${city.name}, ${city.state}. Check a nearby city or a treatment page while ${city.name} coverage is added.` },
-    { q: `How do I book an appointment with a ${city.name} dentist?`, a: `Open a practice's page and use its phone number or website to book directly. Best Dental is a directory and does not schedule appointments.` },
-    { q: `Are emergency dentists available in ${city.name}?`, a: `Some ${city.name} practices list emergency dental services and weekend hours. Check each listing's hours and services, or browse the Emergency Dentistry treatment page.` },
-    { q: `Is the information on ${city.name} listings accurate?`, a: `Details are aggregated from public sources like Google Maps and can change. Always confirm hours, services and insurance with the practice before visiting.` },
+    { q: `How Do I Book an Appointment With a ${city.name} Dentist?`, a: `Open a practice's page and use its phone number or website to book directly. Best Dental is a directory and does not schedule appointments.` },
+    { q: `Are Emergency Dentists Available in ${city.name}?`, a: `Some ${city.name} practices list emergency dental services and weekend hours. Check each listing's hours and services, or browse the Emergency Dentistry treatment page.` },
+    { q: `Is the Information on ${city.name} Listings Accurate?`, a: `Details are aggregated from public sources like Google Maps and can change. Always confirm hours, services and insurance with the practice before visiting.` },
   ];
   return (
     <section className="mb-12">

@@ -7,8 +7,8 @@ export default function CityStats({ city, listings, primaryColor, secondaryColor
     : '—';
 
   const stats = [
-    { label: 'Practices listed', value: city.listingCount > 0 ? city.listingCount.toLocaleString() : '—', icon: '🦷' },
-    { label: 'Average rating', value: `${avgRating}★`, icon: '⭐' },
+    { label: 'Practices Listed', value: city.listingCount > 0 ? city.listingCount.toLocaleString() : '—', icon: '🦷' },
+    { label: 'Average Rating', value: `${avgRating}★`, icon: '⭐' },
   ];
   return (
     <section className="py-10 mb-12 bg-gradient-to-br from-gray-50 to-white rounded-xl border border-gray-100">

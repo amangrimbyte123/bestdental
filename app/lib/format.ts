@@ -64,6 +64,6 @@ export function listingHref(listing: Pick<Listing, 'slug'>): string {
 }
 
 export function formatTypes(types?: string | null): string {
-  if (!types) return 'Dental practice';
+  if (!types) return 'Dental Practice';
   return types.split(',').map((t) => t.trim()).filter(Boolean).slice(0, 3).join(' · ');
 }

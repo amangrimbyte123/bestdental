@@ -8,7 +8,7 @@ export default async function Footer() {
   const cities = (await getCities(8));
 
   const siteName = basicInfo?.siteName || 'Best Dental';
-  const tagline = basicInfo?.tagline || 'Find a trusted dentist near you.';
+  const tagline = basicInfo?.tagline || 'Find a Trusted Dentist Near You';
   const supportEmail = basicInfo?.supportEmail || 'hello@bestdental.example.com';
   const businessAddress = basicInfo?.businessAddress || 'California, United States';
   const footerText = basicInfo?.footerText || `© ${new Date().getFullYear()} ${siteName}. All rights reserved.`;

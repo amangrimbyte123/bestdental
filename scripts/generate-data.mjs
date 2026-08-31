@@ -125,12 +125,29 @@ function shortHash(s) {
   return (h >>> 0).toString(36).slice(0, 5);
 }
 
+/* words kept lowercase in a title unless they are the first or last word */
+const TITLE_LOWER = new Set([
+  'a', 'an', 'and', 'as', 'at', 'but', 'by', 'for', 'if', 'in', 'nor', 'of',
+  'off', 'on', 'or', 'per', 'so', 'the', 'to', 'up', 'via', 'vs', 'yet',
+]);
+/* tokens that always render as a fixed casing (acronyms / trademarks) */
+const TITLE_FIXED = { cerec: 'CEREC', ca: 'CA', usa: 'USA', tmj: 'TMJ' };
+
 function titleCase(s) {
-  return String(s || '')
-    .split(/\s+/)
-    .map((w) => (w.length <= 2 && /^(of|in|to|by|me|ca)$/i.test(w) ? w.toLowerCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+  const words = String(s || '').trim().split(/\s+/).filter(Boolean);
+  return words
+    .map((w, i) => {
+      const lower = w.toLowerCase();
+      if (TITLE_FIXED[lower]) return TITLE_FIXED[lower];
+      if (i !== 0 && i !== words.length - 1 && TITLE_LOWER.has(lower)) return lower;
+      // capitalize the first letter of each hyphen/slash-separated segment
+      return w.replace(/[A-Za-z][a-z]*/g, (seg, idx) =>
+        idx === 0 || w[idx - 1] === '-' || w[idx - 1] === '/'
+          ? seg.charAt(0).toUpperCase() + seg.slice(1)
+          : seg);
+    })
     .join(' ')
-    .replace(/^./, (c) => c.toUpperCase());
+    .replace(/^([a-z])/, (c) => c.toUpperCase());
 }
 
 /* very small CSV reader (handles simple quoted fields) */
@@ -572,7 +589,7 @@ const SITE_FILE = path.join(OUT_DIR, 'site.json');
 if (!fs.existsSync(SITE_FILE)) {
   fs.writeFileSync(SITE_FILE, JSON.stringify({
     siteName: BRAND,
-    tagline: 'Find a trusted dentist near you',
+    tagline: 'Find a Trusted Dentist Near You',
     domain: 'bestdental.example.com',
     logo: '',
     logoMark: '/logo-mark.png',

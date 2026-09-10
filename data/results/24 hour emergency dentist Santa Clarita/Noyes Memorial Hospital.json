@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "Noyes Memorial Hospital",
+    "address": "111 Clara Barton St, Dansville, NY 14437",
+    "latitude": 42.5526844,
+    "longitude": -77.69805939999999,
+    "rating": 2.9,
+    "ratingCount": 92,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital"
+    ],
+    "website": "http://www.urmc.rochester.edu/noyes",
+    "phoneNumber": "(585) 335-6001",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlyDGHOgFEwiQTzEiYSngrsyBQR7NfxS8d0tqJS11Z-7dtm82W031-aVVPYELTTJiLsKsuIZojvf2YxJ17-YhHLvSKUQhuiJDmS61Ymp-FG0t7trDKu4x7df6dIrPAQ2Ayl_WAJ",
+    "cid": "2541396794927895232",
+    "fid": "0x89d176fe41555555:0x2344daeb8afe52c0",
+    "placeId": "ChIJVVVVQf520YkRwFL-iuvaRCM"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Grove Dental Center",
+    "address": "175 Newark Ave #2B, Jersey City, NJ 07302",
+    "latitude": 40.7210173,
+    "longitude": -74.0454422,
+    "rating": 4.8,
+    "ratingCount": 545,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Orthodontist",
+        "Plastic surgery clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.grovedentaljc.com/",
+    "phoneNumber": "(201) 200-0222",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnlDjeUekC7RfriYJKQSP144TWy7fhDM11_wKYcE2CAUT0Q7DccTk6OG6T5SnGJbxUVH77dELDHytjJN4nU4c_UzC0nTVuqS1rW0fujLohfLGJN7N4ESiG9mWQQhIwF0NJpeQQ",
+    "cid": "3341583817967605807",
+    "fid": "0x89c250b3b058bf19:0x2e5fb0c72927182f",
+    "placeId": "ChIJGb9YsLNQwokRLxgnKcewXy4"
+}

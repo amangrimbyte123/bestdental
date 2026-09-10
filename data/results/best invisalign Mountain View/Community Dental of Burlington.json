@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Community Dental of Burlington",
+    "address": "1817 Mt Holly Rd, Burlington, NJ 08016",
+    "latitude": 40.0540883,
+    "longitude": -74.8406278,
+    "rating": 4.4,
+    "ratingCount": 500,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.burlingtondentalnj.com/",
+    "phoneNumber": "(609) 267-4200",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.burlingtondentalnj.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksrAifP3a3-uN6oRmPOToU3KpCaREmJmyR3zokyBzvX9t_HiDahj_PFDtkBrVJ05MUqEVNSGtUNLySsuHG5VJHmRlo_ZakS09-1pfCU2aIe3PxZHBKKQKT2AdffY6FXEnFeXOg",
+    "cid": "12102743826227539762",
+    "fid": "0x89c14f191f9e858d:0xa7f5956309d82f32",
+    "placeId": "ChIJjYWeHxlPwYkRMi_YCWOV9ac"
+}

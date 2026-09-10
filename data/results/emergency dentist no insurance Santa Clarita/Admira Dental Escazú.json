@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Admira Dental Escazú",
+    "address": "Centro comercial Galerias, 150 m Sur de Perimercados, San José, Escazú, Costa Rica",
+    "latitude": 9.931614999999999,
+    "longitude": -84.1298644,
+    "rating": 5,
+    "ratingCount": 53,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.admiradentalcr.com/tratamientos",
+    "phoneNumber": "+506 8599 2000",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://wa.me/50685992000",
+        "https://www.hulihealth.com/es/doctor/anthony-pereira-vindas"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzuXPQuhCJauLugvrReEwpknLigt-Elbjq9gv785WoyQCKCtoqv4cFOfPSGLiuKum0SygJDfLmre9eWv3WjLCjGARTZmUA1dIBEqcel4niUdP4RVAQ4PDovS-yMYVit9YAqddH",
+    "cid": "14618345816228671242",
+    "fid": "0x8fa0fd5df3926291:0xcadecc118c20af0a",
+    "placeId": "ChIJkWKS8139oI8RCq8gjBHM3so"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "201 Zelkova Ct NW, Conover, NC 28613",
+    "latitude": 35.727375099999996,
+    "longitude": -81.2109778,
+    "rating": 4.1,
+    "ratingCount": 4828,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4224-conover-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 464-4441",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxUV--GlevbUGHcxE_rw6CALKE6NnftGFoIYeTCVbOudVs_PpwkEyAABVgwonUevmXwlvgejYZRf1o_dPq4H6JmbovnoOSjQMPHYKqyJuPHYNNcAI1GIlg7CIhgPOSFCfdDdpC",
+    "cid": "14129119166241862693",
+    "fid": "0x88513700fe101f5f:0xc414b705bd027425",
+    "placeId": "ChIJXx8Q_gA3UYgRJXQCvQW3FMQ"
+}

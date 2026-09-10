@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "612 E Main St, Hohenwald, TN 38462",
+    "latitude": 35.5571433,
+    "longitude": -87.5286124,
+    "rating": 4.1,
+    "ratingCount": 1561,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1115-hohenwald-tn/?veh=seo_loc",
+    "phoneNumber": "(931) 796-3282",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLijlx8y9lI2C0P7dz-TA_MIw0uUUlEEa6WWEDESzhCnPjC42reEaUzpfvRBMAzuw49U7IBOqFqnfph2s-BOmwnm6fW3SPBsNMfqeNUSsNhOugahowS3gWLgeWq6ZHEd-4oFoVpQ",
+    "cid": "2569286841866309145",
+    "fid": "0x88634ab9f0867847:0x23a7f0c51f86ce19",
+    "placeId": "ChIJR3iG8LlKY4gRGc6GH8XwpyM"
+}

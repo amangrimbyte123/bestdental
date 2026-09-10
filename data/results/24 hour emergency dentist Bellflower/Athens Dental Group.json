@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "Athens Dental Group",
+    "address": "1520 Jennings Mill Rd A, Watkinsville, GA 30677",
+    "latitude": 33.922125199999996,
+    "longitude": -83.46368129999999,
+    "rating": 5,
+    "ratingCount": 766,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://athensdentalgroup.com/",
+    "phoneNumber": "(706) 353-1958",
+    "openingHours": {
+        "Tuesday": "7:50 AM–4:40 PM",
+        "Wednesday": "7:50 AM–4:40 PM",
+        "Thursday": "7:30 AM–2:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:50 AM–4:40 PM"
+    },
+    "bookingLinks": [
+        "https://www.athensdentalgroup.com/make-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9yjp5p7qkYH3HR11ba2hLtPPGoJVS8OtZnJEDXnGRO-EJdmK8zFbP7ysMbWRyJBwhaK-dqFRqEyhwcuF-OWPHcVlUe7uglnpanhHl9q8ZJIDx9zTQKOKSuQg2TCgJVMJBJBvq",
+    "cid": "4169626410357772424",
+    "fid": "0x88f6724d2f4296e5:0x39dd7d20eb765088",
+    "placeId": "ChIJ5ZZCL01y9ogRiFB26yB93Tk"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Dentist Philadelphia",
+    "latitude": 40.002497999999996,
+    "longitude": -75.1180146,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Emergency dental service",
+        "Service establishment"
+    ],
+    "phoneNumber": "(215) 234-3947",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncPYGEWRz4KDrXa-MFpPOVWm3uXVUbEXXpneiG_aRaxsihN9FfA81pmgwmGVxBs107pmnK_Pgv8CMvrH5S7DSBpGwmbKE1Z4qRpaZ6WiZH2L7b8_xk9z4iUuTc1FY-vY_aqfYU",
+    "cid": "17290879310908654326",
+    "fid": "0x89c6b790c5ae9fe1:0xeff58b1f4cdc82f6",
+    "placeId": "ChIJ4Z-uxZC3xokR9oLcTB-L9e8"
+}

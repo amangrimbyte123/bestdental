@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Great Oaks Dental",
+    "address": "108 Massingill Rd, Pickens, SC 29671",
+    "latitude": 34.8597872,
+    "longitude": -82.6745766,
+    "rating": 4.9,
+    "ratingCount": 311,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(888) 240-3023",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://greatoaksdental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmL2Q4wCoQPgJuulDJUkE1LEZWCkXDcE1aKvTU0HCKt1aMd96v6SlGzogyS6o5qnyvL-SacHbOWglsQPUp7jmcdUcMnXPesi_6x5eVyJzXptUMny8k6-ZANTsETH7wGEavkrR9K",
+    "cid": "2304486782543550717",
+    "fid": "0x88584f1ef48d6f2f:0x1ffb2e84df1758fd",
+    "placeId": "ChIJL2-N9B5PWIgR_VgX34Qu-x8"
+}

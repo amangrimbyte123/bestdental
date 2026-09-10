@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Dr. Kevin McLaughlin",
+    "address": "148 East Ave, Norwalk, CT 06851",
+    "latitude": 41.1100889,
+    "longitude": -73.40937579999999,
+    "rating": 4,
+    "ratingCount": 12,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon"
+    ],
+    "website": "http://www.norwalkoms.com/",
+    "phoneNumber": "(203) 866-0061",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "15670599807128535235",
+    "fid": "0x89e81c2f112ed30b:0xd979277f893380c3",
+    "placeId": "ChIJC9MuES8c6IkRw4AziX8nedk"
+}

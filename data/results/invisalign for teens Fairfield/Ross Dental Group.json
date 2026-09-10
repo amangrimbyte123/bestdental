@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Ross Dental Group",
+    "address": "3825 Kraus Ln Unit j, Fairfield, OH 45014",
+    "latitude": 39.322648,
+    "longitude": -84.636605,
+    "rating": 4.9,
+    "ratingCount": 556,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.rossdentalgroup.com/",
+    "phoneNumber": "(513) 738-2606",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_0rX17zcznGg6mGyVjlHZVykseFkQMGAeZbYOzzOsPVIsxJfngFmV8HfMY9iG3aSSmXMNplZi7M0DucEc8k8wGfNJLqBc6v4Xu4H0zfFfeICimZo5mY_8q0Z6J6m_v07wDcpM",
+    "cid": "3389198995757300381",
+    "fid": "0x884037b2580f731d:0x2f08da87a7397a9d",
+    "placeId": "ChIJHXMPWLI3QIgRnXo5p4faCC8"
+}

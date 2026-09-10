@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Connecticut Valley Orthodontics",
+    "address": "219 Talcottville Rd, Vernon, CT 06066",
+    "latitude": 41.835006799999995,
+    "longitude": -72.49300079999999,
+    "rating": 5,
+    "ratingCount": 600,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental hygienist",
+        "Dentist"
+    ],
+    "website": "https://ctvalleyortho.com/",
+    "phoneNumber": "(860) 872-8361",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://ctvalleyortho.com/#home-appt-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmu0QMLg2-p_Mxhhwa0o7bUb1b93oCIs4l9v73wsrXMW0f2V_zcbiZf7xn-kENLiPUsyv4oJssje0a0vqQ_rIqyguv2bPETyGLEHh4bGoOCITXNVdjyuHzfKMAx3KNX9VQTA1k",
+    "cid": "2089606999598252866",
+    "fid": "0x89e6f7c3e809da11:0x1cffc67eb3394342",
+    "placeId": "ChIJEdoJ6MP35okRQkM5s37G_xw"
+}

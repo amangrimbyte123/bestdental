@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "381 Mt Hope Ave, Rockaway, NJ 07866",
+    "latitude": 40.905892,
+    "longitude": -74.5599671,
+    "rating": 3.9,
+    "ratingCount": 878,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/rockaway/1864",
+    "phoneNumber": "(973) 989-5740",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuZxZYzS_Q3695zqeXJP9aN0lT7yj204XTMHs10JemHZ_40fFpa3feP17qJ4YS-4Moih_um61rBdPQIdHybhPyUQyoHhpMTINsb53tQhasebpVzQ2sx3zl1heJIxm6ivQ0qss",
+    "cid": "6740924334239860938",
+    "fid": "0x89c30af8a506ffa9:0x5d8c92f7902748ca",
+    "placeId": "ChIJqf8GpfgKw4kRykgnkPeSjF0"
+}

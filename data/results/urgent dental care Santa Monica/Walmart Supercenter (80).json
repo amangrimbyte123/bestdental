@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2257 Hwy 515 W, Blairsville, GA 30512",
+    "latitude": 34.8638232,
+    "longitude": -83.9983676,
+    "rating": 4,
+    "ratingCount": 3208,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3485-blairsville-ga/?veh=seo_loc",
+    "phoneNumber": "(706) 835-2881",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDKHFAY6c6Xct_knEGJjkh1ol1nXdwfpY_RuJv4vi9h8pTk5kyHCXTUSzAi3FK8zbwfjrWE-m_fsPwOGTjY1jC_dZmt4uBLXImDrY2IlyPyBDWN183QvIOmS8KZge0O7ieKpqg",
+    "cid": "14711244707713917819",
+    "fid": "0x885f22b8b9d05b6b:0xcc28d71e3f22237b",
+    "placeId": "ChIJa1vQubgiX4gReyMiPx7XKMw"
+}

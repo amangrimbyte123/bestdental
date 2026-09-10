@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Fairfield Dental Group, PA",
+    "address": "193 Fairfield Rd #1, Fairfield, NJ 07004",
+    "latitude": 40.877868,
+    "longitude": -74.294161,
+    "rating": 4.3,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(973) 227-0650",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IWpjdlxCQWRNej8vDS3-bA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=359.53116&pitch=0&thumbfov=100",
+    "cid": "13421749130637634758",
+    "fid": "0x89c30120aabb24eb:0xba43a1b90c106cc6",
+    "placeId": "ChIJ6yS7qiABw4kRxmwQDLmhQ7o"
+}

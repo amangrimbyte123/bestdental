@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "WVU Dental",
+    "address": "1 Medical Center Dr, Morgantown, WV 26505",
+    "latitude": 39.653447199999995,
+    "longitude": -79.9574781,
+    "rating": 3.3,
+    "ratingCount": 26,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist",
+        "Urgent care center"
+    ],
+    "website": "http://wvudentalcare.com/",
+    "phoneNumber": "(304) 293-6208",
+    "openingHours": {
+        "Tuesday": "9 AM–12 PM, 1–3 PM",
+        "Wednesday": "9 AM–12 PM, 1–3 PM",
+        "Thursday": "9 AM–12 PM, 2–3 PM",
+        "Friday": "9 AM–12 PM, 1–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12 PM, 1–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvORjXyqv3SrHLgBOgHaoyT2XDjdWLZG_sb8JL0itvrpCrb1JwFurkBgNRXwhG1S0_OonVwIrr8B9XZoDSEtbwnMBgk0VTAFEr4segMYjmA6goZBYrCs7W43Si7RHAo_VngeF3lg",
+    "cid": "16015382149705316863",
+    "fid": "0x88357b0a5da9f381:0xde421136475139ff",
+    "placeId": "ChIJgfOpXQp7NYgR_zlRRzYRQt4"
+}

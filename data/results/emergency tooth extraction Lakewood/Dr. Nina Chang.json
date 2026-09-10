@@ -1,0 +1,32 @@
+{
+    "position": 18,
+    "title": "Dr. Nina Chang",
+    "address": "515 Madison Ave #1212, New York, NY 10022",
+    "latitude": 40.7597372,
+    "longitude": -73.9738141,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "https://www.dentalserenity.us/",
+    "phoneNumber": "(212) 858-9266",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnp3nIixIVntE9K-Xo7w4HMkKcFvhTwXMJP7MHB5HJO0_Z7AarQegv8vyyFOfrhFskQJXhY9wchl9QFWSLW_OlSv4fUcvtFFMF5YqysJqfyJqjlBubW4xMUTfbbbFJ5gpc_ATdH",
+    "cid": "5985601207312907168",
+    "fid": "0x89c2590f1a61576b:0x53112095c108fba0",
+    "placeId": "ChIJa1dhGg9ZwokRoPsIwZUgEVM"
+}

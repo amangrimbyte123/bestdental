@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Bruno Orthodontics",
+    "address": "5454 Wisconsin Ave #1260, Chevy Chase, MD 20815",
+    "latitude": 38.9624938,
+    "longitude": -77.0873565,
+    "rating": 4.9,
+    "ratingCount": 189,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://brunosmiles.com/",
+    "phoneNumber": "(301) 656-3310",
+    "openingHours": {
+        "Tuesday": "8:45 AM–5 PM",
+        "Wednesday": "8:45 AM–5 PM",
+        "Thursday": "8:45 AM–5 PM",
+        "Friday": "8:45 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:45 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://brunosmiles.com/appointment/",
+        "https://consultation.brunosmiles.com/newpatient/office/ChevyChase-Wisconsin?rwg_token=AE37R_jvmn6EHuDGCW2PzMBNl3UHBclhP91Riixi9i_MhqgYJNayKhQXMs3btmvFCghSYB13JB2F-95Jqr1UusNng6Jclg4gRw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIV76NAnVeTcQrQYorV1q79W0hqHqOoIIWm-Ljt8D8U06uUk9GUiDwTzA4CcCQw8D8klf2NIdgLK5Lj01Umcg9xPURUlzXzSXrCYSyg_Ipk7Wgg--p9SUuu-8vArsMqh6bhyc",
+    "cid": "6971172026377690320",
+    "fid": "0x89b7c99098351d97:0x60be9405ec61dcd0",
+    "placeId": "ChIJlx01mJDJt4kR0Nxh7AWUvmA"
+}

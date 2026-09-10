@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "929 E State St, Athens, OH 45701",
+    "latitude": 39.335636099999995,
+    "longitude": -82.0666885,
+    "rating": 3.9,
+    "ratingCount": 3325,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3486-athens-oh/?veh=seo_loc",
+    "phoneNumber": "(740) 594-3398",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuIdyVH9FOU83eodDiPnYg8JUS7VWoWjD1LofdQcFpU0LWrk4O9Q617MuADR0Je8G_FchvJpbMC6JcLOcyXq5tiwqxl7lrr5WtqmOBSdCrk27UvZiR0eG-fBHaqRmTc9u4L5W4",
+    "cid": "981390368024301898",
+    "fid": "0x884872591734778b:0xd9e99571014114a",
+    "placeId": "ChIJi3c0F1lySIgRShEUEFeZng0"
+}

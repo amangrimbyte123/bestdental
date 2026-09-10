@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Amaus Dental Services",
+    "address": "421 S Warren St, Syracuse, NY 13202",
+    "latitude": 43.0465671,
+    "longitude": -76.1504587,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://amaus-dental.org/",
+    "phoneNumber": "(315) 802-6741",
+    "openingHours": {
+        "Tuesday": "1–5 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "12–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xLkbICLJr8yyqneSXvq0Ug&cb_client=search.gws-prod.gps&w=80&h=92&yaw=81.55571&pitch=0&thumbfov=100",
+    "cid": "4747681801896797273",
+    "fid": "0x89d9f3bea7c5739b:0x41e32771cca52459",
+    "placeId": "ChIJm3PFp77z2YkRWSSlzHEn40E"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Whittier Street Health Center - Satellite Clinic",
+    "address": "282 Blue Hill Ave, Boston, MA 02125",
+    "latitude": 42.3149908,
+    "longitude": -71.07847579999999,
+    "rating": 3,
+    "ratingCount": 16,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Medical Center"
+    ],
+    "website": "http://www.wshc.org/",
+    "phoneNumber": "(617) 858-2550",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.wshc.org/make-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmuaCSoOunPyGbMIkTGB5HVzwLGuBN0kct367NpXbvU78oMf9fkDFTKW0W5Ob2a-DAA5Eh5k96EkQlySyHLPfyMWCZv77OEHwHDN2Dbr6oAP6X0CyMINIblp7vnUbkBwuxp7aW",
+    "cid": "464741880814488320",
+    "fid": "0x89e37bcb9bbbf7bd:0x67318473e31cb00",
+    "placeId": "ChIJvfe7m8t744kRAMsxPkcYcwY"
+}

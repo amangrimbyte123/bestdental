@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Campus Oral & Maxillofacial Surgery",
+    "address": "1000 Rohrerstown Rd, Lancaster, PA 17601",
+    "latitude": 40.0597998,
+    "longitude": -76.3605261,
+    "rating": 4.3,
+    "ratingCount": 66,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon"
+    ],
+    "website": "http://campusoralsurgery.com/",
+    "phoneNumber": "(717) 519-5297",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Gd_vubFi2KLFXXnkh6UOZA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=304.03815&pitch=0&thumbfov=100",
+    "cid": "13613653688163520882",
+    "fid": "0x89c624031f57341f:0xbced69e6b22c5172",
+    "placeId": "ChIJHzRXHwMkxokRclEssuZp7bw"
+}

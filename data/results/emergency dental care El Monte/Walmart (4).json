@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart",
+    "address": "209 E Ridgeville Blvd, Mt Airy, MD 21771",
+    "latitude": 39.366910499999996,
+    "longitude": -77.1623844,
+    "rating": 4.1,
+    "ratingCount": 1787,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2551-mount-airy-md?veh=seo_loc",
+    "phoneNumber": "(301) 829-4433",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlLGWtxEbNH9i_yJywp0pkqUwkqTp-sMfr6iR9jVrZQ5C5XrCDydCeckJsJZ9IaFIKrKpw5gYcyv9QvFndikLiMO3JuiVW34gqb1FEUjN8qu0_f9-aW42xG6P-oWs-LUCgh7Q",
+    "cid": "1995593930656655371",
+    "fid": "0x89c82c9231fe2755:0x1bb1c61b58b7280b",
+    "placeId": "ChIJVSf-MZIsyIkRCyi3WBvGsRs"
+}

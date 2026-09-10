@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "1 Mifflin St, Philadelphia, PA 19148",
+    "latitude": 39.9247364,
+    "longitude": -75.1455486,
+    "rating": 3.9,
+    "ratingCount": 1118,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/philadelphia-snyder-ave/1443",
+    "phoneNumber": "(215) 463-7311",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8tLdHfZaClJ1mMFGxXpDBiCOiHlpNryqmuz3qsdq4rIboAJrj0UIxrng6BhlBeFrWWw-ZKPfYssJkjIAeMCfKgg4_AeWrrqcGBmjWnqDqJGImO4O0b7Fr2EmvFQkoyQegFBvCvg",
+    "cid": "16205649930884473306",
+    "fid": "0x89c6c8a923785689:0xe0e608c03cb3e1da",
+    "placeId": "ChIJiVZ4I6nIxokR2uGzPMAI5uA"
+}

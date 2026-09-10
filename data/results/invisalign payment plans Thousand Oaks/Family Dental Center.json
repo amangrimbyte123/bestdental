@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Family Dental Center",
+    "address": "8841 S Ridgeland Ave, Oak Lawn, IL 60453",
+    "latitude": 41.730721599999995,
+    "longitude": -87.7796753,
+    "rating": 5,
+    "ratingCount": 113,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(708) 599-8122",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "10 AM–1 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9Sa5yUcvjZtIfI3xAOUmzcVcLj5D4UkoKa823YJfK2SOux_oHXjMILHqkTnt8q6VNV33UHCWabafcAv0lcZG-yFuQA2FSQ_yHok2LM9P8xkFuKP5nmTwABZME0KU2zA4X0vC4u8AxEcQ",
+    "cid": "11676601101921338306",
+    "fid": "0x880e39f96a157a63:0xa20b9ed63ff4c3c2",
+    "placeId": "ChIJY3oVavk5DogRwsP0P9aeC6I"
+}

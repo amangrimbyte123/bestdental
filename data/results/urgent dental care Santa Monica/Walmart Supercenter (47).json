@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "300 Walmart Cir, Booneville, MS 38829",
+    "latitude": 34.6775763,
+    "longitude": -88.56408139999999,
+    "rating": 4.1,
+    "ratingCount": 1835,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/114-booneville-ms/?veh=seo_loc",
+    "phoneNumber": "(662) 728-6211",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljw5hyY91wxYbvonXzPbNEJJK0SZ7TWgdxNe4rzuVpeWKrKzC9eLorQdBZoosB6UdyhQnlaOdjuZiJip-LFoi8KNd00Pzklb0CKv7swt0a8vBWMrfozIecCH6QX5hDU7xEtw2Iew",
+    "cid": "1282655752432294593",
+    "fid": "0x887df1ed83136487:0x11cce89c6cd69ac1",
+    "placeId": "ChIJh2QTg-3xfYgRwZrWbJzozBE"
+}

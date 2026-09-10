@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Prime Orthodontics",
+    "address": "220 Nat Turner Blvd, Newport News, VA 23606",
+    "latitude": 37.0848218,
+    "longitude": -76.4870968,
+    "rating": 4.9,
+    "ratingCount": 210,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.primeorthodonticsva.com/",
+    "phoneNumber": "(757) 796-7846",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRgtPPbZOFISI51XLzOiH5F7P4DKpxUzLVRfaxMAhG7Gz-0ZF5saw7Mdn_tiNHCWAFObIq9NbB94SfA8XMSQyGvDptafmpW_3jvZX3DyOgSqMq_rdDXUC1dpwPfjysaBSxKeLmdQ",
+    "cid": "12681831622725315489",
+    "fid": "0x89b07985a8f58343:0xaffeeaab6ddbaba1",
+    "placeId": "ChIJQ4P1qIV5sIkRoavbbavq_q8"
+}

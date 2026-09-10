@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Dollar General",
+    "address": "2708 US-119, Crabtree, PA 15624",
+    "latitude": 40.3659343,
+    "longitude": -79.46525659999999,
+    "rating": 4.2,
+    "ratingCount": 129,
+    "type": "Dollar store",
+    "types": [
+        "Dollar store",
+        "Convenience store",
+        "Discount store",
+        "Drug store",
+        "Gift shop",
+        "Grocery store",
+        "Produce market",
+        "Toy store"
+    ],
+    "website": "https://www.dollargeneral.com/store-directory/pa/crabtree/18119",
+    "phoneNumber": "(724) 237-5991",
+    "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlORb4abtdzWSQdVEpHyOn8WaJUJv5_bWzI51vNhacEjC1aNBjM8fBcou5S88qzq70F8iHz_v5W-106d2Nq7AAg-SJwTFSum4a23BGEeA_IT_vq7Wj-UKSNg_iZzCNX_DsVAxjbycH5VnAb",
+    "cid": "974005508584800055",
+    "fid": "0x8834cc261fb17b55:0xd845cd97c787f37",
+    "placeId": "ChIJVXuxHybMNIgRN394fNlchA0"
+}

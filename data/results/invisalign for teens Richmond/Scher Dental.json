@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Scher Dental",
+    "address": "6028 Mayfield Rd, Mayfield Heights, OH 44124",
+    "latitude": 41.5195886,
+    "longitude": -81.46237459999999,
+    "rating": 4.9,
+    "ratingCount": 574,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://scherdental.com/appointment",
+    "phoneNumber": "(440) 442-3262",
+    "openingHours": {
+        "Tuesday": "7:15 AM–5 PM",
+        "Wednesday": "7:15 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfVuLFdVidqAdzaJ_jTyOSoQYR3N7rUOLXv8C2yVT1h1jWu_Whhpg6jT6l95wmB55xaJ56QFYTBSRVAsFTIZ7I8ArKn-towF1cH3EHwyiaZwxKdx-hrNl_zs-ietZurJSS3RRdAgjBC3c",
+    "cid": "104179728463603953",
+    "fid": "0x883103d443eca0ef:0x1721ee93bdea8f1",
+    "placeId": "ChIJ76DsQ9QDMYgR8ajeO-kecgE"
+}

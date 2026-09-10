@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1501 Skyland E Blvd, Tuscaloosa, AL 35405",
+    "latitude": 33.1651751,
+    "longitude": -87.5187189,
+    "rating": 3.9,
+    "ratingCount": 5751,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/715-tuscaloosa-al/?veh=seo_loc",
+    "phoneNumber": "(205) 750-0823",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmOJDkDjTD-6AXdr2pOYPDt2OQmytFX4-rhSX1vxxKkVysmypHd8gv-UtxNg-5eJ_R5YHuWbC4G9FqnGLk8baDs86HeACUPkf3UG_spk_D3G5bg5Ufqyev3X50mWUGK-OrSnnGW",
+    "cid": "13874762913756288852",
+    "fid": "0x8888a9bf8c906cf1:0xc08d0f5bc1351754",
+    "placeId": "ChIJ8WyQjL-piIgRVBc1wVsPjcA"
+}

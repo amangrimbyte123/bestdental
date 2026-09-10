@@ -1,0 +1,39 @@
+{
+    "position": 14,
+    "title": "O'Shea Dentistry",
+    "address": "755 Commerce Dr Suite 600 6th Floor, Decatur, GA 30030",
+    "latitude": 33.7774206,
+    "longitude": -84.2938413,
+    "rating": 4.9,
+    "ratingCount": 497,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.osheadentistry.com/",
+    "phoneNumber": "(404) 373-7818",
+    "openingHours": {
+        "Tuesday": "8:15 AM–3:45 PM",
+        "Wednesday": "8:15 AM–3:45 PM",
+        "Thursday": "8:15 AM–3:45 PM",
+        "Friday": "8:15 AM–3:45 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–3:45 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=osheadentistry&ln=1#/home"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnI55nVgXv-ZB4XHikFNsPkEY38dsQV67rYuvwVj44k21Y_11r0frQ4kwaexjMyK7lkL7vLgSJidA6u5D9iMZLVu8wfGgrLK2XtLyWSGfnIvC5zyQ5-oIra_WtdC-vF57x7uMmduKjGu3l1",
+    "cid": "3043177629469869837",
+    "fid": "0x88f507159fbf802b:0x2a3b89ee38f7870d",
+    "placeId": "ChIJK4C_nxUH9YgRDYf3OO6JOyo"
+}

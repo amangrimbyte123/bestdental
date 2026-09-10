@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr. Jason A. Phillips, DDS",
+    "address": "230 Harrisburg Ave #5, Lancaster, PA 17603",
+    "latitude": 40.046117699999996,
+    "longitude": -76.3113036,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.horanandphillips.com/meet-the-team/",
+    "phoneNumber": "(717) 293-2784",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FmqaipBpZAyc8aguWtuWXA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=304.82852&pitch=0&thumbfov=100",
+    "cid": "16525200529505085754",
+    "fid": "0x89c6248c75b80017:0xe5554e53cb3f693a",
+    "placeId": "ChIJFwC4dYwkxokROmk_y1NOVeU"
+}

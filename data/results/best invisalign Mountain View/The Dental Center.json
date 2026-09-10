@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "The Dental Center",
+    "address": "815 38th St SE, Cedar Rapids, IA 52403",
+    "latitude": 41.9773163,
+    "longitude": -91.61476189999999,
+    "rating": 4.9,
+    "ratingCount": 660,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://thedentalcenter.dental/",
+    "phoneNumber": "(319) 365-0534",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://thedentalcenter.dental/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrIJBwtrmyAmYae5Qcb0U47xLWvF0Pa3oTFcKYyJcJFo4_eBSKffCG8O7xmWPTsHGutTBVSr1aOXiC9TJ4qfaMICt60HSniRhcC8W4RBWZ9mG-xmUmnSkcJuL7etblCTga_g7T_D4yQ_fI",
+    "cid": "7555958440982040956",
+    "fid": "0x87e4f6b9d08880f9:0x68dc282b3c59517c",
+    "placeId": "ChIJ-YCI0Ln25IcRfFFZPCso3Gg"
+}

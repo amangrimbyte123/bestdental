@@ -1,0 +1,41 @@
+{
+    "position": 12,
+    "title": "Afton Dental",
+    "address": "360 Exchange St NW Ste 101, Concord, NC 28027",
+    "latitude": 35.4157947,
+    "longitude": -80.6693777,
+    "rating": 4.9,
+    "ratingCount": 721,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://aftondentalnc.com/",
+    "phoneNumber": "(704) 788-1717",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–3 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://aftondentalnc.com/contact-us/",
+        "https://www.patientsreach.io/schedule/AftonDental/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gWaRliN-ayeu2Q4oiDZHfv_S6N6yM3_BWlZw4x0jxZlZrtl2LNg6KcIfQCyBKU0xZ4CgTPvNJzKXNiX0Snz9PBtdGVcg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmv0TzCUnROd2HlRH2oIMvuOp4DvrpRBjQwMPIBpRKCzo8qXlhuBHrZ8nGbqRKSNv8pD_C3SwrYSds3tz16ws1EpB6XLo72X8Tkb8J_br28gO8JOp9z5yu9iTEczJ-2Sj23FqPSsw",
+    "cid": "1527828043635096902",
+    "fid": "0x885405044e58fa79:0x1533ef82cabffd46",
+    "placeId": "ChIJefpYTgQFVIgRRv2_yoLvMxU"
+}

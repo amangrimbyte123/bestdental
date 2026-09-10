@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Straith Hospital for Special Surgery",
+    "address": "23901 Lahser Rd, Southfield, MI 48033",
+    "latitude": 42.4643839,
+    "longitude": -83.2612802,
+    "rating": 4.5,
+    "ratingCount": 236,
+    "type": "Specialized hospital",
+    "types": [
+        "Specialized hospital",
+        "Orthopedic clinic",
+        "Rehabilitation center",
+        "Surgeon",
+        "Surgical center"
+    ],
+    "website": "https://straithhospital.org/",
+    "phoneNumber": "(248) 357-3360",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxdYILQSDN4XNWWP4EVvQjp3ylMlX8QmPjsvovHP8R3RfBjfNBWv_C2_X7e_GDdxMIDlJ2zMuTA5zi2KBI-jC5Tm25mhN3s6KSwLwsnn-hc8OaUZ6CPf8sW9w8nksjl78Bfk2S",
+    "cid": "9571318114668078936",
+    "fid": "0x8824b631e12417c1:0x84d4271d410d6758",
+    "placeId": "ChIJwRck4TG2JIgRWGcNQR0n1IQ"
+}

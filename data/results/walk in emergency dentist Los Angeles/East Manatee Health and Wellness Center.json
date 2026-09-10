@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "East Manatee Health and Wellness Center",
+    "address": "1312 Manatee Ave E, Bradenton, FL 34208",
+    "latitude": 27.4944134,
+    "longitude": -82.5489906,
+    "rating": 3.8,
+    "ratingCount": 692,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical clinic",
+        "Diabetes center",
+        "Eye care center",
+        "Family practice physician",
+        "Optometrist",
+        "Pharmacy",
+        "Walk-in clinic"
+    ],
+    "website": "https://mcr.health/location/east-manatee-health-and-wellness-center/",
+    "phoneNumber": "(941) 708-8700",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://mcr.health/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTAXXcMIyoPJMyUzPVuhpcaEToZrvRiCTlU9MlagQg7ac1VekHAVnyZ69TMvFwj6_Sb91T6WyEUQSq3GH6OvQk8T4rn7ph3XDijd6TzVWJRDAbioiNg040U_Nhk_j4h_k3kMv1ww",
+    "cid": "4947189408632758755",
+    "fid": "0x88c33d770f56fec7:0x44a7f28e4a2161e3",
+    "placeId": "ChIJx_5WD3c9w4gR42EhSo7yp0Q"
+}

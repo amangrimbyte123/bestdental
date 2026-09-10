@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Waldorf Dental Group",
+    "address": "3450 Old Washington Rd Ste 204, Waldorf, MD 20602",
+    "latitude": 38.6169984,
+    "longitude": -76.9149687,
+    "rating": 4.8,
+    "ratingCount": 817,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://waldorfdentalgroup.com/",
+    "phoneNumber": "(240) 213-2936",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/underbitedental?lid=23550&rwg_token=AE37R_h7Ahqujy1enkcdUwuNQDJVjwGNTedacIxdg0b-akG1Wm7cNL7Awva_pMacQBsGU1LuKafPbi7tXVC1KoHDZRD5p-cgbg%3D%3D",
+        "https://app.nexhealth.com/appt/underbitedental?lid=23550"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnoWqzslVsyQMRE3Vxq1Irj7AcMAlLzYEf2tqkOAH0tLkBV_fgv1swjKfO6al3LmHWZJhayZdpP_Jmsc8lCxK83su57TZShJlVGJYaydve7zALkorVhl9O86ZUcA1exZYTzeJWHH_w5jX_T",
+    "cid": "9114946442145663810",
+    "fid": "0x89b7a0d2ff1ae6d3:0x7e7ecb7efecd8b42",
+    "placeId": "ChIJ0-Ya_9Kgt4kRQovN_n7Lfn4"
+}

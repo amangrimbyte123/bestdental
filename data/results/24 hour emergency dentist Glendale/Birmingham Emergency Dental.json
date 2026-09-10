@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Birmingham Emergency Dental",
+    "address": "4616 Montevallo Rd #200, Irondale, AL 35210",
+    "latitude": 33.523765499999996,
+    "longitude": -86.7231046,
+    "rating": 4.8,
+    "ratingCount": 319,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental clinic",
+        "Dental implants provider",
+        "Dentist",
+        "Endodontist",
+        "Oral surgeon",
+        "Walk-in clinic"
+    ],
+    "website": "http://birminghamemergencydental.com/",
+    "phoneNumber": "(205) 202-9540",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "8:30 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientviewer.com/?RSID=3435353939&CID=30&C=1363"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjSgQWqpt_bEDvdIdeYDzzoScrI7OdE4Cr5qVfNqBnUfti6xw_hBgJ03FnAbdBFT3ydbIINMFBjHckthPzT1oLMZUefJ_GbrsG8c56xU6BQWyBY30sxdck6WDmWnD-3z4z-NWy",
+    "cid": "5413129672473724801",
+    "fid": "0x88891133715e55e9:0x4b1f4cc1d2ec4781",
+    "placeId": "ChIJ6VVecTMRiYgRgUfs0sFMH0s"
+}

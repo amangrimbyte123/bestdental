@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "11160 Veirs Mill Rd, Silver Spring, MD 20902",
+    "latitude": 39.0367469,
+    "longitude": -77.0567671,
+    "rating": 3.8,
+    "ratingCount": 621,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/wheaton/1415",
+    "phoneNumber": "(301) 946-8006",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyIDmdPLtZjCA7BXCRVw9P9eq4jH_3K_Bl_aVwh_dt2QcpXOr0wsmy4YdVh-8fgmhOtIlxdCpzEx3aOiSOH2cakvPcIRgi6Vj9jFNi8K82Ngjpmmb0vltxpAJkQ8WPmAnQqWmZ",
+    "cid": "18095345035792310144",
+    "fid": "0x89b7cf1dce10fa5d:0xfb1f946fd2875f80",
+    "placeId": "ChIJXfoQzh3Pt4kRgF-H0m-UH_s"
+}

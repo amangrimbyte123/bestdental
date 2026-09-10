@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "WellSpan Ephrata Community Hospital",
+    "address": "169 Martin Ave, Ephrata, PA 17522",
+    "latitude": 40.1869805,
+    "longitude": -76.1821421,
+    "rating": 3,
+    "ratingCount": 302,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Emergency care service",
+        "Medical diagnostic imaging center",
+        "Medical laboratory",
+        "MRI center"
+    ],
+    "website": "https://www.wellspan.org/locations/wellspan-ephrata-community-hospital-loc0000169489",
+    "phoneNumber": "(717) 733-0311",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmu01d5mi2bkR1_eNip9MUlvWIyjubhcpxet0n0NRXB5EZo2Xk7tfM_1hWGlDgzLXEHo3jMqx04Dlf4-5i2RxSW_eH_JvLr8w6G5vZtFLiq91AzcMl1GUh1epEQSW-p0i_lRsVYxFJqYnSJ",
+    "cid": "16570800156216495525",
+    "fid": "0x89c6169f644cd9e3:0xe5f74ef23b458da5",
+    "placeId": "ChIJ49lMZJ8WxokRpY1FO_JO9-U"
+}

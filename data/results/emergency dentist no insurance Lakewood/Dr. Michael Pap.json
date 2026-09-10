@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Dr. Michael Pap",
+    "address": "18611 Detroit Ave, Lakewood, OH 44107",
+    "latitude": 41.4811902,
+    "longitude": -81.8276075,
+    "rating": 4.5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.wfamilydental.com/",
+    "phoneNumber": "(216) 221-2210",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=OngIKEPaeStINqTqPlggQA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=109.51767&pitch=0&thumbfov=100",
+    "cid": "4318957458485240298",
+    "fid": "0x8830f288b40560ab:0x3bf004ecf90961ea",
+    "placeId": "ChIJq2AFtIjyMIgR6mEJ-ewE8Ds"
+}

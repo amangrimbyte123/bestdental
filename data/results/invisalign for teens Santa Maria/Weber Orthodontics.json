@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Weber Orthodontics",
+    "address": "210 W Willow Ave, Wheaton, IL 60187",
+    "latitude": 41.8630359,
+    "longitude": -88.1087029,
+    "rating": 4.8,
+    "ratingCount": 130,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://weberortho.com/",
+    "phoneNumber": "(630) 665-5552",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–3 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWli8f058Tcm3BAfPU4uoIF30jWXvefeGu0lzpY9LGiihHKRXQegqHjMFpBV4lIIUmjKiqY29SFzGbaocDQiW2nwrQ1ugzO-5_HPruBjhsOvMyeooBTgANDotPMucf1f8_oIRuSs",
+    "cid": "1910653147566341349",
+    "fid": "0x880e54606c092249:0x1a8400ea25ac7ce5",
+    "placeId": "ChIJSSIJbGBUDogR5XysJeoAhBo"
+}

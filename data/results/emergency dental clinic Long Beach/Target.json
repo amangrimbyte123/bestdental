@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "500 Geneva Ave, Dorchester, MA 02122",
+    "latitude": 42.2988962,
+    "longitude": -71.0622758,
+    "rating": 3.9,
+    "ratingCount": 148,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/boston-dorchester-fields-corner/3363",
+    "phoneNumber": "(857) 385-3081",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnX-tdS9zaTdU2spGxb938CBqA7XdLCn4S58POfYnb6DUWAYW9QQSWKv17lafrDOOKuMm3t2n8f3Yl04_b12y-8ttraPmefM02q_mEnIVoPLa44W9cUFXApohaRK33L7dhs_wL-c2Z3cJXq",
+    "cid": "2731868625084978498",
+    "fid": "0x89e37bf0fd6e20e7:0x25e98c0a5b399542",
+    "placeId": "ChIJ5yBu_fB744kRQpU5WwqM6SU"
+}

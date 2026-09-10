@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Detroit Dental Company of Troy",
+    "address": "77 W Square Lake Rd, Troy, MI 48098",
+    "latitude": 42.605976299999995,
+    "longitude": -83.1512545,
+    "rating": 4.9,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.detroitdentalcompany.com/troy",
+    "phoneNumber": "(248) 879-2980",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/ddctroy?rwg_token=AE37R_jP1pVjBbSJGiwTXEp8U0IfGX2DeB7ik0iEYjEPvrftnK7V9kOJi788B3oauJNkBigWzgkY6FlFldIEBewnH9hZVDN65rHq1Bfk55yWt309CnDDf0k%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXpjWCcYFgNrwByGcJLnxSI6IYaIL-Aanz80K3U7hImUC6exrhEpdN7IVrc1a2U7tH406I9lPwPi3rZQ1VZ-y6Wxip0OfpNgJIxTXn27zVTKLlze0wqu_1n9oEtWk65qrBQsl7apj2GgI",
+    "cid": "7301633596634602915",
+    "fid": "0x8824c366ff81af57:0x65549d1207769da3",
+    "placeId": "ChIJV6-B_2bDJIgRo512BxKdVGU"
+}

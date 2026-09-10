@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Asheville Dental",
+    "address": "10C Yorkshire St, Asheville, NC 28803",
+    "latitude": 35.556188999999996,
+    "longitude": -82.53628499999999,
+    "rating": 5,
+    "ratingCount": 1143,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Medical Center",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.ashevilledental.com/",
+    "phoneNumber": "(828) 277-9907",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.ashevilledental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfu6D3NgpGhqrslH7mkq3NvN-yunYiL_NXXNBK72RHxDZg6zUUvBUIdy293C0r2MHh8CT82DSWOgV7fP9CA26-fU2NDyCxzmQoVB2UNFwNyjHgvtCZyxPo67NtYAhTl6-wB1Zw",
+    "cid": "12852367473692082912",
+    "fid": "0x8859f31ef85132cd:0xb25cc81f603382e0",
+    "placeId": "ChIJzTJR-B7zWYgR4IIzYB_IXLI"
+}

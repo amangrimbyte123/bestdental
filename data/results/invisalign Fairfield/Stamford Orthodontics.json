@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Stamford Orthodontics",
+    "address": "999 Summer St, Stamford, CT 06905",
+    "latitude": 41.060171,
+    "longitude": -73.540341,
+    "rating": 4.6,
+    "ratingCount": 77,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.stamfordortho.net/",
+    "phoneNumber": "(203) 325-3331",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4jyCPAzFIoQdvdw61aHTdNLJyZzTTtJgcokRKsUrwe13H8CdFSziaCcu30OaqxnmXplY9O3xofJEyf6sTmJA76ZCsGQPQl5AK56YRq9h91w0DgkVMqa-z1V3vEYg064SAp47xsg",
+    "cid": "7856707722235177531",
+    "fid": "0x89c2a1e95cf725a7:0x6d08a20bf7e56a3b",
+    "placeId": "ChIJpyX3XOmhwokRO2rl9wuiCG0"
+}

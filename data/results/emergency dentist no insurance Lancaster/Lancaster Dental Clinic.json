@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Lancaster Dental Clinic",
+    "address": "669 Manawagonish Rd, Saint John, NB E2M 3W6, Canada",
+    "latitude": 45.2558812,
+    "longitude": -66.1011924,
+    "rating": 4.3,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 506-672-3184",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwPOpDoyofENkIT5-oBYI_L7Q820PkbDFRdBpmeFMF9a6swD2sCiXn-i0zR7wYoc8-078ZM7O_GRKtyxIN_Ea_ZjqZfxOBd1Zo90qcji9i-haEtAzNG6hk1lFRV0-zdfdXLks",
+    "cid": "8573784138221278766",
+    "fid": "0x4ca7b4c16b2addb3:0x76fc333f738ed62e",
+    "placeId": "ChIJs90qa8G0p0wRLtaOcz8z_HY"
+}

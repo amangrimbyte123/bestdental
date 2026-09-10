@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Bloomingdale Dental Care",
+    "address": "290 Springfield Dr #100, Bloomingdale, IL 60108",
+    "latitude": 41.940502699999996,
+    "longitude": -88.11124099999999,
+    "rating": 4.9,
+    "ratingCount": 277,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "http://bloomingdaledental.com/",
+    "phoneNumber": "(630) 529-0027",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://bloomingdaledental.com/make-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljq_sZAhP20o1V4TVFGIEmE5J3badlvX4G4nnU4sU5AqBVr1wmID-TTCzc9qoWMpQj_fOXumSmYsx_xVPOCjPYtOjl5nbT7Hp7hm81L3hmBAMQMbYX1Nbi93tEnIU9_pGawzU",
+    "cid": "8184561939816950200",
+    "fid": "0x880fab0b11a041d5:0x719567b878f8a9b8",
+    "placeId": "ChIJ1UGgEQurD4gRuKn4eLhnlXE"
+}

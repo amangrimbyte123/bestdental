@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "The Veterinary Care Center",
+    "address": "129 Glover Ave Suite 1A, Norwalk, CT 06850",
+    "latitude": 41.1507001,
+    "longitude": -73.4279671,
+    "rating": 4.3,
+    "ratingCount": 86,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.vcchope.com/",
+    "phoneNumber": "(203) 838-6626",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvBF5YIWgfrgNrT2RXCAoPiIWnFzae83FpB4BGxz3Tp_xlfiAzOXcBLMXvU7ZdR38Y-tDtS44SQdBEkeYg8NuyzRHjP2vVZBr_3Lca-MJSURVBAHx3aOLoFlBTAimnuH7t_oaz",
+    "cid": "13594819830530560131",
+    "fid": "0x89e81e712d63130b:0xbcaa809b8035d083",
+    "placeId": "ChIJCxNjLXEe6IkRg9A1gJuAqrw"
+}

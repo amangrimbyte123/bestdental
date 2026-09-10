@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "O'Brien Orthodontics",
+    "address": "1911 N Fairfield Rd, Beavercreek, OH 45432",
+    "latitude": 39.7460847,
+    "longitude": -84.0561127,
+    "rating": 4.8,
+    "ratingCount": 20,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.obrienorthodontics.com/",
+    "phoneNumber": "(937) 438-1770",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–12 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFy_hvjXlqpBvYr0PhJ9_YqQWPNiaZkV_HwWIPOJKq2IzEcLqEs6oXaSUPkHl3y7JxK21ERvvkcx-_fEOwMlDF8wgcHTPr2EXiN2aAKuTIAuVyJlLc_GoyqEGUk4kNv5mI9FU",
+    "cid": "9576098901710124452",
+    "fid": "0x88409bfc996c3ac7:0x84e52336fa70b5a4",
+    "placeId": "ChIJxzpsmfybQIgRpLVw-jYj5YQ"
+}

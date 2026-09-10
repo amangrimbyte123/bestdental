@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart",
+    "address": "700 Tuckers Wy, St Albans City, VT 05478",
+    "latitude": 44.8419113,
+    "longitude": -73.0897051,
+    "rating": 3.7,
+    "ratingCount": 2008,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2332-st.-albans-vt?veh=seo_loc",
+    "phoneNumber": "(802) 528-4110",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzjfmNwupsBaSFOCRCYpEn2GgOXIzmbhEV-LNQFacKGapae5LsoArcZVUj1-0VU8BjkR2nypfJfA1PuVD7gxcwQ-fZJETBvJTuS5XLCOUWrHZBqkGSRtcGgVlegRMcUps97o1C",
+    "cid": "2749741582404839076",
+    "fid": "0x4cca1b096bffffff:0x26290b66835c66a4",
+    "placeId": "ChIJ____awkbykwRpGZcg2YLKSY"
+}

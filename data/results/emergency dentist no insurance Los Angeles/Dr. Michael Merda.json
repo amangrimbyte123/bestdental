@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr. Michael Merda",
+    "address": "338 W Allegan St, Otsego, MI 49078",
+    "latitude": 42.4615886,
+    "longitude": -85.70368649999999,
+    "rating": 3.7,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.otsegofamilydentistry.com/",
+    "phoneNumber": "(269) 694-2074",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=klgzv8BgoT-yak74HzHHWw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=339.89896&pitch=0&thumbfov=100",
+    "cid": "8703142233312674681",
+    "fid": "0x88177df299a6e62d:0x78c7c5bffe4d4379",
+    "placeId": "ChIJLeammfJ9F4gReUNN_r_Fx3g"
+}

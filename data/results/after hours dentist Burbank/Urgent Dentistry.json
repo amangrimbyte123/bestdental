@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Urgent Dentistry",
+    "address": "1411 W Burbank Blvd, Burbank, CA 91506",
+    "latitude": 34.182521699999995,
+    "longitude": -118.32774479999999,
+    "rating": 1,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(708) 827-7464",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8 AM–4 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4kTZWFGmS-Te7E21gM5IxU1osB_M2-GunRH49g7mEKPCrEyr-IRroV1MAMGAllKwvSnHNx2So1H-MjIWKq4XDRKce9z7xfFHowPFmpOORzmUdcyP6UcsLboxeqkML-uXyExI",
+    "cid": "13983398039225984888",
+    "fid": "0x80c295d2c8e147bb:0xc20f026df0f56778",
+    "placeId": "ChIJu0fhyNKVwoAReGf18G0CD8I"
+}

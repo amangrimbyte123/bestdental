@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Pascack Dental Arts",
+    "address": "21 S Kinderkamack Rd, Montvale, NJ 07645",
+    "latitude": 41.0388551,
+    "longitude": -74.0299663,
+    "rating": 5,
+    "ratingCount": 905,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.pascackdental.com/",
+    "phoneNumber": "(201) 391-5565",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://pascackdental.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkX4IuL-ycANT-fq2-6iVvXQhIxb14KrsCeHmjDjSi5U9qmTEY3pwLOR43phb4wTfSIel48Cwm2DtOcm3ABoER1bMHtTpF9dwyz68ZcCgE886rdeXMdm2gfm-ml0RCJZjNYQwc5GA",
+    "cid": "4196700335641387952",
+    "fid": "0x89c2e6001f8d49a5:0x3a3dacb85eaae3b0",
+    "placeId": "ChIJpUmNHwDmwokRsOOqXrisPTo"
+}

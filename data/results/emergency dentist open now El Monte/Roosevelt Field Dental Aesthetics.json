@@ -1,0 +1,26 @@
+{
+    "position": 20,
+    "title": "Roosevelt Field Dental Aesthetics",
+    "latitude": 40.725160599999995,
+    "longitude": -73.64582,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(516) 294-1919",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "cid": "16945092512403967361",
+    "fid": "0x26f97dfece5e9613:0xeb290fdc6ff84d81",
+    "placeId": "ChIJE5Zezv59-SYRgU34b9wPKes"
+}

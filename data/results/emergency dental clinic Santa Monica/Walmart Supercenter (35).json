@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "3600 Mallory Ln, Franklin, TN 37067",
+    "latitude": 35.9390646,
+    "longitude": -86.8195559,
+    "rating": 4,
+    "ratingCount": 4980,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/272-franklin-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 771-0929",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlv0KfNlvEEFDG3uuIpOHszT83TO-Py89LSK5DcTGANmrMakw3gziJhEUjab3tv4j_xo2pApXasBbymVuTh9neKncUhL1C42j_CpbszbcqciSxtRTeupr8PkbBEwdufTceNvhI",
+    "cid": "12187813791565622077",
+    "fid": "0x8864794a618d0c69:0xa923d011d2e02b3d",
+    "placeId": "ChIJaQyNYUp5ZIgRPSvg0hHQI6k"
+}

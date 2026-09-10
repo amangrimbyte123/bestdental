@@ -1,0 +1,33 @@
+{
+    "position": 15,
+    "title": "Veterinary Referral Center",
+    "address": "340 Lancaster Ave, Malvern, PA 19355",
+    "latitude": 40.038008,
+    "longitude": -75.551706,
+    "rating": 4.7,
+    "ratingCount": 2014,
+    "type": "Emergency veterinarian service",
+    "types": [
+        "Emergency veterinarian service",
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "https://www.vrcmalvern.com/?y_source=1_MjkzNDQyODItNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "phoneNumber": "(610) 647-2950",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://www.vrcmalvern.com/contact-us?y_source=1_MjkzNDQyODItNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmy-6wDDrwTCoLZVwbxwkzWpQ4WDSNbU7c0xEbrGDVvLGJY3hjNa3dRlRXtZh5UByiDTtJxk4CDmzTiCDU1OR1QJ7I1w_Q8Okip2TbO4wjv3_cGAOVNu7DTk-HkOJrm87IGh2mb",
+    "cid": "640926684964107228",
+    "fid": "0x89c6f2b80b11b495:0x8e5076c985ab3dc",
+    "placeId": "ChIJlbQRC7jyxokR3LNamGwH5Qg"
+}

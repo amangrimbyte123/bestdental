@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Huffard Animal Hospital",
+    "address": "8073 Ritchie Hwy, Pasadena, MD 21122",
+    "latitude": 39.1270976,
+    "longitude": -76.58966769999999,
+    "rating": 4.6,
+    "ratingCount": 1145,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Emergency veterinarian service",
+        "Pet boarding service",
+        "Pet sitter"
+    ],
+    "website": "https://huffardanimalhospital.com/?utm_source=gmb&utm_medium=organic&y_source=1_MTk4ODYxMTgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "phoneNumber": "(410) 768-3620",
+    "openingHours": {
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "7:30 AM–8 PM",
+        "Thursday": "7:30 AM–8 PM",
+        "Friday": "7:30 AM–8 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://my.vitusvet.com/Appointments/schedule/1ee82e0e-2585-4914-8702-56db4c1697e2?utm_source=gmb&utm_medium=organic&y_source=1_MTk4ODYxMTgtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0Ah2NiTbaZa9qmFcKH1Q_y6e7wevoayA3E02J1iUhIJEvOEeO4qVlUTxmDiI0S2D-bUXdtWYpRGnOk0pGPVN7zsQ4AXaXv-RdlfdUZlQnezd_MUCqlpgyn6Js6qntCzuSkaYU",
+    "cid": "2073088823910911340",
+    "fid": "0x89b7fc7c1d4ea79d:0x1cc5174d390acd6c",
+    "placeId": "ChIJnadOHXz8t4kRbM0KOU0XxRw"
+}

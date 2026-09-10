@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1109 W Corbett Ave, Swansboro, NC 28584",
+    "latitude": 34.699384099999996,
+    "longitude": -77.15049359999999,
+    "rating": 4.1,
+    "ratingCount": 2651,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/7179-swansboro-nc/?veh=seo_loc",
+    "phoneNumber": "(910) 708-5010",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTae6DeAcswtpUtL1EolkIBkHrqR5AYAxAd8gXHyOLJmn5lzEXWaKtYzuULkPPl88Ke3Vqf8IFLnX8VlKDKuCILgwhI2On1osbqZLS7vJk1hFZ-ljqZ_ukLAeLC1Q-0nilcO0i9A",
+    "cid": "17333554023983124719",
+    "fid": "0x89a8fd29ce6e7c93:0xf08d278c368e90ef",
+    "placeId": "ChIJk3xuzin9qIkR75CONownjfA"
+}

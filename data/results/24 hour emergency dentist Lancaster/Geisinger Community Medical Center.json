@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Geisinger Community Medical Center",
+    "address": "1800 Mulberry St, Scranton, PA 18510",
+    "latitude": 41.4002057,
+    "longitude": -75.6460843,
+    "rating": 2.4,
+    "ratingCount": 608,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Medical Center",
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "https://www.geisinger.org/patient-care/find-a-location/geisinger-community-medical-center",
+    "phoneNumber": "(570) 703-8000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksbdbk-PjsF6whj4nHBqf7orZpKahSc1gybxG4q30bWJdhMkZt118qlQaZFO-DOH5CUFGOtZ4Nx7QXnMzowRzOD2OWQAsvLeuNHIMsxHK_mPqHvwSyL_KbYLKLVRiR5HIgqPpR",
+    "cid": "9336935903041615499",
+    "fid": "0x89c4decc9149f325:0x819375bc0f62f68b",
+    "placeId": "ChIJJfNJkczexIkRi_ZiD7x1k4E"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "McLeod Health Loris",
+    "address": "3655 Mitchell St, Loris, SC 29569",
+    "latitude": 34.0573216,
+    "longitude": -78.8980526,
+    "rating": 3.2,
+    "ratingCount": 191,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital",
+        "Medical clinic"
+    ],
+    "website": "https://www.mcleodhealth.org/locations/mcleod-loris/",
+    "phoneNumber": "(843) 716-7000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnoorG6UNmAsSMip-2PA4Vksus3_HS5pLZlRpcLKRdZWRWsO_S55TjKSoV14w9WNHutcENyjSIBfpGUuHXLQszd3w-sd634ouVHYhqIKvYO4KKsi0oPdN9kKKTKQZ8l9VN1CGSf",
+    "cid": "15170628529808362636",
+    "fid": "0x89aa9c4ee795ea35:0xd288e6453aa24c8c",
+    "placeId": "ChIJNeqV506cqokRjEyiOkXmiNI"
+}

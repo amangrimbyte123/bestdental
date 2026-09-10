@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Sunset Dental Care",
+    "address": "1645 Rte 112 suite a, Mt Sinai, NY 11766",
+    "latitude": 40.9377224,
+    "longitude": -73.013221,
+    "rating": 4.9,
+    "ratingCount": 80,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://sunsetdentalcare.net/",
+    "phoneNumber": "(631) 475-6444",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://sunsetdentalcare.net/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfT9QvUg1I-QAr6rkEwYPuBdy1oZql_dmaXMFjKFR0-VC-Q9UOzHvjiTxo_SN_Fw8nxhzsZBTYiy3dEGbVuAr5rI358qiOmzLRRSPSh81Vv0gH6a0CYn4xHWgCY5d9SEMs9tbK",
+    "cid": "12879870146101042674",
+    "fid": "0x89e849204d1f429d:0xb2be7da84b82ddf2",
+    "placeId": "ChIJnUIfTSBJ6IkR8t2CS6h9vrI"
+}

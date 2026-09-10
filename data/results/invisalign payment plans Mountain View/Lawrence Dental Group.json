@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Lawrence Dental Group",
+    "address": "500 3rd Ave, Kingston, PA 18704",
+    "latitude": 41.260058,
+    "longitude": -75.8803319,
+    "rating": 4.9,
+    "ratingCount": 311,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://drlawrencedental.com/",
+    "phoneNumber": "(570) 288-5588",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–1 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.appointnow.com/?P=4888&O=114&PT=0&campaignID&rwg_token=AE37R_imQ6yCcg-Nfamc8LRPoJL8gyP90ul3GOiseJCgFoNCSn7OFzZotuevmG5ZoO3YeYZcHx8mwhpw7xVghzv59TJVjpwG1w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDiGms89p0oT-jEWJsI8jEYf8miN5Fa9nrR46qIqO7prjnGwM_GpTuZtKWaYKvmRp2RWePp7qQMV_2z-R5GOOHUr0Pp-OO177DTKDgheAReiVbkvo5zAr4pwTqr8jjiCFKl0xC5w",
+    "cid": "15098295634321695469",
+    "fid": "0x89c5198e4e491f7d:0xd187ebe29d9362ed",
+    "placeId": "ChIJfR9JTo4ZxYkR7WKTneLrh9E"
+}

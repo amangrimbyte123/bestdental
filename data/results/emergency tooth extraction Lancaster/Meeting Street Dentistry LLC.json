@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Meeting Street Dentistry LLC",
+    "address": "1440 W Meeting St, Lancaster, SC 29720",
+    "latitude": 34.7124003,
+    "longitude": -80.80455479999999,
+    "rating": 4.8,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://meetingstreetdentistry.com/",
+    "phoneNumber": "(803) 285-1571",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BT-QOcoiFDt-fEh1QOFVCQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=355.86536&pitch=0&thumbfov=100",
+    "cid": "7785349530673526145",
+    "fid": "0x8855d7e0be94bd69:0x6c0b1e264c0cb581",
+    "placeId": "ChIJab2UvuDXVYgRgbUMTCYeC2w"
+}

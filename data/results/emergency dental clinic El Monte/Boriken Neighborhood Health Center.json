@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Boriken Neighborhood Health Center",
+    "address": "2265 3rd Ave &, E 123rd St, New York, NY 10035",
+    "latitude": 40.8024364,
+    "longitude": -73.9363954,
+    "rating": 2.9,
+    "ratingCount": 127,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Community health center"
+    ],
+    "website": "http://www.boriken.org/",
+    "phoneNumber": "(212) 289-6650",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBcRv9dpgufu8L9haxv4DQ2frzr_Wg-0vhkfoE_4-sU8v5q77WKNoScucY6_rnZyeX9kJLDsbyv7f-k72lH7oP2NMEWl44kKZuxfmAkhZ_4MCvzFKMkh847WW9Rs_38m83sUmh",
+    "cid": "5759236374319595319",
+    "fid": "0x89c2f609fbf3fcf3:0x4feceaf7fcd3ff37",
+    "placeId": "ChIJ8_zz-wn2wokRN__T_Pfq7E8"
+}

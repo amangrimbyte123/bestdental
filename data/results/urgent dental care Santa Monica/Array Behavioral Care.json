@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Array Behavioral Care",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 2.4,
+    "ratingCount": 215,
+    "type": "Mental health service",
+    "types": [
+        "Mental health service",
+        "Service establishment"
+    ],
+    "website": "http://www.arraybc.com/",
+    "phoneNumber": "(800) 442-8938",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "9 AM–5:30 PM",
+        "Sunday": "9 AM–5:30 PM",
+        "Monday": "7 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://arraybc.com/patients"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaFXjqIuO5WSKur0UugZDCOaYa0xak9yoWb6qeyi4xXEe9cyDJ9G6FwvwR7dYxzou_MKurlSzZnoVKbTmbh---e5d56svA_y8ZU-mMRyJtgTnKcDKJFv7F29Q11lR74JuwWOMnVA",
+    "cid": "12149890145310947694",
+    "fid": "0x89c1341b82f421ef:0xa89d14b6db47396e",
+    "placeId": "ChIJ7yH0ghs0wYkRbjlH27YUnag"
+}

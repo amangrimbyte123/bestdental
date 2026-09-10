@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Ho-Ho-Kus Dental Associates",
+    "address": "625 N Maple Ave Ste 2, Ho-Ho-Kus, NJ 07423",
+    "latitude": 40.996965599999996,
+    "longitude": -74.1100249,
+    "rating": 4.9,
+    "ratingCount": 316,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://hohokusdental.com/",
+    "phoneNumber": "(201) 338-3317",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/42-north-dental?location_id=5877&rwg_token=AE37R_jBEpGlns_1-NbvvRFwElFzAKK4e2tXagtW3a77EX_4el1IwhTPg2cdc6rBu4z-qKNjldcwTUSsSMTDPxulPOFCxLMsyg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWRQoJ10ubcCTyprHAuwTU99hbuiD7tSl8AVRyxTi3oZACQn7N5VxftnnITOQZgIBYLZV68t1JhmlfcO1Cmj0216vqG0Rvm5J3rOv8yR7WlXA8i1kL9lvLVDJ7ArvQSyE_V_M",
+    "cid": "6265192149381197296",
+    "fid": "0x89c2e490fa80ec25:0x56f26f10c16eadf0",
+    "placeId": "ChIJJeyA-pDkwokR8K1uwRBv8lY"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 4,
+    "title": "Hudec Dental",
+    "address": "14601 Puritas Ave, Cleveland, OH 44135",
+    "latitude": 41.433388699999995,
+    "longitude": -81.7973183,
+    "rating": 4.6,
+    "ratingCount": 1096,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hudecdental.com/",
+    "phoneNumber": "(216) 671-5452",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/puritas/g/google-schedule-link?rwg_token=AE37R_jI7CoHioeCO-hg0STor-aqrwq0KKh6ocl3DpHHiEOMZivWRX64JPP0f7eeJB3Iqb3PLo23xG1IJ91CGZBdAc00XrpOrg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqL-pKA7_x52Q_jl0FQXkkxBXszaWfv0iGmALJR9y-d8zUEWbDHmq2X9GwDBNSQvoOH0z2D8Y7l0yPuhjU3joztTt074Ru1dov6SGzWF1OWQDCsqQtG1b76_RZU0NlI45F-Skf",
+    "cid": "10521812074745395530",
+    "fid": "0x8830edc97cdd9257:0x9204fc55c49d794a",
+    "placeId": "ChIJV5LdfMntMIgRSnmdxFX8BJI"
+}

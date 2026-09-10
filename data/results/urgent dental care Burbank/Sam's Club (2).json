@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Sam's Club",
+    "address": "9500 Joliet Rd, Hodgkins, IL 60525",
+    "latitude": 41.777059,
+    "longitude": -87.86451799999999,
+    "rating": 4.2,
+    "ratingCount": 1552,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6384-hodgkins-il",
+    "phoneNumber": "(708) 387-7030",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNtc-xLwOPMtUT2ZyO98DTWAlLFJ74_s5kkmtw6GLgE2HBLKJoxhnipXRnfXpv_SM-5xVa1DQh13V9qXA2bJU17xwkwjsWfPyOVaftqksVkd7dxqsanJPBeQ6DrMCsIi40-bbx",
+    "cid": "9923389648492182149",
+    "fid": "0x880e49d4f4e675b9:0x89b6f64f162a3a85",
+    "placeId": "ChIJuXXm9NRJDogRhToqFk_2tok"
+}

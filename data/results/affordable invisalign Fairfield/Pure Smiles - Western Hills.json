@@ -1,0 +1,40 @@
+{
+    "position": 7,
+    "title": "Pure Smiles - Western Hills",
+    "address": "3650 Muddy Creek Rd #200, Cincinnati, OH 45238",
+    "latitude": 39.1357219,
+    "longitude": -84.6210686,
+    "rating": 4.9,
+    "ratingCount": 438,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://puresmiles.com/western-hills/",
+    "phoneNumber": "(513) 434-1987",
+    "openingHours": {
+        "Tuesday": "7:30 AM–3 PM",
+        "Wednesday": "7:30 AM–3 PM",
+        "Thursday": "7:30 AM–1:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=puresmiles&ln=4&rwg_token=AE37R_jdatCc3gutOtVauCqTRhQ3nvSmtIrQsVa3LFQF-tIEOMM5gtuK3GpRCqbN-3MD_cQWlGDVOOlDmapny9bP2aibACv5zw%3D%3D#/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXyCYnOLbE0wVvnhJ845emMc-X24U-53F4rnkXjUFXgMcl99FKCd1wqsolZVBLH08i6Ww8caU6sZiYOESsLwPlP7SgqltGBLSzpD6_na5kOUmrgbvWe719O6KdYwT85DpmxlgzO4X6GOQ",
+    "cid": "14083725937521455638",
+    "fid": "0x8841ca6cbd463857:0xc373721f13ebf216",
+    "placeId": "ChIJVzhGvWzKQYgRFvLrEx9yc8M"
+}

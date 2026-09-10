@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Pet Pal Veterinary Clinic",
+    "address": "1900 34th St S, St. Petersburg, FL 33711",
+    "latitude": 27.7508309,
+    "longitude": -82.678956,
+    "rating": 4.2,
+    "ratingCount": 1341,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.petpalanimalclinic.com/",
+    "phoneNumber": "(727) 328-7729",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM",
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "8 AM–12 PM, 1–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1OsdKvMcSR5yfhudefLESXOT04QP-daV5q4aHzPJeHLp0KFdXj2guQ-hhVkrWO0SAa0KKIZbbBipFm4-62wiI0hjaObBbU0q5txwkCdseLdv0UuIA_lQF1jkFkTIw2P9W9qK8",
+    "cid": "8092477981197178359",
+    "fid": "0x88c2e268ed8ebf27:0x704e41d91ded95f7",
+    "placeId": "ChIJJ7-O7WjiwogR95XtHdlBTnA"
+}

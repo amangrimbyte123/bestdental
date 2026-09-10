@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Monroe Dental Group",
+    "address": "809 NY-208, Monroe, NY 10950",
+    "latitude": 41.3679992,
+    "longitude": -74.1896373,
+    "rating": 4.6,
+    "ratingCount": 357,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://smilesinorangecounty.com/monroe",
+    "phoneNumber": "(845) 782-5040",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "9 AM–4 PM",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://smilesinorangecounty.com/monroe/appointment-request/",
+        "https://book.patientxpress.us/book-appt/V2?license=MzNmNGU1MmItZmJkMy00OWI5LWI4ZDgtM2Y1NDdj&rwg_token=AE37R_hImPbJqd5YONlse-x9MjzUqer17yM5HsrALp2TYRgVMj-EaLicZGlNtux7nFUHinR_XbXaGlIOaQeNAn3rEKj1GolM0A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3YZEqb8V0Q-cRs6SNk-ede7Bh0u9PKQN2FwzkheRfO6mC58R_3kbXve2t98nagi713VT4NcpJMvK_JkGyinpR5mFixwzhJu0SXZJCBsmJKlwJy99eHa29vNwqQ-EQRpL0s1W3",
+    "cid": "12782030094449913316",
+    "fid": "0x89c2d673c24b1cc7:0xb162e4a6180a2de4",
+    "placeId": "ChIJxxxLwnPWwokR5C0KGKbkYrE"
+}

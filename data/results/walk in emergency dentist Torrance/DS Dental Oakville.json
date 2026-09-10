@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "DS Dental Oakville",
+    "address": "2060 Winston Park Dr Suite 102, Oakville, ON L6H 5R7, Canada",
+    "latitude": 43.5082696,
+    "longitude": -79.67042889999999,
+    "rating": 4.9,
+    "ratingCount": 74,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.dsdental.ca/oakville/",
+    "phoneNumber": "+1 289-670-5423",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.ca/patient/#/auth/onlineschedule?realm=dsoakville&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDMxLLxLdFrsvsojxqlbfKEHqXyPpIl32i4Kcn0Zy7IpzQD-Etu1cAvWm1WXE_mBcaN0WWDUF5ppn8GFghbNs3u_SuX8Bq-YkjyV6FU_luEhh0G7YvEffufB6QnqCMjrcsVPQ",
+    "cid": "13899734720451535504",
+    "fid": "0x882b43de2148fb3b:0xc0e5c71594ad6290",
+    "placeId": "ChIJO_tIId5DK4gRkGKtlBXH5cA"
+}

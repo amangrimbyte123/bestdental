@@ -1,0 +1,26 @@
+{
+    "position": 11,
+    "title": "Darryl D. Daniel DMD",
+    "address": "11 Professional Dr, Brunswick, GA 31520",
+    "latitude": 31.184203399999998,
+    "longitude": -81.4753369,
+    "rating": 4.8,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(912) 261-2999",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "cid": "4708780847823505824",
+    "fid": "0x88e4d79e32d8d43f:0x4158f33b9faec9a0",
+    "placeId": "ChIJP9TYMp7X5IgRoMmunzvzWEE"
+}

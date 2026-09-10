@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "NewYork-Presbyterian Columbia University Irving Medical Center Emergency Room",
+    "address": "622 W 168th St, New York, NY 10032",
+    "latitude": 40.8407676,
+    "longitude": -73.9406965,
+    "rating": 1.9,
+    "ratingCount": 306,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.nyp.org/locations/newyork-presbyterian-columbia-university-medical-center",
+    "phoneNumber": "(212) 305-2995",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNQJ9dIgEfiJxo4OU5HofdFTjeEZaSS7uLTb4v8GWVZcub6PDiUs2FTIJYLsFNDiAsO9NQJYNZwLL92hrZlONhGeb5YjLl-L1CcIy9y5f3--LI4_gdN8wWn2hPQ2jiIFjtnSgW",
+    "cid": "8350658715436869839",
+    "fid": "0x89c2f69c6997d6c9:0x73e37fdba62268cf",
+    "placeId": "ChIJydaXaZz2wokRz2giptt_43M"
+}

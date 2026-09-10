@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Stanly Community College",
+    "address": "141 College Dr, Albemarle, NC 28001",
+    "latitude": 35.339281199999995,
+    "longitude": -80.23608829999999,
+    "rating": 4.4,
+    "ratingCount": 50,
+    "type": "Community college",
+    "types": [
+        "Community college",
+        "College",
+        "College of agriculture",
+        "Educational institution",
+        "Vocational school"
+    ],
+    "website": "https://www.stanly.edu/",
+    "phoneNumber": "(704) 982-0121",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlp5DSAr0jzSddugwRU8xW8vH7f_wYb98KMhbq3ONRcrGHTejRHXOOf1azs8qPdCBJsMLVeXWpebplG8kY-1jWAD2NTX3b6Xcz56bOFUbhMU48cSqPOJjCs76KhbH-ubxOQ0lgkbA",
+    "cid": "15145141502797239767",
+    "fid": "0x88546529a2014f8d:0xd22e59f4534155d7",
+    "placeId": "ChIJjU8BoillVIgR11VBU_RZLtI"
+}

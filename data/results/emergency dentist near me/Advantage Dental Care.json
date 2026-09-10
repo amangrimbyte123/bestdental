@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Advantage Dental Care",
+    "address": "2020 N California Ave Unit 5, Chicago, IL 60647",
+    "latitude": 41.918119999999995,
+    "longitude": -87.69765199999999,
+    "rating": 5,
+    "ratingCount": 737,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://advantagedentalchicago.com/",
+    "phoneNumber": "(773) 772-8001",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://advantagedentalchicago.com/schedule-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljQDSndNxqB6DWlSVpsFG6wSe7ICEEy1RldVEbe_xkuG8NjSR2vwqR12dVb8PI2cj4Ff9jx3hHfwSXH8Y4VjhqyRK0XjEKEYqmLJN3CAFpI3t3_x2qJ4yfTjPsoDwFU3nu4Err",
+    "cid": "4147759764476168378",
+    "fid": "0x880fd29fe5119e6f:0x398fcd87af4288ba",
+    "placeId": "ChIJb54R5Z_SD4gRuohCr4fNjzk"
+}

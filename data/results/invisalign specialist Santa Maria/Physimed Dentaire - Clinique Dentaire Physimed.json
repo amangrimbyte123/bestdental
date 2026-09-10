@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Physimed Dentaire - Clinique Dentaire Physimed",
+    "address": "6363 Trans Canada Route #115, Saint-Laurent, Quebec H4T 1Z9, Canada",
+    "latitude": 45.4956262,
+    "longitude": -73.6865515,
+    "rating": 4.7,
+    "ratingCount": 43,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://physimeddentaire.com/",
+    "phoneNumber": "+1 514-747-4040",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://cliniquedentairephysimed.com/booking"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKSOrvXVR2q_DtwOGTjauf3HmMUAIsjhCv4XQXR7SpO0fuRS57tX8lFnI3AbfmPIUO-gEG2TrEkO8Puo4DddnHX9l0we5BVSUXwIlph__q8Qoupr9XgT9DiZ6MQrpimFC9l_d6",
+    "cid": "10237022670632519691",
+    "fid": "0x4cc91820f344f0fb:0x8e1135e180ac080b",
+    "placeId": "ChIJ-_BE8yAYyUwRCwisgOE1EY4"
+}

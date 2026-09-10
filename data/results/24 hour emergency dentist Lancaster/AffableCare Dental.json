@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "AffableCare Dental",
+    "address": "4845 Transit Rd suite d, Depew, NY 14043",
+    "latitude": 42.8733997,
+    "longitude": -78.6964648,
+    "rating": 3.7,
+    "ratingCount": 215,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.affablecaredental.com/",
+    "phoneNumber": "(716) 671-2852",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6zgo3AN1-FFXTFHiqSShiNBC5-hxIFez1gGLQra208bMQGdA4hcFkgJc5vDSuLmwX071VmO5c6aBaXigR_956v3NgiQlRdn0aQJSyeVFsc-fqQz_2be_mzNo56gfOFBB7kfs",
+    "cid": "813736308512283249",
+    "fid": "0x89d30a4e7acc8be7:0xb4af8dc79b65a71",
+    "placeId": "ChIJ54vMek4K04kRcVq2edz4Sgs"
+}

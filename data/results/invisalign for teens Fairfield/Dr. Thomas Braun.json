@@ -1,0 +1,26 @@
+{
+    "position": 19,
+    "title": "Dr. Thomas Braun",
+    "address": "427 Stillson Rd #12, Fairfield, CT 06824",
+    "latitude": 41.1806148,
+    "longitude": -73.25170229999999,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.braunorthodontics.com/",
+    "phoneNumber": "(203) 374-0512",
+    "openingHours": {
+        "Tuesday": "6 AM–4 PM",
+        "Wednesday": "6 AM–4 PM",
+        "Thursday": "6 AM–4 PM",
+        "Friday": "6 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "6 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BYstQGst36UvWzZh1qr6Kg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=300.3908&pitch=0&thumbfov=100",
+    "cid": "11192937142674728948",
+    "fid": "0x89e80fbfeba55555:0x9b554d074e6727f4",
+    "placeId": "ChIJVVWl678P6IkR9CdnTgdNVZs"
+}

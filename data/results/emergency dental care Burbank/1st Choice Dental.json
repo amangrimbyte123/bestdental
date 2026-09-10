@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "1st Choice Dental",
+    "address": "7236 W 87th St, Bridgeview, IL 60455",
+    "latitude": 41.734786299999996,
+    "longitude": -87.80095589999999,
+    "rating": 4.8,
+    "ratingCount": 1402,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.1stchoicedentalclinic.com/",
+    "phoneNumber": "(708) 419-0000",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmx6cAz5teiOYeoZphQMNoXYLiu4FtvQzuzLuQ4pQb0m5tDdumo8clErh8DAML_BWDFdQdne5ldKFvaemdNdTebk7g0qLW0kERXZVbHrRhGAWtD3v6XHhSwfzeKX3BwVknggOUD",
+    "cid": "1405748433037659737",
+    "fid": "0x880e39dbe446d8b3:0x138238c07ac58e59",
+    "placeId": "ChIJs9hG5Ns5DogRWY7FesA4ghM"
+}

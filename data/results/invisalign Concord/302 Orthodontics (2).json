@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "302 Orthodontics",
+    "address": "4901 Limestone Rd, Wilmington, DE 19808",
+    "latitude": 39.7435425,
+    "longitude": -75.6938591,
+    "rating": 4.9,
+    "ratingCount": 636,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://302orthodontics.com/",
+    "phoneNumber": "(302) 239-4600",
+    "openingHours": {
+        "Tuesday": "7:50 AM–5 PM",
+        "Wednesday": "7:50 AM–5 PM",
+        "Thursday": "7 AM–4:15 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:50 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpTv_VKd2GsRZ9s-hSTkJfl2TT4Um5nwuO-H0IllJweAszh3T1MmXRREqd_qWXoNQeL0EazpHkNXZ8ZBKtSktInGJwDxU83kfIxBki2I3v-UgGFcufE_NNqm1itZVAMWmQfzQFoQ",
+    "cid": "6916068189033250564",
+    "fid": "0x89c7001e4b735e9d:0x5ffacf6001b4bf04",
+    "placeId": "ChIJnV5zSx4Ax4kRBL-0AWDP-l8"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Magid Dental Care",
+    "address": "33 Clinton Rd #106, West Caldwell, NJ 07006",
+    "latitude": 40.851548699999995,
+    "longitude": -74.2933604,
+    "rating": 5,
+    "ratingCount": 380,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.magiddentalcare.com/",
+    "phoneNumber": "(973) 227-9211",
+    "openingHours": {
+        "Tuesday": "8:50 AM–6 PM",
+        "Wednesday": "9 AM–12 PM",
+        "Thursday": "8:50 AM–5:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:50 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/magiddc?rwg_token=AE37R_iIj5boRFFpN_kl75ULK380t2sUk4EFe9sInCDRgkq-MJN--l561j-38sUNre0U86sZCmbqZXaX0UJzEdKmJzsF4Rmwxw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3reQmz1xRbvTreyEklIQ-FVYEth_Moa-kuby7Fps4XTEwCjA3QzX_qTUdT27qczdGDHNoJnOZS2ruquABFHoJMAwpEMIl72y3Fda7CSLM2Z8-fUJg47lPaOoTSDxFkaQ4r4lb",
+    "cid": "13699752152152106217",
+    "fid": "0x89c3abe513fe8edf:0xbe1f4bff7beb64e9",
+    "placeId": "ChIJ347-E-Wrw4kR6WTre_9LH74"
+}

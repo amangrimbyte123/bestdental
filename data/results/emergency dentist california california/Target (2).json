@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "1951 W Jefferson Ave, Naperville, IL 60540",
+    "latitude": 41.771210599999996,
+    "longitude": -88.2032012,
+    "rating": 4.1,
+    "ratingCount": 965,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/naperville/840",
+    "phoneNumber": "(630) 357-0056",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGUEIAda7kqrh_7hyq5MO5adFp_M4kH_loNuoKbEBH_aRorPTFY4RbtaCziwknQ9oMMl2UixKSW3EJfxOTPaOflvCwOGftPBv7dPgzYU-ygcnPseiqUE2TmgC3O06oQMwE8crr",
+    "cid": "10610132252113078542",
+    "fid": "0x880ef84bc5e6a493:0x933ec311831d890e",
+    "placeId": "ChIJk6TmxUv4DogRDokdgxHDPpM"
+}

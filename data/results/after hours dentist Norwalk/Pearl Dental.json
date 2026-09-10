@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Pearl Dental",
+    "address": "520 West Ave, Norwalk, CT 06850",
+    "latitude": 41.1122005,
+    "longitude": -73.4165938,
+    "rating": 4.5,
+    "ratingCount": 276,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.pearlcares.com/",
+    "phoneNumber": "(203) 939-1460",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbdPUjE_ThztJsBD32zlqIk1NIrpMsu12Y5oRGEFyY-E9Q3bWPdEpXZsUeoIFmxOsk_Ntx0E-40My6xWRSCyJPlNgi5QyOBXz8CKlzODmR7p-8KVSlD1mIDwEkBzDuvZ30mOT-EA",
+    "cid": "12338734048783504848",
+    "fid": "0x89e81c2c951d99d1:0xab3bfd3e73c215d0",
+    "placeId": "ChIJ0ZkdlSwc6IkR0BXCcz79O6s"
+}

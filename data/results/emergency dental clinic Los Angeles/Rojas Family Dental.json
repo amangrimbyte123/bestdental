@@ -1,0 +1,34 @@
+{
+    "position": 11,
+    "title": "Rojas Family Dental",
+    "address": "3455 4th Ave S, Minneapolis, MN 55408",
+    "latitude": 44.9397254,
+    "longitude": -93.26993949999999,
+    "rating": 4.9,
+    "ratingCount": 143,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.rojasfamilydental.com/",
+    "phoneNumber": "(651) 615-0670",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–4 PM",
+        "Thursday": "9:30 AM–1 PM",
+        "Friday": "9:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.rojasfamilydental.com/",
+        "https://flexbook.me/rojasfd?rwg_token=AE37R_jvgjPuCrd5zLQqeCeaXaD98_6ZXYk2hp-Rg4o8VSdsnDb1P0IBeZbaX5zmFXoUaxTqvGPBEmfZxrRBzDXhezWSRDlPv6e4qxLyoZHbY-I16HGBo3E%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1RmONtkn4SfkyNRLpqbqM3vFlaQ3VyaPwDEqWTywtNnLzkyfy3CCF_bJa4YoQZehcJwR96WJcAo_vBOtDH4nSMKiw2wX4BJBLJmhRutwxOcF3bVesK-yUE4qyU-3LnFWz5iSu82BXiHc",
+    "cid": "388488167845012320",
+    "fid": "0x87f6273d96acb4bd:0x5642fee2bd82360",
+    "placeId": "ChIJvbSslj0n9ocRYCPYK-4vZAU"
+}

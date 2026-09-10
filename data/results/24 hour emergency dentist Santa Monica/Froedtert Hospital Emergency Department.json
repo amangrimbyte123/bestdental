@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Froedtert Hospital Emergency Department",
+    "address": "8810 William Coffey Dr, Milwaukee, WI 53226",
+    "latitude": 43.0410967,
+    "longitude": -88.0229653,
+    "rating": 1.9,
+    "ratingCount": 101,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.froedtert.com/locations/emergency-department/froedtert-hospital-emergency-department",
+    "phoneNumber": "(414) 805-6717",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEeyYuiFuLbsfCK2CgRKF6svPrcr8lISKGU0ihOiuqvPZfAMPiFEGyNTFk0mX7XcDXQuLMwGnpVDbIRyGmIU_P3jFrbr_uX4UER9HXNx6n4EWOiWNv0Ep1JWVpurXe3dkW7ALqNOn2cGCX",
+    "cid": "8938695940131550841",
+    "fid": "0x88050527796f418f:0x7c0ca0992ac47679",
+    "placeId": "ChIJj0FveScFBYgReXbEKpmgDHw"
+}

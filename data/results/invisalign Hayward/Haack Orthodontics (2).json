@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Haack Orthodontics",
+    "address": "702 N Front St, Spooner, WI 54801",
+    "latitude": 45.8281998,
+    "longitude": -91.88524989999999,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.haackortho.com/",
+    "phoneNumber": "(715) 635-7554",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_5o12_VsfeQqMHL1ZfkTRsY8lUNYg-7Ocl0q1Ud1KKssQWxaBJs17Xz2lb7FiTAKM2vDrvhJHA6PL7zUllm2v6fzbmi_jgpv0fpZm8lRnyvIKLCsftxoQaBOoXPHLODZZCCMz",
+    "cid": "11604786652005158356",
+    "fid": "0x52ac4b4b3c031c1f:0xa10c7bf9a6f64dd4",
+    "placeId": "ChIJHxwDPEtLrFIR1E32pvl7DKE"
+}

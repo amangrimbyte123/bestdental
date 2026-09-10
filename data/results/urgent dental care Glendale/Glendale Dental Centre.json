@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Glendale Dental Centre",
+    "address": "305 Glendale Ave, St. Catharines, ON L2T 2L6, Canada",
+    "latitude": 43.135911199999995,
+    "longitude": -79.21797649999999,
+    "rating": 4.3,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.glendaledental.ca/",
+    "phoneNumber": "+1 905-227-7007",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3OQN8Ne8isT5PZLjqO6AAniwuBgxByGc9Vr7fqzTR6dnk5ldTJBC__2U0tPwQUSOlSFG3fU2wROa33IA3s_ZQcPZYUXswx39_lKbWM6PPdm12Kr_egSkfF_Rpliu1wSUsYFE",
+    "cid": "15568177278963995558",
+    "fid": "0x89d350199a30d2a7:0xd80d46c060f4d3a6",
+    "placeId": "ChIJp9IwmhlQ04kRptP0YMBGDdg"
+}

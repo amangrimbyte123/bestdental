@@ -1,0 +1,41 @@
+{
+    "position": 7,
+    "title": "Davis Family Dentistry",
+    "address": "4600 Manatee Ave W, Bradenton, FL 34209",
+    "latitude": 27.4961068,
+    "longitude": -82.6072315,
+    "rating": 4.7,
+    "ratingCount": 284,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.davisfamilydentistry.com/",
+    "phoneNumber": "(941) 782-8052",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/davis-family-dentistry?lid=25775&rwg_token=AE37R_guHZQtz5lNA9chYhXpyJitfH8ohBDhqt_PuEF7C7ka5l2qfxi3KzwdNABW2wwg-qJasaMsEHzrx4o4xSuLHPsTWB8FK42dq6fi2Wm2ahL4Q_o4bkk%3D",
+        "https://app.nexhealth.com/appt/davis-family-dentistry"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluHLFdIf-rIL7GoEO5SoBG7mD8CJh3sq5v2YSORydklCtqZjCjm8ZrrFzd1NvsaaH4dNT5jk0t7AqNTy6PHlRphhe1ZlSctHIpX7vtkHTvby6aw1g2nd0_mCboSwOvXzWXMxxl4g",
+    "cid": "17649662643029159818",
+    "fid": "0x88c317004f9def5f:0xf4f032a9733c2f8a",
+    "placeId": "ChIJX--dTwAXw4gRii88c6ky8PQ"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Kimbrough Ambulatory Care Center",
+    "address": "2480 Llewellyn Ave, Fort Meade, MD 20755",
+    "latitude": 39.0980657,
+    "longitude": -76.7290666,
+    "rating": 2,
+    "ratingCount": 292,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Nursing home"
+    ],
+    "website": "https://kimbrough.tricare.mil/",
+    "phoneNumber": "(833) 286-3734",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMbvaNgEtBdp_jOEViF-llVkuoGR7ihKpzxoZweTu9o8Vi2eVxtIAkxbmPHwuIVd5DzFobzfkhDAsm2SomI9-a61c78u6gVhaMGIIha__qpDATIpa6k7d4J-HOaSDKsmNhIyZv",
+    "cid": "3994073375149114081",
+    "fid": "0x89b7e6801b4fb941:0x376dcc92bc9bc2e1",
+    "placeId": "ChIJQblPG4Dmt4kR4cKbvJLMbTc"
+}

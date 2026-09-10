@@ -1,0 +1,34 @@
+{
+    "position": 8,
+    "title": "Dental Pearl Center",
+    "address": "14771 Biscayne Blvd, North Miami Beach, FL 33181",
+    "latitude": 25.912281399999998,
+    "longitude": -80.1557359,
+    "rating": 4.8,
+    "ratingCount": 268,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://dentalpearlmiami.com/",
+    "phoneNumber": "(305) 816-6620",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://booking.adit.com/69228dcd-8ec2-4a00-bdb4-b6656e402dc9",
+        "https://dentalpearlmiami.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZCuYpDy5g6NaTi3zuzwJ1gtQ8yCQ0QDZRqCpvaNwTSP0WgF30O5Qx7jXTqZg3s6I0lVEAgqvO0qdXV6yfOXh4AwpY0beD3MLJ2dhREZqOl0qY4QM3HTd8coR2kY0g9T2CN_-4AFuZy30",
+    "cid": "15126667589291027512",
+    "fid": "0x88d9ad6d2e9e7147:0xd1ecb807271b2c38",
+    "placeId": "ChIJR3GeLm2t2YgROCwbJwe47NE"
+}

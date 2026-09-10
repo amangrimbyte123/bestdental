@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Dr. Kumar Nitender",
+    "address": "8759 Reading Rd Ste 1, Cincinnati, OH 45215",
+    "latitude": 39.2197414,
+    "longitude": -84.4431326,
+    "rating": 4.4,
+    "ratingCount": 36,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.radiancefamilydentists.com/",
+    "phoneNumber": "(513) 761-5050",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.radiancefamilydentists.com/",
+        "https://www.appointnow.com/?p=4781&o=100&campaignID=&rnd=638168912738260463"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Nfxk9ZECUdSbQhKWErlbOA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=299.36237&pitch=0&thumbfov=100",
+    "cid": "3550173012858639077",
+    "fid": "0x88404d7caec97915:0x3144bf8baa9e12e5",
+    "placeId": "ChIJFXnJrnxNQIgR5RKeqou_RDE"
+}

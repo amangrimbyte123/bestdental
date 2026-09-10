@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "4540 Main St B3079, Shallotte, NC 28470",
+    "latitude": 33.983427899999995,
+    "longitude": -78.37373439999999,
+    "rating": 3.8,
+    "ratingCount": 3983,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1767-shallotte-nc/?veh=seo_loc",
+    "phoneNumber": "(910) 754-2880",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkRYWdgOvuu9i_XAd0HzpvratDPZjVrFmSF08DnwoAPUa4fhDvjiiKw0JQGAhD0y49_XqpixxnzB9nl6lUgRaFuXm_v5jamGQqbxyfAFdXiHwnxg083Y66Ub2bLWypOxBqNE9I",
+    "cid": "5419380045140070506",
+    "fid": "0x89aa75dca35c4aa1:0x4b3581701d6a106a",
+    "placeId": "ChIJoUpco9x1qokRahBqHXCBNUs"
+}

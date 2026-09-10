@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Acadia Medical Center",
+    "address": "19503 NW 57th Ave # A, Miami Gardens, FL 33055",
+    "latitude": 25.952586999999998,
+    "longitude": -80.29356,
+    "rating": 4.9,
+    "ratingCount": 10,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Internist"
+    ],
+    "phoneNumber": "(305) 621-8080",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sUtBL8h5K13sPaBaFTTCUQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=195.76482&pitch=0&thumbfov=100",
+    "cid": "9627638381761842270",
+    "fid": "0x88d9a59e0ac15495:0x859c3e194ad4cc5e",
+    "placeId": "ChIJlVTBCp6l2YgRXszUShk-nIU"
+}

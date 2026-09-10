@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Brooklyn Orthodontics",
+    "address": "401 Seaview Ave, Staten Island, NY 10305",
+    "latitude": 40.5851362,
+    "longitude": -74.0887346,
+    "rating": 4.8,
+    "ratingCount": 263,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.bkortho.com/",
+    "phoneNumber": "(718) 980-5898",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDX554Rd_fUvpj1YTvsr7Qqkxm4ptgZ5AIcEsp4g5MTb3Fyf7ojZQsE8hEHqS0lelB5e2tXNGCCClxfujz0oIcODiu7BqTrg-oQRZZ1UQH9YrHkyP1kniQebOXuJw1wpScelDSiw",
+    "cid": "5371835267645549551",
+    "fid": "0x89c24ec4cd5c55c3:0x4a8c97b6f7edabef",
+    "placeId": "ChIJw1VczcROwokR76vt97aXjEo"
+}

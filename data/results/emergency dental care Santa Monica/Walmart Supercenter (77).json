@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "W190n9855 Appleton Ave, Germantown, WI 53022",
+    "latitude": 43.196383,
+    "longitude": -88.1465412,
+    "rating": 3.6,
+    "ratingCount": 4746,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1515-germantown-wi/?veh=seo_loc",
+    "phoneNumber": "(262) 255-1285",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5xFdtVI66hD2gTk6_gZhuWwHqrgeCahWm1q7AvCsmHCB5tNRFNR-en1lxDCeJKGgpO3LocR1WQN3TDkPR96RhRMfBzhD5vw0-SH2KzZfBKZntROszN5osiS0C6I1syIc4X4wJXg",
+    "cid": "11456090872893795911",
+    "fid": "0x8804ff7b351b47dd:0x9efc35f3b16dee47",
+    "placeId": "ChIJ3UcbNXv_BIgRR-5tsfM1_J4"
+}

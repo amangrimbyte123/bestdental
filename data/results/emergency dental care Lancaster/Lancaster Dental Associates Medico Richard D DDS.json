@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Lancaster Dental Associates: Medico Richard D DDS",
+    "address": "5755 Broadway, Lancaster, NY 14086",
+    "latitude": 42.894607,
+    "longitude": -78.6496604,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.ldapc.com/",
+    "phoneNumber": "(716) 683-0891",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9etaxc7DrghbNvKplHY6kA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=178.80894&pitch=0&thumbfov=100",
+    "cid": "17231044099275214849",
+    "fid": "0x89d3a0715d7ef9fd:0xef20f7507663d001",
+    "placeId": "ChIJ_fl-XXGg04kRAdBjdlD3IO8"
+}

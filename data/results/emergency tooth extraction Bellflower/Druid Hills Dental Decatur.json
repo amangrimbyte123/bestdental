@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Druid Hills Dental Decatur",
+    "address": "1275 McConnell Dr H, Decatur, GA 30033",
+    "latitude": 33.8092311,
+    "longitude": -84.30835909999999,
+    "rating": 4.7,
+    "ratingCount": 131,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.druidhillsdental.com/",
+    "phoneNumber": "(404) 634-7559",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "7:30 AM–3 PM",
+        "Thursday": "7:30 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.allinone.dental/druid-hill?referrer_id=1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLtsvIL9xmA0zTUNDZIvTKINz-2wpt5tbcEGpL8z-gYBZ_gHKslvi-F1HD9LckmR4xGu5sVFi3WqMEFJEBXXoqvWhRZ04j6iNtgigf-9cutZ2Zc9p7UYxr5UsB0PcGn-Bd1DcxXiSTXOY",
+    "cid": "11352395118864393253",
+    "fid": "0x88f507b362355f5b:0x9d8bcf3689ca6425",
+    "placeId": "ChIJW181YrMH9YgRJWTKiTbPi50"
+}

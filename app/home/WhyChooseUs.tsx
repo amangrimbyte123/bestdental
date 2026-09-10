@@ -6,7 +6,7 @@ export default function WhyBestDental({ basicInfo }: { basicInfo: Partial<BasicI
   const siteName = basicInfo?.siteName || 'Best Dental';
 
   const features = [
-    { icon: '🔍', title: 'Every Practice in One Place', text: 'California dental practices, searchable by treatment and city.' },
+    { icon: '🔍', title: 'Every Practice in One Place', text: 'Dental practices from across the country, searchable by treatment and city.' },
     { icon: '⭐', title: 'Real Google Ratings', text: 'We show the rating and review count reported on Google Maps for each practice.' },
     { icon: '🕒', title: 'Hours and Services', text: 'See opening hours and the treatments a practice lists before you call.' },
     { icon: '🆓', title: 'Free and Direct', text: 'No sign-up, no booking fees. You contact the practice yourself.' },

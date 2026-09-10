@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Sam's Club",
+    "address": "745 W El Camino Alto St, Springfield, MO 65810",
+    "latitude": 37.1330556,
+    "longitude": -93.3025,
+    "rating": 4.2,
+    "ratingCount": 2343,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/4985-springfield-mo",
+    "phoneNumber": "(417) 881-9676",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlu4O-fUYjOOmY7Ph3gCJf2N7SjR5wga_9klMmWORYd6PJTR5NMuqpLqX7VdV8TnPHl5K9K516xIF69YBgmTM_DIkzQvSbQhSEa25CAs3x31V2OT3MbBvvhxSNcSDF6BwRb5yf_",
+    "cid": "6184450633919315039",
+    "fid": "0x87cf65b000000001:0x55d39515bdb33c5f",
+    "placeId": "ChIJAQAAALBlz4cRXzyzvRWV01U"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Walton Family Health Center",
+    "address": "1894 Walton Ave, Bronx, NY 10453",
+    "latitude": 40.8497084,
+    "longitude": -73.9089837,
+    "rating": 3.4,
+    "ratingCount": 144,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center",
+        "Dental clinic"
+    ],
+    "website": "http://www.institute.org/",
+    "phoneNumber": "(718) 583-3060",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmzdBm3_qL1Fe06eUK-MOduFAE2u05RXgp-2Ek8rwg92aKQjTt_4fIXEMuQAIvUhYOL860EjoiZ-RkdftzWBEmYrQeawI5wVLuEfS38sTgWJf_yMWDssCpZT0hTtk1gYAUkreLrg",
+    "cid": "5364480293788529244",
+    "fid": "0x89c2f46c5b8a46f1:0x4a727667abd9325c",
+    "placeId": "ChIJ8UaKW2z0wokRXDLZq2d2cko"
+}

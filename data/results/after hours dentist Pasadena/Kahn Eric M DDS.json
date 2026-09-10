@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Kahn Eric M DDS",
+    "address": "8092 Edwin Raynor Blvd # D, Pasadena, MD 21122",
+    "latitude": 39.127285,
+    "longitude": -76.53173579999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(410) 255-7878",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-MHFozCIDArBMJ1gWPwjqwNG-J2NGldR2Wrs5VFI_1BLqTV4e-2AUyPWQ6REXsEY-2quSGV8-9ceAgcCFEHmNiTu5Xo5R7z2LoENa-h1Jx81tcAfomT649BKKNPI7NrBeV0Ve",
+    "cid": "11935752395742507894",
+    "fid": "0x89b7feba2c25d75f:0xa5a44f90cb3ff376",
+    "placeId": "ChIJX9clLLr-t4kRdvM_y5BPpKU"
+}

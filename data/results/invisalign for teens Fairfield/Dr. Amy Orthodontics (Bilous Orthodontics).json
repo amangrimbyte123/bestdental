@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Dr. Amy Orthodontics (Bilous Orthodontics)",
+    "address": "52 Beach Rd Ste 206, Fairfield, CT 06824",
+    "latitude": 41.1444127,
+    "longitude": -73.2519119,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.amyortho.com/",
+    "phoneNumber": "(203) 255-2677",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uInBVcCrH2CHNFeX88BciQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=100.082214&pitch=0&thumbfov=100",
+    "cid": "8732154881816276124",
+    "fid": "0x89e8103e11276ef3:0x792ed8999e5a2c9c",
+    "placeId": "ChIJ824nET4Q6IkRnCxanpnYLnk"
+}

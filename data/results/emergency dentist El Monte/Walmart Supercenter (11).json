@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "450 W Belmont Dr, Calhoun, GA 30701",
+    "latitude": 34.4793915,
+    "longitude": -84.9456455,
+    "rating": 4,
+    "ratingCount": 4532,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1215-calhoun-ga/?veh=seo_loc",
+    "phoneNumber": "(706) 625-4274",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGdf2G_71nv0tkGfIVPQNBvJfOnEDG86CdfokJUpOmAFl2j19x_mHzpHcIJCDLtiCBIj6w3j5CljeTnG9zLcMFT6wBGG_1eVCQdehi12aTdR-RZ2IalrbmkBLr2cQCF034iZNlwA",
+    "cid": "4962759353214735743",
+    "fid": "0x886000a5d485fb89:0x44df4356821c957f",
+    "placeId": "ChIJifuF1KUAYIgRf5UcglZD30Q"
+}

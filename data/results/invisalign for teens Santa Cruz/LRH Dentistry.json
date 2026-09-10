@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "LRH Dentistry",
+    "address": "4240 Locust Ln, Harrisburg, PA 17109",
+    "latitude": 40.2917051,
+    "longitude": -76.8192692,
+    "rating": 4.9,
+    "ratingCount": 572,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.lrhdentistry.com/",
+    "phoneNumber": "(717) 652-5257",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30–11:30 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWld3wFTLaJN63J2ZxOq4er7vJevGuNq4verPMJt13uhPdo_8MZkghTjONfOXiq7q-qmHJM64-4Xa-90k0yVTLsgp0ZK_8BsnHrUBUYhwxvPVB4-2QFAJPVsYezNzdYxs0TD8Zz_",
+    "cid": "7290996110074636913",
+    "fid": "0x89c8b8af3ba53349:0x652ed2552fc0ea71",
+    "placeId": "ChIJSTOlO6-4yIkRcerAL1XSLmU"
+}

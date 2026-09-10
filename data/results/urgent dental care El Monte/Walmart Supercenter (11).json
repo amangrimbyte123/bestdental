@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "161 Wal Mart Dr, Harrison, AR 72601",
+    "latitude": 36.2685138,
+    "longitude": -93.13927079999999,
+    "rating": 3.9,
+    "ratingCount": 4440,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2-harrison-ar/?veh=seo_loc",
+    "phoneNumber": "(870) 365-8400",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWloyJ6ROxgZweEoTznJ5JsQWN4GdsBa14Hlpi4kRVDXELTB0bR6A29zEek30reMi9GwWuH2vn0Gver_iCPgjj7aAKq42PfBaRWEsjIogHnp0V13pgm6P1SYgfjUzV2Y7rQhgU42",
+    "cid": "16559591398249803272",
+    "fid": "0x87cef50070fc64b9:0xe5cf7ca3e64b2e08",
+    "placeId": "ChIJuWT8cAD1zocRCC5L5qN8z-U"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "7500 University Blvd, Moon Township, PA 15108",
+    "latitude": 40.5155477,
+    "longitude": -80.224147,
+    "rating": 4.1,
+    "ratingCount": 3544,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4644-moon-township-pa/?veh=seo_loc",
+    "phoneNumber": "(412) 893-0143",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXUv14DDQ8Nl0sx-tSpwpfiGKIpU10-KL9vfecM4hMOpsrCbiJJtHgPZorLCP2T-XH2x0iE3Pr3isOo5lAfQSbglAZNOf8sr8PwZbxr0mpD7HoIpy4-iaJOkMVK3qHvxBno0fp",
+    "cid": "8020864839734475010",
+    "fid": "0x88345da5a883955b:0x6f4fd6134bcb3902",
+    "placeId": "ChIJW5WDqKVdNIgRAjnLSxPWT28"
+}

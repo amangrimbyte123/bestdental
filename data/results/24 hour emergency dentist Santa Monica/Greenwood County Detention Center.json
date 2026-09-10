@@ -1,0 +1,26 @@
+{
+    "position": 15,
+    "title": "Greenwood County Detention Center",
+    "address": "528 Edgefield St, Greenwood, SC 29646",
+    "latitude": 34.187357299999995,
+    "longitude": -82.1637954,
+    "type": "Prison",
+    "types": [
+        "Prison"
+    ],
+    "website": "http://www.greenwoodsc.gov/",
+    "phoneNumber": "(864) 943-8063",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N7lapzf2ZVosj-1WbNMYXw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=204.37329&pitch=0&thumbfov=100",
+    "cid": "12726387565958542755",
+    "fid": "0x88f80173b10e12cd:0xb09d36105ee835a3",
+    "placeId": "ChIJzRIOsXMB-IgRozXoXhA2nbA"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "2050 W Spring St, Monroe, GA 30655",
+    "latitude": 33.7973873,
+    "longitude": -83.7436834,
+    "rating": 3.9,
+    "ratingCount": 3901,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/780-monroe-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 267-4527",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZ8-0VUBsFQglHYVG454B7scGfMtW57PTx6ugA64MAoBTWwjhTdk-fL5qscs39vbYHe-fdEIXpv4YRytwkqu7UjeQfwtfXTyHPIgCP0vn8t9AMefmkiSx1uT6TO3lMCq9QPWXZ",
+    "cid": "6922688777092965679",
+    "fid": "0x88f5d016a6d57cf3:0x601254c3c935a52f",
+    "placeId": "ChIJ83zVphbQ9YgRL6U1ycNUEmA"
+}

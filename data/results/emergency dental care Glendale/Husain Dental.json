@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Husain Dental",
+    "address": "357 S Roselle Rd, Schaumburg, IL 60193",
+    "latitude": 42.0217624,
+    "longitude": -88.0793632,
+    "rating": 4.7,
+    "ratingCount": 234,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.husaindental.com/",
+    "phoneNumber": "(269) 888-3384",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/Husain-Dental?lid=117090&rwg_token=AE37R_jIs2-MaKBe86sfuyxbJ-LYSzwCbgeo0lNqr6HYp5n42Rciuggmo3nVoiN1yNQ-c9CrGImCRtaywnR4106GCzGXg7FNZCg3Yg-7o_VzfkZkW8gPD44%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleCapVmYHo-Uuf03m_a55Ts1hPW3Iz7W9gBabZe71RUX1SgNhADiiRdfNBSBR1fbD1LSMTq219n93Ite022Fp_RmcLg8UyMS_kkKyxkCiFQyQdtTyQAr-FrGLoTLluaZG-U6HAKA6_5TMD",
+    "cid": "15556064809969193116",
+    "fid": "0x880faed812ddc2fb:0xd7e23e866d2b109c",
+    "placeId": "ChIJ-8LdEtiuD4gRnBArbYY-4tc"
+}

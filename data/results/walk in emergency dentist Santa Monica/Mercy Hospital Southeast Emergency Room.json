@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Mercy Hospital Southeast Emergency Room",
+    "address": "1701 Lacey St, Cape Girardeau, MO 63701",
+    "latitude": 37.3107944,
+    "longitude": -89.53876989999999,
+    "rating": 4,
+    "ratingCount": 26,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital department"
+    ],
+    "website": "https://www.mercy.net/practice/mercy-hospital-southeast/",
+    "phoneNumber": "(573) 334-4822",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDfwVwkB2Ouvwex-rGK2PkAgolZRz_7KQneOrNeMj0CkUB3KrHBjoicwg2CeI_LJ2TC8ra4n-qQBLuKQbXPUy187FKMENus8aw7KErtAeCCLnAsYw_KXNeGyf-sexVr1cSiTfQeis1gjby",
+    "cid": "4071332806079428312",
+    "fid": "0x887787ef663fb9e5:0x3880479dc4c236d8",
+    "placeId": "ChIJ5bk_Zu-Hd4gR2DbCxJ1HgDg"
+}

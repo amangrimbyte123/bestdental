@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart",
+    "address": "121 Worcester Rd, Framingham, MA 01701",
+    "latitude": 42.3008446,
+    "longitude": -71.39952939999999,
+    "rating": 3.9,
+    "ratingCount": 6213,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2902-framingham-ma?veh=seo_loc",
+    "phoneNumber": "(508) 872-6575",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxLmSvdY5aJPPALRfHXLogDyIiRNac5BXsdnKAcROuzBT_6OgYqJERKXEHbcVzhuCA6azY3zWGt2QCxO8rFwYI546btt_cl6Bkx8ITitYCPrLT_38JOSic2bcdi1G_nvLYxrq9",
+    "cid": "662539641748883942",
+    "fid": "0x89e388894e1aa6a3:0x931d04b3c0e89e6",
+    "placeId": "ChIJo6YaTomI44kR5okOPEvQMQk"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Perreault & Naves.",
+    "address": "22 Bunker Hill St, Lancaster, NH 03584",
+    "latitude": 44.4899675,
+    "longitude": -71.5683158,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://lancasterdentalcarenh.com/",
+    "phoneNumber": "(603) 788-2517",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=koZQPDJdo6yYEV5NLVbo5A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=7.100352&pitch=0&thumbfov=100",
+    "cid": "3780138283428385643",
+    "fid": "0x4cb411ea22e95b6b:0x3475bfbda19a936b",
+    "placeId": "ChIJa1vpIuoRtEwRa5Oaob2_dTQ"
+}

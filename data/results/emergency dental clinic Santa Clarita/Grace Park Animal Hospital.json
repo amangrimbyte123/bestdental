@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Grace Park Animal Hospital",
+    "address": "11010 Lake Grove Blvd, Morrisville, NC 27560",
+    "latitude": 35.823178299999995,
+    "longitude": -78.8470337,
+    "rating": 4.8,
+    "ratingCount": 653,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Pet boarding service",
+        "Veterinarian"
+    ],
+    "website": "http://graceparkanimalhospital.com/",
+    "phoneNumber": "(919) 462-1212",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxOY8lr921rx88WDf87dh0n4yp13WWP9cVlP1SJqzejMAR5HaOzruH3MEXrpCVg8fOf5p5POc70kJUyzRg4XUdbVdEGE2qmJHUSi4wxKyYP0mDdWpaGpVxYvYQ9yzT4YvPHAYh",
+    "cid": "9845868749249777662",
+    "fid": "0x89acedfb74bfb729:0x88a38d7638270ffe",
+    "placeId": "ChIJKbe_dPvtrIkR_g8nOHaNo4g"
+}

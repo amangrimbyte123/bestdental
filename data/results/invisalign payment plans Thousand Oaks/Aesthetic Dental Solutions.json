@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Aesthetic Dental Solutions",
+    "address": "2650 US-130 Ste J, Cranbury, NJ 08512",
+    "latitude": 40.3277155,
+    "longitude": -74.5055441,
+    "rating": 4.7,
+    "ratingCount": 366,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Sleep clinic"
+    ],
+    "website": "https://www.njbestsmiles.com/",
+    "phoneNumber": "(609) 409-5999",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9:30 AM–2 PM",
+        "Friday": "9:30 AM–3:30 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.njbestsmiles.com/request-appointment-20.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2-fkEv18aOEtM3lf-coZA7gnqmF9WtrUMTAjl15bB2twL5hdY7F77thmL8f2GRsGz2IOLazG4MQ5F20vQgRcm6mlbcr2sGysDyzrAr2dKmWJElukP5llDYPamYRmK8nxBsijUoQ",
+    "cid": "2399497815073280009",
+    "fid": "0x89c3dc04582a82cb:0x214cba8cbac4d009",
+    "placeId": "ChIJy4IqWATcw4kRCdDEuoy6TCE"
+}

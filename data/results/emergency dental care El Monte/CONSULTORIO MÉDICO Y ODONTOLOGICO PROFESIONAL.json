@@ -1,0 +1,26 @@
+{
+    "position": 20,
+    "title": "CONSULTORIO MÉDICO Y ODONTOLOGICO PROFESIONAL",
+    "latitude": 23.5541269,
+    "longitude": -102.62049999999999,
+    "type": "Health consultant",
+    "types": [
+        "Health consultant",
+        "Emergency dental service",
+        "Service establishment"
+    ],
+    "phoneNumber": "+52 963 131 3185",
+    "openingHours": {
+        "Tuesday": "9 AM–2 PM, 4–8 PM",
+        "Wednesday": "9 AM–2 PM, 4–8 PM",
+        "Thursday": "9 AM–2 PM, 4–8 PM",
+        "Friday": "9 AM–2 PM, 4–8 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "9 AM–2 PM, 4–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDNe6-7iSF0LYyXzB_nwA-StygMQQXMDrjckfbN9-d6Qebux1PHYvuWOLwcq4hizCV7X68Az3GCb7rwLQSo4SB2CFL4OcYeCkp79fCDHUqEhpuFHN-hQixlIkhTL3ixbGUQW0",
+    "cid": "13024255354177036964",
+    "fid": "0x858d166e85b6bbc1:0xb4bf733d39b3a2a4",
+    "placeId": "ChIJwbu2hW4WjYURpKKzOT1zv7Q"
+}

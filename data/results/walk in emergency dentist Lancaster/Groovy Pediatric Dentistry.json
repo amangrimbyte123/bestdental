@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Groovy Pediatric Dentistry",
+    "address": "1125 Lancaster Ave Ste 1, Berwyn, PA 19312",
+    "latitude": 40.043686199999996,
+    "longitude": -75.4513599,
+    "rating": 4.9,
+    "ratingCount": 123,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist"
+    ],
+    "website": "https://groovyteeth.com/",
+    "phoneNumber": "(610) 557-0252",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgHkZP9IrRqhIBTMhyB3ygne8sOa1o256ErCn2wsVMfY42p4mnRgYBC5K5zG2Cb-HgtzdprJIksqkxDQgUXFEE-2S-_3Ce6PjAeiw1_HlE_zfcpjlp4UEQTEUhkX68b0bFX3Yg_Q",
+    "cid": "16046986853997040146",
+    "fid": "0x89c69366470eac41:0xdeb25985ebdb5212",
+    "placeId": "ChIJQawOR2aTxokRElLb64VZst4"
+}

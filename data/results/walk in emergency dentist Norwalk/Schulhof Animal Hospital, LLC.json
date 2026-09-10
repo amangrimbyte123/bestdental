@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Schulhof Animal Hospital, LLC",
+    "address": "199 Post Rd W, Westport, CT 06880",
+    "latitude": 41.1358624,
+    "longitude": -73.37086529999999,
+    "rating": 4.5,
+    "ratingCount": 88,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Dog day care center",
+        "Kennel",
+        "Pet groomer",
+        "Veterinarian"
+    ],
+    "website": "http://www.schulhofanimalhospital.com/",
+    "phoneNumber": "(203) 226-1231",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7MXuYcTajacoihIOpTqEWGZg4Uj6m774-qZe9QOl1EDgYDkAz-e80N4QoYW1bfpQnJ55GxAFWC3H13zOj4lv40tuElP9ob7U08-RExLzmOFhviIhLzLRqRsdXtEjAdynN13ez",
+    "cid": "3371892290877309472",
+    "fid": "0x89e81c7f78a57bff:0x2ecb5e2c6a9ec220",
+    "placeId": "ChIJ_3uleH8c6IkRIMKeaixeyy4"
+}

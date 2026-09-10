@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "John L. Kinsley DDS",
+    "address": "19433 Detroit Rd, Rocky River, OH 44116",
+    "latitude": 41.480558599999995,
+    "longitude": -81.8377982,
+    "rating": 4.9,
+    "ratingCount": 129,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.rockyriverdentist.com/",
+    "phoneNumber": "(440) 331-8691",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzMJqGHCmcfqi0GxTZP9lklgom2v9XtRCEknnQiibTMGDR-2iNSsh--tPjydIhuRbyC0K7Ep_qWQFWVwstYbg2fzLk6v-IATFDqmZ0r9QLRevdxRvD9DVYhKgglBZzThVshf4w",
+    "cid": "12124901326059255245",
+    "fid": "0x8830f29a0e75fd8d:0xa8444d83fc6cb5cd",
+    "placeId": "ChIJjf11DpryMIgRzbVs_INNRKg"
+}

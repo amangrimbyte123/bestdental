@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "TRU Dental",
+    "address": "1824 E Arbors Dr #380, Charlotte, NC 28262",
+    "latitude": 35.3369384,
+    "longitude": -80.7550011,
+    "rating": 4.9,
+    "ratingCount": 484,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://trudentalclt.com/",
+    "phoneNumber": "(980) 423-1023",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "12 PM–12 AM",
+        "Saturday": "12 PM–12 AM",
+        "Sunday": "12 PM–12 AM",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm42KOLBL27Lnb4slkEgfXiOIqZzPd15pKR5wlHLsnmOYz-RCN8bgROK0jjmKwFg-nv1-vqGwjqxd4z3nGZ91phnGiIZMAgbEcrfwvTORGm2FZhSQNK6K9LsTgPFzV4mm5e2fKoIg",
+    "cid": "7365122804799046070",
+    "fid": "0x88541ddc778ba965:0x66362c2b3b2d01b6",
+    "placeId": "ChIJZamLd9wdVIgRtgEtOyssNmY"
+}

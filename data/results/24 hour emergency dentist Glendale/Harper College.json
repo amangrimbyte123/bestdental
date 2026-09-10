@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Harper College",
+    "address": "1200 Algonquin Rd, Palatine, IL 60067",
+    "latitude": 42.0811966,
+    "longitude": -88.0720073,
+    "rating": 4.4,
+    "ratingCount": 468,
+    "type": "Community college",
+    "types": [
+        "Community college",
+        "College",
+        "School"
+    ],
+    "website": "https://www.harpercollege.edu/",
+    "phoneNumber": "(847) 925-6000",
+    "openingHours": {
+        "Tuesday": "6:30 AM–10 PM",
+        "Wednesday": "6:30 AM–10 PM",
+        "Thursday": "6:30 AM–10 PM",
+        "Friday": "6:30 AM–4:30 PM",
+        "Saturday": "8 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "6:30 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5DIdOlwJQLAUOaSKLfDQCn450nJjNx_nGsKyNKv7oaKRVKVZ5-r3oC3PnJRSB47H-vouL0sDvAcj2QhcL7NkYCrg444gpdgIqdAYIsN6JmMS5TkinN7Slz184q3K3JEDUZwoE",
+    "cid": "1059867876910131023",
+    "fid": "0x880fa5ea9833a843:0xeb56837f813674f",
+    "placeId": "ChIJQ6gzmOqlD4gRT2cT-DdotQ4"
+}

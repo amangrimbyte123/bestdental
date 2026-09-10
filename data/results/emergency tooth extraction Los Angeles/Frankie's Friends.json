@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Frankie's Friends",
+    "address": "740 5th Ave, New Kensington, PA 15068",
+    "latitude": 40.563742999999995,
+    "longitude": -79.7646414,
+    "rating": 4.5,
+    "ratingCount": 452,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.frankies-friends.org/",
+    "phoneNumber": "(724) 889-7011",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPIBgPxfNhclaYs6G1XKIMr8HzfpEkgET9RYStcAi4pEA33ayiO1O-BETc-FVbgGyt6Y1s554MD5FIJbBPg2cJNKOdYN3sZdEtv7Qz2N5I9E63yT2qdjoLXgQ0P9eFdP2UjDz2",
+    "cid": "5112201788185882076",
+    "fid": "0x883495c08fcb313f:0x46f23070d4efaddc",
+    "placeId": "ChIJPzHLj8CVNIgR3K3v1HAw8kY"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Auburn Dental",
+    "address": "333 N College St, Auburn, AL 36830",
+    "latitude": 32.6111797,
+    "longitude": -85.4821753,
+    "rating": 4.9,
+    "ratingCount": 245,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentistinauburnal.com/",
+    "phoneNumber": "(334) 249-1444",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkf9-1Ycr4I-zEH4gLNfVt5d0Z47MWFLjuAEmQ7mNzpnUTBoEAUwF2_pCACPSbw5N5nFjfIvoFxewOOBCE2kzCM4RCWK8ef063RmDO7-c0gEYHCyHf1B8PEuUNXjeGTCYJXlYM",
+    "cid": "9995437092779524336",
+    "fid": "0x888cf31ee51fa4c1:0x8ab6ed13e9e300f0",
+    "placeId": "ChIJwaQf5R7zjIgR8ADj6RPttoo"
+}

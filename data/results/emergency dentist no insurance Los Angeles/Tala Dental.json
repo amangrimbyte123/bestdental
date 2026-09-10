@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Tala Dental",
+    "address": "89 Wharncliffe Rd N, London, ON N6H 2A7, Canada",
+    "latitude": 42.9847909,
+    "longitude": -81.2626439,
+    "rating": 3.9,
+    "ratingCount": 13,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://taladental.ca/kids-dental/",
+    "phoneNumber": "+1 519-660-4443",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXAg9k4Xo1NV4fIXyRq5OeyU7KKE0R4RHfz4kuKIaztlRw0AZKhnY0bivyy0boKSmbLEF7-LHY7FOcWuJLuH9OYxNPg8szNvuwqChVms1N9A6M0Z120N58kG8byqbqNEL_l5A",
+    "cid": "11383833042973619787",
+    "fid": "0x882ef1a05ca93e8b:0x9dfb7fd6a4cbf64b",
+    "placeId": "ChIJiz6pXKDxLogRS_bLpNZ_-50"
+}

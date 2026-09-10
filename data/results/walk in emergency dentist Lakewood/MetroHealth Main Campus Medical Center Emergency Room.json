@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "MetroHealth Main Campus Medical Center Emergency Room",
+    "address": "2500 Metrohealth Dr, Cleveland, OH 44109",
+    "latitude": 41.4608201,
+    "longitude": -81.6989286,
+    "rating": 2.6,
+    "ratingCount": 236,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.metrohealth.org/emergency-room",
+    "phoneNumber": "(216) 778-7800",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9M6EeieYgfEjN7YfkZDOhK85xSvKWVoOJ58a8xRgKBVUKQgGn95HYugDxaPER4LEdgyR30U3JghsqYBYoACIwtGGeTVrsWVxM8X_cVnED2BxRpbpPPQYhNTXKVctg3VUyAA4p",
+    "cid": "120578287892754118",
+    "fid": "0x8830f00219dbf6d7:0x1ac61506178eec6",
+    "placeId": "ChIJ1_bbGQLwMIgRxu54YVBhrAE"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "197 Plz Dr Ext, Forest City, NC 28043",
+    "latitude": 35.3351007,
+    "longitude": -81.899543,
+    "rating": 3.8,
+    "ratingCount": 4325,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1036-forest-city-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 287-7458",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZ_KAZArsPVo08lDVPeWhn8XQih4f9VN_cSyaBBLI4xlyz2msEO_WAtwormecuFaAPB3oV_bCEAfU85oWnvlA9eNh1CfW-hO3qaO4icYJcEQnTXm6xnybOQvC5mIhFx1PLHYfgyg",
+    "cid": "9272915683793084491",
+    "fid": "0x885740578782b897:0x80b003af34a2a04b",
+    "placeId": "ChIJl7iCh1dAV4gRS6CiNK8DsIA"
+}

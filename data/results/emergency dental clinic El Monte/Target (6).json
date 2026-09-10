@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "500 E 14th St, New York, NY 10009",
+    "latitude": 40.7302061,
+    "longitude": -73.9803563,
+    "rating": 3.7,
+    "ratingCount": 547,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/manhattan-east-village/3249",
+    "phoneNumber": "(917) 994-3522",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_A2ocC1D8iGxEUIJLlEznY9Af3q28a4Qd9jFxoJyZ9bpvMHFt_qidwjJ3nQpDT1dvmCnAgX2RH1TIrv9N8XJekkBz5tAXqEryzYHxHUWKQaU_79ovHOPbomGAEQ9JPar7mCe-lg",
+    "cid": "3910501410879376287",
+    "fid": "0x89c259db5b0823b9:0x3644e45081210b9f",
+    "placeId": "ChIJuSMIW9tZwokRnwshgVDkRDY"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Aesthetic Dentistry of Fairfield",
+    "address": "2600 Post Rd, Southport, CT 06890",
+    "latitude": 41.1401675,
+    "longitude": -73.27804259999999,
+    "rating": 4.9,
+    "ratingCount": 349,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://adfct.com/",
+    "phoneNumber": "(203) 259-7073",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/drchristinelee/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYXA6EVHvjcRIcytBCBFbP-jaymZ8A9qSnGjnkCBfC6PfDq-Jlvxtl-4BrGDYtDELO7utopygJSnNDf0c2lY35-T2EHSJRxQT8M1XgftooLEg6pMP3VdBdeEAxT72x7HXC-W-jBe6xRAnq",
+    "cid": "13959256003164746985",
+    "fid": "0x89e8103e137b6c3f:0xc1b93d60255fb4e9",
+    "placeId": "ChIJP2x7Ez4Q6IkR6bRfJWA9ucE"
+}

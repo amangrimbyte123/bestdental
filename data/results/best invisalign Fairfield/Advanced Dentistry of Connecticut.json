@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Advanced Dentistry of Connecticut",
+    "address": "2900 Main St STE 2C, Stratford, CT 06614",
+    "latitude": 41.2001771,
+    "longitude": -73.1298601,
+    "rating": 4.9,
+    "ratingCount": 469,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "http://advanceddentistryofct.com/",
+    "phoneNumber": "(203) 375-1649",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.advanceddentistryofct.com/consultation",
+        "https://app.operadds.com/Forms/SetForm?cfId=b8f2cf83-6678-4941-a42f-5735cda2dbf8#main"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIRNWHHS-hrEwpf94LIZK0aNwL4BCV4d9SBCGzgZeqkxwJzpG2MRWFu27Q42VU-TJcYE6xepGgljniHZnBZjo1gNbjj4y0HGC8tXNi9JgXlwB8azoeqjQR5KQz9MzRdlYDjr2ZKjheMsU",
+    "cid": "17495268344404432781",
+    "fid": "0x89e80cf723bd4fd1:0xf2cbaddd865cd78d",
+    "placeId": "ChIJ0U-9I_cM6IkRjddcht2ty_I"
+}

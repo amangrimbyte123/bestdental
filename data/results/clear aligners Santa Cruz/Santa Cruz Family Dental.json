@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Santa Cruz Family Dental",
+    "address": "Shop #3 Block 6, Fern Village, Santa Cruz, Jamaica",
+    "latitude": 18.0558019,
+    "longitude": -77.6998689,
+    "rating": 5,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 876-346-4467",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk2hwR04KhQSCBjI4qjiGlZLwFfn5D_ofPXQAkqglSJtRm4f7oYl2eUakWp4A4zk-4KOOlLsEQ-40U56GmVWixxDmnVB8fheUcFMGOyqB0dLIPXN_W3G-SLXQthTSrVrT6atl5Zg",
+    "cid": "1790161333927435110",
+    "fid": "0x8edbc38d934a0d23:0x18d7ee3f9f625b66",
+    "placeId": "ChIJIw1Kk43D244RZltinz_u1xg"
+}

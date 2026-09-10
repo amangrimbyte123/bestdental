@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Shoals Hospital",
+    "address": "201 E Avalon Ave, Muscle Shoals, AL 35661",
+    "latitude": 34.7444122,
+    "longitude": -87.6424272,
+    "rating": 4,
+    "ratingCount": 193,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "https://www.namcshoals.com/",
+    "phoneNumber": "(256) 768-8323",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6BfLEvxLqyLT7AlP6USYq8qmheu1HPqR1zHTubPY5cRdq2u7vbXO18BPrNXAJxXlyJpXvEtbZ6AtN0m6CAWl4fr9KsZxErdI1ZbytsjTa3SY11w-OSNgNIClABqZPuhkrkCpdJQ",
+    "cid": "13362595518815226447",
+    "fid": "0x887d4f35d9f00e39:0xb97179d388354a4f",
+    "placeId": "ChIJOQ7w2TVPfYgRT0o1iNN5cbk"
+}

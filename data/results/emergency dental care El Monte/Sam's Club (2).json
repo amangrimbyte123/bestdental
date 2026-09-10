@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Sam's Club",
+    "address": "2365 Crain Hwy, Waldorf, MD 20601",
+    "latitude": 38.647810199999995,
+    "longitude": -76.8902319,
+    "rating": 4.2,
+    "ratingCount": 1401,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6655-waldorf-md",
+    "phoneNumber": "(301) 645-6116",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkOGs9CgYNLrBe1tluuK7LZjQ-3U6CAcbmsR4Ans6ix8V4AhFmNE2jZxRbK_fG94QvR7wBJQDCyQZwip0NkV2_2H358DvBQ5o9fPjmRrGZaXtIJV-nC7OFj5B9vpb_rSJ7FOc35",
+    "cid": "9280929120854072187",
+    "fid": "0x89b7a169630f75f5:0x80cc7bdcea15db7b",
+    "placeId": "ChIJ9XUPY2mht4kRe9sV6tx7zIA"
+}

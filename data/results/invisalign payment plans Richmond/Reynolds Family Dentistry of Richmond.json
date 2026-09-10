@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Reynolds Family Dentistry of Richmond",
+    "address": "5700 Old Richmond Ave Suite A3, Richmond, VA 23226",
+    "latitude": 37.587596,
+    "longitude": -77.5048341,
+    "rating": 4.7,
+    "ratingCount": 22,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://richmondva.dentist/",
+    "phoneNumber": "(804) 282-8712",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://richmondva.dentist/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrMAJ3eOB1C5fjDClJ1demvkl6rwVXkrMgcwKWCsAkgVARJk3VTfq934zUMfE-t-sX9pO84u2t-8Hh9aevRKnPZVdEVB9SIwXjghgIH8T8yFkZDyQVp6UuFrX6LrNvpNloUTdPug",
+    "cid": "11822792926513760719",
+    "fid": "0x89b11467f7ae153b:0xa412ff86ddda89cf",
+    "placeId": "ChIJOxWu92cUsYkRz4na3Yb_EqQ"
+}

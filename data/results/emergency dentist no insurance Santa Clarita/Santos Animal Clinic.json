@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Santos Animal Clinic",
+    "address": "1550 W 84th St Ste 78, Hialeah, FL 33014",
+    "latitude": 25.8981002,
+    "longitude": -80.3147793,
+    "rating": 4.6,
+    "ratingCount": 194,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "phoneNumber": "(786) 677-1838",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8XyTBBqpEwMSTaLEwa1U37qB7XZU4dl8tbF4ZaZ1cFago1s_dUP_fIk7FVBovytcIElo6Jcae87N9n6mtZWm6C_4qna2ClTmCxyHB4q2t6vSLA9pRzDVEQaalHDuy3B2aZJSymA",
+    "cid": "3941567972132575955",
+    "fid": "0x88d9bb332e3ce54b:0x36b3432ff504dad3",
+    "placeId": "ChIJS-U8LjO72YgR09oE9S9DszY"
+}

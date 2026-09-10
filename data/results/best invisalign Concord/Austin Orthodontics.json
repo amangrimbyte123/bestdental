@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Austin Orthodontics",
+    "address": "7206 Austin Smiles #101, Denver, NC 28037",
+    "latitude": 35.5174217,
+    "longitude": -81.0063323,
+    "rating": 5,
+    "ratingCount": 214,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.draustinsmiles.com/",
+    "phoneNumber": "(704) 735-1606",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "7 AM–12 PM",
+        "Friday": "Open 24 hours",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljE4CkWMqvTwtYP-xb_QgleWU_5VecCSw0Bz7oZcdAEan65-zswNMzrbYrY-mRZs2lsF7SnGJtXQ7pl-Uej_us78a_Gz1N89G2q4w89wIehpsSLt9FQ0SjFGwA2FVhkuXtAJXB9-hjVZA",
+    "cid": "15512153613776289210",
+    "fid": "0x8856b26bc76f10d1:0xd7463d865a6d7dba",
+    "placeId": "ChIJ0RBvx2uyVogRun1tWoY9Rtc"
+}

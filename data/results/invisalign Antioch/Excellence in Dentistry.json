@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Excellence in Dentistry",
+    "address": "5101 Washington St #2v, Gurnee, IL 60031",
+    "latitude": 42.3618945,
+    "longitude": -87.92850109999999,
+    "rating": 4.9,
+    "ratingCount": 886,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist",
+        "Dentist"
+    ],
+    "website": "https://www.gurneedds.com/",
+    "phoneNumber": "(847) 244-4000",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.gurneedds.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngzwmFHKerGq5HX0q1YundquDifGYRYIVTOr8P8wIUYYhA8-L9LNUB2vKGOlns8Pnl7pWZz-3qXf8ri9XkU-HC3JYNx3OKj9BRP7e5XG6BSUaeiJg26x9X-n74k4nFo8KELYocnA",
+    "cid": "7255303264156900528",
+    "fid": "0x880f921b8853585f:0x64b003e0e5cddcb0",
+    "placeId": "ChIJX1hTiBuSD4gRsNzN5eADsGQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "1307 State Hwy K, O'Fallon, MO 63366",
+    "latitude": 38.793959699999995,
+    "longitude": -90.701957,
+    "rating": 3.7,
+    "ratingCount": 4736,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2616-o-fallon-mo/?veh=seo_loc",
+    "phoneNumber": "(636) 980-3700",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMu-TUUUNwPBSWD8GN_QxJpZnTQkum-v3LlZuLgBnmzzl7_ckEE457459QHEF3PqBz_tUVKjEiXPq0Ep5GygcPk1yWGMDwiO59m3z0iez7krKeGNiveJL8-D2XPkYmklk2tiE7eQ",
+    "cid": "13126726700845138548",
+    "fid": "0x87ded0ec6b74b797:0xb62b8062d3828274",
+    "placeId": "ChIJl7d0a-zQ3ocRdIKC02KAK7Y"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Lindenwold Dental Center",
+    "address": "254 E Gibbsboro Rd, Lindenwold, NJ 08021",
+    "latitude": 39.817442,
+    "longitude": -74.9815797,
+    "rating": 4.9,
+    "ratingCount": 557,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lindenwolddental.com/",
+    "phoneNumber": "(856) 783-3777",
+    "openingHours": {
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "8 AM–6:30 PM",
+        "Thursday": "8 AM–6:30 PM",
+        "Friday": "8 AM–6:30 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.lindenwolddental.com/contact-us/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_mvasfBe86UWo43iMqpWehn_NFVPbGQ_M43p-WZ8lNqDfuIWioNjiwDAcWeQfPDXpI_K-uJE-ZK_5dMbVSi6TeaFyn0sRcewRMNAD0TjYxH26uHpJZz6_Ymr2N7JcckbsuJXcvw",
+    "cid": "12635680041613811856",
+    "fid": "0x89c6d2a136b7dd3d:0xaf5af40d17e26090",
+    "placeId": "ChIJPd23NqHSxokRkGDiFw30Wq8"
+}

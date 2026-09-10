@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "University Hospital",
+    "address": "150 Bergen St, Newark, NJ 07103, United States",
+    "latitude": 40.740600199999996,
+    "longitude": -74.1895025,
+    "rating": 2.3,
+    "ratingCount": 1240,
+    "type": "University hospital",
+    "types": [
+        "University hospital"
+    ],
+    "website": "https://www.uhnj.org/",
+    "phoneNumber": "+1 973-972-4300",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_UGUuZJG0osmNvvF_Y_eReto_a5hz3YmEUGFoKkfdtZSWZ4Fy85g9nl7uSEsd3gWgTVavf1AU4Q8N0VTqfAlBX4CcJ8_z0mKbpVlUScPpTTIBAUPrFJEGfgFJtyCm8pgKRzle_Q",
+    "cid": "16072993549390546434",
+    "fid": "0x89c253674088ebdb:0xdf0ebe798c918602",
+    "placeId": "ChIJ2-uIQGdTwokRAoaRjHm-Dt8"
+}

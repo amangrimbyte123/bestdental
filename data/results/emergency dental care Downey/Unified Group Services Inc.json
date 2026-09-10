@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Unified Group Services Inc",
+    "address": "3131 E 67th St, Anderson, IN 46013",
+    "latitude": 40.0469703,
+    "longitude": -85.6374764,
+    "rating": 3.9,
+    "ratingCount": 35,
+    "type": "Insurance agency",
+    "types": [
+        "Insurance agency"
+    ],
+    "website": "http://www.unifiedgrp.com/",
+    "phoneNumber": "(765) 608-6680",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5QzkTOY9OXlWDKJg0F4J9w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=167.4124&pitch=0&thumbfov=100",
+    "cid": "10615242380247957237",
+    "fid": "0x8814d799656bcbe7:0x9350eab3ef59fef5",
+    "placeId": "ChIJ58trZZnXFIgR9f5Z77PqUJM"
+}

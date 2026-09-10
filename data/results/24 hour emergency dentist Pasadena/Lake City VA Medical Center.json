@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Lake City VA Medical Center",
+    "address": "619 S Marion Ave, Lake City, FL 32025",
+    "latitude": 30.1819523,
+    "longitude": -82.6354447,
+    "rating": 4,
+    "ratingCount": 140,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Hospital",
+        "Military hospital",
+        "Veterans hospital"
+    ],
+    "website": "https://www.northflorida.va.gov/locations/lakecity.asp",
+    "phoneNumber": "(386) 755-3016",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBU89o5I52zHyqGgwhcg8IIlT1khX-hF0LcoUh2YcZNwJEKsrnGKWBKR6W7jQ7yK8GhCIMfwP11zB2KMGdvGVF29GyFJUbvlC0tAC0qsE0K8i75OPbS10o4sNBieZTEa7kivUm",
+    "cid": "16345572751090639197",
+    "fid": "0x88ef399d6c2dc467:0xe2d723d0870fe15d",
+    "placeId": "ChIJZ8QtbJ0574gRXeEPh9Aj1-I"
+}

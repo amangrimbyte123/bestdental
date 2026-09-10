@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "GADENTAL",
+    "address": "6 calle oriente, barrio santa lucia, casa 10, Zacatecoluca, El Salvador",
+    "latitude": 13.509387,
+    "longitude": -88.8675691,
+    "rating": 4.9,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.gadental.com.sv/",
+    "phoneNumber": "+503 7696 7821",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZrQ4z-RjVF4txVgRdMEMCxFs4d35ZPR2uVBIT4E73hqMc2zV--fvSzsS1y-pDq6vtL1g7QmFxZmJR99csSvmCWPV3TDgTsPAmw5D-S_vJD6Mblk_KGhjCiXhV9pIsSO6qsljN2wrt0cUV",
+    "cid": "6255820268457560178",
+    "fid": "0x8f7cac9c57cfa871:0x56d12363b01a0872",
+    "placeId": "ChIJcajPV5ysfI8RcggasGMj0VY"
+}

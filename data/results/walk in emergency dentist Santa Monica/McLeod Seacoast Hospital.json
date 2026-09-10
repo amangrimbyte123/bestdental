@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "McLeod Seacoast Hospital",
+    "address": "4000 Hwy 9 E, Little River, SC 29566",
+    "latitude": 33.8653561,
+    "longitude": -78.6637433,
+    "rating": 3.1,
+    "ratingCount": 442,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.mcleodhealth.org/locations/mcleod-seacoast/",
+    "phoneNumber": "(843) 390-8100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3Os6zycaXpkFXasnejFtLbZmNXaracXe_JLCmhSJPybnFLDNPqqCFGOohr3lKQCNIgHC22QD5y2VAc-KjPedJzp6O8iZUTJvUzWAzuHZ0hYUbzSSlYdIeHmDvJg2R14bNrtW1VA",
+    "cid": "4948832411601307686",
+    "fid": "0x89007d8edfa52355:0x44adc8dbba6f8826",
+    "placeId": "ChIJVSOl3459AIkRJohvutvIrUQ"
+}

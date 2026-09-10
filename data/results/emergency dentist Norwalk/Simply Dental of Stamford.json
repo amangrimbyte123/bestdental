@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Simply Dental of Stamford",
+    "address": "1134 E Main St, Stamford, CT 06902",
+    "latitude": 41.0582588,
+    "longitude": -73.5138363,
+    "rating": 4.7,
+    "ratingCount": 477,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.simplydentalstamford.com/",
+    "phoneNumber": "(203) 973-7700",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC19000000000596&",
+        "https://schedule.jarvisanalytics.com/frame?eoid=19425&elid=19000000000596"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwpulRk-oieRaNRbGSLX-3-lLy2g41GKfwpGlkk7iT-ax773cJhnjhNBFSykufWn2PUZB3cZg5Q9mk3KT0FbpYlKhx5Gf8bqr9OYIOUbQQABbByGFuc_t74sgmUx8TOSz-dIenvA",
+    "cid": "9384413122404025215",
+    "fid": "0x89c2a1cb16142273:0x823c22039a68037f",
+    "placeId": "ChIJcyIUFsuhwokRfwNomgMiPII"
+}

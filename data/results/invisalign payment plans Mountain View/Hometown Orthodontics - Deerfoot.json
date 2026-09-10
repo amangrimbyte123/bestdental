@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Hometown Orthodontics - Deerfoot",
+    "address": "6840 Murray Dr, Pinson, AL 35126",
+    "latitude": 33.6990881,
+    "longitude": -86.6050013,
+    "rating": 5,
+    "ratingCount": 185,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://hometownbraces.com/",
+    "phoneNumber": "(205) 749-1242",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://hometownbraces.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn03Atm1l1Jb9ys1nGG1iQAhLCxl4wN8mRrH1jEocig9Of7tI3WnBjhcuRgXH7Q8_23CUUd6ZZVuDFsNAbVg8IkeKld9fi7gVD-dFwjH16WG1k6JjtfmjEbPWWFBFzzUBAT1zjPcigfqmKF",
+    "cid": "9201978882429090105",
+    "fid": "0x88890bf07e0ba27d:0x7fb3ff0a15d4f939",
+    "placeId": "ChIJfaILfvALiYgROfnUFQr_s38"
+}

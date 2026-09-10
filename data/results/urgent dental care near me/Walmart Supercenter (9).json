@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "94 Cecil St, Camdenton, MO 65020",
+    "latitude": 38.0256121,
+    "longitude": -92.7230902,
+    "rating": 4,
+    "ratingCount": 3657,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/89-camdenton-mo/?veh=seo_loc",
+    "phoneNumber": "(573) 346-3588",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmoN07JK1XO0ThyA5JVBjEwNI_SUyTgyig_1CtlhUiazlLE4wcn-wJEJ7LTpCTGPq-aVoYVeFhYdlx-cQo_00J5ttQmecKrXYl_0oBUet2KQxlkVTFzBHTUh6mZhwMK5ZNjjEWi",
+    "cid": "3764529561747429801",
+    "fid": "0x87c4de5db9e1d2cb:0x343e4bb0ea6999a9",
+    "placeId": "ChIJy9LhuV3exIcRqZlp6rBLPjQ"
+}

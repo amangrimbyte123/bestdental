@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "FPE Dental",
+    "address": "1891 Fruitville Pike, Lancaster, PA 17601",
+    "latitude": 40.073993699999995,
+    "longitude": -76.3195041,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.fpedental.com/",
+    "phoneNumber": "(717) 569-4446",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30–11 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcgVuOIMgwHa_1zji-AP_PghQSDp7DOUUiNcASvW_-7D957jgnUKgicBfeaSud6Dcr-pLGGhV6pEIbcKTQAvWVy-_K-FdcAWx7qwwU1k0rmuzXCJo2MJNze3HfsZN8qgcfAx0",
+    "cid": "16552781594446035810",
+    "fid": "0x89c6239d32896737:0xe5b74b28e5947b62",
+    "placeId": "ChIJN2eJMp0jxokRYnuU5ShLt-U"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Dentists of Sterling",
+    "address": "21435 Epicerie Plaza Ste 190, Sterling, VA 20164",
+    "latitude": 39.023323399999995,
+    "longitude": -77.39522579999999,
+    "rating": 4.4,
+    "ratingCount": 444,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentistsofsterling.com/?sc_cid=GBP%3AO%3AGP%3A954%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_NTk4NTQ4OC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(703) 454-0560",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistsofsterling.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A954%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_NTk4NTQ4OC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs",
+        "https://www.DentistsofSterling.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:954:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_NTk4NTQ4OC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs&rwg_token=AE37R_hEB9Uwidts44YMQUcapfwRRxqi5lZ-QyiG5zMvp1WrNWqTgUsOuOwR3i_jhBOGvd6l7PCJdHSv_xZqfNQx8IZXqse9L5Rb4NQ6K-VAEQ_zWzziqTI%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrqPHgOjbx-x9yEROmQHS887J_yeDs39_efdxlnQXCpKoBolgfYtOCQMbIfNVUb79k7T2r_FRwMA2IdpkqTrpMO1sec7tCzKbwyNHMJ7ksP1s9pD6w8RhvIMmBYmnbWi1YHe4O",
+    "cid": "10052097520121692277",
+    "fid": "0x89b639c3f01711d9:0x8b80396fae704075",
+    "placeId": "ChIJ2REX8MM5tokRdUBwrm85gIs"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Your Clermont Dentist",
+    "address": "2615 S Hwy 27 #102, Clermont, FL 34711",
+    "latitude": 28.531246699999997,
+    "longitude": -81.7320512,
+    "rating": 5,
+    "ratingCount": 415,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://yourclermontdentist.com/",
+    "phoneNumber": "(352) 404-5510",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "8 AM–2 PM",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://clermont-dentist.thedentalapp.com/portal/appointment/request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwfWYbCAIZOU2kw8gMJ9PWoOR1IKFEdMjzyBn_PbzSmghy89uf1gHI2j9vYjj5LzRFpzKTW3LSWxd7kjZxYW2kfRGQrz7PN2F2wvEIBOd-G0C0BzvPa51ZSUmEkpo3_y6JlgNZOPwEFwGp",
+    "cid": "16006418541487284667",
+    "fid": "0x88e78fdfeff1e6d9:0xde2238db9b9361bb",
+    "placeId": "ChIJ2ebx79-P54gRu2GTm9s4It4"
+}

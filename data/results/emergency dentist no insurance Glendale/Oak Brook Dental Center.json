@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Oak Brook Dental Center",
+    "address": "340 W Butterfield Rd #1c, Elmhurst, IL 60126",
+    "latitude": 41.8649874,
+    "longitude": -87.94951089999999,
+    "rating": 4.5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental clinic"
+    ],
+    "website": "http://www.oakbrookdentalcenter.com/",
+    "phoneNumber": "(630) 617-2200",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJe-L7XkJGL3Z75r3xIU8x72fr2IaKNKwa2fLHXhS6rzY2bcOCfwokIu6s6InDqdokBfiaETyb0Zd3x2EypUUfjq_dWOAmQVk3Ekmd5jjp3We6uN18HhYuOgE7YQaQv4ZuYmQV",
+    "cid": "9684220566923864654",
+    "fid": "0x880e4c8bb8ea1281:0x8665434be2076a4e",
+    "placeId": "ChIJgRLquItMDogRTmoH4ktDZYY"
+}

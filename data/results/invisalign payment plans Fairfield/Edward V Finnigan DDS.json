@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Edward V Finnigan DDS",
+    "address": "69 Sherman St # B, Fairfield, CT 06824",
+    "latitude": 41.1397804,
+    "longitude": -73.25834379999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://demartindental.com/",
+    "phoneNumber": "(203) 255-0468",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "7 AM–12 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jqiFuFiZ2hX3cKrvPp1SyA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=60.91114&pitch=0&thumbfov=100",
+    "cid": "15506544254817600325",
+    "fid": "0x89e8106b665961e7:0xd7324fd7b2470345",
+    "placeId": "ChIJ52FZZmsQ6IkRRQNHstdPMtc"
+}

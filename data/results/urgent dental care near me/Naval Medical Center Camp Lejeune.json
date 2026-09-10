@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Naval Medical Center Camp Lejeune",
+    "address": "100 Brewster Blvd, Camp Lejeune, NC 28547",
+    "latitude": 34.7230797,
+    "longitude": -77.3585386,
+    "rating": 2.4,
+    "ratingCount": 431,
+    "type": "Military hospital",
+    "types": [
+        "Military hospital",
+        "Medical Center"
+    ],
+    "website": "https://camp-lejeune.tricare.mil/",
+    "phoneNumber": "(910) 450-4357",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9OVMzu4FvQH5fTT54ORs1ML__v1-uOph2zS6Pf8_UCx3_BSQnJt1e_ju7NYHRJrJ8ey4WQ4l1GjwWdXG4SDptvj_xiZDDqsvob_eHhXO7Dl4p8lOw3o4xTHyBLKDkzA2DgFf9",
+    "cid": "3751386748044137030",
+    "fid": "0x89a9054998d073e3:0x340f9a5f24475246",
+    "placeId": "ChIJ43PQmEkFqYkRRlJHJF-aDzQ"
+}

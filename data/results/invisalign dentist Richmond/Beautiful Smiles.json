@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Beautiful Smiles",
+    "address": "3514 Grove Ave, Richmond, VA 23221",
+    "latitude": 37.5591061,
+    "longitude": -77.4853323,
+    "rating": 4.6,
+    "ratingCount": 80,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.bussey-smiles.com/",
+    "phoneNumber": "(804) 644-5225",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSzqOjpsaR9erhMidEvYnppe1m9y4DS1QWo5I-LB4OpVpMKN65oeSNAO8SmNxY9JihCuqwGYjkzLMJOJLtxf69Gur7edr569diwRnk7gj19w84d_j5s-lwnQKWUt1Mw8dh7IpmF-k7SPxX",
+    "cid": "3233517903014137423",
+    "fid": "0x89b113f132bb6d45:0x2cdfc366a0060e4f",
+    "placeId": "ChIJRW27MvETsYkRTw4GoGbD3yw"
+}

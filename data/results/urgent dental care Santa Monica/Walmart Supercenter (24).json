@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "2424 W Jefferson St, Joliet, IL 60435",
+    "latitude": 41.519002,
+    "longitude": -88.14234909999999,
+    "rating": 3.8,
+    "ratingCount": 5826,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1256-joliet-il/?veh=seo_loc",
+    "phoneNumber": "(815) 744-7575",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkM2e3i0cTmHkZo22JyAMaiuS4xBCls5zJNmPwUYqUuqCKu3ryDsEa03xiEZlxXgq3JYj9_6e3bGF24Az8eYKXicrKRRzs5OmnGgbNbWn18aVxKmlLGTs1VvxSuEsbe0aO6ltTFuA",
+    "cid": "4214320430011785379",
+    "fid": "0x880e6196bab40237:0x3a7c461a488620a3",
+    "placeId": "ChIJNwK0upZhDogRoyCGSBpGfDo"
+}

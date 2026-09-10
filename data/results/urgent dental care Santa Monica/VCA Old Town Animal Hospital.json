@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "VCA Old Town Animal Hospital",
+    "address": "425 N Henry St, Alexandria, VA 22314",
+    "latitude": 38.809729,
+    "longitude": -77.05027299999999,
+    "rating": 4.5,
+    "ratingCount": 319,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet boarding service"
+    ],
+    "website": "https://vcahospitals.com/old-town?utm_source=maps&utm_medium=organic&utm_campaign=AU_188",
+    "phoneNumber": "(703) 549-3647",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–7 PM",
+        "Friday": "7:30 AM–7 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/old-town/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au188"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVb_8-suHo-0I3HLYABx3cE9WRmxUYCB6SJ4wuU_B5RqvQeMbIivptPnx-7bSNqhA7R_FXDxHjg2tPSnSLOK7XnbWFxQ4nmhg7dTuCL_gzElmMe2L7SVwr67s1fZV9m9vvWhxR",
+    "cid": "11047899013294219983",
+    "fid": "0x89b7b0f9522b5883:0x9952059e49ca62cf",
+    "placeId": "ChIJg1grUvmwt4kRz2LKSZ4FUpk"
+}

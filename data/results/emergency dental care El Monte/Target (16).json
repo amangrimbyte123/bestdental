@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "403 Constant Friendship Blvd, Abingdon, MD 21009",
+    "latitude": 39.4597298,
+    "longitude": -76.3166881,
+    "rating": 4.1,
+    "ratingCount": 525,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/abingdon/1871",
+    "phoneNumber": "(410) 670-9000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0j94XMEGfJujfz3IZz2DZY9tP4mnxfUsz_-eXKsTiEl6xgsFNRWjzdoWLtORfwIEs2FhUuBycdVI7U90i5Qjc09XbyK5cutEkbHFub-qpc3ANYFtedayfkWrFnTId5du1vJ_Z",
+    "cid": "9747661818822874062",
+    "fid": "0x89c7e7aa6a90ff6d:0x8746a6c7659353ce",
+    "placeId": "ChIJbf-Qaqrnx4kRzlOTZcemRoc"
+}

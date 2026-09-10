@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Pet Doctors",
+    "address": "25 E Franklin Ave, Minneapolis, MN 55404",
+    "latitude": 44.962579999999996,
+    "longitude": -93.27699229999999,
+    "rating": 4.9,
+    "ratingCount": 256,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "http://www.petdoctorsanimalclinic.com/",
+    "phoneNumber": "(612) 607-0044",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWla6oLhwrlmIMuDVtvuFiRbx5YCCiPIqBIWMHCNALVXBq8yFm4VCW0vIaFWT1krAp7pxt8sfeg47N4jsHRrMal_wF9FjxJFodmW9_D5YHYVP-IMOV8UzZdhX7OXipMM497PTb-m0Q",
+    "cid": "18080750208933301651",
+    "fid": "0x52b332b9d4c9d413:0xfaebba84e40a0d93",
+    "placeId": "ChIJE9TJ1Lkys1IRkw0K5IS66_o"
+}

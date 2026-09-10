@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Herzberg Orthodontics",
+    "address": "1255 North Ave Apt 1D, New Rochelle, NY 10804",
+    "latitude": 40.9454728,
+    "longitude": -73.7940283,
+    "rating": 4.9,
+    "ratingCount": 136,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://drherzberg.com/",
+    "phoneNumber": "(914) 632-2955",
+    "openingHours": {
+        "Tuesday": "10:30 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "11:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "10:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://drherzberg.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrzqkHuKyxkDe-sTg-z7bdcPft3hhzsFJTLROHXw0JweLjLJ8H0tytcovOQEc99mmPW0Sum3MR3-SSkmg20BFt7dqAP_zGDecR23C8comzV7OjYetuWIxKdb4oSZdlXaP4fDd4",
+    "cid": "3760081786684852571",
+    "fid": "0x89c29260281b17ff:0x342e7e7695c4495b",
+    "placeId": "ChIJ_xcbKGCSwokRW0nElXZ-LjQ"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "McDonald's",
+    "address": "130 N Main St, Elkhart, IN 46514",
+    "latitude": 41.688114999999996,
+    "longitude": -85.97338599999999,
+    "rating": 2.8,
+    "ratingCount": 2205,
+    "priceLevel": "$1–10",
+    "type": "Fast food restaurant",
+    "types": [
+        "Fast food restaurant",
+        "Breakfast restaurant",
+        "Coffee shop",
+        "Hamburger restaurant",
+        "Restaurant",
+        "Sandwich shop"
+    ],
+    "website": "https://www.mcdonalds.com/us/en-us/location/IN/ELKHART/130-N-MAIN-ST/270.html?cid=RF:YXT:GMB::Clicks",
+    "phoneNumber": "(574) 293-2403",
+    "description": "Classic, long-running fast-food chain known for its burgers & fries.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsk4su-CEluafzQ0WNp4n9lRtAfs_YIh3QeNgS1AmhD17WxsbwOn4ynK6cnoeOnlNXU_uilZMMXqtDwVXDMBp0MYz_KxFZfnME7OdEctKR4ZaJU8Amb9zyEtDwPezUKbWQoJJm",
+    "cid": "7471820789727180437",
+    "fid": "0x8816c32aff4fe699:0x67b13d6bbd113695",
+    "placeId": "ChIJmeZP_yrDFogRlTYRvWs9sWc"
+}

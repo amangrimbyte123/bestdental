@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Baystate Medical Center Emergency Room",
+    "address": "55 Springfield St, Springfield, MA 01199",
+    "latitude": 42.1230736,
+    "longitude": -72.6037923,
+    "rating": 1.5,
+    "ratingCount": 287,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Emergency care service",
+        "Urgent care center"
+    ],
+    "website": "https://www.baystatehealth.org/locations/baystate-medical-center/emergency-medicine",
+    "phoneNumber": "(413) 794-3233",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8WpUN-akQoWcIHszYFBmCYmUw446_e4bR9O-RHctN1-gfir4GfvyWXdi_Jxc8nWwEIery0lL95_3b8RzV6hxJdpSGJcvj0rKClm3Pa2Im60Y7M1TRoWgRvJMXv6aDQjuTF9by",
+    "cid": "10331461658321363033",
+    "fid": "0x89e6e79c5ca1b965:0x8f60b9a3cad02059",
+    "placeId": "ChIJZbmhXJzn5okRWSDQyqO5YI8"
+}

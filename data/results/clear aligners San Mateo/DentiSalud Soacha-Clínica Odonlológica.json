@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "DentiSalud Soacha-Clínica Odonlológica",
+    "address": "Centro comercial Mercurio, Carrera 7 Este #31 - 35 Loc 137, Soacha, Cundinamarca, Colombia",
+    "latitude": 4.5798011999999995,
+    "longitude": -74.2001581,
+    "rating": 4.4,
+    "ratingCount": 134,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Denture care center",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.dentisalud.com.co/",
+    "phoneNumber": "+57 8400887",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "7 AM–7 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentisalud.com.co/pide-tu-cita",
+        "https://wa.link/ae5a1o"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmX0G3cqkFmBH0cjMa9LuaV2WwhxRujQj4vV7Ci0e61WMtJoNPort36iqC3kpUv7Q5GtaXJlDn94-62z7ghgn6D3XU_h4crsl4BJo3w9eg6S6GWGLIqoH-uVq-4wLctRwNszuLuuA",
+    "cid": "12175949202341036957",
+    "fid": "0x8e3f9fb0fdab049d:0xa8f9a949e0bd039d",
+    "placeId": "ChIJnQSr_bCfP44RnQO94Emp-ag"
+}

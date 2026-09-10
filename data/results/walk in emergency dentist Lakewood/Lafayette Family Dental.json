@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Lafayette Family Dental",
+    "address": "500 N 26th St, Lafayette, IN 47904",
+    "latitude": 40.4207296,
+    "longitude": -86.86777339999999,
+    "rating": 5,
+    "ratingCount": 95,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental clinic",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "http://lafayettefamilydental.com/",
+    "phoneNumber": "(765) 448-1393",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxZg1Faf_2BAAl6eJPkRR9-buFq35GRmT7xctUL8MWpsBK6kaCg9fCMuPbzgctTdfIZ0bKi25JJQmH245mgrt9ooz_TXUjiGiB79aPTxyHDuAPJDaq58QXRdAo7-JIpv0jiE9rSg",
+    "cid": "103657071893823568",
+    "fid": "0x88131d2f485b9c9d:0x170438ec4b04050",
+    "placeId": "ChIJnZxbSC8dE4gRUECwxI5DcAE"
+}

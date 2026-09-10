@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Day and Night Dental",
+    "address": "40 Darby Rd, Paoli, PA 19301",
+    "latitude": 40.0410146,
+    "longitude": -75.4823208,
+    "rating": 5,
+    "ratingCount": 137,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.dndentalcare.com/",
+    "phoneNumber": "(484) 905-4026",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://booking.setmore.com/scheduleappointment/b531d268c79bb481e76ae19a23ea2c46ad7f2065?rwg_token=AE37R_jZa-A9M2rBXx4_fvGFn5qn5f6Po-cf6UmxTtEZM0Ie6Mtui3_DTLfVTBv6U2A5bVsi5yinBpvhF8csjEMpjgHkRmB--c-jnQXSxPGAtjT22SkHmyQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4pmjN3VlSVmyNUwJKkf-LW-IJmfyFAneWVqfo1OR2CGdVnIUm5aawl-9kQA7sisON7CE4l0AHX8yl-vVAfcmdGGaOjYR0cHowvjcmhrLjh8kX_05zonDJn3N0Aypp8WYy7PM",
+    "cid": "640686161938005149",
+    "fid": "0x89c6933a290e9735:0x8e42cab76d2bc9d",
+    "placeId": "ChIJNZcOKTqTxokRnbzSdqss5Ag"
+}

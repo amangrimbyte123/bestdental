@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Biscayne Animal Hospital",
+    "address": "1665 NE 123rd St, North Miami, FL 33181",
+    "latitude": 25.8895061,
+    "longitude": -80.1654664,
+    "rating": 4.5,
+    "ratingCount": 373,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Veterinarian"
+    ],
+    "website": "https://biscayneanimalhospital.com/",
+    "phoneNumber": "(305) 891-4323",
+    "openingHours": {
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "8 AM–6:30 PM",
+        "Thursday": "8 AM–6:30 PM",
+        "Friday": "8 AM–6:30 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLKn0DP11D8TFzSG4Fc6U7TTru2wdQHQySMML6cioqLXQweBp26-WWlyyGvuWoYTmIS_9zbmAwZBP97vDnOmizs5Xp4vLdAvAaR-iKHXkEvkAO0se2I1qrYQrcnUM3WOndpr03jQ",
+    "cid": "13720436552188659170",
+    "fid": "0x88d9b20ca930ec8d:0xbe68c859a87d85e2",
+    "placeId": "ChIJjewwqQyy2YgR4oV9qFnIaL4"
+}

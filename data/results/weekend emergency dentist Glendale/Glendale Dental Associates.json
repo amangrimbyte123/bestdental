@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Glendale Dental Associates",
+    "address": "76-01 Myrtle Ave, Glendale, NY 11385",
+    "latitude": 40.7028957,
+    "longitude": -73.8725192,
+    "rating": 4.8,
+    "ratingCount": 591,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Orthodontist"
+    ],
+    "website": "https://www.thesmilemakover.com/",
+    "phoneNumber": "(718) 386-2655",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtvaWhxARORw1MjIOkQMSY8xCUo5w9qOUkcdjyUL6U6col3VeH0D76Aqwdt0PDbt_ZIRpV4Xk5Kdx-cBGV0s0lTE4L_A165cvXP0ofUcE6gNapTROpo_EogYPGYdrq78CF6MU",
+    "cid": "16868527943111071580",
+    "fid": "0x89c25e77008751d3:0xea190cca7ce2d75c",
+    "placeId": "ChIJ01GHAHdewokRXNfifMoMGeo"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Tractor Supply Co.",
+    "address": "1590 Falls Blvd, Wynne, AR 72396",
+    "latitude": 35.236452,
+    "longitude": -90.783497,
+    "rating": 4.4,
+    "ratingCount": 254,
+    "type": "Animal feed store",
+    "types": [
+        "Animal feed store",
+        "Farm shop",
+        "Garden center",
+        "Hardware store",
+        "Home improvement store",
+        "Pet store",
+        "Pet supply store",
+        "Propane supplier"
+    ],
+    "website": "https://www.tractorsupply.com/tsc/store_Wynne-AR-72396_1574",
+    "phoneNumber": "(870) 238-3848",
+    "description": "Chain with a wide variety of agricultural & livestock supplies, plus tools, workwear & boots.",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAC7mOuuskCGtv4ut-i2OAYySctaMOGr6uPk8VKMDFHWGeXUHoWdFZTldxETNHK926x_3InSKw_4Krw9BVl5B4nAScW7sq_jQl8JockmwngHxLHzXSBaERSeJsIXPUUcp5oXFaWR7SLbI",
+    "cid": "14886027069582374686",
+    "fid": "0x87d4585d1a64cb1b:0xce95cac00f4e771e",
+    "placeId": "ChIJG8tkGl1Y1IcRHndOD8DKlc4"
+}

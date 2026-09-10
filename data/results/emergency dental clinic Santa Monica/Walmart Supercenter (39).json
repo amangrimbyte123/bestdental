@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "3767 Gulf Breeze Pkwy, Gulf Breeze, FL 32563",
+    "latitude": 30.386927699999998,
+    "longitude": -87.0657044,
+    "rating": 4.2,
+    "ratingCount": 3628,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2533-gulf-breeze-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 934-0362",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxN1ARHHtpK4olR-G4_Rwcxf5FaHHeJV2zfKhS26VGxjPuv7WrBp2dW14dZsrhBNcUvC3nobfvCeDAXiI9NxMLSUS4_-cySdL0_ReMyJrS4YpcNEQjTk00O649gyfbT_IeppcG",
+    "cid": "15257145225749779150",
+    "fid": "0x8890c4b23bf1a2ab:0xd3bc44bf3b5cd2ce",
+    "placeId": "ChIJq6LxO7LEkIgRztJcO79EvNM"
+}

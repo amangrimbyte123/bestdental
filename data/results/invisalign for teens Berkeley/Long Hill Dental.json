@@ -1,0 +1,32 @@
+{
+    "position": 18,
+    "title": "Long Hill Dental",
+    "address": "671 Valley Rd, Gillette, NJ 07933",
+    "latitude": 40.6735542,
+    "longitude": -74.4669078,
+    "rating": 4.9,
+    "ratingCount": 148,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.longhilldental.net/",
+    "phoneNumber": "(908) 580-0870",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8:30 AM–2:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/longhilldental?lid=1594&rwg_token=AE37R_gPuaylRAqxYxK0X_waTLODxwWsWrshW07mz2wcKnDGvSb09BGH2mo9Jo7DcwuC82mfOVYrjLe2Rbg3QGu40W9L0WRBTg%3D%3D",
+        "https://nexhealth.com/appt/longhilldental/l,1594,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7pfUWAAFyMWoVK9C5PQetAZjXbrmgn7c00xTphn1nYzmojAMyLZpreDPkCGOJYaumKRRAVL2bdSpmjMUcG0kC6lxGSek775C2z0xT8JE0utTZE7n4x04XA8UxPTs5QQBRBevH",
+    "cid": "16157328657379883318",
+    "fid": "0x89c3bb0fd22807fd:0xe03a5ccf065df936",
+    "placeId": "ChIJ_Qco0g-7w4kRNvldBs9cOuA"
+}

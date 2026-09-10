@@ -1,0 +1,34 @@
+{
+    "position": 2,
+    "title": "Belmont Pediatric Dentistry",
+    "address": "420 Park St #101, Belmont, NC 28012",
+    "latitude": 35.2492825,
+    "longitude": -81.0296931,
+    "rating": 4.9,
+    "ratingCount": 1483,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.belmontncpediatricdentistry.com/",
+    "phoneNumber": "(704) 755-4600",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/piedmont_dental_specialists?lid=107275&rwg_token=AE37R_j0gTGU46PtCyBD6RH8HttNcJayUo16dqCF3g03b6YZhINFs0hGIH18Tjit13fmnGBDcNq3fHKgTdnhJiSvhpa6PK-pQw%3D%3D",
+        "https://app.nexhealth.com/appt/piedmont_dental_specialists?lid=107275"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVoTQTJAYjsX11I5qPcYjkK49z_zHjucN-arD1c94nd0fSjJ9FpHTSyViqHdESHzmXpLFfX9atoy3FVj_UhvcThOfouFCvI_08kSStZhJzW7qwdZwo5fDLe16BMDlZXyGddMwI",
+    "cid": "17608366719387491243",
+    "fid": "0x8856bd75df6dc127:0xf45d7c3cf7e6dbab",
+    "placeId": "ChIJJ8Ft33W9VogRq9vm9zx8XfQ"
+}

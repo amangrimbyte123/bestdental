@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Raritan Animal Hospital",
+    "address": "1850 Lincoln Hwy, Edison, NJ 08817",
+    "latitude": 40.514547799999995,
+    "longitude": -74.40250979999999,
+    "rating": 4.6,
+    "ratingCount": 515,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Dog day care center",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "http://raritananimalhospital.com/",
+    "phoneNumber": "(732) 985-0278",
+    "openingHours": {
+        "Tuesday": "8 AM–7:30 PM",
+        "Wednesday": "8 AM–7:30 PM",
+        "Thursday": "8 AM–7:30 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.raritananimalhospital.com/appointment",
+        "https://us.vetstoria.com/booking/65c4e0eb85d71?r=8&rwg_token=AE37R_h8wKJgrDJW8WS0Ym0SfgdWFR-EQZwOJX_QT1ZorQLGBHj3Z8rBajbGotkorftiLObdWjhqeyPe4tgnYSDCTl1caD7RCw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXI3ZJlOCSFYV8SiVbW2X89aL_02SnlBly-ElyYJPqeU_hgifGD7zmvweF3Zc_TqzSs7ZTgh4lX0Uk4d16dAOvP72gBGQnud6D0sMxKq8HjMIqdMKVs1kBdwHYCbP-KA_gjyUsDg",
+    "cid": "11737684681684954596",
+    "fid": "0x89c3c874e1ea29d3:0xa2e4a20771602de4",
+    "placeId": "ChIJ0ynq4XTIw4kR5C1gcQei5KI"
+}

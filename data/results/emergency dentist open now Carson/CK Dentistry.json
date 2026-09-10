@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "CK Dentistry",
+    "address": "140 Hubbard Rd, Winchester, KY 40391",
+    "latitude": 37.9758019,
+    "longitude": -84.1959497,
+    "rating": 4.9,
+    "ratingCount": 146,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://smileky.com/",
+    "phoneNumber": "(859) 744-0200",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBggJPlqcgCSq8Z6u4V-_HSeurjM2ldV9Dwpxy6CVXpaLKWHFDbGUd0vTzQVi6lkycCkijliZE9xO4Nyby78HYstZZCrDlhj-64g22pWiWd1B4rv5_tiUqsWfkXhRHuBayRocuGg",
+    "cid": "8381327573037431646",
+    "fid": "0x8843addb28b9990f:0x7450750581153b5e",
+    "placeId": "ChIJD5m5KNutQ4gRXjsVgQV1UHQ"
+}

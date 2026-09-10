@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Brooklyn Orthodontics",
+    "address": "9012 5th Ave, Brooklyn, NY 11209",
+    "latitude": 40.6189763,
+    "longitude": -74.02865109999999,
+    "rating": 4.8,
+    "ratingCount": 475,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.bkortho.com/",
+    "phoneNumber": "(718) 333-5898",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–5 PM",
+        "Thursday": "9:30 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnETXIQjOIWeSGvfitbtotNJI6Vcc5BX0BBoE3gvNqGO-lKRrocybiNDAkWtw-HHlVFqe6lf9Fz88OthnJM2UdV5TuyjxjaBcF2vbcHBEiX268tV0zdBQwVEI4EAumzPOpsSaPe",
+    "cid": "12127473511599229075",
+    "fid": "0x89c24559957bd10d:0xa84d70e799d4c893",
+    "placeId": "ChIJDdF7lVlFwokRk8jUmedwTag"
+}

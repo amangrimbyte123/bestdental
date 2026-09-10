@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "Seaside Dental Care",
+    "address": "3725 12th Ct Ste A, Vero Beach, FL 32960",
+    "latitude": 27.6618131,
+    "longitude": -80.3980393,
+    "rating": 5,
+    "ratingCount": 417,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.seasidedentalvero.com/",
+    "phoneNumber": "(772) 410-5818",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.seasidedentalvero.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmM8xMawXKNQxjn6hYpXPmFHBzJM4PtOS4B3Ft9xnEgCz3oVZrRIOBYqdOTFpBGswUupLFRjMeCxGmF12bG7aKicyF1qcy10XCLjSHzTS5WbGjPQPVWul7ekh3blUwpCg8uwKY",
+    "cid": "10092096855730484631",
+    "fid": "0x88de5fe89acd8007:0x8c0e549ebca6f597",
+    "placeId": "ChIJB4DNmuhf3ogRl_WmvJ5UDow"
+}

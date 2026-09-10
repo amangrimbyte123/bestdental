@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Heritage Valley Kennedy",
+    "address": "25 Heckel Rd, McKees Rocks, PA 15136",
+    "latitude": 40.472974199999996,
+    "longitude": -80.0909404,
+    "rating": 2.5,
+    "ratingCount": 170,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital",
+        "Hospital department",
+        "Surgical center"
+    ],
+    "website": "http://www.heritagevalley.org/",
+    "phoneNumber": "(412) 777-6161",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsTWZcZEQoOer40nwpFXZh3aYoMWdUjxfK_wYA_4fT4jPSRHp7YGYFNznP2hjKrmHsYOD0jMpz5Au-brYik4rpr8x9kzBkbx-NIhPpHb5_tQAKZ87LPgOwxocjUfTwrEzwjvc",
+    "cid": "7918884104251035530",
+    "fid": "0x8834f58cb569b719:0x6de58723035ecf8a",
+    "placeId": "ChIJGbdptYz1NIgRis9eAyOH5W0"
+}

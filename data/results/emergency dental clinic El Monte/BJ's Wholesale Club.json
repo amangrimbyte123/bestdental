@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "BJ's Wholesale Club",
+    "address": "8005 NW 95th St, Hialeah, FL 33016",
+    "latitude": 25.8616344,
+    "longitude": -80.3290198,
+    "rating": 4.1,
+    "ratingCount": 787,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Bakery",
+        "Deli",
+        "Electronics store",
+        "Gas station",
+        "Grocery store",
+        "Liquor store",
+        "Lottery retailer",
+        "Optician",
+        "Propane supplier"
+    ],
+    "website": "https://www.bjs.com/cl/hialeah/0111/?trc=locl%7Cggmb%7Cweb%7Cxlob%7Cxlob%7Clocdist%7C0111%7Cstore%7C20240816",
+    "phoneNumber": "(305) 825-0770",
+    "description": "Membership-only retail chain offering bulk groceries, electronics & more in a warehouse-like space.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMG590AFDEzbWSjjY5RA4pLbvSWzKMrp1yzMFMAjcNHNxn-hGz9SWvL-1-iSYdgK-G05q0RNOsyArho7Zy8seHmi5tOGmX3yBQUatVvvS5xNmBEZ6Km0eBdstQLRTxjhYZqWTRmA",
+    "cid": "4447754363689028986",
+    "fid": "0x88d9bb073fddb393:0x3db999074fe0cd7a",
+    "placeId": "ChIJk7PdPwe72YgRes3gTweZuT0"
+}

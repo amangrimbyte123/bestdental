@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Windsor Locks Dental Care",
+    "address": "73 Old County Rd, Windsor Locks, CT 06096",
+    "latitude": 41.924323799999996,
+    "longitude": -72.6666025,
+    "rating": 4.8,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.windsorlocksdental.com/",
+    "phoneNumber": "(860) 627-9784",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8ke-9dKhJm-AXIDTDqK4-w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=273.2391&pitch=0&thumbfov=100",
+    "cid": "14168987768796489093",
+    "fid": "0x89e6fe7f6e24ca3d:0xc4a25b4e21f82585",
+    "placeId": "ChIJPcokbn_-5okRhSX4IU5bosQ"
+}

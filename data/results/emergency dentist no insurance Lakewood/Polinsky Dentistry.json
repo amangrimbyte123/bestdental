@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Polinsky Dentistry",
+    "address": "301 Madison Ave #101, Lakewood, NJ 08701",
+    "latitude": 40.0931384,
+    "longitude": -74.2164773,
+    "rating": 4.9,
+    "ratingCount": 242,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.polinskydentistry.com/",
+    "phoneNumber": "(732) 363-0177",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–2 PM",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmA0BK98niKuNLSy-N8GphsA--Fw5kICOHPMtb7zGVt2Itb5nQJ-g31XOd2PuEwf8_8BexpzsbHmunKZ4mTl5HNG-xpCHk0gR1jVQfwc66XSqE_YYL_CCusRndvy9szdW_uJiE5_mc3HGQQ",
+    "cid": "11951507019284136901",
+    "fid": "0x89c1820abf66dbc3:0xa5dc484fef04c3c5",
+    "placeId": "ChIJw9tmvwqCwYkRxcME709I3KU"
+}

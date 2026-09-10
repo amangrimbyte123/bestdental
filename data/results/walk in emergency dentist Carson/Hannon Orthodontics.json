@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Hannon Orthodontics",
+    "address": "301 Park St, Belmont, NC 28012",
+    "latitude": 35.2473945,
+    "longitude": -81.0314941,
+    "rating": 4.9,
+    "ratingCount": 282,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.hannonorthodontics.com/",
+    "phoneNumber": "(704) 825-0002",
+    "openingHours": {
+        "Tuesday": "8:15 AM–5 PM",
+        "Wednesday": "8:15 AM–5 PM",
+        "Thursday": "8:15 AM–5 PM",
+        "Friday": "8:15 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://forms.formlync.com/hannon/register?_gl=1*1115vzd*_ga*MjA0MTE2NjQwMi4xNzI5MDg3ODIz*_ga_BY7S0K8FJP*MTc0MDc1OTk3OS42My4xLjE3NDA3NjAwMTcuMC4wLjA."
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuxD3SobUVyOVsa32pHCWROWS7te3icqgAPF70oBN9RBMtFQETUaKxu2PxiK7PvFJNkO8290Xf7xzm7JA1zsNvCSGIeEvaKAxbKurrgzPzwgbvKrXqT6hJVc8iojaef9p73vKr",
+    "cid": "15747946819386217081",
+    "fid": "0x8856bd9d89278f9b:0xda8bf2322f421279",
+    "placeId": "ChIJm48niZ29VogReRJCLzLyi9o"
+}

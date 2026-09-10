@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Monte Sinaí Hospital",
+    "address": "Miguel Cordero Dávila 6-111, 010107 Cuenca, Ecuador",
+    "latitude": -2.9086057,
+    "longitude": -79.0073729,
+    "rating": 3.7,
+    "ratingCount": 197,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "http://www.hospitalmontesinai.org/",
+    "phoneNumber": "+593 7-370-4695",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmY8BmysTIaRIPvEhsbgv11SFsChiNNCsEF0k5jPA5p-3Nq5xbi-loH5laRuheCjj1zcXW29MDiDedOIQYO9rXcljBBqys_DYCj1Ri-baJXXPDW_7LyW-QPG9t_7t-NnCkNxusYQw",
+    "cid": "12851033680045020783",
+    "fid": "0x91cd186e05e17ac9:0xb2580b0b57aa166f",
+    "placeId": "ChIJyXrhBW4YzZERbxaqVwsLWLI"
+}

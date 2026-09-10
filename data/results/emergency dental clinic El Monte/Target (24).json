@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "5000 Grandview Pkwy, Davenport, FL 33837",
+    "latitude": 28.2329893,
+    "longitude": -81.6439084,
+    "rating": 4.4,
+    "ratingCount": 1376,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/ne-polk-county/2366",
+    "phoneNumber": "(863) 256-1051",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHchqJ-ye7VpqDenQQ0rKzrWVCMrriEujxluOt6cdcKo6s94oFEQS_cIU7FyQ0rJpPjtO-dffc7TRbAOqkXlL6RxswWMIlo86C6Mnt-RZvQXZ-yqzYSwsDVYak_m6W0a82NwU0",
+    "cid": "13614170299818331984",
+    "fid": "0x88dd7a7f1a0a2305:0xbcef3fc1b8584f50",
+    "placeId": "ChIJBSMKGn963YgRUE9YuME_77w"
+}

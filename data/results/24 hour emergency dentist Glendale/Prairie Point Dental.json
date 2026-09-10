@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Prairie Point Dental",
+    "address": "3015 E New York St Ste A10, Aurora, IL 60504",
+    "latitude": 41.7579754,
+    "longitude": -88.2413826,
+    "rating": 4.9,
+    "ratingCount": 248,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.prairiepointdental.com/",
+    "phoneNumber": "(630) 820-2020",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllq4jqAdu9iLaCtNcrfDKFdmRbpPXaiBZSOkWL66XdrAwwJ_sEHQmv237zK0ujQL3F0gnmJR6n03I2D-U32v_pcG5T60HmzRtqdhQyMxUtuurfKuRqt70yOaGLPEjOFvnWQXDp2-zV2e4",
+    "cid": "13110215829053239400",
+    "fid": "0x880ef9f7144e7a6b:0xb5f0d7d5eb6bf068",
+    "placeId": "ChIJa3pOFPf5DogRaPBr69XX8LU"
+}

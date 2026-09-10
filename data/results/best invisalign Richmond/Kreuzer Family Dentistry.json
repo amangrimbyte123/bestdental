@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Kreuzer Family Dentistry",
+    "address": "300 Browns Hill Ct, Midlothian, VA 23114",
+    "latitude": 37.5010081,
+    "longitude": -77.638374,
+    "rating": 4.9,
+    "ratingCount": 358,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "http://www.kreuzerdentistry.com/",
+    "phoneNumber": "(804) 379-0875",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWke5JW0-V1Q5jyOG2Z8fHHunXiByKIwIzHwj9lOBtYm74e-8aEw_E2q9wUQ4rCEUPsvfpL6rZuDLeKuBUUZ0L5m2MfLFM33qkrP2MxQT7PjPcBDwyhWYOVQgs8Hj2ilGacTlIYNKQ",
+    "cid": "5361656834961611413",
+    "fid": "0x89b16d79142f6b35:0x4a686e7bef6e9a95",
+    "placeId": "ChIJNWsvFHltsYkRlZpu73tuaEo"
+}

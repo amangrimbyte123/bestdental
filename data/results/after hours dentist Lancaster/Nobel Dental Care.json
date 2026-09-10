@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "Nobel Dental Care",
+    "address": "821 W Meeting St, Lancaster, SC 29720",
+    "latitude": 34.7161682,
+    "longitude": -80.78977189999999,
+    "rating": 4.7,
+    "ratingCount": 365,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.nobeldentalcare.com/",
+    "phoneNumber": "(803) 286-6455",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.nobeldentalcare.com/contact-nobel-dental-care"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkY2ZiK-DqPbBA6hilTPOJ4BU-a1hOHcxAmPDZnIaQHdQMa33fIxMuUyJUeLbxVeyUlccC_Jm9AqFrkDVj38LhbdYlmLcuwoLBLxzjOI3ku7pDeZtaj248XGi6is_Zh4SvKh3ifbQ",
+    "cid": "12414779931497786124",
+    "fid": "0x8855d7c0c134bfa9:0xac4a28924592eb0c",
+    "placeId": "ChIJqb80wcDXVYgRDOuSRZIoSqw"
+}

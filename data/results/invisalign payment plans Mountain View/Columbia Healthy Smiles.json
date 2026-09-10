@@ -1,0 +1,39 @@
+{
+    "position": 16,
+    "title": "Columbia Healthy Smiles",
+    "address": "2516 Forum Blvd Ste 200, Columbia, MO 65203",
+    "latitude": 38.9257871,
+    "longitude": -92.36411,
+    "rating": 5,
+    "ratingCount": 829,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.columbiahealthysmiles.com/",
+    "phoneNumber": "(573) 875-7071",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.columbiahealthysmiles.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZO99FatT6mVA7lR95f49_b3lluMDph822seTd5MxpBmPmKozgBrsYjpFqJ49QSbUeaVESfiSE-8Zm55NfrIYWJYFRAvcuHWtd1PL2V7M018aGiBo2KPp-6NwJY7j201ta39_sGQ",
+    "cid": "12006812697560476883",
+    "fid": "0x87dcc8257edad97d:0xa6a0c4889abdecd3",
+    "placeId": "ChIJfdnafiXI3IcR0-y9mojEoKY"
+}

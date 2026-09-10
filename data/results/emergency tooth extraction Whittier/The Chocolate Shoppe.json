@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "The Chocolate Shoppe",
+    "address": "134 Everett St, Bryson City, NC 28713",
+    "latitude": 35.4292503,
+    "longitude": -83.446292,
+    "rating": 4.7,
+    "ratingCount": 366,
+    "type": "Chocolate shop",
+    "types": [
+        "Chocolate shop",
+        "Dessert shop",
+        "Gift shop",
+        "Ice cream shop"
+    ],
+    "website": "http://chocolateshoppe.com/",
+    "phoneNumber": "(828) 488-9119",
+    "openingHours": {
+        "Tuesday": "10 AM–9 PM",
+        "Wednesday": "10 AM–9 PM",
+        "Thursday": "10 AM–9 PM",
+        "Friday": "10 AM–9 PM",
+        "Saturday": "10 AM–9 PM",
+        "Sunday": "10 AM–9 PM",
+        "Monday": "10 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqGt_IDkh9uYK-qBMQtyzui1VH0rCDcbx3gWo4OY-q4sb6A6X1cClbAhZDDuUv4QXl1PgnVZFYwcXfJqVvADrwJpN60TXdG0vfermDADewfb9WlGyZm04prVnOH0pKyr_64VKrT_rmy0s",
+    "cid": "8626586103574354764",
+    "fid": "0x8859485f02af152f:0x77b7ca5b07dedb4c",
+    "placeId": "ChIJLxWvAl9IWYgRTNveB1vKt3c"
+}

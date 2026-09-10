@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Cleveland Clinic Main Campus Emergency Room",
+    "address": "9105 Cedar Ave E Bldg, Cleveland, OH 44195",
+    "latitude": 41.5005836,
+    "longitude": -81.6223682,
+    "rating": 2.1,
+    "ratingCount": 230,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Emergency care service"
+    ],
+    "website": "https://my.clevelandclinic.org/locations/directions/104-e-building--emergency",
+    "phoneNumber": "(216) 445-4500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkredhK9dLjlJZdEGPizdqpWnTFQ4ZdfaBtByoAAj-JSwumja1E6jGhOswxvMm_XP2iUGtFOgQ-zA-I1BVXdOLVui23C4d1t8znS1WwutWNPmbeWwztr_ewfk7ABjFeKJV5Y6Ac",
+    "cid": "13628650428313149492",
+    "fid": "0x8830fb9ed7e7a5f3:0xbd22b15b5b94a034",
+    "placeId": "ChIJ86Xn1577MIgRNKCUW1uxIr0"
+}

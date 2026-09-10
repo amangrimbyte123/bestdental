@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "2875 Sugar Hill Rd, Marion, NC 28752",
+    "latitude": 35.6475326,
+    "longitude": -82.0303263,
+    "rating": 3.9,
+    "ratingCount": 3729,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1694-marion-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 652-1481",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6-1YsWdewPOYVxtPGb43aTTLyXhaYvIyjQukKm-GTFqcE1XeaglF47amDNMpV8dGqtxdCvwCCwK-hIZfwe6gxtOBfp4CATc-pYAZPGXbLyaCa5IMEkHWdWZfYZri2HdC8iiWu",
+    "cid": "2888136684143691948",
+    "fid": "0x88574d53a33b3945:0x2814b9032128c8ac",
+    "placeId": "ChIJRTk7o1NNV4gRrMgoIQO5FCg"
+}

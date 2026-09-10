@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Vitalmed",
+    "address": "Carretera a Ciudad Vieja casa No 80, Guatemala",
+    "latitude": 14.5513839,
+    "longitude": -90.7408449,
+    "rating": 3.8,
+    "ratingCount": 149,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://vitalmed.com.gt/",
+    "phoneNumber": "+502 2339 9210",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlkvJ2sOW4yu0WVkkjIVV40DQeZ_F6VdlabVip84tZI_HOghOy-3Iimzs-AYKDlD0QgtGtR0FUpokIL88IVjrIsdnnGUu0Cb2Xmk893M6kYXtF6Vrt8Dqiis7KkfStHgUXTAlG",
+    "cid": "3983624903897854340",
+    "fid": "0x85890f8384dd8461:0x3748adbe733b3184",
+    "placeId": "ChIJYYTdhIMPiYURhDE7c76tSDc"
+}

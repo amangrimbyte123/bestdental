@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Liller Dental Group",
+    "address": "27476 Detroit Rd #205, Westlake, OH 44145",
+    "latitude": 41.467107399999996,
+    "longitude": -81.9254225,
+    "rating": 5,
+    "ratingCount": 244,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.lillerdentalgroup.com/",
+    "phoneNumber": "(440) 250-8898",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://local.demandforce.com/b/thomasjlillerdds/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn46EVa6kjIa6N-oybfx27T_fMsB3Nr7iRPn-PP27jjgPUhBDWGFpam9jegyMJF4VJhCMdeKdteTfMUIkYXY4_S13eMuLa9vQWN15JxGyoln60Qtm6ERUo0NhfsQ0X1ZZxzrGha",
+    "cid": "6109969944285108995",
+    "fid": "0x8830926e1da86a4d:0x54caf94ad56d5b03",
+    "placeId": "ChIJTWqoHW6SMIgRA1tt1Ur5ylQ"
+}

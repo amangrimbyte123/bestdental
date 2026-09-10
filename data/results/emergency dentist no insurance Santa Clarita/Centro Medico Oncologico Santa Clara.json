@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Centro Medico Oncologico \"Santa Clara\"",
+    "address": "Coro 4101, Falcón, Venezuela",
+    "latitude": 11.4030124,
+    "longitude": -69.6718626,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "phoneNumber": "+58 414-6846538",
+    "openingHours": {
+        "Tuesday": "5:30 AM–5 PM",
+        "Wednesday": "5:30 AM–5 PM",
+        "Thursday": "5:30 AM–5 PM",
+        "Friday": "5:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "5:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxegtAUq6-s4ssAWDrux8d7kVgWLI9QXOoLSmcNDPNDwpKnS7phbMIWXpdfX8L3jw4Ymn3qWYVMhME4vCmO81ZUnLeFfMrDZmy-Ca4Jrjm7cXOZ0_KrG1_g5MlrOZHwfSkTjTnJw",
+    "cid": "4681148771987440406",
+    "fid": "0x8e85d4caf684cdc9:0x40f6c8019f114316",
+    "placeId": "ChIJyc2E9srUhY4RFkMRnwHI9kA"
+}

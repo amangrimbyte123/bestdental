@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Lancaster Endodontics",
+    "address": "700 Eden Rd, Lancaster, PA 17601",
+    "latitude": 40.0707332,
+    "longitude": -76.29143859999999,
+    "rating": 4.9,
+    "ratingCount": 172,
+    "type": "Endodontist",
+    "types": [
+        "Endodontist"
+    ],
+    "website": "http://www.lancasterendo.com/",
+    "phoneNumber": "(717) 569-6487",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5GgirqT-L6mzJlPG1-c6dg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=333.88547&pitch=0&thumbfov=100",
+    "cid": "1416286832842853188",
+    "fid": "0x89c6239cf4255555:0x13a7a95ee3a94b44",
+    "placeId": "ChIJVVUl9JwjxokRREup416ppxM"
+}

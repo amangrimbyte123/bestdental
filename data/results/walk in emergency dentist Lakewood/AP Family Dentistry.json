@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "AP Family Dentistry",
+    "address": "4710 Great Northern Blvd, North Olmsted, OH 44070",
+    "latitude": 41.4193235,
+    "longitude": -81.90273549999999,
+    "rating": 4.4,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "http://apfamilydentistry.com/",
+    "phoneNumber": "(440) 455-1787",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "8:30 AM–12:30 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientviewer.com/?RSID=3336343830&CID=30&C=1352"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkr3-H4hNIt2l4nIhl-LqzzILJFzDCuB5q4onDQ_YhOsCVfiL-Tfl_-nd7ZdXf5YJ-d-Qwn9p-CskF49RuoBT4CC0KfNbjnEYlIgRYW5qB5r8kvw35D9M_NrA4TdIW31Ym9synO",
+    "cid": "5250311891783819497",
+    "fid": "0x8830933459727d3b:0x48dcdad925c8a0e9",
+    "placeId": "ChIJO31yWTSTMIgR6aDIJdna3Eg"
+}

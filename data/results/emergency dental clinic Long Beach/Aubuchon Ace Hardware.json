@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Aubuchon Ace Hardware",
+    "address": "50 Enon St, Beverly, MA 01915",
+    "latitude": 42.5876875,
+    "longitude": -70.88632729999999,
+    "rating": 4.7,
+    "ratingCount": 497,
+    "type": "Hardware store",
+    "types": [
+        "Hardware store",
+        "Fastener supplier",
+        "Grill store",
+        "Key duplication service",
+        "Paint store",
+        "Pet supply store",
+        "Propane supplier",
+        "Tool store"
+    ],
+    "website": "https://www.hardwarestore.com/stores/192-beverly-ma",
+    "phoneNumber": "(978) 927-1320",
+    "description": "Chain of local hardware stores with tools & supplies for painting, plumbing, gardening & pets.",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqClQr00yMj4PrcDI3lP_xFy4RVawmXYNGPiT6p_qNzGzKY3oHqKHUHvDXbeeV478Pd3c-N9_NwON3woYZIBNLUSP_EZ8wsxgGBkj35oBxyeXAJfHvUz8Tf_jMlFYTL9JfcyznoXriSIOY",
+    "cid": "7527218555498520042",
+    "fid": "0x89e316df9da3f7bb:0x68760d653337ddea",
+    "placeId": "ChIJu_ejnd8W44kR6t03M2UNdmg"
+}

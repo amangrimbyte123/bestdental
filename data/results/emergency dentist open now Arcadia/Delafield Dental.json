@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Delafield Dental",
+    "address": "920 Indian Spring Dr, Delafield, WI 53018",
+    "latitude": 43.0528708,
+    "longitude": -88.3977074,
+    "rating": 4.8,
+    "ratingCount": 773,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://delafielddental.com/",
+    "phoneNumber": "(262) 239-7358",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://delafielddental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5NLLuMjSuDWhnUQqn69Uvs2dK9OXQ8sUtl2J2XKs1axBg-J1vrTdgSGwxuTT517g4-unecIRNjGIRzUe6oHn5F88BuR3u3gu8Bl4uNThC10EFbPGBDpnvUl8VPNt53vNEWLvq",
+    "cid": "17731942240731475241",
+    "fid": "0x8805b12c13c6fbeb:0xf6148385248b2d29",
+    "placeId": "ChIJ6_vGEyyxBYgRKS2LJIWDFPY"
+}

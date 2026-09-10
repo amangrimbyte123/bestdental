@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Biggio Dental Care",
+    "address": "8480 Bluebonnet Blvd Ste E, Baton Rouge, LA 70810",
+    "latitude": 30.372393199999998,
+    "longitude": -91.10147119999999,
+    "rating": 5,
+    "ratingCount": 769,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://biggiodentalcare.com/",
+    "phoneNumber": "(225) 314-6995",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.biggiodentalcare.com/request-appointment/",
+        "https://schedule.jarvisanalytics.com/frame/biggio-dental-care?location_id=7479&rwg_token=AE37R_jFAMwesaB8JO6cHZRgyWUjec5DRMUigGlN15BQvPUhxCeUa14Ua0qbdtFSl4kw_daVGh05KZ4NZYw-NKCatIaANE4MVA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEwYgh7k15i8gSShIzuaua1CiQRRI126yd-IvZPh4k1RWtDT3KAu9nmDnwEDDf37ANHivysiWRfieHpw5g-i-fU2EIB95yGnUgpgTGR9xaFi3sbVw8drDEDco-WCYLmlqbu4Y",
+    "cid": "18122762033046849807",
+    "fid": "0x8626a5a60d8c2449:0xfb80fc0cf0b1890f",
+    "placeId": "ChIJSSSMDaalJoYRD4mx8Az8gPs"
+}

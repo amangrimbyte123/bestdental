@@ -1,0 +1,41 @@
+{
+    "position": 14,
+    "title": "Russo Dentistry",
+    "address": "3811 Ed Dr Ste 120, Raleigh, NC 27612",
+    "latitude": 35.8209216,
+    "longitude": -78.6977048,
+    "rating": 4.9,
+    "ratingCount": 1613,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://russoddsraleigh.com/",
+    "phoneNumber": "(919) 890-5147",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://russoddsraleigh.com/contact-us/",
+        "https://book.modento.io/c/717eccbea59d441cbd29553b0cbe023c/online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhlrLAGKWtXYGq8ydiTJSCD2xddZpyY_iv7mWaq1pL2u4rNYz0q-_Zzp6RbeBDS1L4NgVmxzUbZ-IeI0U0gtLy7IFDeaWEU6viLhEsQ7hvdntVw8H9gleFnha8S6YGPreDknuUVg",
+    "cid": "2404630843847311095",
+    "fid": "0x89acf81fe4e34525:0x215ef7031f777ef7",
+    "placeId": "ChIJJUXj5B_4rIkR9353HwP3XiE"
+}

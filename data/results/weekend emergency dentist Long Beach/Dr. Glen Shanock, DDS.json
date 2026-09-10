@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Dr. Glen Shanock, DDS",
+    "address": "120 W Park Ave #301, Long Beach, NY 11561",
+    "latitude": 40.5880866,
+    "longitude": -73.6676473,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist",
+        "Dentist",
+        "Orthodontist"
+    ],
+    "website": "http://happyteethonline.com/",
+    "phoneNumber": "(516) 431-5855",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fMVh0cifn2J2aMyVCPv0zA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=173.42409&pitch=0&thumbfov=100",
+    "cid": "17822877685878625550",
+    "fid": "0x89c26ff71aabeed5:0xf75794d35e08150e",
+    "placeId": "ChIJ1e6rGvdvwokRDhUIXtOUV_c"
+}

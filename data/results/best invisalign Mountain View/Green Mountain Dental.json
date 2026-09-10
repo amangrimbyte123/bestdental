@@ -1,0 +1,40 @@
+{
+    "position": 16,
+    "title": "Green Mountain Dental",
+    "address": "40 Kimball Ave, South Burlington, VT 05403",
+    "latitude": 44.459167099999995,
+    "longitude": -73.15236089999999,
+    "rating": 4.9,
+    "ratingCount": 891,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenmountaindentistry.com/",
+    "phoneNumber": "(802) 863-3950",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenmountaindentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSJVBSv9T8ILjlna3mcKskD-ajXF7HXw8CZ3C907K1XFUGyO5QX4Gj_kYOmr9nMeO8yY4cyrjL3QAmqLCi9yNYhi1yxqYVFI61e4bevrO8kRGl5P976lWvFiOt9YnHOZNlt0pR",
+    "cid": "9172151322547409926",
+    "fid": "0x4cca79720062bdcd:0x7f4a07081e915406",
+    "placeId": "ChIJzb1iAHJ5ykwRBlSRHggHSn8"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Peppy Dental",
+    "address": "1237 N Main St, Jamestown, NY 14701",
+    "latitude": 42.1136878,
+    "longitude": -79.2409996,
+    "rating": 4.9,
+    "ratingCount": 1645,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.peppydental.net/",
+    "phoneNumber": "(716) 664-2335",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyoakpPFd1adRPZrZdKcFGVPITnEF_Np9PO35bB_GicMxQrwo2WUNZvkA9MszvQ_mOVjVp1p7DaidbC3bX9klJBPWZoRCwqOj6EqUZHBXNTCVWNJWM3ISoUR9NtAZ7LfOnJos",
+    "cid": "13149695779390310083",
+    "fid": "0x89d2a8d9ddba0827:0xb67d1aa42b0346c3",
+    "placeId": "ChIJJwi63dmo0okRw0YDK6QafbY"
+}

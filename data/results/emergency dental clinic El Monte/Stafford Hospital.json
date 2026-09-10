@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Stafford Hospital",
+    "address": "101 Hospital Center Blvd, Stafford, VA 22554",
+    "latitude": 38.4156361,
+    "longitude": -77.407956,
+    "rating": 3,
+    "ratingCount": 355,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "https://marywashingtonhealthcare.com/locations/stafford-hospital/",
+    "phoneNumber": "(540) 741-9000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfkE70Skgo_mXO4Xw7e3zn2zYl2zVGeLAdCgjFZ1xPVHUPmjGJkVtgfw11YSBMdm0VRXbRzMHgXpR0h4WkGEHD1fsXn-wK8Td-ilxCU17Ge9T4NdJigqH2RX2TmjnlA27APAJvyA",
+    "cid": "2778474224241075632",
+    "fid": "0x89b6ef16a717e681:0x268f1f960177e5b0",
+    "placeId": "ChIJgeYXpxbvtokRsOV3AZYfjyY"
+}

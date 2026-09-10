@@ -1,0 +1,30 @@
+{
+    "position": 11,
+    "title": "Montefiore Medical Group (MMG) Bronx East",
+    "address": "2300 Westchester Ave, Bronx, NY 10462",
+    "latitude": 40.8350351,
+    "longitude": -73.848062,
+    "rating": 2.4,
+    "ratingCount": 56,
+    "type": "Doctor",
+    "types": [
+        "Doctor",
+        "Medical Center",
+        "General hospital"
+    ],
+    "website": "http://www.montefiore.org/",
+    "phoneNumber": "(718) 829-1900",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwhuK4PX35zgThWeLXqVfXZDhOmby8dCTgFqE0hQCffE0kZ8rbCrQdDNMD53ggWzIoTZTVFGMFKAyCk1eVnXBBI8TYBPcaaHO3gUV-zFLiFj3whPRxBept67bKmmq-GNJWQIY",
+    "cid": "17650793941849694432",
+    "fid": "0x89c2f4b607b1c14d:0xf4f437927b9160e0",
+    "placeId": "ChIJTcGxB7b0wokR4GCRe5I39PQ"
+}

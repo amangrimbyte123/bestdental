@@ -1,0 +1,39 @@
+{
+    "position": 17,
+    "title": "Studio Dental @ Sherway Gardens",
+    "address": "25 The West Mall, Etobicoke, ON M9C 1B8, Canada",
+    "latitude": 43.6116933,
+    "longitude": -79.557183,
+    "rating": 4.6,
+    "ratingCount": 692,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.studiodentalcentres.ca/",
+    "phoneNumber": "+1 416-800-1476",
+    "openingHours": {
+        "Tuesday": "10 AM–9 PM",
+        "Wednesday": "10 AM–9 PM",
+        "Thursday": "10 AM–9 PM",
+        "Friday": "10 AM–9 PM",
+        "Saturday": "10 AM–9 PM",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "10 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://studiodentalcentres.ca/locations/etobicoke/?cc=book"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCoO0hsSmp2fxIzwHsWh1APSBCZ-wAjVAQ53j4V5GF6KQ8NjCHTLxDWpLqMLmxYeUpchrPY64fcH03RG2UsWnw_p5eRxGEjNEWAewokpNt-q4OoJKIeIHzsiljYD9P2IfxeUiXzA",
+    "cid": "16788027402395713242",
+    "fid": "0x882b4979cab8e3e3:0xe8fb0df9c751feda",
+    "placeId": "ChIJ4-O4ynlJK4gR2v5Rx_kN--g"
+}

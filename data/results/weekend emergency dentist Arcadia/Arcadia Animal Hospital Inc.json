@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Arcadia Animal Hospital Inc",
+    "address": "2865 FL-31, Arcadia, FL 34266",
+    "latitude": 27.1838195,
+    "longitude": -81.8283448,
+    "rating": 4.4,
+    "ratingCount": 120,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://sfbfp.ifas.ufl.edu/product_service_directory/veterinarians.shtml",
+    "phoneNumber": "(863) 494-5566",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHJJCZR1kSeq61Q8_lHJfWtdBZRrkRuWn4n05eTmnSi1rVswVixW3WPMXcrtqz2MCZbLF4wFzXNlliGB27WalU-EDTuWRyGkVMVqvKA_JwYoR1PN20L-Cp174XU9h-gifdrSqoJA",
+    "cid": "11820570971565341821",
+    "fid": "0x88dc965a24d21ae5:0xa40b1aabaa723c7d",
+    "placeId": "ChIJ5RrSJFqW3IgRfTxyqqsaC6Q"
+}

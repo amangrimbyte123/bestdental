@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "A Cat's Place",
+    "address": "322 Westport Ave, Norwalk, CT 06851",
+    "latitude": 41.125223,
+    "longitude": -73.393377,
+    "rating": 4.6,
+    "ratingCount": 164,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "http://acatsplace.com/",
+    "phoneNumber": "(203) 855-1146",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl61ijhYkMdFFTFNEGzkryNmSjlxPNIVbTPFvW7nEIsGuZuz3gs1ebYjlRdarIP_6Sd9hyNUxpzaqH-dYGxWPd4yWnvPAYaodJ2a-aBFdQdtXtddPhLGmyfD5Iaygm7yUx-iEOWow",
+    "cid": "17265128651905410425",
+    "fid": "0x89e81c6bad4f1665:0xef9a0f08ca3da579",
+    "placeId": "ChIJZRZPrWsc6IkReaU9yggPmu8"
+}

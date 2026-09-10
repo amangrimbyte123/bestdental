@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "DrCharlesWahlandAssociates",
+    "address": "108 Collings Ave, Collingswood, NJ 08108",
+    "latitude": 39.915125599999996,
+    "longitude": -75.0716901,
+    "rating": 4.9,
+    "ratingCount": 134,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.collingswoodsmile.com/",
+    "phoneNumber": "(866) 235-1750",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uBydB5CsEDwMbm16EjvP0Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=178.38934&pitch=0&thumbfov=100",
+    "cid": "769713265201806052",
+    "fid": "0x89c6c9503763091f:0xaae9222f7427ae4",
+    "placeId": "ChIJHwljN1DJxokR5HpC9yKSrgo"
+}

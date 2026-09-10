@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Dentistry on Fruitville",
+    "address": "7590 Fruitville Rd Ste 100, Sarasota, FL 34240",
+    "latitude": 27.3375095,
+    "longitude": -82.41908819999999,
+    "rating": 5,
+    "ratingCount": 724,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dentistryonfruitville.com/?utm_source=GBPEprompt",
+    "phoneNumber": "(941) 529-0055",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/fruitville?rwg_token=AE37R_jtzOIRlzfbfuHHQ9UZWB7LhOebaySRk4bEg6LlrlhlyI1KwDc9o5HVMiLrxGE-h0HbF4yt7MBMstr7aMhLChOnF23Ajt8_PPYTLWiFUw3Vk_5hcng%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_hisip7f8RMfWkUFWDCmgfFGBk3G2W1J2idHX8PLBFVmL9YqzolgIVb2x-TOgjbIOR9D7EaMlvh6gm42GRG5oWjKpLmwpnNi0EIpGQCEaVRgb6bSWUk8B0O6IdTImAVs-yoo",
+    "cid": "8886282914681407959",
+    "fid": "0x88c3476044d31c33:0x7b526b3ab73549d7",
+    "placeId": "ChIJMxzTRGBHw4gR10k1tzprUns"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "RK Dental Care",
+    "address": "12011 US-50 Ste 502, Fairfax, VA 22033",
+    "latitude": 38.8661369,
+    "longitude": -77.3612778,
+    "rating": 4.9,
+    "ratingCount": 268,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://myfairoaksdentist.com/",
+    "phoneNumber": "(703) 268-5622",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/RK_Dental_Care?lid=76035&rwg_token=AE37R_jFZIWbFwnvad0uClZNpBu_D-0NJrbuBpTvkQbw5GwkNc9joahcRRLbMXaaPi-4Tcc8B3w7agYjNBSE2NlBR-1ZY9Ejjw%3D%3D",
+        "https://app.nexhealth.com/appt/RK_Dental_Care"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPn-8kXOzbXmDIWecRL0dpq0BCQkyiOqc4OXFH3LksVo6mvc6cosXOk-Vb3ii7v3oKP-g9S68w-itYJsX3_BrxplfuOxG0gbvXZlsm-zdhLCalC8BjpVfv5HOwiGZJYSa7ClV8",
+    "cid": "14721164379862786858",
+    "fid": "0x89b64f441cfdcb7d:0xcc4c1501e5dae32a",
+    "placeId": "ChIJfcv9HERPtokRKuPa5QEVTMw"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Oakmont Advanced Dentistry",
+    "address": "200 Allegheny River Blvd, Oakmont, PA 15139",
+    "latitude": 40.5142241,
+    "longitude": -79.8429357,
+    "rating": 4.9,
+    "ratingCount": 98,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://oakmontadvanceddentistry.com/",
+    "phoneNumber": "(412) 206-6825",
+    "openingHours": {
+        "Tuesday": "12–8 PM",
+        "Wednesday": "9 AM–4:30 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://oakmontadvanceddentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmr-QWq-j6cOevMe2SDNQUOUdtgL1tm5LktIUoYA-LMZrmw7i3ficL8jTgJPDu5Gx-F8T9Jimy-P8DeDIVO46rbTB-FSpgIeGdmEm1VS0_kapX9mV8q87SoGJVnut8zsyBef_LL",
+    "cid": "9229248229789522341",
+    "fid": "0x8834934daf78c507:0x8014e05dc881d9a5",
+    "placeId": "ChIJB8V4r02TNIgRpdmByF3gFIA"
+}

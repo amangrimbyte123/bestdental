@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "AC Orthodontics",
+    "address": "137 Benedict Ave, Norwalk, OH 44857",
+    "latitude": 41.2361978,
+    "longitude": -82.6104806,
+    "rating": 4.9,
+    "ratingCount": 75,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://acorthodontics.org/",
+    "phoneNumber": "(419) 668-1686",
+    "openingHours": {
+        "Tuesday": "7:45 AM–4:30 PM",
+        "Wednesday": "7:45 AM–4:30 PM",
+        "Thursday": "7:45 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkg8-xy4_sNEBII-4iq3jaRI7z6DzK6qhwLl2DkX0jAXJXutldJpnjtKap3pJuKbgl-_io52tLB4jhJg3i4XqEmNOGPEDsjYhSEMbVTu5ELQHL0utGNv-7BJvXTuygxLuAg1OVoeg",
+    "cid": "2728784696418556927",
+    "fid": "0x883a3cfc82a55e19:0x25de9739428cdbff",
+    "placeId": "ChIJGV6lgvw8OogR_9uMQjmX3iU"
+}

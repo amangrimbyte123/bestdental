@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Asa Carson",
+    "address": "25 E Washington St, Chicago, IL 60602",
+    "latitude": 41.8830478,
+    "longitude": -87.62682,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "http://www.smileobsession.com/",
+    "phoneNumber": "(708) 580-6888",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GjOJTigdCvSSkAnlWnyE7A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=187.91754&pitch=0&thumbfov=100",
+    "cid": "14558544877082768077",
+    "fid": "0x880e2ca51c61b2fb:0xca0a576e6519f2cd",
+    "placeId": "ChIJ-7JhHKUsDogRzfIZZW5XCso"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Elston Dental",
+    "address": "3235 W Addison St B, Chicago, IL 60618",
+    "latitude": 41.946103,
+    "longitude": -87.7095451,
+    "rating": 4.9,
+    "ratingCount": 61,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.elstondental.com/",
+    "phoneNumber": "(312) 620-5515",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=6373&elid=6000000001499"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlITmb5cIEWvGX2cNDyouH31j2uZv8W-7l0p4LZ2JKzmKUKU1imAEgtmQ-Vv2Uq4Tgp539dwFOkjSiX7AFCVV82a3kclZEHYoFzWeKPjvl5K-xDcE774XdZX-HuC1MSpzl5YZ3t_g",
+    "cid": "10779302996405436450",
+    "fid": "0x880fcd5bbc8ec21f:0x9597c6f6cb0cc022",
+    "placeId": "ChIJH8KOvFvND4gRIsAMy_bGl5U"
+}

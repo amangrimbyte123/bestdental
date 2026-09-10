@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Kashyap Patel, DDS.",
+    "address": "4703 Old Soper Rd suite 2-c, Camp Springs, MD 20746",
+    "latitude": 38.8243045,
+    "longitude": -76.9127512,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.smileloftbranchave.com/",
+    "phoneNumber": "(301) 899-1188",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xb9VXkKBt2nbjH89536KbQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=252.04883&pitch=0&thumbfov=100",
+    "cid": "878658781372983581",
+    "fid": "0x89b7bc06a1ef0a45:0xc319f819e83a91d",
+    "placeId": "ChIJRQrvoQa8t4kRHamDnoGfMQw"
+}

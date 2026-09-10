@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Mashpee Orthodontics",
+    "address": "2 Oak St #204, Mashpee, MA 02649",
+    "latitude": 41.6168808,
+    "longitude": -70.49160189999999,
+    "rating": 4.5,
+    "ratingCount": 57,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://mashpeeortho.com/",
+    "phoneNumber": "(508) 539-0355",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4lw4_hNTqY_6TLVBL8ux4Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=89.04425&pitch=0&thumbfov=100",
+    "cid": "13721542171706527152",
+    "fid": "0x89e4d25d6f5b0247:0xbe6cb5e7c31c0db0",
+    "placeId": "ChIJRwJbb13S5IkRsA0cw-e1bL4"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Harvard University Health Services",
+    "address": "75 Mt Auburn St, Cambridge, MA 02138",
+    "latitude": 42.3722674,
+    "longitude": -71.1187497,
+    "rating": 2.2,
+    "ratingCount": 97,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "http://huhs.harvard.edu/",
+    "phoneNumber": "(617) 495-5711",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKeYr__stXsWXBOj1MkOyYOYAHx7EnsKfyHPFqvH_D-TUeSC4K18RB-15jbbt-RSxpTW-7MuyFHF4Nw5RP9rPtFqHtuezGBL1qsHwLJu5lDAQrqqNeTXLUF1iwZoEW-101gLGFLw",
+    "cid": "18016302621625880626",
+    "fid": "0x89e37742cd7ec6a1:0xfa06c3c7a7f31032",
+    "placeId": "ChIJocZ-zUJ344kRMhDzp8fDBvo"
+}

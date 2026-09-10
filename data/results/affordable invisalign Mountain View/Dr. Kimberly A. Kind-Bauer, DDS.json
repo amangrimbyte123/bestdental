@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Dr. Kimberly A. Kind-Bauer, DDS",
+    "address": "4445 Taylor Ave Ste 1, Mt Pleasant, WI 53405",
+    "latitude": 42.688480999999996,
+    "longitude": -87.8335517,
+    "rating": 5,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.kinddentistry.com/",
+    "phoneNumber": "(262) 554-1600",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nZDc3rzCEonJcv3O2Jjn7w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=42.785355&pitch=0&thumbfov=100",
+    "cid": "16470869026912950684",
+    "fid": "0x880542cac28a7747:0xe494481d1321599c",
+    "placeId": "ChIJR3eKwspCBYgRnFkhEx1IlOQ"
+}

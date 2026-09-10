@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "UConn Health Waterbury Hospital",
+    "address": "64 Robbins St, Waterbury, CT 06708",
+    "latitude": 41.5594469,
+    "longitude": -73.0592966,
+    "rating": 3.8,
+    "ratingCount": 3362,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "http://www.waterburyhospital.org/",
+    "phoneNumber": "(203) 573-6000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkngQ_YvXjTGR-2RtyI9QHVRnLXFjTm5u83uOQld6XA5UB3qoABWyOxfxoKzFPCFmuz9C88S3CTcax5lRNHJHIkxdPI_vV6LXY-y6otxPCO76wd9IUgG3sLWekv5TBOXhUH7-VTsA",
+    "cid": "1419003880755524914",
+    "fid": "0x89e7c04b36736ccf:0x13b15082e7557532",
+    "placeId": "ChIJz2xzNkvA54kRMnVV54JQsRM"
+}

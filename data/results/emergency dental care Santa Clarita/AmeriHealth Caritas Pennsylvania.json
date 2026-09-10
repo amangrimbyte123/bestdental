@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "AmeriHealth Caritas Pennsylvania",
+    "address": "8040 Carlson Rd #500, Harrisburg, PA 17112",
+    "latitude": 40.33887,
+    "longitude": -76.7054718,
+    "rating": 2.7,
+    "ratingCount": 95,
+    "type": "Insurance company",
+    "types": [
+        "Insurance company"
+    ],
+    "website": "https://www.amerihealthcaritaspa.com/",
+    "phoneNumber": "(717) 651-3540",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "2796283140251848729",
+    "fid": "0x89c8ba6df65f2381:0x26ce64b362201019",
+    "placeId": "ChIJgSNf9m26yIkRGRAgYrNkziY"
+}

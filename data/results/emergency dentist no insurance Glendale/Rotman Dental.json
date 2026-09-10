@@ -1,0 +1,25 @@
+{
+    "position": 8,
+    "title": "Rotman Dental",
+    "address": "75-30 Metropolitan Ave, Middle Village, NY 11379",
+    "latitude": 40.7128315,
+    "longitude": -73.8766012,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 894-4475",
+    "openingHours": {
+        "Tuesday": "10:30 AM–7 PM",
+        "Wednesday": "10:30 AM–7 PM",
+        "Thursday": "10:30 AM–7 PM",
+        "Friday": "10:30 AM–7 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "9 AM–1 PM",
+        "Monday": "10:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYh1S9ABxN-JvIwO4dZpGHvxFGcEQeVkeQ_KgeA7JjQ5toa6Aul7s_vr7lCXnDBlQoHkOFIJfB5Vv81Yn8LTZCgozOHA0Yq1sj1pR8OYcI-ERx9FSxsEMDRm9Elxr02T8kZ2fx",
+    "cid": "14112428435085748196",
+    "fid": "0x89c25fd011ea041b:0xc3d96ae40f6867e4",
+    "placeId": "ChIJGwTqEdBfwokR5GdoD-Rq2cM"
+}

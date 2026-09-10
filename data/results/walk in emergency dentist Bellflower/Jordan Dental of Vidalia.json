@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Jordan Dental of Vidalia",
+    "address": "401 Durden St, Vidalia, GA 30474",
+    "latitude": 32.2139446,
+    "longitude": -82.41202009999999,
+    "rating": 5,
+    "ratingCount": 141,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://jordandental.com/",
+    "phoneNumber": "(912) 537-7211",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://jordandental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkggHOt9JqyaPkP_Exa5qZo7RgRvssZ3tPDwvE3CZSUUNEoC3UBHYq4nBu_J80xj0tZuBwGbH8OPYq9sPms4SIW3ZPcLsSLX-hHc5ROAxCOM5IgcYO506wwnVZ1Bu9OqPyOEdGQ",
+    "cid": "10275314137543761801",
+    "fid": "0x88f088ca22d77b2f:0x8e993fc463d85f89",
+    "placeId": "ChIJL3vXIsqI8IgRiV_YY8Q_mY4"
+}

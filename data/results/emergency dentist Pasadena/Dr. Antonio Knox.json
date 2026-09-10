@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr. Antonio Knox",
+    "address": "4302 Mountain Rd A, Pasadena, MD 21122",
+    "latitude": 39.1219079,
+    "longitude": -76.51317399999999,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://pasadenadental.biz/",
+    "phoneNumber": "(410) 437-5900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Vd3ih6qNw1JY80ulRV_HWg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=35.891922&pitch=0&thumbfov=100",
+    "cid": "865518084506213737",
+    "fid": "0x89b7fed016c95555:0xc02f01cb5ab5d69",
+    "placeId": "ChIJVVXJFtD-t4kRaV2rtRzwAgw"
+}

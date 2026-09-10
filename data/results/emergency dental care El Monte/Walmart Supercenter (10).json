@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "13059 Fair Lakes Pkwy, Fairfax, VA 22033",
+    "latitude": 38.8545046,
+    "longitude": -77.39630559999999,
+    "rating": 4.1,
+    "ratingCount": 4195,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2015-fairfax-va/?veh=seo_loc",
+    "phoneNumber": "(703) 631-9450",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHu7wl8KUgtwZFZZ1pAoJh3YPbEa0GYt83YpmSzZLjZBnUDtMn7uKWQ2qhHCYxRUmAsslWG-2i_1jBId0v-A1RTfguJTzkfED1Dv0zJ5ySjNzjWzDgqtH4ngwNq9nTAvref19mVQ",
+    "cid": "1219029407974841815",
+    "fid": "0x89b64596abd00d9b:0x10eadcc9b1185dd7",
+    "placeId": "ChIJmw3Qq5ZFtokR110Yscnc6hA"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Broad Street Braces",
+    "address": "1819 S Broad St, Philadelphia, PA 19148",
+    "latitude": 39.92745,
+    "longitude": -75.168652,
+    "rating": 4.8,
+    "ratingCount": 502,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.broadstbraces.com/",
+    "phoneNumber": "(215) 234-3030",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.broadstbraces.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtxLQqR2AE3nDRlm-4S4pg7fB20DwyYyJZ77_Pe3OgF01MG_UIyu_jNoMrke-2F0fTI1JQlJ1BCGmZPQmVXpGfXETmVQ7-seNqvqv3dxupHbW9ujV-9OM2i4yTHa8m5bUh2b5a",
+    "cid": "8663765370237421839",
+    "fid": "0x89c6c60f304eb1f7:0x783be0b39e55090f",
+    "placeId": "ChIJ97FOMA_GxokRDwlVnrPgO3g"
+}

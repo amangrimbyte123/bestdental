@@ -1,0 +1,30 @@
+{
+    "position": 12,
+    "title": "Westfields Hospital",
+    "address": "535 Hospital Rd, New Richmond, WI 54017",
+    "latitude": 45.1178185,
+    "longitude": -92.5553394,
+    "rating": 3.3,
+    "ratingCount": 164,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Cancer treatment center",
+        "Emergency room"
+    ],
+    "website": "https://www.healthpartners.com/care/hospitals/westfields/",
+    "phoneNumber": "(715) 243-2600",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmIm3XQf_8wKZRIlP8lCe3FRIvJRs-jS-4IVGTGgI3e3veHfuZoNlJJY9SgB89HVcFrZ7dCQzWdve0hlsftTsbY1kb4dr1rjdjYGrTQdl4ez5Dl1bD6178ygmJIzhmZCmG96tHOVsgnkg",
+    "cid": "17411121307288278387",
+    "fid": "0x52b2af54c610a261:0xf1a0ba94b6271573",
+    "placeId": "ChIJYaIQxlSvslIRcxUntpS6oPE"
+}

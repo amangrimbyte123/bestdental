@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "250 Crossroads Dr, Plover, WI 54467",
+    "latitude": 44.492521599999996,
+    "longitude": -89.5097246,
+    "rating": 3.9,
+    "ratingCount": 3975,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1828-plover-wi/?veh=seo_loc",
+    "phoneNumber": "(715) 345-7855",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksMhGgcs9xEguhpdyHI86XkMNI0qpjPxjvvKZE4n9fahbz5Yo-0zObnTaWc-htTqCfzKDyNEsSIsbBDsJ-U-PgwEjNzAnUVtFflhjsz-EQkWWwnitAGtjPa2JwICznnMEM9Ob-XA",
+    "cid": "3299740593319723872",
+    "fid": "0x880050e0754b9ee9:0x2dcb08963bc24360",
+    "placeId": "ChIJ6Z5LdeBQAIgRYEPCO5YIyy0"
+}

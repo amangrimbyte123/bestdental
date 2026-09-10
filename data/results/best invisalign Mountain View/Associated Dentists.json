@@ -1,0 +1,34 @@
+{
+    "position": 1,
+    "title": "Associated Dentists",
+    "address": "749 University Row, Madison, WI 53705",
+    "latitude": 43.0761453,
+    "longitude": -89.4682358,
+    "rating": 4.9,
+    "ratingCount": 667,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.associateddentists.com/",
+    "phoneNumber": "(608) 238-7112",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.associateddentists.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7ZGC4J0gjUThAfUrHDUC_KBZ0_EULryo7pLdlBl56McM-6FgrdSQiMuvDGFt4ReaEQuHJW8HO8qI6i8hi1fz7NdUsbw0xJVZdAiZHjojBpKMk5r5bjWXW9X4j3UgkxgMGQCnq",
+    "cid": "4494569308966768716",
+    "fid": "0x8807ac18ac6babb3:0x3e5feaf92756504c",
+    "placeId": "ChIJs6trrBisB4gRTFBWJ_nqXz4"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Jefferson Dental Health",
+    "address": "19333 US-11, Watertown, NY 13601",
+    "latitude": 43.946856,
+    "longitude": -75.915804,
+    "rating": 3.7,
+    "ratingCount": 179,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.jeffersondentalhealth.com/",
+    "phoneNumber": "(315) 788-7070",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldDcrYixLwqZ9yKiuHTR_4pFhYz__IHkEPJ4pG8Msj-vxCMIoNqYByqOYYtCcbobto0MT0UEvzZDqqo0NQeGyJQbDI4gYcmgbox0cpIVk7JsmBG7ak4zgmPWa8vukr7CTPKhQG",
+    "cid": "6154953259618026817",
+    "fid": "0x89d86f987a2d3627:0x556ac96118aa4541",
+    "placeId": "ChIJJzYtephv2IkRQUWqGGHJalU"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "St. Louis Emergency Dentist",
+    "address": "7934 N Lindbergh Blvd, Hazelwood, MO 63042",
+    "latitude": 38.7880943,
+    "longitude": -90.3477891,
+    "rating": 4.8,
+    "ratingCount": 41,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://emergencydentiststlouis.com/",
+    "phoneNumber": "(816) 558-9890",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://dental4.me/stlouisemergency/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwOsaaq2jFwwLkBJBROwNrflKM908Au7o0Y-kV9YydtZVsEX1iyKSRgAK_ek1odf3hhPM8zBPtuJE0UOxiqEaAjIwewLFdcQKuXA5wRP4xp6seVAG2RuXqO6urC3-1ykG2iVKF8M0W1hg",
+    "cid": "11701774605924824907",
+    "fid": "0x87df377dcf38c0c9:0xa2650e0163d5f74b",
+    "placeId": "ChIJycA4z30334cRS_fVYwEOZaI"
+}

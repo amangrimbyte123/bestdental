@@ -1,0 +1,39 @@
+{
+    "position": 5,
+    "title": "Kellerman Dental",
+    "address": "16 Junction Drive W Ste 101, Glen Carbon, IL 62034",
+    "latitude": 38.7778779,
+    "longitude": -89.95710059999999,
+    "rating": 4.9,
+    "ratingCount": 1487,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://kellermandental.com/",
+    "phoneNumber": "(618) 228-3100",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "http://kellermandental.com/request-an-appointment/",
+        "https://www.patientsreach.io/schedule/KD-Advanced-Dentistry/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gu6bx_QvKrALWYuxkG5g2y6nWI-gpiUd-JcxwNQwPfaV24lbQ8Y2AxdJfO-sZBgiJmv_ZFUKoF5x-WoOqjqaaaBTEaPA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7E509e5XEBzA5PwsniCYD5k48sIX923VErSrqxVl1ser-45XgwqW-u6scLOJaugwVj-dLybt2lHiQhOpiXV6L2c86WMs6MwwRtXJZ3Vz5N8aytSkAxoXRjXbuiMI5fbzWdDH-",
+    "cid": "1287950634814799063",
+    "fid": "0x8875f907a7163419:0x11dfb8474c5ffcd7",
+    "placeId": "ChIJGTQWpwf5dYgR1_xfTEe43xE"
+}

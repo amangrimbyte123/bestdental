@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Princeton Baptist Medical Center Emergency Room",
+    "address": "701 Princeton Ave SW, Birmingham, AL 35211",
+    "latitude": 33.498080699999996,
+    "longitude": -86.8461596,
+    "rating": 2.9,
+    "ratingCount": 42,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital department"
+    ],
+    "website": "https://www.brookwoodbaptisthealth.com/",
+    "phoneNumber": "(205) 783-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnITy6oi-sRfE-AvciT5mfunjj_zfLuP_lFAjGtGRUXzCYddL6cIana6VJk5w6PEhz06NvfqgP7u-ju5rhIqG15t-e0nZxbw3fGNBRlz15h-crZruxcAa3QPXVJhIuxgLYSl58",
+    "cid": "8632522112309822477",
+    "fid": "0x88891c233226607d:0x77cce11fc3ee840d",
+    "placeId": "ChIJfWAmMiMciYgRDYTuwx_hzHc"
+}

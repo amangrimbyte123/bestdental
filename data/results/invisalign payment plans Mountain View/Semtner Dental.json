@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Semtner Dental",
+    "address": "4370 Starkey Rd SUITE 1 B, Roanoke, VA 24018",
+    "latitude": 37.2268397,
+    "longitude": -79.98274719999999,
+    "rating": 4.9,
+    "ratingCount": 268,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.semtnerdental.com/",
+    "phoneNumber": "(540) 989-0112",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCzl_U04mnSlLUlWqV7fC84GiWfe4U_Lq4jvRewrH83El9h6bm21kndN3kRn_GIeCJL2iFAa4Xpx3ebrtxzTxBNcQeKCgt19_alsp_JrpmLTKVuF2ifAgLsv-m_Aq7vdIOyWO3LBz6PbuC",
+    "cid": "16046390956621525846",
+    "fid": "0x884d0cc65add5485:0xdeb03b8ec0777356",
+    "placeId": "ChIJhVTdWsYMTYgRVnN3wI47sN4"
+}

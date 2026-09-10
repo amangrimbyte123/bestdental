@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "7730 Sawmill Rd, Dublin, OH 43016",
+    "latitude": 40.1233825,
+    "longitude": -83.08738699999999,
+    "rating": 3.8,
+    "ratingCount": 3105,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2774-dublin-oh/?veh=seo_loc",
+    "phoneNumber": "(614) 943-6503",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMSdnvi0lRMEdScM_QavnTLS34yesWgNlEUz1MSRTdOQ74ibKOUIMd6Puk-IqKRKi4lhorO35qOchMZ2ec5qiJ_NC0aFg9I7R1z1PXWS57CZCpCF_FWlPANQw2a0FrDPbl3__mIA",
+    "cid": "15212006752854820543",
+    "fid": "0x8838ed6782040633:0xd31be78b88c146bf",
+    "placeId": "ChIJMwYEgmftOIgRv0bBiIvnG9M"
+}

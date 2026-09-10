@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "315 Foxon Blvd, New Haven, CT 06513",
+    "latitude": 41.320042,
+    "longitude": -72.877175,
+    "rating": 3.9,
+    "ratingCount": 5703,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5439-new-haven-ct/?veh=seo_loc",
+    "phoneNumber": "(203) 467-7509",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlck95_9IvMbWZRPbLVNMeJpeNqFhcFci6vmGNm9r3qIJD3YbIwJYThWNJqBlnLaURS13VMOFIeaw7lsAcGSIh-bje-Fs8iICznQiO1UjZ1Lk9UWTUO3MPjh5P9ELd-xA732c_u",
+    "cid": "3523353963706994437",
+    "fid": "0x89e7d74095cee83b:0x30e577c330b84f05",
+    "placeId": "ChIJO-jOlUDX54kRBU-4MMN35TA"
+}

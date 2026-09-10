@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Ian Smith, DMD",
+    "address": "691 Wyoming Ave, Kingston, PA 18704",
+    "latitude": 41.2720525,
+    "longitude": -75.8857637,
+    "rating": 4.9,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.iansmithdental.com/",
+    "phoneNumber": "(570) 714-3883",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDMkkcPoo6dYWoZgc9_1JJnip2PUiDSWaP4qiCE4Osyrr5c88JTWGYEtbovB2fNayFRqytA5RTCTgZaHTfBRMjOpiZOdag24swM3kBxi1_niS1ARHX9c5JqW1fhdBilvlzM424wg",
+    "cid": "8248715073860503486",
+    "fid": "0x89c51a11710224e3:0x727952a7f6dd87be",
+    "placeId": "ChIJ4yQCcREaxYkRvofd9qdSeXI"
+}

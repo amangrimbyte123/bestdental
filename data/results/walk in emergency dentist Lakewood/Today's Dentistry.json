@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Today's Dentistry",
+    "address": "4301 Ridge Rd, Brooklyn, OH 44144",
+    "latitude": 41.439548599999995,
+    "longitude": -81.734948,
+    "rating": 4.8,
+    "ratingCount": 74,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://todaysdentistry.org/",
+    "phoneNumber": "(216) 749-0747",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCaMYrTAXOQxtyNi1_4zIadm40GmonrG5GOQhIBGb0C-YDNUiiOB6fsTZxxSa45wkSeqla60R7Lw2wAEk9UXYNPeeuTY4lcwzoOyfVnO0XTA45pC2rEnFr3TvgC4669X0ZKnctOA",
+    "cid": "14930756268485074725",
+    "fid": "0x8830ee4cb0d95b19:0xcf34b3b83afd5f25",
+    "placeId": "ChIJGVvZsEzuMIgRJV_9OrizNM8"
+}

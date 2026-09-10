@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Sardina Dental Group",
+    "address": "405 Main St, Landisville, PA 17538",
+    "latitude": 40.0942578,
+    "longitude": -76.4060465,
+    "rating": 5,
+    "ratingCount": 1662,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sardinadental.com/",
+    "phoneNumber": "(717) 898-7221",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/sardina-dental-group/g/google-schedule-link?rwg_token=AE37R_hVN6wchBHF25ltZ5DMZqiwVXivuhbM0o4roN7TSbPjmePmdxFOtEQAEJBs_CA-Mu9hvijznYZGtPWFr1UfHoADR9NoeQ%3D%3D",
+        "http://www.loveyourdentist.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDS5yR2QIA_Fgp1B8YM_tmPJj8-v7sZQp6bkUR4FDpGkCLWtPDxIL56qELEJbxxHl0DowNF_9YIks1COZHTc9f96ItLla8IBAgkj_y0IOc0_ecsewkuGLaD7FhOXFbDSf3FbfGRw",
+    "cid": "13360977219181441787",
+    "fid": "0x89c6211f605a48ad:0xb96bb9fdc96572fb",
+    "placeId": "ChIJrUhaYB8hxokR-3Jlyf25a7k"
+}

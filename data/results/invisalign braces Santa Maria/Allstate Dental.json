@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Allstate Dental",
+    "address": "546 Bloomfield Ave, Newark, NJ 07107",
+    "latitude": 40.773826899999996,
+    "longitude": -74.1858036,
+    "rating": 4.9,
+    "ratingCount": 770,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.allstatedentalnewark.com/",
+    "phoneNumber": "(973) 482-3492",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllDZ2gKYNvfN46NTcbg2OLmLu0QqAXc3UhWjIHjBwVgx-M_c6BDMJH1fbst7jD6WvTC61ryL6qguJWBQNAVua5RIWko-2brQVh2SnEfWmqISH4m63p5BAGGXtY2ooK9G_NvELyGdccsygw",
+    "cid": "8888542803645196347",
+    "fid": "0x89c25371dcb81969:0x7b5a72961e20683b",
+    "placeId": "ChIJaRm43HFTwokRO2ggHpZyWns"
+}

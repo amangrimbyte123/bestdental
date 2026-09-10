@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Smith & Heymann Orthodontics",
+    "address": "1506 E Franklin St Ste 304, Chapel Hill, NC 27514",
+    "latitude": 35.9299496,
+    "longitude": -79.0325778,
+    "rating": 5,
+    "ratingCount": 141,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.smithandheymann.com/",
+    "phoneNumber": "(919) 493-4911",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smithandheymann.com/free-consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkajmSk8iBgEEGIu_d7f_0XL7CgrUrmo0eE8PegsI0kNjSK8XzUB90uUR7cxpD7MXOpSiRl7KZUrGmgAxieJz1BWLcrT57tDaSGU2i7QgdW3WmC8QvasL7eCMclfGZyV1TsTjzNgg",
+    "cid": "13955606916815597764",
+    "fid": "0x89acc339f0afd2ad:0xc1ac468d05c730c4",
+    "placeId": "ChIJrdKv8DnDrIkRxDDHBY1GrME"
+}

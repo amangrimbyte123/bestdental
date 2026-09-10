@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "ACME Markets",
+    "address": "3101 NY-22, Patterson, NY 12563",
+    "latitude": 41.5170369,
+    "longitude": -73.59280249999999,
+    "rating": 3.9,
+    "ratingCount": 588,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Deli",
+        "E-commerce service",
+        "Florist",
+        "Grocery delivery service",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://local.acmemarkets.com/ny/patterson/3101-route-22.html",
+    "phoneNumber": "(845) 878-2044",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn54pbp2ollXTaqOrWGc3np1oXofzw7rv50qvnW3YZBDp8PixKEV0-ugziw9wq8ei17RLKo8M85ySu_MPm8o3D9xdEvnz1GgxwWZCoqLS67UuTgJhsiDeISY57OKjuxFXwQKuIa",
+    "cid": "8607869484615394232",
+    "fid": "0x89dd509b69665f21:0x77754bb0976ce3b8",
+    "placeId": "ChIJIV9maZtQ3YkRuONsl7BLdXc"
+}

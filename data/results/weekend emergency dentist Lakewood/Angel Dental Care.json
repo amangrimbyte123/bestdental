@@ -1,0 +1,39 @@
+{
+    "position": 17,
+    "title": "Angel Dental Care",
+    "address": "3370 W 117th St, Cleveland, OH 44111",
+    "latitude": 41.4608925,
+    "longitude": -81.7691704,
+    "rating": 4.5,
+    "ratingCount": 699,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://angel-dentalcare.com/west-cleveland",
+    "phoneNumber": "(216) 688-0900",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://scheduling.simplifeye.co/#key=Eg4qomA680cbQPIiFuTVgB3QdkImMw7&gaID=undefined"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSsohNakkK7iBMxY8iWq1-JTo7lFAVRoLLdNLPcTp-642VaCAFflWzVc4MeB2T4mhxHGJtq03t-XB5LWQYeGDVb0ucduE2VUI8JLg3R1kwgS50KsjwApfqozfu1XyTsHDAI7SY",
+    "cid": "15857958488340683411",
+    "fid": "0x8830ee0498c56981:0xdc12c939e06fda93",
+    "placeId": "ChIJgWnFmATuMIgRk9pv4DnJEtw"
+}

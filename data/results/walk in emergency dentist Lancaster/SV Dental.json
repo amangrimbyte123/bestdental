@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "SV Dental",
+    "address": "195 W Lancaster Ave #1, Paoli, PA 19301",
+    "latitude": 40.0417875,
+    "longitude": -75.4914683,
+    "rating": 5,
+    "ratingCount": 357,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.svdental.com/",
+    "phoneNumber": "(610) 296-7797",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.appointnow.com/?P=4024&O=116&PT=1&campaignID=",
+        "https://www.svdental.com/appointment-request",
+        "https://www.zocdoc.com/practice/sv-dental-185793?LocIdent=427473&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_mhN32F0VSEWL5gY3mz0Fkw-lo_FogVjaQIMU-6KntGiGRFgS-entity&rwg_token=AE37R_ihqSAxupuDGYaUPSuxj6eMnvVolOz5CrLTU7K0RlsT0T9HBQotFRdYdDBKYJDK8wPWmbSTiRMFAMqo8OYFEsEA0RMdtA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHtFWlr9vQT-fQP3PVIcAShktfTXXZYkIhJuL8Clvi7U8rL-4OJ6XvQlOZMDKD6k9KMUMV9G-mNGyhWvkn50_Cyq8ysTamseNK1WypoBgJ42IQuI2gFa24sPz1K_kTjuT3EFHs",
+    "cid": "3445994673317682745",
+    "fid": "0x89c692d2b4df182b:0x2fd2a1e5d0fd1e39",
+    "placeId": "ChIJKxjftNKSxokROR790OWh0i8"
+}

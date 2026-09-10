@@ -1,0 +1,34 @@
+{
+    "position": 14,
+    "title": "Smile Care Group",
+    "address": "1337 Elm Ave, Lancaster, PA 17603",
+    "latitude": 40.0364861,
+    "longitude": -76.33726589999999,
+    "rating": 4.8,
+    "ratingCount": 320,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://smilecaregroup.com/",
+    "phoneNumber": "(717) 393-7515",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.doctible.com/providers/book_online/smile-care-group-smile-care-group-lancaster-pa"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxKBjFlP3KA2s8bPOV1EUbdpfI5D_Amm5om64JzCHK2hRd21QFs_D8RB1ogWo22r6S9UYFOUQKcx6_XmJJ4yJX3URcYzTIQqDouLM31VwO3ZxJ56UlQsnF3R3T46GwkaSiJ3Q2",
+    "cid": "7273492849173937762",
+    "fid": "0x89c624edc611b937:0x64f0a335af5b3e62",
+    "placeId": "ChIJN7kRxu0kxokRYj5brzWj8GQ"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Stoughton Hospital",
+    "address": "900 Ridge St, Stoughton, WI 53589",
+    "latitude": 42.9204417,
+    "longitude": -89.2110484,
+    "rating": 4.7,
+    "ratingCount": 749,
+    "type": "General hospital",
+    "types": [
+        "General hospital"
+    ],
+    "website": "https://stoughtonhealth.com/",
+    "phoneNumber": "(608) 873-6611",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfVy-_SKYDZH4NtHKnRuSHB_6bNgP7cbyaTtfwhCCHRPyEurQMY2ck5TGvr88nQfp3mKJUmFIQKO5NKA8nNCRIhI2ieW7LwbdDLRYTB7NZVB1gVsJ1jn8tViud9BV99zVQCrsqtw",
+    "cid": "9870691402318571797",
+    "fid": "0x88064660425d54fb:0x88fbbd8882b36915",
+    "placeId": "ChIJ-1RdQmBGBogRFWmzgoi9-4g"
+}

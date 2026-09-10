@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "1590 Dunlawton Ave, Port Orange, FL 32127",
+    "latitude": 29.116713299999997,
+    "longitude": -81.0194145,
+    "rating": 3.9,
+    "ratingCount": 6697,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/582-port-orange-fl/?veh=seo_loc",
+    "phoneNumber": "(386) 756-2711",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR4QQnBcbvbfbBuFIXApTvLzy6nV2iAwLjUYiuBe8At-RS-Y5fRCR_eXAACw_CBb47AsSobAC5sTKGS6a2fMHy3VkFaRBDNt92OK4jboZnYmB65ecybwoolnqAO9XPclBvqu4I",
+    "cid": "12291783148391209729",
+    "fid": "0x88e6d877f8b05b4f:0xaa952fa617fd9b01",
+    "placeId": "ChIJT1uw-HfY5ogRAZv9F6Yvlao"
+}

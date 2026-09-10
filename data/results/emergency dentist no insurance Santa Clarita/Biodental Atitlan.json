@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Biodental Atitlan",
+    "address": "06 av, San Pedro La Laguna 07018, Guatemala",
+    "latitude": 14.6868742,
+    "longitude": -91.26475789999999,
+    "rating": 3.9,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+502 5161 9318",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIpyZm7bWUSejkO4OpQmcszjRuNTN6jloDSfzr562boT2WWgezawD0g4SMoKIJuviOAwoTENnn9rWnL02d6qz1uhz6VXCnJbhWJxSW24Q8B34wuVRRwa3Gt65Fe1rvfaDDx6cBvw",
+    "cid": "14805503457268443098",
+    "fid": "0x858eb5166d624e5f:0xcd77b6f3934da7da",
+    "placeId": "ChIJX05ibRa1joUR2qdNk_O2d80"
+}

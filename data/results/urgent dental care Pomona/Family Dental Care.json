@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Family Dental Care",
+    "address": "38180 Medical Center Ave, Zephyrhills, FL 33540",
+    "latitude": 28.2624386,
+    "longitude": -82.1862738,
+    "rating": 4.3,
+    "ratingCount": 28,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "http://www.visitfamilydentalcare.com/",
+    "phoneNumber": "(813) 780-1234",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9oZvvmvqx1gptGlZlOn8IA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=64.89738&pitch=0&thumbfov=100",
+    "cid": "5451169977183425656",
+    "fid": "0x88dd4d620ce47229:0x4ba67236744ad478",
+    "placeId": "ChIJKXLkDGJN3YgReNRKdDZypks"
+}

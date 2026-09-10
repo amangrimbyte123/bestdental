@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "33752 Vine St, Eastlake, OH 44095",
+    "latitude": 41.6406335,
+    "longitude": -81.44685609999999,
+    "rating": 3.6,
+    "ratingCount": 6745,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1863-eastlake-oh/?veh=seo_loc",
+    "phoneNumber": "(440) 269-8827",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6gIXWJ_F1gz7MB3IsDY2iL-cSf9BEzZroxvdVjT_zPk_UZhZJUl2zbZAkp6dzfHJS_wcndJrxqOro8G01alCp7jrwdsMUT2M1ZqXedxHYDfRRCqUhtgGwRl_ai1_3BWi5TwYDZA",
+    "cid": "9281210225074811270",
+    "fid": "0x8831abcb1c05e74d:0x80cd7b86974eb186",
+    "placeId": "ChIJTecFHMurMYgRhrFOl4Z7zYA"
+}

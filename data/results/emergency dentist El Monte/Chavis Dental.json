@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Chavis Dental",
+    "address": "1145 19th St NW #602, Washington, DC 20036",
+    "latitude": 38.9050447,
+    "longitude": -77.04292509999999,
+    "rating": 4.6,
+    "ratingCount": 116,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.chavisdental.com/",
+    "phoneNumber": "(202) 833-3377",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntmlRimaV8M546FAQLE3S2xGwpBHu_8ddKEOzLngH6aI3FXU0tJ5D2v6eMWyTdEx8vdFJ5WhpxbVWHlJl2eJCeJD94iPMkeXIl0xSU8Du0gt9NuoxsV52ZncWamjYmjT8dz6q-",
+    "cid": "3937682017521550119",
+    "fid": "0x89b7b7b848f09b2b:0x36a574eea4d0c327",
+    "placeId": "ChIJK5vwSLi3t4kRJ8PQpO50pTY"
+}

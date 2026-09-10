@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Burke Health",
+    "address": "351 S Liberty St, Waynesboro, GA 30830",
+    "latitude": 33.083482,
+    "longitude": -82.01262779999999,
+    "rating": 4.8,
+    "ratingCount": 2014,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "http://www.burkehealth.com/",
+    "phoneNumber": "(706) 554-4435",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyWaY9b_lMIMuN5YjvO-eNM5kdDpaNB4fg92Spbbh5aiTe3KpFVYabHCbx4F_stOs67ZPfr3jR0mWIjIdimFXlbh5KYHIcM2sJdbhV0WPTSuXWDkGNCbfUCSUJjSsrH0chPZqkHoKgdf4v",
+    "cid": "11441947889681735820",
+    "fid": "0x88f9eff22de67757:0x9ec9f6fbcf02a08c",
+    "placeId": "ChIJV3fmLfLv-YgRjKACz_v2yZ4"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Cary Family Dental",
+    "address": "835 Feinberg Ct Ste 117, Cary, IL 60013",
+    "latitude": 42.216934599999995,
+    "longitude": -88.25167189999999,
+    "rating": 4.9,
+    "ratingCount": 835,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "https://caryfamilydentistry.com/",
+    "phoneNumber": "(847) 306-3235",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/cary-family-dental-illinois?lid=333118&rwg_token=AE37R_iNjav89LmZcwCpf4bUxq9bIUus1MqeCIX1vm76TpvQwjW4db_A4tFrnmUgesI4NzDHftmiHHPTjaFncOlsi7BqGKjJmw%3D%3D",
+        "https://app.nexhealth.com/appt/cary-family-dental-illinois?lid=333118"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKSiE2shvqzRea2kR6qKqfoMXA9hYGyeQMyEFPIadNh7g9pPvtc1bLvapi7fnrmavOA9TpV0A2WyYB66JC5hCAJZd9c7IBG0JUjrSXpdEP4tyfRZd6KabFc9iVR0eVuNW97jR-b_SzkxM",
+    "cid": "2800002287409543157",
+    "fid": "0x880f0cae8c5b85e7:0x26db9b3ecf53b7f5",
+    "placeId": "ChIJ54VbjK4MD4gR9bdTzz6b2yY"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 4,
+    "title": "Fairmount Dental Centre",
+    "address": "5253 Av. du Parc Ste 101, Montréal, QC H2V 4P2, Canada",
+    "latitude": 45.5208929,
+    "longitude": -73.5986504,
+    "rating": 4.8,
+    "ratingCount": 530,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://centredentairefairmount.com/",
+    "phoneNumber": "+1 514-270-2838",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://centredentairefairmount.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjT3GDaCfBGi7bXQiq4Sp1nawo7O1ja9DRe0nxkCwJzJwD-O-YMBJPOS_v1PM_I1gBfbiamAhTfeoIwtJu3a5NOdfX9eiFwLpvIP3pLYOcBF2xvTAex5J5sm8w1MLHc--Tg4VW5g",
+    "cid": "17352684420155214672",
+    "fid": "0x4cc9197ff4432643:0xf0d11e8aaace8b50",
+    "placeId": "ChIJQyZD9H8ZyUwRUIvOqooe0fA"
+}

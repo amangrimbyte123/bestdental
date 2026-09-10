@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Miami Beach Dental Center",
+    "address": "333 Arthur Godfrey Rd Ste 818, Miami Beach, FL 33140",
+    "latitude": 25.814049999999998,
+    "longitude": -80.12723,
+    "rating": 4.6,
+    "ratingCount": 429,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.towncaredental.com/dentist-office/miami-beach-fl-33140",
+    "phoneNumber": "(305) 680-0270",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/dental-care-alliance-fl?location_id=8019&rwg_token=AE37R_h02ACQFuxLrOFQ_C3CAYczgH4gOfcc5CsuNHyYOZOLoZCeVrqT0L7eBBBqWAmAz19c6TYqIhqhZ18S49_WNuhHcKgHFw%3D%3D",
+        "https://www.towncaredental.com/dentist-office/miami-beach-fl-33140/dental-appointments-near-me"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNuarzCWfpsqD15lor_cj1GiBc06DwOmF3SFtTJwxtFIQ7AB80pAQJAl8qnVsBbQikUspSHqTUvEzGVcVNVYgnIiH3NjgqthnDOhkN_ewvuWxzzKYjp3TFxC6alLYjRcba408",
+    "cid": "10026015468445813383",
+    "fid": "0x88d9b36f20a7eb3f:0x8b238ff2cd48ca87",
+    "placeId": "ChIJP-unIG-z2YgRh8pIzfKPI4s"
+}

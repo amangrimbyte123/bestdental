@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Animal Ark of Arcadia",
+    "address": "162 N Desoto Ave, Arcadia, FL 34266",
+    "latitude": 27.2180122,
+    "longitude": -81.8587014,
+    "rating": 4.5,
+    "ratingCount": 379,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Pet boarding service"
+    ],
+    "website": "https://www.animalarkofarcadia.com/",
+    "phoneNumber": "(863) 494-2101",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFjC9nMZDmwKURhIB6_Uju1RRLs1OkPLimPBQsKBht0vpUXoML48Ms77HEe0ix9SecIU71GJ3D8h31BWy5V5ElnHj8gRkdKZIX1rYVaDxqahYNuCclTZdVpvgedovyi7F77nQ",
+    "cid": "8678265793141005611",
+    "fid": "0x88dc9606acfa6735:0x786f64c26a97dd2b",
+    "placeId": "ChIJNWf6rAaW3IgRK92XasJkb3g"
+}

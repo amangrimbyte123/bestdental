@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "King Orthodontics",
+    "address": "11200 Perry Hwy, Wexford, PA 15090",
+    "latitude": 40.6209822,
+    "longitude": -80.0540134,
+    "rating": 5,
+    "ratingCount": 588,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.kingorthodontics.com/",
+    "phoneNumber": "(724) 935-5323",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7aiucE8hkXoFPcIKn1p5GppOm9zcGFXV_9ruJGGJi71i0HcpSWkEuBgC_ts5GZyViLpJwyA3izzjn-z-epYh_RRaMyDGu08mCmxl4-AgsxndrDb5vdQ56V9xZYThuj4Lt1Ujb",
+    "cid": "16429055162463035891",
+    "fid": "0x8834899d5a0299c7:0xe3ffbaa019e821f3",
+    "placeId": "ChIJx5kCWp2JNIgR8yHoGaC6_-M"
+}

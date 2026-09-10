@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "McLean Pediatric Dentistry",
+    "address": "6711 Whittier Ave #102, McLean, VA 22101",
+    "latitude": 38.931521,
+    "longitude": -77.1753593,
+    "rating": 4.7,
+    "ratingCount": 60,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.mcleanpediatricdentist.com/",
+    "phoneNumber": "(703) 356-1875",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "Closed",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.mcleanpediatricdentist.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_n2DHXYQCGkzsXMQaiJVVdj-yS5lWH5BKXM1rwET2DL2qgiHh3pLXf9jcLeenrU6EKunKc0jD7RTyhQNDG8EPivmf_o9bFEiSeZLWJ8CQh8V_g6u7DzmciHxiePfs886rxqYn4A",
+    "cid": "3007594489366072700",
+    "fid": "0x89b7b5147b6590fd:0x29bd1f40cf164d7c",
+    "placeId": "ChIJ_ZBlexS1t4kRfE0Wz0AfvSk"
+}

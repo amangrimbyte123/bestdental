@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Hall Orthodontics",
+    "address": "315 Kent St, Iron Mountain, MI 49801",
+    "latitude": 45.8243838,
+    "longitude": -88.0700301,
+    "rating": 4.8,
+    "ratingCount": 38,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.jhallortho.com/",
+    "phoneNumber": "(906) 828-1488",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBBQzkcW96vwyFpGWPYItxpRi-bdZb4K1aslOPjnQvU2gfS1UX73vsSxBi93muGAAp7yjIx1FGj4_aObMYf5d-atffGO_GaSz4YfyNdBEzVL55hs7i2Rvi9jPdOsxBa_Zj_Xz0",
+    "cid": "10748758230218434566",
+    "fid": "0x4d524b7d0f74230d:0x952b42a938b9e806",
+    "placeId": "ChIJDSN0D31LUk0RBui5OKlCK5U"
+}

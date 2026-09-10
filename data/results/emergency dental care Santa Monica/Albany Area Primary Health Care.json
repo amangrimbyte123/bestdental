@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Albany Area Primary Health Care",
+    "address": "2408 Westgate Dr, Albany, GA 31707",
+    "latitude": 31.6041943,
+    "longitude": -84.2084289,
+    "rating": 2.2,
+    "ratingCount": 22,
+    "type": "Medical group",
+    "types": [
+        "Medical group",
+        "Dentist",
+        "Medical clinic",
+        "Pediatrician",
+        "Podiatrist"
+    ],
+    "website": "http://aaphc.org/",
+    "phoneNumber": "(229) 888-6559",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzbDlInhPYYCbqcZ885HKyfUZykQh5WNK0Q5u5Bp0or3FMO18FwKB40BO3eh8W6ddnwdaX97L29HP6-XITOcceiHfB5TpQT2c1WLv7mt3tVNbbX8gqs5vlfw4X0b5qrgok_bD9",
+    "cid": "18445929941722683064",
+    "fid": "0x88f27c285f0c935f:0xfffd1b8d201f56b8",
+    "placeId": "ChIJX5MMXyh88ogRuFYfII0b_f8"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr Jill K Eagles, DMD",
+    "address": "2091 Fruitville Pike, Lancaster, PA 17601",
+    "latitude": 40.0771577,
+    "longitude": -76.3259422,
+    "rating": 2.3,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.redrosefamilydental.com/",
+    "phoneNumber": "(717) 826-9992",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=epkPOTiwDfhFO31kdGLBgg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=47.334946&pitch=0&thumbfov=100",
+    "cid": "8245663964004394080",
+    "fid": "0x89c6239baa470885:0x726e7bb017b8a460",
+    "placeId": "ChIJhQhHqpsjxokRYKS4F7B7bnI"
+}

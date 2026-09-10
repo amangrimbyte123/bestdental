@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Align Dental",
+    "address": "607 Boylston St Ste 302, Boston, MA 02116",
+    "latitude": 42.3503207,
+    "longitude": -71.07726559999999,
+    "rating": 5,
+    "ratingCount": 25,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.aligneddental.com/",
+    "phoneNumber": "(617) 872-8918",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9:30 AM–6:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/paglia-family-dental?location_id=10061&rwg_token=AE37R_h6CPTTsPZ6GZaIxJ3fexm-hqDNzjF8KYPA0rhhs_2pGt_72O2-wR6gqZbb51LtwHMOOqormKRNpDdpxRHo3ZXBIBah9w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrABr9idu2oBinEvgzt7JRBf89EWFrZSEK3MRuLqHCELOD0PWDtsUFS-1XyIqfh45idtYtemBuzLDQZeJ0J3IVTMN1f3a0IXmb8Z8D-2y7DQw6UlbSngYHKy9FUs9rU3PPe7tteQ",
+    "cid": "7584669910761152581",
+    "fid": "0x89e37a0ac570214b:0x6942291939832045",
+    "placeId": "ChIJSyFwxQp644kRRSCDORkpQmk"
+}

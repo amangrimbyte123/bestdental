@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Grupo Dental",
+    "address": "7 calle 13 avenida, Paseo De Los Caminantes, 21102 San Pedro Sula, Cortés, Honduras",
+    "latitude": 15.511538999999999,
+    "longitude": -88.0325367,
+    "rating": 5,
+    "ratingCount": 186,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.grupodental.net/",
+    "phoneNumber": "+504 3292-2838",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmENtaNBZrDLnAbRVu2Az0HQY8XeNPsf82ATWOG9fStsUH9GRj3uJG3bUB-egYSm8j7WOIYwly2KNT2bYHfXKrom6KInppqbr4H7ghZpNg56zTmTgkRqAv610JM0F7jro4QFu_hrg",
+    "cid": "11712910494581007014",
+    "fid": "0x8f665bd24c474c91:0xa28c9e09837222a6",
+    "placeId": "ChIJkUxHTNJbZo8RpiJygwmejKI"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "True North Dentistry",
+    "address": "4A North Ave Ste 200, Bel Air, MD 21014",
+    "latitude": 39.5524244,
+    "longitude": -76.3631497,
+    "rating": 4.9,
+    "ratingCount": 437,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Denture care center",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://dentistbelairmd.com/",
+    "phoneNumber": "(410) 838-8078",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dentistbelairmd.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQIZYqe3MqsdYrQRE7BMJBQ30W-vlDEPPRyC_zANyr5EPL-xa0nQQPIoeTUeUucEbxEokzC_eXw7dLn0zf-cyZUzACqrFlohjTwUSNvnRvrXRbbLL8nfdJnUb1E9JzcpOBoEBp",
+    "cid": "14340911261618773114",
+    "fid": "0x89c7dc2829fa6965:0xc70526cfa02f9c7a",
+    "placeId": "ChIJZWn6KSjcx4kRepwvoM8mBcc"
+}

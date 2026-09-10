@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Lively Mark David DDS",
+    "address": "106 S Colorado Ave, Stuart, FL 34994",
+    "latitude": 27.199478199999998,
+    "longitude": -80.25298599999999,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://livelyorthodontics.com/",
+    "phoneNumber": "(772) 287-3999",
+    "openingHours": {
+        "Tuesday": "7:45 AM–4:45 PM",
+        "Wednesday": "7:45 AM–4:45 PM",
+        "Thursday": "8:45 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–4:45 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Ann_bKw5ErKAhGtDcZZMCw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=48.75875&pitch=0&thumbfov=100",
+    "cid": "9776110324953872851",
+    "fid": "0x88dedd67bc5eb607:0x87abb88b63e779d3",
+    "placeId": "ChIJB7ZevGfd3ogR03nnY4u4q4c"
+}

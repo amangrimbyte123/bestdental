@@ -1,0 +1,26 @@
+{
+    "position": 17,
+    "title": "Dr. Andrew S. Norman, DDS",
+    "address": "7229 Forest Ave Ste 105, Richmond, VA 23226",
+    "latitude": 37.6049888,
+    "longitude": -77.5299663,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(844) 817-0343",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "6494814564746420408",
+    "fid": "0x89b114e49212df29:0x5a22376f85be60b8",
+    "placeId": "ChIJKd8SkuQUsYkRuGC-hW83Ilo"
+}

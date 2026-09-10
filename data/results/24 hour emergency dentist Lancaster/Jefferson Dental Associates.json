@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Jefferson Dental Associates",
+    "address": "834 Chestnut St #415, Philadelphia, PA 19107",
+    "latitude": 39.949433,
+    "longitude": -75.155406,
+    "rating": 4.6,
+    "ratingCount": 530,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.jeffdent.net/",
+    "phoneNumber": "(215) 955-6666",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3OO-lW00jtcmxyjQ7hy6ePJTPm8oTlZn-bwbCEadkN6KF34CdWEJ_smcckREp0Lqsdxq6nMuPrL2xkVGe1k2y52lc68ZFkim6YucaATSg2_W2r_8O95Q9OHrKSOa4a21IeRY",
+    "cid": "5533845275110759742",
+    "fid": "0x89c6c628235f9ad9:0x4ccc2af548f35d3e",
+    "placeId": "ChIJ2ZpfIyjGxokRPl3zSPUqzEw"
+}

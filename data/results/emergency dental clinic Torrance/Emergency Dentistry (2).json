@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Emergency Dentistry",
+    "address": "825 N Franklin St, Philadelphia, PA 19123",
+    "latitude": 39.966071,
+    "longitude": -75.1497952,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(866) 227-0575",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwpl0j53hsr05EnAF4TzisRwGBtfojm_L6ORGXDdqGEwk04BI3sAP0YyJXOcmO5ShUqgg5mYOSuw2-Leo0J0K_kZQOr6zBK0RqGPjPl_0MJ2UD0sohUyuz5ImDTmsNTtcGyh_3_IpvjBU5",
+    "cid": "5042304083805372047",
+    "fid": "0x89c6c965f4829eb1:0x45f9dcd954b87e8f",
+    "placeId": "ChIJsZ6C9GXJxokRj364VNnc-UU"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 14,
+    "title": "McKay's Mill Dental",
+    "address": "2090 Oxford Glen Dr #500, Franklin, TN 37067",
+    "latitude": 35.924946999999996,
+    "longitude": -86.7933115,
+    "rating": 4.9,
+    "ratingCount": 646,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mckaysmilldental.com/",
+    "phoneNumber": "(615) 595-5959",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.mckaysmilldental.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltgAtpAibZqvkIoHPxcWXxk7m_Vt0oey-8Yy78YcjYsC8hXrNhhc_Tal9mVKnB7KUgDTp_pqiVx1BL4Ew00s0cps1mAAXy0vQBR_YmLL9OQsfgym9SLgH4_jGs7KB9H8CyGEiK",
+    "cid": "9774387596578666390",
+    "fid": "0x8864791ae58e1c61:0x87a599bb6f0e3796",
+    "placeId": "ChIJYRyO5Rp5ZIgRljcOb7uZpYc"
+}

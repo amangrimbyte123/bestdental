@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "2350 Grey Lag Way, Lexington, KY 40509",
+    "latitude": 38.0377989,
+    "longitude": -84.42223849999999,
+    "rating": 4,
+    "ratingCount": 6372,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3894-lexington-ky/?veh=seo_loc",
+    "phoneNumber": "(859) 263-0999",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEFP3Yl97igls3X2TejAxZVu1A3qdvwYYfjJYS60JpR40S6bXocVf0-eirPTEjcdOLr_flFXC24krErE0uJCDAzjz8PPio3Sjc1jTuEM0-C2NGpDxoy21RR2QoRMRkcNIJyvSkP3rcI9FQ",
+    "cid": "2202482361821034437",
+    "fid": "0x88424f935983fd13:0x1e90ca09f067f7c5",
+    "placeId": "ChIJE_2DWZNPQogRxfdn8AnKkB4"
+}

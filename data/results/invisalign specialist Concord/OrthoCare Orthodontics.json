@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "OrthoCare Orthodontics",
+    "address": "3010 Baucom Rd #100, Charlotte, NC 28269",
+    "latitude": 35.3166746,
+    "longitude": -80.7818279,
+    "rating": 4.6,
+    "ratingCount": 379,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://drcooperortho.com/",
+    "phoneNumber": "(704) 509-4999",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.drcooperortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnX6fwE0e-diLC3CtWUN8IfbJTK4BXv0q_SsAoZiVPLq3AXgUj8UaTwqUM997jM43jCSsBpoNfjtoT1qxH52jNLwxRPEIW1X5BLrY6lhDM-v_KfLwJI6vg2nTDBjyW1zPKnQqk",
+    "cid": "13757944599546110936",
+    "fid": "0x8856a6fff389bfd9:0xbeee09b8777323d8",
+    "placeId": "ChIJ2b-J8_-mVogR2CNzd7gJ7r4"
+}

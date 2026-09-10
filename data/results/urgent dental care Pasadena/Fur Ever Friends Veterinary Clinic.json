@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Fur Ever Friends Veterinary Clinic",
+    "address": "2525 Pasadena Ave S Ste S, South Pasadena, FL 33707",
+    "latitude": 27.751148699999998,
+    "longitude": -82.7430984,
+    "rating": 4.8,
+    "ratingCount": 115,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://fureverfriendsvc.com/",
+    "phoneNumber": "(727) 288-4900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–12 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://booking.one.getdeardoc.com/?location_id=cd098db4-cf37-4bc2-9a5f-1120e84ff44f&rwg_token=AE37R_hw888OZ0unDlBWxZcwgSsnxAFnS9V6XIlwl3CAmeIryyv6n9JaxizJJI6Miih8tfNtzZhGP6NAuxlCf3hZYwt7go9jaWM-26QwvYclrJlzh4F4PIQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbIGZeHElkHeP9lebDzSjIBDiXwgYgr7-elVg5FVNahUI6fKF-Nun8jQ04KQXFOmzpbtJ-htDwBTLT9CW67rxykyvxEXywzEHjQZLQ61sbPVHSfHbsU-o5wwjtjz5FOrDGvRMx",
+    "cid": "8686648361550195792",
+    "fid": "0x88c2fd934d0d5c0b:0x788d2ca936edac50",
+    "placeId": "ChIJC1wNTZP9wogRUKztNqksjXg"
+}

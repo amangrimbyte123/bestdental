@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "12500 US Hwy 15 501 N, Chapel Hill, NC 27517",
+    "latitude": 35.8587713,
+    "longitude": -79.08162589999999,
+    "rating": 3.8,
+    "ratingCount": 2904,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3182-chapel-hill-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 357-9039",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkOqXnVX6s7axnNa5mWz5A_mg5GXqAgFGG9-8sovwqYln5rj6e2lBxUsWQ_cN8UkzM7wLphZbK6Ry3g2_Xzt7IjZKXt-qDZKGtbFNmxCxhVTS408PvXbGTk41OEfxd1AKGcRmzGHw",
+    "cid": "4494792426074265658",
+    "fid": "0x89acc3dc0c8515b7:0x3e60b5e5a745d83a",
+    "placeId": "ChIJtxWFDNzDrIkROthFp-W1YD4"
+}

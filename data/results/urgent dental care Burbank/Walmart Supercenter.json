@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "10550 Burbank Dr, Baton Rouge, LA 70810",
+    "latitude": 30.352013399999997,
+    "longitude": -91.1099732,
+    "rating": 3.9,
+    "ratingCount": 2656,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4683-baton-rouge-la?veh=seo_loc",
+    "phoneNumber": "(225) 412-5054",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKf_fp4sQrH9DKbwEPYJlOiJUc6h7Sq9frYU5f8gJom1ZAbaFDSajhP2Dk7eXWzl5ZDwn171rabYpDBpD_XfROudnZ-rCFSOCFSbmOXiyRE38lA-mI5EU0LzofJkROTxKFB-hp",
+    "cid": "10036221222410989325",
+    "fid": "0x8626a591c16ed88d:0x8b47d207110b2f0d",
+    "placeId": "ChIJjdhuwZGlJoYRDS8LEQfSR4s"
+}

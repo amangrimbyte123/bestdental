@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Sky Dental Care",
+    "address": "10404 State Rte 31, Algonquin, IL 60102",
+    "latitude": 42.1783004,
+    "longitude": -88.28598889999999,
+    "rating": 4.5,
+    "ratingCount": 35,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(224) 678-9279",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVlPg6TrkGGK6N00iIQd3HrkTLSX4BAiNTDd0I88E_w2gQDAfL6PFZpR4BUZtzsT7sdSFmroKwyhmAhUWrAQO-bQ-9tqFI2ZcU-swHbfo6UZpu2DRJgzC3sWAgCT15DwAiWXI6",
+    "cid": "17493819245245160222",
+    "fid": "0x880f0dace1a5b645:0xf2c687ead5badb1e",
+    "placeId": "ChIJRbal4awND4gRHtu61eqHxvI"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "St. Elizabeth Healthcare Edgewood Hospital",
+    "address": "1 Medical Village Dr, Edgewood, KY 41017",
+    "latitude": 39.013566399999995,
+    "longitude": -84.5627004,
+    "rating": 2.8,
+    "ratingCount": 590,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital",
+        "Medical clinic"
+    ],
+    "website": "https://www.stelizabeth.com/care/location/details/st-elizabeth-edgewood",
+    "phoneNumber": "(859) 301-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2b1FkozP6XS36caGdc8_A6u-FDVC-e6OK9sm3qIzvvoqCFXX6N9CTJSBFA-GWXk1omrgOdR0REbSSHU9Ge517aeljEYH5TV50ze0e1zW7gSoI8qgi_bRsw0m4zlgsnlEcDgEl",
+    "cid": "4472555603695811618",
+    "fid": "0x8841b8354ff02ce9:0x3e11b59ffc78bc22",
+    "placeId": "ChIJ6SzwTzW4QYgRIrx4_J-1ET4"
+}

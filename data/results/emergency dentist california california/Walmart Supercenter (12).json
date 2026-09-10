@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1700 S Orange Blossom Trail, Apopka, FL 32703",
+    "latitude": 28.650119399999998,
+    "longitude": -81.4696299,
+    "rating": 3.9,
+    "ratingCount": 9123,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/955-apopka-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 889-8668",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPR8hf5lmH4cUxG7knZgL2CfOTRaRsIjasz6Zt8fpv_8LpOA637TBxC2QGxEZu5bK6Z3NrvmQmaD0c604CDxImojAEl6fT2JeIlnoEztnVUFr6JKKPM0cXjNC0tK3ZoaFuTET0Iw",
+    "cid": "9560287050940208248",
+    "fid": "0x88e775ffd40d7a05:0x84acf66b960ed478",
+    "placeId": "ChIJBXoN1P9154gReNQOlmv2rIQ"
+}

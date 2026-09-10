@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Westside Veterinary Center",
+    "address": "220 W 83rd St, New York, NY 10024",
+    "latitude": 40.7859906,
+    "longitude": -73.97742029999999,
+    "rating": 4.7,
+    "ratingCount": 802,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://www.westsidevetcenter.com/",
+    "phoneNumber": "(212) 580-1800",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "bookingLinks": [
+        "http://www.westsidevetcenter.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmv6qDxSWMEpPcLeehVyH2iklz6MTTBA4Y8DkyqEUtub7tG_bxRU7DAGWoEPbWONKRYMm9sv-DrK3pWUUMkCiC41-ZId_qshiPrE8k6dfMIRe4jm6tAahFHumvU-huc7hSgv1d9FQ",
+    "cid": "12637345457530687099",
+    "fid": "0x89c25886793f4f5f:0xaf60debcf4034e7b",
+    "placeId": "ChIJX08_eYZYwokRe04D9LzeYK8"
+}

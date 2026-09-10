@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Animal Care Center of Buffalo Grove",
+    "address": "600 McHenry Rd, Buffalo Grove, IL 60089",
+    "latitude": 42.1633469,
+    "longitude": -87.9658436,
+    "rating": 4.8,
+    "ratingCount": 208,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Pet groomer"
+    ],
+    "website": "http://acc-vets.com/",
+    "phoneNumber": "(847) 796-2420",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4sQzsORniXgEOXcucyV0Tp51gcXRYVqhCiBwIX--D0OnqdhF8-eh1JYMtswIiOZ8cktU_N6PbTRz5rKAKGueXC3yNWvwGmf9hKnA929WJ9cWBdFT7G3jMtugrF_lo7HMkDXL-",
+    "cid": "14625865895186478678",
+    "fid": "0x880fbdd3396a7d77:0xcaf9838a5f173656",
+    "placeId": "ChIJd31qOdO9D4gRVjYXX4qD-co"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Carter's Ace Hardware of Eustis",
+    "address": "26 E Orange Ave, Eustis, FL 32726",
+    "latitude": 28.852464299999998,
+    "longitude": -81.68498819999999,
+    "rating": 4.7,
+    "ratingCount": 338,
+    "type": "Hardware store",
+    "types": [
+        "Hardware store",
+        "Electrical supply store",
+        "Garden center",
+        "Home improvement store",
+        "Key duplication service",
+        "Paint store",
+        "Plumbing supply store",
+        "Tool store"
+    ],
+    "website": "https://www.cartersacehardware.com/",
+    "phoneNumber": "(352) 357-2366",
+    "description": "Hardware store stocking household tools, garden supplies, home decor & more.",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–6 PM",
+        "Saturday": "7:30 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntUm3ImdzRbzfCTp9svhrPCUrm4BQLK3_dmHmA4mnxztD3jDR5IQoz5J7lc3lFkLc0hcowTILgE7lYzzMSNgEERZrhy1hwbtTs4tjDpXm1JxPlJs9jWoqOLPI_rdBr_oejyR5szQvTcwMy",
+    "cid": "14047516066759151309",
+    "fid": "0x88e7a331500020ef:0xc2f2cd6f8fc58ecd",
+    "placeId": "ChIJ7yAAUDGj54gRzY7Fj2_N8sI"
+}

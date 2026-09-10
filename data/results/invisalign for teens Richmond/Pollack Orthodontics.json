@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Pollack Orthodontics",
+    "address": "991 Main St #2c, East Hartford, CT 06108",
+    "latitude": 41.771229399999996,
+    "longitude": -72.64292379999999,
+    "rating": 4.8,
+    "ratingCount": 153,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.pollackortho.com/",
+    "phoneNumber": "(860) 289-5159",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TwmVxDKzrHoA6CLlWhBJMA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=122.53908&pitch=0&thumbfov=100",
+    "cid": "12242509493126546815",
+    "fid": "0x89e654746a12b36f:0xa9e621853927c57f",
+    "placeId": "ChIJb7MSanRU5okRf8UnOYUh5qk"
+}

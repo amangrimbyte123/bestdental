@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Tri-County Dental",
+    "address": "9 Tri-Park Way, Appleton, WI 54914",
+    "latitude": 44.2807883,
+    "longitude": -88.4532763,
+    "rating": 4.4,
+    "ratingCount": 264,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://tricountydental.org/",
+    "phoneNumber": "(920) 882-5500",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljmNPmsCmVx90ReLBhy3BZCDvx7w5jZknY2oL2X0kEMYe4KClydBTsKHWCFPAjOOraAgWfndf26QD3lNmL2_SF9FR-Hf17REg_BuFrl4ocCMF0QB31ZfhQm3DO8gkj_yDCbOo",
+    "cid": "6980968929724682523",
+    "fid": "0x8803b64e907c25a7:0x60e162413c47511b",
+    "placeId": "ChIJpyV8kE62A4gRG1FHPEFi4WA"
+}

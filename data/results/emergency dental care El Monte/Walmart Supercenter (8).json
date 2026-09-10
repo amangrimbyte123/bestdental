@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "20910 Frederick Rd, Germantown, MD 20876",
+    "latitude": 39.1987759,
+    "longitude": -77.2525489,
+    "rating": 4,
+    "ratingCount": 8023,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2357-germantown-md/?veh=seo_loc",
+    "phoneNumber": "(301) 515-6700",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0pTq5MYWIZfAbRXAA9nbBDXBmCOozo-JXvGYglBNxK0MU6QEOuo1O3niY9hDAIT84ZHol3Do1V75RAPik1lhaante2pTNq4HKsc7XzFjYGErHtLNEOtePwiROJqwt3kZ5QNsT",
+    "cid": "11680797438588914707",
+    "fid": "0x89b62b887602f71b:0xa21a876204628c13",
+    "placeId": "ChIJG_cCdogrtokRE4xiBGKHGqI"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Park Orthodontics",
+    "address": "4935 Stewart Mill Rd Ste 200, Douglasville, GA 30135",
+    "latitude": 33.7212864,
+    "longitude": -84.73589299999999,
+    "rating": 4.9,
+    "ratingCount": 70,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.drparkortho.com/",
+    "phoneNumber": "(770) 627-3042",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1FNtcx8GPkpknQBjVr-YIGYmWLSgU8shz--nBLFaFh5WecrjitDqyhRRlye_cdpJgS2eHT-QTockyprdu1nQCdk-3G-GnHoO5uNDvHk7nI03Mi2EhxOyeilaRuLVY3xO8IoNm3A",
+    "cid": "10203336663066138381",
+    "fid": "0x88f527a926958bdb:0x8d9988a2adc6d70d",
+    "placeId": "ChIJ24uVJqkn9YgRDdfGraKImY0"
+}

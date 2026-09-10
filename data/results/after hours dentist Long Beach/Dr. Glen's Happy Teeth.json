@@ -1,0 +1,40 @@
+{
+    "position": 4,
+    "title": "Dr. Glen's Happy Teeth",
+    "address": "120 W Park Ave #301, Long Beach, NY 11561",
+    "latitude": 40.5880881,
+    "longitude": -73.6676469,
+    "rating": 4.9,
+    "ratingCount": 195,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.happyteethonline.com/",
+    "phoneNumber": "(516) 517-0331",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "12–8 PM",
+        "Friday": "12–7 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.happyteethonline.com/request-an-appointment.html",
+        "https://nexhealth.info/book/appt/dr-glens-happy-teeth?lid=21733&rwg_token=AE37R_iiteUhUROVaLkNyxmMHF14IbGBO9Qn9RVdVXlpxLf9-2wmzgJ45N4jo2hElzgwV6qiBC8_xrdq5McIZDF5GxLFRNGyhw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlF-xjJj48uA5wBno-a2JXZnKcysyMhBlp7V7hK-wmi00n-dE_mdgQNbGCYigMrNmcBvrG_DSxZi4V8btYA4lPEDWsTz3RCcKe-kKtEXOfdy3fm8BrzocLZnFXebojxb9jChRIS",
+    "cid": "13471232765682758261",
+    "fid": "0x89c26ff71aabeed5:0xbaf36ed3a51fb275",
+    "placeId": "ChIJ1e6rGvdvwokRdbIfpdNu87o"
+}

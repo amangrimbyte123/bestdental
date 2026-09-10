@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Kiawah Village Dentistry",
+    "address": "154 Gardners Cir, Johns Island, SC 29455",
+    "latitude": 32.6079516,
+    "longitude": -80.14771929999999,
+    "rating": 4.9,
+    "ratingCount": 30,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.kiawahvillagedentistry.com/",
+    "phoneNumber": "(843) 768-8376",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM",
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/4001/index.html#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm07oNHBBM0XYea3bPEfN7nPP1nSLt8ZTBwsRHNQHlehlaz1WI7YyRstXX7bmqajZNUZPlgijcJoDFTgcc4qOJH5dz7zW6FMJGHy3zEF2zLGso_gkuMMXUv_n0BrbMgdTgAHiBZxg",
+    "cid": "14403927625812585603",
+    "fid": "0x88fe795c404a3b85:0xc7e507dc42feac83",
+    "placeId": "ChIJhTtKQFx5_ogRg6z-QtwH5cc"
+}

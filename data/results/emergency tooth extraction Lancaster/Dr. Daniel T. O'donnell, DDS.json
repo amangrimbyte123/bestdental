@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Dr. Daniel T. O'donnell, DDS",
+    "address": "230 Harrisburg Pike #5, Lancaster, PA 17603",
+    "latitude": 40.0461654,
+    "longitude": -76.3112992,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(717) 293-2784",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=H6x-xtHFmaCy2uQBu1cH8g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=0.056600805&pitch=0&thumbfov=100",
+    "cid": "7867323501283185796",
+    "fid": "0x89c6248c75b80017:0x6d2e590aa3111484",
+    "placeId": "ChIJFwC4dYwkxokRhBQRowpZLm0"
+}

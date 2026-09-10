@@ -1,0 +1,29 @@
+{
+    "position": 19,
+    "title": "Indiana University School of Dentistry",
+    "address": "1121 W Michigan St, Indianapolis, IN 46202",
+    "latitude": 39.7740035,
+    "longitude": -86.1799928,
+    "rating": 4.3,
+    "ratingCount": 383,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental school"
+    ],
+    "website": "https://www.dentistry.iu.edu/",
+    "phoneNumber": "(317) 274-7433",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVZn9u8lOmduN_7CeLMUHbKooDW5ohsOifkkg7kEzYvxmzu4ON8q7eNc4jfAL0ye2BpRdzHwFHAUE7_LQVzkSoKc2FZZM9w2U9WnGRHDl7v0Buf4HF_Wvt3Y7iypHKLjqJwvxb",
+    "cid": "1152241034999485213",
+    "fid": "0x886b5749fbd887c7:0xffd951dd2c5d31d",
+    "placeId": "ChIJx4fY-0lXa4gRHdPF0h2V_Q8"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Iowa City VA hospital",
+    "address": "601 US-6 W, Iowa City, IA 52246",
+    "latitude": 41.6636987,
+    "longitude": -91.547688,
+    "rating": 4,
+    "ratingCount": 165,
+    "type": "Veterans hospital",
+    "types": [
+        "Veterans hospital"
+    ],
+    "website": "https://www.va.gov/iowa-city-health-care/",
+    "phoneNumber": "(319) 338-0581",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVrL-eViqaNYAEeG8-cM00lG2LWKV9tet7S7CrLkkC6g4CtDbt5DgSDFVFXzn85SvVxkplYKUELEmMd9G0Wzaqb6aUfluBDuQIgRkY5_eVXIdGi7p5-vMwk3hiIUJ8g1VNXNV69g",
+    "cid": "14008428026244269285",
+    "fid": "0x87e44181dd7a561d:0xc267ef11edea84e5",
+    "placeId": "ChIJHVZ63YFB5IcR5YTq7RHvZ8I"
+}

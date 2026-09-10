@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "2101 Blair Mill Rd, Willow Grove, PA 19090",
+    "latitude": 40.158458599999996,
+    "longitude": -75.139397,
+    "rating": 3.8,
+    "ratingCount": 7480,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3564-willow-grove-pa/?veh=seo_loc",
+    "phoneNumber": "(215) 830-8370",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9TGwakGTIUGNidFFNIvyJb7Gt0mUhzlNrVWo71izUbakj3NGjh24v8GWJyus9jWanx-54Uq8X8jfQbL_-atFA95CZZMLmK_YLtIlWannQDasqsoiIRrM-1skmIp-2VcdoksE_cA",
+    "cid": "5066672978232041876",
+    "fid": "0x89c6afe3a9e25051:0x4650703ab4976194",
+    "placeId": "ChIJUVDiqeOvxokRlGGXtDpwUEY"
+}

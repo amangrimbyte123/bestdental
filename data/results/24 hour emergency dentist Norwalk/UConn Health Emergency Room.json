@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "UConn Health Emergency Room",
+    "address": "263 Farmington Ave, Farmington, CT 06030",
+    "latitude": 41.7317458,
+    "longitude": -72.7919076,
+    "rating": 2.4,
+    "ratingCount": 153,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.uconnhealth.org/urgent-emergency/emergency-medical",
+    "phoneNumber": "(860) 679-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkitOO_Ok7nHZmB6Vu2yPdEUfWOQIfnnUvSUh4l9qM4Xf3XqcTIBEJ7szUneisRXeAKVXPZKUEpxzh-Houh7y8LlZw7TZaw3zGOkip4N3t5MGrBqgoJEYcm4mOPm_rD2EgWXrGM",
+    "cid": "10074632508580362050",
+    "fid": "0x89e7ad2610184e1b:0x8bd048e38c88f742",
+    "placeId": "ChIJG04YECat54kRQveIjONI0Is"
+}

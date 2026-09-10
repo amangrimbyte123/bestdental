@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Meijer",
+    "address": "9200 S Western Ave, Evergreen Park, IL 60805",
+    "latitude": 41.7247519,
+    "longitude": -87.68505019999999,
+    "rating": 4.3,
+    "ratingCount": 3667,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Garden center",
+        "Grocery store",
+        "Home goods store",
+        "Pet supply store",
+        "Produce market",
+        "Sporting goods store"
+    ],
+    "website": "https://www.meijer.com/shopping/store-locator/265.html?cmpid=LM:Web::::05112021::GoogleGrocery",
+    "phoneNumber": "(708) 499-8100",
+    "description": "Chain retailer featuring brand-name groceries plus apparel, electronics & more.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEuElS6qAlPQeeFbc9HUzZ_0Gq7k7qwmslCDfIXXpLY_-t7VhUujGLL9skylA5UFKEwDN-3rYDcFh6jPB7hNfII_feVsZp28mWiX9_B02sb3TqBdTeSFNB3noL5SIyFU_z6Qdz-w",
+    "cid": "7448161142368723544",
+    "fid": "0x880e254456ae95d3:0x675d2f18d0c16258",
+    "placeId": "ChIJ05WuVkQlDogRWGLB0BgvXWc"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Urgent Care Dentist",
+    "address": "757 Goodwin St, East Hartford, CT 06108",
+    "latitude": 41.7868122,
+    "longitude": -72.59755249999999,
+    "rating": 3,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(860) 903-8604",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8 AM–4 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxKMjwOGkZj6ZDyAMN3s7GO2v5PtaMLagKENC-T0pQGkTm1LW1UqtXr1ggaigiIWNJzSCrynmqJ0DLuXS7FH5q2KqlcixJNzafsJAiJAigtXOiLWn3e4vZQEBFs333YqdM-rNN",
+    "cid": "2424797997934904709",
+    "fid": "0x89e657425a013e0f:0x21a69cee96fd0585",
+    "placeId": "ChIJDz4BWkJX5okRhQX9lu6cpiE"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Kroger",
+    "address": "100 Forest Park Plaza, Brazil, IN 47834",
+    "latitude": 39.5247569,
+    "longitude": -87.1147226,
+    "rating": 4,
+    "ratingCount": 243,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/in/brazil/forest-park-plaza/021/00248?cid=loc_02100248_gmb",
+    "phoneNumber": "(812) 446-2231",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmHsewngYKJynEpcU_Ohof6xi_NXkvHdsMCt4YPGDQLq-KzNk39x8wi2DDezmXh5kbuTz3uslwPzHrAXu2ouwYIGWcLnsnKqMuhwfojQtdeaA3xWzF2iXiFB_lIhmcga6dLwa_",
+    "cid": "9240376023513793723",
+    "fid": "0x886d1130c172d35d:0x803c6909289384bb",
+    "placeId": "ChIJXdNywTARbYgRu4STKAlpPIA"
+}

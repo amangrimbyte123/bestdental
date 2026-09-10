@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Dental Associates",
+    "address": "1645 Grand Concourse, Bronx, NY 10452",
+    "latitude": 40.843779999999995,
+    "longitude": -73.912222,
+    "rating": 3.9,
+    "ratingCount": 64,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "http://www.distinguishedsmile.com/",
+    "phoneNumber": "(718) 299-7012",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl75oKlR9TvPUWHK0asOWltT7MF-VX-czazb3NALWNirQ18f-91NnHCr005CdUdIjxwponoFKDEsZt6Il4a1VGI-k2RfBrJJke0XmF04PBUOkXusDOeZPE-0-LjV_qNjFJkcJOW",
+    "cid": "4229918117442204416",
+    "fid": "0x89c2f46aaa6e4735:0x3ab3b01de321b300",
+    "placeId": "ChIJNUduqmr0wokRALMh4x2wszo"
+}

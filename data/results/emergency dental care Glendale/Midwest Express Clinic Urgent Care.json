@@ -1,0 +1,41 @@
+{
+    "position": 18,
+    "title": "Midwest Express Clinic Urgent Care",
+    "address": "2601 W North Ave, Melrose Park, IL 60160",
+    "latitude": 41.9083612,
+    "longitude": -87.8673336,
+    "rating": 4.8,
+    "ratingCount": 954,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Blood testing service",
+        "Child health care center",
+        "Doctor",
+        "Drug testing service",
+        "Medical clinic",
+        "Women's health clinic",
+        "STD clinic",
+        "STD testing service",
+        "Walk-in clinic"
+    ],
+    "website": "https://midwestexpressclinic.com/locations/melrose-park-il/",
+    "phoneNumber": "(708) 345-8968",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "8 AM–6 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://midwestexpressclinic.com/appointment/?hospital_id=7792",
+        "https://clockwisemd.com/hospitals/7792/visits/intake_redirect?rwg_token=AE37R_j0EWsZuieS64rDKTKkCDUHe8Q8LXA9szy8L3-GMF-_mMa1YxuqlewopEgLC_ygMLnEL8uQdhNLYimLitTqBUJHgjJ0SsIhQix3Pe5erAOGeXmMqxY%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkMnka1PmlRCmefP2XaCgtiZUOEPGItimADIfHpJqjk781tD-lhpTqzZo49gasZQEbJyuhpdPYJKyPTxI-BtK1DYY1SCcE8Nn6l6KD5opRhzjBlEIBNNuReCT2-Vbl3xP-JuFg",
+    "cid": "880962348558938625",
+    "fid": "0x880fb5612e95e621:0xc39ce96a6597201",
+    "placeId": "ChIJIeaVLmG1D4gRAXJZppbOOQw"
+}

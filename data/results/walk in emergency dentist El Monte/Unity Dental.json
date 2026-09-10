@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Unity Dental",
+    "address": "4172 Washington St, Roslindale, MA 02131",
+    "latitude": 42.287710399999995,
+    "longitude": -71.12661729999999,
+    "rating": 4.9,
+    "ratingCount": 218,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.myunitydental.com/",
+    "phoneNumber": "(617) 313-7123",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnelhpYJA0i0vvikYqWxMr8ppf48UrTD8ux76to_L5q2ex4KYI78ZHVtZXrqmVL84G6Gpwr4FoliHXux46fg8CdJtcLMw3G5WFfUTSWK2kqDlflQFF3dBrKFYan0j7-Gxkv3uEW",
+    "cid": "16317777689819568423",
+    "fid": "0x89e37fda0188f6c5:0xe274645a857d5927",
+    "placeId": "ChIJxfaIAdp_44kRJ1l9hVpkdOI"
+}

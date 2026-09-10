@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Beachstone Dental",
+    "address": "230 Erie St S, Leamington, ON N8H 5J6, Canada",
+    "latitude": 42.041224799999995,
+    "longitude": -82.6002829,
+    "rating": 5,
+    "ratingCount": 147,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://beachstonedental.com/",
+    "phoneNumber": "+1 519-398-0826",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPL6C5sogRuG-_C1JYYXbZaKVOMW1ZTf9CqRVt-2j81CyqlQ9MWxbpC6dLT0l8VRJ3FQ0YWNVVjN-iKqivri-UKd4zHX8K_iEyX6DQjnfaNVfNoK6xO7pRR8sJX4SaUIyq2ymVRg",
+    "cid": "7624037783821350346",
+    "fid": "0x883ac16b74c765d3:0x69ce05f872d3f5ca",
+    "placeId": "ChIJ02XHdGvBOogRyvXTcvgFzmk"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "1090 S Main St, Kernersville, NC 27284",
+    "latitude": 36.1101897,
+    "longitude": -80.0994087,
+    "rating": 4.3,
+    "ratingCount": 685,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/kernersville/2134",
+    "phoneNumber": "(336) 992-1680",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8dqAbq-QYuc6qPlJL9ohvQvGmiGC8dCM_6SZYiaHHnsl5Gzhrcg4CpzqAmfTGcgd_vLPdgUj-wk5uQSIE2F8__0_m_H6EvTX2jVvqe0gsZBRvAqVPRMDM3whxaAk2aGfJ_YyD",
+    "cid": "349390249733273737",
+    "fid": "0x8853a9fe36118833:0x4d94894bb563889",
+    "placeId": "ChIJM4gRNv6pU4gRiThWu5RI2QQ"
+}

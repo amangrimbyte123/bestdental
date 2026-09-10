@@ -1,0 +1,40 @@
+{
+    "position": 9,
+    "title": "AsoDent Clinica Dental",
+    "address": "Ferretería El Pipiolo, Plaza Víquez, 9°55'17.6\"N 84°04'W Calle 6 200 sur y 150 oeste de la antigua, San José, Costa Rica",
+    "latitude": 9.9214688,
+    "longitude": -84.0736977,
+    "rating": 4.8,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Dental clinic",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.asodent.org/",
+    "phoneNumber": "+506 2221 7000",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "7 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send/?phone=50687183000&text&type=phone_number&app_absent=0"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcOtV0I6rq7e0UAF9gYCu2-WuwQapNXWqwDXGhySAOWwqKdNbbL1Bh81_HIADqxgz0piaoXT294_c2L4gwq2PPhQweDGo3t2zvsz8xNy4wbckuJqmo506EKHyo3RmmZ4pOI5jviVZqr28H",
+    "cid": "6009796776761801554",
+    "fid": "0x8fa0e36c19db8dc1:0x53671653c32cbb52",
+    "placeId": "ChIJwY3bGWzjoI8RUrssw1MWZ1M"
+}

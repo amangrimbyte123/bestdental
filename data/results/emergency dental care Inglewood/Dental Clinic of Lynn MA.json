@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Dental Clinic of Lynn MA",
+    "address": "13 Andrew St, Lynn, MA 01901",
+    "latitude": 42.463882999999996,
+    "longitude": -70.9479668,
+    "rating": 3,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(914) 614-4873",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "Closed",
+        "Monday": "6 AM–10 PM"
+    },
+    "cid": "16075797104896491302",
+    "fid": "0x89e36d2561a9d1e9:0xdf18b44b2e9bbf26",
+    "placeId": "ChIJ6dGpYSVt44kRJr-bLku0GN8"
+}

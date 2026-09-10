@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Centerville Family Dental",
+    "address": "803 Estelle Dr, Lancaster, PA 17601",
+    "latitude": 40.053953299999996,
+    "longitude": -76.3960784,
+    "rating": 4.3,
+    "ratingCount": 59,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.cenfamdental.com/",
+    "phoneNumber": "(717) 898-9099",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HrKTJ2mjhZbRNKOo3mOlog&cb_client=search.gws-prod.gps&w=80&h=92&yaw=208.87694&pitch=0&thumbfov=100",
+    "cid": "4290139441973254482",
+    "fid": "0x89c626c2f2dea873:0x3b89a317a3b55952",
+    "placeId": "ChIJc6je8sImxokRUlm1oxejiTs"
+}

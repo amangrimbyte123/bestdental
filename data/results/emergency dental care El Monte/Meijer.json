@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Meijer",
+    "address": "3600 Portage Rd, South Bend, IN 46628",
+    "latitude": 41.726237499999996,
+    "longitude": -86.2857128,
+    "rating": 4.1,
+    "ratingCount": 3879,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Garden center",
+        "Grocery store",
+        "Home goods store",
+        "Pet supply store",
+        "Produce market",
+        "Sporting goods store"
+    ],
+    "website": "https://www.meijer.com/shopping/store-locator/120.html?cmpid=LM:Web::::05112021::GoogleGrocery",
+    "phoneNumber": "(574) 273-3400",
+    "description": "Chain retailer featuring brand-name groceries plus apparel, electronics & more.",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl83BECz7evx32_ll4ZmJ-kiJ_LeYjV6Jy3R5kPXXL_NX-OqdR0e5Siogpk28RBajqigsM3VrDcrIzl1lviLkVtHb2d2mHNvC1lq2ueGptmFpPuMUrjvlcMBMt0Ts3KCdtvZnQR",
+    "cid": "6782644514384475471",
+    "fid": "0x88112d11e63eff9d:0x5e20cb3ff5a3754f",
+    "placeId": "ChIJnf8-5hEtEYgRT3Wj9T_LIF4"
+}

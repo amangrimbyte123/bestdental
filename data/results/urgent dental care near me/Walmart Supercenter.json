@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1101 Branson Hills Pkwy, Branson, MO 65616",
+    "latitude": 36.6699439,
+    "longitude": -93.2297689,
+    "rating": 3.9,
+    "ratingCount": 6932,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4381-branson-mo/?veh=seo_loc",
+    "phoneNumber": "(417) 334-2137",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8xnnK5N_PHgGest1BsN_UlINMjKpOi_JV_wesYydQzhJ_Un9GWC_snMG98aS4Jnh7tTUfKLvarI7sjm0eGDQm-Hjo-u-M7-WcaeZdW4ZsbnE-QkjSKgvosvE1KFOch_CQu1Q",
+    "cid": "1481240041802801275",
+    "fid": "0x87cf04e97fd9ed79:0x148e6bf856bda07b",
+    "placeId": "ChIJee3Zf-kEz4cRe6C9VvhrjhQ"
+}

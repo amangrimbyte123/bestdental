@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart",
+    "address": "2050 W 76 Country Blvd, Branson, MO 65616",
+    "latitude": 36.6389801,
+    "longitude": -93.259777,
+    "rating": 3.8,
+    "ratingCount": 11008,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/32-branson-mo?veh=seo_loc",
+    "phoneNumber": "(417) 334-5005",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnx4tJj2e9x7Z07WhN0Dpk2aD4CQuddsy4UzCBcom7RAE3JiEUplJSyWHTlwTVL0kb-tsCVWIhZ1Ewqwlf5WRjcCDG5llu4xRSFOZpT7XukRXZCU-7EGdo4qRXUI1hAf9lqtRnp",
+    "cid": "1508858868705665116",
+    "fid": "0x87cf1cad614a25e7:0x14f08b259566205c",
+    "placeId": "ChIJ5yVKYa0cz4cRXCBmlSWL8BQ"
+}

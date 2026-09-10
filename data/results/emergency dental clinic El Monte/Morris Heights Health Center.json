@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Morris Heights Health Center",
+    "address": "85 W Burnside Ave, Bronx, NY 10453",
+    "latitude": 40.854780999999996,
+    "longitude": -73.9100666,
+    "rating": 3.1,
+    "ratingCount": 211,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Community health center",
+        "Medical Center",
+        "Family planning center",
+        "Family practice physician",
+        "Medical laboratory",
+        "Nutritionist",
+        "Pediatrician"
+    ],
+    "website": "https://www.mhhc.org/",
+    "phoneNumber": "(718) 716-4400",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mhhc.jotform.com/252238291739060"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkuEGGbPjdLJNM3FTsQ_TgmsrW9i-W18vtl-hWiwf6-OOP-9bM7YIPp5tXqQBuTP3bUSgEpUbSzC5c6G-XRlvldiMHpTzRfvGb-lykv4Tjdvl33KGZQMnZjL7t_-INkVzv4MXGUfw",
+    "cid": "13390369086248022341",
+    "fid": "0x89c2f472f2d2dd1d:0xb9d425bd1d2f7145",
+    "placeId": "ChIJHd3S8nL0wokRRXEvHb0l1Lk"
+}

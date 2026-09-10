@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "McDonald's",
+    "address": "5904 S Lindbergh Blvd, St. Louis, MO 63123",
+    "latitude": 38.5220026,
+    "longitude": -90.34638849999999,
+    "rating": 3.1,
+    "ratingCount": 1855,
+    "priceLevel": "$10–20",
+    "type": "Fast food restaurant",
+    "types": [
+        "Fast food restaurant",
+        "Breakfast restaurant",
+        "Coffee shop",
+        "Hamburger restaurant",
+        "Restaurant",
+        "Sandwich shop"
+    ],
+    "website": "https://www.mcdonalds.com/us/en-us/location/MO/ST-LOUIS/5904-S-LINDBERGH-BLVD/3561.html?cid=RF:YXT:GMB::Clicks",
+    "phoneNumber": "(314) 487-3548",
+    "description": "Classic, long-running fast-food chain known for its burgers & fries.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBA74sbRt3Ueyf3DfYt0lIfpCLhoZM-3Kibog_mUBhqVhPq_cQXTypXXZOQTOINJczYYgL0FjHEnXIAi810HwZYTicKOm3SUSl2hfb1NFmXk6o9K7nf_jXW8nmW78Vc8YH0cRYcg",
+    "cid": "7339597244754064369",
+    "fid": "0x87d8c8fcb180a327:0x65db7ccea80073f1",
+    "placeId": "ChIJJ6OAsfzI2IcR8XMAqM5822U"
+}

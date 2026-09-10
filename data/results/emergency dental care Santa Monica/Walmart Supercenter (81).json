@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "2610 N Prospect Ave, Champaign, IL 61822",
+    "latitude": 40.1472094,
+    "longitude": -88.25493999999999,
+    "rating": 3.8,
+    "ratingCount": 5019,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1734-champaign-il/?veh=seo_loc",
+    "phoneNumber": "(217) 352-0700",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpp0_0YfqFQ8_bSrhKRvucWqkI4qu9ENaQdkBzTqI80Z9QkvIOL5nlsrsa2LtFAQHLag-hvLLaeGFmJwcb4xP-9VL2CO3Ckbr9mSvXj5EVhQ8igAfphgZanayP_LSnScTIGnA8",
+    "cid": "14315203442718378960",
+    "fid": "0x880cd1253168952b:0xc6a9d1af9aad8bd0",
+    "placeId": "ChIJK5VoMSXRDIgR0Iutmq_RqcY"
+}

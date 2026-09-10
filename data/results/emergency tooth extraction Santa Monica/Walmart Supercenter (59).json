@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "9300 NW 77th Ave, Hialeah, FL 33016",
+    "latitude": 25.8583955,
+    "longitude": -80.3256627,
+    "rating": 4.3,
+    "ratingCount": 15406,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2814-hialeah-fl/?veh=seo_loc",
+    "phoneNumber": "(305) 819-0672",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9xU_AipjwYQdOwBEh2Xzo2zH3N2P20dvADcoR72ckCqJTJC2MlQfw-dPORQ2voNlKjJ076Uu_m4AXTRfQkyyT_WbuT1cJ_xEDe8IrjInTE7zRB7QcWUPsXE0gFbely3FvpN8c",
+    "cid": "16109601139963854580",
+    "fid": "0x88d9bbaa6bfd6187:0xdf90cce26cc5fef4",
+    "placeId": "ChIJh2H9a6q72YgR9P7FbOLMkN8"
+}

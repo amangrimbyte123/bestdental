@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Day Kimball Healthcare",
+    "address": "320 Pomfret St, Putnam, CT 06260",
+    "latitude": 41.9063631,
+    "longitude": -71.9138024,
+    "rating": 2.3,
+    "ratingCount": 225,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Home health care service",
+        "Hospital department",
+        "Medical laboratory",
+        "Oncologist",
+        "Psychiatrist"
+    ],
+    "website": "http://www.daykimball.org/",
+    "phoneNumber": "(860) 928-6541",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtPa4VIJ5uQ4DmTF3b3QV4buTmQNr65TVdDs6DdgohTxYHOx4cJmXl9BduscnV1ie_9wgp8YjitOsnn263K3B3q98UGqA2KnQFHdsdjbwnYhLDhID8tsAeZhMlMWYh9A71vYtZ",
+    "cid": "17449563523321349367",
+    "fid": "0x89e427b0f165ff5b:0xf2294d929d2ec4f7",
+    "placeId": "ChIJW_9l8bAn5IkR98QunZJNKfI"
+}

@@ -1,0 +1,25 @@
+{
+    "position": 4,
+    "title": "Big Smiles Orthodontics",
+    "latitude": 41.2226005,
+    "longitude": -73.05075,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Service establishment"
+    ],
+    "website": "https://bigsmilesct.com/",
+    "phoneNumber": "(203) 433-5439",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "cid": "9194848013911012945",
+    "fid": "0x20ae5243f9ec9a3:0x7f9aa98d60df3651",
+    "placeId": "ChIJo8mePyTlCgIRUTbfYI2pmn8"
+}

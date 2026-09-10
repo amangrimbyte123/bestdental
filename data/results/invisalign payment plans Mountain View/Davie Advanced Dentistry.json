@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Davie Advanced Dentistry",
+    "address": "4757 S University Dr, Davie, FL 33328",
+    "latitude": 26.0626379,
+    "longitude": -80.2526967,
+    "rating": 4.9,
+    "ratingCount": 240,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "http://www.davieadvanceddentistry.com/",
+    "phoneNumber": "(954) 434-3331",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.davieadvanceddentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKuXku9WBcEtXh9gAaf6sFD9QT-RKC3VdV8nutNpyLbtdEcPX0NUdHCbfLxBw2nQ-bsCohzRhvSaJFJgMArqWpqDccFF4Rvk_o4Lv3weugMFpyZ7nDYgyDCGjNiWXH-a1nAY2jfD-6jTgP",
+    "cid": "5202644959819128763",
+    "fid": "0x88d9a8404d78a54f:0x48338206b27edfbb",
+    "placeId": "ChIJT6V4TUCo2YgRu99-sgaCM0g"
+}

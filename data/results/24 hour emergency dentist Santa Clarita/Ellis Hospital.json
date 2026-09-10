@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Ellis Hospital",
+    "address": "1101 Nott St, Schenectady, NY 12308",
+    "latitude": 42.8201106,
+    "longitude": -73.9160048,
+    "rating": 2.1,
+    "ratingCount": 676,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.ellismedicine.org/",
+    "phoneNumber": "(518) 243-4000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmDJ5ODg2a0e91aBQq0EYrl4P-2D6BdT4C9A4nH9x9r1CAmxx9ggbyDe-ezbvFs1ku1_0PR5wt4QkxwxbkR8xw-FwOxxMtjr5KFtBVh3V1j8pAvZjnXWuRw0xTAwIfTqaPx8j-bQ",
+    "cid": "8293728959417955743",
+    "fid": "0x89de6dea6dc77a11:0x73193e8be97a359f",
+    "placeId": "ChIJEXrHbept3okRnzV66Ys-GXM"
+}

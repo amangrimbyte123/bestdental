@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "The Home Depot",
+    "address": "4060 W 95th St, Oak Lawn, IL 60453",
+    "latitude": 41.7222626,
+    "longitude": -87.724336,
+    "rating": 4.2,
+    "ratingCount": 2238,
+    "type": "Home improvement store",
+    "types": [
+        "Home improvement store",
+        "Appliance store",
+        "Bathroom supply store",
+        "Flooring store",
+        "Garden center",
+        "Hardware store",
+        "Kitchen supply store",
+        "Lumber store",
+        "Paint store",
+        "Tool store"
+    ],
+    "website": "https://www.homedepot.com/l/Oak-Lawn/IL/Oak-Lawn/60453/1955?emt=MSGoogleMaps",
+    "phoneNumber": "(708) 423-3126",
+    "description": "Chain home improvement retailer for tools, appliances & other products (some offer truck rentals).",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmS9Ae4DA09Pt0OVys5pnGJO702YjDLe-28GlJbafKBKmcP_63DE5p3hiVM1oOjwzDdFaaTGhAFTIeB3goTNoCRp_OXI8wSR9-vBjE_bf7WiFuQlnYHR6gzbZBctsBBsYFwutaKA",
+    "cid": "6455228146797336835",
+    "fid": "0x880e3a93749ef675:0x599593cc59f55903",
+    "placeId": "ChIJdfaedJM6DogRA1n1WcyTlVk"
+}

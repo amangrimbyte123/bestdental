@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "3475 Pkwy Village Ct, Winston-Salem, NC 27127",
+    "latitude": 36.0273864,
+    "longitude": -80.2626318,
+    "rating": 4,
+    "ratingCount": 6247,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Hypermarket",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3626-winston-salem-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 771-1011",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4JDYtdve0JJPIp_Dx0pHK9dBpEBuv5qBPt5n9W3JFYxWNGcn4e1VAddbABussXcV2djJlw90ySn2eGCpcUlgasid4QnqfkJ-6uLI38opQVArtKDmhtZujA07RzqN1NJg5rpQ",
+    "cid": "15310447718949939126",
+    "fid": "0x8853a544e1c8c6b1:0xd479a315083367b6",
+    "placeId": "ChIJscbI4USlU4gRtmczCBWjedQ"
+}

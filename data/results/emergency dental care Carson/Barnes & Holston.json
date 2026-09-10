@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Barnes & Holston",
+    "address": "5 Caulk Ln, Easton, MD 21601",
+    "latitude": 38.765689699999996,
+    "longitude": -76.0682612,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.eastonmarylanddental.com/",
+    "phoneNumber": "(410) 822-4106",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwEkiMd2xU_kgkXRsu3Eqa--cpJl0ZoMchdCMKiacGp44Qk_DIuGzAAHs9Ohuq2rEcXkZugeqXHs3-q2ATS2is4Id4_ZEnc8G6MY0I_dE0-BuOMO6J6GPTQ9UyETN276vmK7LZXuE_DnQq",
+    "cid": "9002285488495284783",
+    "fid": "0x89b8408e8289df4d:0x7cee8af4a46a522f",
+    "placeId": "ChIJTd-Jgo5AuIkRL1JqpPSK7nw"
+}

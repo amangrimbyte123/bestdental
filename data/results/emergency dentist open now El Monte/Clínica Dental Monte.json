@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Clínica Dental Monte",
+    "address": "C. Padre Anchieta, 2, 1º, 35310 Monte Lentiscal, Las Palmas, Spain",
+    "latitude": 28.047735799999998,
+    "longitude": -15.472752,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.dentalmonte.com/",
+    "phoneNumber": "+34 928 35 17 06",
+    "openingHours": {
+        "Tuesday": "10 AM–3 PM",
+        "Wednesday": "3–8 PM",
+        "Thursday": "3–8 PM",
+        "Friday": "10 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "3–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpAj0n4k5U1rr-t7pEMt_oB5BLLnvZI1zhHJ-iTmk9hq2NnDA_D65ZbZ4_D5sWACWRmZ1sAzZUA1pwCvrHj2u7uMehnwHuGg9sii1r3ToA8L438XqcwMIOebknv0MTynxYNkghzg",
+    "cid": "1865707558558547558",
+    "fid": "0xc409681b8c44dbd:0x19e45323baa4be66",
+    "placeId": "ChIJvU3EuIGWQAwRZr6kuiNT5Bk"
+}

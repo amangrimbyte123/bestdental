@@ -1,0 +1,40 @@
+{
+    "position": 6,
+    "title": "Midlothian Dental Center",
+    "address": "14431 Sommerville Ct Unit A, Midlothian, VA 23113",
+    "latitude": 37.5086637,
+    "longitude": -77.6761594,
+    "rating": 4.9,
+    "ratingCount": 2730,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.midlothiandentalcenter.com/",
+    "phoneNumber": "(804) 794-4588",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.midlothiandentalcenter.com/contact#contact-form/?utm_source=GBEprompt",
+        "https://schedule.jarvisanalytics.com/frame/midlothian-dental-center?location_id=10492&rwg_token=AE37R_gbsDBvnjMdx5hj82CQAhsnUa0riWl-fBJfLhunlJVELHiz_xQ48n2OTU_IhoHVsziX1seUQdfOYre8jLXfqqtDiDC_Sw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRuYMG-HmmrnRf3juGm6_4EzrPMVq_0bg3nFlXhKEUiAtqvppkVYVAuyNuDu6WyjVjtWn8jUi85T_r5M7m71TTcO08BbgnxBiJVWx6oF-3V9PnPa3vIzylVwKlNlUOhYI7DaIskaSanfHl",
+    "cid": "6248367895686994930",
+    "fid": "0x89b16e187e11148d:0x56b6a97ef060dbf2",
+    "placeId": "ChIJjRQRfhhusYkR8ttg8H6ptlY"
+}

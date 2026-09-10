@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Harborside Dental",
+    "address": "319 Whittier Hwy #3, Center Harbor, NH 03226",
+    "latitude": 43.7093833,
+    "longitude": -71.4612688,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.drtaoka.com/",
+    "phoneNumber": "(603) 253-8700",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=eIeQPYgFJP5yyDcTZzOy_w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=95.36892&pitch=0&thumbfov=100",
+    "cid": "5462951904355701391",
+    "fid": "0x4cb340c5d53e6323:0x4bd04dd0242a528f",
+    "placeId": "ChIJI2M-1cVAs0wRj1IqJNBN0Es"
+}

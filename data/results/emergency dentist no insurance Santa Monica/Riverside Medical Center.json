@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Riverside Medical Center",
+    "address": "1900 Main St, Franklinton, LA 70438",
+    "latitude": 30.834154599999998,
+    "longitude": -90.1529984,
+    "rating": 2.6,
+    "ratingCount": 49,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "https://www.rmchospital.com/",
+    "phoneNumber": "(985) 839-4431",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkU0iuVraJvGK3CAL1gOmWjxbiviBiougK-eDs4o9snwvjxV17uvuAXmXa0oThqtIHWswubunze3cQ23nwsscxjGFTstLnerZ7B3QEMc8yhvK1fDTH8SsueUzO85BoeALiXnIg",
+    "cid": "11322312639145734095",
+    "fid": "0x8627776300aa40e9:0x9d20ef5b6c326fcf",
+    "placeId": "ChIJ6UCqAGN3J4YRz28ybFvvIJ0"
+}

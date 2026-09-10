@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Amida Care",
+    "address": "234 W 35th St, New York, NY 10122",
+    "latitude": 40.7520278,
+    "longitude": -73.9915664,
+    "rating": 4.3,
+    "ratingCount": 24,
+    "type": "Health insurance agency",
+    "types": [
+        "Health insurance agency"
+    ],
+    "website": "https://www.amidacareny.org/",
+    "phoneNumber": "(646) 757-7000",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfVOlzXH4gPd9Xp4S3QweRIf4yHPPxP9cy42V7EkL_3OlmeJN-8m9bFGm0G4ZOaZcF-G2o8K9xWYinIElHb8ehLyTa4luTrAkucb2868Qx3WoTN39S46Z_8pSgg1ngK6OY-2ip",
+    "cid": "6644234562917734101",
+    "fid": "0x89c259add332e3e9:0x5c351021df1596d5",
+    "placeId": "ChIJ6eMy061ZwokR1ZYV3yEQNVw"
+}

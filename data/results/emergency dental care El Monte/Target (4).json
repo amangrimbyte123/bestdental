@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "3938 Midway Rd, Goshen, IN 46526",
+    "latitude": 41.621927799999995,
+    "longitude": -85.9058349,
+    "rating": 4.1,
+    "ratingCount": 525,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/goshen/1446",
+    "phoneNumber": "(574) 875-6400",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmP7G2dhSwSKT0VjDK53LJEIMqQ5SFWQV4s13b3mP2qK6AZp9i-IYGypwKreJufFea8LO2V4tmWpJUu06uHWSbo0HbCRwdJSIcjWtrMU9_qX-G8_UvpZnwgHyeubo4v49e9YXTesuA54uHS",
+    "cid": "14840336388911784027",
+    "fid": "0x8816e993c2798fc9:0xcdf377517863e05b",
+    "placeId": "ChIJyY95wpPpFogRW-BjeFF3880"
+}

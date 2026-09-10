@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Newark Community Health Centers",
+    "address": "101 Ludlow St #121, Newark, NJ 07114",
+    "latitude": 40.6894829,
+    "longitude": -74.2058303,
+    "rating": 3.9,
+    "ratingCount": 326,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Community health center"
+    ],
+    "website": "http://www.nchcfqhc.org/",
+    "phoneNumber": "(800) 994-6242",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllPf44qyv4PSvqoJAcqrimBZ5NJNX2tL4LHRnu0Ox-ekVw6P_59erEyRSDOvaB_S2P-DPeRwD0i-6ryS2nyteCJsHE9kYiGYQIEaZ6FkKcebzap9MExdHo7eYf6CPpAn17zKCS",
+    "cid": "2784775188401098936",
+    "fid": "0x89c252c7ce544bab:0x26a582478bf810b8",
+    "placeId": "ChIJq0tUzsdSwokRuBD4i0eCpSY"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Target",
+    "address": "50 Spring Valley Market Pl, Spring Valley, NY 10977",
+    "latitude": 41.104702599999996,
+    "longitude": -74.0224842,
+    "rating": 3.9,
+    "ratingCount": 1102,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/spring-valley/1808",
+    "phoneNumber": "(845) 371-5013",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn42Ok6T9DbebPggFCxmNN1KTF5k1X1v7l6u0sdSOGNmUtTgmRTAMuGBXGbyEHoB45OqlwZQEiyjlbIUrcN8wUaS8rZatNYxlUE73i1uhwBSCzuHlk9sSO9sKFumXeXTJJMWsFXSg",
+    "cid": "10039434802974664850",
+    "fid": "0x89c2e7e29e6bf42d:0x8b533cc318ffa892",
+    "placeId": "ChIJLfRrnuLnwokRkqj_GMM8U4s"
+}

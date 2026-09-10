@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Jefferson Dental: Nawandeep Kalra DDS",
+    "address": "19333 US-11, Watertown, NY 13601",
+    "latitude": 43.946855899999996,
+    "longitude": -75.915804,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.jeffersondentalhealth.com/",
+    "phoneNumber": "(315) 788-7070",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=mg1o0eA8qfLI1wii-Nr-mQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=280.36722&pitch=0&thumbfov=100",
+    "cid": "2223340544668320202",
+    "fid": "0x89d86f908e186e99:0x1edae47213adc1ca",
+    "placeId": "ChIJmW4YjpBv2IkRysGtE3Lk2h4"
+}

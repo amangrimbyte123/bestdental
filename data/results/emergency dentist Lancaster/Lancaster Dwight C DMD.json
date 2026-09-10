@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Lancaster Dwight C DMD",
+    "address": "Closed to NEW patients, 1709 Lincoln Hwy E, Lancaster, PA 17602",
+    "latitude": 40.0375498,
+    "longitude": -76.2635595,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(717) 299-7322",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XRh58tf9cIHgMrnb12ns_w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=21.086622&pitch=0&thumbfov=100",
+    "cid": "1090471002520498422",
+    "fid": "0x89c63b49c3729859:0xf222199671930f6",
+    "placeId": "ChIJWZhyw0k7xokR9jAZZ5khIg8"
+}

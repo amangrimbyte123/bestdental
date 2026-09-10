@@ -1,0 +1,34 @@
+{
+    "position": 4,
+    "title": "Apple Mountain",
+    "address": "4519 N River Rd, Freeland, MI 48623",
+    "latitude": 43.4710093,
+    "longitude": -84.1061692,
+    "rating": 4.4,
+    "ratingCount": 257,
+    "type": "Golf course",
+    "types": [
+        "Golf course",
+        "Banquet hall",
+        "Conference center",
+        "Public golf course",
+        "Restaurant",
+        "Wedding chapel",
+        "Wedding venue"
+    ],
+    "website": "http://applemountain.com/",
+    "phoneNumber": "(989) 781-6789",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWMDv0Oo-uIx__jKRa4Wpq6RkGJuqDMIf1hnzGedV7IjbMJgNGWHlEwSzcuGgs0_mBR-qI-G2Brgmt1ID0x5mblMR5Vt3kOBojb3xZskKo_rxt8MENW0GQF2kuhcVr_HJMD6hZ5TetWLSz",
+    "cid": "6902694957247275022",
+    "fid": "0x8823cff7d38e80d9:0x5fcb4c7dd79aa00e",
+    "placeId": "ChIJ2YCO0_fPI4gRDqCa131My18"
+}

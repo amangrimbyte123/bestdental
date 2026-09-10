@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Family Orthodontics",
+    "address": "137 Hammond St, Port Jervis, NY 12771",
+    "latitude": 41.3698227,
+    "longitude": -74.6856978,
+    "rating": 4.9,
+    "ratingCount": 126,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.orthobite.com/",
+    "phoneNumber": "(845) 754-2900",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJpYI_47UHqbbNtlDRCEvEwtsM_7Qw2NH5fk67ddpRfTExg94Zim5Pw4uNFJsrNWYnIxQB2MCreMVvQ7DXNLIsrDkW42dZBiqhLs5L3VjxnvppRSIM8LbSSG8HezsVa4EO53eLTri67uM",
+    "cid": "11752557260977262087",
+    "fid": "0x89c348aca348d3e5:0xa319788fa6fcce07",
+    "placeId": "ChIJ5dNIo6xIw4kRB878po94GaM"
+}

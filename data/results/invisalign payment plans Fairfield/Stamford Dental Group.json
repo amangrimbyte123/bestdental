@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Stamford Dental Group",
+    "address": "47 Oak St suite c, Stamford, CT 06905",
+    "latitude": 41.0619387,
+    "longitude": -73.539033,
+    "rating": 4.6,
+    "ratingCount": 195,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://stamforddentalgroup.com/",
+    "phoneNumber": "(203) 325-4700",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl99eNkrYJPm4W1BbFGOLkhUU1nORPIcXb2gdfTyKkQIj91qHTGobB2ViDq5kl4Nn2yOuTK_WF_t-k0IqITJE9gWFQpn-hCzVYl6GzLEcDZjRtWoS2E64wqR88k0_33UZVVFQ0",
+    "cid": "11442704222066345160",
+    "fid": "0x89c2a1c1abda45e5:0x9ecca6dd2a2084c8",
+    "placeId": "ChIJ5UXaq8GhwokRyIQgKt2mzJ4"
+}

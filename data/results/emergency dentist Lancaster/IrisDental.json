@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "IrisDental",
+    "address": "1891 Fruitville Pike, Lancaster, PA 17601",
+    "latitude": 40.073993699999995,
+    "longitude": -76.3195041,
+    "rating": 5,
+    "ratingCount": 233,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://irisdental.com/",
+    "phoneNumber": "(717) 569-6429",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–12 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbXJ_laRT1BDjScbJai4XmPKFpdj9tFJZWNYjl06Mv6ONFGgURUuIgzpfW37cfnWuIHIPmLPIiRE6UOJ-mYacTdtEaN2MwISBZDmlrdQlv3-dJctv9j7Gfi4kF0z--LJlgw2U",
+    "cid": "8072225277561166141",
+    "fid": "0x89c6239d32896737:0x70064e1f17f6593d",
+    "placeId": "ChIJN2eJMp0jxokRPVn2Fx9OBnA"
+}

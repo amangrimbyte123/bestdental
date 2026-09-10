@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Waterfront Dentistry",
+    "address": "146 St Paul St, Belleville, ON K8N 1B3, Canada",
+    "latitude": 44.160411499999995,
+    "longitude": -77.37080569999999,
+    "rating": 4.9,
+    "ratingCount": 269,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "http://bellevilledentistry.ca/",
+    "phoneNumber": "+1 613-966-1225",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRb_y8AGRS-7m6cceSvRDGKDs_7y4z1loYzv4gkIg2x9paWiwqxOFUxACUxiqq-d92X2rIDJjwKoKaY4M0TWdCbOOlFhudpWVqqM8CVCK6DoTS-BsjvKRm2rHxPQZsmcr9iNcI",
+    "cid": "5523599951424373660",
+    "fid": "0x89d62ff0fba70c49:0x4ca7c4e3fa03c39c",
+    "placeId": "ChIJSQyn-_Av1okRnMMD-uPEp0w"
+}

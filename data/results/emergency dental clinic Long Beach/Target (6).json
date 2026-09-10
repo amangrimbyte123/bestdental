@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "471 Salem St, Medford, MA 02155",
+    "latitude": 42.4228862,
+    "longitude": -71.0886822,
+    "rating": 3.6,
+    "ratingCount": 271,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/medford-ma/3287",
+    "phoneNumber": "(781) 658-3365",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl61_7_hOeFy0QLyQOpM-NVraUy-7cRvt76pGgIw_rNzMqbdAmQsUVn7ae50NDaVJH8B4F_6xU2oN6zLOV5CPGlfEtC3XA023lKg_ESGLo5vojN4fMLsAKBTeLCFkdFbxJoW-Ibkg",
+    "cid": "16098940569995391678",
+    "fid": "0x89e371d69ef8364d:0xdf6aed270eb332be",
+    "placeId": "ChIJTTb4ntZx44kRvjKzDiftat8"
+}

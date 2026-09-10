@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "ColumbiaDoctors - Dentistry",
+    "address": "430 W 116th St, New York, NY 10027",
+    "latitude": 40.806373099999995,
+    "longitude": -73.9605827,
+    "rating": 4.8,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Prosthodontist"
+    ],
+    "website": "https://www.dental.columbia.edu/patient-care/columbiadoctors-dentistry?utm_source=Ggl&utm_medium=GMB-link&utm_campaign=CD",
+    "phoneNumber": "(212) 662-4887",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=W1ALao7bvKZcsuZI0HuauA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=212.79181&pitch=0&thumbfov=100",
+    "cid": "16457728743985876523",
+    "fid": "0x89c2f7beef155595:0xe46599188b038e2b",
+    "placeId": "ChIJlVUV7773wokRK44DixiZZeQ"
+}

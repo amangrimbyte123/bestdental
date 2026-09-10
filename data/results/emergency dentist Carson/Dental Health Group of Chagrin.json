@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Dental Health Group of Chagrin",
+    "address": "8505 Tanglewood Square t17, Chagrin Falls, OH 44023",
+    "latitude": 41.3910827,
+    "longitude": -81.3368682,
+    "rating": 3.7,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mychagrinfallsdentist.com/",
+    "phoneNumber": "(440) 543-1234",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=hGv9v8yoJUAKrst3bhf4lw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=86.282845&pitch=0&thumbfov=100",
+    "cid": "2854840103624482953",
+    "fid": "0x88311081061f29b3:0x279e6df2db13a089",
+    "placeId": "ChIJsykfBoEQMYgRiaAT2_Jtnic"
+}

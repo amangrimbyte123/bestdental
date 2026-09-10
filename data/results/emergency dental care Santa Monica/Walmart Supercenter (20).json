@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "5900 Perkiomen Ave, Reading, PA 19606",
+    "latitude": 40.2941868,
+    "longitude": -75.8393099,
+    "rating": 3.8,
+    "ratingCount": 4985,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1777-reading-pa/?veh=seo_loc",
+    "phoneNumber": "(610) 582-0505",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWerWaaZD6I3kyzYXo-EwR6R5JHLLacMVbJcQTnV_P_YOdkK34KXE2yn5HgmpGa3tLGyLAf5xEqgScWht3qlqEAjSTUh9EDuXwmUVAXGWq4TleEIMAN1o20l3mmrI4HUrTZgj2",
+    "cid": "9138019797130374980",
+    "fid": "0x89c67ba54b60355d:0x7ed0c49716716f44",
+    "placeId": "ChIJXTVgS6V7xokRRG9xFpfE0H4"
+}

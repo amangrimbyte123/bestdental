@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Tampa General Hospital",
+    "address": "1 Tampa General Cir, Tampa, FL 33606",
+    "latitude": 27.9377069,
+    "longitude": -82.45921299999999,
+    "rating": 3,
+    "ratingCount": 2532,
+    "type": "General hospital",
+    "types": [
+        "General hospital"
+    ],
+    "website": "https://www.tgh.org/?utm_source=ExtNet&utm_medium=Yext",
+    "phoneNumber": "(813) 844-7000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://www.getcare.tgh.org/locations/fl-tampa-tampa-general-hospital-loc0000226473?rwg_token=AE37R_gpPC6gQuPiqesMMAecbDl1BEIi-N7b0ixb-LHsYh23OpWWerc2huyMiuFP_OPoBiqisibBQMt2MJ_DsDLNljXjF1FAPw%3D%3D",
+        "https://www.getcare.tgmg.org/locations/fl-tampa-tgh/tgmg-hospital-medicine-loc0000226607?rwg_token=AE37R_iPRogwFR0e2jB-620cWCSCgHNu1ZPed2zFc4XrKXF63LTFWRovfmUuhD-vLSPe-pLs-WxhEQIKATcGI61pA0PqMkQaeQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCo720bVL55vkDTmYVWGF-CTi1qvBfu2i---K7axwGB9YcpeD99B89R7SPdKdu9A0fXQmCZTU8rz5SXCMQDr8Dy-jqVzydUhyOWkQ-aJMVkSu5AA14sqvkxi10TzjFFye5y3NXlg",
+    "cid": "13864056167954562457",
+    "fid": "0x88c2c493d595dd5b:0xc06705a13cfebd99",
+    "placeId": "ChIJW92V1ZPEwogRmb3-PKEFZ8A"
+}

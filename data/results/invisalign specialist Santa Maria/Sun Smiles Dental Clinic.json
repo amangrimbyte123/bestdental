@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Sun Smiles Dental Clinic",
+    "address": "PR-129, Lares, 00669, Puerto Rico",
+    "latitude": 18.3320009,
+    "longitude": -66.8500759,
+    "rating": 2.6,
+    "ratingCount": 24,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 787-897-3908",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVSd9CzBZVcsIeg0Miv_0NF2D_ZtsnFRAOgRZNcoPy8eU9L5_5rJHlhnp9Srg-T4iygIRRm9FeLxXb-pjX_PVzDKBRCaxSs14RKKF0t-qoBzmIKb2XCEnjFiS0PcMWmmxNMo8l7A",
+    "cid": "16892077879856815705",
+    "fid": "0x8c02c5786495235d:0xea6cb7556b195e59",
+    "placeId": "ChIJXSOVZHjFAowRWV4Za1W3bOo"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Livingston Dental Group",
+    "address": "66 E Mt Pleasant Ave, Livingston, NJ 07039",
+    "latitude": 40.796276,
+    "longitude": -74.3124773,
+    "rating": 4.9,
+    "ratingCount": 389,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.livingstondentalgroup.com/",
+    "phoneNumber": "(973) 992-1918",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.livingstondentalgroup.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLYDp_1RSv_L6YtmfEZhse-3tRQMs0ME_h5I7pjM_zuwYdMU0N49qHBoJjiUuNrat1jKOjJtciu6TzJK-HEYm6-1EjqGgVA-sf7mWsJlsAFURox6WwmYu5ntFShwlLJLmOayWIW74yRaX3",
+    "cid": "14630462341199737188",
+    "fid": "0x89c3a97dfd1767ed:0xcb09d7fbdaf0b164",
+    "placeId": "ChIJ7WcX_X2pw4kRZLHw2vvXCcs"
+}

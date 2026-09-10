@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Oliver Dental Clinic.",
+    "address": "4323 Champion Hl St, Columbia, SC 29207",
+    "latitude": 34.014110099999996,
+    "longitude": -80.9441997,
+    "rating": 3.2,
+    "ratingCount": 9,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(803) 751-1624",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0nj89VHIIqVhkewLMvVEflY0Yjv-qrAIHehoXfVf7EYgqCZyxtTOrRXAfaCZxNrNp1QchzCPxZhuhyxbYGtHGNN_d3yOgXoXkvykqe2Ou2nsJwlC27J699WdLvgN2a7nxUnkQHg",
+    "cid": "7254446229978301499",
+    "fid": "0x88f8afcb5b4b1739:0x64acf8691407443b",
+    "placeId": "ChIJORdLW8uv-IgRO0QHFGn4rGQ"
+}

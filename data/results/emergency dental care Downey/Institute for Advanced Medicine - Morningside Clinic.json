@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Institute for Advanced Medicine - Morningside Clinic",
+    "address": "440 W 114th St, New York, NY 10025",
+    "latitude": 40.8051556,
+    "longitude": -73.9616186,
+    "rating": 3,
+    "ratingCount": 8,
+    "type": "HIV testing center",
+    "types": [
+        "HIV testing center",
+        "Medical Center"
+    ],
+    "website": "https://www.mountsinai.org/patient-care/iam",
+    "phoneNumber": "(212) 523-6500",
+    "openingHours": {
+        "Tuesday": "12 AM–11:30 PM",
+        "Wednesday": "12 AM–11:30 PM",
+        "Thursday": "12 AM–11:30 PM",
+        "Friday": "12 AM–11:30 PM",
+        "Saturday": "12 AM–11:30 PM",
+        "Sunday": "12 AM–11:30 PM",
+        "Monday": "12 AM–11:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cxUvL0GM_VDRKJqhG0MYpA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=170.27988&pitch=0&thumbfov=100",
+    "cid": "10358075651995078598",
+    "fid": "0x89c2f63d8dc0d40d:0x8fbf46ed11ca0fc6",
+    "placeId": "ChIJDdTAjT32wokRxg_KEe1Gv48"
+}

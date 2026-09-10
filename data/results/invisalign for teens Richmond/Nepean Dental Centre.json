@@ -1,0 +1,39 @@
+{
+    "position": 18,
+    "title": "Nepean Dental Centre",
+    "address": "1637 Woodroffe Ave #103, Nepean, ON K2G 1W2, Canada",
+    "latitude": 45.3313,
+    "longitude": -75.7498899,
+    "rating": 4.6,
+    "ratingCount": 144,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.nepeandentalcentre.com/",
+    "phoneNumber": "+1 613-228-8768",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.nepeandentalcentre.com/request-an-appointment.html",
+        "https://nexhealth.info/book/appt/nepean-dental-centre?lid=345532&rwg_token=AE37R_glJ0C6HWsLOq-uVC40yqFzFIUWtHMXsW2VNVZPn6KnwIpL8gp6T1q0nTiy3wqkxtneR6tA5dMVo5duwwKDOpLoqxWRNSO_gypGx6HajH5I_eakNJM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzMN4hnWX6olRU_V-5NZSGJSjv81_rbAEgNqCtOa2UcibGHv9mkcOeNY99esRIM98VVtW2HPzpCnaeZs3dLGmczRwockGje_-RXSkFhdlarhZEx8aHMkzzdlg3nT5a0jyL1WXJqqneHxM",
+    "cid": "14834065330916653103",
+    "fid": "0x4cce074e13cbf03f:0xcddd2fd30039782f",
+    "placeId": "ChIJP_DLE04HzkwRL3g5ANMv3c0"
+}

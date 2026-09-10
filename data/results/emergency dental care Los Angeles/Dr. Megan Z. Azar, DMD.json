@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Dr. Megan Z. Azar, DMD",
+    "latitude": 41.4921995,
+    "longitude": -75.7071014,
+    "rating": 4.9,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://www.azarwalshdental.com/",
+    "phoneNumber": "(570) 585-7111",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "11789795559487250",
+    "fid": "0x89c4d804d2850a4f:0x29e2c1b04c3712",
+    "placeId": "ChIJTwqF0gTYxIkREjdMsMHiKQA"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Nicklaus Children's Hospital Emergency Room",
+    "address": "3100 SW 62nd Ave, Miami, FL 33155",
+    "latitude": 25.741436,
+    "longitude": -80.294268,
+    "rating": 4.4,
+    "ratingCount": 1375,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.nicklauschildrens.org/medical-services/emergency-department",
+    "phoneNumber": "(800) 432-6837",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_AazYuVAhA4XqFdRCluPd9lU4QgZg2jr3lSfhRdFUyb9OW-fwzh5Q72041fn4E2nq0d2_FUZ1P-PQ8zkG6qdejVYPPL5lxGkCYyswC5OQiDF7Rg0QfS8H_leB7HuqAjZc0cfhiA",
+    "cid": "10420028720029422110",
+    "fid": "0x88d9b83e1752a3d1:0x909b60e9c6b8d21e",
+    "placeId": "ChIJ0aNSFz642YgRHtK4xulgm5A"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Centro Médico SANTA MARIA",
+    "address": "Av Ordóñez Lasso, 010107 Cuenca, Ecuador",
+    "latitude": -2.881399,
+    "longitude": -79.0619966,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "https://santamariacm2021.wixsite.com/cmsantamaria",
+    "phoneNumber": "+593 99 819 8114",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNT_cVmXaxYMDdvNwEiGkO7h7QoiKFBeN3CC2GAXIsDEywc3LiQVgPv0xzObB5vdwUzDynrQLVXkUcZDvdjJKn3Nk1PehBy5gVxp4p5ggk4zrGvoGcNIlOnSyGBrzxQ8nwRj0Qkg",
+    "cid": "3573890314623359997",
+    "fid": "0x91cd2316c47a7d53:0x3199024e4d559bfd",
+    "placeId": "ChIJU316xBYjzZER_ZtVTU4CmTE"
+}

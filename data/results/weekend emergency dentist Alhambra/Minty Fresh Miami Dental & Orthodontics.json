@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Minty Fresh Miami: Dental & Orthodontics",
+    "address": "340 Alhambra Cir, Coral Gables, FL 33134",
+    "latitude": 25.7516285,
+    "longitude": -80.2616843,
+    "rating": 5,
+    "ratingCount": 237,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://mintyfreshmiami.com/",
+    "phoneNumber": "(305) 442-6422",
+    "openingHours": {
+        "Tuesday": "8:30 AM–1 PM, 2–5:30 PM",
+        "Wednesday": "10 AM–2 PM, 3–7 PM",
+        "Thursday": "8:30 AM–1:30 PM, 2:30–5:30 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/mintyfresh?rwg_token=AE37R_iEhqGAT4qVvCTmC2FHZSgD6MLh1FLFX2UWtKgR4zsUhWbXvmBop9hd0A3woKUQ7ek2j-4OoixZjgfPFx10Vt8-pVZHyWvxaAE0Xn54PUYUVXT2kqY%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_og4RO7exjUGCVoE3L8aFxJmAnpwRRz4a9vb0OG483zulid7BfO-ESohJ5gT8Vl2J47jEmYwsWUnqrNCwRQIQnSc0sI5EXTgRR37ogrEAFFr3WIh5T4zEgem-SBLuOB2OzFZwBA",
+    "cid": "3207076678478309603",
+    "fid": "0x88d9b9198ea82c2b:0x2c81d33f4c23a8e3",
+    "placeId": "ChIJKyyojhm52YgR46gjTD_TgSw"
+}

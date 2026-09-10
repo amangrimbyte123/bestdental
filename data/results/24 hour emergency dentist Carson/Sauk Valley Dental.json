@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Sauk Valley Dental",
+    "address": "654 Reynoldswood Rd, Dixon, IL 61021",
+    "latitude": 41.846776299999995,
+    "longitude": -89.5050613,
+    "rating": 4.9,
+    "ratingCount": 622,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://saukvalleydental.com/",
+    "phoneNumber": "(815) 288-4028",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/cordentalgroup?lid=2589&rwg_token=AE37R_hxPFMmewTJNp1a18fBad0mvFyCdF5PdgeljgihW78ViE0xiqx9KrplPEdQPpmKHsKq26r9qwjeh9kRi9J_RoN5QRFwAA%3D%3D",
+        "https://app.nexhealth.com/appt/cordentalgroup/l,2589,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkR2-AqtIxRihLDWqR8eHWXj5geKOZQ4YraHwM9czwZwLK1cL9a6xTUCI2Al-0WVUYMTCZefWiPqngdhCrFysqS0Pb9svQov0cOCP8TsghuKhthhwzNeExkQR0oYm4F-ZiNMHj9",
+    "cid": "18388037738757336832",
+    "fid": "0x8809ac2c15b68507:0xff2f6ee63f1baf00",
+    "placeId": "ChIJB4W2FSysCYgRAK8bP-ZuL_8"
+}

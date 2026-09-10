@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Ocean Drive Dentistry",
+    "address": "418 Main St, North Myrtle Beach, SC 29582",
+    "latitude": 33.8230459,
+    "longitude": -78.6742452,
+    "rating": 5,
+    "ratingCount": 517,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.oceandrivedentistry.com/",
+    "phoneNumber": "(843) 491-4260",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.oceandrivedentistry.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYWjkJl5E6LyREQiRBLYffbii7eo4kOKxBlx9wkKZkUqWRhQ_C-9wTQMSzwDqYL7ZKm8EVT08YP8xC199I0mjY0Y0PPrEPJ0EXlsJJmhA_MD6s5GIJwpvIIax9T1OfJ--wNSrd",
+    "cid": "14098992384766944620",
+    "fid": "0x89007d469eacdaf7:0xc3a9aedfd0f8a56c",
+    "placeId": "ChIJ99qsnkZ9AIkRbKX40N-uqcM"
+}

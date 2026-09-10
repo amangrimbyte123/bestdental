@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Mercer Dental Care",
+    "address": "135 Collin Dr, Harrodsburg, KY 40330",
+    "latitude": 37.779585,
+    "longitude": -84.8438012,
+    "rating": 4.4,
+    "ratingCount": 18,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mercerdentalcare.com/",
+    "phoneNumber": "(859) 734-4944",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlepLode1qcHIkuFr4qll1Tgt8HCyRdmdWbkN987IFmw36cRLZv40tk5ApYdqM5vkyePD5AjK5YH8GdaaKvLWkpIhCyxiyhcNZk9EJpPK5MyQXtvc0OR-3wWOVSgEV7OD3TC8tsQ",
+    "cid": "15645548620617209133",
+    "fid": "0x8842841d081b1d7d:0xd9202793a7fdd52d",
+    "placeId": "ChIJfR0bCB2EQogRLdX9p5MnINk"
+}

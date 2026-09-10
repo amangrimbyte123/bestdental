@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "United Dental Center",
+    "address": "21925 Van Born Rd, Taylor, MI 48180",
+    "latitude": 42.2692081,
+    "longitude": -83.249602,
+    "rating": 3.9,
+    "ratingCount": 111,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.uniteddentalcenterofmichigan.com/",
+    "phoneNumber": "(313) 563-5010",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-WOfj__eO6eT8vXejNBYfsOzNGLRAAWbfLmU9ZcOMM1mcr30tioTcjmNgXriTfBI9nzCxLHXoV-v7E0JVQm4jTXNrQgqgFMJTT-Js_gj8WuacYmblnbJs4Yv9vT-LljEzvUKrLaAg5ytE",
+    "cid": "13157826186700458496",
+    "fid": "0x883b3601f46eb119:0xb699fd34229d0a00",
+    "placeId": "ChIJGbFu9AE2O4gRAAqdIjT9mbY"
+}

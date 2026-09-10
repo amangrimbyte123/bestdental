@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Lincoln Dental Care Welland",
+    "address": "300 Lincoln St, Welland, ON L1B 4N4, Canada",
+    "latitude": 42.985039,
+    "longitude": -79.2381104,
+    "rating": 4.4,
+    "ratingCount": 246,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://lincolndentalcare.ca/",
+    "phoneNumber": "+1 905-735-3368",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://lincolndentalcare.ca/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFiPvVlx7LPoWTqgMBj81_FWFVaKMe4TmyXqkNqC2AWO1NpYVuCrhA8PrIrrNO_BTI98HkyhobdRXVqfiusR7S6fbikhxT3HKRIR-zkse6zTVMvyi3LgKLrUuw33MHpNxbjlP-cl_1OI0",
+    "cid": "8331100788834431944",
+    "fid": "0x89d3482db2685abb:0x739e04070273f3c8",
+    "placeId": "ChIJu1posi1I04kRyPNzAgcEnnM"
+}

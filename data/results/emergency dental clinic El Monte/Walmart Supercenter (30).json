@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "3826 Cobb Pkwy NW, Acworth, GA 30101",
+    "latitude": 34.0484466,
+    "longitude": -84.6978912,
+    "rating": 4.1,
+    "ratingCount": 4731,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3748-acworth-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 966-1226",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmYXDo5CGz5KxeU7Zy9SI9yAg5H3RhifGIPy3Y6tHBZCpx5JY4Syv1WGyVuR5qaPEeATJnTtk6U9VcXk1xqqLZbh4iLaazD8oILx3P3JMzOPxZZBGwsc-gksFcBNXIjV3YT8qn",
+    "cid": "17104867943277220337",
+    "fid": "0x88f547505ad01b59:0xed60b2c4d90151f1",
+    "placeId": "ChIJWRvQWlBH9YgR8VEB2cSyYO0"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Kokomo Pediatric Dentistry",
+    "address": "2350B S Dixon Rd #425, Kokomo, IN 46902",
+    "latitude": 40.459238899999995,
+    "longitude": -86.16374569999999,
+    "rating": 4,
+    "ratingCount": 91,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.kokomopediatricdentistry.com/",
+    "phoneNumber": "(765) 453-6000",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "cid": "13167985402236468733",
+    "fid": "0x881485edd1fcb459:0xb6be14f4d3d57dfd",
+    "placeId": "ChIJWbT80e2FFIgR_X3V0_QUvrY"
+}

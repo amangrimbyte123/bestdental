@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "CRANBURY SUPERMARKET",
+    "address": "343 Newtown Ave, Norwalk, CT 06851",
+    "latitude": 41.1468238,
+    "longitude": -73.39462,
+    "rating": 4.5,
+    "ratingCount": 143,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Butcher shop",
+        "Dairy store",
+        "Deli",
+        "Florist",
+        "Grocery store",
+        "Italian grocery store",
+        "Kosher grocery store",
+        "Pharmacy",
+        "Seafood market"
+    ],
+    "website": "https://cranburymarket.iga.com/",
+    "phoneNumber": "(203) 845-0026",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "7 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "7 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmJySE7it7zGPO-_YS8QtW38UNmzhBO6SxQEJDpAM6aZdOBYt0cQotqg30QZf3V_I7sQoX4zmpiPGWwjYjzsb9Opb0_t1Qzhzk49xeOO4et28sUeguzzuKgmvRjpoCj8b70Zmf",
+    "cid": "1462803361346895473",
+    "fid": "0x89e81cf4ac9b69d9:0x144cebe829543e71",
+    "placeId": "ChIJ2WmbrPQc6IkRcT5UKejrTBQ"
+}

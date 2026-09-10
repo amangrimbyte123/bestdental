@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "HealthLocal",
+    "address": "At Summer Hill Subway, 1246 Yonge St #204, Toronto, ON M4T 1W5, Canada",
+    "latitude": 43.683131599999996,
+    "longitude": -79.3922462,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Medical spa",
+    "types": [
+        "Medical spa",
+        "Laser hair removal service",
+        "Plastic surgeon",
+        "Spa"
+    ],
+    "website": "http://www.health-local.com/",
+    "phoneNumber": "(877) 310-1426",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4vQ7F-Dmo08YzWZ1NuGJBA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=247.71886&pitch=0&thumbfov=100",
+    "cid": "350796851080558224",
+    "fid": "0x882b34ad0f6c3c3b:0x4de47e0a0fb7690",
+    "placeId": "ChIJOzxsD600K4gRkHb7oOBH3gQ"
+}

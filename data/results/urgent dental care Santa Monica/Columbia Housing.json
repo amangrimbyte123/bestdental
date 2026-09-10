@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Columbia Housing",
+    "address": "Hartley Hall, 118, 1124 Amsterdam Ave, New York, NY 10027",
+    "latitude": 40.806427,
+    "longitude": -73.96165529999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Student housing center",
+    "types": [
+        "Student housing center",
+        "Association / Organization"
+    ],
+    "website": "https://www.housing.columbia.edu/",
+    "phoneNumber": "(212) 854-2946",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=I5Zz4vZpCxJ53p-1HFJttg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=347.57666&pitch=0&thumbfov=100",
+    "cid": "2853397792017092763",
+    "fid": "0x89c2f73e4ee31bcf:0x27994e2c8410109b",
+    "placeId": "ChIJzxvjTj73wokRmxAQhCxOmSc"
+}

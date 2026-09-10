@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Dr. Philip J. Hage, DDS",
+    "address": "400 Pass Rd, Gulfport, MS 39507",
+    "latitude": 30.390768899999998,
+    "longitude": -89.05699129999999,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(228) 864-3416",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TmAlnyHUPzvCfG6tUjK82Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=341.6446&pitch=0&thumbfov=100",
+    "cid": "3484085390282164037",
+    "fid": "0x889c16e456804739:0x3059f533f6e58745",
+    "placeId": "ChIJOUeAVuQWnIgRRYfl9jP1WTA"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "The Hospital for Sick Children",
+    "address": "170 Elizabeth St, Toronto, ON M5G 1E8, Canada",
+    "latitude": 43.657600699999996,
+    "longitude": -79.38650109999999,
+    "rating": 3.8,
+    "ratingCount": 1429,
+    "type": "Children's hospital",
+    "types": [
+        "Children's hospital"
+    ],
+    "website": "http://www.sickkids.ca/",
+    "phoneNumber": "+1 416-813-1500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCb8tcCBCUzMvZD9ddtceHWHjUP1V29b81gBCLYXtS-h4s9cke2CRNpLrpchif6RWCZmmDNPeAK_Wz9AwlMK91_SlGV4jRdJBcv1ivAZzXjvAC8uOPF64inY_hmmoMEy7GPSBv",
+    "cid": "15431295422929503951",
+    "fid": "0x882b34c9b2253cc9:0xd626f96dbbd306cf",
+    "placeId": "ChIJyTwlssk0K4gRzwbTu235JtY"
+}

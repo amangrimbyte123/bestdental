@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Elite Smiles of Louisville",
+    "address": "6400 New Dutchmans Pkwy #135, Louisville, KY 40205",
+    "latitude": 38.2289909,
+    "longitude": -85.6416236,
+    "rating": 4.9,
+    "ratingCount": 1021,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.elitesmileslou.com/",
+    "phoneNumber": "(502) 842-4613",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/elitesmilesoflouisville"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknlCt8i_bxY2dvSXfCKyNwWw5d-Myr7jlz1id-TUT-eCFaVaX71HJMvu9BQ76Dk30wZbxYneCP3UPUOf9UUsNz4e_n8und0VqFsAmbecxUpYLOdJkVBsodla_N3iZNfgdMbwI",
+    "cid": "2464652055055180960",
+    "fid": "0x88690ad640878219:0x223433fc5c8024a0",
+    "placeId": "ChIJGYKHQNYKaYgRoCSAXPwzNCI"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Wortman Michael J DDS",
+    "address": "6035 Burke Centre Pkwy #200, Burke, VA 22015",
+    "latitude": 38.7881176,
+    "longitude": -77.29860719999999,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.michaelwortmandentist.com/",
+    "phoneNumber": "(703) 750-9404",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2A1GENlFw2AYpIKtr_q6qw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=291.08466&pitch=0&thumbfov=100",
+    "cid": "12100781387841692735",
+    "fid": "0x89b7b2c8a01c1645:0xa7ee9c8f3ef6643f",
+    "placeId": "ChIJRRYcoMiyt4kRP2T2Po-c7qc"
+}

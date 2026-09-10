@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "1655 W College St, Pulaski, TN 38478",
+    "latitude": 35.2014522,
+    "longitude": -87.06039659999999,
+    "rating": 3.9,
+    "ratingCount": 2484,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/238-pulaski-tn/?veh=seo_loc",
+    "phoneNumber": "(931) 363-7618",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIX4F3i02CEVctjeWCMj503VGOdPjWfaRwOeEoPNUPrphJ6psO0bObmDPmWj2qTZaherTBlfgYgrF3iLS-2Exz65djQEarSbocgutHdfR756ZlTG7oLsbQ2Dxq8YF3CKF6tFHo_A",
+    "cid": "7886194615757646181",
+    "fid": "0x886302cafe97d1a7:0x6d7164385dd52965",
+    "placeId": "ChIJp9GX_soCY4gRZSnVXThkcW0"
+}

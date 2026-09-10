@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "3001 W Broadway, Columbia, MO 65203",
+    "latitude": 38.957090199999996,
+    "longitude": -92.382442,
+    "rating": 3.8,
+    "ratingCount": 3401,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/80-columbia-mo/?veh=seo_loc",
+    "phoneNumber": "(573) 445-9506",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYVAc6XH4ENsqHmhYrLF4EtgBCWvGoZ8wPvtjdLHPHloNJb4uRdguu2CckQP9_UE-Bu6_1XpzgUoj7UakfH_WwYe2ea8FkJOuutZpk4i-7yDgSUO0YPX3NRzbcBF1oCrteGbY2Xg",
+    "cid": "8963667384355181586",
+    "fid": "0x87dcb5fd96ba0973:0x7c6557fe993ed412",
+    "placeId": "ChIJcwm6lv213IcREtQ-mf5XZXw"
+}

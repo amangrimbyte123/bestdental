@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "UChicago Medicine",
+    "address": "5841 S Maryland Ave, Chicago, IL 60637",
+    "latitude": 41.789271899999996,
+    "longitude": -87.60360519999999,
+    "rating": 2.9,
+    "ratingCount": 866,
+    "type": "University hospital",
+    "types": [
+        "University hospital",
+        "Hospital",
+        "Medical Center",
+        "Pharmacy"
+    ],
+    "website": "https://www.uchicagomedicine.org/",
+    "phoneNumber": "(888) 824-0200",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMkNNKDSKFX1gl_5P_Zitygokt_ra00Vunic_4zJ7LvLdEpatqNZUK3SsU8fI8T9pDVUbF4a2sZw4_OxVdKg7f4Pa8EZXOeeaaseYVS6TACrX5zXuJRdW6Mfuz8xzDzFTRUV42ZQ",
+    "cid": "13306841653964067001",
+    "fid": "0x880e293bead1bd49:0xb8ab65fb4ae650b9",
+    "placeId": "ChIJSb3R6jspDogRuVDmSvtlq7g"
+}

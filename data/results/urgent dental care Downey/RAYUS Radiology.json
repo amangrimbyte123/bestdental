@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "RAYUS Radiology",
+    "address": "11 Rock Row Ste 1A, Westbrook, ME 04092",
+    "latitude": 43.6698835,
+    "longitude": -70.3333002,
+    "rating": 4.7,
+    "ratingCount": 25,
+    "type": "Diagnostic center",
+    "types": [
+        "Diagnostic center"
+    ],
+    "website": "http://www.rayusradiology.com/",
+    "phoneNumber": "(207) 289-3100",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlq2hutB6xoGZ_x2qIobFYD6KxSM1FVmn59hEMSUunK35_o2GaOhdekmbfet48z5h0L1zDxTUEtsWyoY4G9Q9jpdwycxP_GBDYHiYyJNRgrc_PUnfTU7Oq7GUpDjc7lG2FeZdcoHoiZI5G2",
+    "cid": "2745048496106615760",
+    "fid": "0x4cb29b00225df16b:0x26185f1035a7b3d0",
+    "placeId": "ChIJa_FdIgCbskwR0LOnNRBfGCY"
+}

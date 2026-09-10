@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "3883 Burbank Rd, Wooster, OH 44691",
+    "latitude": 40.848056,
+    "longitude": -81.9432521,
+    "rating": 3.6,
+    "ratingCount": 3776,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1812-wooster-oh/?veh=seo_loc",
+    "phoneNumber": "(330) 345-8955",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpgOT0IGtXGmdMzZ1-lW_580MAgdUW7S1gPJWB241bRiR4tMwWIfy1IbrCaNrOuD9d4vqZrRc8Fw3afnrWgLj6pARJWus_owdpvYnVyMfIevNvWkFKxLx3kVU4L3TeQmJUC1B2zA",
+    "cid": "6547304834932233014",
+    "fid": "0x883748afaff04df5:0x5adcb30eea555336",
+    "placeId": "ChIJ9U3wr69IN4gRNlNV6g6z3Fo"
+}

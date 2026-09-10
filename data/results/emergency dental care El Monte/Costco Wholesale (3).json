@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Costco Wholesale",
+    "address": "16006 Crain Hwy, Brandywine, MD 20613",
+    "latitude": 38.670500499999996,
+    "longitude": -76.8730503,
+    "rating": 4.5,
+    "ratingCount": 3411,
+    "type": "Warehouse store",
+    "types": [
+        "Warehouse store",
+        "Department store"
+    ],
+    "website": "https://www.costco.com/warehouse-locations/brandywine-MD-1039.html?utm_term=KW&utm_campaign=Homepage&utm_medium=GMB&utm_source=Google&utm_content=Link",
+    "phoneNumber": "(301) 372-3200",
+    "description": "Members-only warehouse selling a huge variety of items including bulk groceries, electronics & more.",
+    "openingHours": {
+        "Tuesday": "10 AM–8:30 PM",
+        "Wednesday": "10 AM–8:30 PM",
+        "Thursday": "10 AM–8:30 PM",
+        "Friday": "10 AM–8:30 PM",
+        "Saturday": "9:30 AM–7 PM",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "10 AM–8:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8rKdfkrBaGDZbrzb1Wf4GG7w-Bt1lA_A6BtqDyOuQwXnpMNDTC-2VQ5zX7eQ-O3qux_kYnSYW5bjGsmYQ0DUI0QZy4zoAEJkylJTBU4DUkF8hiApY6pyQUyr2b5r-CGJc-FWg",
+    "cid": "17993902456893900283",
+    "fid": "0x89b7a3d4f94af429:0xf9b72ef2e23085fb",
+    "placeId": "ChIJKfRK-dSjt4kR-4Uw4vIut_k"
+}

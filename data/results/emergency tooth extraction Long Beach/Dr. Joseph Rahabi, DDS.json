@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Dr. Joseph Rahabi, DDS",
+    "address": "1227 Ave Y, Brooklyn, NY 11235",
+    "latitude": 40.590046,
+    "longitude": -73.957768,
+    "rating": 4.8,
+    "ratingCount": 92,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.smilinginbrooklyn.com/about",
+    "phoneNumber": "(718) 382-6300",
+    "openingHours": {
+        "Tuesday": "11 AM–6:30 PM",
+        "Wednesday": "10 AM–4:30 PM",
+        "Thursday": "12–6:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlawM4BNIhNqu8uG9_suw7oQcxphme6vCCQVIrFXQIclv2irRJNct6WgrSaEKZhSY_J5iWtm8aCEJnSSI3tl7Xhr1doZhnT15iMG9o9DfPCHU0V_Y_N3ue6Ec_hF050mBfyP4XDxw",
+    "cid": "9415975931015617624",
+    "fid": "0x89c244ec15c23af1:0x82ac4438a5d05c58",
+    "placeId": "ChIJ8TrCFexEwokRWFzQpThErII"
+}

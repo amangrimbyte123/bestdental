@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "Dr. Cody Chase, DDS",
+    "address": "6161 Dr M.L.K. Jr St N Ste 103, St. Petersburg, FL 33703",
+    "latitude": 27.827773999999998,
+    "longitude": -82.646551,
+    "rating": 5,
+    "ratingCount": 435,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://chasedds.com/dr-cody-chase-d-d-s/?utm_source=GBPEprompt",
+    "phoneNumber": "(727) 527-4955",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://chasedds.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTwsGXoBL_is4-jEzGcO7sBEz0f5Km_VH5145hQPMMvxAyfqiSOumtrJjEuugpydkieg2SpYg0Zry1FO6Ev9YUnN4Gs8QL0oZrnB_GlabNunq00s2a_LVh3zVxcRqN6N8UOeq5VQ",
+    "cid": "83960503780942973",
+    "fid": "0x88c2e75b77f9e093:0x12a49a22306a47d",
+    "placeId": "ChIJk-D5d1vnwogRfaQGI6JJKgE"
+}

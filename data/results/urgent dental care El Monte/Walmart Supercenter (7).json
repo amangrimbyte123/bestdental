@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "14740 State Rte 38, Marshfield, MO 65706",
+    "latitude": 37.3381879,
+    "longitude": -92.9397276,
+    "rating": 3.8,
+    "ratingCount": 2461,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/78-marshfield-mo/?veh=seo_loc",
+    "phoneNumber": "(417) 468-6116",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqdF8BPDy7-0hIfyu7fEh7gxUTSQ3M8_exhF_8_qUpQsJpKEBpurTABdjvngMsucyLffpNsQ5tmOyW4sVuhhsaeB4vvmZqxNyEd-4mU2-Wu3S3AHW403bT7dZtRPsOpBKDZyH5nA",
+    "cid": "7369725162373922271",
+    "fid": "0x87c57cad05b648cd:0x664685fd1b8e3ddf",
+    "placeId": "ChIJzUi2Ba18xYcR3z2OG_2FRmY"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 17,
+    "title": "LindaJonesLaperDDS",
+    "address": "6865 Deerpath Rd #100, Elkridge, MD 21075",
+    "latitude": 39.181078,
+    "longitude": -76.74748989999999,
+    "rating": 4.9,
+    "ratingCount": 415,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(866) 228-4366",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "http://www.elkridgesmiles.com/schedule"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9vpP5c4wFtVVWZeOz_N_qA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=209.64265&pitch=0&thumbfov=100",
+    "cid": "10020135689433345095",
+    "fid": "0x89b7e19d782df001:0x8b0eac5211e36c47",
+    "placeId": "ChIJAfAteJ3ht4kRR2zjEVKsDos"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Jordan Dentistry",
+    "address": "540 Sawnee Corners Blvd, Cumming, GA 30040",
+    "latitude": 34.2180223,
+    "longitude": -84.1532306,
+    "rating": 5,
+    "ratingCount": 364,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Plastic surgery clinic"
+    ],
+    "website": "http://jordandentistry.com/",
+    "phoneNumber": "(770) 888-6262",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-mxzXTBpL-zKHkOXlQXlMFYmk09mGeLSn_E0xP6_Wi3z9ig12fHzhifzJ292wVERFKBdH2ZVc9_utDYD3dL9ca_uwMzsQKYKylTJON5XCULklcg_dVXrAMSZfcNDIOwtwHgb6",
+    "cid": "17797294312955390499",
+    "fid": "0x88f59a914ba344a7:0xf6fcb0e22ec92a23",
+    "placeId": "ChIJp0SjS5Ga9YgRIyrJLuKw_PY"
+}

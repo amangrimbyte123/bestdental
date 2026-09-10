@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Clark Orthodontics",
+    "address": "109 Kings Hwy W, Haddonfield, NJ 08033",
+    "latitude": 39.8949514,
+    "longitude": -75.0394416,
+    "rating": 4.9,
+    "ratingCount": 128,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.clark-ortho.com/",
+    "phoneNumber": "(856) 428-1444",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.clark-ortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl25ikX-mLJUqKRegAjgDbtAUSXZHoyTy2J1WAu-SGMW4X5SvIknQngBeoQMoFZXSvMul6G8ykaCViwpf9PEZQWyxmv9GywgOw4_v98WO7M5fOZMPaNoqoyFsEHLuJFfyiCVwE",
+    "cid": "144575276721256948",
+    "fid": "0x89c6cc0d19d7c0bd:0x201a272bc4639f4",
+    "placeId": "ChIJvcDXGQ3MxokR9DlGvHKiAQI"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "AdventHealth East Orlando",
+    "address": "7727 Lake Underhill Rd, Orlando, FL 32822",
+    "latitude": 28.540399899999997,
+    "longitude": -81.28042789999999,
+    "rating": 4.2,
+    "ratingCount": 4069,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital",
+        "Heart hospital"
+    ],
+    "website": "https://www.adventhealth.com/hospital/adventhealth-east-orlando/our-location",
+    "phoneNumber": "(407) 303-8110",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl57zFCWzwur7t9R3d9xasZbIP1X66LXRbNXEavN816IT7l20UsejaGwzknVEcyxqSeiaXVrWdmzDj2IieH64w_cndhU9SBtMvsZWMLsKIDhbVLmFf7mjpoqXwZ5vBm1Xdsr7Nn",
+    "cid": "13696333761562888403",
+    "fid": "0x88e765b128d24f6d:0xbe1326fd672548d3",
+    "placeId": "ChIJbU_SKLFl54gR00glZ_0mE74"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "Perla Dental",
+    "address": "2720 SW 97th Ave Ste c 208, Miami, FL 33165",
+    "latitude": 25.7448481,
+    "longitude": -80.3524351,
+    "rating": 5,
+    "ratingCount": 50,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://perladentalmiami.com/",
+    "phoneNumber": "(305) 845-1830",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-k2pcGkrLE_JA3a0Nf8ChoF-3GmEMm7G9RJYMZAcifAXcQx_InGFYFwXv1qukANt-UbquC6VHQ3rCyg_S7ItKYAkg0z3tzALxQ2GRB1xNqU4HJSI1tED6TBPo4RFu4TMhLfZZwfazleum",
+    "cid": "14950983566531857338",
+    "fid": "0x88d9b9bff60c182d:0xcf7c90570dd58bba",
+    "placeId": "ChIJLRgM9r-52YgRuovVDVeQfM8"
+}

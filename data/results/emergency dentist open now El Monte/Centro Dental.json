@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Centro Dental",
+    "address": "Boulevard Vista Hermosa I 25-19, zona 15, Cdad. de Guatemala 01015, Guatemala",
+    "latitude": 14.5824378,
+    "longitude": -90.4849638,
+    "rating": 4.7,
+    "ratingCount": 41,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Doctor",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.centrodental.com.gt/",
+    "phoneNumber": "+502 2385 7777",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://centrodental.com.gt/form/contacto"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmN1WjAVJO6wgF1pX_CdhNir4u5Us7NH94zB41UE8HNGKC706nS1D9B-Cgm1fkCMCYQ4oU9G-I9nuuZoD9fV1UJRwbE9IOy9VwX4-82IWkIh_W4g5LMjoCaff7AHLCdtKYQBOw",
+    "cid": "1140412115281448641",
+    "fid": "0x8589a35dcc3a8a59:0xfd38ec6d4e70ec1",
+    "placeId": "ChIJWYo6zF2jiYURwQ7n1MaO0w8"
+}

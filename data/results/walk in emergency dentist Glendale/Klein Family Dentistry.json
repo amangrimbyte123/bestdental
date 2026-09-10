@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Klein Family Dentistry",
+    "address": "253 N Hershey Rd, West Hanover Township, PA 17112",
+    "latitude": 40.3514565,
+    "longitude": -76.71268289999999,
+    "rating": 4.9,
+    "ratingCount": 455,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.kleinfamilydentistry.com/",
+    "phoneNumber": "(717) 652-6644",
+    "openingHours": {
+        "Tuesday": "8:15 AM–7 PM",
+        "Wednesday": "8:15 AM–6 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/kleinfamilydentistry/g/google-schedule-link?rwg_token=AE37R_hofRg2MqlUG8jNqlaBnbPqkZzY-tpgz615f4ArRjgnTRHn9rFjrG5ENMOTIMpLNnjnOmV_bNgkyUzmP-osGJNsEXVidQ%3D%3D",
+        "https://www.localmed.com/widgets/b873f536-99c5-4d6c-9c2c-c54a8db2288c/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLPPgd8OsVSQHPPsikn2Y_1DjOrVUJuMy3GhzaBqkRuEOJKQGjuo-XpZeGh7RzZ35xYn4Zz2b9P0LLTZZk0YZ8gWjLmv_hsiQDD3Oy5GJ6N3abWsL9G31aPbKB2MU89cAEBtPywg",
+    "cid": "15277951339174951803",
+    "fid": "0x89c8b0a078c9d333:0xd4062fcc0339fb7b",
+    "placeId": "ChIJM9PJeKCwyIkRe_s5A8wvBtQ"
+}

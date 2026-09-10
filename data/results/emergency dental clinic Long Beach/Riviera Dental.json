@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Riviera Dental",
+    "address": "2826 Broadway #100, Riviera Beach, FL 33404",
+    "latitude": 26.7852785,
+    "longitude": -80.05453059999999,
+    "rating": 4.8,
+    "ratingCount": 150,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Endodontist"
+    ],
+    "website": "https://rivieradentistry.com/",
+    "phoneNumber": "(561) 842-4554",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://rivieradentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRlnKSAgrw0HZUeKNEtCNCbzB8mr9w-QzNrzbShy0aKpAESYKMWXk8mYV2cmo5c4voVofdT0BYNyon7zbtJs2MJRaqwnUgXM4xAjtwRDflHQpj_Eord71IvMXExcxPnp_vVb3GnQ",
+    "cid": "17234439230154156712",
+    "fid": "0x88d8d5028e7eaa1f:0xef2d072af8652aa8",
+    "placeId": "ChIJH6p-jgLV2IgRqCpl-CoHLe8"
+}

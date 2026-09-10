@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Dr. Josephine Puleo",
+    "address": "221 W Prospect Ave, Mt Prospect, IL 60056",
+    "latitude": 42.0644467,
+    "longitude": -87.9407016,
+    "rating": 5,
+    "ratingCount": 14,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.restoredentalmp.com/",
+    "phoneNumber": "(847) 253-8811",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–2 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=AcOCRwVk-kygT7gm8hyUng&cb_client=search.gws-prod.gps&w=80&h=92&yaw=215.87085&pitch=0&thumbfov=100",
+    "cid": "6992640278736162018",
+    "fid": "0x880fbbab10901753:0x610ad948f0284ce2",
+    "placeId": "ChIJUxeQEKu7D4gR4kwo8EjZCmE"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "FastCare Urgent Care",
+    "address": "20601 E Dixie Hwy Suite #340, Aventura, FL 33180",
+    "latitude": 25.966747299999998,
+    "longitude": -80.1467878,
+    "rating": 4.7,
+    "ratingCount": 1736,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Drug testing service",
+        "Occupational health service",
+        "Occupational medical physician"
+    ],
+    "website": "https://www.myfastcare.com/",
+    "phoneNumber": "(786) 923-4000",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYQvBCU2pP8AQmsLk2vpNoz7pSvf9MBZr6yS5cpAV8JfMwk7QqriOYgO4kA4vfsw5EzSk8uMz714aRRwBjYHUOY36TXellm7YBn7KCoRV1n4rU67QdsQIQkMJ6C6pTQI0wO1afCg",
+    "cid": "6442734532784940332",
+    "fid": "0x88d9ac60e917dfaf:0x596930ec28c9e52c",
+    "placeId": "ChIJr98X6WCs2YgRLOXJKOwwaVk"
+}

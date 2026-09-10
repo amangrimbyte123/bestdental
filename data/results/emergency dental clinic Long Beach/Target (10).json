@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "9870 Rea Rd, Charlotte, NC 28277",
+    "latitude": 35.0374918,
+    "longitude": -80.80770059999999,
+    "rating": 3.8,
+    "ratingCount": 501,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/charlotte-blakeney/2090",
+    "phoneNumber": "(704) 264-3521",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjV9hjdW18Qnfs7dIYzm0NRDl_IqtiVolLKJTvYO3R_8k171lMkxK3B4HNDTeCtkzD0D3tlKaX3XvmoZ1TMgPTWzRijOLQg9QLXP6yaZdA_Fw6LMw3W5FnjLuu6BD19tSSdUATrw",
+    "cid": "1984082508465147269",
+    "fid": "0x8854280195bd9add:0x1b88e08782218d85",
+    "placeId": "ChIJ3Zq9lQEoVIgRhY0hgofgiBs"
+}

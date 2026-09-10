@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Beacon Evendale Surgical Center",
+    "address": "3155 Glendale Milford Rd, Cincinnati, OH 45241",
+    "latitude": 39.2516436,
+    "longitude": -84.420585,
+    "rating": 4.4,
+    "ratingCount": 46,
+    "type": "Surgical center",
+    "types": [
+        "Surgical center",
+        "General hospital",
+        "Hospital"
+    ],
+    "phoneNumber": "(513) 454-2222",
+    "openingHours": {
+        "Tuesday": "5 AM–3 PM",
+        "Wednesday": "5 AM–3 PM",
+        "Thursday": "5 AM–3 PM",
+        "Friday": "5 AM–3 PM",
+        "Saturday": "5 AM–3 PM",
+        "Sunday": "5 AM–3 PM",
+        "Monday": "5 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklpP1BLRgBECO7iRhgaFQ59_I9cgo1-EuI9ByM5rTnDh1XMIc9MOY1xPDTxk7tJwa8SVN3kZ8eGcfTicU5NK-SbWA9lFQepbNRpFZ8DJhKKo5BMPtxxpVD8IKCcpZrNcW3PkG0",
+    "cid": "14196230909889396522",
+    "fid": "0x88405215cec61685:0xc50324cc3560bf2a",
+    "placeId": "ChIJhRbGzhVSQIgRKr9gNcwkA8U"
+}

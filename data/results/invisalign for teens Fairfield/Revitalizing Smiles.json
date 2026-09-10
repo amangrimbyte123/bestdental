@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Revitalizing Smiles",
+    "address": "2226 Black Rock Tpke #1, Fairfield, CT 06825",
+    "latitude": 41.1826328,
+    "longitude": -73.2530616,
+    "rating": 4.8,
+    "ratingCount": 22,
+    "type": "Prosthodontist",
+    "types": [
+        "Prosthodontist",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(203) 366-7600",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://revitalizingsmiles.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnw5L8prIkc-undzn4HE7JTsVT_DNfcjuj3SDR7-tpD-xS8Y3w60pmtFMHJAfPyWXlj2q8QxUN9kFXGogU9PHN1kQ7vHSzPoMoD0KvW4l40wWACH9K_DB9-VrXyiWCZQxpTKvc",
+    "cid": "10407346989889134480",
+    "fid": "0x89e80f9582276c9b:0x906e52f262929f90",
+    "placeId": "ChIJm2wngpUP6IkRkJ-SYvJSbpA"
+}

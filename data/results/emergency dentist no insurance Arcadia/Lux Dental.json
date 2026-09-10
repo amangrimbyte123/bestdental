@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Lux Dental",
+    "address": "4470 Highland Rd, Waterford Township, MI 48328",
+    "latitude": 42.6565411,
+    "longitude": -83.3757974,
+    "rating": 5,
+    "ratingCount": 245,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://luxdentalwaterford.com/",
+    "phoneNumber": "(248) 466-3409",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://book.getweave.com/83c87da7-f28f-4752-ba9e-74d5d8643ae0/appointment-requests/select-appt-type"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjDCBXQ1hEZQp_Zu8r3h-RUdXW285GDhkKLVjah2Ad5E2AaIZKTQaJCBJFK3aA6Tn9OfmHrD0wE-UQ6W45I1l2lZ-noAwtA-rRMN0G_IF8xkzZR5Wy0roS7ON9XfIJ0t7_JyVO",
+    "cid": "12938619743919551921",
+    "fid": "0x8824bdf56b01ce07:0xb38f361af82e35b1",
+    "placeId": "ChIJB84Ba_W9JIgRsTUu-Bo2j7M"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "460 Hospital Rd, New Roads, LA 70760",
+    "latitude": 30.688519099999997,
+    "longitude": -91.46416409999999,
+    "rating": 3.9,
+    "ratingCount": 1167,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1196-new-roads-la/?veh=seo_loc",
+    "phoneNumber": "(225) 638-8609",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5KZvLzw9fo3NybX-3jIMq2t-RG_IBGG8DdWhiRNm5WYomSBu71-TGJAvWUo9iUX5s0FY9Zyt1u9PZMCr3sbVqTdYE8vn_zp-BNnKPQ5Txt0tJ0lrBJkl3RDyULddA67QOXYzVPznC5dqQ",
+    "cid": "15642854997014497354",
+    "fid": "0x862439eb84f7a793:0xd91695bd89fe484a",
+    "placeId": "ChIJk6f3hOs5JIYRSkj-ib2VFtk"
+}

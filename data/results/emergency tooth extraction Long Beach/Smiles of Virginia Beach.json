@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Smiles of Virginia Beach",
+    "address": "984 First Colonial Rd #101, Virginia Beach, VA 23454",
+    "latitude": 36.8602753,
+    "longitude": -76.0260842,
+    "rating": 4.6,
+    "ratingCount": 400,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://smilesofvabeach.com/",
+    "phoneNumber": "(757) 481-3000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://rwl.io/47DMAkT"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVVCSZ1ZKNTnulDNuoxAvahPZIBA-ZVEEbBQJwxTh8bBGD0vklCc12dIBLsXfFFarPSN_gtHOYXb1trbKBxxBt46WAfet2KRa-4oBoEGG0DolH0jFQisEf6oaRqDb6iruOhQnBqBwLvN9e",
+    "cid": "17261205687042459122",
+    "fid": "0x89baedab5dac589f:0xef8c1f1e5b1e45f2",
+    "placeId": "ChIJn1isXavtuokR8kUeWx4fjO8"
+}

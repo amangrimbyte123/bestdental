@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "West Lomsville Dental Center",
+    "address": "2500 W Broadway #500, Louisville, KY 40211",
+    "latitude": 38.2492318,
+    "longitude": -85.7937661,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(502) 777-9311",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4GIlv7N08GEaFhcrRhL0oQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=87.63808&pitch=0&thumbfov=100",
+    "cid": "15874583457147048518",
+    "fid": "0x88696d311fd2452f:0xdc4dd98c108ad246",
+    "placeId": "ChIJL0XSHzFtaYgRRtKKEIzZTdw"
+}

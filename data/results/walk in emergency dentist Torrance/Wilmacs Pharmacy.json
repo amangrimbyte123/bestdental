@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Wilmacs Pharmacy",
+    "address": "3J7X+76W, Poinciana Dr, Nassau, Bahamas",
+    "latitude": 25.0632348,
+    "longitude": -77.3519337,
+    "rating": 4.3,
+    "ratingCount": 17,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy"
+    ],
+    "phoneNumber": "+1 242-323-1037",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUfvkMpAqt2tqceyjiiPG67tGVnxm7IfXaYTmlktCaZk-qwIz8CYrTj34OH7lB7foPfxtvXLDCkTcVKhjJFZ3KK7-yZd3X3XLAOfUu7Ko20ttAKefBuVA9PaYt80NHuKRSLQ",
+    "cid": "10680034040782407364",
+    "fid": "0x892f7ce6e5bc02d9:0x94371a5ff5ea46c4",
+    "placeId": "ChIJ2QK85eZ8L4kRxEbq9V8aN5Q"
+}

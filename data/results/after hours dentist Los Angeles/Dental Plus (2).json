@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Dental Plus.",
+    "address": "1808 US-190 D, DeRidder, LA 70634",
+    "latitude": 30.8489009,
+    "longitude": -93.3050598,
+    "rating": 4.7,
+    "ratingCount": 310,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://www.dentalplus-llc.com/",
+    "phoneNumber": "(337) 463-6545",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnG2HBfqNTy0udBIW9mqKYym5BPB1gVt6bCdYvjD6hA8gm9U6a5nMU3A4uOwLIEK3Nc0EwIfWojsWRVEeoljEOox1NXJmcywXr8n1YU7dGH6qMhkGqp6EL06Swmx8c0oDIWZLHkMyItCQg",
+    "cid": "4016475960875628662",
+    "fid": "0x863bad576f354c55:0x37bd639b30e33876",
+    "placeId": "ChIJVUw1b1etO4YRdjjjMJtjvTc"
+}

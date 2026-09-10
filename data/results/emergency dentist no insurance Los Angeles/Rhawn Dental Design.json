@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Rhawn Dental Design",
+    "address": "2412 Rhawn St, Philadelphia, PA 19152",
+    "latitude": 40.057141099999996,
+    "longitude": -75.0481413,
+    "rating": 4.7,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.rhawndentaldesign.com/",
+    "phoneNumber": "(215) 332-5259",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.oscargorendmd.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Z6563A4NCjcHWQNHwIEkuA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=218.29337&pitch=0&thumbfov=100",
+    "cid": "2556379511257933669",
+    "fid": "0x89c6b5418f6f2365:0x237a159f079da765",
+    "placeId": "ChIJZSNvj0G1xokRZaedB58VeiM"
+}

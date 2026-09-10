@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercentre",
+    "address": "764 Bd Arthur-Sauvé, Saint-Eustache, QC J7R 4K3, Canada",
+    "latitude": 45.5783193,
+    "longitude": -73.9211555,
+    "rating": 3.9,
+    "ratingCount": 3597,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/3089?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 450-491-6922",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9kMCR9nKDHmO0Q0M3Ngkk-0F6NRrWwzobHee-xisXnzSzjwNiOfbzfaXmjeE86h5_UGO5_EuR9xbFgF1WsPvI1FKK30XqSPtGgh_4bR1pJdzFC_K9td5-l536KLe9xE56_JxX",
+    "cid": "13104430544169651316",
+    "fid": "0x4cc9a16ef364744d:0xb5dc4a265102cc74",
+    "placeId": "ChIJTXRk826hyUwRdMwCUSZK3LU"
+}

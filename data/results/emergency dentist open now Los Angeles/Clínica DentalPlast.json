@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Clínica DentalPlast",
+    "address": "Cra. 8 #24- 131 Local 101, Comuna 2, Santa Marta, Magdalena, Colombia",
+    "latitude": 11.2367271,
+    "longitude": -74.20639349999999,
+    "rating": 5,
+    "ratingCount": 79,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Dental clinic",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Orthotics & prosthetics service",
+        "Prosthodontist"
+    ],
+    "website": "http://dentalplast.com.co/",
+    "phoneNumber": "+57 312 6837055",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "9 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://dentalplast.com.co/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkF-rwfEGtX9To-tjUFJIosdkuNdf2pncjYnAdIuPBNXeZ1SKCVgaRfHvrX4edTgwhD50h9qiEjcSDUVh2MyhMf2-YswoVFTlb9UkIJv2Tx5kliX7o51l8fuvXi_1su22bUvAdB",
+    "cid": "9372680908843541443",
+    "fid": "0x8ef4f54f45b87835:0x821273a0c4b463c3",
+    "placeId": "ChIJNXi4RU_19I4Rw2O0xKBzEoI"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1872 NJ-88, Brick Township, NJ 08724",
+    "latitude": 40.072665,
+    "longitude": -74.1249136,
+    "rating": 3.9,
+    "ratingCount": 5138,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Bakery",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1977-brick-nj/?veh=seo_loc",
+    "phoneNumber": "(732) 840-7772",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFet75ou3IeWfjfHYlM3nq77HoaMhVD2p_EJlil0fyEEC98c1QDvywEwjDlLwKoEulbt04akPLeSXtgrwrY2G8-UeEUbWQFbFFu_77PZqhPzYxj-fs8S40_XuAVJCTFI45_yw2",
+    "cid": "12095113921664796276",
+    "fid": "0x89c1838822d2a56b:0xa7da7a0772b64674",
+    "placeId": "ChIJa6XSIoiDwYkRdEa2cgd62qc"
+}

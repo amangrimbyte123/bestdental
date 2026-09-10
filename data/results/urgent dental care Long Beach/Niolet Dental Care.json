@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Niolet Dental Care",
+    "address": "300 E Railroad St, Long Beach, MS 39560",
+    "latitude": 30.352700799999997,
+    "longitude": -89.1462933,
+    "rating": 4.8,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://southernoaksdentalgroup.com/",
+    "phoneNumber": "(228) 864-8711",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=elPYQKsgcfcrMbhF8Exc2g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=25.831982&pitch=0&thumbfov=100",
+    "cid": "4841609200073201627",
+    "fid": "0x889c3cc5f8da1d67:0x4330d9ea5fa057db",
+    "placeId": "ChIJZx3a-MU8nIgR21egX-rZMEM"
+}

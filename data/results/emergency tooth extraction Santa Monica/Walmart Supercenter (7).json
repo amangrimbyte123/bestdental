@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "17309 I-30, Benton, AR 72015",
+    "latitude": 34.577236,
+    "longitude": -92.5801778,
+    "rating": 3.9,
+    "ratingCount": 4073,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/85-benton-ar/?veh=seo_loc",
+    "phoneNumber": "(501) 860-6135",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVk3ZHyOTpwd5PzC1TFenKDn_QEAg2vVR0s-dzm3tEqwKuJT0EwcbUY_qfgXn_VmLRL_sP2dyJOPjygGRnndDhWz7H86mw1VYRQ9oYE3FAGn62k7xDAAAdLIAAGDOzDbUdUW1bLELmJBU",
+    "cid": "8259606029264135646",
+    "fid": "0x87cd51778f2d3003:0x72a003ec1ef6a5de",
+    "placeId": "ChIJAzAtj3dRzYcR3qX2HuwDoHI"
+}

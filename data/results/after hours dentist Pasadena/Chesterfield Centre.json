@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Chesterfield Centre",
+    "address": "8096 Edwin Raynor Blvd, Pasadena, MD 21122",
+    "latitude": 39.1270461,
+    "longitude": -76.5319848,
+    "rating": 4.7,
+    "ratingCount": 11,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Doctor"
+    ],
+    "phoneNumber": "(602) 777-1688",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE-tsNN2BEz-KDRgVzZo2B1PmMifTQlpkcTuLlMODhSBZbtQtqFPecYmVV-ogUWvx5NLGVs4RNzs31jsmz8VMq7hZoMKOiem9J1vKyK83-Agalypx1bpxIzxwPsbeYVHLutueR8A",
+    "cid": "9850393652577956843",
+    "fid": "0x89b7feba2f530371:0x88b3a0d65fabf3eb",
+    "placeId": "ChIJcQNTL7r-t4kR6_OrX9ags4g"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "The Smile Factory",
+    "address": "Centro Comercial Dos rios, 2do Piso, Av. General Enriquez, 171102 Quito, Ecuador",
+    "latitude": -0.3024018,
+    "longitude": -78.4576038,
+    "rating": 5,
+    "ratingCount": 32,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.thesmilefactoryec.com/",
+    "phoneNumber": "+593 98 750 4999",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "9 AM–5:30 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCVM4YQ3P2GjOkwktFM4YitzBqpScG3PYrCJuKh0W755PTyl0Auo3u2OFM_HnhrpfKsd4b3mRnzlvxupW5x4G8kBkF-sj6nPErEJBH2Clh5TGF8tsHt3X4hG7LSbf3zdKk60PKrw",
+    "cid": "10690193869156310187",
+    "fid": "0x91d5bdba4fdc87fb:0x945b32af571edcab",
+    "placeId": "ChIJ-4fcT7q91ZERq9weV68yW5Q"
+}

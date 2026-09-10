@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "McGowan Family Dental",
+    "address": "3250 W 111th St, Chicago, IL 60655",
+    "latitude": 41.6918284,
+    "longitude": -87.7028522,
+    "rating": 4.8,
+    "ratingCount": 101,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://mcgowanfamilydental.com/",
+    "phoneNumber": "(773) 232-5383",
+    "openingHours": {
+        "Tuesday": "10 AM–5:30 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6AMoyIHzQ0ZMRGpkBk8Kg5waUyUVCjpkpf24IFnnwNlcqWzLq4ozmUrpfETu0i4NGCZlz6FDJu1IKjTFug3OWrwA1_HRpi6DTgfkooh5OVRWvKwowLCrpjIUzhhdGld-6u10P9Y3wk5I2",
+    "cid": "14464834666202977914",
+    "fid": "0x880e3b3434f62f05:0xc8bd6a7dadc8d67a",
+    "placeId": "ChIJBS_2NDQ7DogRetbIrX1qvcg"
+}

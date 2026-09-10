@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Kenneth W. Arida, DDS",
+    "address": "131 S Euclid Ave, Westfield, NJ 07090",
+    "latitude": 40.6548576,
+    "longitude": -74.3428955,
+    "rating": 4.9,
+    "ratingCount": 201,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "http://drarida.com/",
+    "phoneNumber": "(908) 546-1645",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://drarida.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNfH2uygm15qNsGk-ly17e7CsDVAEl_37BBq1Fpa9p7-A8Dewq8tzA_jjdXv-miESQwGufRo2VY-3c05geyWDC-i2tkxeLcu5rUsjCcGE_II5Dnd8AXYoPoBFX7qQan8TfvEqA",
+    "cid": "9234342966683243195",
+    "fid": "0x89c3b1a4f4f560bf:0x8026fa00a74812bb",
+    "placeId": "ChIJv2D19KSxw4kRuxJIpwD6JoA"
+}

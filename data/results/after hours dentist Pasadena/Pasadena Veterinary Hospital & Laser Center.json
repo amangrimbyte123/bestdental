@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Pasadena Veterinary Hospital & Laser Center",
+    "address": "7000 Central Ave, St. Petersburg, FL 33707",
+    "latitude": 27.7705704,
+    "longitude": -82.735534,
+    "rating": 4.4,
+    "ratingCount": 233,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Pet boarding service"
+    ],
+    "website": "https://pasadenaveterinaryhospital.com/",
+    "phoneNumber": "(727) 381-3739",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://pasadenaveterinaryhospital.com/location-contact/#appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkty0gx73AMZtUha5hqsSjoA_rIArnqq6b9oja7ucAOMFE3e3-_YuXHbjtR9zOlbcI3PoSCsVy1EalQ7fSCE8ITKPv_UxCRsGBNcFuoqSn-V4j1bxlDwtCz9F-yvfoaSeiWbMh1bM33ANEq",
+    "cid": "12173017444536865499",
+    "fid": "0x88c2fd2d47c007ed:0xa8ef3eded240d2db",
+    "placeId": "ChIJ7QfARy39wogR29JA0t4-76g"
+}

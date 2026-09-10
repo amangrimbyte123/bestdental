@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Harmony Dental of Port Richmond",
+    "address": "3386 Memphis St, Philadelphia, PA 19134",
+    "latitude": 39.991411,
+    "longitude": -75.102424,
+    "rating": 4.8,
+    "ratingCount": 223,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "https://dentistportrichmond.com/",
+    "phoneNumber": "(267) 262-6201",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/harmonydmd?rwg_token=AE37R_j1zZoKK9ujz624UpC4dsWPypJLYKE5AlpB2rQNq3lmlwh_hIhLGMOw5ZcPEke93bQmOrPt3v3s74ZmCgrlP_dhn37AuA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnX0cO7cR7KMkffrFVW1fBZvQuLYy82a8O2ZzRrUocJr21Ak9KbL2D9EtshcEyr-4yCSF-xKigXjzK1yuvRtA8x76-7I9gA-l6kzpatz5hJNiWJCKgkbvL5D-XrHJbHJl167FkZ",
+    "cid": "15590459979194015003",
+    "fid": "0x89c6c9d5f8a41d77:0xd85c70bfd0cd9d1b",
+    "placeId": "ChIJdx2k-NXJxokRG53N0L9wXNg"
+}

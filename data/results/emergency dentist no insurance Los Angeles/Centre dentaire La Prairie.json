@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Centre dentaire La Prairie",
+    "address": "660 Chem. de Saint-Jean, La Prairie, QC J5R 2L3, Canada",
+    "latitude": 45.4148438,
+    "longitude": -73.4856925,
+    "rating": 4.5,
+    "ratingCount": 137,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.laprairiecentredentaire.com/",
+    "phoneNumber": "+1 450-444-3368",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://laprairiecentredentaire.com/calendrier"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxGb0u45Qber52ilyzfnaKcUTsNT3TbcehfkqKq-BQEIyD99fuzOnuEcnIsJOW9ssBdNy9_d9SQ1Qg6GNjca1n79TOp15a0ctc_tTA7TA0cCj4-tmehQHFXwq4-kIHUsDxwPgw",
+    "cid": "9887670432353666932",
+    "fid": "0x4cc90ef0413a4553:0x89380fdf0092c774",
+    "placeId": "ChIJU0U6QfAOyUwRdMeSAN8POIk"
+}

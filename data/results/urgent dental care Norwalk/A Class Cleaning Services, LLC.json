@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "A Class Cleaning Services, LLC",
+    "address": "40 Richards Ave, Norwalk, CT 06854",
+    "latitude": 41.092194,
+    "longitude": -73.4499072,
+    "rating": 5,
+    "ratingCount": 76,
+    "type": "Janitorial service",
+    "types": [
+        "Janitorial service",
+        "Carpet cleaning service",
+        "Tile cleaning service",
+        "Upholstery cleaning service",
+        "Window cleaning service"
+    ],
+    "website": "https://www.aclasscleaningservices.com/",
+    "phoneNumber": "(475) 271-1507",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.aclasscleaningservices.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9dY9ElYNcnvRUtjpUEf_4wMpSYw0bG0BCZSl4f5uDJ0whE8UYjUVG0JiJuYzrDaIOQT-VkNA877-VIhlgb5iBfpiPsz1WoPKvvNVcdWMAzGq6QfLeDyu18sBW5ICwCVOswXqq",
+    "cid": "6000565773422366231",
+    "fid": "0x89e80f6d3e1f8f1d:0x53464ac750350e17",
+    "placeId": "ChIJHY8fPm0P6IkRFw41UMdKRlM"
+}

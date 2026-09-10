@@ -1,0 +1,30 @@
+{
+    "position": 17,
+    "title": "Miami University",
+    "address": "501 E High St, Oxford, OH 45056",
+    "latitude": 39.508748499999996,
+    "longitude": -84.73449149999999,
+    "rating": 4.6,
+    "ratingCount": 620,
+    "type": "University",
+    "types": [
+        "University",
+        "Public university"
+    ],
+    "website": "https://miamioh.edu/",
+    "phoneNumber": "(513) 529-1809",
+    "description": "Expansive public school known for its scenic campus, museums & liberal arts programs.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl21t-eqC2R3U_nkSv_yZd5X8gy3VmgHGDyntPX9qiUe1GEPGfoVZ9YU_4cQjuu67hSO6hUQmAE-G0dXENpPetaewFP_6JFcVUTZABG2Ga2JAUAuoeVWlZd1qZ5bPgfBSkixL862g",
+    "cid": "18223715485148692239",
+    "fid": "0x884022c4d025ec71:0xfce7a4ae2c12bf0f",
+    "placeId": "ChIJcewl0MQiQIgRD78SLK6k5_w"
+}

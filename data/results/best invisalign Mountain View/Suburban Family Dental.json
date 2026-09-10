@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Suburban Family Dental",
+    "address": "645 W Golf Rd, Des Plaines, IL 60016",
+    "latitude": 42.0472898,
+    "longitude": -87.9369949,
+    "rating": 4.8,
+    "ratingCount": 154,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Periodontist"
+    ],
+    "website": "https://www.suburbanfamilydental.net/",
+    "phoneNumber": "(847) 640-0778",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://rwl.io/3rlFfpn",
+        "https://d1.patientconnect365.com/Portal/Index/5a52126f8aa9453aab8c6b50e6bcf637/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjrV7t8kf2Ark5b4fJcC45N1No1YKmYgibiLPhpC4mDDX4kQBOBGjm2Z4l1dBXmcTMSknpVQuHZFlf1SqcRdB-RahYv9Bdl-KWZLhwPepnvM-9bVH7bphY6gi1eUVDqrL3PAfc9Q",
+    "cid": "5265306925808638162",
+    "fid": "0x880fb0b2521b372b:0x491220c0923a58d2",
+    "placeId": "ChIJKzcbUrKwD4gR0lg6ksAgEkk"
+}

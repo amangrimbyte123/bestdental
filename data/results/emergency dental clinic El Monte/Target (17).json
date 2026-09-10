@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "1020 Broad St, Philadelphia, PA 19146",
+    "latitude": 39.9382594,
+    "longitude": -75.16733889999999,
+    "rating": 3.3,
+    "ratingCount": 178,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/philadelphia-broad-and-washington/3263",
+    "phoneNumber": "(215) 201-3956",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9Ii7ZJt_DONdOgkH9OgjzvMi62_t5a8b8o-J-uHIkWmwCzG9PnJ2xem_VN7MG_DxwstFgeg4qmuHGvaBX7iBHsoeMmWhDdH2vBTe0sw-_dbtyoDZGUkdakQaOhO3-WHdxPGuFOA",
+    "cid": "654501877970100399",
+    "fid": "0x89c6c7324f35297f:0x91541fd853be0af",
+    "placeId": "ChIJfyk1TzLHxokRr-A7hf1BFQk"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Brian Mayday, DDS",
+    "address": "21 E Main St, Milan, MI 48160",
+    "latitude": 42.0848197,
+    "longitude": -83.6827239,
+    "rating": 4.5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(734) 439-1131",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "2–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=I70SbQ7TTC3ihRqhptuIgg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=55.04908&pitch=0&thumbfov=100",
+    "cid": "7855167358836043587",
+    "fid": "0x883ca2217fce6a69:0x6d0329182aaa6f43",
+    "placeId": "ChIJaWrOfyGiPIgRQ2-qKhgpA20"
+}

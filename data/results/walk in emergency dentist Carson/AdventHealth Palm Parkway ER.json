@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "AdventHealth Palm Parkway ER",
+    "address": "7823 Palm Pkwy, Orlando, FL 32836",
+    "latitude": 28.397171999999998,
+    "longitude": -81.491165,
+    "rating": 4.4,
+    "ratingCount": 863,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Emergency care service",
+        "Medical clinic"
+    ],
+    "website": "https://www.adventhealth.com/hospital-and-emergency-room/adventhealth-palm-parkway-er",
+    "phoneNumber": "(407) 550-0500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqLq_7lKLNASwMWDkjAY8LzRytaG29lW1DBzZJWOIuZc2ieGhV4ItLvu5BiJIk55LH-chs6uZQEnN-9-Ey5csI2iICndhxVVe52EWobrKRHJefQ9Be6YaTK4NTkKDnhvnmKDGaKg",
+    "cid": "4891558199788639008",
+    "fid": "0x88dd81bf41e5d65b:0x43e24e44208d1320",
+    "placeId": "ChIJW9blQb-B3YgRIBONIERO4kM"
+}

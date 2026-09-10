@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Urgent Care Dental",
+    "address": "673 Rutherford Ave, Trenton, NJ 08618",
+    "latitude": 40.233520999999996,
+    "longitude": -74.78240149999999,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(833) 844-1116",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvgl6nL4a3LFOo9p8_ux2xPL_Ap_nwbfpPDet0aZII20ndW-gcI3qOuE75Bj6Su5MJuE1ve8El6sH8ZWniUnKdJGuf2J1fhrJfofr1OyQpBEQcU2S4Nci_D95UD2hVnVTbCHqgZ8MAwjI",
+    "cid": "1836266725026781843",
+    "fid": "0x89c1575f5d73e7e1:0x197bbadb82175a93",
+    "placeId": "ChIJ4edzXV9XwYkRk1oXgtu6exk"
+}

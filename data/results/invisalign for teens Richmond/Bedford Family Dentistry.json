@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Bedford Family Dentistry",
+    "address": "308 E Main St, Bedford, VA 24523",
+    "latitude": 37.3334543,
+    "longitude": -79.5208808,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://bedfordvadentist.com/",
+    "phoneNumber": "(540) 227-7862",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0czXdDp0JXAwlmeXun0B_4glkrVyyudGI1UIBK2DqoC9cv7--zH5dul-tSyRbxGubc-IPd29onky_RB79l33nz3hD42Uc4CFrnxBqdo6oTADy1UMQgFv8uobbAEDuTQIkZ2I7iU3fkdS2",
+    "cid": "3567063035074735172",
+    "fid": "0x884d31a1ba23683b:0x3180c0ee690e6c44",
+    "placeId": "ChIJO2gjuqExTYgRRGwOae7AgDE"
+}

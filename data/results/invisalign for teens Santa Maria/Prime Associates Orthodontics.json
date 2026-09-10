@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Prime Associates Orthodontics",
+    "address": "21128 Washington Pkwy, Frankfort, IL 60423",
+    "latitude": 41.5053541,
+    "longitude": -87.863821,
+    "rating": 4.8,
+    "ratingCount": 22,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.paortho.org/",
+    "phoneNumber": "(815) 464-6465",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.paortho.org/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRZATZBw0CfcFuLlN4Vl7EUTbSAeYx1BvhsfS0zn1Sm3AhPKfASlMJTX12YbIhgyIkeJCBUtbwS0KMHa4L0rhnM2YNIiLaTEbbjLSJ-urexVkG8R5ZxWMPPRgr8dISNmtc8Jlv",
+    "cid": "7308456217430728490",
+    "fid": "0x880e6bc485e6825d:0x656cda3538741f2a",
+    "placeId": "ChIJXYLmhcRrDogRKh90ODXabGU"
+}

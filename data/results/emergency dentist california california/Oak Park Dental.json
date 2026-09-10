@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Oak Park Dental",
+    "address": "7617 Mineral Point Rd #120, Madison, WI 53717",
+    "latitude": 43.0601645,
+    "longitude": -89.5151238,
+    "rating": 4.9,
+    "ratingCount": 815,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.oakparkdentalmadison.com/",
+    "phoneNumber": "(608) 200-4463",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqqlxXpwUtjF9vx-fuSzjnoMAe9a7bSKOfcZhzXgjmGyrDc5zydXkg0xyK8gFseBA-cDuOJzaHDgwnCPH9S5j5cI1DrSAYHCbU7vN4QgBpjC4voMiLR_CRmVD4_eBpRrGk1Prp6w",
+    "cid": "15000189076538312195",
+    "fid": "0x8807aef4f0cf17e3:0xd02b607d9ec2c603",
+    "placeId": "ChIJ4xfP8PSuB4gRA8bCnn1gK9A"
+}

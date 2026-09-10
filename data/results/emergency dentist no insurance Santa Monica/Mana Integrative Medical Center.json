@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Mana Integrative Medical Center",
+    "address": "Santa Monica Residencial, Cl. 26 Nte. #6BIS -38, San Vicente, Cali, Valle del Cauca, Colombia",
+    "latitude": 3.4687333999999996,
+    "longitude": -76.5301633,
+    "rating": 4,
+    "ratingCount": 35,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "phoneNumber": "+57 310 8211543",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://centromedicomana.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnl7wQiOav1ya3Yh11x5rgFfbnIuUUzb3x4_md6p8xRsmBluxr_VNe89DMcys41lSrGzHxTNrlDwY4bAnilQncPWDcTUoxsAl-GzEdVLRrjUCyoR-2s0nyeS4hhB6EhmGyo34tH1g",
+    "cid": "894630656489180988",
+    "fid": "0x8e30a61154bd120b:0xc6a5dd795364f3c",
+    "placeId": "ChIJCxK9VBGmMI4RPE82ldddagw"
+}

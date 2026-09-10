@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Lookout Mountain Dental",
+    "address": "120 N Watauga Ln, Lookout Mountain, TN 37350",
+    "latitude": 34.9917498,
+    "longitude": -85.354297,
+    "rating": 5,
+    "ratingCount": 571,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://lookoutmountaindental.com/",
+    "phoneNumber": "(423) 821-7508",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-cilEP6q9E4eym5MFZl012HzGbK0KAZB__utUX56T_EtinUGgLDbsmDAKiyZzv-tQh1udErPNVLsSOInnQWglRqI1jqhQew4XOL-pZ4Zz6m3JhUzxBju6czS5gBStEQ",
+    "cid": "14628911684825510690",
+    "fid": "0x88605c80320e0769:0xcb0455ab8895f322",
+    "placeId": "ChIJaQcOMoBcYIgRIvOViKtVBMs"
+}

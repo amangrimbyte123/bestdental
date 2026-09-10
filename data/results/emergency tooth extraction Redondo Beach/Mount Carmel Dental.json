@@ -1,0 +1,25 @@
+{
+    "position": 19,
+    "title": "Mount Carmel Dental",
+    "latitude": 26.270258499999997,
+    "longitude": -80.24964299999999,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Service establishment"
+    ],
+    "website": "https://mcarmeldental.com/",
+    "phoneNumber": "(954) 796-0310",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "cid": "15924642709609334581",
+    "fid": "0xdf834e5b39fc08b:0xdcffb22c09474735",
+    "placeId": "ChIJi8Cfs-U0-A0RNUdHCSyy_9w"
+}

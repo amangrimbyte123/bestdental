@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Sam's Club",
+    "address": "101 Conley Rd, Columbia, MO 65201",
+    "latitude": 38.951491,
+    "longitude": -92.296443,
+    "rating": 4.3,
+    "ratingCount": 1269,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/8163-columbia-mo",
+    "phoneNumber": "(573) 875-2979",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqTRzJkZaIUVkDsz3jZsMSKi_jq3S22PB1ixNkSneUXHlcKL4fRM4AgDJQZrDSU7tgNoYzjaipURJjDc6xMwARYM6mbO-I9Z8xKh8ogxsDCC9XNdwWdssJBcR_g8SqP1lt3LMk",
+    "cid": "7809985380476745019",
+    "fid": "0x87dcb81bbad6c007:0x6c62a453104f753b",
+    "placeId": "ChIJB8DWuhu43IcRO3VPEFOkYmw"
+}

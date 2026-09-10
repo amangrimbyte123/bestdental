@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Prevention Orthodontics",
+    "address": "250 W Kensington Rd STE 2B, Mt Prospect, IL 60056",
+    "latitude": 42.0810499,
+    "longitude": -87.93995509999999,
+    "rating": 5,
+    "ratingCount": 40,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://preventionorthodontics.com/",
+    "phoneNumber": "(847) 255-4691",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://ai.getdeardoc.com/qb/zo7GdmJqgXb6yRPM/DYRAQrGpYKEW05dx?gmbmessage"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Eps8brULeR7C8CGZlwuiPw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=265.62842&pitch=0&thumbfov=100",
+    "cid": "13230344352409591398",
+    "fid": "0x880fba2243f1a175:0xb79ba01755781e66",
+    "placeId": "ChIJdaHxQyK6D4gRZh54VRegm7c"
+}

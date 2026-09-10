@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "The Stein Dental Group",
+    "address": "1081 Hope St, Stamford, CT 06907",
+    "latitude": 41.0955308,
+    "longitude": -73.5190396,
+    "rating": 4.8,
+    "ratingCount": 1551,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://thesteindentalgroup.com/",
+    "phoneNumber": "(203) 329-8444",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "7 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=21287&elid=21000000000335"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVhR5YA4_5hw0AYoUa4tzBVIqSDM6fGJ_9WApkqe_xBttPjYkDW3oxRtetxrE_KxQEdJ471hBMbmxabrFbXl02tJ3byn3tUzlSm81AGkIbN5vh2J3LuxLhp8MwLihxyhyHAZnc",
+    "cid": "12655977262045509121",
+    "fid": "0x89c2a11bec906faf:0xafa31043fda4b601",
+    "placeId": "ChIJr2-Q7BuhwokRAbak_UMQo68"
+}

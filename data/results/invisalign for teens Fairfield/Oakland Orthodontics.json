@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Oakland Orthodontics",
+    "address": "2789 Rochester Rd, Troy, MI 48083",
+    "latitude": 42.5611829,
+    "longitude": -83.1301357,
+    "rating": 4.8,
+    "ratingCount": 91,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.oaklandorthodontics.com/",
+    "phoneNumber": "(248) 817-2623",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.oaklandorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcFHkNpIoBf4EdFpOFVfQk4PfZnYrlgK-jiaB89uN21SYpu0xN1CJEBCmsb_fg4nSH6lIuNJ9eQyP6ux-idbUd-yyqPqsrlZKWaGfRar9_ZAvOKeEgk13cXNtK5mwpM9OUFZbl",
+    "cid": "10583655604643487188",
+    "fid": "0x8824c59bc2bd1069:0x92e0b2b2a3d8ddd4",
+    "placeId": "ChIJaRC9wpvFJIgR1N3Yo7Ky4JI"
+}

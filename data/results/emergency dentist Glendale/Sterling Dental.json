@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Sterling Dental",
+    "address": "500 W Silver Spring Dr Ste K240, Glendale, WI 53217",
+    "latitude": 43.118927,
+    "longitude": -87.9156295,
+    "rating": 4.9,
+    "ratingCount": 87,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.sterlingdentalwi.com/",
+    "phoneNumber": "(414) 962-7110",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onlinebooking.mydentistlink.com/f43f98a0-1121-4360-b4eb-f1c38b071aab/b446d6e2-94c8-41d3-bb26-59af4b2b0fe4"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnl34cj8Eyomy_S92BlaQrBKCwbQaQCnYTtDJGc5X2FlDFv5mvcyB7SHIVml-O-9o3i7ULqZbpat6AbQLok_8-T8Neya1NZXJLLR4V8eXdQHtEOmQ8lLrqAJBW_SjnJZw9sW3I8u1GSvXQ",
+    "cid": "5227325598729251619",
+    "fid": "0x88051fae795dfea9:0x488b30efbd902b23",
+    "placeId": "ChIJqf5dea4fBYgRIyuQve8wi0g"
+}

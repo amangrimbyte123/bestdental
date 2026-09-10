@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Mint Dental",
+    "address": "420 N Broadway, Jericho, NY 11753",
+    "latitude": 40.7880138,
+    "longitude": -73.5360056,
+    "rating": 4.8,
+    "ratingCount": 117,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.gomintdental.com/",
+    "phoneNumber": "(516) 433-1333",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–8 PM",
+        "Friday": "10 AM–8 PM",
+        "Saturday": "10 AM–8 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1hMUq_htyfw_HBuWLXKZxm_tWjPlejf_8yNzkpsA6Gg6QJ0nxZlrZrz9T9YTi3zdwzVBTyDFnWl32BmdH_fgwvz4UNY2uZVqJLrxxhp5Jb-HoDR3SveS3xeMV_JkJR4c1osXH",
+    "cid": "18158377652312104596",
+    "fid": "0x89c2813fdfa9d645:0xfbff84447f745e94",
+    "placeId": "ChIJRdap3z-BwokRlF50f0SE__s"
+}

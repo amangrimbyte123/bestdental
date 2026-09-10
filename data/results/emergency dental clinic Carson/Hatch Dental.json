@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Hatch Dental",
+    "address": "208 N Locust St, Reedsburg, WI 53959",
+    "latitude": 43.5336833,
+    "longitude": -90.0047603,
+    "rating": 4.9,
+    "ratingCount": 82,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hatchdental.com/",
+    "phoneNumber": "(608) 524-4775",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmWsPOvrnftaee17MDQvnr6V2kEKjAHVd_jbOWhp7ULj9llxRcbkrEvrcBT1WU2P7nWwJv-9bausVPX6nN-tAcz7uvBNCKDbCO92IA8CLxx_O932OPfd4j6dj3vbjSfTXpctIb",
+    "cid": "9768320757648634889",
+    "fid": "0x87fdf58f329f614d:0x87900bf96bb8b409",
+    "placeId": "ChIJTWGfMo_1_YcRCbS4a_kLkIc"
+}

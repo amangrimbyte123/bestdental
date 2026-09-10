@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Town Center Dental, PC",
+    "address": "100 Greyrock Pl #116, Stamford, CT 06901",
+    "latitude": 41.0529958,
+    "longitude": -73.5369585,
+    "rating": 2.3,
+    "ratingCount": 48,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(203) 348-0300",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–8 PM",
+        "Friday": "10 AM–8 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhbtFiPhlTsBLJZgMAAXdNPgn6QVjutRWhFa7pu3TCvPRTOWpCJY1FHBxaLIpd1U4_Bj1MXzQ7D77Y8iU01RD-LrzYCrR1ySv8WHIorD-zklFCv79u6_UAwtaHAgK8zmxcQYCTdQ",
+    "cid": "16638441288253506832",
+    "fid": "0x89c2a1e78bd0ed3f:0xe6e79e328a8b0510",
+    "placeId": "ChIJP-3Qi-ehwokREAWLijKe5-Y"
+}

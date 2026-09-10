@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Mountain View Dental",
+    "address": "5 Campus Ln, Easthampton, MA 01027",
+    "latitude": 42.2705087,
+    "longitude": -72.6706299,
+    "rating": 4.9,
+    "ratingCount": 233,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://mv-dental.com/",
+    "phoneNumber": "(413) 527-2330",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6gkKzqHhtHigz_kppAe9XegpZad6o-yODh22RPMW9Pk6oVE9aKL_DgIDIRD_IFpzLdFzBnsRwMmcHmCzVlFH6_yIuHY5Dj3LUZCL4cH97veJJI4lCG9icFXPHh4CV3OEuQ_w",
+    "cid": "15937202799426263357",
+    "fid": "0x89e6d8f8ed863c25:0xdd2c5181d529d93d",
+    "placeId": "ChIJJTyG7fjY5okRPdkp1YFRLN0"
+}

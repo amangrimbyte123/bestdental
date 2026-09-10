@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Selma Kaplan DMD",
+    "address": "10 Mott Ave #4A, Norwalk, CT 06850",
+    "latitude": 41.1164051,
+    "longitude": -73.4170236,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Periodontist",
+    "types": [
+        "Periodontist",
+        "Dentist"
+    ],
+    "website": "https://www.norwalkperio.com/",
+    "phoneNumber": "(203) 857-4840",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "8:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bCnwMISbwBfGQMssgrVmfA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=304.84827&pitch=0&thumbfov=100",
+    "cid": "13735172027885246563",
+    "fid": "0x89e81c328f3e2333:0xbe9d222ff2fb5863",
+    "placeId": "ChIJMyM-jzIc6IkRY1j78i8inb4"
+}

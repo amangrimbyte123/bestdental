@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Seminole Springs Veterinary Clinic",
+    "address": "24408 FL-44, Eustis, FL 32736",
+    "latitude": 28.850327,
+    "longitude": -81.553895,
+    "rating": 4.6,
+    "ratingCount": 92,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Pet groomer"
+    ],
+    "website": "http://seminolespringsvet.com/",
+    "phoneNumber": "(352) 434-0056",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIk0tR4wxPVJW4kKAK8wnUIvcn772TlQOuKz7p9XCJGRSSIYWC0qVdwbA5kukVe4bxFFx-4_IYnYLlzX18EhES9wMIxzBgjbpjm5gmyWU1p6rSbjwOt4j4O59ZYFRAbLIA45f9_w",
+    "cid": "1845919305651787514",
+    "fid": "0x88e7a0ddfe544a47:0x199e05d4116916fa",
+    "placeId": "ChIJR0pU_t2g54gR-hZpEdQFnhk"
+}

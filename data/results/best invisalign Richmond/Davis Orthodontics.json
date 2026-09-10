@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Davis Orthodontics",
+    "address": "10131 Yonge St, Richmond Hill, ON L4C 1T5, Canada",
+    "latitude": 43.8745145,
+    "longitude": -79.4375708,
+    "rating": 4.8,
+    "ratingCount": 534,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.davisortho.ca/",
+    "phoneNumber": "+1 905-884-7550",
+    "openingHours": {
+        "Tuesday": "8:10 AM–5 PM",
+        "Wednesday": "8:10 AM–5 PM",
+        "Thursday": "8:10 AM–5 PM",
+        "Friday": "8:10 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://winningsmile.as.me/schedule/a745466a/appointment/14221362/calendar/3928927",
+        "https://www.davisortho.ca/new-patients/request-a-free-exam/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZBKwX1wKidnh2C4n_8pJOEqgJhK81uml63WwcqIrwgUfP4YUMHMUB0-kgY17zlKKkbf3o5tddgQiaGUBDCA4vAf-XPMyPEpmfTvGvA3okbrp0a4v6utffFUu_aWKEueKT4Jz01w",
+    "cid": "4622990898728265179",
+    "fid": "0x882b2a4d75048b4d:0x402829ba8e8fe5db",
+    "placeId": "ChIJTYsEdU0qK4gR2-WPjropKEA"
+}

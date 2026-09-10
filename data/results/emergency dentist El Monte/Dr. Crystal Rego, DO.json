@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Dr. Crystal Rego, DO",
+    "address": "1684 NE Miami Gardens Dr, Miami, FL 33180",
+    "latitude": 25.945540899999997,
+    "longitude": -80.1686891,
+    "rating": 4.9,
+    "ratingCount": 156,
+    "type": "Internist",
+    "types": [
+        "Internist",
+        "Doctor"
+    ],
+    "website": "https://www.msmc.com/doctor/crystal-rego/",
+    "phoneNumber": "(305) 919-1970",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=xhrvqlb7Hu_rAD4qpzOeBQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=87.95194&pitch=0&thumbfov=100",
+    "cid": "11599091722219529410",
+    "fid": "0x88d9ac5f0c0139d9:0xa0f840777c11a4c2",
+    "placeId": "ChIJ2TkBDF-s2YgRwqQRfHdA-KA"
+}

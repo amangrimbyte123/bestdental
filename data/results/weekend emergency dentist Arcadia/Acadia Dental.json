@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Acadia Dental",
+    "address": "200 Belchase Dr, Matawan, NJ 07747",
+    "latitude": 40.4063616,
+    "longitude": -74.2748117,
+    "rating": 4.9,
+    "ratingCount": 478,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.acadiadentalcare.com/",
+    "phoneNumber": "(732) 290-1660",
+    "openingHours": {
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "10 AM–6:30 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://local.demandforce.com/b/therightsmile/schedule?widget=1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmv_L8P4Al2DyI3nh1gYk9eo6b-sbuMXKJL9QtlMjsryfrIxQHVYSMmMwiGNKKnNBGlxf92XDm2RqfRYqAGRLd6wRp3H4YG6qP9uNK_QIeqyBzaSzn_xhDRDcRowVzM_tDWwjA",
+    "cid": "2928651012908852100",
+    "fid": "0x89c3ccb78835cee9:0x28a4a8945f852384",
+    "placeId": "ChIJ6c41iLfMw4kRhCOFX5SopCg"
+}

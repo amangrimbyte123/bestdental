@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Penn Medicine University City",
+    "address": "3737 Market St, Philadelphia, PA 19104",
+    "latitude": 39.9570541,
+    "longitude": -75.19760889999999,
+    "rating": 3.5,
+    "ratingCount": 133,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Wellness center"
+    ],
+    "website": "https://www.pennmedicine.org/Locations/Multispecialty-location/Penn-Medicine-University-City?y_source=1_NDE5ODEyNi03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(215) 316-5151",
+    "openingHours": {
+        "Tuesday": "7:45 AM–5 PM",
+        "Wednesday": "7:45 AM–8:15 PM",
+        "Thursday": "7:45 AM–5 PM",
+        "Friday": "7:45 AM–5 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–8:15 PM"
+    },
+    "bookingLinks": [
+        "https://www.pennmedicine.org/make-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlc8ww0Y5Tu4fHpCok0XobiRKEsYZ1jv05JJmpjykKTn5XLxFvlzmliDb9jrbCe06Y5SQX0hqbPdxkLbFi_1y1HFNYQTXN2_dJCHCme98hZnfDC0cEKbEdhB6RV8bNaIbCMvTkJ",
+    "cid": "6700292962816925888",
+    "fid": "0x89c6c656dcf308a1:0x5cfc38f333c0a0c0",
+    "placeId": "ChIJoQjz3FbGxokRwKDAM_M4_Fw"
+}

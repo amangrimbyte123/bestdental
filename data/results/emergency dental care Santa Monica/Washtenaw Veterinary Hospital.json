@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Washtenaw Veterinary Hospital",
+    "address": "2729 Packard St, Ann Arbor, MI 48108",
+    "latitude": 42.2450817,
+    "longitude": -83.71274199999999,
+    "rating": 4.6,
+    "ratingCount": 179,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "http://www.washtenawveterinaryhospital.com/",
+    "phoneNumber": "(734) 971-5800",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPLGPDy80anPp6GFBwGS9xIbvVK9c6a9f7SZYq1ohA_JsfMFDOsDBZI4WL4OdG4w1apzfWnGR3-ItKY4xI4zjSa8Q1wfAM1Ft_zvFyAdQibaEeEQus9O1CrJihbI8rRN1vc8GppA",
+    "cid": "18329608565237136609",
+    "fid": "0x883caf0d9577ab01:0xfe5fd9e02aeabce1",
+    "placeId": "ChIJAat3lQ2vPIgR4bzqKuDZX_4"
+}

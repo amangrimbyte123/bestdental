@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Dental Art Clinic",
+    "address": "1512 N Elmhurst Rd, Mt Prospect, IL 60056",
+    "latitude": 42.0948353,
+    "longitude": -87.93741639999999,
+    "rating": 4.8,
+    "ratingCount": 176,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "https://mydentalart.com/",
+    "phoneNumber": "(847) 590-5200",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://mydentalart.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklhIpomZ0_OO67-xX94cXBV7ezgrSFEEZJBcYGHyeE2sHB16NJocBaaOXCZENZV7byMZxkHU7W9QozxWe65pKeoUgkVzxoStZPnB0zWRBMItt1adKwdG2D6P2frZxh6xp58GU",
+    "cid": "16296817443704050028",
+    "fid": "0x880fba2bdd719215:0xe229ed1eed5e916c",
+    "placeId": "ChIJFZJx3Su6D4gRbJFe7R7tKeI"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Trinity Health Livonia Hospital",
+    "address": "36475 Five Mile Rd, Livonia, MI 48154",
+    "latitude": 42.3943459,
+    "longitude": -83.4043441,
+    "rating": 2.8,
+    "ratingCount": 873,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Doctor",
+        "Emergency care physician"
+    ],
+    "website": "https://www.trinityhealthmichigan.org/location/trinity-health-livonia",
+    "phoneNumber": "(734) 655-4800",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkK8w8f6G0NaoGMqCBp-buYxj-LBuZPzJGWNM8yRrY12M5uzPbgWx6gNG63Elgu9phczOzIexurJg59XZhIZ-UruoeUcw3XZTY74_Z__59APyeddjzHScNvNk7PmZZa4XTFktAJYQ",
+    "cid": "12244543967954177963",
+    "fid": "0x8824b28e9c0cff3f:0xa9ed5bdd4e8f8fab",
+    "placeId": "ChIJP_8MnI6yJIgRq4-PTt1b7ak"
+}

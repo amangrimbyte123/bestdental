@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart",
+    "address": "270 Indian Run St, Exton, PA 19341",
+    "latitude": 40.0224816,
+    "longitude": -75.6333562,
+    "rating": 3.6,
+    "ratingCount": 3823,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2167-exton-pa?veh=seo_loc",
+    "phoneNumber": "(484) 875-9053",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrBkOnz_K62A0KgfLBal1jZ_VEEsVDLNA-XnWfMzNyzzmk-LSwWhUuD7ajxMPwBSOUHGm0AihS5YQu_HglfmnpNK_pekCs_j-e5e59EedCRKwbzJoBUPPuiXj6WiPVcTkr6x2I",
+    "cid": "7805974954453296454",
+    "fid": "0x89c6f487085d4a37:0x6c5464dcfdc8e546",
+    "placeId": "ChIJN0pdCIf0xokRRuXI_dxkVGw"
+}

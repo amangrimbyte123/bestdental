@@ -1,0 +1,33 @@
+{
+    "position": 15,
+    "title": "Sam's Club",
+    "address": "3621 William Penn Hwy, Monroeville, PA 15146",
+    "latitude": 40.4360761,
+    "longitude": -79.799927,
+    "rating": 4.3,
+    "ratingCount": 1394,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6677-monroeville-pa",
+    "phoneNumber": "(412) 856-7162",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl33BRrTaPKwff8s5DN-NL-jlwNg_8SID90fX_ShWSjAL2ncASf3rvJrSdCtPOm-eRZZ8dyVzFWsbH6Tpx4mIEfykCY_WHUPGvlrxtbxU0WHhY3583TWilARONB6wK0pudc6yTnBA",
+    "cid": "13296034273920769666",
+    "fid": "0x8834ebdb31f2700d:0xb88500ba0a775e82",
+    "placeId": "ChIJDXDyMdvrNIgRgl53CroAhbg"
+}

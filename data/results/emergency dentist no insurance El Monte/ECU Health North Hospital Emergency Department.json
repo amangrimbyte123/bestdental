@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "ECU Health North Hospital Emergency Department",
+    "address": "250 Smith Church Rd, Roanoke Rapids, NC 27870",
+    "latitude": 36.4322466,
+    "longitude": -77.6462744,
+    "rating": 3.9,
+    "ratingCount": 255,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital department"
+    ],
+    "website": "https://locations.ecuhealth.org/details/181",
+    "phoneNumber": "(252) 535-8011",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm58vzsXR9C3TVWdcp5GMzqYbXQhfpOjrICL7_i9ajMWZZP3lO4tllYV_qXHD7AxWCINZXYTqcmWigVuvjL780gSmv2wm8nx56PrPOkTbVC8pc-Yf1OWSfdG9--vyCjjlcPGWQZA-CK39M",
+    "cid": "3705204845168826635",
+    "fid": "0x89ae16d10d02e77f:0x336b882cf858190b",
+    "placeId": "ChIJf-cCDdEWrokRCxlY-CyIazM"
+}

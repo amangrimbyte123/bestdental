@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Valparaiso Family Dentistry",
+    "address": "2005 Roosevelt Rd # B, Valparaiso, IN 46383",
+    "latitude": 41.487169699999995,
+    "longitude": -87.04724829999999,
+    "rating": 4.3,
+    "ratingCount": 2207,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.valparaisofamilydentistry.com/",
+    "phoneNumber": "(219) 733-8933",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/greatlakedentalpartners?lid=166479&rwg_token=AE37R_ioDIsWmyWBbvfzUL07oAgGglgcp8jUvHVFWv-NskAFzNfsK6VM3SFLKNWfdT69lDuDcPRkExJ-RdD9dV7dv9wAwseqQQ%3D%3D",
+        "https://app.nexhealth.com/appt/greatlakedentalpartners?lid=166479"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBIUDiwtgl9hbwkONvTuSLguhjLT6su-48UtJUFvtEWSjTj7yOLkYL9XQqdCtCt8ulD52YxUPrYSYd1czUtggmv4hZ6aCBvl6rYYGay0XSlp9Fa9gKiSfkcS2k32peYsxCH0zh",
+    "cid": "315360974232399928",
+    "fid": "0x881199f4330a8f17:0x46063229d24b038",
+    "placeId": "ChIJF48KM_SZEYgROLAknSJjYAQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "3700 Owen Rd, Fenton, MI 48430",
+    "latitude": 42.7922058,
+    "longitude": -83.7443167,
+    "rating": 3.8,
+    "ratingCount": 3353,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2693-fenton-mi/?veh=seo_loc",
+    "phoneNumber": "(810) 750-1132",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7qxtJlrw4hteIv4ES_FtvXKI0d_c-vtN79BpVABrXepTwQSTPxSthPe827wHaupgJGajWAwlqL09taBuugiZIj1puOLUaTAn7B-2h91TZhfXRSxgK9flco9eE2V5ZPHRhsUwbVg",
+    "cid": "2699435111897075117",
+    "fid": "0x88236595362e50f5:0x257651ee9ad78dad",
+    "placeId": "ChIJ9VAuNpVlI4gRrY3Xmu5RdiU"
+}

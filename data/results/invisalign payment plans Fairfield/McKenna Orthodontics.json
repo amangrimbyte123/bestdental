@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "McKenna Orthodontics",
+    "address": "131 Deer Hill Ave, Danbury, CT 06810",
+    "latitude": 41.389685,
+    "longitude": -73.4521479,
+    "rating": 4.9,
+    "ratingCount": 41,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.mckennaortho.com/",
+    "phoneNumber": "(203) 790-9155",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ouwsL7U1nsQViFCZ9X6gTQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=73.75746&pitch=0&thumbfov=100",
+    "cid": "17438257548162577606",
+    "fid": "0x89e7ff77496598cb:0xf20122d9240134c6",
+    "placeId": "ChIJy5hlSXf_54kRxjQBJNkiAfI"
+}

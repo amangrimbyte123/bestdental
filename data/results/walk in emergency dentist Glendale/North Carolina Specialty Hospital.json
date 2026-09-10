@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "North Carolina Specialty Hospital",
+    "address": "3916 Ben Franklin Blvd, Durham, NC 27704",
+    "latitude": 36.0429701,
+    "longitude": -78.8968709,
+    "rating": 4.8,
+    "ratingCount": 976,
+    "type": "Specialized hospital",
+    "types": [
+        "Specialized hospital",
+        "Hospital",
+        "Internist",
+        "Ophthalmologist",
+        "Orthopedic surgeon",
+        "Pharmacy",
+        "Private hospital",
+        "Surgical center"
+    ],
+    "website": "https://www.ncspecialty.com/",
+    "phoneNumber": "(919) 956-9300",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJ7CJUyoDXuLhQB-zvnjZWWuhUBS_pUKLU5ZhEQOZ-wCdBm7a7stXsMUhOHcFewGeQc-AC1psjFkgQxyjA-2qez0XY8plYyYQpAk96EzodT7qYOU4pXIFQt9BDsq1J1Imimng",
+    "cid": "13189503304309875440",
+    "fid": "0x89ace3b198281e2f:0xb70a875fd13b22f0",
+    "placeId": "ChIJLx4omLHjrIkR8CI70V-HCrc"
+}

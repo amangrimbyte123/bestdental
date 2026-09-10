@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Target",
+    "address": "40 W 225th St #50, Bronx, NY 10463, United States",
+    "latitude": 40.8733943,
+    "longitude": -73.90778929999999,
+    "rating": 4.1,
+    "ratingCount": 3525,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby shop",
+        "Clothing Shop",
+        "Electronics Retail and Repair Shop",
+        "Home Furniture Shop",
+        "Homewares Shop",
+        "Office supplies shop",
+        "Outdoor furniture shop",
+        "Shoe Shop",
+        "Toy Shop"
+    ],
+    "website": "https://www.target.com/sl/bronx-riverdale/1798",
+    "phoneNumber": "+1 718-733-7199",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 am–11 pm",
+        "Wednesday": "8 am–11 pm",
+        "Thursday": "8 am–11 pm",
+        "Friday": "8 am–11 pm",
+        "Saturday": "8 am–11 pm",
+        "Sunday": "8 am–11 pm",
+        "Monday": "8 am–11 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXzPTIOQT1k4yJy_C0pY1VhNvwedXBclQJhBvqMZlyyllSRw-OXwhgZTLA6EOdmGsVlXq81jR4DBJKj4hj__vdenkcqhP_OZC3T07PE8GxTAMyYwVWuQdquGurvJY-zvBxASpw",
+    "cid": "14247616354404269538",
+    "fid": "0x89c2f39213a25313:0xc5b9b396544ffde2",
+    "placeId": "ChIJE1OiE5LzwokR4v1PVJazucU"
+}

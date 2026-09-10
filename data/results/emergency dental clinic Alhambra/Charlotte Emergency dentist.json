@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Charlotte Emergency dentist",
+    "address": "620 N Church St, Charlotte, NC 28202",
+    "latitude": 35.2318192,
+    "longitude": -80.8382304,
+    "rating": 3.5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://charlotteemergencydentist.com/",
+    "phoneNumber": "(704) 705-1646",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MSRxeifLVEy63icnNf206w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=127.029366&pitch=0&thumbfov=100",
+    "cid": "766599733704889229",
+    "fid": "0x88541dd87812bc17:0xaa382656c63938d",
+    "placeId": "ChIJF7wSeNgdVIgRjZNjbGWCowo"
+}

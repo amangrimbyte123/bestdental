@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Lakewood Dental",
+    "address": "4131 26th St NW Ste 1, Rochester, MN 55901",
+    "latitude": 44.0519313,
+    "longitude": -92.5233204,
+    "rating": 4.9,
+    "ratingCount": 343,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.lakewooddental.net/",
+    "phoneNumber": "(507) 282-8082",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcMNJYn5jJaiXYRxv62j9KzQHF20eeEVLhNZKA-7Gy-01-8aeSi66xxI0xhk4ddTAFU5qO685Ar1fAJoEtl5r0wDxkm-s09xo1p3B2bw7hwNeGxTFg2FBF0EyTB232P7SXZZ-4Cw",
+    "cid": "9387365555292583650",
+    "fid": "0x87f75e14991ba0f5:0x82469f3c73f3b6e2",
+    "placeId": "ChIJ9aAbmRRe94cR4rbzczyfRoI"
+}

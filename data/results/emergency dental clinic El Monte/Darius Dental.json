@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Darius Dental.",
+    "address": "671 Mt Prospect Ave, Newark, NJ 07104",
+    "latitude": 40.774982099999995,
+    "longitude": -74.16580689999999,
+    "rating": 4.1,
+    "ratingCount": 35,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dariusdental.com/",
+    "phoneNumber": "(973) 481-5885",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbVnaZNmgc1952QNnvRzwepUlkYAx9U3aHx8fpXpvYVOiQfNWa294g0A-A89tMSZXOGIgcDe5HfzyjtUpJcC9lwF9jq56hHQAJcQed-1fyzCxbtTTZu554LR4PZkpT-haME8LTg9iEVif9",
+    "cid": "12066642897674316542",
+    "fid": "0x89c25456b77a7e2b:0xa77553c89b5e2afe",
+    "placeId": "ChIJK356t1ZUwokR_ipem8hTdac"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "St. Mary's Regional Medical Center",
+    "address": "93 Campus Ave, Lewiston, ME 04240",
+    "latitude": 44.101569999999995,
+    "longitude": -70.1990998,
+    "rating": 4.1,
+    "ratingCount": 495,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "General hospital",
+        "Hospital",
+        "Nursing home"
+    ],
+    "website": "http://www.stmarysmaine.com/",
+    "phoneNumber": "(207) 777-8100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrPsZROrEtRTdSAz40pctADlgN7gGYa-UfxvOLni0cR5GDPDkGf6dOmoVC_EM26lqcLxdrjG7xqG41rRohW5owLKn2P59zaOSjSCmXXsIiS2vOVCI8HXXTPvuD2k9_QIM5SVO8Kw",
+    "cid": "13949505690522884098",
+    "fid": "0x4cb26b937d8c4d07:0xc196998493e81802",
+    "placeId": "ChIJB02MfZNrskwRAhjok4SZlsE"
+}

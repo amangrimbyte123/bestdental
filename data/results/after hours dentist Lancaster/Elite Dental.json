@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Elite Dental",
+    "address": "1210 Millersville Pike, Lancaster, PA 17603",
+    "latitude": 40.0275858,
+    "longitude": -76.3244065,
+    "rating": 4.1,
+    "ratingCount": 987,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.dentaldreams.com/elite-dental-lancaster",
+    "phoneNumber": "(717) 299-4300",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/elite-dental-lancaster"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYcStFlN-FaCx_d1haysIwEwsqGwOyeQolMoe5oeJdEw_5C8MKH6a1K8qpfF7ArSIa4kM2hWPgSVt-S4wbb1le5xHyLG0zQNuoAo_dal6elcZK60XwDp4WSTT04pqMIJqtdak",
+    "cid": "14463766158393249801",
+    "fid": "0x89c62453eb4d7941:0xc8b99eb051589009",
+    "placeId": "ChIJQXlN61MkxokRCZBYUbCeucg"
+}

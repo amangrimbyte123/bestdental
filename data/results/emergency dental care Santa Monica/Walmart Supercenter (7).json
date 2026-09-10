@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "400 Park Pl, Secaucus, NJ 07094",
+    "latitude": 40.792980299999996,
+    "longitude": -74.0423136,
+    "rating": 4.3,
+    "ratingCount": 19661,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3520-secaucus-nj/?veh=seo_loc",
+    "phoneNumber": "(201) 325-9280",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmD0lYq5CW54b2VsTjYr886A0Qk9UyG-kGO2lHT6NI06H2urAYcsh2ruBM17tmDDiVsDoXlG7qNmJzJZPwMkwIZAeAGNrPX8efE0CdvkmiFl2kHml2MaFPVqnSDssEsYUOAR1Bd3w",
+    "cid": "6613555031888009027",
+    "fid": "0x89c257ee4ee24925:0x5bc81142ea2e9743",
+    "placeId": "ChIJJUniTu5XwokRQ5cu6kIRyFs"
+}

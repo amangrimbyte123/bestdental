@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Carlson Family Dentistry",
+    "address": "3227 Dean Rd, Lambertville, MI 48144",
+    "latitude": 41.7634433,
+    "longitude": -83.6250931,
+    "rating": 4.9,
+    "ratingCount": 124,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://carlsonfamilydentist.com/",
+    "phoneNumber": "(734) 856-5022",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://carlsonfamilydentist.com/carlson-family-dentistry.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWytv7IoMUnGj4MuP91CAl0bDSKv8wJw10S7ANHN3Izz6HkM3Bi0V86cjAC8hCvifh3_P2VtuBfMxrSN5DRIfyAPwGEdm73s0CyEs2Q9cz9YTV1kQ05_r48ej07vXTOqyMqTCfdA",
+    "cid": "4199285402585760343",
+    "fid": "0x883c81a4369eebfd:0x3a46dbd32b9b8257",
+    "placeId": "ChIJ_eueNqSBPIgRV4KbK9PbRjo"
+}

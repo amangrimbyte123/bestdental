@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "El Verde Dental",
+    "address": "Avenida Rafael Cordero, Calle 13 M-40, Caguas, 00725, Puerto Rico",
+    "latitude": 18.2389767,
+    "longitude": -66.02892489999999,
+    "rating": 4.8,
+    "ratingCount": 124,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.facebook.com/elverdedental",
+    "phoneNumber": "+1 787-743-2444",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8:30 AM–7 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–7 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7RufPLgyx6Q2zw9vBnNfNWz-HUDDxrUZSS8Bub59EVzcYkJv6baVlnKIgtlpy2RoRgBoDMy6o_IPfQsOygvVjdZopxbR1ut3bLEnjkwJs0GcYmXHpdCWnbvipZJDmOwmJV9cW",
+    "cid": "17125948712975317871",
+    "fid": "0x8c035becde77a583:0xedab979e0673bb6f",
+    "placeId": "ChIJg6V33uxbA4wRb7tzBp6Xq-0"
+}

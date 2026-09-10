@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Maude L. Whatley Health Center",
+    "address": "2731 Martin Luther King Blvd Apt C, Tuscaloosa, AL 35401",
+    "latitude": 33.186817399999995,
+    "longitude": -87.5767932,
+    "rating": 2.6,
+    "ratingCount": 119,
+    "type": "Doctor",
+    "types": [
+        "Doctor",
+        "Community health center"
+    ],
+    "website": "http://www.whatleyhealth.org/",
+    "phoneNumber": "(205) 758-6647",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWbeu2RubX-XUWjcuJRPy8wLWLaKzMcoL3s8_qq3PKKQi0udLhtAOWX9oga4c9vvy8PBxqndZ278VE3ql5WhW04tllj24fgH7GVtnw24H_5Jy4iCfIuJnculzV78jXXMiEzjgt",
+    "cid": "12156985830219979428",
+    "fid": "0x888602fd970aa691:0xa8b64a33bdb81aa4",
+    "placeId": "ChIJkaYKl_0ChogRpBq4vTNKtqg"
+}

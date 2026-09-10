@@ -1,0 +1,34 @@
+{
+    "position": 2,
+    "title": "Lemont Dental Clinic",
+    "address": "14240 McCarthy Rd, Lemont, IL 60439",
+    "latitude": 41.6640018,
+    "longitude": -87.966539,
+    "rating": 4.4,
+    "ratingCount": 38,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Prosthodontist"
+    ],
+    "website": "https://lemontdentalclinic.com/",
+    "phoneNumber": "(630) 914-1500",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmk-d8nNSaoivkHHAaE7TyrW9Sbp6IdVo0DGXJKZoQvY9No9oxH4OV6zHYPv2DfF6g4RvtDAq4ZKYFr8ikV6KsNPT4UmDke2pzq_WYDtpaZrxyfcd87iO4C5mbR1DYbTmHPaiT6",
+    "cid": "15373810831559700739",
+    "fid": "0x880e447895e5a011:0xd55abf7f532b3103",
+    "placeId": "ChIJEaDllXhEDogRAzErU3-_WtU"
+}

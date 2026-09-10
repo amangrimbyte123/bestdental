@@ -1,0 +1,26 @@
+{
+    "position": 8,
+    "title": "Webster Orthodontics",
+    "address": "24 Caden Way #3, Russell Springs, KY 42642",
+    "latitude": 37.0428594,
+    "longitude": -85.0728535,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://bracesbywebster.com/",
+    "phoneNumber": "(859) 236-1912",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sa_egEulFqibhTVu63P07Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=264.82986&pitch=0&thumbfov=100",
+    "cid": "5754852109529570217",
+    "fid": "0x8867fb016ee5af39:0x4fdd5780cb6adba9",
+    "placeId": "ChIJOa_lbgH7Z4gRqdtqy4BX3U8"
+}

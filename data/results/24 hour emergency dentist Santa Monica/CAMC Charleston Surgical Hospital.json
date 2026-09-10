@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "CAMC Charleston Surgical Hospital",
+    "address": "1306 Kanawha Blvd E, Charleston, WV 25301",
+    "latitude": 38.343356,
+    "longitude": -81.629966,
+    "rating": 3.9,
+    "ratingCount": 63,
+    "type": "Surgical center",
+    "types": [
+        "Surgical center",
+        "Plastic surgeon"
+    ],
+    "website": "https://www.camc.org/camc-charleston-surgical-hospital-0",
+    "phoneNumber": "(304) 343-4371",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWld6dj6FI0uHBOZUOmyP2Vx2GdymmJqIU9UM16Oa_NxW75lI5fybpAKHWNfizvirP7wf0AbffSs0NubeawjAr1gkbCzWWPxmESE6TMkzurli0Q1cqWI-pvQP0PfphXAXkHBxlmJ5Q",
+    "cid": "15892844856270466730",
+    "fid": "0x884f2cc605f0b61d:0xdc8eba3160652eaa",
+    "placeId": "ChIJHbbwBcYsT4gRqi5lYDG6jtw"
+}

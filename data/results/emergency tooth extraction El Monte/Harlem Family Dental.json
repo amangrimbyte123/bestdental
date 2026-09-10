@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Harlem Family Dental",
+    "address": "150 N Louisville St, Harlem, GA 30814",
+    "latitude": 33.4155096,
+    "longitude": -82.31254779999999,
+    "rating": 4.9,
+    "ratingCount": 477,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.harlemfamilydental.com/",
+    "phoneNumber": "(706) 449-8352",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.harlemfamilydental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2uViTJjdwhH4DP6H_spKLEV0wPxQunXmk4S9d5UR0rRgMESNyWIIs2FK1hQdfyqZ-TdMGkbOZL7zaioAyubkzxScSDFhoAtszGZA7rinH4Am1DRg5Rc_-07wWMAyoQVWIfBbW",
+    "cid": "1277485042792391243",
+    "fid": "0x88f77b6f5f6fcfb5:0x11ba89e0c583e24b",
+    "placeId": "ChIJtc9vX29794gRS-KDxeCJuhE"
+}

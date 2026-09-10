@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Cleveland Russell A DDS",
+    "address": "1670 Huguenot Rd, Midlothian, VA 23113",
+    "latitude": 37.515848399999996,
+    "longitude": -77.61603699999999,
+    "rating": 5,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://drrussellcleveland.com/",
+    "phoneNumber": "(804) 794-4564",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "cid": "74029409831655328",
+    "fid": "0x89b16da27960e7cb:0x107015b23f297a0",
+    "placeId": "ChIJy-dgeaJtsYkRoJfyI1sBBwE"
+}

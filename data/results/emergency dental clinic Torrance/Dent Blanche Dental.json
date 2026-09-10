@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Dent Blanche Dental",
+    "address": "3640 Lawrenceville Rd, Princeton, NJ 08540",
+    "latitude": 40.3203825,
+    "longitude": -74.6991058,
+    "rating": 4.8,
+    "ratingCount": 427,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental insurance agency",
+        "Dentist",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentblanchedental.com/",
+    "phoneNumber": "(609) 890-1888",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://dentblanchedental.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1FXjw8WJN9SlBAbyRNwRynRPCDER1oRKIfmdiYAcQsB26A3Pd0lzpYvNUHgIkLRcvPqloRsFYVUXQuZGJaNNzkpVAO9g99-p7O2oLFmSGymloNKmaWdpvD91TMMYXEcPwgcQh",
+    "cid": "4998856840699389824",
+    "fid": "0x89c3e1e54bacf7f7:0x455f81cfc0eb2780",
+    "placeId": "ChIJ9_esS-Xhw4kRgCfrwM-BX0U"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "1485 Polaris Pkwy, Columbus, OH 43240",
+    "latitude": 40.138135,
+    "longitude": -82.9788848,
+    "rating": 4.1,
+    "ratingCount": 687,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/polaris/1236",
+    "phoneNumber": "(614) 430-5585",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn84AJWjPqkT3oxqV9g2wNtZyJXYrAOMNFivtaYzbf7Pt6KNSk6hQtt02mF3X3OFPJhxO5XzybPH1XbNbFZ5pZ1mLhih6OstesjEP2ZlLSzurjJ2V3MlpLZGLD6E2rPj6u_5xgfHg",
+    "cid": "11235895430740249857",
+    "fid": "0x8838f4639a2fbe25:0x9bedeb5d2ab50d01",
+    "placeId": "ChIJJb4vmmP0OIgRAQ21Kl3r7Zs"
+}

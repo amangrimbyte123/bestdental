@@ -1,0 +1,26 @@
+{
+    "position": 7,
+    "title": "Urgent Health",
+    "address": "1299 NJ-88, Lakewood, NJ 08701",
+    "latitude": 40.0827585,
+    "longitude": -74.1626555,
+    "rating": 1,
+    "ratingCount": 1,
+    "type": "Health insurance agency",
+    "types": [
+        "Health insurance agency"
+    ],
+    "openingHours": {
+        "Tuesday": "5 AM–9 PM",
+        "Wednesday": "5 AM–9 PM",
+        "Thursday": "5 AM–9 PM",
+        "Friday": "5 AM–9 PM",
+        "Saturday": "5 AM–9 PM",
+        "Sunday": "5 AM–9 PM",
+        "Monday": "5 AM–9 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5mqGoT9f29StjveMEUFd9Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=14.728263&pitch=0&thumbfov=100",
+    "cid": "7065958138260571074",
+    "fid": "0x89c183f5cf9782f1:0x620f537d5ccd43c2",
+    "placeId": "ChIJ8YKXz_WDwYkRwkPNXH1TD2I"
+}

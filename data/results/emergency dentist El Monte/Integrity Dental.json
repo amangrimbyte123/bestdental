@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Integrity Dental",
+    "address": "12300 S Shore Blvd #208, Wellington, FL 33414",
+    "latitude": 26.6497249,
+    "longitude": -80.2416992,
+    "rating": 4.9,
+    "ratingCount": 1086,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.integritydentalwellington.com/",
+    "phoneNumber": "(561) 529-9332",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4 PM",
+        "Wednesday": "8:30 AM–4 PM",
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "8:30 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.integritydentalwellington.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7cJJZNEkr_dS8duXxgmFgHDir7riFGLcCv0ph9D8peDX4X7Mr8ao0fi34oFktptqe6WugEUIGH28jZtP7VqWS8OtTiiQEIdBxajffQc8p3VhzAbJaafYxTVC0P3Imc9K2iBW5ig",
+    "cid": "5776796853808085577",
+    "fid": "0x88d92f87f31d5cf1:0x502b4e21bad33a49",
+    "placeId": "ChIJ8Vwd84cv2YgRSTrTuiFOK1A"
+}

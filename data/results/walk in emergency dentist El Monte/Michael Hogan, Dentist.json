@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Michael Hogan, Dentist",
+    "address": "2333 Morris Ave Ste A111, Union, NJ 07083",
+    "latitude": 40.7009906,
+    "longitude": -74.28308109999999,
+    "rating": 3,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.unionfamilydentalnj.com/",
+    "phoneNumber": "(908) 219-6167",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/dentist/michael-hogan-dds-148346?LocIdent=116342&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pr_41C0ERJ1WECxHQ7ed6tjwh-lo_jmkNNUtUikeLgeefwunZhB-entity&rwg_token=AE37R_isn7exUpx9xz5rPZqfx_Cwo50sbFgbl53iKeHfKJOlhM4dUm1yC5bPzG6AWan39QgfwRSkh-Zcmwj9x93w-ZFs0p-ryUMk5KXA-MkjcZkKIGRAtXY%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=41UjeYngBvogUbmeF0KYKg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=82.576416&pitch=0&thumbfov=100",
+    "cid": "2918660127674518532",
+    "fid": "0x89c3ad38e1b6d67b:0x288129ec2222cc04",
+    "placeId": "ChIJe9a24Titw4kRBMwiIuwpgSg"
+}

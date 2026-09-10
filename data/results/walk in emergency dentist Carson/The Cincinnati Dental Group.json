@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "The Cincinnati Dental Group",
+    "address": "300 Third Ave, Mason, OH 45040",
+    "latitude": 39.357490399999996,
+    "longitude": -84.31459989999999,
+    "rating": 4.9,
+    "ratingCount": 377,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.thecincinnatidentalgroup.com/",
+    "phoneNumber": "(513) 398-7051",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.thecincinnatidentalgroup.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnM1AraiBTzSF4FL_agypUPlsR-GHydTeFbIoX2GOiSg74R_8BVVCo093dR8ciBxtpmu0xHKydPvzMZcheskTk9Z5A1zMpuXwo2YUKiw6ZReznjFw3umRJm1rX4b4AhGSKfsdp9",
+    "cid": "4758040296633296265",
+    "fid": "0x884059d2883bde5d:0x4207f470cbd26589",
+    "placeId": "ChIJXd47iNJZQIgRiWXSy3D0B0I"
+}

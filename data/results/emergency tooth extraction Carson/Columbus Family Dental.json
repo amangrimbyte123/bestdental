@@ -1,0 +1,25 @@
+{
+    "position": 15,
+    "title": "Columbus Family Dental",
+    "latitude": 35.2973047,
+    "longitude": -82.1610353,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Service establishment"
+    ],
+    "website": "https://columbusncdental.com/",
+    "phoneNumber": "(828) 894-8291",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "5422270818771929221",
+    "fid": "0x8528f21728e81529:0x4b3fc694ccde0885",
+    "placeId": "ChIJKRXoKBfyKIURhQjezJTGP0s"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Nudera Orthodontics",
+    "address": "81 S McLean Blvd B, South Elgin, IL 60177",
+    "latitude": 41.9941278,
+    "longitude": -88.3139016,
+    "rating": 4.9,
+    "ratingCount": 114,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://www.nuderaorthodontics.com/",
+    "phoneNumber": "(847) 760-6353",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "12–6:45 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.nuderaorthodontics.com/schedule-your-free-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmL13Zgjf3vSYYgRMar5Wy3xGSUfDp8OKWytCK2Thg2BRoehVA0KvY0yx3lK5fPDARf1y2pAJ3eMAhe8D9wnLCpboqDXqWNKN4xwXIv6Kx3kdXA9zhWxW2oprBlcpa8q2lDKOjZ",
+    "cid": "1023160425318600085",
+    "fid": "0x880f04afb69e428f:0xe32fefc635a4d95",
+    "placeId": "ChIJj0Ketq8ED4gRlU1aY_z-Mg4"
+}

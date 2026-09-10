@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Belmont Dental Care",
+    "address": "3344 N Lincoln Ave, Chicago, IL 60657",
+    "latitude": 41.942653799999995,
+    "longitude": -87.6708913,
+    "rating": 4.9,
+    "ratingCount": 291,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.belmontdentalcare.com/",
+    "phoneNumber": "(773) 549-7971",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLoIALQoHSxgGG7k72k0i8R7lxoAO6CON2O-GxG9OLrTTOtDIZwlKvXJ2WUb51ne4Ioq3mWkm32TPcyyvAs_5Obo59UysnLeR-vnv-owaIb2fZD-n2XMeyAHyzDgaKzBYNj_uFUA",
+    "cid": "4380705968239543147",
+    "fid": "0x880fd25bae324ad7:0x3ccb64de3e5a036b",
+    "placeId": "ChIJ10oyrlvSD4gRawNaPt5kyzw"
+}

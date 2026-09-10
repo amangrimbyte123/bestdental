@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Advanced Dental Center, PC",
+    "address": "454 Main Ave, Norwalk, CT 06851",
+    "latitude": 41.1497627,
+    "longitude": -73.4250919,
+    "rating": 4.9,
+    "ratingCount": 637,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.smilenorwalk.com/",
+    "phoneNumber": "(203) 364-5084",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilenorwalk.com/book-online",
+        "https://book.patientxpress.us/book-appt/V2?license=NWRhOWEyNjU1NzkyY2UwY2MzZjE1NGRjOTJjZjg2&rwg_token=AE37R_i9CjQe8oeqBhTJKt6F6oaGOKt-gAjTy02hruZqBetN_IeKX6VFgO9-Cdq0UQC3FY2f2xkn1Wz74UNqhHLQGKNckmJw0A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFQuZIyLQEbGx5S9JoYAqDKmog2OnU2UvVpwyxZihSvHiCMev6b4y-0BE5KbfDjagBqSwTLenkEC2NvSvP2KlSwdAKlxoj3zwJ-6ejuL65F9pz6VLEgExJn5ncg6aUOcPLFX4wkQ",
+    "cid": "8337415364611333922",
+    "fid": "0x89e81d077170d61b:0x73b47319c08adf22",
+    "placeId": "ChIJG9ZwcQcd6IkRIt-KwBlztHM"
+}

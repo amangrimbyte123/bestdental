@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Montefiore Medical Center Wakefield Campus Emergency Room",
+    "address": "600 E 233rd St, Bronx, NY 10466",
+    "latitude": 40.893833199999996,
+    "longitude": -73.8607534,
+    "rating": 3,
+    "ratingCount": 61,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.montefiore.org/wakefield",
+    "phoneNumber": "(718) 920-9000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcBpZmrkLu91w9PrtUsOI6MBRC5u7lA1edZgodxhlBJhpYstnmADOSMWUPss2yQ2xvifn3WZdBDXJ8oVr_Gx-TP184wRC7QHaxopK9_GM97R8o0Z3bYwnfwyOaZSXVEk3ti3ekwsm1cxQP",
+    "cid": "7539107021623666776",
+    "fid": "0x89c2f320c2915d11:0x68a049e46b882858",
+    "placeId": "ChIJEV2RwiDzwokRWCiIa-RJoGg"
+}

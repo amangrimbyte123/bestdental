@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Price Blake DDS.",
+    "address": "700 W McNeese St, Lake Charles, LA 70605",
+    "latitude": 30.176559599999997,
+    "longitude": -93.23030609999999,
+    "rating": 4.3,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "http://lakeareadentistry.com/",
+    "phoneNumber": "(337) 478-8470",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8Gvt0duxjBOPmYHnNmk6SQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=348.61346&pitch=0&thumbfov=100",
+    "cid": "4455846601444688454",
+    "fid": "0x863b861094524217:0x3dd658e03cbe0246",
+    "placeId": "ChIJF0JSlBCGO4YRRgK-POBY1j0"
+}

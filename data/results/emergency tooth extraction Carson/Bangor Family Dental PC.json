@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Bangor Family Dental PC",
+    "address": "854 Market St, Bangor, PA 18013",
+    "latitude": 40.8675263,
+    "longitude": -75.2173189,
+    "rating": 4.4,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical Center"
+    ],
+    "phoneNumber": "(610) 588-0840",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bFgeClZS_5aGuGbM6fyoOA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=116.24662&pitch=0&thumbfov=100",
+    "cid": "11364383597812415128",
+    "fid": "0x89c464696b4ac231:0x9db666abcee27a98",
+    "placeId": "ChIJMcJKa2lkxIkRmHrizqtmtp0"
+}

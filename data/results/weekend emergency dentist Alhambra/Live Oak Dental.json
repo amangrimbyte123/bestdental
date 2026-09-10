@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "Live Oak Dental",
+    "address": "912 Holly St, Holly Hill, SC 29059",
+    "latitude": 33.326186,
+    "longitude": -80.417576,
+    "rating": 5,
+    "ratingCount": 537,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://liveoakdental.com/",
+    "phoneNumber": "(803) 496-5093",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBqMydttA98fUl2n8KNeS6ygeA9bbXlLcvW0EzfDqPkGqRwrvjICeaxe3Ip0_WAz7gErhXfiUdBk7v0BO9ZjLqjJBhcu-eBJwgHR35ktenefSFc3m57tXmVZtqq6V25xxr7pws",
+    "cid": "16224877457891814769",
+    "fid": "0x88fee72f691b6c23:0xe12a5815b9e26d71",
+    "placeId": "ChIJI2wbaS_n_ogRcW3iuRVYKuE"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Renken Dentistry",
+    "address": "2801 Mansion Rd, Springfield, IL 62711",
+    "latitude": 39.6987483,
+    "longitude": -89.7025847,
+    "rating": 4.9,
+    "ratingCount": 1502,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.renkendentistry.com/locations/springfield-il",
+    "phoneNumber": "(217) 680-2746",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.meetaxle.com/onlinescheduling.aspx?practice=Springfield&marketingtype=Google&rwg_token=AE37R_hFqkXCcdlHe8GJuz1L9DSY9BuUTP9wnCeSaJURo0IIROp_-KSigmWu5Xkyvwx_khVjI5oDoOgeU_40UqBS9_F88U3Amg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaJv97mNf8gioH3KitiA2j4UHhBZIeopyHGL26kj9Pa-DcjKKXGoPUhBvn4hKP5-wi9kwPIuDmysKrUvWHFCsw4Gm25t2gibImoB88RmHNZXBo6nLWvpAogNaqOH5mxMCM2PMlXUr14Rjp",
+    "cid": "8207977847758081825",
+    "fid": "0x88754083d3ce7cd5:0x71e8985d63e54f21",
+    "placeId": "ChIJ1XzO04NAdYgRIU_lY12Y6HE"
+}

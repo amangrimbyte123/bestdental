@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Dominion Orthodontics",
+    "address": "10170 Staples Mill Rd B, Glen Allen, VA 23060",
+    "latitude": 37.656056,
+    "longitude": -77.524391,
+    "rating": 5,
+    "ratingCount": 106,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.rvado.com/",
+    "phoneNumber": "(804) 427-7420",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBvsN0cYMdcdrrzlyTkgN5vJlLegolgrkSpen6g1hZGpV7kDpw9OARmNL2m_8cvDzbER6mNjGIvBdhuPB70jlP9DeVuzZqAXGLaUljKTHp3zXDO4WABxiIJKJSGcAI1D6FKSFw",
+    "cid": "8707208050328317922",
+    "fid": "0x89b13fd6fea0fd57:0x78d63796c93dafe2",
+    "placeId": "ChIJV_2g_tY_sYkR4q89yZY31ng"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Estero Animal Hospital",
+    "address": "9550 Corkscrew Rd, Estero, FL 33928",
+    "latitude": 26.4309574,
+    "longitude": -81.7958171,
+    "rating": 4.7,
+    "ratingCount": 782,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet microchip scanning station",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://www.esterovet.com/",
+    "phoneNumber": "(239) 992-3883",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/66e0a6b339bf8?r=8&rwg_token=AE37R_h9JC9z95xADxov62GR7aAAXbPU9Gyn-DTmoTMydFV_bL87Iw38NmpatioVts73BAjt_msBKJaxfwqadCI_CCS-AXUSwQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlw7VooqNo_P8Rl9HgcS5puvg7tnpFNO_buB0dtwvQY6RKRzQClo5PjQDo1ZYNaNKMNo4BesW27t9YEXB02VgmpW1MvlKEPP7OL678wbsWhrwSyqKTLeCqP7D3XuGchqhprdjok",
+    "cid": "13937500037190989053",
+    "fid": "0x88db16dcba8b1201:0xc16bf27095c334fd",
+    "placeId": "ChIJARKLutwW24gR_TTDlXDya8E"
+}

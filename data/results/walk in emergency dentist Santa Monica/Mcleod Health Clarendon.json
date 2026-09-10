@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Mcleod Health Clarendon",
+    "address": "50 E Hospital St, Manning, SC 29102",
+    "latitude": 33.687163999999996,
+    "longitude": -80.209835,
+    "rating": 2.4,
+    "ratingCount": 206,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Emergency care physician",
+        "Family practice physician",
+        "Obstetrician-gynecologist"
+    ],
+    "website": "https://www.mcleodhealth.org/locations/mcleod-clarendon/",
+    "phoneNumber": "(803) 433-3000",
+    "openingHours": {
+        "Tuesday": "6 AM–9 PM",
+        "Wednesday": "6 AM–9 PM",
+        "Thursday": "6 AM–9 PM",
+        "Friday": "6 AM–9 PM",
+        "Saturday": "6 AM–9 PM",
+        "Sunday": "6 AM–9 PM",
+        "Monday": "6 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEUZb_22AfgMNjOcnyAWHLxygkyBwC6Ra_KXZYctJccMZKYdxVIQ1eq3BW4NBk3rfmReu2LR_Wf2wiQ8aEU45bZnDpxcooSBkXDFs_C0Upt8AsL9IJCJ60l55QyspY-iLXPVmeFA",
+    "cid": "3651374652485150327",
+    "fid": "0x88ff0c3d17efcb2f:0x32ac49e68f3e2677",
+    "placeId": "ChIJL8vvFz0M_4gRdyY-j-ZJrDI"
+}

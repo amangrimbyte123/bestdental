@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Santaniello Thomas DDS.",
+    "address": "16 River St, Norwalk, CT 06850",
+    "latitude": 41.118465199999996,
+    "longitude": -73.4136074,
+    "rating": 5,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(844) 817-0343",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–7 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WgdBotv1hvM61BeqCBxvWA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=58.436745&pitch=0&thumbfov=100",
+    "cid": "9300950620988872523",
+    "fid": "0x89e81c33ca0041f5:0x81139d4fad7d974b",
+    "placeId": "ChIJ9UEAyjMc6IkRS5d9rU-dE4E"
+}

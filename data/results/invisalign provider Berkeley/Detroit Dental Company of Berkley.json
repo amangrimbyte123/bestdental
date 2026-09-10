@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Detroit Dental Company of Berkley",
+    "address": "1665 W Twelve Mile Rd, Berkley, MI 48072",
+    "latitude": 42.5032861,
+    "longitude": -83.173222,
+    "rating": 5,
+    "ratingCount": 256,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.detroitdentalcompany.com/",
+    "phoneNumber": "(248) 547-7700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/detroitdc?rwg_token=AE37R_gjRR0ECzSLeiJGV0ww_JNl7mrwTr7gSO84Yq4qFcj4FaW4MY8lHtKGYVAuQEYRzVHQNa40E-u7ErCWrUpHUQrqcXx6gg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKBGyWWch5XvANOruc7aJ6dvWzVydYdvLLNUbsuUGDwoNGBPKG8v1m2h1M7DSgMr1QJ-TYUozYIjhLMTn2tIMeNt7Z5GTsGnolgzlgBDFGNYT7vkbBb0qFPeXoGndS8JSN0slonkW_chCd",
+    "cid": "18252274727855653085",
+    "fid": "0x8824c8a84a7d3ec7:0xfd4d1b2908ad00dd",
+    "placeId": "ChIJxz59SqjIJIgR3QCtCCkbTf0"
+}

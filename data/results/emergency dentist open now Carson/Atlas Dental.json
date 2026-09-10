@@ -1,0 +1,39 @@
+{
+    "position": 20,
+    "title": "Atlas Dental",
+    "address": "26000 US-11 Suite 2, Evans Mills, NY 13637",
+    "latitude": 44.043178499999996,
+    "longitude": -75.8374328,
+    "rating": 4.3,
+    "ratingCount": 43,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Dental radiology",
+        "Dental supply store",
+        "Denture care center"
+    ],
+    "website": "https://www.facebook.com/AtlasDentalDrElbertRamsayDDS/",
+    "phoneNumber": "(315) 629-7001",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://d1.patientconnect365.com/Portal/Index/436fb6a8223448dc89aa5b91ffe80b05/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTXWVSZB3YtJLkvsc9NvaDGvyli7VJeZGcyYVaCMcC8-2RXpytp49Vfb96GkhPxOcolPQ511y02xUBvdccixsJwDBoNySWpzu_DjwP_qo8LUPSRu5uhRiW96wCFeProzRiSfjS",
+    "cid": "4189776366788419808",
+    "fid": "0x89d87bd833a52c7d:0x3a2513683ec020e0",
+    "placeId": "ChIJfSylM9h72IkR4CDAPmgTJTo"
+}

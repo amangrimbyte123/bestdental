@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Weekend Dental",
+    "address": "3024 S Park Ave, Herrin, IL 62948",
+    "latitude": 37.755046799999995,
+    "longitude": -89.0233993,
+    "rating": 4.9,
+    "ratingCount": 642,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://weekenddental.com/",
+    "phoneNumber": "(618) 727-7565",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "9 AM–4 PM",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTid3urvlk3X3TXdFvOA0t7lPlEXBr5LTRF5OqNn6kndlm-fR2KYPXfaZcQCNHp-g4NpPAnjP0gnIX1v1idKNY4-vrlspTrDIbuFGw0zbFbBJ2U0PqG_Ydn6MgVGdlAafS-6fN-U5RbBg",
+    "cid": "3706109827222909904",
+    "fid": "0x88773dbfa9bceee7:0x336ebf408634b3d0",
+    "placeId": "ChIJ5-68qb89d4gR0LM0hkC_bjM"
+}

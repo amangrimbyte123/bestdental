@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "Dental Specialists of Connecticut",
+    "address": "120 East Ave #3W, Norwalk, CT 06851",
+    "latitude": 41.1140766,
+    "longitude": -73.4080299,
+    "rating": 4.9,
+    "ratingCount": 207,
+    "type": "Periodontist",
+    "types": [
+        "Periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://dentalspecialistsct.com/",
+    "phoneNumber": "(203) 853-0880",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dentalspecialistsct.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLBToQG7hGkUdFeDVlvGBAddQhOX6llZImLFdcgrOEFPKxlJPWhrakGQYJWUrn5G3_onm18-OBQj2VAdkutIVy9NBcrIpH8mHua3XAogkxnSzmXG8P9qVzdehsFDCM3_yj1GJCoeJxjJo",
+    "cid": "3162166168861159391",
+    "fid": "0x89e81c2fc6cb97ab:0x2be245606fba2fdf",
+    "placeId": "ChIJq5fLxi8c6IkR3y-6b2BF4is"
+}

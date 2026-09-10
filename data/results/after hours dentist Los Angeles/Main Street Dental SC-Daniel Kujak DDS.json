@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Main Street Dental SC-Daniel Kujak DDS",
+    "address": "1200 Main St, La Crosse, WI 54601",
+    "latitude": 43.8113302,
+    "longitude": -91.2385994,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.mainstreetdentallax.com/",
+    "phoneNumber": "(608) 784-4063",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=tm7Uohc-9pmgRmSz9NLyOg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=191.78581&pitch=0&thumbfov=100",
+    "cid": "8275201800309570058",
+    "fid": "0x87f95510f62476fd:0x72d76c31881ffa0a",
+    "placeId": "ChIJ_XYk9hBV-YcRCvofiDFs13I"
+}

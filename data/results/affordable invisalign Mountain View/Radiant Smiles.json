@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "Radiant Smiles",
+    "address": "8676 Goodwood Blvd #502, Baton Rouge, LA 70806",
+    "latitude": 30.442431,
+    "longitude": -91.0939987,
+    "rating": 4.9,
+    "ratingCount": 535,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.radiantsmilesdentist.com/",
+    "phoneNumber": "(225) 351-7317",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.io/schedule/r/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gzpysOJsm8ty4f4xM8PskzlPeMHaVTta56fXmp6ASXmZzpi8VzDdOA4m8M-SJcOXOMg6I_-G9qPuPIhm90qr2TdxcZdGUx2PfHW0lxQ9Ec6Xd7qzo%3D",
+        "https://www.patientsreach.com/schedule/r"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlE1SEhjMfG0rCviQ5F8GSHUUa_1TgqVM1pGkMS7E5Nw8AR2h2Ir24jvMjZRJsYPSy7iSvHhwCa_Col5kqbyMzgwQGASPOj7tEbTZ4zeERYiorNc36K0N-Tx3TJsv-548sc7JUUYQ",
+    "cid": "6800552797710076348",
+    "fid": "0x8626a3bebe27d0eb:0x5e606abd17cc49bc",
+    "placeId": "ChIJ69Anvr6jJoYRvEnMF71qYF4"
+}

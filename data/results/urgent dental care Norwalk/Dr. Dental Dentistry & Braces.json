@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "240 Spencer St, Manchester, CT 06040",
+    "latitude": 41.7659338,
+    "longitude": -72.57120429999999,
+    "rating": 4.3,
+    "ratingCount": 904,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/connecticut/dentist-in-manchester-ct/",
+    "phoneNumber": "(860) 645-8000",
+    "openingHours": {
+        "Tuesday": "8 AM–7:30 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–7:30 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2437&rwg_token=AE37R_gchpbwNVwi6XdcZY7za4-44Eeh8MMjDJK4jFyZ9JB9JWWmM1m2bTIoXiZOjObA61G4Ti2o-oLaJPADxiIXA0u2dqhZQOrtnLl4z-L6nP5otiYXKJ8%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2437,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8_t0zJEO5T_Zd9mjA9T5ASHBwoDOiXsjLvLAXuZ-sg8FCGH4h9SBVzSbPq9X47xuwBaNWKXqYVhhXl3sRUtDbL9mrhz_4YCpTzYVhHrZuEqvQFc9AMzDBtPXOkvN0Y73Z1EVG",
+    "cid": "12703223424696371255",
+    "fid": "0x89e656d83368900b:0xb04aea667372c837",
+    "placeId": "ChIJC5BoM9hW5okRN8hyc2bqSrA"
+}

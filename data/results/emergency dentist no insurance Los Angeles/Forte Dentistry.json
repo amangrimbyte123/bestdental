@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Forte Dentistry",
+    "address": "9026 31st St, Brookfield, IL 60513",
+    "latitude": 41.8352274,
+    "longitude": -87.84828759999999,
+    "rating": 4.6,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.forte-dentistry.com/",
+    "phoneNumber": "(708) 387-7366",
+    "openingHours": {
+        "Tuesday": "8:30 AM–2 PM",
+        "Wednesday": "8:30 AM–2 PM",
+        "Thursday": "Closed",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "8:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "12–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3w-bd4Whlk-tkpGrwgwfsyP9tSU2ThEgUuq4PR9XzGky9BndP4hEWRSA8O_3S0xx-gOi4FdR2ZWIhMtIKhgW8KMrXz68cWQqmBKHyIIP7NBSdu14t5q_IUYEQdFPLvbmIcCxe_3gRidQ",
+    "cid": "8739513697605507493",
+    "fid": "0x880e35f17d7a8e3b:0x7948fd676f6fd9a5",
+    "placeId": "ChIJO456ffE1DogRpdlvb2f9SHk"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Mark E Neff D.D.S",
+    "address": "1532 Sheridan Dr, Lancaster, OH 43130",
+    "latitude": 39.7385956,
+    "longitude": -82.5694152,
+    "rating": 3,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://neffdds.com/",
+    "phoneNumber": "(740) 653-8100",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JTF6FGelUd0YuWcxooq1SA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=23.843061&pitch=0&thumbfov=100",
+    "cid": "18020751352665144771",
+    "fid": "0x88478aa92b829335:0xfa1691e0913efdc3",
+    "placeId": "ChIJNZOCK6mKR4gRw_0-keCRFvo"
+}

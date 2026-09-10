@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Dental Care of Wilmington",
+    "address": "66-T Concord St, Wilmington, MA 01887",
+    "latitude": 42.558576699999996,
+    "longitude": -71.1367614,
+    "rating": 4.9,
+    "ratingCount": 185,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.dentalcareofwilmington.com/",
+    "phoneNumber": "(978) 694-1090",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://local.demandforce.com/b/dentalcareofwilmington/schedule?widget=1&d3cp_exid=dentalcareofwilmington&d3cp_source=My%2520website"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwigv8wszEDPlgYP2W091U3eHlKtSBCXjVlq3TOsaYp1d1OdEcSMXbGJKHdZflPX6hPZg5uW-mOg5ocf8O_jtxT_cdP_I4ZE_O7oRAnmqHxwljXZU8BQJ3-b4l5dIoSdI-sK5t",
+    "cid": "16640470756379521017",
+    "fid": "0x89e30ba8e0430287:0xe6eed3fce946eff9",
+    "placeId": "ChIJhwJD4KgL44kR-e9G6fzT7uY"
+}

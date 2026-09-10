@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Penn Medicine Lancaster General Health - Care Connections",
+    "address": "555 N Duke St Fl 1, Lancaster, PA 17602",
+    "latitude": 40.0473638,
+    "longitude": -76.3043927,
+    "rating": 3.8,
+    "ratingCount": 4,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Family practice physician"
+    ],
+    "website": "https://www.lancastergeneralhealth.org/about-lancaster-general-health/innovative-care-models/care-connections",
+    "phoneNumber": "(717) 544-2273",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4R_I0KdabURl-9nhS36iwA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=75.10714&pitch=0&thumbfov=100",
+    "cid": "8408575136976010015",
+    "fid": "0x89c62491efd0c305:0x74b142895aa2fb1f",
+    "placeId": "ChIJBcPQ75EkxokRH_uiWolCsXQ"
+}

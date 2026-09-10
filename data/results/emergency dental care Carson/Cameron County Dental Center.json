@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Cameron County Dental Center",
+    "address": "90 E 2nd St #270, Emporium, PA 15834",
+    "latitude": 41.5105162,
+    "longitude": -78.2356439,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical clinic"
+    ],
+    "website": "https://www.keystoneruralhealth.com/",
+    "phoneNumber": "(814) 486-0909",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.keystoneruralhealth.com/appointment_request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaOlvEE38JmLgSYBd6PTVgOO9yWxTsmxK9AIG3kztWAJMQzSPbXYjs1E5QIA7fXrHfVu0MKWJeQ1CygXlA9B8smLxswbgD_3k0x59kngWVWkLy4x81H9GFaMxsiYmNia7EauJR",
+    "cid": "11830239325581088372",
+    "fid": "0x89cdc7115068ab41:0xa42d73fcc11e1674",
+    "placeId": "ChIJQatoUBHHzYkRdBYewfxzLaQ"
+}

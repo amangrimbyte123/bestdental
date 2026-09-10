@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Roger Williams Medical Center",
+    "address": "825 Chalkstone Ave, Providence, RI 02908",
+    "latitude": 41.8348255,
+    "longitude": -71.4353371,
+    "rating": 3.8,
+    "ratingCount": 1341,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "https://chartercarehealth.org/",
+    "phoneNumber": "(401) 456-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqkrQSWOn3Xkfp71KYBeTxugnK40-heikeoFtF2yewL4QkIoNdVTuOaQI2hm6qH2x3R_8Va5PGQLFPFkbyhIHGrtg4GNvD89afrul26tNzD5ZOPIO-rQZx1qylmFmI1LhGq1kvRw",
+    "cid": "3469062346917818448",
+    "fid": "0x89e445a9142c76c9:0x302495d31bb83050",
+    "placeId": "ChIJyXYsFKlF5IkRUDC4G9OVJDA"
+}

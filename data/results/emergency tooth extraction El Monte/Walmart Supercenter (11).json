@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1625 Pelham Rd S, Jacksonville, AL 36265",
+    "latitude": 33.7881838,
+    "longitude": -85.7650541,
+    "rating": 4,
+    "ratingCount": 2759,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/300-jacksonville-al/?veh=seo_loc",
+    "phoneNumber": "(256) 435-8100",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmubUjyNVhncQpZX4fTUrKlEMMwEh4PtWnmz0Pk9Igmznuo8DAI3v_DstbgQhP13xfiaoclnKXSoX7Cx3XjkPWQpsvCFGM3n9jhiTS3W0h0RzuDeZDndfkMVZL1Ngh2JdTeMRLNAQ",
+    "cid": "3096050043330907663",
+    "fid": "0x888a5274d2a4d303:0x2af7611c5f924e0f",
+    "placeId": "ChIJA9Ok0nRSiogRD06SXxxh9yo"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "Norwalk Dental Arts",
+    "address": "10 Mott Ave #2c, Norwalk, CT 06850",
+    "latitude": 41.1163889,
+    "longitude": -73.4169485,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.norwalkdentalarts.com/",
+    "phoneNumber": "(203) 854-9565",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "12–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.norwalkdentalarts.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8q8NIRRbgpa7RMdX3jxoIuBtZ2uKvPoOKY6cxprZBO1wFH-A9DUnXtCSj26IVXhgvYitg4oKY9VQ0-t8W_r5q0rlAk0KNPP941XG4WulTwKFk9bDl7-Kc0QVrrJY2SMT_hW2wIJik5LA",
+    "cid": "3885679429583129193",
+    "fid": "0x89e81c328f3e2333:0x35ecb4da9f584a69",
+    "placeId": "ChIJMyM-jzIc6IkRaUpYn9q07DU"
+}

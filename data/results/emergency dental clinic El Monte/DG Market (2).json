@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "DG Market",
+    "address": "125 W 3rd St, Swansea, SC 29160",
+    "latitude": 33.7371453,
+    "longitude": -81.1012772,
+    "rating": 3.8,
+    "ratingCount": 330,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Convenience store",
+        "Dollar store",
+        "Drug store",
+        "Gift shop",
+        "Party store",
+        "Produce market",
+        "Toy store"
+    ],
+    "website": "https://www.dollargeneral.com/store-directory/sc/swansea/9537",
+    "phoneNumber": "(803) 369-3951",
+    "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnM8sma_pefHEh1HSusIF5ZqmKVUnfniaNTW9KlBQ9NS3lQYM-0Ab1nWQJkLPM3EXhgmA3xURijRUbJx9g7FUClLyZo4nK-0mIDaaodWAe-EDh3sPVNIjNgwTWSS58TcqbCb3joj0_RnGTZ",
+    "cid": "5213097546617609627",
+    "fid": "0x88f8c1605de72be9:0x4858a499359a5d9b",
+    "placeId": "ChIJ6SvnXWDB-IgRm12aNZmkWEg"
+}

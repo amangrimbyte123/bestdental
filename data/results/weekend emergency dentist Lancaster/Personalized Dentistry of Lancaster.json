@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Personalized Dentistry of Lancaster",
+    "address": "29 Keller Ave Ste 103, Lancaster, PA 17601",
+    "latitude": 40.057201899999995,
+    "longitude": -76.3071574,
+    "rating": 4.9,
+    "ratingCount": 62,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.pdofl.com/",
+    "phoneNumber": "(717) 824-3818",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "11 AM–8 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnidxcqvIlq2r8Tbn-ajeFGMpikLuxS5AoFoA1GLVY8vxaYNFYd5G6f82YZBpdrNs_QNv1ERjsCUs5-kTZ96HZYdPesdVcc64Z4aWCcKHUl6us1E9_Q9qXFNHvv7zbiCsXNIlV8",
+    "cid": "17441668288812945568",
+    "fid": "0x89c62514cffe3bd5:0xf20d40e614e410a0",
+    "placeId": "ChIJ1Tv-zxQlxokRoBDkFOZADfI"
+}

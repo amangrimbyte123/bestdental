@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Target",
+    "address": "3130 44th St SW, Grandville, MI 49418",
+    "latitude": 42.881661099999995,
+    "longitude": -85.7402248,
+    "rating": 4,
+    "ratingCount": 758,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/grandville/2818",
+    "phoneNumber": "(616) 222-7660",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuQZ4LlmPotdzfpuMX3i1OchERrv7Qetk_9v4MaKwRbT3XnVV5b1oZrDtZHPtGGi1LpJxojOkNZPwrfYt4HiFjzqLTZD4TmxxHljS49oqG1hcUGTFvwjpXZwUpVf0u4mEAowY",
+    "cid": "11020302467651781085",
+    "fid": "0x8819b0ea1eede9e5:0x98effab4cdbec1dd",
+    "placeId": "ChIJ5entHuqwGYgR3cG-zbT675g"
+}

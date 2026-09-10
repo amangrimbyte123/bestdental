@@ -1,0 +1,26 @@
+{
+    "position": 12,
+    "title": "Dr. Mary Edwards Long",
+    "address": "28626 Jackson Ave, Orange Beach, AL 36561",
+    "latitude": 30.294618999999997,
+    "longitude": -87.53750579999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.drpamelaedwardsdentistry.com/",
+    "phoneNumber": "(251) 500-1025",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wF0puFVBTKYrW8V4EaJznQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=129.5755&pitch=0&thumbfov=100",
+    "cid": "13775589305111516392",
+    "fid": "0x8890a964060c30a1:0xbf2cb97c9ed794e8",
+    "placeId": "ChIJoTAMBmSpkIgR6JTXnny5LL8"
+}

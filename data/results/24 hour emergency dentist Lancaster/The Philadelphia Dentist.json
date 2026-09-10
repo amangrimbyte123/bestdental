@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "The Philadelphia Dentist",
+    "address": "7718 Castor Ave, Philadelphia, PA 19152",
+    "latitude": 40.0581202,
+    "longitude": -75.0600544,
+    "rating": 4.4,
+    "ratingCount": 235,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.thephiladelphiadentist.com/?utm_source=local&utm_medium=organic&utm_campaign=gmb&utm_term=home",
+    "phoneNumber": "(215) 342-7718",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "7 AM–2 PM",
+        "Sunday": "7 AM–2 PM",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.thephiladelphiadentist.com/contact?utm_source=local&utm_medium=organic&utm_campaign=gmb&utm_term=appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhOY0ZcoD6g6V9HKZWc7g02G3k_SxivsHz_iD-8oJhr8nrZ_2xl5JgmPbhAv-EYdGop_2obA4c888J1ESKlZLD_RLOsXKmp97N2uYd4HVJordWNIvda7_9xrIiW-Fz16py4pgg-Q",
+    "cid": "11608392539154151384",
+    "fid": "0x89c6b4028e71fc95:0xa1194b82ad93f7d8",
+    "placeId": "ChIJlfxxjgK0xokR2PeTrYJLGaE"
+}

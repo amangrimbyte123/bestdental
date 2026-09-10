@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "890 Odum Rd, Gardendale, AL 35071",
+    "latitude": 33.647180299999995,
+    "longitude": -86.8229535,
+    "rating": 3.8,
+    "ratingCount": 5393,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1201-gardendale-al/?veh=seo_loc",
+    "phoneNumber": "(205) 631-8110",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcTgharqEvESrmHTYtuLeUuKJE5X1Q2_JNHw-b3KfxK4qfo7GIO8i1qn7zuYQ3svwfmtFyrXwNkKBNxHIDZwclqBmMYcjHadickkPUUS-gQ4r4F9S1urX_RNDmeIIUUvza3_DX",
+    "cid": "6224618267309786209",
+    "fid": "0x888903f508190cb3:0x56624955ad684461",
+    "placeId": "ChIJswwZCPUDiYgRYURorVVJYlY"
+}

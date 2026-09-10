@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Ridgewood Endodontics",
+    "address": "145 Prospect St, Ridgewood, NJ 07450",
+    "latitude": 40.976943999999996,
+    "longitude": -74.11789399999999,
+    "rating": 4.9,
+    "ratingCount": 48,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service",
+        "Endodontist"
+    ],
+    "website": "http://ridgewoodendodontics.com/",
+    "phoneNumber": "(201) 447-4404",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "8:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.ridgewoodendodontics.com/contact-us/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFu782Z7xj1K1IjVRCCprpI0ifrcsaWe4MjFaEOkmKq88vxXrGqPAWHPRK3uAKVLoUtTnXsqczHVZdPkpbWtABcs9DXtY02aR0zZNjWR-LyKbyefu7ZNn2LDZqpPzC3z2POVM",
+    "cid": "5344955881448316876",
+    "fid": "0x89c2e4cbf88a303b:0x4a2d190e2ddc9fcc",
+    "placeId": "ChIJOzCK-MvkwokRzJ_cLQ4ZLUo"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "North Alabama Medical Center",
+    "address": "1701 Veterans Dr, Florence, AL 35630",
+    "latitude": 34.8043646,
+    "longitude": -87.65093879999999,
+    "rating": 4.3,
+    "ratingCount": 2186,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Medical Center",
+        "Hospital",
+        "Medical clinic"
+    ],
+    "website": "https://namccares.com/",
+    "phoneNumber": "(256) 629-1000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAAn8kSs-vX56_6HO4WHBTe9GxLHY9pXqCw-5uNZZItmfcEYHzJ3gsFu-L45mzjBIvwTbzcQFdSI6UvdpjhPpahPp29dnXVS119xuSEoQk-8NzSv5C2tcS8YbHKCtrV5sPLs-chA",
+    "cid": "17828505101863374246",
+    "fid": "0x887d49ae48e6dfcb:0xf76b92ee40ce4da6",
+    "placeId": "ChIJy9_mSK5JfYgRpk3OQO6Sa_c"
+}

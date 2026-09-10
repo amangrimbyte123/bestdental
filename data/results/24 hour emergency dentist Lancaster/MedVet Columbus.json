@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "MedVet Columbus",
+    "address": "300 E Wilson Bridge Rd, Worthington, OH 43085",
+    "latitude": 40.1099057,
+    "longitude": -83.0063904,
+    "rating": 4.4,
+    "ratingCount": 1665,
+    "type": "Emergency veterinarian service",
+    "types": [
+        "Emergency veterinarian service",
+        "Animal hospital",
+        "Pet store",
+        "Veterinarian"
+    ],
+    "website": "https://www.medvet.com/location/columbus/",
+    "phoneNumber": "(614) 846-5800",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjM3urmIXeOM0qlZICw38GerxvvoDGL8fTbkkw4UuQGFCJdEbvJroDLn-JSMMXrowWCvH5b9FPEgkFDhEeVqFXv7rXB4GAA0muTYFI2H9BKucOroTm2wGjIJae71UUE02Q7R-U",
+    "cid": "4479702789086504102",
+    "fid": "0x8838f345041af09d:0x3e2b19f3c2d3e4a6",
+    "placeId": "ChIJnfAaBEXzOIgRpuTTwvMZKz4"
+}

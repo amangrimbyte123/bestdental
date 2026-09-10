@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "DPC Technology",
+    "address": "7845 Baymeadows Way, Jacksonville, FL 32256",
+    "latitude": 30.2281561,
+    "longitude": -81.5815566,
+    "rating": 5,
+    "ratingCount": 199,
+    "type": "Computer support and services",
+    "types": [
+        "Computer support and services",
+        "Computer consultant",
+        "Computer security service",
+        "Computer service"
+    ],
+    "website": "https://www.dpctechnology.com/",
+    "phoneNumber": "(904) 443-6046",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsUL0veNbOXP7DsAxi6_wTEc1gXs2TiTQ_KgRciHVshQe1ya0jbBL_V_sxvhbrN3umAlQwJ-tS0asBa1qGvnBH72oE675yEci_6FfkvqavEMMJRp5thRteN1ID7t8kUrHzBzs",
+    "cid": "16975538266891553793",
+    "fid": "0x88e5ca38aa77414f:0xeb953a1d0d1f0c01",
+    "placeId": "ChIJT0F3qjjK5YgRAQwfDR06les"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Avon Dental",
+    "address": "23 W Rollins Rd, Round Lake Beach, IL 60073",
+    "latitude": 42.3785186,
+    "longitude": -88.0842291,
+    "rating": 4.8,
+    "ratingCount": 605,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "http://www.avondentalroundlake.com/",
+    "phoneNumber": "(847) 740-4600",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkMrvGg3F3lqdtb81xBnB_-BTUb1mzL8h0ET4gd5gdrolX4a7jtloKtPnIQa2pr08dXds2Phke7HbraIihLtgqcGttXRHFquyndhlpx4HTy6CzFvYuX1HgUHU3l60PIWNVgNyhP",
+    "cid": "9103985194727489351",
+    "fid": "0x880f84acb9fb8dcd:0x7e57da4cb425bf47",
+    "placeId": "ChIJzY37uayED4gRR78ltEzaV34"
+}

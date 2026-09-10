@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Universal Dental Centre",
+    "address": "Sixth Terrace, Nassau, Bahamas",
+    "latitude": 25.066497599999998,
+    "longitude": -77.3337702,
+    "rating": 4.1,
+    "ratingCount": 19,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "+1 242-325-1900",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–7 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–12:30 PM",
+        "Saturday": "8:30 AM–12 PM",
+        "Sunday": "Open 24 hours",
+        "Monday": "10:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkb_Y2hsmgSd5KO8ZhoE6zfRn3mbv2aWwbunDghrqLdZ_ICnJO4FlA0cC3g_ySHZVpndhe4PlGCaFzDL4V4ftxxO4gnA097QNCXgYEYwcNLL7sR6ha8qaP2Onoi0MByFOYC_X2b-g",
+    "cid": "7456914363232051879",
+    "fid": "0x892f7cff75614c85:0x677c481adcf462a7",
+    "placeId": "ChIJhUxhdf98L4kRp2L03BpIfGc"
+}

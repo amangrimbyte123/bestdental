@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "SPA Orthodontics",
+    "address": "10750 Columbia Pike Ste 300, Silver Spring, MD 20901",
+    "latitude": 39.0323711,
+    "longitude": -77.0045361,
+    "rating": 4.9,
+    "ratingCount": 55,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.spaortho.com/",
+    "phoneNumber": "(301) 708-3012",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.spaortho.com/connect"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnyffBfsoaZdTPfpqyWwQurfXV8tm8wuYVj5295OZeiVk3vG46Vp6Qp2i22apYZ5eMadt_kgEzrFp4U1dc5hYu80xhCST-9YfxoOnA5gwNrUSDYBGXMkVU9wzr78GkjrluTtaC",
+    "cid": "8040762170255089281",
+    "fid": "0x89b7c5fceebdad79:0x6f96869791741e81",
+    "placeId": "ChIJea297vzFt4kRgR50kZeGlm8"
+}

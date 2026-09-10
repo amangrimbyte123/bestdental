@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Turpin Orthodontics",
+    "address": "3214 Sterlington Rd, Monroe, LA 71201",
+    "latitude": 32.5556455,
+    "longitude": -92.0754377,
+    "rating": 4.9,
+    "ratingCount": 118,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.turpinorthodontics.com/",
+    "phoneNumber": "(318) 699-9699",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://turpinorthodontics.televox.west.com/office-info/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmO2CEYgG58j50EslQrQVLwRDk3PqOFg_EOCuZIBRzWp-OpldognSn7-wuKhYTNtDL42lwQkVdWbvCHjpoSkvOO3n_Nq1u8FJmZ4xSRGQj71oQuKJQdUfmKptJrxCNIF4GzVwtKinJLTsOv",
+    "cid": "11348803989345588129",
+    "fid": "0x862e467ab9d53d37:0x9d7f0d198a7ad3a1",
+    "placeId": "ChIJNz3VuXpGLoYRodN6ihkNf50"
+}

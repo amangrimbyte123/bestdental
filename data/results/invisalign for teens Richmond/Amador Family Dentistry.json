@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Amador Family Dentistry",
+    "address": "240 McLaws Cir #153, Williamsburg, VA 23185",
+    "latitude": 37.2469833,
+    "longitude": -76.659396,
+    "rating": 4.5,
+    "ratingCount": 169,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.amadordentistry.com/",
+    "phoneNumber": "(757) 220-9492",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.amadordentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHy9OEbaCN5VZhGOK8CB36McM4xSXve_aph9EgSfgRFlKxQfgesRvDJFIseHHqJOBeQpHlSO4X7hXgpEIXn9ThlucXB_QOpxKe8OV2LYJ35K8Lo3FzLYR8AlVuC3ZlcBfPxFo",
+    "cid": "7679164040877731203",
+    "fid": "0x89b0886be458efd3:0x6a91df025c786d83",
+    "placeId": "ChIJ0-9Y5GuIsIkRg214XALfkWo"
+}

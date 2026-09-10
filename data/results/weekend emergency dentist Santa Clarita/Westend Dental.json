@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Westend Dental",
+    "address": "5900 E 10th St, Indianapolis, IN 46219",
+    "latitude": 39.782175599999995,
+    "longitude": -86.0664101,
+    "rating": 4.8,
+    "ratingCount": 338,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Walk-in clinic"
+    ],
+    "website": "https://www.mywestenddental.com/",
+    "phoneNumber": "(317) 659-5000",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.mywestenddental.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTFE7SPlX7YM1pT7cfrgMVmRWVZZ811VZ9b59MILAPF9fOPnVAULjry3I5v3EJCmf0fwqWosaQMOljT634QG6TSN90MWzvL3VIkLjgvV9DsbfS57Wrls5QeMJ_RMY2ukz_6Nh1",
+    "cid": "7985211729568315200",
+    "fid": "0x886b4f1653678fe1:0x6ed12bc2b533b740",
+    "placeId": "ChIJ4Y9nUxZPa4gRQLcztcIr0W4"
+}

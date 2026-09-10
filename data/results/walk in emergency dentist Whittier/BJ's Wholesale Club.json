@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "BJ's Wholesale Club",
+    "address": "26 Whittier St, Framingham, MA 01701",
+    "latitude": 42.3068161,
+    "longitude": -71.3988037,
+    "rating": 3.8,
+    "ratingCount": 262,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Bakery",
+        "Deli",
+        "Electronics store",
+        "Grocery store",
+        "Liquor store",
+        "Lottery retailer",
+        "Optician",
+        "Propane supplier",
+        "Tire shop"
+    ],
+    "website": "https://www.bjs.com/cl/framingham/0047/?trc=locl%7Cggmb%7Cweb%7Cxlob%7Cxlob%7Clocdist%7C0047%7Cstore%7C20240816",
+    "phoneNumber": "(508) 872-2100",
+    "description": "Membership-only retail chain offering bulk groceries, electronics & more in a warehouse-like space.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZsYuNfN2-IAT7cV6Ip5tzJKfzHMU5z7yMv_U1Hp7hDvy7-Qm-rcHiBFK7mbSFinmD8NBpHwRcvBLIxsw4rEU52EGPguQnjXhIlge_6qZOslfUYJ4Lu5BcFC5gXSsRR0fbObCpjA",
+    "cid": "4520982150935109092",
+    "fid": "0x89e38891977ab779:0x3ebdc150265e5de4",
+    "placeId": "ChIJebd6l5GI44kR5F1eJlDBvT4"
+}

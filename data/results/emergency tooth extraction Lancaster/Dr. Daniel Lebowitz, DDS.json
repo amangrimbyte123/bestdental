@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Dr. Daniel Lebowitz, DDS",
+    "address": "784 E Main St Ste D, Lancaster, OH 43130",
+    "latitude": 39.7131416,
+    "longitude": -82.5860713,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.dentalhubohio.com/lancaster-oh/",
+    "phoneNumber": "(740) 687-5811",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NxvO17xX9BWsC6t-fECNnw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=236.17746&pitch=0&thumbfov=100",
+    "cid": "5691261053594670252",
+    "fid": "0x88478bc845ff6b8b:0x4efb6bc64f8694ac",
+    "placeId": "ChIJi2v_RciLR4gRrJSGT8Zr-04"
+}

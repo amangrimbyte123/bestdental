@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "9350 US 49, Gulfport, MS 39503",
+    "latitude": 30.4233627,
+    "longitude": -89.0889739,
+    "rating": 3.9,
+    "ratingCount": 7344,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/969-gulfport-ms/?veh=seo_loc",
+    "phoneNumber": "(228) 864-5197",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZOYe0o3inQzVFSDW34bpD6Epp6vdzhUtM_F0B0R7hy2eCQuXKy_emHLqfEMcl_-NYl-LbVeYzb_cr7Z5HOLracL38Z0qZT_Friag0KLd0DpXCR7l2dJhv27ELZCKSj8bDfes9CQ",
+    "cid": "6977875837561522161",
+    "fid": "0x889c160478b1fbe5:0x60d6651a98a2c7f1",
+    "placeId": "ChIJ5fuxeAQWnIgR8ceimBpl1mA"
+}

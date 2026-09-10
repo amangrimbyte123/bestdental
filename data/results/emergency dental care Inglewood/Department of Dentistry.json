@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Department of Dentistry",
+    "address": "300 Longwood Ave, Boston, MA 02115",
+    "latitude": 42.337474799999995,
+    "longitude": -71.1048583,
+    "rating": 3.1,
+    "ratingCount": 13,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "https://www.childrenshospital.org/services/dentistry",
+    "phoneNumber": "(617) 355-6571",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.childrenshospital.org/request-an-appointment?utm_campaign=FY22BrandNatlGMBBFRAAGeneralPro&utm_medium=reputation&utm_source=google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIwrg_jy03Yp-6aqWUK3w-NGWHrpH-39-F9iDM7-6KkoJaD_g9WcZ6QcsXW_B34_jGex-GsmTuzhTa4O9LPa3Y9Y2RbreCqH82KrBL-BJnSNmpBBOKZk5B5Q8c799Fw6WTFIfq4EWc9M9f",
+    "cid": "7588608981448310148",
+    "fid": "0x89e3798c3a735ff9:0x695027a99690bd84",
+    "placeId": "ChIJ-V9zOox544kRhL2QlqknUGk"
+}

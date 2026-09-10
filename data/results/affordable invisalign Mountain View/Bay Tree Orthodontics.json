@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Bay Tree Orthodontics",
+    "address": "3435 Salterbeck St, Mt Pleasant, SC 29466",
+    "latitude": 32.8780666,
+    "longitude": -79.7769837,
+    "rating": 4.9,
+    "ratingCount": 70,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "http://www.baytreebraces.com/",
+    "phoneNumber": "(843) 971-6864",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknpckhrwhkb6fqKRU_9HI2Kty0tPmFytk7aQiTWKeg3i-a5IyH9z4CAQQSIzIfSwU_GBDOuWawge8bVIEEDU7M51vz0tSmG8FeSeqoF6c7dsFQvovhHciIyd87m0rn56TOu8imXkGMyLU",
+    "cid": "18095044313965417768",
+    "fid": "0x88fe6d0686d553c9:0xfb1e82ee90dc5528",
+    "placeId": "ChIJyVPVhgZt_ogRKFXckO6CHvs"
+}

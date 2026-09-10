@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Warwick Dentistry",
+    "address": "Bank of New York Mellon Center, 500 Grant St, Pittsburgh, PA 15219",
+    "latitude": 40.439656899999996,
+    "longitude": -79.9958004,
+    "rating": 4.9,
+    "ratingCount": 261,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "http://downtownpittsburghdentist.com/",
+    "phoneNumber": "(412) 391-1130",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.downtownpittsburghdentist.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0M8cGqVG-gCSelABxZMHb_jslmATwwePZLrbcmfFO1c-Yvb1v2SAD8iO3mk1lPI-ng6HHYznEzeVpUUunTe69HLcrcnycuRGlMw5IJRvWCmmE02M_E2IPNan6foD6tdjy_Eg",
+    "cid": "16011824931943110212",
+    "fid": "0x8834f1599249d551:0xde356df0fa365644",
+    "placeId": "ChIJUdVJklnxNIgRRFY2-vBtNd4"
+}

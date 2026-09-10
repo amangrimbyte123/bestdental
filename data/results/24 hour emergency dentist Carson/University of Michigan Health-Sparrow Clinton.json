@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "University of Michigan Health-Sparrow Clinton",
+    "address": "805 S Oakland St, St Johns, MI 48879",
+    "latitude": 42.993020099999995,
+    "longitude": -84.5551413,
+    "rating": 3.2,
+    "ratingCount": 117,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "General hospital",
+        "Hospital",
+        "Surgical center"
+    ],
+    "website": "https://www.uofmhealthsparrow.org/sparrowclinton",
+    "phoneNumber": "(989) 227-3400",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_LKPUqmN8DfHInM9-5zfFdlqMVQYWp_-rgvXRUORWc8GrGSzpJeoE2k-8cd7obp3WDRiPlqB_BJul8S3Uq22kXDBPODW2bYg56muYZX9GwANY5Ca3sdmdkyAPomFT3fS3LC4",
+    "cid": "14770797062166592274",
+    "fid": "0x8822f45b0579b869:0xccfc69ab43d2bb12",
+    "placeId": "ChIJabh5BVv0IogRErvSQ6tp_Mw"
+}

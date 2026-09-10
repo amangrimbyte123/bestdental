@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "BJHCHS Chelsea Medical Center",
+    "address": "719 Okatie Hwy, Okatie, SC 29909",
+    "latitude": 32.3598601,
+    "longitude": -80.8719656,
+    "rating": 3.1,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Community health center",
+        "Medical Center",
+        "Doctor",
+        "Obstetrician-gynecologist",
+        "Mental health service",
+        "Nutritionist",
+        "Pediatric clinic",
+        "Pharmacy",
+        "X-ray lab"
+    ],
+    "website": "https://www.bjhchs.org/locations/chelsea-medical-center",
+    "phoneNumber": "(843) 987-7400",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSgqsM4XfaeIJymWJs_itU2JyK2qCFRSQzQsZTfUSMMOHj2ft5T0Otf8DGsF13O5Knb1eJjhSDqbeOI8GFYhoQiNYXlI8YbKD_WCNcBYJuDwFY6Lq7NRwI7FkxULtFNdQ6U1yojIBcDB82",
+    "cid": "11216608499071355699",
+    "fid": "0x88fb8b7d5dd68ec5:0x9ba9660073c68b33",
+    "placeId": "ChIJxY7WXX2L-4gRM4vGcwBmqZs"
+}

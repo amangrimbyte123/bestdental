@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Washingtonville Dental Group",
+    "address": "21 E Main St, Washingtonville, NY 10992",
+    "latitude": 41.4276299,
+    "longitude": -74.1658331,
+    "rating": 4.9,
+    "ratingCount": 356,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.washingtonvilledentalgroup.com/",
+    "phoneNumber": "(845) 496-6622",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/wash?rwg_token=AE37R_haZfQ-pa2USH3b8es6RuAObJ3lBZ7e1rtHEhdOIE_H0xOWH-L4Cmn3zIK_v-c1QuiSViT1KFg7MZuwjw29769-hZx7uA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8PV0RQ6_vIB_JMFTLV18cP79kUxu0_NwH1fBJN0wfXHeL7U_lBv4vswVN6U7vwxOT86G2XBr9k57-CTIpbHoHdbxf19Gu0TK--l_EE9m32u52c4ZPX9mAxztejeY_pfiUwdmuW0cIH_1Y",
+    "cid": "2147978104127735103",
+    "fid": "0x89c2d4e302a0285b:0x1dcf26b489d9c53f",
+    "placeId": "ChIJWyigAuPUwokRP8XZibQmzx0"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Greenwood Family Dentistry",
+    "address": "3500 W 111th St, Chicago, IL 60655",
+    "latitude": 41.691569099999995,
+    "longitude": -87.7083507,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://batchelordental.com/",
+    "phoneNumber": "(773) 238-1717",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKFr2uNcNLrSKEA2VN7UX1lyAhAUql211wzMoKuPh4PLGyMe7gkUvBWMz5g3ku5pZROCqTGDzcyz0c2WJXL9kI5IjQp_8ZWB5WUq2QyYgaMBYKRmXHJChIJulZ6GWU_UTQHwpz",
+    "cid": "4643876745043189270",
+    "fid": "0x880e3b25949b4467:0x40725d4b98ff1e16",
+    "placeId": "ChIJZ0SblCU7DogRFh7_mEtdckA"
+}

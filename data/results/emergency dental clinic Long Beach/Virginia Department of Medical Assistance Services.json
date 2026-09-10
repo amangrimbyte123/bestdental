@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Virginia Department of Medical Assistance Services",
+    "address": "600 E Broad St, Richmond, VA 23219",
+    "latitude": 37.5424745,
+    "longitude": -77.4359138,
+    "rating": 2.1,
+    "ratingCount": 46,
+    "type": "State government office",
+    "types": [
+        "State government office"
+    ],
+    "website": "https://www.dmas.virginia.gov/",
+    "phoneNumber": "(804) 786-7933",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dZ8H9dZJaHAoGu-LlsQvNg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=38.754982&pitch=0&thumbfov=100",
+    "cid": "11569527914024786233",
+    "fid": "0x89b1113cb41f8e2f:0xa08f3856fe69d939",
+    "placeId": "ChIJL44ftDwRsYkROdlp_lY4j6A"
+}

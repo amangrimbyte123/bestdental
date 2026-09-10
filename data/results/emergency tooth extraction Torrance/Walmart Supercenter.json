@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "17625 Torrence Ave, Lansing, IL 60438",
+    "latitude": 41.574969599999996,
+    "longitude": -87.5553451,
+    "rating": 3.7,
+    "ratingCount": 5993,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2817-lansing-il/?veh=seo_loc",
+    "phoneNumber": "(708) 474-6405",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUSJbj4tar1lASDI1iAewgcg02VYR5hKZjKE6x5d-LtJW7RVqepu0SRQfRYQQMsIVIj5JpAVQIB0_lpyfhtciWQavTSX0-VNT0Q4GZ_nB_vKgmw4iQ0ZnlrTk_1no8PhX59DjSltyuqINi",
+    "cid": "7361257238050866239",
+    "fid": "0x880e1ff54f0f5059:0x66287074d64b843f",
+    "placeId": "ChIJWVAPT_UfDogRP4RL1nRwKGY"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Pittsburgh Orthodontic Group",
+    "address": "750 Washington Rd Apt 1, Pittsburgh, PA 15228",
+    "latitude": 40.379602299999995,
+    "longitude": -80.0457783,
+    "rating": 5,
+    "ratingCount": 67,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://pittorthogroup.com/",
+    "phoneNumber": "(412) 563-5800",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=mytLdeXR_mX5g_Trhywm8w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=125.38522&pitch=0&thumbfov=100",
+    "cid": "11939619660699686146",
+    "fid": "0x8834f770ec773069:0xa5b20cd295465502",
+    "placeId": "ChIJaTB37HD3NIgRAlVGldIMsqU"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "15850 S 94th Ave, Orland Park, IL 60462",
+    "latitude": 41.6028313,
+    "longitude": -87.8505248,
+    "rating": 4,
+    "ratingCount": 734,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/orland-park/842",
+    "phoneNumber": "(708) 349-1122",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7BtRoGR3mc0_FoCa62-F50-r5toPFGBlXUeS3ruUEjBShrOMte9c79OzRmipUKn5dCkwqdMxSFuW8Il76b0Ns9AqVFOw5Zmn_sA98fVG-UDkRh6SlA6YYyz3RUgh-am0yHov9",
+    "cid": "8596605318117194781",
+    "fid": "0x880e3f78ebde2bf3:0x774d46fd749bfc1d",
+    "placeId": "ChIJ8yve63g_DogRHfybdP1GTXc"
+}

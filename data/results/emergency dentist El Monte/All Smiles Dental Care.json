@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "All Smiles Dental Care",
+    "address": "7778 Okeechobee Blvd, West Palm Beach, FL 33411",
+    "latitude": 26.707657299999997,
+    "longitude": -80.1643079,
+    "rating": 4.9,
+    "ratingCount": 50,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Endodontist"
+    ],
+    "website": "http://allsmilesdentalcarewpb.com/",
+    "phoneNumber": "(561) 689-4343",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/d9caca2a-1f4a-48fa-a2c2-1a27323fe6f6/request-appointment?locationPortalSlug=50dccd2a&source=WEBSITE"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEOxwa6nqbaoSzKqX0aSQgVcqtmABI794NDnLpupvSUWygOol6FSxYBcYwfmL6gWPk-fXQM8ZevB-D-Q3jATEAsSCVSaFTPIvUMYxanLPzbgi57IedevrAm6ep8JoYWMgMwEVtaQ",
+    "cid": "9180095415844192332",
+    "fid": "0x88d929160328f25f:0x7f6640247995c04c",
+    "placeId": "ChIJX_IoAxYp2YgRTMCVeSRAZn8"
+}

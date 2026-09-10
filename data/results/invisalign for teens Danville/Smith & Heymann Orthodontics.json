@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Smith & Heymann Orthodontics",
+    "address": "2919 Colony Rd, Durham, NC 27705",
+    "latitude": 35.9755962,
+    "longitude": -78.9607245,
+    "rating": 4.9,
+    "ratingCount": 290,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.smithandheymann.com/",
+    "phoneNumber": "(919) 493-4911",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smithandheymann.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLan2_rg6kX7F-BAXK6chBYDeVFZ43GJ4_xOkpnarXLoDBC8Xvsbq3eyWni0FVBMyjOPbsO8XMUmtbzUns74aSm46bKqvqU2l2g34hHWAEwBCgf7QwKHEgILSypP4AHss9IOxqNw",
+    "cid": "38934933507797233",
+    "fid": "0x89ace6f0cef4a047:0x8a531da115f0f1",
+    "placeId": "ChIJR6D0zvDmrIkR8fAVoR1TigA"
+}

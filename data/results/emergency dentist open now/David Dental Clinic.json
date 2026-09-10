@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "David Dental Clinic.",
+    "address": "15351 17 Mile Rd, Clinton Township, MI 48038",
+    "latitude": 42.5836651,
+    "longitude": -82.96957259999999,
+    "rating": 5,
+    "ratingCount": 41,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(586) 263-6000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnosiNdyiAMVB0mzMwNEiT4WvJ-H3kbEthvkcuHTWG85Vb-TQeAbysyo3atLmi_77K8GzOJahHmkIwNxL0xtNTR6zSebCp6VtpNtPYX6o8KRSmNxjuy_cF8n4PDJfuYm4Dim76KpcnGqoA",
+    "cid": "292375524479201588",
+    "fid": "0x8824dec70365c0b7:0x40eb9fd8d99f134",
+    "placeId": "ChIJt8BlA8feJIgRNPGZjf25DgQ"
+}

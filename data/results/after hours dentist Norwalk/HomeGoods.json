@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "HomeGoods",
+    "address": "680 Connecticut Ave, Norwalk, CT 06854",
+    "latitude": 41.095617,
+    "longitude": -73.450536,
+    "rating": 4.4,
+    "ratingCount": 607,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bathroom supply store",
+        "Bedding store",
+        "Furniture store",
+        "Home goods store",
+        "Kitchen supply store",
+        "Linens store",
+        "Outdoor furniture store"
+    ],
+    "website": "http://www.homegoods.com/",
+    "phoneNumber": "(203) 853-1204",
+    "description": "Home-decor chain stocking a variety of furnishings, bedding, kitchenware, holiday goods & more.",
+    "openingHours": {
+        "Tuesday": "9:30 AM–9:30 PM",
+        "Wednesday": "9:30 AM–9:30 PM",
+        "Thursday": "9:30 AM–9:30 PM",
+        "Friday": "9:30 AM–9:30 PM",
+        "Saturday": "9:30 AM–9:30 PM",
+        "Sunday": "9:30 AM–9:30 PM",
+        "Monday": "9:30 AM–9:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXUmvoG0fbwYCHNzOmU920mG7oiCiJS7Onj4AX5xXQM_9SHUAuntq7HIp2uFxFPv0sOSNaqTY4DNLBc7eEeWKj2rbpoAFiIMhVE7rUSGO773WGiYn6AfiUSKc1Oe_Cnlx4guOC",
+    "cid": "4934015580428236188",
+    "fid": "0x89e81e16d03b4b99:0x4479250763aaf59c",
+    "placeId": "ChIJmUs70BYe6IkRnPWqYwcleUQ"
+}

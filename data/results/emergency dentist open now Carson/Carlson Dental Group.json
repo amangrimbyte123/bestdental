@@ -1,0 +1,34 @@
+{
+    "position": 14,
+    "title": "Carlson Dental Group",
+    "address": "1701 Curve Crest Blvd Ste 100, Stillwater, MN 55082",
+    "latitude": 45.0398979,
+    "longitude": -92.8297576,
+    "rating": 4.9,
+    "ratingCount": 204,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "https://www.stillwaterbeautifulsmiles.com/",
+    "phoneNumber": "(651) 571-8893",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/carlson-dental-group/g/google-schedule-link?rwg_token=AE37R_gkTjsv_Z25QXVtAbQtth5REfw86sA--NjCG7-ApAT3HTInbSeWLrBP01r98_92cB1_Lx17jVIwwHV-UY1Adi6ck4pszEupjgcY2Ue18N6pUbhExTw%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9KYgvc6-eppZGDjccth9Fh5qt5VmFIXr3fLgl4b_Zcsw9DrEHM01pEslGqj-Y63jL4O33ZAbUzPKa8m89ad9ZbPHBhVURN7_NNTKKXpbLNOQTQc6-Qw2X26kHKS-HpUvstzdawuVerPY",
+    "cid": "10839100928377772900",
+    "fid": "0x52b2c969a3748301:0x966c38ddc8905b64",
+    "placeId": "ChIJAYN0o2nJslIRZFuQyN04bJY"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Atlanta VA Arcadia Clinic",
+    "address": "250 N Arcadia Ave, Decatur, GA 30030",
+    "latitude": 33.7823348,
+    "longitude": -84.2785583,
+    "rating": 4.1,
+    "ratingCount": 153,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Veterans hospital"
+    ],
+    "website": "http://www.atlanta.va.gov/ATLANTA/features/New_Atlanta_Clinic_Moves_Services.asp",
+    "phoneNumber": "(404) 329-2222",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkudyEqBMaM3dCjQzuFYOvgSATtharT05dsITneMumxZ1WZWU1bLsEUVleD48QggxZpPMi36FUjIOd9Vi4O17F4aRijwdllzlqLFvNZuBLi3s7VOTnVbIjTnoxT11tRNF35OCPk",
+    "cid": "6722324752981398755",
+    "fid": "0x88f50765d1c98e9d:0x5d4a7ebf164594e3",
+    "placeId": "ChIJnY7J0WUH9YgR45RFFr9-Sl0"
+}

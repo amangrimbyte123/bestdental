@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "541 Seaboard St, Myrtle Beach, SC 29577",
+    "latitude": 33.7028184,
+    "longitude": -78.91218889999999,
+    "rating": 4,
+    "ratingCount": 13926,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2712-myrtle-beach-sc/?veh=seo_loc",
+    "phoneNumber": "(843) 445-7781",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKXJOUFnEWZdVuTykExYCNYa1G9xAk4_RPhIFgp1l41dB8ZNBA_6l-z4JPV97_l4I-IgfeWMqovmxyQizB4fjSAbpftXij85aBuCV5cFQRk-lthLnc3-m6jFMLlDQLL3cEIaDR",
+    "cid": "2009857214562821487",
+    "fid": "0x89006973ffbb6d4b:0x1be4727ceb45e56f",
+    "placeId": "ChIJS227_3NpAIkRb-VF63xy5Bs"
+}

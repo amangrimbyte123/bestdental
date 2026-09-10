@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "13301 Gateway Center Dr, Gainesville, VA 20155",
+    "latitude": 38.7941511,
+    "longitude": -77.6066606,
+    "rating": 4.1,
+    "ratingCount": 467,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/gainesville/1873",
+    "phoneNumber": "(571) 261-5052",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQL4ZO9L9ubDfibTSqc0hUO9bSjPI6DQlKyMxuZRy-12KC7XnpH3TPfbu6JZ-ODZVLivXBe2UbBCeuWiRr_4VvRJI9LnQP271XiwUIR6lVyfBzHh0_D72_raFf7BmwDJSbqGf5VQ",
+    "cid": "10626133967272963573",
+    "fid": "0x89b667b2afac4fbf:0x93779c8b27046df5",
+    "placeId": "ChIJv0-sr7JntokR9W0EJ4ucd5M"
+}

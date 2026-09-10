@@ -1,0 +1,39 @@
+{
+    "position": 4,
+    "title": "Greenberg Dental & Orthodontics",
+    "address": "14444 Beach Blvd suite 2, Jacksonville, FL 32250",
+    "latitude": 30.2855849,
+    "longitude": -81.4372288,
+    "rating": 4.2,
+    "ratingCount": 557,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenbergdental.com/offices/san-pablo",
+    "phoneNumber": "(904) 223-4939",
+    "openingHours": {
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM",
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "7:30 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenbergdental.com/appointments/?office=San%20Pablo"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkThSvbdlTBnsXiLzf--p7DEM1HvgUqqDbMkeverin8r1fKcWfn8mm0a6C_fzZLhgTncsnBgdFYwNs2tSImbAQl1P-iCUow9Z9R9w9S2JCBMns-GeAT6ev2CO2ndbozr8jcVeZN",
+    "cid": "15886599946574802412",
+    "fid": "0x88e44a2dff1e6a9d:0xdc788a7b0854adec",
+    "placeId": "ChIJnWoe_y1K5IgR7K1UCHuKeNw"
+}

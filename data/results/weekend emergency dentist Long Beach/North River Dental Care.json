@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "North River Dental Care",
+    "address": "10705 Courthouse Rd Ste 118, Fredericksburg, VA 22407",
+    "latitude": 38.2469076,
+    "longitude": -77.51307729999999,
+    "rating": 4.9,
+    "ratingCount": 184,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.northriverdentalcare.com/",
+    "phoneNumber": "(540) 369-4939",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.northriverdentalcare.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgq7RgupWR5SyJIQc7XIaiHZVJfsiZTJ7eojujy0fuWHEnq1gzZX5u5lJwz9fhg3e2e9NEJu9FgEr11SCSH1tZVcYZK4VVukNK6X4XEfL8gyr3dXepTmbyhRMOqNU--3zrwDVV",
+    "cid": "13389059549714504883",
+    "fid": "0x89b6c12636fa11d1:0xb9cf7eb8e148dcb3",
+    "placeId": "ChIJ0RH6NibBtokRs9xI4bh-z7k"
+}

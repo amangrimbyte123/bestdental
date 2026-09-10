@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Tractor Supply Co.",
+    "address": "20860 Rte 19, Cranberry Twp, PA 16066",
+    "latitude": 40.7190744,
+    "longitude": -80.1040846,
+    "rating": 4.5,
+    "ratingCount": 409,
+    "type": "Animal feed store",
+    "types": [
+        "Animal feed store",
+        "Farm shop",
+        "Garden center",
+        "Hardware store",
+        "Home improvement store",
+        "Pet store",
+        "Pet supply store",
+        "Propane supplier"
+    ],
+    "website": "https://www.tractorsupply.com/tsc/store_Cranberrytownship-PA-16066_1162",
+    "phoneNumber": "(724) 453-1870",
+    "description": "Chain with a wide variety of agricultural & livestock supplies, plus tools, workwear & boots.",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmciB50EAUPwVfk1DWVdteN6JcHQWC2MaT1MvuvoEoXSOOzrdPSVM48oGJ2YDBbh3eJzBIn8nxJJLpIsfumqad10V8WorAwUZIbThSG7CCi3prSXMTHcz7a-Dhzd9ttqqJmNYEMBw",
+    "cid": "7328899114648503397",
+    "fid": "0x88347d6439d963cd:0x65b57aea234c8465",
+    "placeId": "ChIJzWPZOWR9NIgRZYRMI-p6tWU"
+}

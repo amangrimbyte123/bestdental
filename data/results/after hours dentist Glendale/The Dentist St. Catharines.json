@@ -1,0 +1,40 @@
+{
+    "position": 4,
+    "title": "The Dentist St. Catharines",
+    "address": "290 Glendale Ave Unit 9, St. Catharines, ON L2T 2L3, Canada",
+    "latitude": 43.134755299999995,
+    "longitude": -79.2194463,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://dentiststcatharines.ca/",
+    "phoneNumber": "+1 905-680-0900",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "2:30–7 PM"
+    },
+    "bookingLinks": [
+        "https://dentiststcatharines.ca/make-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnq_kJwhIKNDvDpIKmFxtdRRGCiLt1q1uMEuNCEWlUC8dTeFUg1YRcNUhxMu2B1Tq59mNvK7v7dd0Sxeof3aBxBZ1KqEv6fni9rS8d7eFjaPli0RoaYjtM07EZfdo6v4ZQba93xswSUhkNg",
+    "cid": "8598594507487112705",
+    "fid": "0x89d3518c9a4464ad:0x77545825b264ee01",
+    "placeId": "ChIJrWREmoxR04kRAe5ksiVYVHc"
+}

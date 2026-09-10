@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Hippler Family Dentistry",
+    "address": "14500 Madison Ave, Lakewood, OH 44107",
+    "latitude": 41.4774424,
+    "longitude": -81.795824,
+    "rating": 4.8,
+    "ratingCount": 373,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.hipplerdds.com/",
+    "phoneNumber": "(216) 521-3727",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/hippler-family-dentistry/g/google-schedule-link?rwg_token=AE37R_hsd-Lg1xZKxPCpbG2saTN4sIKLn3UbeR64oF0b2kiYYOD_LAmjk6fyrpA2Y4O6dcye9C5_UEdWleeUwJ5NaUCymqokSg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHzPReXTZv8Fpi7vOS0hCxjSHJn1sBR3l2NygRZlCVkhE0-n7IhLLKCTJubVDTQgbIxq8e6JcnH-a5QqSh0qAyN7Mmog12wUBkunYhAr6x1ju9d9Wogbs39NJhg5dG8AU9EDxY",
+    "cid": "7959540209165308184",
+    "fid": "0x8830f261787199fb:0x6e75f7a616bc9118",
+    "placeId": "ChIJ-5lxeGHyMIgRGJG8Fqb3dW4"
+}

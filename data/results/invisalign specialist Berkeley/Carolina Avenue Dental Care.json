@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Carolina Avenue Dental Care",
+    "address": "214 Carolina Ave, Moncks Corner, SC 29461",
+    "latitude": 33.197416,
+    "longitude": -80.0048374,
+    "rating": 5,
+    "ratingCount": 458,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://carolinaavenuedentalcare.com/",
+    "phoneNumber": "(843) 899-5911",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvXl_pvMDh_1NsEpcnMD2EcD0X7Sg96St1AdTLw8RVLCtY6BNhGIHgxhdp99ZOuBpBaSo16yQzIArC_HyAPO2FLFGVE98XGxF2d3Z2zYro8gv8YvFQMfQzuSVI54bZSsUCVZjqEb1uko6O",
+    "cid": "8311174726136993118",
+    "fid": "0x88fe5a1e984627ef:0x735739610199955e",
+    "placeId": "ChIJ7ydGmB5a_ogRXpWZAWE5V3M"
+}

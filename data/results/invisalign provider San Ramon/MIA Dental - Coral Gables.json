@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "MIA Dental - Coral Gables",
+    "address": "747 Ponce de Leon Blvd STE 401, Coral Gables, FL 33134",
+    "latitude": 25.7648747,
+    "longitude": -80.2583119,
+    "rating": 4.8,
+    "ratingCount": 296,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://miadental.net/",
+    "phoneNumber": "(305) 444-8591",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://booking.one.getdeardoc.com/?location_id=14a29474-2297-4896-90a5-7c8bb963d5d6",
+        "https://coralgables.dental/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHt7Bbb4LcGwdnbfOXZX2YRL_EVih3C3U8sPf5CuI7oPbQckj5oHILdqekiJi0qE-zxpwdtNYrwZqYHjXr4AtKCHKDmFx-pLx_VeWUt9Ld2Onwczfw4lGillcCkjWqhDXtXmQ",
+    "cid": "16809853174284007808",
+    "fid": "0x88d9b774485af06b:0xe94898664babb980",
+    "placeId": "ChIJa_BaSHS32YgRgLmrS2aYSOk"
+}

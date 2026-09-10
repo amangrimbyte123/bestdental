@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Garbo Grace DDS.",
+    "address": "1808 US-190 D, DeRidder, LA 70634",
+    "latitude": 30.8476726,
+    "longitude": -93.3051393,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(337) 463-6545",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WZiyMqrsZlW3WyScW8e1mw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=349.07877&pitch=0&thumbfov=100",
+    "cid": "11226410458656749359",
+    "fid": "0x863bad5768cac8b3:0x9bcc38d502f7372f",
+    "placeId": "ChIJs8jKaFetO4YRLzf3AtU4zJs"
+}

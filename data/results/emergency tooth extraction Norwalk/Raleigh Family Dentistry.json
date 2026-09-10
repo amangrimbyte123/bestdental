@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Raleigh Family Dentistry",
+    "address": "6330 Falls of Neuse Rd #107, Raleigh, NC 27615",
+    "latitude": 35.8696214,
+    "longitude": -78.6207385,
+    "rating": 4.8,
+    "ratingCount": 270,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.raleighfamilydentistry.com/",
+    "phoneNumber": "(919) 981-6021",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.raleighfamilydentistry.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4ACgY4Mvk2IaRLcOG0Dr4OHf8WHdRcUwoqbsu966x14jKjjO8CDrrdj7f_T6VpSwqhH-o4igV12FuKlK-shYmt8bmGT_bnxQGoXzmBab3fWldFC_jPnfDDSF1PCv13jz3-wBHBw",
+    "cid": "18030406149078906301",
+    "fid": "0x89ac5848efa9ead5:0xfa38dedd07ddf5bd",
+    "placeId": "ChIJ1eqp70hYrIkRvfXdB93eOPo"
+}

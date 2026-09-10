@@ -1,0 +1,25 @@
+{
+    "position": 9,
+    "title": "Braces By Dr K",
+    "address": "123 Dwight Rd #4, Longmeadow, MA 01106",
+    "latitude": 42.060380699999996,
+    "longitude": -72.5374847,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "(413) 567-1300",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PErOPbIsH4Sq0a9luXSEfg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=63.887928&pitch=0&thumbfov=100",
+    "cid": "17588267799279472004",
+    "fid": "0x89e6e609f66c1357:0xf4161460767e8d84",
+    "placeId": "ChIJVxNs9gnm5okRhI1-dmAUFvQ"
+}

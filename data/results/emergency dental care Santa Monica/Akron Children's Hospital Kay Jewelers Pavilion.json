@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Akron Children's Hospital: Kay Jewelers Pavilion",
+    "address": "1 Perkins Square, Akron, OH 44302",
+    "latitude": 41.0789104,
+    "longitude": -81.5268213,
+    "rating": 4.7,
+    "ratingCount": 3,
+    "type": "Doctor",
+    "types": [
+        "Doctor"
+    ],
+    "website": "http://www.akronchildrens.org/",
+    "phoneNumber": "(330) 543-1000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYUF_Zk2zqL1vhXH_PC_lfim1tUpc3ewxuHLEAHgOOIC6VmdSO3ALWuGcJMJpQZCooxmDhwvLL2yP1Rp32xX0IV3LO5F5WhK5QOrueWpp69DnfGFEz6TDmoVnzCpu7jbynUXTY",
+    "cid": "5252211456555517260",
+    "fid": "0x8830d63aad6988df:0x48e39a7e093a854c",
+    "placeId": "ChIJ34hprTrWMIgRTIU6CX6a40g"
+}

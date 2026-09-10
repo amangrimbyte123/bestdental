@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "3245 Lawrenceville-Suwanee Rd, Suwanee, GA 30024",
+    "latitude": 34.036631,
+    "longitude": -84.0504419,
+    "rating": 4.1,
+    "ratingCount": 6548,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3462-suwanee-ga/?veh=seo_loc",
+    "phoneNumber": "(678) 482-5441",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmijWJ10An_gRicJu9xqUrNfOWk78PucizqKHm4siQZYBy7-qd-TNjQ9ev_zfDO7NyTJHjG2ROJTgXHXVDFTIGjCBMajjebUvLlatP6nxpUnWCeruXhadNriSDc2OlAkosUcMR5",
+    "cid": "1348597103960886733",
+    "fid": "0x88f596496a990585:0x12b72debbeb58dcd",
+    "placeId": "ChIJhQWZakmW9YgRzY21vusttxI"
+}

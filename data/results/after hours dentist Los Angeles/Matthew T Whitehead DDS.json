@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Matthew T Whitehead DDS.",
+    "address": "5213 Rue Verdun, Alexandria, LA 71303",
+    "latitude": 31.272481,
+    "longitude": -92.4852877,
+    "rating": 4.9,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(318) 445-5489",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=odOpnisnR4ItgpOT-ss6OA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=92.16838&pitch=0&thumbfov=100",
+    "cid": "6045212872130773861",
+    "fid": "0x863ab510adb98be3:0x53e4e9140af94365",
+    "placeId": "ChIJ44u5rRC1OoYRZUP5ChTp5FM"
+}

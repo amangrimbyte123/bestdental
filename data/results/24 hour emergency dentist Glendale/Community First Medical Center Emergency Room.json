@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Community First Medical Center Emergency Room",
+    "address": "5645 W Addison St, Chicago, IL 60634",
+    "latitude": 41.9451827,
+    "longitude": -87.76712409999999,
+    "rating": 2.2,
+    "ratingCount": 73,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.cfmedicalcenter.com/",
+    "phoneNumber": "(773) 794-7601",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzQ3lxkyCtOKs2IJ0xnABeTHqKgV3ZKEeBxA683gGOeiuzl4V-BCHrcQqXybrFUGYP4gDjrrHob90MsSqzg8fz5nbFR7LajRD2E2zYi2cA413d-BrArt498C008IQXAJS0HSjLmN4MKdx6",
+    "cid": "5849922168216569278",
+    "fid": "0x880fcc7ae75378d7:0x512f1937c03b45be",
+    "placeId": "ChIJ13hT53rMD4gRvkU7wDcZL1E"
+}

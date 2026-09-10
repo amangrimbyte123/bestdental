@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "240 Wal-Mart Way, Maysville, KY 41056",
+    "latitude": 38.620877899999996,
+    "longitude": -83.7872893,
+    "rating": 3.9,
+    "ratingCount": 2767,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1569-maysville-ky/?veh=seo_loc",
+    "phoneNumber": "(606) 759-5040",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_SVWcHhE5589cB7xj310ztMxZ4PBFvYwrflr5xnEzuj-kdK76jgSsbnyxIUc2hQbDk_NHu0Dsf-oN6A4GszbjWMFzZOjGt4BNCBnZu07Gs_O0hjv5hinbGW6MAhWre_l8-MarMQ",
+    "cid": "10070177247686691132",
+    "fid": "0x88415af25709ae87:0x8bc074da4996093c",
+    "placeId": "ChIJh64JV_JaQYgRPAmWSdp0wIs"
+}

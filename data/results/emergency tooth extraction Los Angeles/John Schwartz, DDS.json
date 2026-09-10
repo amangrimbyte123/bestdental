@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "John Schwartz, DDS",
+    "address": "337 Metairie Rd #200, Metairie, LA 70005",
+    "latitude": 29.982939299999998,
+    "longitude": -90.12808559999999,
+    "rating": 4.9,
+    "ratingCount": 103,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist"
+    ],
+    "website": "http://www.drjohnschwartz.com/",
+    "phoneNumber": "(504) 832-2043",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkjogw3KeEPjmK2U1cOiKQVD_HGRUHSl3qg-FUXicX1gxtxYsEF6mdwEpmXhyCJyRIgKLVsi-JYFQs4_O-cZoxsq1JNyVZhq1wpf5wqRZKOgFJtJhVxCy7HmA9lPAbOrPDZEil9A",
+    "cid": "709169169430181403",
+    "fid": "0x8620af8dab1124d5:0x9d7799a2d8b761b",
+    "placeId": "ChIJ1SQRq42vIIYRG3aLLZp51wk"
+}

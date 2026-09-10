@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1511 Benvenue Rd, Rocky Mount, NC 27804",
+    "latitude": 35.9779997,
+    "longitude": -77.81237589999999,
+    "rating": 4,
+    "ratingCount": 4730,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1197-rocky-mount-nc/?veh=seo_loc",
+    "phoneNumber": "(252) 985-2254",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKQiZyYsQFiYjiBXXRw499FVarmGNxRGBp9n1oJZXqbGKG22iYOHDswXIJTazpFjZ4AgwncH2F5M1PHMLBIIgHdHC_V89Y5-Y7hr_NfuhdF7ppaJYh7m11kE3RfVOwNDOphoI",
+    "cid": "1220105633643939679",
+    "fid": "0x89ae8766f7a0e751:0x10eeaf9c01ccc75f",
+    "placeId": "ChIJUeeg92aHrokRX8fMAZyv7hA"
+}

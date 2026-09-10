@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "Clinica Odontológica em Santarém-Pá",
+    "address": "Av. Pres. Vargas - Santa Clara, Santarém - PA, 68040-060, Brazil",
+    "latitude": -2.4255440999999998,
+    "longitude": -54.719882899999995,
+    "rating": 5,
+    "ratingCount": 38,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://clinicalessence.com/",
+    "phoneNumber": "+55 93 99141-9280",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://agenda.link/693019?utm_source=google_rwg&source=google&rwg_token=AE37R_jBM5CLcHW-ihsZ0RSabb00OmxNjjbnMxdEAL5CRZmpyvLSphAjklwBZaZb63v4C7hPhcg2fyqcoPUPZVd27vwC0H1F1uCxcAb0rCXrV5Pbg823pSA%3D",
+        "https://bit.ly/FALECOMACLINICAL"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlcMZoNZGEAAQdJn78GrRVT1EG86TGnw_nwiZ-i3a2f9HQKuhU8OhaRz2gA-dT81wRzK7FAf1KY8m-e4UzVDpWphI9xcV1gY4HEhnafm5NsNxfkkOX-rzlKksVD2pn58k26wW0",
+    "cid": "17159848789995499066",
+    "fid": "0x9288f98af7ab5d8f:0xee24078ec7192e3a",
+    "placeId": "ChIJj12r94r5iJIROi4Zx44HJO4"
+}

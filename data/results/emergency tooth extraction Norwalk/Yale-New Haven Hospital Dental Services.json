@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Yale-New Haven Hospital Dental Services.",
+    "address": "789 Howard Ave, New Haven, CT 06519",
+    "latitude": 41.301208599999995,
+    "longitude": -72.9323904,
+    "rating": 2.5,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.ynhh.org/services/dentistry.aspx",
+    "phoneNumber": "(203) 688-2464",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyAVTyR0xGpMKWaZGaGbbEYp8qkuuqdR8t1uR5sv6sk14cwvL9GxoZ5fszm_zQvQEvpA_4GZqqKo59xtOgKMsUEiwdifQhszI2COaLr-Mturp_ywb9sSF1uCVNHXxNbJt0seLG9JGYd1c",
+    "cid": "12734277662717804876",
+    "fid": "0x89e7d8520d579737:0xb0b93e10ad7c814c",
+    "placeId": "ChIJN5dXDVLY54kRTIF8rRA-ubA"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "NovaMed Urgent Care in Illinois",
+    "address": "1717 Algonquin Rd, Mt Prospect, IL 60056",
+    "latitude": 42.035618,
+    "longitude": -87.96155019999999,
+    "rating": 4.5,
+    "ratingCount": 423,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Blood testing service",
+        "Emergency care physician",
+        "Emergency care service",
+        "Local medical services",
+        "Medical Center",
+        "Women's health clinic",
+        "Physical examination center",
+        "Walk-in clinic"
+    ],
+    "website": "http://www.novamedurgentcare.com/",
+    "phoneNumber": "(847) 939-3139",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://app.elationemr.com/book/arynova"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkv-3P_EPwu1msKAXERNip1aHI_6738Jak1StrtmB-_VeCBvfFLYsU1fTdRqsxNGNM9Ir1L_HW0y1_9EZ2oPZnB4mFDjqCXwHslbptCaxc869QLexxpaKL28xh56UXaRWR5u4",
+    "cid": "3402173543660334747",
+    "fid": "0x880fb1e0f22d543f:0x2f36f2cffe1b2e9b",
+    "placeId": "ChIJP1Qt8uCxD4gRmy4b_s_yNi8"
+}

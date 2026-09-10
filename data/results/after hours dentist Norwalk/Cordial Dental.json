@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Cordial Dental",
+    "address": "37 Wall Street, Norwalk, CT 06850",
+    "latitude": 41.117957,
+    "longitude": -73.41271929999999,
+    "rating": 4.9,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology"
+    ],
+    "website": "https://cordialdental.com/",
+    "phoneNumber": "(203) 354-3771",
+    "openingHours": {
+        "Tuesday": "12–6 AM, 9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGrClsg4vM0X-2gE6Stik4Tp0ooA0QJR6LHm44o0JEiQuRJWxc6RhSezGo6YPzCHLkvDX3R0-fKd2BFvbOMdbPeUnmZNm4K5ccRQCt99sQ2i8urWZstIKNG0kLpqDoPycnOX8j-w",
+    "cid": "5278159836158633973",
+    "fid": "0x89e81d60f5c18b1d:0x493fca67f5f827f5",
+    "placeId": "ChIJHYvB9WAd6IkR9Sf49WfKP0k"
+}

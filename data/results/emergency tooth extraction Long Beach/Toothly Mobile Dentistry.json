@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Toothly Mobile Dentistry",
+    "latitude": 26.709855599999997,
+    "longitude": -80.4301795,
+    "rating": 4.9,
+    "ratingCount": 58,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Service establishment"
+    ],
+    "website": "http://toothlymobile.com/",
+    "phoneNumber": "(561) 336-1362",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjzhiDYlpUinlBz6jxvy2qaB5HZZCc0177uZOA0si7fiPUQaD3XXwCWmeDMe1_U0x6-yu9sY5nQ1zdNXL-vpfBYP-ltGfxLZGPi9mB1qI-JYkP5mMkn_x5LCv32aE-tkcbYKi4IBO_Hrhn",
+    "cid": "7491360295676674751",
+    "fid": "0x88db3f3a0dde17af:0x67f6a87f7c4602bf",
+    "placeId": "ChIJrxfeDTo_24gRvwJGfH-o9mc"
+}

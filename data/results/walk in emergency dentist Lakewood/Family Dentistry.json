@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Family Dentistry",
+    "address": "1515 N Lockwood Ridge Rd, Sarasota, FL 34237",
+    "latitude": 27.3512602,
+    "longitude": -82.5059966,
+    "rating": 5,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(866) 352-2094",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmniIpkbzuVZHpgwHBM8AQEbvOud8399KMYt4_ox06fKScjipC44jLok88qMqVJZ7l8TGRTY6vMhxkRtTmIZHfwMkiFAFy2MGiDzxRjYVe2oKIvPUcuzcfRRy6ze6hv_G8qGOGz3q3yMe4Y",
+    "cid": "6177653224283507955",
+    "fid": "0x88c33f62e2498a47:0x55bb6ee07af70cf3",
+    "placeId": "ChIJR4pJ4mI_w4gR8wz3euBuu1U"
+}

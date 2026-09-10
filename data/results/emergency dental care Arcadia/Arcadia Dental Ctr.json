@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Arcadia Dental Ctr",
+    "address": "2777 Steeles Ave W #201, North York, ON M3J 3K5, Canada",
+    "latitude": 43.781705599999995,
+    "longitude": -79.4906256,
+    "rating": 4.9,
+    "ratingCount": 52,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.arcadiadental.ca/",
+    "phoneNumber": "+1 416-650-0032",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "11 AM–8 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk21r-hyK_4jN-WTsteQFKHTcf3B326q2mtZhqkHFX7dH-2UCEhdqx75P4RQYOnQIDPKRywyRxn5BNdZWBqbXa-myMBHlD1ijKGTP4wRGOPYUNHu0QKHS3rYh-3v0RjFEjKcgIXVg",
+    "cid": "3977398123020909226",
+    "fid": "0x882b2e152eacbc05:0x37328e850cf77aaa",
+    "placeId": "ChIJBbysLhUuK4gRqnr3DIWOMjc"
+}

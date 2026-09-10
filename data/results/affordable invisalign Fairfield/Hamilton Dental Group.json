@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Hamilton Dental Group",
+    "address": "1301 NW Washington Blvd #1, Hamilton, OH 45013",
+    "latitude": 39.4223577,
+    "longitude": -84.57927459999999,
+    "rating": 4.9,
+    "ratingCount": 606,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.hamiltondentalgroup.com/",
+    "phoneNumber": "(513) 868-0669",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.hamiltondentalgroup.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwlAGfBoQXj-Yd2uwe4YHKswrdx3UN9JlyFDD9f3e5HvVBocGfFYeauH0V1_H3kKyvHGyvUNN5KHpffrp61sL5TMeU2hWOM07Y3YeiCoblj2HDLEWnhQ0aRWukFAXDHhOsTLkfrUCmql6r",
+    "cid": "7796927095422932067",
+    "fid": "0x8840471602399f01:0x6c343fe2264d5463",
+    "placeId": "ChIJAZ85AhZHQIgRY1RNJuI_NGw"
+}

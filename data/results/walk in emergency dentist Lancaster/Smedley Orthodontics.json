@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Smedley Orthodontics",
+    "address": "797 E Lancaster Ave, Downingtown, PA 19335",
+    "latitude": 40.0153441,
+    "longitude": -75.688957,
+    "rating": 4.9,
+    "ratingCount": 45,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.smedleyorthodontics.com/",
+    "phoneNumber": "(610) 269-6065",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smedleyorthodontics.com/downingtown-office"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=G9x4f3zl7fFuRtIM1kOOaw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=43.62013&pitch=0&thumbfov=100",
+    "cid": "3142948484998250176",
+    "fid": "0x89c6f5bd3f1db99d:0x2b9dfefebbac3ec0",
+    "placeId": "ChIJnbkdP731xokRwD6su_7-nSs"
+}

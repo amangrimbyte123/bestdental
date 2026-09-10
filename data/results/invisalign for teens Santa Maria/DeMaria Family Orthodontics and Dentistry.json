@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "DeMaria Family Orthodontics and Dentistry",
+    "address": "2000 Tower Way #2030, Greensburg, PA 15601",
+    "latitude": 40.291456,
+    "longitude": -79.527673,
+    "rating": 4.8,
+    "ratingCount": 79,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.creatingstellarsmiles.com/",
+    "phoneNumber": "(724) 853-1600",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.creatingstellarsmiles.com/appointment-request/"
+    ],
+    "cid": "10849860444438634892",
+    "fid": "0x8834d05aca56425f:0x96927296d553a18c",
+    "placeId": "ChIJX0JWylrQNIgRjKFT1ZZykpY"
+}

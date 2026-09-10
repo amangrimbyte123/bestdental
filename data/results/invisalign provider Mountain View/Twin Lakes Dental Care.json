@@ -1,0 +1,40 @@
+{
+    "position": 14,
+    "title": "Twin Lakes Dental Care",
+    "address": "11315 Lebanon Rd, Mt. Juliet, TN 37122",
+    "latitude": 36.2317065,
+    "longitude": -86.5152122,
+    "rating": 5,
+    "ratingCount": 552,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://twinlakesdentalcare.com/",
+    "phoneNumber": "(615) 288-0700",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/twinlakes?rwg_token=AE37R_hOHiAKWGImmwCpTjnUgDyJxfwlaKcJYneEiPVdI1w9NDO8LSC1vZrkVFspKoAZzPaY6PG-u7xIRIAlKEcm1yAmVtM9p0izeHKquh5l-alREUQM-9A%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvwPL4HZYX5sqxgEMziJqM1b_o5N2dHR_UMUj5i9uKY5ks_ZN8abxlcqTocEL9hoMe7-TuMvV6jcFa-igLBZmpjbN9YUe48G1RRwmRaqO31tDsS-dO8Z-ZAXkawDEaVJwwCUVM",
+    "cid": "75877244691657313",
+    "fid": "0x88643f1acd1e1f0b:0x10d91f3b861b261",
+    "placeId": "ChIJCx8ezRo_ZIgRYbJhuPORDQE"
+}

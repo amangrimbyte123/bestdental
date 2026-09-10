@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Dr. Cass D. Burrell, DMD",
+    "address": "1476 Post Rd, Fairfield, CT 06824",
+    "latitude": 41.1413376,
+    "longitude": -73.2575463,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.fairfieldorthodontist.com/",
+    "phoneNumber": "(203) 292-9595",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uEVIUFWeEJde82levys5OA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=194.46858&pitch=0&thumbfov=100",
+    "cid": "8821533870332137519",
+    "fid": "0x89e8106b4baf8089:0x7a6c62510b39502f",
+    "placeId": "ChIJiYCvS2sQ6IkRL1A5C1FibHo"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "North Coast Smiles",
+    "address": "5672 Ridge Rd, Parma, OH 44129",
+    "latitude": 41.4076933,
+    "longitude": -81.7348331,
+    "rating": 4.9,
+    "ratingCount": 50,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://ncsdental.com/",
+    "phoneNumber": "(440) 886-0770",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7:30 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllxGoFga6qGvXV8wtiA1Uay623dKeEt3-knmSlPlucHXAauM8x-Wg0PMD_knslN83rxRHuLdgGFzUlU4Zn9jjCJh13X9XdGn_uoE7JK8_K0MN9Cj67-5dVpgyA1o-_dvVm7bD5",
+    "cid": "1289418718335489327",
+    "fid": "0x8830e42ebf9e544f:0x11e4ef7e2120552f",
+    "placeId": "ChIJT1Sevy7kMIgRL1UgIX7v5BE"
+}

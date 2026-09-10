@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Hudec Dental",
+    "address": "1730 W 25th St, Cleveland, OH 44113",
+    "latitude": 41.4871005,
+    "longitude": -81.707453,
+    "rating": 4.3,
+    "ratingCount": 658,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hudecdental.com/",
+    "phoneNumber": "(216) 861-5330",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/lutheran/g/google-schedule-link?rwg_token=AE37R_gsSvWVjnaYWclO4fbm36xrwvUAAN8JPQ9n7qoq2tfnA5r5hs__Adz1Lyd62L8Lec5-6PmM0NiOJCibAcg99Cb9yeF5fg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvj7rtxKa0nyH_OnYn-Q4zklYVb9KVYHgs61VnUSp2JFXT7o4M-25RF8f0v5ZrInNOf0Dpp6LpT97ay83r5R2d6lDTz3BjYyPMfgBWxQlrRx_wGWncZJz99pecwr6cs_pAxBSrRQ",
+    "cid": "9674122361305984073",
+    "fid": "0x8830f06e943fde45:0x864163082b4e6c49",
+    "placeId": "ChIJRd4_lG7wMIgRSWxOKwhjQYY"
+}

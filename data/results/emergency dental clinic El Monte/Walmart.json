@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart",
+    "address": "6210 Annapolis Rd, Landover Hills, MD 20784",
+    "latitude": 38.94281,
+    "longitude": -76.9076919,
+    "rating": 3.8,
+    "ratingCount": 10094,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5129-landover-hills-md?veh=seo_loc",
+    "phoneNumber": "(301) 773-7848",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpRO9dmrHGvE7e-hwagB1Pc_vVGu4_K6EXXECCmFbKFvTEaQSqk9y18sYa1NavTW-0psB0Vr0DlX3OW9VCXIZrZJ1vGjhwUYutVFgu895T3qmTTyfzunU0YN5Y-2l1QcVRM4V6",
+    "cid": "2337244922383337224",
+    "fid": "0x89b7c0cec8ea5c3d:0x206f8fdfa7be8708",
+    "placeId": "ChIJPVzqyM7At4kRCIe-p9-PbyA"
+}

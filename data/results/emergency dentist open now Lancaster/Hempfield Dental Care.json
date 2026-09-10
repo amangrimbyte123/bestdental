@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "Hempfield Dental Care",
+    "address": "845 Silver Spring Plaza Ste a, Lancaster, PA 17601",
+    "latitude": 40.064043399999996,
+    "longitude": -76.42984229999999,
+    "rating": 4.8,
+    "ratingCount": 295,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Orthodontist"
+    ],
+    "website": "https://www.hempfielddentalcare.com/",
+    "phoneNumber": "(717) 285-3440",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://forms.office.com/r/cxwVgNqzzZ?rwg_token=AE37R_i4aGox2KWYvsemPkvvcIFE_GnGeoC5-pgrGPYw0v3BUcJldcVQW42V6T9Jx_F-ejnBDCcHnSGUPLjrgghTyTCWrfUVCw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZqApfePv0jZb83P5EsnZgsNY5J9BMMFI9E8CnWQc5ZrtF1j0WppfNVFqE-KTscAi4E8DdkKpiHUuBbG0vZoJFneDYCR2akWPF2iTFImzDkRCpAE6BxdnyrlC8yxOUKu_u2gG7Gg",
+    "cid": "2279973746209909492",
+    "fid": "0x89c62739080ee235:0x1fa4180ad80eeaf4",
+    "placeId": "ChIJNeIOCDknxokR9OoO2AoYpB8"
+}

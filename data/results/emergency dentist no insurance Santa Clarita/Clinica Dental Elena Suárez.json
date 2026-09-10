@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Clinica Dental Elena Suárez",
+    "address": "Av. de Tirajana, 37. Edificio Mercurio, Torre 2 - 2º F, 35100 Maspalomas, Las Palmas, Spain",
+    "latitude": 27.7628994,
+    "longitude": -15.5794082,
+    "rating": 4.8,
+    "ratingCount": 186,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "http://clinicaelenasuarez.com/",
+    "phoneNumber": "+34 928 76 51 21",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVuTBTwaJvIVBUsfO_yElvnNfkm1MvbfbQ8jFVJkELpZ9MsdGnRHspc8sW2GzrXlr-S7BANkiGqskZMyBrcx5deyWgAcpYqegH9qmdRpBSGLGC2oJ6AojJx1ZRfXsL2Qb0KxhF",
+    "cid": "6253824984659296651",
+    "fid": "0xc3f62bbd3c00001:0x56ca0cb07a14818b",
+    "placeId": "ChIJAQDA07tiPwwRi4EUerAMylY"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Nova Dental, Dr. Wolff",
+    "address": "215 E 1st Ave #1, Tarentum, PA 15084",
+    "latitude": 40.6000106,
+    "longitude": -79.7530404,
+    "rating": 4.3,
+    "ratingCount": 275,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Anesthesiologist",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.nova-dental.com/",
+    "phoneNumber": "(724) 224-4510",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.nova-dental.com/request-appointment-20.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmzH-RraHaO3TskwOuR-B4OofoODJSiICatgJpr93OtafYa1GtFdY7TN1v50B7uWxcCVhcrwZFhl5nbrhVEmKsF-EYOHuDvv3uHdVRBb-8U-LlwevpqHorLS4O8_m9HISUwcsap",
+    "cid": "8527751830365003455",
+    "fid": "0x883496173d0d2199:0x7658a91b9597debf",
+    "placeId": "ChIJmSENPReWNIgRv96XlRupWHY"
+}

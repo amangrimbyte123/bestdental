@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Redington-Fairview General Hospital",
+    "address": "46 Fairview Ave, Skowhegan, ME 04976",
+    "latitude": 44.758977699999996,
+    "longitude": -69.7130842,
+    "rating": 3.1,
+    "ratingCount": 137,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.rfgh.net/",
+    "phoneNumber": "(207) 474-5121",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CSzG-VSzdATNG2BiDkLTrg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=31.562157&pitch=0&thumbfov=100",
+    "cid": "11469711152254510519",
+    "fid": "0x4cb1c152bbe47c67:0x9f2c99861a7765b7",
+    "placeId": "ChIJZ3zku1LBsUwRt2V3GoaZLJ8"
+}

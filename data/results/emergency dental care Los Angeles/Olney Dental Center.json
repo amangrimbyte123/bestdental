@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Olney Dental Center",
+    "address": "5045 N 5th St, Philadelphia, PA 19120",
+    "latitude": 40.0286095,
+    "longitude": -75.1320133,
+    "rating": 4.4,
+    "ratingCount": 25,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "phoneNumber": "(855) 235-0325",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnC4b-wjooWmL9LybwkrOZqB4UBi1B_gvOiSxKdjk9VyiKyvtulq5B9gjV5ei_WAp2U5xkcRC-eFgqo8YlfXhnA4daRAMwcRmU1Hp0f9fadkn8oyutVBxfJc9_E5-mPfkz0AwRIBjCNDdxt",
+    "cid": "72808187065098655",
+    "fid": "0x89c6b79890094b8f:0x102aaa90ec1619f",
+    "placeId": "ChIJj0sJkJi3xokRn2HBDqmqAgE"
+}

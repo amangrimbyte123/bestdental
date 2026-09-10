@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Lucas Orthodontics",
+    "address": "10056 Pines Blvd, Pembroke Pines, FL 33024",
+    "latitude": 26.0065706,
+    "longitude": -80.279021,
+    "rating": 4.8,
+    "ratingCount": 341,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://lucasorthodontics.com/",
+    "phoneNumber": "(954) 432-7223",
+    "openingHours": {
+        "Tuesday": "8:15 AM–5 PM",
+        "Wednesday": "8:15 AM–5 PM",
+        "Thursday": "8:15 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://lucasorthodontics.com/appointment-request/",
+        "https://calendly.com/lucasortho-pm/newpatient-lucas"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsJ1SBULpzBAgkRLQa75A2R3xR8EBe8NFGTOaXdfroOl-kMvGcloLi7B3rAkVqTn_mQ8QXoOqYjiITu0m_o4a8UK8_IRJdAOT9JF8dBcDgyLyRyC4fXPI_o7wHwULPLsbWVhONXA",
+    "cid": "3583075971635664248",
+    "fid": "0x88d9a602d715116d:0x31b9a49cbc94d578",
+    "placeId": "ChIJbREV1wKm2YgReNWUvJykuTE"
+}

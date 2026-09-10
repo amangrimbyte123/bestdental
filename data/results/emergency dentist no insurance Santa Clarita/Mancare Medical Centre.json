@@ -1,0 +1,27 @@
+{
+    "position": 14,
+    "title": "Mancare Medical Centre",
+    "address": "Shop #1, 68 Hagley Park Rd, Kingston, Jamaica",
+    "latitude": 18.008603,
+    "longitude": -76.8097919,
+    "rating": 4.3,
+    "ratingCount": 28,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "phoneNumber": "+1 876-929-3033",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "10 AM–8 PM",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVmYep8bQNpyEkr7i1OKmw-2RZDtxJnfW2mrnFwqEgNh46pfdKh_ZVv4i_RhmfU1FSEXlZmNe4ojhk41eCGuYcKQi3GR5P2q4xNdv8M6huuFNsoUVJP6vHpKmmi-k_zTs_gKkw",
+    "cid": "12427162862432524508",
+    "fid": "0x8edb3fcf5cbcbb29:0xac7626c80d3798dc",
+    "placeId": "ChIJKbu8XM8_244R3Jg3Dcgmdqw"
+}

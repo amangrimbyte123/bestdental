@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Metro Urgent Care",
+    "address": "5406 W Fullerton Ave, Chicago, IL 60639",
+    "latitude": 41.9243221,
+    "longitude": -87.7615057,
+    "rating": 4.8,
+    "ratingCount": 846,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center"
+    ],
+    "website": "https://www.meturgentcare.com/",
+    "phoneNumber": "(773) 341-2897",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/metro-urgent-care-74852?LocIdent=200191&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_ZMbFvH9weUCR3piXTFwBdx-lo_o14giEaz6keUHl04BklZyh-entity&rwg_token=AE37R_jPsnX0zsmHcND6pR1e0sQ1B1HJnMWtLLN0s9E8jwEgZbdfne492vdjp7HpRnX9WOoa2n3CK7bh4hE1k-Pe8LK18yYChLwst4tS3tXGGM8LgZvDDxo%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntj4fzjJJop4vvuDqn6MbH3QnC4YmPkZhOpR4OcVfOMniDFy_iq0rCGcJ9UlivFhsWdOQ7dYQCuqiYeaeTm8dLs0tNUMgPRwYwxspkuhAe3-CLXeqg4YGWlbbWiwAPso5TaPU",
+    "cid": "14294930903518078230",
+    "fid": "0x880fcd6b94b4780b:0xc661cbeb40f2e516",
+    "placeId": "ChIJC3i0lGvND4gRFuXyQOvLYcY"
+}

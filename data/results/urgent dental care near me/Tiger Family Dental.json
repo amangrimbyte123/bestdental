@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Tiger Family Dental",
+    "address": "991 Winchester Dr, Sedalia, MO 65301",
+    "latitude": 38.704454399999996,
+    "longitude": -93.27296129999999,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "https://tigerfamilydental.com/",
+    "phoneNumber": "(660) 827-2405",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=YgWcKTL8pjaS8B_vS4QYdg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=82.9789&pitch=0&thumbfov=100",
+    "cid": "6504611803564792841",
+    "fid": "0x87c38f42fb3daffd:0x5a4505f8f14adc09",
+    "placeId": "ChIJ_a89-0KPw4cRCdxK8fgFRVo"
+}

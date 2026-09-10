@@ -1,0 +1,26 @@
+{
+    "position": 16,
+    "title": "Smith Andrew E DDS",
+    "address": "6916 N Port Washington Rd, Glendale, WI 53217",
+    "latitude": 43.1426167,
+    "longitude": -87.9126165,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://gtdentalmke.com/",
+    "phoneNumber": "(414) 540-9530",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PW-r8_qbFPUp57xCl9SqcA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=52.07163&pitch=0&thumbfov=100",
+    "cid": "5241071648096068872",
+    "fid": "0x8804fe1ad1e23955:0x48bc06e543232508",
+    "placeId": "ChIJVTni0Rr-BIgRCCUjQ-UGvEg"
+}

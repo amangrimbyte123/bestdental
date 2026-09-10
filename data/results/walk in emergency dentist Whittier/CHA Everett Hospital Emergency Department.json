@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "CHA Everett Hospital Emergency Department",
+    "address": "62 Lawrence St, Everett, MA 02149",
+    "latitude": 42.4091917,
+    "longitude": -71.0393773,
+    "rating": 2.6,
+    "ratingCount": 114,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.challiance.org/locations/everett/cha-everett-hospital",
+    "phoneNumber": "(617) 389-6270",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUoSXwoPENECqC9z1p0GEF7gEO9-Qd2dx9AAYaDnD1ENtG4A8riv60SxU-PCOepGmuI4ThJxab08-_j2hMvosxR3zrRnpuKjuFCNRbcEEWCb7svZKZW_H3SdzoQksdV8_uNis",
+    "cid": "9946814729971480485",
+    "fid": "0x89e37199c6568a0b:0x8a0a2f4be292b7a5",
+    "placeId": "ChIJC4pWxplx44kRpbeS4ksvCoo"
+}

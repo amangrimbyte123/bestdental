@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "1000 18th Ave NW, Austin, MN 55912",
+    "latitude": 43.6876093,
+    "longitude": -92.98724399999999,
+    "rating": 3.7,
+    "ratingCount": 2019,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4257-austin-mn/?veh=seo_loc",
+    "phoneNumber": "(507) 434-8159",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBeLeZGe6DQAqfW7Nu8om3yCgm8BtnxyVaZ9ASiDzn11ebFer7VUT873EkWyt-m8gQfHuthkHpW9XSG4FBJmj-IMv6XhXKa1cCl--YS_Cfxhcy3ZG3T9zVGhItKytK6LQYvDYC",
+    "cid": "7097337593238996567",
+    "fid": "0x87f0d3d02009b9cf:0x627ecef010094657",
+    "placeId": "ChIJz7kJINDT8IcRV0YJEPDOfmI"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Brookfield Orthodontics",
+    "address": "304 Federal Rd, Brookfield, CT 06804",
+    "latitude": 41.4491223,
+    "longitude": -73.4032993,
+    "rating": 5,
+    "ratingCount": 141,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://brookfieldorthodontics.com/",
+    "phoneNumber": "(203) 775-9463",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuUpzSN-IBjVQrcUZtvS52kKI1eNn9wBZa1hqdcUgAx8rppg4Yec1-_XD9YYVn1VSyji_kBzIMiXMAQ1B496XJh0bKrZ6zJX8djeAR52A7mhESzV1LoZxzFeeLbiwwh4lnOcAQ",
+    "cid": "5637295684126375537",
+    "fid": "0x89e7f95e71848533:0x4e3bb28e9a31fe71",
+    "placeId": "ChIJM4WEcV7554kRcf4xmo6yO04"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "Amsterdam Dental Group",
+    "address": "1800 E Lancaster Ave suite g, Paoli, PA 19301",
+    "latitude": 40.0418543,
+    "longitude": -75.4753291,
+    "rating": 4.9,
+    "ratingCount": 565,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://amsterdamdentalgroup.com/paoli/",
+    "phoneNumber": "(610) 651-5611",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://local.demandforce.com/b/amsterdamdentalgroup/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDm-VKSF7q14pmJFrZG98-oQ0xu0nm7cJQp8TeUDhcRC4jcTDu15_l4ybXjE52A7lv3bf3mV-OtovmkgER7IHKSKB0jKxK3DvIuuBEtaUSI14wHdvKcdz6N7_YYMl4FtiZUwQi",
+    "cid": "17849850852061940075",
+    "fid": "0x89c6932b7f296e67:0xf7b768c702db096b",
+    "placeId": "ChIJZ24pfyuTxokRawnbAsdot_c"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Downingtown Dental Studio",
+    "address": "797 E Lancaster Ave Ste 8, Downingtown, PA 19335",
+    "latitude": 40.0153444,
+    "longitude": -75.6889571,
+    "rating": 4.9,
+    "ratingCount": 407,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://downingtowndentalstudio.com/",
+    "phoneNumber": "(610) 269-5795",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/drshah?rwg_token=AE37R_jH2sdACEyLGyHdyFRXa1tr7HUhwYh_tAdD3UK4gJJznmGJomj3ZhPaDmuwA5UpEyJGubvN8ixsoyxvcc0Zz-k0BCh59A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_MZLABTEplUrgGz035je-IP--eZVKv5XS2BLWXKuN_5yzrvAnkL6bI0TtqCjxoAK7t40z25HdeA4lB12HuEtCQFUdCW5Jc0K15QABNayoZZbSn1I_OMfldDB1hrQtBr76XkbWzQ",
+    "cid": "12565039471450682035",
+    "fid": "0x89c6f5bd3f1db99d:0xae5ffcd3ac9472b3",
+    "placeId": "ChIJnbkdP731xokRs3KUrNP8X64"
+}

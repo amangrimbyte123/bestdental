@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Ottawa Park",
+    "address": "Ottawa Pkwy, Toledo, OH 43606",
+    "latitude": 41.665399199999996,
+    "longitude": -83.5954641,
+    "rating": 4.5,
+    "ratingCount": 1563,
+    "type": "Park",
+    "types": [
+        "Park",
+        "Tourist attraction"
+    ],
+    "website": "http://www.ottawapark.org/",
+    "phoneNumber": "(419) 245-2875",
+    "description": "Expansive city park known for its recreational facilities, including an ice rink & open-air theater.",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "7 AM–8 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "7 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtJ71lhbvn7d943Q3UsBLWvzz8ymJQnj-PFPAitGdhZfrXHvYnlUeGr9Cue0mQickvTin1tqkjFPXNHlwdj5AEz992YKPnRCqm7Nvw54dNXuP1NpqTGjpGyoRfGOSAp9bZsjN0",
+    "cid": "7752806490487371074",
+    "fid": "0x883c7f522f69c5b3:0x6b97806d4dd7b542",
+    "placeId": "ChIJs8VpL1J_PIgRQrXXTW2Al2s"
+}

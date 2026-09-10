@@ -1,0 +1,27 @@
+{
+    "position": 14,
+    "title": "Elizabeth Ottey",
+    "address": "845 Church St N #301, Concord, NC 28025",
+    "latitude": 35.4324623,
+    "longitude": -80.60288969999999,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.myorthodontistnc.com/doctors/elizabeth-ottey-dds-mhs-ms/",
+    "phoneNumber": "(704) 784-3611",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9_cjP5uIuKTkrjhoxE4ioA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=217.7737&pitch=0&thumbfov=100",
+    "cid": "10864988863386585127",
+    "fid": "0x88540f1110985a75:0x96c831ce5abb8827",
+    "placeId": "ChIJdVqYEBEPVIgRJ4i7Ws4xyJY"
+}

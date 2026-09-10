@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Orthodent Osorio",
+    "address": "67 Avenida Sur 161, CP1101, El Salvador",
+    "latitude": 13.699503799999999,
+    "longitude": -89.2243316,
+    "rating": 3.7,
+    "ratingCount": 6,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Orthodontist"
+    ],
+    "phoneNumber": "+503 7763 2126",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgldL7C-I_tuvZwg_GdvfKgrZ9VJjwHtsgjvuFYa3vplLmGF81oOr66Ggv-Mp2uYoIjnbpwpcV2mxfBunBEM9LbKyfWYUmKw92Ug0Xrx5L8_6oXKNwu9heLb1mz8nT2SkyZPQrxZYLSdfn",
+    "cid": "10229941749469212441",
+    "fid": "0x8f6331b426485c01:0x8df80dd2120cef19",
+    "placeId": "ChIJAVxIJrQxY48RGe8MEtIN-I0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Pearl Dental",
+    "address": "495 E Main St, Mt Kisco, NY 10549",
+    "latitude": 41.193474599999995,
+    "longitude": -73.72608629999999,
+    "rating": 4.7,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.pearlcares.com/",
+    "phoneNumber": "(914) 244-3900",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLpv6do4nM5CndjXuvwd2HCwwX8XXWqrLMVighn-cxjfdbF-YUFaMPrjd7jLDjBvJiMYL_OCpmiBQ_qRxYXIzCQGaF8kMXxteGJBIu_s2vRbEz0LjmVI1libKM-pDHW6O2Bslb",
+    "cid": "6312613483358876147",
+    "fid": "0x89c2ba498283524f:0x579ae88477f271f3",
+    "placeId": "ChIJT1KDgkm6wokR83Hyd4Tomlc"
+}

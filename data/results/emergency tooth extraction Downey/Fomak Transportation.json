@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Fomak Transportation",
+    "latitude": 41.745705,
+    "longitude": -91.6088406,
+    "type": "Transportation service",
+    "types": [
+        "Transportation service",
+        "Airport shuttle service",
+        "Service establishment"
+    ],
+    "website": "https://transportationservicesnorthliberty.com/",
+    "phoneNumber": "(319) 270-1197",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "9 AM–7 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbWbSXD_8_6ndqb67U-NM_h1Uk4qKyxz669x9qCazjS4pMMt890FEq3hrzmoPriaRY_qUVvvgOaApb8RLDG3iRcYLE-KURXM6WFA3vw7Ts8uoITkTAuEVn5kKEmtLFQQAKIOwPjg",
+    "cid": "10874685482955683103",
+    "fid": "0x87e445aa9e40f713:0x96eaa4d487abb51f",
+    "placeId": "ChIJE_dAnqpF5IcRH7Wrh9Sk6pY"
+}

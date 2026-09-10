@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Freemont Dental and Orthodontic Care",
+    "address": "606 S Central Ave, Hapeville, GA 30354",
+    "latitude": 33.6579943,
+    "longitude": -84.4084913,
+    "rating": 3.4,
+    "ratingCount": 20,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.thehapevilledentist.com/",
+    "phoneNumber": "(404) 761-1659",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5pPIQtUkdg3wx-zcQbP3vg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=183.98389&pitch=0&thumbfov=100",
+    "cid": "15214614812194667543",
+    "fid": "0x88f4fd6f915016df:0xd3252b8fab427c17",
+    "placeId": "ChIJ3xZQkW_99IgRF3xCq48rJdM"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Long Wharf Dental Group",
+    "address": "1 Long Wharf Dr #221, New Haven, CT 06511",
+    "latitude": 41.2895085,
+    "longitude": -72.9296992,
+    "rating": 4.9,
+    "ratingCount": 1252,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.longwharfdental.com/",
+    "phoneNumber": "(203) 349-2300",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5:30 PM",
+        "Wednesday": "7:30 AM–5:30 PM",
+        "Thursday": "7:30 AM–6:30 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/dental-care-alliance-ct?location_id=8240&rwg_token=AE37R_iIB4JGHyhmGP2HsXcdqDG3Fogw2Oy0UwtPdhtKgeLLlNez-shvtTymCbBh9tZCRL9oEe2aKXRkF1JyqoimTFCwciq1jg%3D%3D",
+        "https://www.longwharfdental.com/dental-appointments-near-me"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5dgf4Mo26KX6p2FZQbbgFXVaGFQRloAAkT0Y8tgnQACckxbcp-3lYo_RqJHpgY3w3WGWf5ur6SQUW4Gp5ULAuw4AK9XWD1YTpectJ44-mjBk3LKQ-V3a3a8yBADF14bbxP0x4-g",
+    "cid": "13642119503212656716",
+    "fid": "0x89e7d84189ab0f59:0xbd528b68bc6b384c",
+    "placeId": "ChIJWQ-riUHY54kRTDhrvGiLUr0"
+}

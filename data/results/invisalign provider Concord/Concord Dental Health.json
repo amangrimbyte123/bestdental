@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Concord Dental Health",
+    "address": "10 Commercial St, Concord, NH 03301",
+    "latitude": 43.2162855,
+    "longitude": -71.5385944,
+    "rating": 4.6,
+    "ratingCount": 76,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://concorddentalhealth.com/",
+    "phoneNumber": "(603) 223-6644",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmR1b194qqqhKZngdEUYo9Vxoa3PZGc_XhXe3F06mxeo3Cmrh5d7uEXzL5ogydiSI9T6wgBsFHm2ziu5hN1IO6cw6RbAWkEHjio7p52GRMyySkzpZJYCk0MbKA-1laUIsbxgJvlWQ",
+    "cid": "10307195474222069983",
+    "fid": "0x89e26a87056cad4d:0x8f0a83ac878538df",
+    "placeId": "ChIJTa1sBYdq4okR3ziFh6yDCo8"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "300 Clinic Dr, Hopkinsville, KY 42240",
+    "latitude": 36.8301555,
+    "longitude": -87.4693743,
+    "rating": 4,
+    "ratingCount": 3886,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/653-hopkinsville-ky/?veh=seo_loc",
+    "phoneNumber": "(270) 886-1900",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsv48HMJ8VZkZCMrQmmAvZhYE1o--DFPON-thjyr0KlfefeGL251cmPGWybYabHXCLudxuc7eRRKtJwA0cmWGMSXub75dDkPZgut738ZAf9p3ho3p6wgP3f8pv1N8Zhk_171rb",
+    "cid": "7453879828638453174",
+    "fid": "0x886533f02003e8a5:0x677180363871cdb6",
+    "placeId": "ChIJpegDIPAzZYgRts1xODaAcWc"
+}

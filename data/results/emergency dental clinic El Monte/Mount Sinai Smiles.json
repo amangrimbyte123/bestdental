@@ -1,0 +1,39 @@
+{
+    "position": 5,
+    "title": "Mount Sinai Smiles",
+    "address": "Annenberg Building, 1 Gustave L. Levy Pl 2nd Floor, New York, NY 10029",
+    "latitude": 40.790008,
+    "longitude": -73.953732,
+    "rating": 3.7,
+    "ratingCount": 21,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Anesthesiologist",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dermatologist",
+        "Intensivist",
+        "Internist",
+        "Oral and maxillofacial surgeon",
+        "Orthopedic surgeon",
+        "Otolaryngologist",
+        "Pain management physician",
+        "Sports medicine physician"
+    ],
+    "website": "https://www.mountsinai.org/patient-care/service-areas/dentistry-and-oral-medicine",
+    "phoneNumber": "(212) 241-0300",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "12–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgVNegxh7J-qvD5744Z40z4QJCM3Tw6b69fu3SADengTeyAslloPaxYuE13zuEaATkYZ8h0ZnewYKWacHtzzCV7q5dVtmF8_-dODQJV9WNLq7t7bAcLE6qdETvXSlmIlloPMxRNw",
+    "cid": "12681806420680100839",
+    "fid": "0x89c258a0aa64e3d7:0xaffed3bf9ee7cbe7",
+    "placeId": "ChIJ1-NkqqBYwokR58vnnr_T_q8"
+}

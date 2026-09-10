@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Day Street Community Health Center",
+    "address": "49 Day St Apt 1, Norwalk, CT 06854",
+    "latitude": 41.0941591,
+    "longitude": -73.4175047,
+    "rating": 4.4,
+    "ratingCount": 117,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Community health center",
+        "Doctor",
+        "Mental health service"
+    ],
+    "website": "https://www.chc1.com/locations/norwalk/",
+    "phoneNumber": "(203) 854-9292",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "8:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3Sxkp6qHhkGXwp-Ubzk2HyNKdEscPsutt2KkUqM2ux6xda4oXNh6-GH5O-wmTZQNljllGOx8r90jLtOo-I11A12AOH9EuZlhouxaGyOvFo37AmB2XNFuJenS-RFCW90f2nJi3NA",
+    "cid": "6979329458783455909",
+    "fid": "0x89e81e88331d8249:0x60db8f2a29350aa5",
+    "placeId": "ChIJSYIdM4ge6IkRpQo1KSqP22A"
+}

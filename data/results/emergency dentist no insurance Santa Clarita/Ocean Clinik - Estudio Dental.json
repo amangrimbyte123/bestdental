@@ -1,0 +1,41 @@
+{
+    "position": 7,
+    "title": "Ocean Clinik - Estudio Dental",
+    "address": "Av. el Puente, 41, Bajo, Local 9, 38700 Santa Cruz de la Palma, Santa Cruz de Tenerife, Spain",
+    "latitude": 28.685782999999997,
+    "longitude": -17.768227,
+    "rating": 4.9,
+    "ratingCount": 418,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Beautician",
+        "Beauty salon",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Facial spa",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Physical therapist",
+        "Physical therapy clinic"
+    ],
+    "website": "https://theoceanclinik.com/",
+    "phoneNumber": "+34 626 09 41 10",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://theoceanclinik.com/cita",
+        "https://wa.me/626094110"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGsXqIMb4G3mo679V7pwLpwwNTJhpavOZKorel5zfpsx3i_MAKkeVyfleEUrMmV9_SAkY3sSmiAXJAw8TN2BCCm-Qf2N6XOshC6YFhbEQn299zMK9bXlT5FSjZ9xF6OZ1V6LPghLX6DAkN",
+    "cid": "12611112502554606361",
+    "fid": "0xc6beddf57ba79a5:0xaf03ac0129413b19",
+    "placeId": "ChIJpXm6V9_tawwRGTtBKQGsA68"
+}

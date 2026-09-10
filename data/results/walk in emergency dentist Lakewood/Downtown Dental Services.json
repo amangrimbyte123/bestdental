@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Downtown Dental Services",
+    "address": "1110 Euclid Ave #202, Cleveland, OH 44115",
+    "latitude": 41.500237,
+    "longitude": -81.68509499999999,
+    "rating": 4.9,
+    "ratingCount": 310,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "http://clevelanddowntowndental.com/",
+    "phoneNumber": "(216) 616-1155",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–4:30 PM",
+        "Wednesday": "8 AM–1 PM, 2–4:30 PM",
+        "Thursday": "Closed",
+        "Friday": "8 AM–1 PM, 2–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWdPP-UWXx-PYVPdp_Mctrk--vm7CBwplJTEak1YUIDCI60gRKWpjaWdtArrixcmTa_BvYjB6gY-NlmfD8T-0r4pjMe-GiPuyuuf0OUGMXVKBF_faCWlcm0cf6m1qqbmJ9gnltqQ",
+    "cid": "8638550569794300864",
+    "fid": "0x8830fa874cc70beb:0x77e24bf966d66bc0",
+    "placeId": "ChIJ6wvHTIf6MIgRwGvWZvlL4nc"
+}

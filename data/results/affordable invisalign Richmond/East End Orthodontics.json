@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "East End Orthodontics",
+    "address": "1343 E Williamsburg Rd, Sandston, VA 23150",
+    "latitude": 37.5168438,
+    "longitude": -77.29071549999999,
+    "rating": 4.9,
+    "ratingCount": 120,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.eastendvaortho.com/",
+    "phoneNumber": "(804) 737-8777",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFT3VJvtXlLOSq3kuvcjaaAyanrdAQdBaDGE9cFZZYupkilcDZScBi3wVE4zZQp0G5njv-DLBhjIn8KDrsz1LrVD3NcXbfd5Uf9sxXhlemTATH6YxAGNA-XwncL0W4H_tAlc0",
+    "cid": "6184613291680838600",
+    "fid": "0x89b11bb8ce9f14b1:0x55d4290573cbb3c8",
+    "placeId": "ChIJsRSfzrgbsYkRyLPLcwUp1FU"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Southwest Animal Care Center",
+    "address": "11010 SW Hwy, Palos Hills, IL 60465",
+    "latitude": 41.691497999999996,
+    "longitude": -87.809907,
+    "rating": 4.7,
+    "ratingCount": 203,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://southwestanimalcarecenter.com/",
+    "phoneNumber": "(708) 974-3772",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmNVsUjDYjoUIJ8nn60x3VFAn1fZRB3Udvxg_bVQk-W9mirC7E8RqKtFCdb1xdbVJbiQS6pzHJbeXkEguEpFHCvYSpvroBFCGT_Sh7cNX1t3z_dF2dnCgJL7T6dfGk3ClX7B0qylo1CKHH",
+    "cid": "15733793691777646211",
+    "fid": "0x880e39049691b2f5:0xda59aa005fb03e83",
+    "placeId": "ChIJ9bKRlgQ5DogRgz6wXwCqWdo"
+}

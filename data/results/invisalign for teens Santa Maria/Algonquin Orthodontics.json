@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Algonquin Orthodontics",
+    "address": "49 W Acorn Ln, Lake in the Hills, IL 60156",
+    "latitude": 42.1822022,
+    "longitude": -88.3332264,
+    "rating": 4.8,
+    "ratingCount": 106,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.algonquinorthodontics.com/",
+    "phoneNumber": "(847) 854-0011",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.algonquinorthodontics.com/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWln7WYxndQxH6SsrxhlVoufGi7AM1dFn0DrcMfyNF4YaSDJf3RI8_0gzQg3HzluDUbMi0Es8DtplKUhkZob7BhEMnVV_00szRW82SO2At5L3ybulr6AJMAmp2cz4nRfRHhRdHc",
+    "cid": "1565364668828556477",
+    "fid": "0x880f126324c170d5:0x15b94adf65791cbd",
+    "placeId": "ChIJ1XDBJGMSD4gRvRx5Zd9KuRU"
+}

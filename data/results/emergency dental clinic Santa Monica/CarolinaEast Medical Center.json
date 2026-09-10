@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "CarolinaEast Medical Center",
+    "address": "2000 Neuse Blvd, New Bern, NC 28560",
+    "latitude": 35.1139556,
+    "longitude": -77.0672395,
+    "rating": 2.8,
+    "ratingCount": 859,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital",
+        "Hospital department",
+        "Orthotics & prosthetics service",
+        "Pharmacy"
+    ],
+    "website": "https://www.carolinaeasthealth.com/",
+    "phoneNumber": "(252) 633-8111",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3P1tPAIC_vmGyPFh2dRjdbU8B1etmIHNVkpI6B20rXsvQjCnSYrutIbjOYypUovQsCdVf6AjyUKNy7w0d-RSrmbTqMEjmb7RgmKCmOxeL_4vTzuQ-nuO_AzfMPZ1qc3eC9gxaOQ",
+    "cid": "13651562147515889465",
+    "fid": "0x89a8d17248c24187:0xbd741771afda7739",
+    "placeId": "ChIJh0HCSHLRqIkROXfar3EXdL0"
+}

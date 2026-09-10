@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "17030 US-441, Mt Dora, FL 32757",
+    "latitude": 28.8177122,
+    "longitude": -81.67284699999999,
+    "rating": 3.6,
+    "ratingCount": 7705,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/705-mount-dora-fl/?veh=seo_loc",
+    "phoneNumber": "(352) 735-3000",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlX78tTSfHDvKBMdGrIH80RQpWL5TWOBTfm5PZCbVuOgcRG3mD5cTUg4ew4JvWGapFOXqF8abZdxL56DSeWX2KW0rzpOJFvK7-U5b6LkjAanCGiZCaImObJKq4sduomIzndGNicwA",
+    "cid": "8090223080683785617",
+    "fid": "0x88e7a2c3d97a5887:0x70463f072dd2cd91",
+    "placeId": "ChIJh1h62cOi54gRkc3SLQc_RnA"
+}

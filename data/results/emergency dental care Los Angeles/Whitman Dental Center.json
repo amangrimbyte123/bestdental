@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Whitman Dental Center",
+    "address": "2326 S 3rd St, Philadelphia, PA 19148",
+    "latitude": 39.918839,
+    "longitude": -75.15243559999999,
+    "rating": 4.9,
+    "ratingCount": 1478,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://whitmandental.com/",
+    "phoneNumber": "(267) 459-2092",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/638b12bf836d4263838d31e74faf7c10/Book"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaNhNfydAgd2xdxeMgbgbduBKFj5bgq1cJipUuTsDxOjpsBVQabJXqW30aHre7LTJICm_WOEIcNY5IJilr9GTVHfUTLlQwVgoE83DqrB4hxbnWPMoCGgVHK3q7Knd9p0-MbCv7",
+    "cid": "18326903878983010157",
+    "fid": "0x89c6c8aae4f82cbd:0xfe563dfa5382c76d",
+    "placeId": "ChIJvSz45KrIxokRbceCU_o9Vv4"
+}

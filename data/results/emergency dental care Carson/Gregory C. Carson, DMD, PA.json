@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Gregory C. Carson, DMD, PA",
+    "address": "14203 Coastal Hwy, Ocean City, MD 21842",
+    "latitude": 38.4480778,
+    "longitude": -75.0532297,
+    "rating": 4.9,
+    "ratingCount": 45,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(410) 250-0100",
+    "openingHours": {
+        "Tuesday": "8 AM–2 PM",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3GPI1hA-MuGrSdkGm0Hq8w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=290.83582&pitch=0&thumbfov=100",
+    "cid": "13157331847444868197",
+    "fid": "0x89b8d3fb101aa559:0xb6983b9acee2ac65",
+    "placeId": "ChIJWaUaEPvTuIkRZazizpo7mLY"
+}

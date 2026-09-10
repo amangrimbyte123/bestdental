@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "970 E Liberty St, York, SC 29745",
+    "latitude": 34.9834764,
+    "longitude": -81.213154,
+    "rating": 3.9,
+    "ratingCount": 2662,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1144-york-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 684-5486",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrLJ68VfeLPw3bGpsKVGy1KEc51l_lTqI0AAttePO1Myui_SvCOqgL67Zpcs4du1Rs1MXBTeKIvzJ_0ILA3WHFQDeIfw7HMrlZPeOl_H7e5deORW22kZMxRvYiVcayuQnAt_6l",
+    "cid": "17635896085612763384",
+    "fid": "0x8856f380b0d180b5:0xf4bf4a0d06a698f8",
+    "placeId": "ChIJtYDRsIDzVogR-JimBg1Kv_Q"
+}

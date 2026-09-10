@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "2106 Mt Holly Rd, Burlington, NJ 08016",
+    "latitude": 40.047786699999996,
+    "longitude": -74.8424911,
+    "rating": 3.6,
+    "ratingCount": 5230,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2040-burlington-nj/?veh=seo_loc",
+    "phoneNumber": "(609) 386-8400",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngSyxZmtBnX8L3Y8XRMoIyKAu9knSm61EucB30iK64mUHCHSKJI-YHZoowjbd_MGZdZg0bj45NANQgRVoHh5IxuI5tkq9mDRpdJ-5SQx6V7Y6xnpT2zgjXGOfyLK_tZWgWvPE",
+    "cid": "2716399336212135992",
+    "fid": "0x89c14ed086fd8329:0x25b296cddf080038",
+    "placeId": "ChIJKYP9htBOwYkROAAI382WsiU"
+}

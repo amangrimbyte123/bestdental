@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Zahner Dental",
+    "address": "3 Main St, Ellington, CT 06029",
+    "latitude": 41.9011381,
+    "longitude": -72.4597163,
+    "rating": 4.8,
+    "ratingCount": 65,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.zahnerdental.com/",
+    "phoneNumber": "(860) 870-9031",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaabQ_sq3n0w2B-BwYhs-1LWCtJyfbhrsf8uha1fUEBNKVcHFHIEUxFQ51TuuEWlTQn1adR3potziQw39lvien_C3hhagfXIk6tButJ8bbK9u8B_lHsJegSRR19IsgDwmIAUQ-LQ",
+    "cid": "9165079866598392638",
+    "fid": "0x89e6f1303683a0e5:0x7f30e7947aae833e",
+    "placeId": "ChIJ5aCDNjDx5okRPoOuepTnMH8"
+}

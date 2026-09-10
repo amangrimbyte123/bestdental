@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Windy City Orthodontics - Lakeview",
+    "address": "2921 N Lincoln Ave, Chicago, IL 60657",
+    "latitude": 41.9350964,
+    "longitude": -87.661834,
+    "rating": 4.8,
+    "ratingCount": 266,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://windycityortho.com/",
+    "phoneNumber": "(773) 697-8038",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://windycityortho.com/free-consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8B9BJfYIJ7vNSPXJfWBCZfAvwpMde5Q78LEAwqSVUUCOJbYlb48XawtfNnk7VxPyPjZponI3VJiAfTDlV-T8KruAGSai8QmlYfTn6rGQZ_ImzZesUjhTv5nZlHrfgbty-MCUf",
+    "cid": "17839749064399081671",
+    "fid": "0x880fd2ff5b745bad:0xf7938541499d50c7",
+    "placeId": "ChIJrVt0W__SD4gRx1CdSUGFk_c"
+}

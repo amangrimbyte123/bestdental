@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "South Coast Dental Care",
+    "address": "110 St Andrew St, Port Dover, ON N0A 1N0, Canada",
+    "latitude": 42.7876869,
+    "longitude": -80.20221389999999,
+    "rating": 4.9,
+    "ratingCount": 38,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 519-583-2180",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEiBir9y2rgb_jITYMpXot-gv44xZx7gURvwr2jo5k_gvh_FelOMDjvKjEN-tETFHQ5uu0FTA4Osu4gtym7L8LeTGRTGdN1JeVIuOPeuNWD9sGw0_vNinJD3mgBKxVdbb1xPR6",
+    "cid": "10327764615902525736",
+    "fid": "0x882c537110cdfc6f:0x8f53973306b7f928",
+    "placeId": "ChIJb_zNEHFTLIgRKPm3BjOXU48"
+}

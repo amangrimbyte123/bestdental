@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Premier Dental Solutions",
+    "address": "11130 N Kendall Dr #202, Miami, FL 33176",
+    "latitude": 25.6860184,
+    "longitude": -80.3756878,
+    "rating": 5,
+    "ratingCount": 356,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.premierdentalsolutions.net/",
+    "phoneNumber": "(786) 744-3546",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRcZTfmisgcLNTpHLSbKdbUh8hi2C5qYtXi8q9yAkqn4_mCJa1Q8tcRAe_FiLr9XTfWACQWC7rr0x2W4fkoE2JLbOK6TQX1smtntx2-xZlHQqgbfbG1Zxq_hKCUBQWfEavS9r7WA",
+    "cid": "4362714529064295543",
+    "fid": "0x88d9c0d02d1bb2e7:0x3c8b79bfe1501c77",
+    "placeId": "ChIJ57IbLdDA2YgRdxxQ4b95izw"
+}

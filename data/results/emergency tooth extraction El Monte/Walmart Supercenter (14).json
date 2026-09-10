@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "6170 S Saginaw Rd, Grand Blanc, MI 48439",
+    "latitude": 42.9379488,
+    "longitude": -83.6493655,
+    "rating": 3.9,
+    "ratingCount": 5992,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3726-grand-blanc-mi/?veh=seo_loc",
+    "phoneNumber": "(810) 603-9739",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkA1furybQhi7QFSaZqXm7uMUfBoxf970D7NWJhzO88Oi3u4Zm8JZUoFb2PBfzSgbFtbg4SvioMiCfsk-QhyMtxsdvVY5V83Qavjda9o03d1k57dhLfBT3tb_DBMf3jAqqqw7GS_A",
+    "cid": "5955703738195204091",
+    "fid": "0x88237e93085b5215:0x52a6e8fec69757fb",
+    "placeId": "ChIJFVJbCJN-I4gR-1eXxv7oplI"
+}

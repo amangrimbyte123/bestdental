@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Everything Dental",
+    "address": "1951 Clements Ferry Rd Ste 201, Charleston, SC 29492",
+    "latitude": 32.9151802,
+    "longitude": -79.8853378,
+    "rating": 4.9,
+    "ratingCount": 376,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.everythingdentalsc.com/",
+    "phoneNumber": "(843) 755-6602",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/11974/index.html#/perspectives/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMunwxNBAAwNYIcxluATqnIKerKDBwDT3JyM2J_k2pK38DgqzOHbI1Yk1TQ2GQL6vdmuJOIRleBRHtJAUl7RjupQvnRvYGwDTnZC51qw69-42sg3QI4PZkA2oonsq9QC949SAX-d7hbBWh",
+    "cid": "4815099818104945958",
+    "fid": "0x88fe6f18016900bd:0x42d2abc5e8317d26",
+    "placeId": "ChIJvQBpARhv_ogRJn0x6MWr0kI"
+}

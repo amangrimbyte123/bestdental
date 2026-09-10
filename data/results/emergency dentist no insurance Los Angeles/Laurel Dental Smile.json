@@ -1,0 +1,40 @@
+{
+    "position": 6,
+    "title": "Laurel Dental Smile",
+    "address": "205 Gorman Ave, Laurel, MD 20707",
+    "latitude": 39.0982057,
+    "longitude": -76.8485484,
+    "rating": 5,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Dental radiology",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://laureldentalsmile.com/",
+    "phoneNumber": "(301) 902-7099",
+    "openingHours": {
+        "Tuesday": "9 AM–12 PM, 2–4 PM",
+        "Wednesday": "9 AM–12 PM, 2–6 PM",
+        "Thursday": "9 AM–12 PM, 2–4 PM",
+        "Friday": "9 AM–12 PM, 2–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12 PM, 2–6 PM"
+    },
+    "bookingLinks": [
+        "https://wa.link/laureldental-google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm2MNmmTARDhiYkbRpSlfXr0OPASSSHGLmhIxvEa27n9hJglf_MJOf-o0myBf-Ca93Vaa9zXBGXxAFJVU73nmcecTR12dNieC-7cVMzZON8wndqs52N5QyuQTQYXwnkB6vGLEKuNV_cAxYh",
+    "cid": "8392605022940590087",
+    "fid": "0x89b7dd97145e88a3:0x747885cd6c887007",
+    "placeId": "ChIJo4heFJfdt4kRB3CIbM2FeHQ"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 18,
+    "title": "Shine Dental Associates",
+    "address": "400 Jericho Tpke, Syosset, NY 11791",
+    "latitude": 40.810039499999995,
+    "longitude": -73.5009883,
+    "rating": 4.9,
+    "ratingCount": 912,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Dental radiology",
+        "Denture care center",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.shinedentalgroup.com/",
+    "phoneNumber": "(516) 689-0553",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.shinedentalgroup.com/schedule/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkeTrfEx6cpUom78KIE2cAiW5UdvGhS4hBAe9KlxLq53TkWu_yqfEhJ1mzaM9AbtQIx2cUr-IKXkoICAzkmBU3gqxE9Oj9xpXXBRwSB804n9lkjGtXZiA2n72aF6-nZbNwEQB1IAQ",
+    "cid": "11230457342358920508",
+    "fid": "0x89c2822f673cf9c5:0x9bda99738c7b1d3c",
+    "placeId": "ChIJxfk8Zy-CwokRPB17jHOZ2ps"
+}

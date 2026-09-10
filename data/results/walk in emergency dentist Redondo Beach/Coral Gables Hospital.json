@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Coral Gables Hospital",
+    "address": "3100 Douglas Rd, Coral Gables, FL 33134",
+    "latitude": 25.743592699999997,
+    "longitude": -80.2547501,
+    "rating": 3.8,
+    "ratingCount": 1089,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "https://www.coralgableshospital.org/",
+    "phoneNumber": "(305) 445-8461",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfo_ztFe7uNZDvYsalkiQjgQrP2Ec5okzctoGXEVCQI8A2bNrWYi2JeI3JYLjWju2tixJY-yvGhxlen_hcv8kNZPsG9ngDKtCLcgf92icv_2Deau1ifq0gOmIQHIwHdNDWppPeVg",
+    "cid": "2784660082622436461",
+    "fid": "0x88d9b795e328add9:0x26a5199764eb946d",
+    "placeId": "ChIJ2a0o45W32YgRbZTrZJcZpSY"
+}

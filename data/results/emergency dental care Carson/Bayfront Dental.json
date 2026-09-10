@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Bayfront Dental",
+    "address": "6475 Jordan Dr, Daphne, AL 36526",
+    "latitude": 30.632818999999998,
+    "longitude": -87.9128516,
+    "rating": 5,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "http://bayfront-dental.com/",
+    "phoneNumber": "(251) 308-5800",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFSMh6wYN38Dle__60aTSsyoTekMVGVsGNvIvV_L8Roa6vPCnLkhPdvHa2lBx5RhQ5gS-8OoQIdqaHCnhXBNerU_Ms9_7L61KoKe95aPZP4r-6r0h4KZximXdnCJlehK0az-4l8g",
+    "cid": "3709375576323641963",
+    "fid": "0x889a43eeca0bee17:0x337a596efd47d26b",
+    "placeId": "ChIJF-4Lyu5DmogRa9JH_W5ZejM"
+}

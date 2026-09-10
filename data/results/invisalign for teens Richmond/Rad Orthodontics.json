@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Rad Orthodontics",
+    "address": "226 King Rd, Richmond Hill, ON L4E 2W1, Canada",
+    "latitude": 43.943086799999996,
+    "longitude": -79.4628836,
+    "rating": 5,
+    "ratingCount": 128,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://radortho.ca/",
+    "phoneNumber": "+1 289-234-2222",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://radortho.ca/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmq6lxs2HTgWbaFXfkLiFy-KQ3cwvugpQ8GO4E5k8vr7yHKQ-Cdu9NA5HP3ZqAOvviUv58aL1N8iAwKyuf448owjJ2-75iwxijrwY6bFW0f-w2lcQPdApK7Tocx12P9cubRNQ",
+    "cid": "16710015410996483481",
+    "fid": "0x882ad5bb36cadc79:0xe7e5e67b9bbf9599",
+    "placeId": "ChIJedzKNrvVKogRmZW_m3vm5ec"
+}

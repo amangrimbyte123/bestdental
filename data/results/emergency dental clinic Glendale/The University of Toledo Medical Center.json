@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "The University of Toledo Medical Center",
+    "address": "3000 Arlington Ave, Toledo, OH 43614",
+    "latitude": 41.617893599999995,
+    "longitude": -83.6166561,
+    "rating": 2.8,
+    "ratingCount": 249,
+    "type": "University hospital",
+    "types": [
+        "University hospital",
+        "Hospital",
+        "Medical Center"
+    ],
+    "website": "http://utmc.utoledo.edu/",
+    "phoneNumber": "(419) 383-4000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwfwY3s5u5yTcRZRnFKu-2pjzMXzG19GulJTSLfEdKW82eLK4Kv4hoCrHZHUxSOarXWVeueqVp263KlJ7irdZGYVUVu8yuJ8YT3EqaY0fpBQm37OlImvixzdX5_0PXH5bW_yo3",
+    "cid": "16738753951937358146",
+    "fid": "0x883c785c32bfc717:0xe84c000897e46942",
+    "placeId": "ChIJF8e_Mlx4PIgRQmnklwgATOg"
+}

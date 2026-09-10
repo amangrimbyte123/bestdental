@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Cherrydale Dental",
+    "address": "6366 Mechanicsville Tpke Ste 205, Mechanicsville, VA 23111",
+    "latitude": 37.616864199999995,
+    "longitude": -77.3237566,
+    "rating": 4.8,
+    "ratingCount": 166,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.cherrydaledentalrva.com/",
+    "phoneNumber": "(804) 569-0530",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.cherrydaledentalrva.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkj0sdhOGhO8E7jzU1wn-xALLZnxUyvd-VS8flLtuDnMm0CbH6laX1tg08AnXpPgE70JXD0-mBFTTO8q3oVDW7zvPYvfOyWT7DjBWxMsyV5QF9IhlRB2q7qM9BaZ1KjjY-FfP4",
+    "cid": "892707492646884603",
+    "fid": "0x89b1188e6927c141:0xc6388bc1b8c14fb",
+    "placeId": "ChIJQcEnaY4YsYkR-xSMG7yIYww"
+}

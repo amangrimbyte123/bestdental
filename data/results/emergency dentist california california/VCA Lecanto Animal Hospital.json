@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "VCA Lecanto Animal Hospital",
+    "address": "1250 S Lecanto Hwy, Lecanto, FL 34461",
+    "latitude": 28.8446167,
+    "longitude": -82.4885867,
+    "rating": 4.6,
+    "ratingCount": 545,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet boarding service"
+    ],
+    "website": "https://vcahospitals.com/lecanto?utm_source=maps&utm_medium=organic&utm_campaign=AU_1330",
+    "phoneNumber": "(352) 270-8819",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/lecanto/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au1330"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFi1yWlRHyeU3lOa9MG6UrLA7OE6qDxtNPjLDFpInR-i2Dr57nYngDimA6G2abZrZ4EwjVL2sMzdb_UlByykLzt9sD8JsfwdVbN78RK5xXbmQkQAAhzLN1e9AC2tTmTAW3tnT87w",
+    "cid": "13765717928005545416",
+    "fid": "0x88e86b4ef7ac63ad:0xbf09a78588ff2dc8",
+    "placeId": "ChIJrWOs905r6IgRyC3_iIWnCb8"
+}

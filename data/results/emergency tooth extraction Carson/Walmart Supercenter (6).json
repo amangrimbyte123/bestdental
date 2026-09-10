@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "2751 Beaver Run Blvd, Surfside Beach, SC 29575",
+    "latitude": 33.6470152,
+    "longitude": -78.9813174,
+    "rating": 4.1,
+    "ratingCount": 6516,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/574-surfside-beach-sc/?veh=seo_loc",
+    "phoneNumber": "(843) 650-4800",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndal5aBrUUnpGs7ETHFOuq2lnQLgAUrexnIKavi3FZD-oTx3KLfDtkWGk0tNhs475AYHBM_y-qNo3cP3jiQOIKvMLhSZklo9dGmiBOQ4OVq3jkXHFnAWRhPR6leVL-H6llEEF5bw",
+    "cid": "9199145849855482968",
+    "fid": "0x89004031c180981d:0x7fa9ee6949a51c58",
+    "placeId": "ChIJHZiAwTFAAIkRWBylSWnuqX8"
+}

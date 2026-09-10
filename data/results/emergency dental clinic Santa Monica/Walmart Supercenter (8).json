@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "17585 Airline Hwy, Prairieville, LA 70769",
+    "latitude": 30.330320999999998,
+    "longitude": -90.9867304,
+    "rating": 3.8,
+    "ratingCount": 2847,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5056-prairieville-la/?veh=seo_loc",
+    "phoneNumber": "(225) 677-7375",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsaxp8-mjK_rjXLAlpcofnfY4thBoDJE5Gu5O2FGnw6u8hKQfhSNuP9FlspLlJF3qy3rEUSD0EHf2J3Af2W_OQ8ZKrMe4L3GWXGYuTqrljjWMvS8Ds-eBdAVZvWEjN0S4B5US6",
+    "cid": "6789008174139098842",
+    "fid": "0x8626b0adaffa4b41:0x5e3766f6f4c8c6da",
+    "placeId": "ChIJQUv6r62wJoYR2sbI9PZmN14"
+}

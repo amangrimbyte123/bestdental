@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Dr Brittany French-Clevidence DMD",
+    "address": "825 US-60, Morganfield, KY 42437",
+    "latitude": 37.6891731,
+    "longitude": -87.9027547,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://frenchandclevidence.com/",
+    "phoneNumber": "(270) 389-0812",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–12:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cwOwQI4YVBx_au0CbqVaww&cb_client=search.gws-prod.gps&w=80&h=92&yaw=165.91447&pitch=0&thumbfov=100",
+    "cid": "12110143328572001511",
+    "fid": "0x88704124abc28c43:0xa80fdf31ee99cce7",
+    "placeId": "ChIJQ4zCqyRBcIgR58yZ7jHfD6g"
+}

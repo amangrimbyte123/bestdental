@@ -1,0 +1,25 @@
+{
+    "position": 9,
+    "title": "Lancaster Family Dentistry",
+    "address": "315 Airport Rd, Kinston, NC 28504",
+    "latitude": 35.297042499999996,
+    "longitude": -77.58632159999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(252) 522-1333",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_LtQQf-0Zh5ywemACDvYpw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=80.95584&pitch=0&thumbfov=100",
+    "cid": "16348534229283698653",
+    "fid": "0x89aeb592b19fa0e1:0xe2e1a94366c4f7dd",
+    "placeId": "ChIJ4aCfsZK1rokR3ffEZkOp4eI"
+}

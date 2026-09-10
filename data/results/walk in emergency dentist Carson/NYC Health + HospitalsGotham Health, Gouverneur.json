@@ -1,0 +1,40 @@
+{
+    "position": 12,
+    "title": "NYC Health + Hospitals/Gotham Health, Gouverneur",
+    "address": "227 Madison St, New York, NY 10002",
+    "latitude": 40.713208,
+    "longitude": -73.987787,
+    "rating": 3.7,
+    "ratingCount": 329,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Blood testing service",
+        "Community health center",
+        "Medical billing service",
+        "Medical diagnostic imaging center",
+        "Mental health clinic",
+        "Women's health clinic",
+        "Public medical center",
+        "Radiologist",
+        "STD testing service"
+    ],
+    "website": "https://www.nychealthandhospitals.org/locations/gotham-health-gouverneur/",
+    "phoneNumber": "(844) 692-4692",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–4:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://epicmychart.nychhc.org/MyChart/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkjhqR6BqF0aEr0KZAuNV8qTBl8dHztiUoaW47Hrdr92NG9eYRwD2s_5_kX-W0HspXdiPzYPS2KWc0xzmDCjbT2bHJlDHl9N3zylmP7ULYVJITvPR5EWjxdbXB1UUKc3uSSEC_",
+    "cid": "17074563847934863321",
+    "fid": "0x89c25a2bc64ebd15:0xecf5095ad2e267d9",
+    "placeId": "ChIJFb1OxitawokR2Wfi0loJ9ew"
+}

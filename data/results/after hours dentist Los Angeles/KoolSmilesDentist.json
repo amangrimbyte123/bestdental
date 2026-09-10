@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "KoolSmilesDentist",
+    "address": "2001 NW Evangeline Thruway, Lafayette, LA 70501",
+    "latitude": 30.250119899999998,
+    "longitude": -92.0152401,
+    "rating": 3,
+    "ratingCount": 96,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "phoneNumber": "(337) 205-2644",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://www.mykoolsmiles.com/in/dentist/lafayette?utm_source=google&utm_medium=local&utm_campaign=localmapsappt&utm_content=104"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZcrCDMurC8ASVMmKfB67AdXT4sm0zBeL4Ewqe0ak3PkZVHZU9n-5VB0MpcCxblsAjjQQJiLzC-dY642wfhf9UhxuNynD63xouqhPIRlxooKGitCzy4hr4dcpBEwWdGPAJpw_g",
+    "cid": "6579112742723198176",
+    "fid": "0x86249b6f34e9fee7:0x5b4db42e8f431ce0",
+    "placeId": "ChIJ5_7pNG-bJIYR4BxDjy60TVs"
+}

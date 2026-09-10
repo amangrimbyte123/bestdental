@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "3270 Telegraph Rd, St. Louis, MO 63125",
+    "latitude": 38.4948081,
+    "longitude": -90.29640189999999,
+    "rating": 3.7,
+    "ratingCount": 7298,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2213-saint-louis-mo/?veh=seo_loc",
+    "phoneNumber": "(314) 845-8544",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJo9cSwP7K38NRrNFvVYHPIsArrBEWx5zHI18tZtWMuOvs7KKOrdnK-M4Bicf9kM9tr5PzeVb8tMY90ToheGU098_XvE5zXuqQ1LAhub1oTp4UY5btjga8kGNH223q9KY3JdMq",
+    "cid": "4394417178394215356",
+    "fid": "0x87d8c81d3b562fad:0x3cfc1b24210fc3bc",
+    "placeId": "ChIJrS9WOx3I2IcRvMMPISQb_Dw"
+}

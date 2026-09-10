@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Meadow Pond Animal Hospital",
+    "address": "392 Whittier Hwy, Moultonborough, NH 03254",
+    "latitude": 43.72351,
+    "longitude": -71.4308949,
+    "rating": 4.7,
+    "ratingCount": 244,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://www.meadowpondanimalhospital.com/",
+    "phoneNumber": "(603) 253-7701",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/65c69c7726180?r=8&rwg_token=AE37R_gn5WdMiC0LLrU5f8VnHSo7tkUZu_D0QC0JPQZuZ58Bj3zCQvRUkchcq1OmRt5O0kBzYM0Lih-SSu2PweALRxd5h6Er-w%3D%3D",
+        "http://meadow-pond-animal-hospital.book-myvet.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncO7AMfmCpA6syoe68ksF3IAn3DZA5dC4fzhOvg9BfsJkVPKv_ZOyuOxszT_frwo8f0NFhgGjI4vqUNYBWbe_iwuAfCjwRDbIOgpmYPM0mhu6AeDZie6jjDfICgRkPLfsM9SI0",
+    "cid": "7303249919860265692",
+    "fid": "0x4cb34097172e1a57:0x655a5b1b9b2bd2dc",
+    "placeId": "ChIJVxouF5dAs0wR3NIrmxtbWmU"
+}

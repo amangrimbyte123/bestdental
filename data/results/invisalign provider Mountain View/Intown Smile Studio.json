@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Intown Smile Studio",
+    "address": "950 W Peachtree St NW #245, Atlanta, GA 30309",
+    "latitude": 33.7802867,
+    "longitude": -84.3876193,
+    "rating": 4.9,
+    "ratingCount": 213,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://intownsmilestudio.com/",
+    "phoneNumber": "(470) 202-4845",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/star_dental_partners?lid=311976&y_source=1_MTAxODkyMzUxMC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs",
+        "https://nexhealth.info/book/appt/star_dental_partners?lid=311976&rwg_token=AE37R_glN9lPloXrMXBusyI0XSK6xiRSRT-yvrS3YSW2g8jj39BOVCCvOXjxxYWl60dl_MBHvbWwKgULyADUszzaJBvL6jcVOXm5ezoZUBSJlCY6Shi8IB4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvoEqAJCIhut-aZ7dopnKs032C4BBOegesJKIhi6uJTs_eCAGuhpPiTAImVhL01COm8ZRhmMtKMhHWqJvnBptxsNiVRQ2PGgnHed_3kL6H_QmgYNApto-UPsbYos2N3hDDYEKyvQ",
+    "cid": "8958532359723874189",
+    "fid": "0x88f504678fcbb87f:0x7c5319b7822ef78d",
+    "placeId": "ChIJf7jLj2cE9YgRjfcugrcZU3w"
+}

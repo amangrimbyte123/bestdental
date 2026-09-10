@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Apple Dental",
+    "address": "2622 Annapolis Rd I, Severn, MD 21144",
+    "latitude": 39.1305815,
+    "longitude": -76.736828,
+    "rating": 4.8,
+    "ratingCount": 208,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.appledentalmd.com/",
+    "phoneNumber": "(410) 551-7076",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "11 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJqx65uGO-ZA053J99PjJTJKvcBeR0-OGYje4juvBaM_tYDVx1kpR8E8Xo47oOMPcCJYybIgLPb-mhRKcONES8A4Y3udho2wiwO6VYDIjpfF2OciTEJRAW4EYeybNWSrhHsoZCtfWD9Uc",
+    "cid": "16467428457183014749",
+    "fid": "0x89b7e6a8582e09e9:0xe4880eef028d6f5d",
+    "placeId": "ChIJ6QkuWKjmt4kRXW-NAu8OiOQ"
+}

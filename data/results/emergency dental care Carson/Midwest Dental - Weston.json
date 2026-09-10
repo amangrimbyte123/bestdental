@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Midwest Dental - Weston",
+    "address": "5806 Amir Dr, Weston, WI 54476",
+    "latitude": 44.9032884,
+    "longitude": -89.5495773,
+    "rating": 4.9,
+    "ratingCount": 157,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://midwest-dental.com/dental-office/weston-south/?utm_source=generic&utm_medium=profiles&utm_campaign=local_profiles",
+    "phoneNumber": "(715) 359-3200",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://midwest-dental.com/dental-office/weston-south/book-an-appointment/?utm_source=generic&utm_medium=profiles&utm_campaign=local_profiles"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=vyIhyT46I0vc7YtLDbwofQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=5.0141683&pitch=0&thumbfov=100",
+    "cid": "10714742979980321377",
+    "fid": "0x8800258ab1713829:0x94b269f89d566261",
+    "placeId": "ChIJKThxsYolAIgRYWJWnfhpspQ"
+}

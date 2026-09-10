@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Dr. Shahab Cohen, DDS",
+    "address": "372 Avenue U, Brooklyn, NY 11223",
+    "latitude": 40.5971864,
+    "longitude": -73.9702106,
+    "rating": 5,
+    "ratingCount": 17,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.nycbestdentalcare.com/",
+    "phoneNumber": "(718) 372-3151",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.nycbestdentalcare.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlndbdBuCcqblVcxs-beoY3p--kKiVfk51cKnoH5uw0c0FarBP5EKAmHuNmfaOcZuR1I4kFKLHBoPipi_UDxKofNK-l-KrK1EtAxoOHB9e3HFq__uKIO_pGCbnKl521_Qg5uQ2CZs8DAcwL",
+    "cid": "18044038771951643775",
+    "fid": "0x89c244f79b829c0f:0xfa694da9638dac7f",
+    "placeId": "ChIJD5yCm_dEwokRf6yNY6lNafo"
+}

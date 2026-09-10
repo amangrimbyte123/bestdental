@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "Dawson Family Dentistry",
+    "address": "1669 E Main St, Danville, IN 46122",
+    "latitude": 39.761101,
+    "longitude": -86.492087,
+    "rating": 4.9,
+    "ratingCount": 1304,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.daytondawsondds.com/",
+    "phoneNumber": "(317) 745-5173",
+    "openingHours": {
+        "Tuesday": "8:30 AM–12:30 PM, 1:30–5 PM",
+        "Wednesday": "8:30 AM–12:30 PM, 1:30–5 PM",
+        "Thursday": "8:30 AM–12:30 PM, 1:30–5 PM",
+        "Friday": "7–11:30 AM, 12–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–12:30 PM, 1:30–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2NCx6LkaPVpcpqac-gE4w7KsthETxGoYCfEqBD5uc9chu6YMa1CXcu-I3WV-4Wl7kVT1hL-mKAgho5dWSjwSbe67544yeSFmyJ1y4fAUkLELJ5UNpSnls1cEAl0eRytb0leSfng",
+    "cid": "17488985800300887496",
+    "fid": "0x886cba06559501ad:0xf2b55becbcc8fdc8",
+    "placeId": "ChIJrQGVVQa6bIgRyP3IvOxbtfI"
+}

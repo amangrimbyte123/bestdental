@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "19360 Compass Creek Pkwy, Leesburg, VA 20175",
+    "latitude": 39.0805892,
+    "longitude": -77.5618743,
+    "rating": 4.2,
+    "ratingCount": 2633,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1904-leesburg-va/?veh=seo_loc",
+    "phoneNumber": "(703) 779-0102",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneFatU2hdya60iZY_cSvL3my7FZyuJe2NcPnAWtGUD6a1MWZ9AYLPgsyCjfdVdu_QGwqSEmX7eprkX2y8VCp-R1wBfMsRyMQYd_N68CGsjTBVdwi3E_QZFxec16NDaIRjWm3ro3g",
+    "cid": "660885641436923876",
+    "fid": "0x89b617de61091eff:0x92beffd470107e4",
+    "placeId": "ChIJ_x4JYd4XtokR5AcBR_3vKwk"
+}

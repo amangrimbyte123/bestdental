@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Willows Dental Group",
+    "address": "127 Kings Hwy N, Westport, CT 06880",
+    "latitude": 41.1467993,
+    "longitude": -73.3664651,
+    "rating": 5,
+    "ratingCount": 22,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(203) 227-2377",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PPFlr9kJ-HPnuHPGAwkXYw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=61.70645&pitch=0&thumbfov=100",
+    "cid": "2649974926773904821",
+    "fid": "0x89e81b7cbfd6affd:0x24c69a27de0ce5b5",
+    "placeId": "ChIJ_a_Wv3wb6IkRteUM3ieaxiQ"
+}

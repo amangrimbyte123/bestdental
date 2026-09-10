@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Banfield Pet Hospital",
+    "address": "17740 Garland Groh Blvd, Hagerstown, MD 21740",
+    "latitude": 39.655473,
+    "longitude": -77.7535053,
+    "rating": 4.4,
+    "ratingCount": 397,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "https://www.banfield.com/locations/veterinarians/md/hagerstown/hsn?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local",
+    "phoneNumber": "(301) 665-3778",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "7 AM–5 PM",
+        "Sunday": "10 AM–5 PM",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.banfield.com/visit-information/schedule-appointment/guest?hospitalId=905?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-BfLbkcrfM7R483-c4r3P7KUH82snAbKqic5Adx6AMAnrE8YuvA4hc64Rn4eEbKHYhjBi5k-CuNw_qRStlEaDmJfrBO-GTL19g-68GBFtiHLh-IBA2qRpM3JFX1V0dwObgWdbrxPpWnDh",
+    "cid": "3559983872123973528",
+    "fid": "0x89c9f2ac34442c9b:0x31679a785811af98",
+    "placeId": "ChIJmyxENKzyyYkRmK8RWHiaZzE"
+}

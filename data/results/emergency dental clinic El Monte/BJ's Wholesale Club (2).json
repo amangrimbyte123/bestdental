@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "BJ's Wholesale Club",
+    "address": "555 Universal Dr N, North Haven, CT 06473",
+    "latitude": 41.3587845,
+    "longitude": -72.87028049999999,
+    "rating": 4.1,
+    "ratingCount": 576,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Bakery",
+        "Deli",
+        "Electronics store",
+        "Gas station",
+        "Grocery store",
+        "Lottery retailer",
+        "Optician",
+        "Propane supplier",
+        "Tire shop"
+    ],
+    "website": "https://www.bjs.com/cl/north-haven/0093/?trc=locl%7Cggmb%7Cweb%7Cxlob%7Cxlob%7Clocdist%7C0093%7Cstore%7C20240816",
+    "phoneNumber": "(203) 234-6000",
+    "description": "Membership-only retail chain offering bulk groceries, electronics & more in a warehouse-like space.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRlpUzASHxK6gfdE1yaoq4WQKnbWC7hsDoqjw01281tFNVFZVX4_Oy5xunNrxlysxTkI85glCvz8Mb0PzVM-_CANKOh2XtZWZycXHZTbITC6KcIu_o5xS1t5OdhHgectxjbGbe_A",
+    "cid": "5857513644393642836",
+    "fid": "0x89e7d0ebbf3431bd:0x514a11a009163b54",
+    "placeId": "ChIJvTE0v-vQ54kRVDsWCaARSlE"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Milani Dentistry",
+    "address": "8280 Hwy 27, Woodbridge, ON L4H 0R9, Canada",
+    "latitude": 43.7849881,
+    "longitude": -79.62582739999999,
+    "rating": 5,
+    "ratingCount": 665,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://milanidentistry.ca/",
+    "phoneNumber": "+1 905-856-9966",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "7:30 AM–3 PM",
+        "Sunday": "9 AM–3 PM",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkV7owjKVnUXBypKBuetNNhRr465CnKSqb0MkRKfqIxUsv-Hms9iovKB-sUcivtJYPYMS4ngRMnL-wRb2yg7M-zC7tsCWMhBvM9sTukeXmWeDTbevGjuDFBro82YkMEzhLYim8",
+    "cid": "7833676529679490767",
+    "fid": "0x882b25e94b1d4f8d:0x6cb6cf4c94dc5ecf",
+    "placeId": "ChIJjU8dS-klK4gRz17clEzPtmw"
+}

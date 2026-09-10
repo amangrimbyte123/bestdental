@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "3240 Wilkinson Blvd, Charlotte, NC 28208, United States",
+    "latitude": 35.2262865,
+    "longitude": -80.8943285,
+    "rating": 3.7,
+    "ratingCount": 7353,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing Shop",
+        "Electronics Retail and Repair Shop",
+        "Home Furniture Shop",
+        "Supermarket",
+        "Hardware Shop",
+        "Homewares Shop",
+        "Sporting Goods Shop",
+        "Toy Shop"
+    ],
+    "website": "https://www.walmart.com/store/3371-charlotte-nc/?veh=seo_loc",
+    "phoneNumber": "+1 704-392-2311",
+    "openingHours": {
+        "Tuesday": "7 am–10 pm",
+        "Wednesday": "7 am–10 pm",
+        "Thursday": "7 am–10 pm",
+        "Friday": "7 am–10 pm",
+        "Saturday": "7 am–10 pm",
+        "Sunday": "7 am–10 pm",
+        "Monday": "7 am–10 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWcb9ABO9bi2acystf2mXgZ7enqFFdPbMQZGRuCd6Tg3MnkziPRSy0XsVfHcsufdCkSdn8qsB9tTjc_JX6iNm8oa5EGgZssW7yXFXUOjhbrzgN2H3IXaJAtske5z9ESL1dg-FCYg",
+    "cid": "346326245403848740",
+    "fid": "0x8856a1fe6f32ff09:0x4ce65e2a1b0f024",
+    "placeId": "ChIJCf8yb_6hVogRJPCwoeJlzgQ"
+}

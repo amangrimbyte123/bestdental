@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Finest Dental Care",
+    "address": "10 Plaza St E Apt 1F, Brooklyn, NY 11238",
+    "latitude": 40.6755646,
+    "longitude": -73.970846,
+    "rating": 4.8,
+    "ratingCount": 222,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://finestdentalcare.com/",
+    "phoneNumber": "(718) 622-8020",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfRKvfzT4sjwPF4qkJvDtCaXUxA-kqbIAZOCeunt0HXhh-9FnXIkNUGPqn1DSaBnknru6gVhVd2asJ1PWYZaTVecMkzYSohK_hoCgUmcr5WxMp96AkZbl23u1wqFqKnysl4EG4sA",
+    "cid": "5103009077095752356",
+    "fid": "0x89c25ba7e760b3a1:0x46d187b7fde2e2a4",
+    "placeId": "ChIJobNg56dbwokRpOLi_beH0UY"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "103 Orthodontics",
+    "address": "3767 Hylan Blvd, Staten Island, NY 10308",
+    "latitude": 40.547194,
+    "longitude": -74.14079149999999,
+    "rating": 5,
+    "ratingCount": 236,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.103orthodontics.com/",
+    "phoneNumber": "(718) 966-2720",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:45 PM",
+        "Wednesday": "8:30 AM–6:30 PM",
+        "Thursday": "8:30 AM–5:45 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:45 PM"
+    },
+    "bookingLinks": [
+        "https://www.hylansmile.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXj3PTtaDiVUEDB5ZC-jiuo2XzIytKAu8dmYTYoWKm3Y7toLtByYVlBDvVsMZE_xgPl9kN-9UAdo4xzOBJPyLS7T4f_pZ9yJFcB2Zyv6RaGqeU-occ44Dg4IS62EJlWB-i6nY",
+    "cid": "631822600589130867",
+    "fid": "0x89c24bcf28013ef1:0x8c4af4ec52dbc73",
+    "placeId": "ChIJ8T4BKM9LwokRc7wtxU6vxAg"
+}

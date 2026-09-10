@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "3615 Sangani Blvd, D'Iberville, MS 39540",
+    "latitude": 30.4564907,
+    "longitude": -88.89512069999999,
+    "rating": 4.1,
+    "ratingCount": 5151,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2715-diberville-ms/?veh=seo_loc",
+    "phoneNumber": "(228) 396-4740",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmw19MM34Ag6A16-MiZiJSO1quj8yW7KihRl5A445eBSa41Q0gYP0NBq9iPxQ55J4pt4Crji-IuUE31TMn_wnzX2jiTXz5SxCk13MBZgxaw72MCqYLCG3TJjCFcGGk2BqrPd3_2iw",
+    "cid": "12356989706511743879",
+    "fid": "0x889c0c48583eaba5:0xab7cd8aafdca7b87",
+    "placeId": "ChIJpas-WEgMnIgRh3vK_arYfKs"
+}

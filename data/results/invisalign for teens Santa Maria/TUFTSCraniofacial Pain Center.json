@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "TUFTS:Craniofacial Pain Center",
+    "address": "1 Kneeland St, Boston, MA 02111",
+    "latitude": 42.3504362,
+    "longitude": -71.0628934,
+    "rating": 2.6,
+    "ratingCount": 18,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Craniosacral therapy",
+        "Pain control clinic"
+    ],
+    "website": "http://dental.tufts.edu/",
+    "phoneNumber": "(617) 636-6817",
+    "openingHours": {
+        "Tuesday": "9 AM–4:30 PM",
+        "Wednesday": "9 AM–4:30 PM",
+        "Thursday": "9 AM–4:30 PM",
+        "Friday": "9 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=kFHCwftAR5kpbiCC-9TDSg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=187.08046&pitch=0&thumbfov=100",
+    "cid": "17836909997894402070",
+    "fid": "0x89e37a779e2d0f43:0xf7896f239b1c0016",
+    "placeId": "ChIJQw8tnnd644kRFgAcmyNvifc"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Welcome Family Dentistry",
+    "address": "5569 Old U.S. Hwy 52, Lexington, NC 27295",
+    "latitude": 35.9010428,
+    "longitude": -80.2576691,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(855) 928-6306",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_mABpJABwwdPqKf59yFvqQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=277.23926&pitch=0&thumbfov=100",
+    "cid": "7284913865346128306",
+    "fid": "0x8853a33c8e2d6d0b:0x651936903b4619b2",
+    "placeId": "ChIJC20tjjyjU4gRshlGO5A2GWU"
+}

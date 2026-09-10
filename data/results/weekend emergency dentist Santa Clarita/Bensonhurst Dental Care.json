@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Bensonhurst Dental Care",
+    "address": "1872 80th St, Brooklyn, NY 11214",
+    "latitude": 40.609291999999996,
+    "longitude": -73.99725839999999,
+    "rating": 4.8,
+    "ratingCount": 553,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "http://www.bensonhurstdentalcare.com/",
+    "phoneNumber": "(718) 234-3434",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/bensonhurst-dental?lid=357100",
+        "https://nexhealth.info/book/appt/bensonhurst-dental?lid=357100&rwg_token=AE37R_haivIpwDJrLdEo_5SrCHWimJ6p164z1sBfV4of0LJMOqA4zWMZTzNMd_yERgJT2GfHCleTLP_G1AcwhbyWMvAJAMqC8A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknQgtJCgnTtF_TTwjmKDoBrl9cnYWbNQZid8zcDs0Ud9cJPn0YbCsx6-zAnz6rciJDshPMGNdsDuaC1uwN-JOq1C60TNfXcHGxbGtMo3CGLpLT4Ag4yUyDE7VpQSvH345Q7HAcwg",
+    "cid": "67040777866692813",
+    "fid": "0x89c245102e685447:0xee2d3b7635c8cd",
+    "placeId": "ChIJR1RoLhBFwokRzcg1djst7gA"
+}

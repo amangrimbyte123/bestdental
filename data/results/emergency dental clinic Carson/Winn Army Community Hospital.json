@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Winn Army Community Hospital",
+    "address": "1061 Harmon Ave, Fort Stewart, GA 31314",
+    "latitude": 31.8722779,
+    "longitude": -81.6002494,
+    "rating": 2.4,
+    "ratingCount": 433,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Military hospital",
+        "Hospital",
+        "Pharmacy"
+    ],
+    "website": "http://winn.tricare.mil/",
+    "phoneNumber": "(571) 802-0394",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZaqK-UFG0CljZ0DUPhd6-i8fsxGaqPKlnCku1HqTHNhUarzVrwBTDjHlFOyLSV2hw0J5P7k2Ke0BCxoUAFG9n4iCFGTGW6OqVfXzWHNeMah5zQN59NVswl2HuBkPgKaYIWWZqyA",
+    "cid": "8437210943182908256",
+    "fid": "0x88fae360f798ae0f:0x7516fea68b74ab60",
+    "placeId": "ChIJD66Y92Dj-ogRYKt0i6b-FnU"
+}

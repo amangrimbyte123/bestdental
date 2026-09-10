@@ -1,0 +1,39 @@
+{
+    "position": 15,
+    "title": "Village Family Dentistry",
+    "address": "2448 Old Brick Rd, Glen Allen, VA 23060",
+    "latitude": 37.648455299999995,
+    "longitude": -77.6038368,
+    "rating": 4.9,
+    "ratingCount": 555,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service",
+        "Walk-in clinic"
+    ],
+    "website": "https://vfdentist.com/",
+    "phoneNumber": "(804) 360-0355",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/7d647f9c-9ccb-49d0-bbd6-32f293b87e15?rwg_token=AE37R_gn7xw_7Cbjgc4Pfsc9mpalSuXF2SrQUQUmdNDXKxPczbaRxEBLkm3Q_TBpwc1KND5c2_ZxZQFOjLjzfIds89dUq-OULzbAEydizeCNW10vz3kAGkQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksIA7g3iyhT0xD0h10sh0oY-ydiHBdJtLV0cxnZS44x5iSk3dTB-TnOrK1acPJ8WDWbV1Ll6vJ5sT85Q0dPTsrsTJIk1cKsgYJoSmXfqW4t1R-dVAUloiUp9SDrxl9vebxnTPxZA",
+    "cid": "12150609837177400147",
+    "fid": "0x89b16a88e60e7d3b:0xa89fa3452d536b53",
+    "placeId": "ChIJO30O5ohqsYkRU2tTLUWjn6g"
+}

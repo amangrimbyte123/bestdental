@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Willow Cove Dental",
+    "address": "1195 W Mason St, Green Bay, WI 54303",
+    "latitude": 44.517643299999996,
+    "longitude": -88.0477495,
+    "rating": 4.9,
+    "ratingCount": 504,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.willowcovedental.com/",
+    "phoneNumber": "(920) 678-7704",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/wcd?rwg_token=AE37R_hN3_t-54CPBd8HTK04_rmdJT6jX6PD3JDUmCFmCfK8iWzLb3E1rQiPmFAQUwISwWz8NBed-7bWQrdXh5VG5CB95NTglA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBa486cYhK0ZGETp0Y2YnTFoWjDOvkdAorFgKQrMzeSn0U93FuerG4MasiP4EDdNwxmIpkrXP2au9O5Dzi1IRCKO2DTc4syDX6lKY8oziSOGsO2hpQFlrn-xYxSqbTb_Yq9zk5",
+    "cid": "12457972847907988777",
+    "fid": "0x8802fa8ba4d0c0f9:0xace39c4ccd046529",
+    "placeId": "ChIJ-cDQpIv6AogRKWUEzUyc46w"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Shine Bright Dental and MedSpa",
+    "address": "2027 3rd Ave, New York, NY 10029",
+    "latitude": 40.7948892,
+    "longitude": -73.94198709999999,
+    "rating": 4.5,
+    "ratingCount": 235,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Medical spa",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.dentalsb.com/",
+    "phoneNumber": "(212) 996-0900",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "10 AM–6:30 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU8_fxetIf-d-clJReO1qvu7_pVLmRpJLh41cP61GjHWIS-LMDUOgKJuNFkO2eu4hNzqZ1saVnoHyKjgy_Bj_g-r6nGLhc2Js4cEEM7zCjWIBhj5ze1GPyJuPrYgXv_uuFXoNhFmXrwa0S",
+    "cid": "7472317201232321506",
+    "fid": "0x89c2f60421cbcc67:0x67b300e78c7e5be2",
+    "placeId": "ChIJZ8zLIQT2wokR4lt-jOcAs2c"
+}

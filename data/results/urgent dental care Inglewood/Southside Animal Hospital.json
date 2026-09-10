@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Southside Animal Hospital",
+    "address": "5837 Nolensville Pk, Nashville, TN 37211",
+    "latitude": 36.0394649,
+    "longitude": -86.7137434,
+    "rating": 4.8,
+    "ratingCount": 847,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Kennel",
+        "Pet boarding service",
+        "Veterinarian",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://southsidevets.com/?utm_source=gmb&utm_medium=organic",
+    "phoneNumber": "(615) 333-3655",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://southsidevets.com/make-an-appointment?utm_source=gmb&utm_medium=organic&utm_campaign=appointment_link",
+        "https://us.vetstoria.com/booking/64197a5cf1d51?r=8&rwg_token=AE37R_jJErRzMCAtVAuyUFNWrlqrM-78gv8yu6ZqwnUc4-NUUJLngFDXRDJ8N-jAfWj8aHnnmXmb71ik2CKLZajPVzz_LaLmjA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkv7Kth2MZLI38dsWEU3anwuAJVOPKmCiK_V6_kSOyjEgdTkCtPo_ywfPJYPzFo0EdiQgt9scXbk4eVUXlJWVbbSD7glpJlT-r5EzvGfzvmWxJoEUiNx-sU0PMGhneMpWFyXG_m",
+    "cid": "2910405150190875868",
+    "fid": "0x88647026889381cb:0x2863d610699834dc",
+    "placeId": "ChIJy4GTiCZwZIgR3DSYaRDWYyg"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 9,
+    "title": "Methvin Ted DDS.",
+    "address": "116 South Dr Ste 102, Natchitoches, LA 71457",
+    "latitude": 31.752481699999997,
+    "longitude": -93.0835003,
+    "rating": 3.7,
+    "ratingCount": 30,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(318) 238-3335",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "10299155495921377729",
+    "fid": "0x86307d6a1cf5e87d:0x8eedf35b34e7e1c1",
+    "placeId": "ChIJfej1HGp9MIYRweHnNFvz7Y4"
+}

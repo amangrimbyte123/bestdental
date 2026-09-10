@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Sadler Orthodontics",
+    "address": "1923 Chester Blvd, Richmond, IN 47374",
+    "latitude": 39.8587103,
+    "longitude": -84.8870134,
+    "rating": 5,
+    "ratingCount": 120,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.sadlerorthodontics.com/",
+    "phoneNumber": "(765) 935-5251",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmj2ge3Md4DTku-_mhE6CpFn0PxgmRaRplmkd1UEuujh9_8qSxvDoU1XhyOdQKSl_7uw56TIWUwqercJcOfP7MDGY7uAA-tEUdPYIBzvBpRLM2Thmd1Y4BmXdCnNost7yGGZyRCPA",
+    "cid": "5685926554972385789",
+    "fid": "0x8840009aa38fb6df:0x4ee878139016f1fd",
+    "placeId": "ChIJ37aPo5oAQIgR_fEWkBN46E4"
+}

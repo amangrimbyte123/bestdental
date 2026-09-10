@@ -1,0 +1,35 @@
+{
+    "position": 18,
+    "title": "Brooklyn Dental PC",
+    "address": "7 Bay 28th St Second Floor, Brooklyn, NY 11214",
+    "latitude": 40.6025247,
+    "longitude": -73.9953761,
+    "rating": 4.1,
+    "ratingCount": 89,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.brooklyndentalpc.com/",
+    "phoneNumber": "(718) 333-9900",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/brooklyn-dental-pc-113439?LocIdent=268423&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_i2XhgVxqaU2AMSD7CFACJR-lo_dQBiuuIJ4UmfEPr0Z6kXeR-entity&rwg_token=AE37R_hSJtwOyQJ3gnDjeUVa3BQdQXPt7Tu5UcY0RamSiLYW9BzMoPa_GEmiN34Gd3s0xrU53yEA4QRxsCX_FjgmF8GcHKdge2SVS5Ysy39n_mFkugScgIA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwKO-unelga3d8oPOcj1t5FS0IV8blOY3PwdQm4ElHGXu0JP6TKqV-9dUX6ONR7VwYm1zvCazj51feO5m3ngtST7vnCUTUNxfTXIqvb4925Yr-RmS0i-jud5csmvbH2XOs48tH",
+    "cid": "17507633921595596033",
+    "fid": "0x89c24508bb568ab9:0xf2f79c4ad248dd01",
+    "placeId": "ChIJuYpWuwhFwokRAd1I0kqc9_I"
+}

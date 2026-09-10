@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Danvers Dental Care",
+    "address": "40 Poplar St, Danvers, MA 01923",
+    "latitude": 42.570054,
+    "longitude": -70.935287,
+    "rating": 5,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.danversdentalcare.com/",
+    "phoneNumber": "(978) 774-8181",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlV01s26qWb4GkDmi5CiOQgPWK9uD6xOEjR8NZJntP-IR-ueQ0IZtPkJtNJ0_kBzmBcVZ05b3DXZqwdJeSVS3rAXRbVUPNX6aVozrUI7xIeqS8aGCh7qgcQSlPAOXQXkNVRP4-3Qw",
+    "cid": "16413713017806147297",
+    "fid": "0x89e31168e7984291:0xe3c93906af8a4ee1",
+    "placeId": "ChIJkUKY52gR44kR4U6KrwY5yeM"
+}

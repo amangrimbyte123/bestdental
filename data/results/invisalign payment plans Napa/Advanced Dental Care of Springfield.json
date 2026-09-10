@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Advanced Dental Care of Springfield",
+    "address": "4701 Wabash Ave, Springfield, IL 62711",
+    "latitude": 39.7567324,
+    "longitude": -89.73828619999999,
+    "rating": 4.9,
+    "ratingCount": 1553,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.smilespringfield.com/",
+    "phoneNumber": "(217) 546-3333",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilespringfield.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1gfrvOlFTe_ybJXVUvhwfVo2H26Md20qBRpbNNLxzajqCcrlf3wBiFMPG4H3v4uqlkE9YgA5__xQi9LBJcSoaRM7xq4w4J85WK2up6eZnPmfWlZ1bXkG4i0EoZqwga4Cq4BJa7rAl9pKp",
+    "cid": "14331500167727870848",
+    "fid": "0x887546e02749cc3f:0xc6e3b77893def380",
+    "placeId": "ChIJP8xJJ-BGdYgRgPPek3i348Y"
+}

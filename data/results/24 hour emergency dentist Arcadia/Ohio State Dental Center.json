@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Ohio State Dental Center",
+    "address": "Postle Hall, 305 W 12th Ave, Columbus, OH 43210",
+    "latitude": 39.9961276,
+    "longitude": -83.0161432,
+    "rating": 2.9,
+    "ratingCount": 120,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Dental clinic"
+    ],
+    "website": "https://dentalcenter.osu.edu/",
+    "phoneNumber": "(614) 688-3763",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://dentistry.osu.edu/quality-care-new-clinics"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnF1Khaysl-ZZcKo3cNoOocSvqiL77DYe7WT0LL_Tb4CWbcgiUTtwNFq1Rphjw9GX_rIKViAvyHxJjRAVHbgDizgKO1lCJOBOm8ukBSzOS5aKHciQNKux5_yrAcpO4A5H6yGjVW",
+    "cid": "9428573770410752371",
+    "fid": "0x88388eeab2e17aed:0x82d905e3b3e5f973",
+    "placeId": "ChIJ7XrhsuqOOIgRc_nls-MF2YI"
+}

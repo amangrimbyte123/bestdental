@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Emergency Dentist",
+    "address": "981 Metropolitan Pkwy SW, Atlanta, GA 30310",
+    "latitude": 33.728168,
+    "longitude": -84.4081829,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(855) 235-0452",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0zAgT3m-iS42YwcXTd-ljDE41OPDQ3FitooWZ-hFfpfuhtlc1aWwZyJb2GCoNDgbHVD6maMHjUOeO-CK_ad_2Gm_DPotnkyLfV6hIM_7S0FlZZyfLUg6aOcF1d48OyYLwNWuWmpCeJrQX",
+    "cid": "9713084401335305974",
+    "fid": "0x88f503546b73dab7:0x86cbcecd06fa86f6",
+    "placeId": "ChIJt9pza1QD9YgR9ob6Bs3Oy4Y"
+}

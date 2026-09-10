@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "St. Barnabas Hospital Emergency Room",
+    "address": "4422 3rd Ave, Bronx, NY 10457",
+    "latitude": 40.8536538,
+    "longitude": -73.8902908,
+    "rating": 1.7,
+    "ratingCount": 163,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://stbarnabashospital.org/",
+    "phoneNumber": "(718) 960-9000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWla_ojwWTw1D9Tw3PzWGK_qZYXGrC8UsDvAKoFeq5IPw2gCunwSnFZnJGmBKspwXWyx2nB3VjF3nWRvsZH8TeF9cdDEEa4PStvw198U_yirjKRnFZ-3LA7h7jtrUQ6oreCFGKeOMdURSaU",
+    "cid": "14625421896690269544",
+    "fid": "0x89c2f47cdcbef13b:0xcaf7efb9ea717d68",
+    "placeId": "ChIJO_G-3Hz0wokRaH1x6rnv98o"
+}

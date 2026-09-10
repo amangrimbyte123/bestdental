@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Medford Dental Clinic",
+    "address": "309 E Broadway Ave, Medford, WI 54451",
+    "latitude": 45.1402767,
+    "longitude": -90.34294919999999,
+    "rating": 3.7,
+    "ratingCount": 22,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.medforddentalwi.com/",
+    "phoneNumber": "(715) 748-4111",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpTJwT36yrcnOVDIUAm3shnQ_UjwUghsURDiZ25YXF7kOOtuDR66FerOK5gX29Pwza3HIKsY_8cSL11w1qBPItvNIOcj0iIiQvyZVwmQGeXFV246fVRMO9hF-_npEFGvEGbCXH",
+    "cid": "11330003866143568760",
+    "fid": "0x52aac886103aaaab:0x9d3c427cc14a3378",
+    "placeId": "ChIJq6o6EIbIqlIReDNKwXxCPJ0"
+}

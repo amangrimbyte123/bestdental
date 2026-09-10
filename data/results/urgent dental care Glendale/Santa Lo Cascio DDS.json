@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Santa Lo Cascio DDS",
+    "address": "70-16 Fresh Pond Rd, Ridgewood, NY 11385",
+    "latitude": 40.7020073,
+    "longitude": -73.8952011,
+    "rating": 2.3,
+    "ratingCount": 73,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://santa-lo-cascio-dds.poi.place/",
+    "phoneNumber": "(718) 628-6588",
+    "openingHours": {
+        "Tuesday": "12:01 AM–11:59 PM",
+        "Wednesday": "12:01 AM–11:59 PM",
+        "Thursday": "12:01 AM–11:59 PM",
+        "Friday": "12:01 AM–11:59 PM",
+        "Saturday": "12:01 AM–11:59 PM",
+        "Sunday": "12:01 AM–11:59 PM",
+        "Monday": "12:01 AM–11:59 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0BoEHwU4Ec2MbM7rXxGs7Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=208.50574&pitch=0&thumbfov=100",
+    "cid": "14417033152163524605",
+    "fid": "0x89c25c29fa261cdb:0xc813974465bcaffd",
+    "placeId": "ChIJ2xwm-ilcwokR_a-8ZUSXE8g"
+}

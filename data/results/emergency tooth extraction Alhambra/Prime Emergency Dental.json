@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Prime Emergency Dental",
+    "address": "216 W 38th St, Wilmington, DE 19802",
+    "latitude": 39.762297499999995,
+    "longitude": -75.5269513,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(833) 246-4391",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdwr62FFGFgzxDy1CA-m186l1N4SXA1AL5IPkCgtL1ikH8BWM8ROXwYkiHH0RSs_f85756Iu_-TGGmKlZputcm7z2_uDFoXwBw6rdHLKycAjY1A2jOLtTLTtukzlp2xjPkNB-wVj3hKev_",
+    "cid": "1607374099726625074",
+    "fid": "0x89c6e392f38c3ebb:0x164e8a3a3b5e6932",
+    "placeId": "ChIJuz6M85LjxokRMmleOzqKThY"
+}

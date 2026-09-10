@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Smile! Dental Boutique",
+    "address": "34 Mountain Blvd Bldg A, Suite 202, Warren, NJ 07059",
+    "latitude": 40.6192332,
+    "longitude": -74.4885548,
+    "rating": 4.8,
+    "ratingCount": 191,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.smilewarren.com/",
+    "phoneNumber": "(908) 834-8900",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://www.smilewarren.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkavsgovlOcN54dxvNYwwU6tPjgQv5iIsKOc-8KfQ4SdPRTS5dImDYl1vPN_S419k9Ve9LG4dbFpyXNCMLfPCa1q4lLIvTr-2bmwBZDhHlVl1pNQ01YglWlkH1aZkAc8r-uWtME",
+    "cid": "3353821619342175289",
+    "fid": "0x89c3b9507231bfc1:0x2e8b2afe54ea6c39",
+    "placeId": "ChIJwb8xclC5w4kROWzqVP4qiy4"
+}

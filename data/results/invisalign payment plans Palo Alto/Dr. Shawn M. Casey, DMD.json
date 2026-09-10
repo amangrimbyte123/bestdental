@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Dr. Shawn M. Casey, DMD",
+    "address": "1073 Oak St, Pittston, PA 18640",
+    "latitude": 41.3082782,
+    "longitude": -75.7701512,
+    "rating": 3.2,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.caseydental.com/",
+    "phoneNumber": "(570) 654-4141",
+    "openingHours": {
+        "Tuesday": "7:15 AM–5:30 PM",
+        "Wednesday": "7:15 AM–5:30 PM",
+        "Thursday": "7:15 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zSsCrJIEcpBc0TG651YumA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=18.154673&pitch=0&thumbfov=100",
+    "cid": "13780126395651989096",
+    "fid": "0x89c51efd16ab7de1:0xbf3cd7f254d21e68",
+    "placeId": "ChIJ4X2rFv0exYkRaB7SVPLXPL8"
+}

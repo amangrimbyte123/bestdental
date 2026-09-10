@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Performance Dental Care",
+    "address": "7230 W 191st St, Tinley Park, IL 60487",
+    "latitude": 41.547033299999995,
+    "longitude": -87.79323649999999,
+    "rating": 4.8,
+    "ratingCount": 456,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental insurance agency",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://performancedentalcare.com/",
+    "phoneNumber": "(815) 464-8850",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://goo.gl/Ktxot3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8HaK1OlTd8Z4PiX2ebdHWHKFusJAEexnYHnURN7SRSS9TYGv9v0PiCes-8O-14LRkm0dkFyRvbO_SoVcoABbxSZu4ggZaPHghUU07KpaARSg9R8hPLUsDaGGlvgdB0Q_pChvk",
+    "cid": "7811179362647198511",
+    "fid": "0x880e15c90f57de39:0x6c66e23eb372cb2f",
+    "placeId": "ChIJOd5XD8kVDogRL8tysz7iZmw"
+}

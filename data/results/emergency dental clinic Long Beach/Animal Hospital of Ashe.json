@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Animal Hospital of Ashe",
+    "address": "425 S Main St, Jefferson, NC 28640",
+    "latitude": 36.415740299999996,
+    "longitude": -81.4765039,
+    "rating": 4.5,
+    "ratingCount": 240,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://animalhospitalofashe.com/",
+    "phoneNumber": "(336) 246-3441",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnITvHr16QFN6rw1N4Hl2ZqGQRauKCXCgEEr8OEdJmSOkgnYH-2BFqx_nTPNgQEGGivVcm2kcgkMmrZWMWilpy2SVHP6q6WSGuQvZJnfLWCLCzgjAhWDclJiEfMMHMJ2P1sN5T31g",
+    "cid": "11760994633103675157",
+    "fid": "0x8851acf461ec5ec1:0xa337724e6f6b8f15",
+    "placeId": "ChIJwV7sYfSsUYgRFY9rb05yN6M"
+}

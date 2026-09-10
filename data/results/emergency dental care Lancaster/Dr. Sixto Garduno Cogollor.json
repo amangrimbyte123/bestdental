@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Dr. Sixto Garduno Cogollor",
+    "address": "60 W Walnut St Ste 315, Lancaster, PA 17603",
+    "latitude": 40.0423366,
+    "longitude": -76.30786859999999,
+    "rating": 4.7,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.myfamilydentalcare.com/lancaster-family-implant-cosmetic-dentist",
+    "phoneNumber": "(717) 947-9896",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.myfamilydentalcare.com/locations/request_an_appointment/32/18/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJwnlcb_v2kXDYbGbBRoAvwhCyd3La6CDRdkkBWrpHEG_8y2pa6z4GoAnyIfMVZFdzPuBUcHmiTFIfRydL3odziG3UghcbrTLJhAei-KfekIvCStVazEaHRx2aumLO9f7mW8RspQ",
+    "cid": "3050711061732670884",
+    "fid": "0x89c625c97f703a89:0x2a564d8c1aee3da4",
+    "placeId": "ChIJiTpwf8klxokRpD3uGoxNVio"
+}

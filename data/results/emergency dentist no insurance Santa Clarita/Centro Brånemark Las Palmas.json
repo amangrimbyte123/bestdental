@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Centro Brånemark Las Palmas",
+    "address": "Av. Primero de Mayo, 37, 35002 Las Palmas de Gran Canaria, Las Palmas, Spain",
+    "latitude": 28.105775299999998,
+    "longitude": -15.420152199999999,
+    "rating": 4.9,
+    "ratingCount": 457,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.centrobranemarklaspalmas.com/",
+    "phoneNumber": "+34 928 38 31 21",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkm8bivuQvJrXNz3GEeuxJiWnkxo83VjjLZFM-4HcXemG4vbqOMfiaNLdNgojBH-Qvkrrx5xCmGW3TUSbHX7fqsQ7GnN4LoHT0tI7xitcSC3-yivDR7rVq0zEw6BufgYdEPDQ-7E4hVIeSu",
+    "cid": "1617687855811227373",
+    "fid": "0xc40959073595ba9:0x16732e88b3176eed",
+    "placeId": "ChIJqVtZc5CVQAwR7W4Xs4gucxY"
+}

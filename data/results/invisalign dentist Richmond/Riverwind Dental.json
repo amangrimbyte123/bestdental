@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Riverwind Dental",
+    "address": "9930 Independence Park Dr #210, Henrico, VA 23233",
+    "latitude": 37.636848799999996,
+    "longitude": -77.57071859999999,
+    "rating": 5,
+    "ratingCount": 365,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://riverwinddental.com/",
+    "phoneNumber": "(804) 280-0853",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://riverwinddental.com/p/form-1220-p.asp"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxREmW5c6J6hKans6QOlKHRvVrSI0A2-XgocRhrottfeoXZ5UdrnR-EyFivEuxisiLh2LnpPNcP58P3g1a0tB-7SOqarOgHF1i9Sz7ez1Xc6Rtm9-b8Qj7fDd6GOqluFP9HgWb",
+    "cid": "10864470023058134872",
+    "fid": "0x89b1153bbd4c2bd5:0x96c659ec6d429758",
+    "placeId": "ChIJ1StMvTsVsYkRWJdCbexZxpY"
+}

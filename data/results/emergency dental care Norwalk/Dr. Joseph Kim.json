@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Dr. Joseph Kim",
+    "address": "56 Stower Ln Unit E, Norwalk, OH 44857",
+    "latitude": 41.2686633,
+    "longitude": -82.6067648,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://norwalkdentalcenter.com/",
+    "phoneNumber": "(419) 663-4466",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_VT7CdL1PZFrGrAnAxbJPA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=153.23695&pitch=0&thumbfov=100",
+    "cid": "3469395470725141367",
+    "fid": "0x883a3c346ef70c0d:0x3025c4cc89ebd377",
+    "placeId": "ChIJDQz3bjQ8OogRd9PriczEJTA"
+}

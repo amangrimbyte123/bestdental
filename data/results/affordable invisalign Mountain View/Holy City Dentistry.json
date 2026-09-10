@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Holy City Dentistry",
+    "address": "862 Folly Rd #110, Charleston, SC 29412",
+    "latitude": 32.7367798,
+    "longitude": -79.9665796,
+    "rating": 5,
+    "ratingCount": 494,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.holycitydentistry.com/",
+    "phoneNumber": "(843) 278-6989",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGi2q4Bj3nhXhLVySZcJKj47LH8c_v43GoeTZQhUKeVQ-rWRql48On-F-VTrZOZvIGV-RuQVVVlpz-9qHIw8-8FEvY7GI1ooelGeDsTu1X4buG-7jOkLffBHSGMS7b6bZ48onUAQ",
+    "cid": "8899015860432314877",
+    "fid": "0x88fe794ea9933d33:0x7b7fa7c6aba2a1fd",
+    "placeId": "ChIJMz2TqU55_ogR_aGiq8anf3s"
+}

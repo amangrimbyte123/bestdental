@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Pro Dental Group",
+    "address": "7025 Bristol Pike First Floor, Levittown, PA 19057",
+    "latitude": 40.128495699999995,
+    "longitude": -74.83531049999999,
+    "rating": 4.8,
+    "ratingCount": 590,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://prodentalgroup.org/",
+    "phoneNumber": "(215) 915-0505",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://prodentalgroup.org/book-online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0JnnJRjKsTlMtV9AZf8RMA0XMDK62KgArGPwfGNNLQE8xnrj_nBxK7YbGS0ZosWH0GX9Dyc81zBdVGpPyUI0KrRxh5AlQ4eupoB8mHhfRiuG29CSS225YFjfoNZUFL2fTBHQCtGlgs9c",
+    "cid": "11215107659435653754",
+    "fid": "0x89c151150600e581:0x9ba410fefe6cba7a",
+    "placeId": "ChIJgeUABhVRwYkRerps_v4QpJs"
+}

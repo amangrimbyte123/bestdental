@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Bryan Dental Associates",
+    "address": "300 Main St #102, St Simons Island, GA 31522",
+    "latitude": 31.165319399999998,
+    "longitude": -81.3995056,
+    "rating": 5,
+    "ratingCount": 115,
+    "type": "Dental implants periodontist",
+    "types": [
+        "Dental implants periodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://bryandentalssi.com/",
+    "phoneNumber": "(912) 638-9946",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "7:30 AM–3:30 PM",
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "7:30 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://bryandentalssi.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSPgsCvKrHKSKoWsWavNJe6H7SSg5jKVf4zyMujCIVzOYJtu2NWBwevhAwPU6K0nMcc0c6JJrGHRNj6KiUCauQFaBTmNAe_0c2rwbiFu_HeoWNLgjcysN3aKKnJqeDdqGAOfnlRg",
+    "cid": "17970670970463985843",
+    "fid": "0x88e4d09bc7c7472d:0xf964a608f1ee20b3",
+    "placeId": "ChIJLUfHx5vQ5IgRsyDu8QimZPk"
+}

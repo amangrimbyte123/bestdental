@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Napa Autopro - Orleans Autopro",
+    "address": "2193 St Joseph Blvd, Orléans, ON K1C 1E7, Canada",
+    "latitude": 45.4674986,
+    "longitude": -75.5335609,
+    "rating": 4.8,
+    "ratingCount": 167,
+    "type": "Vehicle Repair",
+    "types": [
+        "Vehicle Repair",
+        "Auto air conditioning service",
+        "Vehicle repair shop",
+        "Vehicle Tuning Service",
+        "Brake shop",
+        "Oil change service",
+        "Tyre Shop",
+        "Wheel alignment service"
+    ],
+    "website": "http://myautopro.ca/",
+    "phoneNumber": "+1 613-834-8884",
+    "openingHours": {
+        "Tuesday": "8 am–5 pm",
+        "Wednesday": "8 am–5 pm",
+        "Thursday": "8 am–5 pm",
+        "Friday": "8 am–5 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–5 pm"
+    },
+    "bookingLinks": [
+        "https://appointment.protractor.com/1.0/Appointment/b77c8d09804a44fc9ee0801a57c3f610-4f17f94072254fee8e523781e4434387/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKNYlP7NUqmjxxrWmo3g_ODSg_G-DmZ_XPM45KNne0mJI23iUWVvV7S2nuO1cqO2ulKgLEUMKk7TptK9-u_RfcLyZPu3ezEutIooVteZ5-8fuzshDIHjqgUkL-v8SzSu9V7god",
+    "cid": "4887382336664323001",
+    "fid": "0x4cce119043b1d87d:0x43d378573a6543b9",
+    "placeId": "ChIJfdixQ5ARzkwRuUNlOld400M"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Westgate Family Dental",
+    "address": "3349 Executive Pkwy G, Toledo, OH 43606",
+    "latitude": 41.6815457,
+    "longitude": -83.6295142,
+    "rating": 5,
+    "ratingCount": 489,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "https://westgatefamilydental.com/",
+    "phoneNumber": "(419) 578-4110",
+    "openingHours": {
+        "Tuesday": "8 AM–2 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsrvRShUoV2ezhzcxhiYA0QH9-jdIQo0MWnR92DV0jPGOeJKaiGg7cIcX8298mNtsfs4seeR9XMRSp0NEv0ilNHbCaURWIlH_JZ-mM5zWW8hrq3LL5YLR0KyiTCsM-5PPOhEwU",
+    "cid": "16790460480895332788",
+    "fid": "0x883c7f3bfef6926b:0xe903b2d9030031b4",
+    "placeId": "ChIJa5L2_jt_PIgRtDEAA9myA-k"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Premier Family Dental",
+    "address": "24803 Detroit Rd A, Westlake, OH 44145",
+    "latitude": 41.470046599999996,
+    "longitude": -81.8948466,
+    "rating": 4.9,
+    "ratingCount": 75,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://premierfamilydentaloh.com/",
+    "phoneNumber": "(440) 835-5388",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/premier-family-dental?location_id=10777&rwg_token=AE37R_hDN5rt1Bs6dTOqktbqbIn19-V5whN_QUFD_Lu_Ve-EGGiLsrU-WtGyAp0SDh-a4sG-fRApKP9_TwA4Md2X3vak6N-ZFA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmM1PC_Mh4kEXzRC1jfOPnHuaNq5_25eIxgPhoVIXR-NeEyOMUfceCfNKPbKxtlb6k4QIfvxkPwfSXiJsVGiad-8bNeKkyIsg3UYZrI2VGkvj-xajH2fgEr-a6YqOoYoklDw14fWQ",
+    "cid": "5017621939208832070",
+    "fid": "0x8830929c7597b2c1:0x45a22c91b7bfc446",
+    "placeId": "ChIJwbKXdZySMIgRRsS_t5EsokU"
+}

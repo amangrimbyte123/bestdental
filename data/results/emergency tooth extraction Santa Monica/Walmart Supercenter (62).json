@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "5500 Milan Rd Ste 200, Sandusky, OH 44870",
+    "latitude": 41.404630999999995,
+    "longitude": -82.65543339999999,
+    "rating": 3.9,
+    "ratingCount": 4156,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1628-sandusky-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 627-8778",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7UDGltuWBJRtRYlx5Fw3uvHu0hPryz_Qxhf_LvPGHJSy0Bb3xcQ22skWQKDgpAKcAQQwpSAgEQ5gt6kNGzED8O7FMyQNCfaJCN3YjCINjHYH7zvDaeFd8K-wR6AaUiIalTuYP9v9O7Le5",
+    "cid": "4053968205784496569",
+    "fid": "0x883a46d813afb559:0x3842969ab48339b9",
+    "placeId": "ChIJWbWvE9hGOogRuTmDtJqWQjg"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "2301 S Harper Rd, Corinth, MS 38834",
+    "latitude": 34.9101103,
+    "longitude": -88.5018259,
+    "rating": 4,
+    "ratingCount": 3503,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/105-corinth-ms/?veh=seo_loc",
+    "phoneNumber": "(662) 287-3148",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjTYrnXPCHHUU8Zw4iBqSyj7raDV5MzhQ-x0tp3tNVfrK-ZBYxg4vTKO0Y75KWQatpdRE-Pk76DD2Y7b0xmTRbTE7z7NI-5SWKVMiNsviceMU78IGX_lhNjL3JUwD5gDYZg5Za",
+    "cid": "2326426562857467441",
+    "fid": "0x887dc0edb8ee083f:0x204920a20b26fe31",
+    "placeId": "ChIJPwjuuO3AfYgRMf4mC6IgSSA"
+}

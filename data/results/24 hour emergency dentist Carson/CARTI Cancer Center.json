@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "CARTI Cancer Center",
+    "address": "8901 Carti Way, Little Rock, AR 72205",
+    "latitude": 34.7436967,
+    "longitude": -92.3678213,
+    "rating": 4.6,
+    "ratingCount": 531,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cancer treatment center",
+        "Hematologist",
+        "Medical clinic",
+        "Medical diagnostic imaging center",
+        "Oncologist",
+        "Pharmacy",
+        "Radiologist",
+        "Surgical center"
+    ],
+    "website": "http://www.carti.com/",
+    "phoneNumber": "(501) 906-3000",
+    "openingHours": {
+        "Tuesday": "6:30 AM–8:30 PM",
+        "Wednesday": "6:30 AM–8:30 PM",
+        "Thursday": "6:30 AM–8:30 PM",
+        "Friday": "6:30 AM–8:30 PM",
+        "Saturday": "6:30 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "6:30 AM–8:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnF7Qnxs0px5tKimfwkiNtG1nYSJvrf4JI7FVU9p48aCA8p1GHx066olH6v2DbuN_y9Wy6AMBPqK_RKVa1Xis0quzfTWZmyLtqZJ0FHCMKIp2pY1-F_Eb-uy7sX3nRCLAe-oPlo",
+    "cid": "7242712602926892865",
+    "fid": "0x87d2a4059ca22799:0x648348bd23b3c741",
+    "placeId": "ChIJmSeinAWk0ocRQcezI71Ig2Q"
+}

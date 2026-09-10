@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Chesapeake Care Clinic",
+    "address": "2145 S Military Hwy, Chesapeake, VA 23320",
+    "latitude": 36.7803375,
+    "longitude": -76.2653546,
+    "rating": 4.6,
+    "ratingCount": 34,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Medical clinic"
+    ],
+    "website": "https://www.chesapeakecare.org/",
+    "phoneNumber": "(757) 545-5700",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcZqDlP_vetWTsjQXZbhY1_KL9vYf7hgZ7gu2jvzdP4x1gEs6e_c2kPGGtwuAHw2oNzIilSMvyQf9VG4FZlx_GlcVbtsF4bUsn7xabHrgf6l4nGxnEYRryboolyobxF3BMrbpMPA",
+    "cid": "9681181684314304243",
+    "fid": "0x89babccc037e4faf:0x865a7772e3926ef3",
+    "placeId": "ChIJr09-A8y8uokR826S43J3WoY"
+}

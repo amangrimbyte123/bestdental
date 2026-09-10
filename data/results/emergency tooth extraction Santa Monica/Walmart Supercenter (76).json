@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2020 Bashford Manor Ln, Louisville, KY 40218",
+    "latitude": 38.1998257,
+    "longitude": -85.66718469999999,
+    "rating": 3.7,
+    "ratingCount": 10310,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5418-louisville-ky/?veh=seo_loc",
+    "phoneNumber": "(502) 451-6766",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0kmkT0iM-kccSeFl1J7RZH1rmFCclFbsS0hm5lKwJVhfBoxdvTIFg1BFlzhAjS85_wmhEvxuhG1XTD1dk7-IPXEXnQKtuKOTYyS7fVDkygemMmugmSew6pgErwJTfr4XinYhY",
+    "cid": "11363780982665804454",
+    "fid": "0x88690b7472a482fd:0x9db4429889227aa6",
+    "placeId": "ChIJ_YKkcnQLaYgRpnoiiZhCtJ0"
+}

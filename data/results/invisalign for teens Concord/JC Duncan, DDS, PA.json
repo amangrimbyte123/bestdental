@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "JC Duncan, DDS, PA",
+    "address": "215 Gilead Rd Ste 300, Huntersville, NC 28078",
+    "latitude": 35.4102283,
+    "longitude": -80.8479682,
+    "rating": 5,
+    "ratingCount": 831,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lakenormandental.com/",
+    "phoneNumber": "(704) 313-1162",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=lakenormandental#/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCjEbWspBhjrnn3rLAuUTl695YaQWhSTy6589UyD6lyj569ybOjxAzfyZkCBsAwo-Uc4rIKeyC0COcH5QN48yfsYC6No7FpwgqNJkYArhGcAscIBMLUXxI_WsU8ZVO2u_kHuSN",
+    "cid": "17210936990950968406",
+    "fid": "0x8856a861a4399211:0xeed988017d434c56",
+    "placeId": "ChIJEZI5pGGoVogRVkxDfQGI2e4"
+}

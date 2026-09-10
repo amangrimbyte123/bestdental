@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Hodnett Orthodontics",
+    "address": "16143 Lancaster Hwy #103, Charlotte, NC 28277",
+    "latitude": 35.0273079,
+    "longitude": -80.8506012,
+    "rating": 4.9,
+    "ratingCount": 23,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://hodnettortho.com/",
+    "phoneNumber": "(704) 543-5000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://hodnettortho.com/contact-us/#contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVx4RR4xzVm1tcNOH_VLVWiUnUXNAa0dKle5WkxuMPY9zAnFOs_mOdaWH-wmJ-XH9pDghMuNljOOSH5iEHpBUR0tG18tFJWbsFsVeYW6_6Hsa9Dx3-bCVcXIjwiSfs9IYWGmdHVQ",
+    "cid": "18239705515221676617",
+    "fid": "0x885682dec152f9ab:0xfd2073872a857249",
+    "placeId": "ChIJq_lSwd6CVogRSXKFKodzIP0"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Clínica Dental San Francisco",
+    "address": "256 C. la Paz, Aguada, 00602, Puerto Rico",
+    "latitude": 18.379721099999998,
+    "longitude": -67.1895167,
+    "rating": 4.9,
+    "ratingCount": 282,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 787-868-3190",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–4 PM",
+        "Wednesday": "8 AM–12 PM, 1–4 PM",
+        "Thursday": "8 AM–12 PM, 1–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfR8dqqRxyDpxrnMF_l2XNzWSRqLIOo76gTHUuvjzDW3d-B9t-Wbz86bsomEFvT4yYcwR6Y4AeuPBWy8BUi32YobfQ398jAciQAfIWyq0CHzNiFZEpnhN8Qo-bQqgbg-d96Rzh",
+    "cid": "11087291506010287219",
+    "fid": "0x8c02a4ccd5107ff5:0x99ddf8e1b8f2ec73",
+    "placeId": "ChIJ9X8Q1cykAowRc-zyuOH43Zk"
+}

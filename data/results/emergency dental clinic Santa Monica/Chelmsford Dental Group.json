@@ -1,0 +1,39 @@
+{
+    "position": 11,
+    "title": "Chelmsford Dental Group",
+    "address": "275 Billerica Rd #2a, Chelmsford, MA 01824",
+    "latitude": 42.595351199999996,
+    "longitude": -71.3222004,
+    "rating": 4.9,
+    "ratingCount": 215,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral and maxillofacial surgeon",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.chelmsforddentalgroupma.com/",
+    "phoneNumber": "(978) 667-6600",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.chelmsforddentalgroupma.com/schedule-an-appointment.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkG9-ijAdPgTCJmkEXnDfJliBjvZjU2wDw1e47VomaPRFsIXI2bhLT44C4UOHggRqVPqmqXSJZnbgb3KoYBjVr2ydn_L1J1Ty4fCsqWuIPqLPx5xQJ2Vos_upcAibCgb5L85AUh",
+    "cid": "9678590887154574338",
+    "fid": "0x89e3a3b01aaacc0f:0x86514321eb2e6402",
+    "placeId": "ChIJD8yqGrCj44kRAmQu6yFDUYY"
+}

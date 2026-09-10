@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Indian Rock Dental",
+    "address": "15 Indian Rock, NY-59, Montebello, NY 10901",
+    "latitude": 41.1136858,
+    "longitude": -74.1289345,
+    "rating": 4.7,
+    "ratingCount": 108,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.indianrockdental.com/",
+    "phoneNumber": "(845) 357-7717",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsyjahWGl073qDMNMNxrJmb9rG8alL0vmbz1RzVGWlvxbhyc_pBvCD2h06AktQMVXLuZdeLC9gq2V72aGANzMn5MrTDX0knNsk2dbvYAV3dDmN2YEzifU7bxEluuF535i_bvz6",
+    "cid": "18203169159116389489",
+    "fid": "0x89c2e0b43057eafb:0xfc9ea5e7db7a7c71",
+    "placeId": "ChIJ--pXMLTgwokRcXx62-elnvw"
+}

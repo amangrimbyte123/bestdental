@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "501 N Navy Blvd, Pensacola, FL 32507",
+    "latitude": 30.3956241,
+    "longitude": -87.2795562,
+    "rating": 3.9,
+    "ratingCount": 4773,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3785-pensacola-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 453-6311",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqaw5HTJNcCiq0sc8jZQcLN4n5UcUCDCjYqzAs-xwPTdqC6aA0CcT9JIPx2gdFmVZfcVhW-N2n_8QMxKePxAJh1S2FcE4MTmYO5m1-oU9Rzqllx2Vn5m9Lnlg7Cc87i37kvUlP",
+    "cid": "4822950177939214094",
+    "fid": "0x8890b9382f25f7fb:0x42ee8fa23d794f0e",
+    "placeId": "ChIJ-_clLzi5kIgRDk95PaKP7kI"
+}

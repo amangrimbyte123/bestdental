@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "My Dentist on Steeles",
+    "address": "3232 Steeles Ave W Unit 10, Vaughan, ON L4K 4C8, Canada",
+    "latitude": 43.775079999999996,
+    "longitude": -79.526125,
+    "rating": 4.9,
+    "ratingCount": 93,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://mydentistonsteeles.com/",
+    "phoneNumber": "+1 905-760-9500",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9AdT8yhrueTcNARC11caDq-ZiXr7tA9bGtOQ6lfW4hKpt3hUCn5EUcbXtucT5p1UOdNmnroZY7Ar4ldGUW8lN2cydeH9feKd8_ao9cclmjQZr4SYUcYLc0A0N0RVKmlX_-3708Q",
+    "cid": "4117624699654962537",
+    "fid": "0x882b2fd07359fed3:0x3924bdd9254efd69",
+    "placeId": "ChIJ0_5Zc9AvK4gRaf1OJdm9JDk"
+}

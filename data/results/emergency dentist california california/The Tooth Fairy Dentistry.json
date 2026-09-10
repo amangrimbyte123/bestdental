@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "The Tooth Fairy Dentistry",
+    "address": "487 Cornwall Rd Unit e5, Oakville, ON L6J 7S8, Canada",
+    "latitude": 43.4632545,
+    "longitude": -79.6746802,
+    "rating": 4.7,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.toothfairydentistry.ca/",
+    "phoneNumber": "+1 905-844-8253",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDYMIgqCTEIMPzzguOFx_wNeFLpGpFV4FUe90YtjV6dNuSuzMGbiZlUle8AgSYKiY6HIZjfsLl-2N5t9TH0HIIp5iHP5IMR2nE5bFXFNsktFEOl7QRknQpjFcZgUweBzJvhoh_yw",
+    "cid": "10905683587381933239",
+    "fid": "0x882b5cc743936947:0x9758c57122b534b7",
+    "placeId": "ChIJR2mTQ8dcK4gRtzS1InHFWJc"
+}

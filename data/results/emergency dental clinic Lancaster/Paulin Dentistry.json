@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Paulin Dentistry",
+    "address": "1891 Fruitville Pike South Wing, Lancaster, PA 17601",
+    "latitude": 40.073995,
+    "longitude": -76.3195164,
+    "rating": 5,
+    "ratingCount": 408,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.paulindentistry.com/",
+    "phoneNumber": "(717) 569-6110",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnw5f5Qyapn1yY-gXwE1awZBrT-wk5o9mbkpNt-s6Je0xUYAIejsFaHOKdqE7k-BhGixpOZaCD8jdEfIU-hH36pZvBDKqM6z7zgBDQoAzJKlpMY9Uz0gvd4B-gTnhFRzEDgFHYYsjC-6Y4A",
+    "cid": "9871869596936590990",
+    "fid": "0x89c623a807404e4b:0x88ffed185262568e",
+    "placeId": "ChIJS05AB6gjxokRjlZiUhjt_4g"
+}

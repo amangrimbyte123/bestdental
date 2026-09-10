@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Coastal Dental Care of Milford",
+    "address": "203 Cherry St, Milford, CT 06460",
+    "latitude": 41.2288869,
+    "longitude": -73.0476157,
+    "rating": 4.4,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.coastaldentalcareofmilford.com/",
+    "phoneNumber": "(203) 874-0000",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rdM0H8XKxVkpIcF0XimfMg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=31.942396&pitch=0&thumbfov=100",
+    "cid": "17321243562836486328",
+    "fid": "0x89e87492be7adfdb:0xf0616b3f9ee3e8b8",
+    "placeId": "ChIJ2996vpJ06IkRuOjjnj9rYfA"
+}

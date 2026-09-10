@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Westhampton Dentistry",
+    "address": "118 Libbie Ave, Richmond, VA 23226",
+    "latitude": 37.5722856,
+    "longitude": -77.5189001,
+    "rating": 5,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.westhamptondentistry.com/",
+    "phoneNumber": "(804) 288-0948",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9o-klWuWo0nd0mHToadLqJDV_lKDgwZxN2l-vLmQ-OCLRMIIanZ4MqeycllMzjG2U1qJy4600CGD2uSuZHXGkUj4SE_PpgHrG9rWkc3_OYJVXZB_TIcmAyncJJegcaAZoD14",
+    "cid": "15892518598798742657",
+    "fid": "0x89b1148127491de1:0xdc8d9176a3b01481",
+    "placeId": "ChIJ4R1JJ4EUsYkRgRSwo3aRjdw"
+}

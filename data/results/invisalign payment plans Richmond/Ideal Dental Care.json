@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Ideal Dental Care",
+    "address": "8111 Midlothian Turnpike, Richmond, VA 23235",
+    "latitude": 37.496873699999995,
+    "longitude": -77.5457083,
+    "rating": 3,
+    "ratingCount": 197,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Doctor"
+    ],
+    "website": "https://www.ideal-dentistry.com/",
+    "phoneNumber": "(804) 918-9667",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxa7Cq6bXU7d7-HJXopqB97OLoACLYJvjGNvsGNeJjw7bB53CGxln1K1EoAqCBljEh6cs5EG0p9nPJ9E_OFNKLUZVtliYc4WgpKE_aT3ZzuYtfEnLEHycJxGonnbcMxG-3tOM",
+    "cid": "13336022591494637288",
+    "fid": "0x89b112a4b0edc831:0xb91311e3c29f46e8",
+    "placeId": "ChIJMcjtsKQSsYkR6EafwuMRE7k"
+}

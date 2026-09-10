@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "City Dental DC",
+    "address": "1221 Massachusetts Ave NW #4, Washington, DC 20005",
+    "latitude": 38.9049973,
+    "longitude": -77.0290794,
+    "rating": 4.3,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Sleep clinic"
+    ],
+    "website": "http://www.citydentaldc.com/",
+    "phoneNumber": "(202) 628-7979",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmhGyaDH19QjpleuAIPQBRIif2doNWsMJCKzJc_wLEz3dD4TsN7BBTMfHuVH2WN38Srw9Lo_nrGAfGERgSy-OvGr38RST7tFLDnluzot1pfM7mEWFIr5bv-El37QnE0hRgHJ0gdQ",
+    "cid": "8645161678667131420",
+    "fid": "0x89b7b794b7fd48a3:0x77f9c8be22c62a1c",
+    "placeId": "ChIJo0j9t5S3t4kRHCrGIr7I-Xc"
+}

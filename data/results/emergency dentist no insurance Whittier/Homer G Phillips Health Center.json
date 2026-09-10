@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Homer G Phillips Health Center",
+    "address": "2425 Whittier St, St. Louis, MO 63113",
+    "latitude": 38.6577558,
+    "longitude": -90.23677339999999,
+    "rating": 3.6,
+    "ratingCount": 16,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Doctor",
+        "Medical Center"
+    ],
+    "website": "http://www.mhdchc.org/",
+    "phoneNumber": "(314) 371-3100",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkE8ZeH41Q0JTLe5aVAyC7IRhayHLOc1iWztCfbhUr2EhegY3YqM15NYfsYVojICpYEDZh-rahDV47ywNbL5VdF2hMyFRyL5OXJO8xknYAZlMPX4sZHLAnAp95FBwee8_epTdqH",
+    "cid": "14578424660893426661",
+    "fid": "0x87df4b4c33a69ff1:0xca50f7fd4158e3e5",
+    "placeId": "ChIJ8Z-mM0xL34cR5eNYQf33UMo"
+}

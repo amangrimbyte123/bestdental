@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "2300 US-34, Oswego, IL 60543",
+    "latitude": 41.7036618,
+    "longitude": -88.302364,
+    "rating": 4,
+    "ratingCount": 3328,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3400-oswego-il/?veh=seo_loc",
+    "phoneNumber": "(630) 554-3014",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlF2LVxFRFgfQqQhB7cFZAtKK09j_EpkH29QbaX_-IpiY4D8p7w3QGjwIHmkovTj5MxshbjQ9sPrIWhL2mf-LKcwqs8jtO5-Mf-5r-UtfqYpi0LP4cPh1sFUA2NyVOeaNmkSfJF",
+    "cid": "9825799920936594427",
+    "fid": "0x880ef1b5172488db:0x885c40f8017cabfb",
+    "placeId": "ChIJ24gkF7XxDogR-6t8AfhAXIg"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Dr. MaryBeth Marcincin Orthodontist",
+    "address": "1414 Millard St #4, Bethlehem, PA 18018",
+    "latitude": 40.632768399999996,
+    "longitude": -75.368921,
+    "rating": 4.9,
+    "ratingCount": 144,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://marybethmarcincin.com/",
+    "phoneNumber": "(610) 691-1461",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QObxoYeFQm-w6yU6hklB-Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=81.37051&pitch=0&thumbfov=100",
+    "cid": "1994157864348468963",
+    "fid": "0x89c43fb6ddb512f5:0x1bacac031a8ac6e3",
+    "placeId": "ChIJ9RK13bY_xIkR48aKGgOsrBs"
+}

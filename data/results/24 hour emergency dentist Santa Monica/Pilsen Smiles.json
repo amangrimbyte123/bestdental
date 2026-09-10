@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Pilsen Smiles",
+    "address": "971 W 18th St, Chicago, IL 60608",
+    "latitude": 41.8578251,
+    "longitude": -87.6514222,
+    "rating": 4.8,
+    "ratingCount": 684,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.pilsensmiles.com/",
+    "phoneNumber": "(312) 971-8528",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.pilsensmiles.com/appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcWKGEa4gyuFY2Xhkst8hkUe5MI1tF3hkWxjzcPW1sTpf-GR024t7tdO6OvT8I4qWMk05NeRdnsVIItXI0eo1JBUGoB1ueMF9PKK0oMgRGqQi7r3qIISqnFTGwDUbSgRax93hGAQ",
+    "cid": "13932916731630190716",
+    "fid": "0x880e2cf8efec35a9:0xc15ba9f299ea007c",
+    "placeId": "ChIJqTXs7_gsDogRfADqmfKpW8E"
+}

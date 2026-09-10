@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "904 Cypress Pkwy, Kissimmee, FL 34759",
+    "latitude": 28.1430343,
+    "longitude": -81.44806109999999,
+    "rating": 3.9,
+    "ratingCount": 7333,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5250-kissimmee-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 870-1903",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkI2sWPhAykWo3bmTC7Jm_ndcVAS5P1wV5o5J-ZEKgnaBNZ4Dd013RjPffvbPHdZ0L3SaPMLBh_DJf_KJ5XA8VSa13JO3fu0R40sVNbmuesBqe1K3MUZAaTv6gvpBFgbXzXveVG",
+    "cid": "11357691195056704193",
+    "fid": "0x88dd9c16787c29b3:0x9d9e9ff75defcac1",
+    "placeId": "ChIJsyl8eBac3YgRwcrvXfefnp0"
+}

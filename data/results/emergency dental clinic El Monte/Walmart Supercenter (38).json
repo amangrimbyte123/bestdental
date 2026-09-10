@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "20245 Rte 19, Cranberry Twp, PA 16066",
+    "latitude": 40.6878457,
+    "longitude": -80.1055174,
+    "rating": 3.8,
+    "ratingCount": 4844,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1770-cranberry-township-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 772-4550",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnW5qV5syTCKljRuO-DdG_00eyP7YPbwO22i9DGkXrJfR6AP_1yNuAtzO7KwmB42E-kSqNNAVnaz4aumpAQVa8N8QKUVNQj8P7n8rnBZ9GCO1MN5goQGfHR2oB1Mnbltxi1nklr",
+    "cid": "12289873264920063875",
+    "fid": "0x88347d3fffffffff:0xaa8e669eb2216f83",
+    "placeId": "ChIJ_____z99NIgRg28hsp5mjqo"
+}

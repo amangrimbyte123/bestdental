@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Columbia Dental",
+    "address": "5 Shaws Cove Ste 207, New London, CT 06320",
+    "latitude": 41.3477935,
+    "longitude": -72.101654,
+    "rating": 4.4,
+    "ratingCount": 363,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Denture care center",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://columbiadental.com/",
+    "phoneNumber": "(860) 444-1144",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkIAGlOEozm-Q2_8pNSfupU1d_-ORuH3jneVIXGYmUgrLYLiX5LFbWDTCj6VEka84KW1vx4IDj4Y_iuAlo11AVn7ta_UvK3nE4rLHIYTelJX2Emd0AOclCNYaaR2CK0nwTIOvUn_A",
+    "cid": "10579449711227776068",
+    "fid": "0x89e60e5bd0b60075:0x92d1c175c4d72c44",
+    "placeId": "ChIJdQC20FsO5okRRCzXxHXB0ZI"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "Dentist Tampa FL",
+    "address": "6421 Sheldon Creek Blvd, Town 'N' Country, FL 33615",
+    "latitude": 28.0233208,
+    "longitude": -82.5816924,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(813) 530-1010",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://tampa.dental/request-an-appointment"
+    ],
+    "cid": "8876726673466191114",
+    "fid": "0x88c2fb395d878e13:0x7b3077e0ec2fed0a",
+    "placeId": "ChIJE46HXTn7wogRCu0v7OB3MHs"
+}

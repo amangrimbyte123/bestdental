@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Greater Gardner Community Health Center",
+    "address": "175 Connors St #1, Gardner, MA 01440",
+    "latitude": 42.573059699999995,
+    "longitude": -71.9970915,
+    "rating": 3.4,
+    "ratingCount": 72,
+    "type": "Community health center",
+    "types": [
+        "Community health center"
+    ],
+    "website": "https://www.chcfhc.org/",
+    "phoneNumber": "(978) 878-8100",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.chcfhc.org/become-a-patient"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJlGme1zPl-G3njmomxL-FVy9tF0i7GoTAiCcpQSA-6fJdJHkkMs-N31i-MVxGGgFkrCKZ2NetLQRRMtpkxq2rbgbIfTuYz2I45zR-wQvGlQmxfrUDxcALbWaUJqqyJubW01rF",
+    "cid": "17363627484413758468",
+    "fid": "0x89e158d853aff961:0xf0f7ff335cb10c04",
+    "placeId": "ChIJYfmvU9hY4YkRBAyxXDP_9_A"
+}

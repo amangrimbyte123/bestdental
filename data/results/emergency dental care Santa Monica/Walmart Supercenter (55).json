@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "175 Outer Loop, Louisville, KY 40214",
+    "latitude": 38.128753599999996,
+    "longitude": -85.7800979,
+    "rating": 3.8,
+    "ratingCount": 8943,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5417-louisville-ky/?veh=seo_loc",
+    "phoneNumber": "(502) 361-0225",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZrnkWEYArabIEClm5cfrFSGvbDSrZn3Srw0Z2JTatrW8vOqvOsoXq3Bz_j6LR1N8ec9jWQUM4mND3_zIShBliFnDXNLDLrruKb5A7lt9P03UiEU62cpZE-Z3R23BTAgqZIlIE",
+    "cid": "152203433825390789",
+    "fid": "0x886911c4509b8d73:0x21cbc3776c1d0c5",
+    "placeId": "ChIJc42bUMQRaYgRxdDBdje8HAI"
+}

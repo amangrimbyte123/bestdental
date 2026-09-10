@@ -1,0 +1,26 @@
+{
+    "position": 14,
+    "title": "Rapid Dental",
+    "address": "27 Florence St, Englewood, NJ 07631",
+    "latitude": 40.8845205,
+    "longitude": -73.9801842,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "phoneNumber": "(201) 554-1868",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "8 AM–6 PM",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UsmC05lYZJdrI_OMarRSLQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=28.444517&pitch=0&thumbfov=100",
+    "cid": "2155255783038224403",
+    "fid": "0x89c2f18d72dc1f91:0x1de901b734198813",
+    "placeId": "ChIJkR_cco3xwokRE4gZNLcB6R0"
+}

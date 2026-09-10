@@ -1,0 +1,30 @@
+{
+    "position": 3,
+    "title": "Jaffe Orthodontics",
+    "address": "31 King Charles Dr, Portsmouth, RI 02871",
+    "latitude": 41.5920754,
+    "longitude": -71.268042,
+    "rating": 5,
+    "ratingCount": 22,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "http://www.jaffeorthodontics.com/",
+    "phoneNumber": "(401) 293-5555",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4hnGN1-0VqIv8QiTF0JW1hqVoGylbu_mnQYdUUoVY3p0hVEFP1HuGZFmlQvGp0k0SpNj6cZ2bsKZavUuta4fA7Vu8VH4Yxd2btjFWMWNeAH5c1SFYL-Edd44nlMn8RlVz-MU",
+    "cid": "16832953971237784024",
+    "fid": "0x89e5ab724003bbf5:0xe99aaa73b82109d8",
+    "placeId": "ChIJ9bsDQHKr5YkR2AkhuHOqmuk"
+}

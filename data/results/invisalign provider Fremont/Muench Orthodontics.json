@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Muench Orthodontics",
+    "address": "301 N Main St, Vestal, NY 13850",
+    "latitude": 42.0890084,
+    "longitude": -76.05441069999999,
+    "rating": 4.9,
+    "ratingCount": 739,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://www.muenchorthodontics.com/",
+    "phoneNumber": "(607) 785-3005",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://muenchorthodontics.com/survey.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2KQ7AxsEaJq9-REwGDKy7mpPsnj_Jpfit3_j2oXKsGMZm7wJRvmsyrUBU69rj6luxhtOXJ2_GdHeqNjbcvgOL_AkNBajMMEgpJdr3QEjoi-rCQmfjsoQ7NnNyEsKlsCFAtfcT",
+    "cid": "9999730980341067617",
+    "fid": "0x89daec9d98480f37:0x8ac62e5884b2af61",
+    "placeId": "ChIJNw9ImJ3s2okRYa-yhFguxoo"
+}

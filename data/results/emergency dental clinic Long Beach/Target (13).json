@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "1475 University Dr, Burlington, NC 27215",
+    "latitude": 36.0662775,
+    "longitude": -79.51941819999999,
+    "rating": 4,
+    "ratingCount": 867,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/burlington/2037",
+    "phoneNumber": "(336) 524-9354",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncnOc32owQKIy8UEQlhs7VK0zXXCEzy-3WVAyNWrk8WFLddGfLCZ8m_6qoEgZ0d5zxKyw2C98rr6hqI8oZnIIyOC33WxXlp38-GJrwFlvqye6NjGjqHmov8HKdd7mD9cvkdRyO",
+    "cid": "17434017149732775332",
+    "fid": "0x885328d46f7a156f:0xf1f2123a71e3e5a4",
+    "placeId": "ChIJbxV6b9QoU4gRpOXjcToS8vE"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Whittington Dental Associates",
+    "address": "1304 N Main St, Marion, SC 29571",
+    "latitude": 34.1932731,
+    "longitude": -79.3971267,
+    "rating": 4.9,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.whittingtondental.net/",
+    "phoneNumber": "(843) 423-3481",
+    "openingHours": {
+        "Tuesday": "8 AM–12:30 PM, 2–5 PM",
+        "Wednesday": "8 AM–12:30 PM, 2–5 PM",
+        "Thursday": "8 AM–12:30 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12:30 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=m0AJXbfm9f2-Ec60I233LQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=50.55456&pitch=0&thumbfov=100",
+    "cid": "15752908115796153944",
+    "fid": "0x885552dcae6a2a2f:0xda9d92780565d658",
+    "placeId": "ChIJLypqrtxSVYgRWNZlBXiSndo"
+}

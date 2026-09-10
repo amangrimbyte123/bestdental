@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Mavis Wellness",
+    "address": "5025 Heatherleigh Ave #7, Mississauga, ON L5V 2Y7, Canada",
+    "latitude": 43.5909559,
+    "longitude": -79.67159079999999,
+    "rating": 3.3,
+    "ratingCount": 37,
+    "type": "Walk-in clinic",
+    "types": [
+        "Walk-in clinic",
+        "Medical clinic"
+    ],
+    "phoneNumber": "+1 905-501-9115",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5:30 PM",
+        "Wednesday": "9:30 AM–5:30 PM",
+        "Thursday": "9:30 AM–5:30 PM",
+        "Friday": "9:30 AM–5:30 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7NOyb-07AyIkn9PKL4tUTFKxjUTqYJa1OKqScgGdijJzAnlz2zKobDziFVEEpIGvGTqey5gFzgXtTNTjjE42trExyQNjEylaxpuQpuN2ws2xGmc7C2o8G700RMl1fvpmfP75w6w",
+    "cid": "6829762595079890116",
+    "fid": "0x882b40dff203f09d:0x5ec830e503fca4c4",
+    "placeId": "ChIJnfAD8t9AK4gRxKT8A-UwyF4"
+}

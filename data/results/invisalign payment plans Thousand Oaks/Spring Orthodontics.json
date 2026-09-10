@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Spring Orthodontics",
+    "address": "800 Hillgrove Ave #200, Western Springs, IL 60558",
+    "latitude": 41.810087599999996,
+    "longitude": -87.8989761,
+    "rating": 5,
+    "ratingCount": 294,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.westernspringsorthodontist.com/",
+    "phoneNumber": "(708) 505-2525",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXEDDjdkV24enoxgsvm3XEhXUVmqidsXpSIvT6XrlNi2v6QIujvp7TzTKYMbQq_zvbTITjIuiIEcb9RQ29aLvUWehy4AEvH0cNBTTC5TCuCF6Kg1aYeufByDBQpEx1I-53khmC",
+    "cid": "6204161436222686689",
+    "fid": "0x880e49774bbfffff:0x56199bf4873b05e1",
+    "placeId": "ChIJ__-_S3dJDogR4QU7h_SbGVY"
+}

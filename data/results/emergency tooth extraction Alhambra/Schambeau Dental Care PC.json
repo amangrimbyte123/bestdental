@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Schambeau Dental Care PC",
+    "address": "6260 Park S Dr #101, Bessemer, AL 35022",
+    "latitude": 33.3382856,
+    "longitude": -86.914514,
+    "rating": 4.9,
+    "ratingCount": 247,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://schambeaudental.com/",
+    "phoneNumber": "(205) 428-2205",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2iFq2qg4joeXBuXhRWfyB_Jjx-hjYIXjqkri4x0uQ-_9zKpohf9aon_CHST8oFc_mZ6cj2Z5yKp15y85AMXIdCstgHiDEe8LhPwchx8UUeXA3nZii8sIUYoUR3KQDPkcyD7Gqqw",
+    "cid": "13373552820576455975",
+    "fid": "0x8888df693f673761:0xb998676f27620d27",
+    "placeId": "ChIJYTdnP2nfiIgRJw1iJ29nmLk"
+}

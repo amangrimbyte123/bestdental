@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Veterinary Medical Center at Lakewood Ranch",
+    "address": "15205 Garnet Trail, Bradenton, FL 34211",
+    "latitude": 27.4329654,
+    "longitude": -82.3878079,
+    "rating": 4.6,
+    "ratingCount": 807,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Veterinarian"
+    ],
+    "website": "https://www.lakewoodranchvet.com/",
+    "phoneNumber": "(941) 739-1800",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVhphk07u2yjGSLx4avxLdMzsqCtDMLC5b3cccSHGNem47T5pIDUfXiPcBy8TUd2LDs7_MZDs5ZZKogXaZMknTj1vMSq1TC-RpMp8j2od2urUnIJ7rfJISm-Yw4AQRyjkkeww",
+    "cid": "567380561059841868",
+    "fid": "0x88c330baaaaaaaab:0x7dfbd9d3a6f074c",
+    "placeId": "ChIJq6qqqroww4gRTAdvOp293wc"
+}

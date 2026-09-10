@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Frost Dental Center",
+    "address": "17501 Biscayne Blvd #570, Aventura, FL 33160",
+    "latitude": 25.9379435,
+    "longitude": -80.1493273,
+    "rating": 4.9,
+    "ratingCount": 488,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://frostdentalcenter.com/",
+    "phoneNumber": "(305) 998-7992",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "9:30 AM–3 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9OZWg6JPIKqb9PMQXpFgI68q1e9a4ppR3XrFZFwy-hK_s24iSx_KeUE7T_Epj3VvQK8wYCuXqQ4gbanIDxGy94kFT5-tTC5vWT-oXl4-B_XvK3j-8DhMGAOEOfl5gtCePbhj1",
+    "cid": "893235595920333704",
+    "fid": "0x88d9adac6641792f:0xc65690abb90db88",
+    "placeId": "ChIJL3lBZqyt2YgRiNuQuwppZQw"
+}

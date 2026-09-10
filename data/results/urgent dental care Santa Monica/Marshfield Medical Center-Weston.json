@@ -1,0 +1,41 @@
+{
+    "position": 8,
+    "title": "Marshfield Medical Center-Weston",
+    "address": "3400 Ministry Pkwy, Weston, WI 54476",
+    "latitude": 44.8902017,
+    "longitude": -89.58049659999999,
+    "rating": 3.3,
+    "ratingCount": 101,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Anesthesiologist",
+        "Birth center",
+        "Cardiologist",
+        "Emergency care physician",
+        "Emergency room",
+        "General practitioner",
+        "Internist",
+        "Laboratory",
+        "Medical diagnostic imaging center",
+        "Pharmacy",
+        "Rehabilitation center",
+        "Surgical center",
+        "Urgent care center"
+    ],
+    "website": "https://www.marshfieldclinic.org/locations/centers/Weston%20-%20Marshfield%20Medical%20Center",
+    "phoneNumber": "(715) 393-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPpsXKzJY1rMOcMYfNbNZb6ELLYQKvkKzxlmLZizRo727U0lf4Z07G2sy713BUAXwWqrYi-F1SOV9CLjUgDEijflh3S96XYcRpGjyTrXkCuRY73nCVIxtWwIZBDT19vmtzMDs",
+    "cid": "10449100011168435974",
+    "fid": "0x880025a8c3407f37:0x9102a91934398f06",
+    "placeId": "ChIJN39Aw6glAIgRBo85NBmpApE"
+}

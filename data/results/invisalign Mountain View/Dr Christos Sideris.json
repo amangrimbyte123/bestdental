@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Dr Christos Sideris",
+    "address": "3400 Rue du Marché, Dollard-des-Ormeaux, QC H9B 2Y1, Canada",
+    "latitude": 45.4845616,
+    "longitude": -73.8000249,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.s-korthodontics.com/",
+    "phoneNumber": "+1 514-684-5522",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rAEhgfS2VDxE72p-p35NVQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=56.977493&pitch=0&thumbfov=100",
+    "cid": "4309456221311037861",
+    "fid": "0x4cc93cecf6356929:0x3bce4399ce5771a5",
+    "placeId": "ChIJKWk19uw8yUwRpXFXzplDzjs"
+}

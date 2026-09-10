@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "1825 E Primrose St, Springfield, MO 65804",
+    "latitude": 37.1515373,
+    "longitude": -93.26240469999999,
+    "rating": 4.1,
+    "ratingCount": 1543,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/springfield/1031",
+    "phoneNumber": "(417) 889-1511",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE8otyZte7_Gh35WOHVGLfjyU85FKwBEaWcqZhtVQLPJBy5sSXwL-E3Qrkv2bbseuwcUbium_649mK7gK9d4-PTsdjlftQGJIq5mnu7yUWf0WmctXKRVm3Zo-gkhqabkUAY3-S",
+    "cid": "3009416113821814671",
+    "fid": "0x87cf64b3e650ca59:0x29c39802cdaf8f8f",
+    "placeId": "ChIJWcpQ5rNkz4cRj4-vzQKYwyk"
+}

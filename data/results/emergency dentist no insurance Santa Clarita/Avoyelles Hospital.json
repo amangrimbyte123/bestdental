@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Avoyelles Hospital",
+    "address": "4231 LA-1192, Marksville, LA 71351",
+    "latitude": 31.1435124,
+    "longitude": -92.0631044,
+    "rating": 3.1,
+    "ratingCount": 58,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "http://avoyelleshospital.ahmgt.com/",
+    "phoneNumber": "(318) 253-8611",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9-_UAsZdj1XbpttIWreiP269vDGSBbH6iKMhg1u9sLP7p4VPLt-a02vuQbrKR8LR6OQGBNBobrt_gAEeNn_HZQuRWKpVFQOcmzY0R93mjNOa7-jt_Dy7j5UvhLDSCglI7grAn",
+    "cid": "13634294607468380616",
+    "fid": "0x86254860c9738b73:0xbd36beb5392d41c8",
+    "placeId": "ChIJc4tzyWBIJYYRyEEtObW-Nr0"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Edward Zack, DDS",
+    "address": "144 Morgan St #4, Stamford, CT 06905",
+    "latitude": 41.0625441,
+    "longitude": -73.536213,
+    "rating": 5,
+    "ratingCount": 38,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.stamfordgeneraldentist.com/",
+    "phoneNumber": "(203) 967-3571",
+    "openingHours": {
+        "Tuesday": "8:15 AM–3 PM",
+        "Wednesday": "8:15 AM–3 PM",
+        "Thursday": "8:15 AM–6 PM",
+        "Friday": "8:15 AM–3 PM",
+        "Saturday": "8:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:15 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://www.stamfordgeneraldentist.com/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_pRVyyiyx35J_kAwRc8keQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=76.753006&pitch=0&thumbfov=100",
+    "cid": "17158389974842732070",
+    "fid": "0x89c2a1ea6ec226dd:0xee1ed8c5e81fee26",
+    "placeId": "ChIJ3SbCbuqhwokRJu4f6MXYHu4"
+}

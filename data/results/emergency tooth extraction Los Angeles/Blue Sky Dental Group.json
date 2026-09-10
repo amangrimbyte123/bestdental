@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Blue Sky Dental Group",
+    "address": "14866 Old St Augustine Rd #111, Jacksonville, FL 32258",
+    "latitude": 30.140365799999998,
+    "longitude": -81.5214549,
+    "rating": 4.9,
+    "ratingCount": 1336,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://blueskydentalgroup.com/",
+    "phoneNumber": "(904) 326-3460",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/bluesky?rwg_token=AE37R_jgIGa6bOhRLN5mpW7K37I2C-L-k_9HFA19MFK5PTGmqde6prGCFTmvDXRECdetDOBub6J0sWkUu4hrT2TtpglnmeYff2WEG9PzaXxQ8jntaibNoSI%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqzjdIs7H559VWtOq_r0xrOqkJvPL5HTC86_BkbDbPpuvugLCW9ClSf-tZSaDiDx8HdfZcms2R0kXivs80MkKaXDCkTvFRufr60bAxEeINIsYTwwpsOy21EFvdA4Wth-tCyYFRuw",
+    "cid": "5428430961216504891",
+    "fid": "0x88e5ccb670091919:0x4b55a932bb0ac43b",
+    "placeId": "ChIJGRkJcLbM5YgRO8QKuzKpVUs"
+}

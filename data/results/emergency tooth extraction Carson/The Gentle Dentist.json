@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "The Gentle Dentist",
+    "address": "15055 22 Mile Rd #2, Shelby Township, MI 48315",
+    "latitude": 42.657128199999995,
+    "longitude": -82.97654949999999,
+    "rating": 4.9,
+    "ratingCount": 458,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service"
+    ],
+    "website": "http://www.thegentledentist.com/",
+    "phoneNumber": "(586) 247-3500",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcwJK_EQI9n77wytj3rawLUa7h-iHt9WL64myxAqlOdf7QmyaKI9cWo4Cv0ituzXo5dAXMfMKviHx8HOQAg7wH_UDjqpbymM7soqul_2kAs2T7UET-TBPRZZuY7Sbz6bXHKQ6TPrG-QQR1",
+    "cid": "4348657477067543600",
+    "fid": "0x8824e0a35b1c6afd:0x3c5988ef6a751430",
+    "placeId": "ChIJ_WocW6PgJIgRMBR1au-IWTw"
+}

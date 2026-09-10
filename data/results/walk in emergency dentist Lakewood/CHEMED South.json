@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "CHEMED South",
+    "address": "1171 River Ave, Lakewood, NJ 08701",
+    "latitude": 40.055561,
+    "longitude": -74.21990989999999,
+    "rating": 4.5,
+    "ratingCount": 134,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Child health care center",
+        "Community health center",
+        "Mental health service",
+        "Pediatrician",
+        "Urgent care center"
+    ],
+    "website": "http://www.chemedhealth.org/",
+    "phoneNumber": "(732) 884-2222",
+    "openingHours": {
+        "Tuesday": "8:30 AM–10 PM",
+        "Wednesday": "8:30 AM–10 PM",
+        "Thursday": "8:30 AM–10 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "9:45–11:30 PM",
+        "Sunday": "9 AM–10 PM",
+        "Monday": "8:30 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://healow.com/apps/practice/center-for-health-education-me-lakewood-nj-16178?v=2&locale=en"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_f4XM-8k5Al5VEhTLVMOVPoV7JjwePztfyrqFjPFQ7MM2uskipUWqysgO_Pt6vpQglZFKV5yvRdA6-zOM7nRLy5v7tsSLtKRk77JeMDzSniiwbryK0XaaYgCnRS450hbRqPEc9g",
+    "cid": "7353247254499967989",
+    "fid": "0x89c179b97abb5769:0x660bfb6b361643f5",
+    "placeId": "ChIJaVe7erl5wYkR9UMWNmv7C2Y"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Sam's Club",
+    "address": "849 Stoneridge Pkwy, Jefferson City, MO 65109",
+    "latitude": 38.577707499999995,
+    "longitude": -92.2224353,
+    "rating": 4.3,
+    "ratingCount": 927,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6505-jefferson-city-mo",
+    "phoneNumber": "(573) 469-0917",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmocGvaL7ycbFmd__3wwUZEZXCpzGrKvaUkIEwkvjMgNk7wEnVA5Y_rB8yF3RTvAHao691GlwE1KA4n2AF8G3OI68Ek6TTRs6Gdum-Wv0P8YArScbUs-xpsB_-1no8OApdMNfvQZQ",
+    "cid": "10335379927179097065",
+    "fid": "0x87db5932d51d1a09:0x8f6ea548da3673e9",
+    "placeId": "ChIJCRod1TJZ24cR6XM22kilbo8"
+}

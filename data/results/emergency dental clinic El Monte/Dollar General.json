@@ -1,0 +1,36 @@
+{
+    "position": 14,
+    "title": "Dollar General",
+    "address": "17021 Charlee Rd, Punta Gorda, FL 33955",
+    "latitude": 26.7594748,
+    "longitude": -82.0392238,
+    "rating": 4.1,
+    "ratingCount": 133,
+    "type": "Dollar store",
+    "types": [
+        "Dollar store",
+        "Convenience store",
+        "Discount store",
+        "Drug store",
+        "Gift shop",
+        "Grocery store",
+        "Produce market",
+        "Toy store"
+    ],
+    "website": "https://www.dollargeneral.com/store-directory/fl/punta-gorda/16762",
+    "phoneNumber": "(863) 322-0780",
+    "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgl0gbnyaXXGAPyxitiJMbFx__Nk6uyuoAt5gU9ZJ0My5zud1uU62u6f8N1zRvnBZ7nDAVaakp1LRcc_E7Wjdd7ox7zbBuUu6eN7Jl8D65QmroupCaKLmzCHTBl-U7vkEHQMFcA6f13oKZ",
+    "cid": "3646449984635277764",
+    "fid": "0x88db45550d8b6afd:0x329acaf0f96a11c4",
+    "placeId": "ChIJ_WqLDVVF24gRxBFq-fDKmjI"
+}

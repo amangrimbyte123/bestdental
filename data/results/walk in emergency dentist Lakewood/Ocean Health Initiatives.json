@@ -1,0 +1,39 @@
+{
+    "position": 13,
+    "title": "Ocean Health Initiatives",
+    "address": "10 Stockton Dr, Toms River, NJ 08755",
+    "latitude": 39.9597129,
+    "longitude": -74.2145233,
+    "rating": 2.1,
+    "ratingCount": 247,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical Center",
+        "Doctor",
+        "Obstetrician-gynecologist",
+        "Non-profit organization",
+        "Pediatrician",
+        "Pharmacy",
+        "Podiatrist",
+        "Social worker"
+    ],
+    "website": "http://www.ohinj.org/",
+    "phoneNumber": "(732) 363-6655",
+    "openingHours": {
+        "Tuesday": "7 AM–5:30 PM",
+        "Wednesday": "7 AM–5:30 PM",
+        "Thursday": "7 AM–5:30 PM",
+        "Friday": "7 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://scheduling.athena.io/patient-scheduling/?locationId=7944118e-e2aa-4157-bfaf-dea39861458b"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVH0imfxq4UenbQz7PYmxoYreKYHLPSJV8zNeTVbY7rvZRWSB-XF57IXkdgcRxGeSUToR0NVexv7rJ9WF484uycIkfaC77mW1uipn_Y53PWKdPZxNEc218YiNkZGOFQORdw3HX",
+    "cid": "2454234035535655173",
+    "fid": "0x89c19dfb8c5e19bb:0x220f30da2bc6b105",
+    "placeId": "ChIJuxlejPudwYkRBbHGK9owDyI"
+}

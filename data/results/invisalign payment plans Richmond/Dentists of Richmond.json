@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Dentists of Richmond",
+    "address": "5954 Brook Rd, Richmond, VA 23227",
+    "latitude": 37.6135239,
+    "longitude": -77.45781629999999,
+    "rating": 4.7,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentistsofrichmondva.com/",
+    "phoneNumber": "(804) 398-8327",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4iWFrJq-g-V-SGAI2JhO_F8KJqCAlaxaEMDlqap3OLwQdwbLj5Beh74PhdxemqAM-B2RH5LkDS0Yta3HTlzuq5mafdPn6WvP11cKMZqXvbIS4JbKU3jkB8EuQ27t7lK9nbaF3hw",
+    "cid": "4719252314371274847",
+    "fid": "0x89b116655bd2ffff:0x417e26f9eb8a385f",
+    "placeId": "ChIJ___SW2UWsYkRXziK6_kmfkE"
+}

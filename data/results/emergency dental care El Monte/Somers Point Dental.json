@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Somers Point Dental",
+    "address": "43 Bethel Rd, Somers Point, NJ 08244",
+    "latitude": 39.330639999999995,
+    "longitude": -74.5960929,
+    "rating": 4.2,
+    "ratingCount": 1288,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental radiology",
+        "Pediatric dentist"
+    ],
+    "website": "http://somerspointdentalnj.com/",
+    "phoneNumber": "(609) 904-5146",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrFOALZnwKh0qigUIBP6HglYL39HIrCoGGRLQ8pSlnHWM0KJrNex7p4qx1ivaVvB0uFCIkvX1Km-2IrmOUMHDaISIm7pbE_UcvC8K1HcPC19QY0d1m6iqJMZyMfqH7eQz5QVOx",
+    "cid": "5378577324980180988",
+    "fid": "0x89c0c02aa49a68b9:0x4aa48b94846a17fc",
+    "placeId": "ChIJuWiapCrAwIkR_BdqhJSLpEo"
+}

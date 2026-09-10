@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "The Dental Office",
+    "address": "114 S Madison St, Lancaster, WI 53813",
+    "latitude": 42.8476612,
+    "longitude": -90.7094477,
+    "rating": 4.9,
+    "ratingCount": 402,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://thedentalofficewi.com/?utm_source=GMB&utm_medium=NEXT&utm_campaign=website",
+    "phoneNumber": "(608) 723-4367",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://thedentalofficewi.com/patient-info/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmYOCvBo9IIJw95BcvZt4VGY--JtX0ZPYZa_MdAO1rwdklg6_kCZk_cvU8P33AdGkEGuZaajS2vhikXiTNI6yzDRZUeFqcSHQcwvY2ol5Zcykzwd695mNy-wCOtJhVZBypWh61",
+    "cid": "10857603292552568167",
+    "fid": "0x87fcdd9bebf3ac53:0x96adf4ab24b51d67",
+    "placeId": "ChIJU6zz65vd_IcRZx21JKv0rZY"
+}

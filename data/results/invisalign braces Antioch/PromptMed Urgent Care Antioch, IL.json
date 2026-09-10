@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "PromptMed Urgent Care | Antioch, IL",
+    "address": "420 IL-173 Suite 101, Antioch, IL 60002",
+    "latitude": 42.4658777,
+    "longitude": -88.0664968,
+    "rating": 4.7,
+    "ratingCount": 723,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Emergency care physician",
+        "Emergency care service",
+        "Hospital",
+        "Medical Center",
+        "Medical clinic",
+        "Walk-in clinic"
+    ],
+    "website": "https://www.promptmedurgentcare.net/",
+    "phoneNumber": "(847) 652-9700",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.promptmedurgentcare.net/check",
+        "https://clockwisemd.com/hospitals/3945/visits/new?rwg_token=AE37R_g6cOAIlOzaBCz6k5omDO-iwLwzIkqTd4Rdv7G_dDQOu4WLLnX_d29HjDL-K3p9ucMrisD6_WA36qmDMGuFfiGZC9XHQ68wI2Kb3P18v_QpwgFI-hI%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkm0xkT7aCERN07DGDJg_KS23I4MHh1S1KvzPvgwGnPcrqBWolNuARbgjxXcpLRB5WBmJoug6X8fTIyYPOz2iJBeXpntYXtdzrHLWBkRV7PK5oYWi22e4MzjuIZUsOA4Wz2DJig0Q",
+    "cid": "7127398457324609672",
+    "fid": "0x880f898ddd44f187:0x62e99b2265802088",
+    "placeId": "ChIJh_FE3Y2JD4gRiCCAZSKb6WI"
+}

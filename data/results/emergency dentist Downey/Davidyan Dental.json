@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Davidyan Dental",
+    "address": "9 Broadway, Beverly, MA 01915",
+    "latitude": 42.5478691,
+    "longitude": -70.8795737,
+    "rating": 4.9,
+    "ratingCount": 136,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "http://www.davidyandental.com/",
+    "phoneNumber": "(978) 922-0778",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "11 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnXuD3yGcTEEgTS2B821I6pECVs993yFLT8Lid08LbRC8me3V0azS8zuNXBYMZnlTjUN9iaZRaBp2o0lqZuknfgNwD6fdeci5rlpuJgDEIpsjczDgTywvUm5QqRSA69M8XTxRyG",
+    "cid": "8315019470567910013",
+    "fid": "0x89e31420ed700dad:0x7364e22753a82a7d",
+    "placeId": "ChIJrQ1w7SAU44kRfSqoUyfiZHM"
+}

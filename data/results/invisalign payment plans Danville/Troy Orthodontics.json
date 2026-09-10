@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Troy Orthodontics",
+    "address": "173 Essex Ave #204, Metuchen, NJ 08840",
+    "latitude": 40.5364175,
+    "longitude": -74.3716244,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.troybraces.com/",
+    "phoneNumber": "(732) 662-3567",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7-Y7FNkKFVsrUYzpuOJdEbcJlwyus81pwimf0SRQW9sA18n9fLY8hWV27KMSG2lU7AnFoeNTvb5KIcY-tUtBSr1Y8mcG56Nw7hrzKQ7IvNFJsMCSaL9FADBY2ZcJPRf8iYiML",
+    "cid": "6128664264380075325",
+    "fid": "0x89c3b7d9f2559219:0x550d63ad6a014d3d",
+    "placeId": "ChIJGZJV8tm3w4kRPU0Baq1jDVU"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "City Center Dental Care",
+    "address": "709 Mobjack Pl, Newport News, VA 23606",
+    "latitude": 37.0842527,
+    "longitude": -76.47364929999999,
+    "rating": 4.7,
+    "ratingCount": 77,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.citycenterdentalcare.com/",
+    "phoneNumber": "(757) 873-3001",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmk70y9pJIED7pmmi28nsfX9LvVNC7YR3wibZh2_HGbzASuSjP14q7EWBr6SMhMVJz22xNaXamCxy1odZlgK5AXecX4KqFEusQYXCtVI0Jb6vMNxXZNDGWDu3ptR29RdUsK4MV3Yjd2Cu4",
+    "cid": "3333190857486308487",
+    "fid": "0x89b0788df631cae5:0x2e41df6cc50d1487",
+    "placeId": "ChIJ5cox9o14sIkRhxQNxWzfQS4"
+}

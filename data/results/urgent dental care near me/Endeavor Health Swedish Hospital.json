@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Endeavor Health Swedish Hospital",
+    "address": "5140 N California Ave, Chicago, IL 60625",
+    "latitude": 41.975338799999996,
+    "longitude": -87.6993399,
+    "rating": 2.5,
+    "ratingCount": 962,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Hospital",
+        "Wellness center"
+    ],
+    "website": "https://www.endeavorhealth.org/locations/swedish-hospital",
+    "phoneNumber": "(773) 878-8200",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl18vNDfB1YoR3_C8cZvJ7-4Dylaex46sJsLFGKoXWP1flM4z5fEcyIvfALqwF0kq1VUvXTV6FZcAQAD6X87V4JgVC7y2aEyNsP8-JljCBdHMsEfk0s2sjdj7rsnRK9i5TsIFJC",
+    "cid": "11227084122317935294",
+    "fid": "0x880fcdffc8d95271:0x9bce9d868e3052be",
+    "placeId": "ChIJcVLZyP_ND4gRvlIwjoadzps"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Doylestown Family Dentistry",
+    "address": "411 Hyde Park, Doylestown, PA 18902",
+    "latitude": 40.3184475,
+    "longitude": -75.0957261,
+    "rating": 4.8,
+    "ratingCount": 42,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.doylestownfamilydentistry.com/",
+    "phoneNumber": "(215) 345-7700",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnak51qzZyUpSDEkMb1erp86zaiigLsxbv-_9ns4BrSQ2CbBDDwytG3fItCn5RR6jaJtEgQq8frqgUTg8rKXvKt8rIYu7JpIDh76WLtTzzzJLM5qxBGPDMtVnkZidGMl1JfJttCDw",
+    "cid": "2292473851048153017",
+    "fid": "0x89c6a818f5b052cd:0x1fd080d24c98cfb9",
+    "placeId": "ChIJzVKw9RioxokRuc-YTNKA0B8"
+}

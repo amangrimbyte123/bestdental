@@ -1,0 +1,40 @@
+{
+    "position": 19,
+    "title": "UConn Health",
+    "address": "263 Farmington Ave, Farmington, CT 06030",
+    "latitude": 41.731332699999996,
+    "longitude": -72.7911622,
+    "rating": 3.1,
+    "ratingCount": 456,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Anesthesiologist",
+        "Medical Center",
+        "Medical laboratory",
+        "Neurologist",
+        "Oral surgeon",
+        "Orthopedic surgeon",
+        "Prosthodontist",
+        "Pulmonologist",
+        "Radiologist"
+    ],
+    "website": "https://www.uconnhealth.org/",
+    "phoneNumber": "(860) 679-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://health.uconn.edu/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWliallQJKxl8os7lKhxcTUVVoOt4PAdhlvNFLJdcIVQNy1ShlaAkMxtS0Ky4SRnD34NDNJeDlkSLFEVI4u3HQB3cjJc7Qpv_thqqpXuq18gi0oGvi3yr3yC7SxQtqF6-lSByBfK1w",
+    "cid": "14324477966208064652",
+    "fid": "0x89e7addcfd9bae99:0xc6cac4d0e0bddc8c",
+    "placeId": "ChIJma6b_dyt54kRjNy94NDEysY"
+}

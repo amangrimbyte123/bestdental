@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Harbour Dental Care - 103rd Street",
+    "address": "7408 103rd St, Jacksonville, FL 32210",
+    "latitude": 30.2479679,
+    "longitude": -81.76888989999999,
+    "rating": 4.8,
+    "ratingCount": 459,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.harbourdental.care/103rd",
+    "phoneNumber": "(904) 778-0366",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/harbour-dental-care?location_id=10647&rwg_token=AE37R_j_4NU9AQeZ8hOVgJAy4m0CwnSaIdZi7PIv_TmBE7_Dc3uq9ZKCIwux_7Alk7mCEqoBVW2EfXB3kRhaO-wKOFaz1DOoyw%3D%3D",
+        "https://next-web.patientprism.com/schedule/9fb607bb-2d26-4e14-9b5f-7e61c57b628a"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5jOMkecgP9aVaW-FKVWgWkPLAn7NTS6kU3_1LY2QWn9lzJfk8FD7P2omLM6HpvbUopGNcdrd35jyRRamOnjch5eqN0x1PIRyJ_m7R3RgjBOVL0RukDfF4LNfn8lvLhScJIbJZ",
+    "cid": "9771314374517356072",
+    "fid": "0x88e5c748696a372f:0x879aaea729c67628",
+    "placeId": "ChIJLzdqaUjH5YgRKHbGKaeumoc"
+}

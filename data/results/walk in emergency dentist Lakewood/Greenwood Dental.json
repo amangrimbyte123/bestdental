@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Greenwood Dental",
+    "address": "367 W Aurora Rd, Northfield, OH 44067",
+    "latitude": 41.314889199999996,
+    "longitude": -81.5517623,
+    "rating": 5,
+    "ratingCount": 202,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.dangreenwooddental.com/",
+    "phoneNumber": "(330) 467-2522",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dangreenwooddental.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5tmL5wjE7VDh4x7vehsVWvnc60RVJDIKvsNSwigrzoi91vZsHtNCotAuzNMESC_d47RGbp3yNsIVFRAZ45aWVnNinnu4oic61RM9JAmpD5HrNAuFNjbd6BTukesyKsb_akL0",
+    "cid": "15484574405857009995",
+    "fid": "0x8830e05c63f0c9d7:0xd6e442619f36614b",
+    "placeId": "ChIJ18nwY1zgMIgRS2E2n2FC5NY"
+}

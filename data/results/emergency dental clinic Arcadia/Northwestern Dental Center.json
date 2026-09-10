@@ -1,0 +1,39 @@
+{
+    "position": 9,
+    "title": "Northwestern Dental Center",
+    "address": "737 N Michigan Ave #1450, Chicago, IL 60611",
+    "latitude": 41.8961933,
+    "longitude": -87.6238109,
+    "rating": 4.6,
+    "ratingCount": 124,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://northwesterndental.com/",
+    "phoneNumber": "(872) 318-3138",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://northwesterndental.com/contact/?link=booking",
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=354879&rwg_token=AE37R_gHZA9CUPqxxxtDokHCK_8YWz1uINLxBu-tWi4mh7Fzax8xsNANllw6P5-blazRASV5UBh7xzOTUswV3kiyxj9odE-XLw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZcIjqHpAn6CZpzCor6Exu2mO35fYdH5xS4dKryu8bVdRzXV5zoeWV-vQcCyzk3Vy1xnpeOh64SDxuZu6QwPKp4U7awOAaPECwNVJtJ53nRNPWqd-21K80snF5yojxsP750zZYmEshagxQ",
+    "cid": "9776892820824768489",
+    "fid": "0x880e2cad39ceeef9:0x87ae80386853bfe9",
+    "placeId": "ChIJ-e7OOa0sDogR6b9TaDiAroc"
+}

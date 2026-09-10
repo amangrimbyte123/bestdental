@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Elmwood Dental",
+    "address": "7609 W Belmont Ave, Elmwood Park, IL 60707",
+    "latitude": 41.9377949,
+    "longitude": -87.817078,
+    "rating": 4.5,
+    "ratingCount": 219,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://elmwooddentist.com/",
+    "phoneNumber": "(708) 695-5750",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–6:30 PM",
+        "Saturday": "8:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnm5EqIKR0WURxlXqkJL3oD56nx4EwLJ6g7rnvckqDQRNoNDFL3WSoFGQR5ERv75SPZOL9IZwuK8pZ3pxdnWdFq3w3Dii2hYA3zvRbxA7UpqSKdxC4q10_PgoFDr0ElV1yFzU",
+    "cid": "12503753476201322683",
+    "fid": "0x880fcaff930979db:0xad864189f40918bb",
+    "placeId": "ChIJ23kJk__KD4gRuxgJ9IlBhq0"
+}

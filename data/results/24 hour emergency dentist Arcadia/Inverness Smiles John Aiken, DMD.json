@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Inverness Smiles: John Aiken, DMD",
+    "address": "5291 Valleydale Rd Ste 129, Birmingham, AL 35242",
+    "latitude": 33.4136361,
+    "longitude": -86.6994653,
+    "rating": 5,
+    "ratingCount": 397,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://invernesssmiles.com/",
+    "phoneNumber": "(205) 995-3989",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/patient/#/auth/onlineschedule?realm=invernesssmiles&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvBW6WH91sQs6eMsLKGuVutcBqnZKTaxPVGsqNflO_oiJKNKehqk2ia5GR8nhQB7wFFnOscYu1MQPjo5F4K4d2Q5JKfixGc2LXKK-8wsOT4QjAjJ9WleZQFJIalaMgw19XlNEtwDAN-vay",
+    "cid": "12319455825969471923",
+    "fid": "0x88891635a425d12b:0xaaf77fcd6d06e1b3",
+    "placeId": "ChIJK9ElpDUWiYgRs-EGbc1_96o"
+}

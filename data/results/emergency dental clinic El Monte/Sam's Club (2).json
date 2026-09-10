@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Sam's Club",
+    "address": "3200 Ken Bale Blvd, Bowling Green, KY 42103",
+    "latitude": 36.9416084,
+    "longitude": -86.4157257,
+    "rating": 4.4,
+    "ratingCount": 1419,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/4876-bowling-green-ky",
+    "phoneNumber": "(270) 781-7775",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmInoRMJoS-WUZ0oGDn7jU47Mo28ySGN8HnI3isO7tjh9tHoLu8Fga-GWTUQjj0ZQ007Hm8Vad1clDsEUNCFMXflqFLe5xIFInzUwYWBXuNd9ZZeQcFfdrIY59aUdGrJRMT7ok3svbRG2JO",
+    "cid": "7006076707992877735",
+    "fid": "0x8865e62ad5caa51b:0x613a95a5690dbaa7",
+    "placeId": "ChIJG6XK1SrmZYgRp7oNaaWVOmE"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Court of Claims",
+    "address": "630 S College St, Springfield, IL 62704",
+    "latitude": 39.7953125,
+    "longitude": -89.6572516,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Social services organization",
+    "types": [
+        "Social services organization"
+    ],
+    "website": "https://www.ilsos.gov/departments/court_of_claims/home.html",
+    "phoneNumber": "(217) 782-7101",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EeTLa0jhn8vj_cnD2q6QIw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=71.172585&pitch=0&thumbfov=100",
+    "cid": "6353948216094729999",
+    "fid": "0x887539c9e33e0e11:0x582dc23ce58da70f",
+    "placeId": "ChIJEQ4-48k5dYgRD6eN5TzCLVg"
+}

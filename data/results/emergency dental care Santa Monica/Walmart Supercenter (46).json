@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "3755 E Andrew Johnson Hwy, Greeneville, TN 37745",
+    "latitude": 36.187644899999995,
+    "longitude": -82.7594915,
+    "rating": 3.9,
+    "ratingCount": 4734,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/680-greeneville-tn/?veh=seo_loc",
+    "phoneNumber": "(423) 639-8181",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUKwucVCwS7Pp7GNAa6UeYoBgb61C8bKSgkMoqHZv_4d1nrSvrHelXzz2e6LZ80Xs3JRfElGxp3eSyB5yaHvlEEHK3-vINkBf9VkLoIHwWeT78XndaL3H8qLOVshUXyZ6c42Fobg",
+    "cid": "4299569924789539596",
+    "fid": "0x885a4fbcfa12f7ed:0x3bab24110608930c",
+    "placeId": "ChIJ7fcS-rxPWogRDJMIBhEkqzs"
+}

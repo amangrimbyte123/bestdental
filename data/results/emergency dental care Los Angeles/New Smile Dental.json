@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "New Smile Dental",
+    "address": "411 US-46, Dover, NJ 07801",
+    "latitude": 40.8861109,
+    "longitude": -74.5366761,
+    "rating": 4.7,
+    "ratingCount": 159,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.newsmiledentalnj.com/?utm_source=google&utm_medium=google_business_profile&utm_campaign=website_click",
+    "phoneNumber": "(973) 361-4200",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=hUF5XGijkcVjPWbZbVywHA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=301.93066&pitch=0&thumbfov=100",
+    "cid": "4337831224968702830",
+    "fid": "0x89c30a65c56c95ff:0x3c3312842bdb6b6e",
+    "placeId": "ChIJ_5VsxWUKw4kRbmvbK4QSMzw"
+}

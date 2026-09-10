@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Lakewood Family Dental",
+    "address": "2302 S Dixon Rd #125, Kokomo, IN 46902",
+    "latitude": 40.4599064,
+    "longitude": -86.1646263,
+    "rating": 4.7,
+    "ratingCount": 492,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://lakewood-familydental.com/kokomo/",
+    "phoneNumber": "(765) 234-0025",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/lakewood-family-dental-kokomo/g/google-schedule-link?rwg_token=AE37R_iyRWLoAseq6ct3IkKthPEMs27R4cBImSgS1wOl6KpuLXoIJflxYE1ffEhRp4fBgREMOGRN88LeG45IFqJSTgXcTAd6r3nlPrkW56xGAwND20tMuFQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxVx5DdaW6Q7vMTNEk_HbdhQK1LgoBWLQmUb1XdfaqwL1pXdpb1ue88ylA5MvgeK_T8gNce2tNCkAAg-7i-Y5xIgzSSlt4BOFTiPx2vBI2V8M04H5snsuuON8vO7-3uOaKnGy91g",
+    "cid": "1069850523520041762",
+    "fid": "0x881485b9449bef39:0xed8df62012d8322",
+    "placeId": "ChIJOe-bRLmFFIgRIoMtAWLf2A4"
+}

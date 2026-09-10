@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "1st Family Dental-Logan Square",
+    "address": "2511 N Milwaukee Ave, Chicago, IL 60647",
+    "latitude": 41.927102,
+    "longitude": -87.70380399999999,
+    "rating": 4.6,
+    "ratingCount": 309,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://1stfamilydental.com/locations",
+    "phoneNumber": "(773) 772-5555",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal.carestack.com/?dn=1fd&ln=2009/#/online-appointments",
+        "https://onlineappointment.carestack.com/?dn=1fd&ln=2009&rwg_token=AE37R_jAwoqGftsdWS7AEFOcTP8oGwGnxBY5rQ7ARLTPbdOg9ZnRVUI-xJOcVsdNA4MREzxUEX5NgA5nAIBXo6W0QgY-pd4_Cw%3D%3D#/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLkmWeDScncr1xH-WHteoNNtwLUP7FgPX3yASPtcY2PvOdEClyqHaJoUcPwF2PJh1SavAesrA1AScVEY8rRETOYETWd4nXiKC75qIgX9U0HX_Ym_e-T9afyudW57rcY6vPg-Sk",
+    "cid": "5850417871672982380",
+    "fid": "0x880fcd7b3803f2ff:0x5130dc0eb4aa3b6c",
+    "placeId": "ChIJ__IDOHvND4gRbDuqtA7cMFE"
+}

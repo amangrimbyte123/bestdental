@@ -1,0 +1,26 @@
+{
+    "position": 12,
+    "title": "Jefferson County Sheriff's Department",
+    "address": "1150 JA Berry Ln, Madison, IN 47250",
+    "latitude": 38.7865884,
+    "longitude": -85.4130675,
+    "type": "Sheriff's department",
+    "types": [
+        "Sheriff's department"
+    ],
+    "website": "https://jeffersoncounty.in.gov/264/Sheriffs-Office",
+    "phoneNumber": "(812) 265-2648",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3pRtCovi6MScxLMC3UDLUlDAPAEq3ITBiaiMwB_mmFTQnLoZ8_O7HdJpbWPn4Lpdx6_KdzEnb8ws-3iJ7HlwlSAl1WJAr3ZxL9hHWmiEHdf9tnBtxpt4xRDCn92atk1z7FPmgHg",
+    "cid": "13451448422231164963",
+    "fid": "0x886a3b36221f1e57:0xbaad25123993c823",
+    "placeId": "ChIJVx4fIjY7aogRI8iTORIlrbo"
+}

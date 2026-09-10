@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Caring for Miami",
+    "address": "8900 SW 168th St, Miami, FL 33157",
+    "latitude": 25.6135134,
+    "longitude": -80.3381385,
+    "rating": 4.1,
+    "ratingCount": 23,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Mission",
+        "Food bank",
+        "Non-profit organization",
+        "Volunteer organization"
+    ],
+    "website": "http://caringformiami.org/",
+    "phoneNumber": "(786) 430-1051",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlX6advnXi8YYPD7b3YJA1g0NBQ66XJlBp6QIYErE2DQ2pH1Asl6E-fflt_j0KWegESnLK486Kky_cVDENnLLqFTSpdXcCSu6uSHudNmNgnpXkdcB65EZaKGkgKwPRcxq6nyMTG",
+    "cid": "17754955224774792680",
+    "fid": "0x88d9c43ca70efa95:0xf66645b507aad5e8",
+    "placeId": "ChIJlfoOpzzE2YgR6NWqB7VFZvY"
+}

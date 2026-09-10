@@ -1,0 +1,39 @@
+{
+    "position": 1,
+    "title": "Westgate Dental",
+    "address": "Westgate Denal, 2517 Jackson Ave, Ann Arbor, MI 48103",
+    "latitude": 42.2792278,
+    "longitude": -83.78255349999999,
+    "rating": 4.9,
+    "ratingCount": 621,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Sleep clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mywestgatedental.com/",
+    "phoneNumber": "(734) 882-2777",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.mywestgatedental.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCSoG7Y4uVi-OkuGNdK3yDDWDxkj9gkv2be5czy1VephjIW_ubcRrklQOe1e353GsA4zKmcSOA5wFwta8O2KIumanqAdDpHIhcgyVtj7q1mhEwEm69k9EL1VcjnKbUoS-ajNc",
+    "cid": "9555615596078439647",
+    "fid": "0x883cb1c0bad64de5:0x849c5dc1be701cdf",
+    "placeId": "ChIJ5U3WusCxPIgR3xxwvsFdnIQ"
+}

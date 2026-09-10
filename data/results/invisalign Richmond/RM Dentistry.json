@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "RM Dentistry",
+    "address": "9206 Leslie St Unit 6, Richmond Hill, ON L4B 2N8, Canada",
+    "latitude": 43.861481,
+    "longitude": -79.387541,
+    "rating": 4.8,
+    "ratingCount": 246,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://rmdentistry8.ca/",
+    "phoneNumber": "+1 905-597-8885",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllTf4LFO6jD8JBLNxunfeJH5YDvMuKrgZLeuGQeOsFl-fMZvLYbDP5kdKRCDrYtq9eDAgqX-C1vmqfnJx3V4xYIw7sFGFGmarM8R3T5KBHd8cDnCZHETDzbGbDTMWAetji5BVv3Q",
+    "cid": "6968763744773776573",
+    "fid": "0x882b2b2eeb0d5e49:0x60b605b42adca4bd",
+    "placeId": "ChIJSV4N6y4rK4gRvaTcKrQFtmA"
+}

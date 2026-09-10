@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Santa Rosa Veterinary Clinic",
+    "address": "6709 North Ave, Milton, FL 32570",
+    "latitude": 30.637758599999998,
+    "longitude": -87.0426111,
+    "rating": 4.6,
+    "ratingCount": 658,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://santarosavetclinic.com/",
+    "phoneNumber": "(850) 623-2564",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXqYANAj3PTJUQJIR-hMbCrjKuFS92Z-orPyHk1WsGQ04aIT4ZZv2EPauV9l_QhKRJd6SdLpAfywkpmftPPiIYG_sRGuwGQqHI_x9N6RnEkbOzaHa9rQiyxQxEWt5MS0gxLivh7w",
+    "cid": "4617329192100268175",
+    "fid": "0x8890e574ac5b3bfd:0x40140c6fc22d888f",
+    "placeId": "ChIJ_TtbrHTlkIgRj4gtwm8MFEA"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "5700 Bou Ave, Rockville, MD 20852",
+    "latitude": 39.0564445,
+    "longitude": -77.11517719999999,
+    "rating": 3.8,
+    "ratingCount": 907,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/rockville/1854",
+    "phoneNumber": "(301) 945-0018",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMQKkOiZ1yI8r7pOsHi4wz7xzQDwTlNxgNqZKBkKrSWaeP8Yh2gXPQkdpXFcjSuWKb0EqeTJqH3aLPUtQ2Zx-u9PHUgqdsmxYWDoQ-k3nBqG_-uz9NUlDYch1-sGlx8cf5yW1u",
+    "cid": "2971090682641649557",
+    "fid": "0x89b7cc2dfaac1a0f:0x293b6f3bfe540f95",
+    "placeId": "ChIJDxqs-i3Mt4kRlQ9U_jtvOyk"
+}

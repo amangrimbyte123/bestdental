@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Northtown Medical Clinic",
+    "address": "10 Northtown Way #108, North York, ON M2N 7L4, Canada",
+    "latitude": 43.775648,
+    "longitude": -79.4132403,
+    "rating": 4,
+    "ratingCount": 142,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Walk-in clinic"
+    ],
+    "website": "http://www.northtownmedical.ca/",
+    "phoneNumber": "+1 416-270-8781",
+    "openingHours": {
+        "Tuesday": "9 AM–12 PM",
+        "Wednesday": "9 AM–12 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–12 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSpshwUu6qWSxWRLaaPG4HNYrBwV1s3a4euN1f_4CH_EF0rkRL6Bu8nfqvLLRc4cy1wDi7Z7rkTl0e-rj_JPvgeqVx98P5-1Tm9XHJCMe8QGBrBjM1bk5yVjJqJ9VVdIeil6I",
+    "cid": "8063685969026540195",
+    "fid": "0x882b2d12b3b0b8e5:0x6fe7f7aa6420e2a3",
+    "placeId": "ChIJ5biwsxItK4gRo-IgZKr3528"
+}

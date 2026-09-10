@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Sun Rising Dental",
+    "address": "61 Princeton Hightstown Rd #4b, West Windsor Township, NJ 08550",
+    "latitude": 40.314068299999995,
+    "longitude": -74.6185546,
+    "rating": 4.8,
+    "ratingCount": 70,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://sunrisingdental.com/",
+    "phoneNumber": "(609) 799-2580",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkch_1AoKdsBKgf3KmvoKI30Pj1oQWrl6ASjCWb88bRKTQUQoj3mgo3HhGsxVQq4OSUAtW4vWh0aEH3KEY9gFcIoAsk2zuVIYX0Gg_KhNxCbQ8YO7uGWXrEmBPYWWTReQv0lak2Lg",
+    "cid": "13507740378132900141",
+    "fid": "0x89c3e0c71a58f6d9:0xbb75224e8ccfe92d",
+    "placeId": "ChIJ2fZYGsfgw4kRLenPjE4idbs"
+}

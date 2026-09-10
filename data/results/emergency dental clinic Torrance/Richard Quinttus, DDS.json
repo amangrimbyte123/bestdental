@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Richard Quinttus, DDS",
+    "address": "5660 Far Hills Ave, Dayton, OH 45429",
+    "latitude": 39.664311999999995,
+    "longitude": -84.159604,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.rahndentalgroup.com/",
+    "phoneNumber": "(937) 435-0324",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EBeeM3RJay3RCwRwvSr2Kg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=108.105354&pitch=0&thumbfov=100",
+    "cid": "9484309313726568004",
+    "fid": "0x88408f66a6142207:0x839f09122099d644",
+    "placeId": "ChIJByIUpmaPQIgRRNaZIBIJn4M"
+}

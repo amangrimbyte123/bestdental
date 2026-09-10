@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Shoppers Drug Mart",
+    "address": "876 Montréal Rd, Ottawa, ON K1K 4L3, Canada",
+    "latitude": 45.445796,
+    "longitude": -75.630156,
+    "rating": 4.2,
+    "ratingCount": 56,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Beauty supply store",
+        "Cosmetics store",
+        "Drug store",
+        "Gift shop",
+        "Lottery retailer",
+        "Medical supply store",
+        "Travel clinic"
+    ],
+    "website": "https://www.shoppersdrugmart.ca/en/stores/1556-shoppers-drug-mart-montreal-road-pharmacy/?utm_source=G&utm_medium=lpm&utm_campaign=LPM_SDM",
+    "phoneNumber": "+1 613-741-3660",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://shoppersdrugmart.medmeapp.com/1556/schedule?utm_source=google&utm_medium=rwg&global=true&rwg_token=AE37R_hDTf_s8qGCaL_hZiG_BXpyAjsLxpAU3T5Qmnq94lspU8QhlbrK7ogKqtMj0H4s1eWR0aL3WsrWNYJwhOjtjkur8vIm5QhSM29r1MpUL5NKNRScNGc%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjSVfntYHzJuoxOKQEPaN2UCgp0-UbJbEVGLSIXTUnJCMVxMUjxfn0b5Ln5cRYYmydsArKhsuXngKF6qv5kmvn013RKchG1evNlE6hSQUKsUU5zne0TU6wPzOep90M23GWyUub-A",
+    "cid": "2651716930608260495",
+    "fid": "0x4cce0ff8effaaaab:0x24ccca7fbdcb658f",
+    "placeId": "ChIJq6r67_gPzkwRj2XLvX_KzCQ"
+}

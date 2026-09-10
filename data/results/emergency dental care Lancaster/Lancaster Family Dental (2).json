@@ -1,0 +1,40 @@
+{
+    "position": 4,
+    "title": "Lancaster Family Dental",
+    "address": "784 E Main St, Lancaster, OH 43130",
+    "latitude": 39.7131393,
+    "longitude": -82.58604419999999,
+    "rating": 4.8,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lancasterfamilydentist.com/",
+    "phoneNumber": "(740) 422-8088",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://lancasterfamilydentist.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm83xToqbFcHLoT7TErhTUe6jU-QAnLiUtxcn-2GEwSSLycwd0wcBWiGXHgA2QeWTKKmmD0gEja4jg7fu8EArSzDuQOM8hM5EpWGYfE9tnjDXfm5GiOTi1-YNKAS3sbJFYAWaSACL_l1Llk",
+    "cid": "17318310183203908884",
+    "fid": "0x88478b5b190233c9:0xf056ff5af3e62d14",
+    "placeId": "ChIJyTMCGVuLR4gRFC3m81r_VvA"
+}

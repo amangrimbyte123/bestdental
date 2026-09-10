@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "135 Willow Ln, McDonough, GA 30253",
+    "latitude": 33.432891999999995,
+    "longitude": -84.1847228,
+    "rating": 3.8,
+    "ratingCount": 6056,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3201-mcdonough-ga/?veh=seo_loc",
+    "phoneNumber": "(678) 432-2023",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5CWWP_QkR81UBxcqMpVQ7Rm4ei3RrlRQ6BNNCV-B84J3iifSwxVoTcnwCVt3H4XpAUX8XpP7ZLYSHsrLV9ziIMzA1C4eugqG7tCLOYMifUc6chpqWjLS317TdL2j_Y7jBF6Ul",
+    "cid": "2940050829948605991",
+    "fid": "0x88f45bd5ee6438e7:0x28cd28a71cadd627",
+    "placeId": "ChIJ5zhk7tVb9IgRJ9atHKcozSg"
+}

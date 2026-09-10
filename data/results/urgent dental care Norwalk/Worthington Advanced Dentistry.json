@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Worthington Advanced Dentistry",
+    "address": "1305 Post Rd Ste 104, Fairfield, CT 06824",
+    "latitude": 41.1422034,
+    "longitude": -73.2549238,
+    "rating": 5,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drworthington.com/",
+    "phoneNumber": "(203) 256-8073",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://drworthington.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjZzLqZccX8oxDE452dr1-2gA44OQNm8TFB7qX3y1wpf6AWeUHVZSitDFdupYGYj6_h5uhxk_Y2D7rYbnSrmJvFtrlk6BUgr-9d3Ro1y3ifJ7SSQ4ejxtHQRjFVew28VPHHsJP",
+    "cid": "5242695040555908387",
+    "fid": "0x89e810151a46cd53:0x48c1cb5cc6097d23",
+    "placeId": "ChIJU81GGhUQ6IkRI30JxlzLwUg"
+}

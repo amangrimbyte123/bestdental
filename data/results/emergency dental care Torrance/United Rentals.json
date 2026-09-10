@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "United Rentals",
+    "address": "100 First Stamford Pl #700, Stamford, CT 06902",
+    "latitude": 41.0443102,
+    "longitude": -73.5486083,
+    "rating": 3,
+    "ratingCount": 10,
+    "type": "Equipment rental agency",
+    "types": [
+        "Equipment rental agency"
+    ],
+    "website": "http://www.unitedrentals.com/",
+    "phoneNumber": "(844) 873-4948",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljq46UxLWPAviGIcGssqtS2j28EhwI8kR3UJTulFAdfJSA1y_NGacwsshJwCh6QMGbz4CcOSrGJOWBKSYmkEO32MG73Rk1iopvPgtO7dU3JfM-DHM3NzOF5kGhWyIPIqe1yftQ",
+    "cid": "31430434439223041",
+    "fid": "0x89c299d478e45ed3:0x6fa9d047e2d701",
+    "placeId": "ChIJ017keNSZwokRAdfiR9CpbwA"
+}

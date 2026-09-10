@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Harmony Orthodontics",
+    "address": "149 Reinhardt College Pkwy, Canton, GA 30114",
+    "latitude": 34.256842299999995,
+    "longitude": -84.4836626,
+    "rating": 5,
+    "ratingCount": 116,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://harmonyorthostudio.com/",
+    "phoneNumber": "(770) 988-6552",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://harmonyorthostudio.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPETpiTOU-OR9VNno89PJK3aoUDnRbfYfrpBXSb5-Ev71Zz3DMj87YrN5Ffk917Hx7nOR1GjjNbxjQxuMwkwmOfLCjSKE0L81D2ZjjmiavmDkmlMYFkUZIElN0E6NaMjFi31BsVVMMYfE",
+    "cid": "15149199487578753662",
+    "fid": "0x88f5650d5c6bc207:0xd23cc4ab88a94a7e",
+    "placeId": "ChIJB8JrXA1l9YgRfkqpiKvEPNI"
+}

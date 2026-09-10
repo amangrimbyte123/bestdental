@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Joppa Family Dentistry",
+    "address": "700 Falconer Rd, Joppatowne, MD 21085",
+    "latitude": 39.4134096,
+    "longitude": -76.35591459999999,
+    "rating": 5,
+    "ratingCount": 600,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.joppafamilydentistry.com/",
+    "phoneNumber": "(410) 202-8075",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "11 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://joppafamilydentistry.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcRaiMN8kSamGmdSYwdXyR7AQFecj8YSwqzvd4RX7FHbDiksnxeFqOw-mQvjT5p8Mj123t0yvSShljfoDzQwqcQAEkO9QyWxBTIrPByRacQ1gSAC4QZr9L2Pa4or0fcH3wMGUxkA",
+    "cid": "5750168481477917312",
+    "fid": "0x89c7e5d8e6d53a9b:0x4fccb3c4a9237a80",
+    "placeId": "ChIJmzrV5tjlx4kRgHojqcSzzE8"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "William E. Poole, DDS",
+    "address": "21 E Main St, Leola, PA 17540",
+    "latitude": 40.0890427,
+    "longitude": -76.1808379,
+    "rating": 4.8,
+    "ratingCount": 77,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://williampooledds.com/",
+    "phoneNumber": "(717) 656-2586",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://williampooledds.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlccJqAVL4IEKC1vUk2isZlbhcqpvYHTEP5gUVwGcvN3eexsC0nHaqyR6EBQ8xq8hRqUl934mMAD5V31DMCnaBVWc0xHpnH_8NrRUcB0iCx5TGy1LtwgbIjiwYr7CV1rhks368A",
+    "cid": "2467743864884605723",
+    "fid": "0x89c63dd51b55426b:0x223f2ff86f18b31b",
+    "placeId": "ChIJa0JVG9U9xokRG7MYb_gvPyI"
+}

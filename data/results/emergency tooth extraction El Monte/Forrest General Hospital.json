@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Forrest General Hospital",
+    "address": "6051 US 49, Hattiesburg, MS 39401",
+    "latitude": 31.318302799999998,
+    "longitude": -89.32939069999999,
+    "rating": 4.2,
+    "ratingCount": 6066,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.forrestgeneral.org/",
+    "phoneNumber": "(601) 288-7000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEkqmsDxctoukPVVC2Lmmm7b-RWzwt5KVkNRHdnOj6j6SVA_9k_R2hKtM--ra8O30qD3zLlaz16YiXrnhNcvAQEjKCI2XrffgZGzCIMXj80YohNC8NfyQrLaxjN9QVJAAu6gaU",
+    "cid": "12055433216854901724",
+    "fid": "0x889cde9b3ac07293:0xa74d80a36814c3dc",
+    "placeId": "ChIJk3LAOpvenIgR3MMUaKOATac"
+}

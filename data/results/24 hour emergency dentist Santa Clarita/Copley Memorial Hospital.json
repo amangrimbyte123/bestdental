@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Copley Memorial Hospital",
+    "address": "2000 Ogden Ave, Aurora, IL 60504",
+    "latitude": 41.7294968,
+    "longitude": -88.269583,
+    "rating": 3.4,
+    "ratingCount": 36,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "General hospital"
+    ],
+    "website": "https://www.rush.edu/locations/rush-copley-medical-center",
+    "phoneNumber": "(630) 978-6200",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcq94IbPkUbujncxPu-XtFPolsn6Jxl_nm2DmxVkrnH3PGo9SXOWLBMo3PPZHRI3rWsBm9VWDavecbeTrkiprUrIG3pvy__o7oEizLJeVJKbeHalaVDpIuRSus1T7WW8K0H9Wz",
+    "cid": "540688391701447691",
+    "fid": "0x880ef986c852f6e3:0x780e93a418ac40b",
+    "placeId": "ChIJ4_ZSyIb5DogRC8SKQTrpgAc"
+}

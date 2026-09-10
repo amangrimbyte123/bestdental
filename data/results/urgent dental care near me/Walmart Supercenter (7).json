@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1923 E Kearney St, Springfield, MO 65803",
+    "latitude": 37.241656899999995,
+    "longitude": -93.2588341,
+    "rating": 3.8,
+    "ratingCount": 8550,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/138-springfield-mo/?veh=seo_loc",
+    "phoneNumber": "(417) 865-4545",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmpa3VcMUoZl2ejL6umz3B8WaxwyrTtg4bjMSI5tPn-iFYCl2tY3H5zNVvw95f4DeQ7ojZiJXoZary3QIBiE7e6n72K5nZ38RNpn4AqLDCrmIl9mu0icS30IaT_OwfP-qetG11",
+    "cid": "16335445909726278145",
+    "fid": "0x87cf7d4d17ad7a05:0xe2b3298188d7b201",
+    "placeId": "ChIJBXqtF019z4cRAbLXiIEps-I"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Skyline Dental",
+    "address": "223 Mountain Ave, Springfield, NJ 07081",
+    "latitude": 40.7044668,
+    "longitude": -74.3171725,
+    "rating": 4.8,
+    "ratingCount": 660,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.sdentalnj.com/",
+    "phoneNumber": "(973) 963-8181",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/skyline-dental-springfield/g/google-schedule-link?rwg_token=AE37R_h_98ZIZ4Xvfb_cUQBIFCHmxmH-HnF4SKiLCm0T3HPKs_Zxhv6vUBJ1TJMJzKtF9kkEeNT5stQJ_x_Qg-8fttq-6NjuSUb5I6c0qQjsn5YbbNj1I0U%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlG0_oLRdT-BwCAySEv2iFtfHypqn76LHmqmRx7kXub4sScF-jXl_75YbT9NZ8kEws8VML4gaR6VpV2jOmSuMGTzebljSn7sevxh3Wz4lZCVJwFu4ZxZwVqnroaGX7Q_95ZwXQ",
+    "cid": "98931247999423681",
+    "fid": "0x89c3af84328af691:0x15f7972263114c1",
+    "placeId": "ChIJkfaKMoSvw4kRwRQxJnJ5XwE"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Smile Logic Orthodontics",
+    "address": "346 Georges Rd, Dayton, NJ 08810",
+    "latitude": 40.374627,
+    "longitude": -74.511242,
+    "rating": 5,
+    "ratingCount": 151,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.smilelogicortho.com/",
+    "phoneNumber": "(732) 274-2211",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilelogicortho.com/book-braces-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVS_WHrDR_x40ENC6pj3gBqVikDI4t2nQ-WEaQh2SwSxqMQ7rb_12k5Jbw4GeznkE9xoGFfySuJEx1HTcLvaN6pBzwGb0T9yBa5RGcfHH2RSL2kegSoU97X_tVP6-ghKSCSX9tlg",
+    "cid": "12921633818923215263",
+    "fid": "0x89c3dcbd2b791351:0xb352dd7f1e97a99f",
+    "placeId": "ChIJURN5K73cw4kRn6mXHn_dUrM"
+}

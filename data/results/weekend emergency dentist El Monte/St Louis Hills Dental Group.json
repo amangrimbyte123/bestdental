@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "St Louis Hills Dental Group",
+    "address": "6979 Chippewa St, St. Louis, MO 63109",
+    "latitude": 38.5879882,
+    "longitude": -90.3118039,
+    "rating": 4.7,
+    "ratingCount": 485,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Denture care center"
+    ],
+    "website": "https://www.stlouishillsdental.com/",
+    "phoneNumber": "(314) 644-0440",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=8209&elid=8000000001006&rwg_token=AE37R_j5r2C_vJZ8jEeKn8dBS8rplSWSPDxewOOQjMiLhD22eOHEHTI-ZVI2oNV0n7EAThRRNuoiN2R_hGLzaUnamUa_NfCoew%3D%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bRlGqI9vpmVYdJIfz2_MHw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=339.92444&pitch=0&thumbfov=100",
+    "cid": "15092918599476840395",
+    "fid": "0x87d8ca131b6e2275:0xd174d18021b407cb",
+    "placeId": "ChIJdSJuGxPK2IcRywe0IYDRdNE"
+}

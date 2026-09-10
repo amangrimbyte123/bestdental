@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Gentle Dental Care",
+    "address": "208 N Columbus St, Lancaster, OH 43130",
+    "latitude": 39.7154363,
+    "longitude": -82.60431299999999,
+    "rating": 4.9,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Plastic surgery clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.gdc-lancaster.com/",
+    "phoneNumber": "(740) 653-8671",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkeKmGqM_4bI5cdTBjDGS-Ejf-CpppcfZMIE74CxTLGl2-ouupv5WN2MyhV4BY0hE3jEIHpqG2LHozXNs3iFPFE-RmpipdT7PMN-9df3PV6AUd5WSKun2gn_6OOYGYXRjcaJs",
+    "cid": "2101938627040836317",
+    "fid": "0x88478af7f1242d7b:0x1d2b960b7470fadd",
+    "placeId": "ChIJey0k8feKR4gR3fpwdAuWKx0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Pilsen Dental",
+    "address": "1726 W 18th St, Chicago, IL 60608",
+    "latitude": 41.8579045,
+    "longitude": -87.6697676,
+    "rating": 4.4,
+    "ratingCount": 70,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.pilsendentalcenter.com/",
+    "phoneNumber": "(312) 733-7454",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnB-tGheFVZdXG3aPkIxFNM_GRYb0Cs3WGaalcsKJMI8wYxuZ5GTF1_KaOcLQ4p_5H-hR4ZwAqWj-bvPG51kCHiao9vIGtMzUlAWjOcX-1PLwefUrj-EQn2YYtZynxZwQ6ukvry",
+    "cid": "14715029349127929018",
+    "fid": "0x880e2d07dcdb3797:0xcc36493abe37bcba",
+    "placeId": "ChIJlzfb3ActDogRurw3vjpJNsw"
+}

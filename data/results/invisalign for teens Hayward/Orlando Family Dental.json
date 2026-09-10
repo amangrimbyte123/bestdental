@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Orlando Family Dental",
+    "address": "3300 S Hiawassee Rd Ste 101, Orlando, FL 32835",
+    "latitude": 28.506869,
+    "longitude": -81.4858409,
+    "rating": 4.7,
+    "ratingCount": 237,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "website": "http://www.orlandofamilydental.com/",
+    "phoneNumber": "(407) 295-9096",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–1 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://api.leadconnectorhq.com/widget/group/H0eVYOR7tyFH8rtYr87y?rwg_token=AE37R_gHREuIEU4zgpbpSQXQH2B_vVyQ4SdjFiTEIlevqJHXY2zyCQX1_UX30lJHBsRaqvYn8HSHVPKcbT_AQX3x60gv_a1TAw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAh1T9oM_WrMsctOTdaX-Dx8v-7lax-7SzDRBuRTykYZqiQPtI_prx5a7niHkSkr0mNEP_qrwn_bsaHCKb1KID8VGRdmFqfxeqExiQrwt_BniomP3mJr5o8CvIKgUBV57ap1a21A",
+    "cid": "4644046289289526839",
+    "fid": "0x88e778cef1877655:0x4072f77eb192be37",
+    "placeId": "ChIJVXaH8c5454gRN76SsX73ckA"
+}

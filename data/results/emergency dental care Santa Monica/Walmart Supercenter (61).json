@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1310 Preacher Roe Blvd, West Plains, MO 65775",
+    "latitude": 36.714442999999996,
+    "longitude": -91.8705562,
+    "rating": 3.8,
+    "ratingCount": 3494,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/15-west-plains-mo/?veh=seo_loc",
+    "phoneNumber": "(417) 257-2800",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmY3l-cRT5uwFoeQcvlPxb1F7oqfjrJtTK6_L_OrBoxWUkRC_Kokj87epfnvaa2vVWds-SfHgkrYtQ_NvnqWkePVTwNu9LP4cNeg0fbnvBuTz5OSbbRMk_vUr8MjGAZabI94UbEEQ",
+    "cid": "8213279647368440614",
+    "fid": "0x87d056f9b86f4915:0x71fb6e52ce576b26",
+    "placeId": "ChIJFUlvuPlW0IcRJmtXzlJu-3E"
+}

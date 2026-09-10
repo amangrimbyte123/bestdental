@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Feldman Dentistry",
+    "address": "4707 Connecticut Ave NW APT 108, Washington, DC 20008",
+    "latitude": 38.9517156,
+    "longitude": -77.0673809,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.feldmandentistry.com/",
+    "phoneNumber": "(202) 362-8412",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.feldmandentistry.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZFbMJabu0MiFcrOZe2PIfp3eoRvW-9-JWm1lNvp4L60qlxVwzTp7HWeyweyLlc4ACCMS9uxZ7FKe9u3Jl6Xiyq4fRS635fX_ErKmblIyvndOZ8Rqr-UM6hoQTNTfudvipZjcWtQ",
+    "cid": "723693000482922743",
+    "fid": "0x89b7c9b7f618dafd:0xa0b12f31c38a0f7",
+    "placeId": "ChIJ_doY9rfJt4kR96A4HPMSCwo"
+}

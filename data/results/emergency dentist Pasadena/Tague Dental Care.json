@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Tague Dental Care",
+    "address": "3325 66th St N, St. Petersburg, FL 33710",
+    "latitude": 27.8021522,
+    "longitude": -82.72802039999999,
+    "rating": 5,
+    "ratingCount": 140,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://taguedentalcare.com/",
+    "phoneNumber": "(727) 381-3535",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFQCZrXRh-6ka8G92x6O8uGV5m4aDtmRBPWhhuso_4JcHe21jU93p1n8ADebu4rbNIZNsizqDYz3LXtUFPhD8kmFF1kqM4DlMn4tFHwO4g_BwAdhDpp7kdKALu1OirobfKoNsihFazcupr",
+    "cid": "12587231396874346926",
+    "fid": "0x88c2e32eb3e4aa51:0xaeaed443f456e1ae",
+    "placeId": "ChIJUarksy7jwogRruFW9EPUrq4"
+}

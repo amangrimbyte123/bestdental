@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Garden Spot Dental Care",
+    "address": "101 W Main St, New Holland, PA 17557",
+    "latitude": 40.1025286,
+    "longitude": -76.0897133,
+    "rating": 4.9,
+    "ratingCount": 569,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://gardenspotdentalcare.com/",
+    "phoneNumber": "(717) 354-3200",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://forms.office.com/r/WSsUhb4jYS?rwg_token=AE37R_hSFvHcXiiTVotc9I4iRbRI-qlN5JjnYST2u986nNkl3mvruQDSEJo0pZL_Crale4miifizuQDAfTlsjN1LazhGC2Eb_w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvlhOugubGCEU_nZtbKCZV0Dt0vwmdhFseaunqIsZhstC3Y5mfgzsUyfn1sMZ2-IUm_O8GRjMvM3F9NS-rvA4i-_0ECao0DTVB3lbLiT-wJAse8Uh2Ue7poH_ebVg_Yer3kfk",
+    "cid": "14293273029641729805",
+    "fid": "0x89c6401c1deaa781:0xc65be8176977770d",
+    "placeId": "ChIJgafqHRxAxokRDXd3aRfoW8Y"
+}

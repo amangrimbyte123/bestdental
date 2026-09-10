@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Advanced Dentistry of New Canaan",
+    "address": "208 South Ave #5812, New Canaan, CT 06840",
+    "latitude": 41.1400019,
+    "longitude": -73.49052379999999,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.newcanaanctdental.com/",
+    "phoneNumber": "(203) 966-5944",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "7:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.newcanaanctdental.com/contact-us/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8poFGMidu6HUyPr8XHxGH7AfYeATcg62kTVFk5lwe9hw5uMFKo_0jGM3t91uVwbqGSR4y3mSfucW3Ptrnb_a3UgVB4V5Th2YTxKpN5YVGWenEOJQH7af7QEh8n1k22XQY4qA",
+    "cid": "9247116024328032654",
+    "fid": "0x89c2a7736f213cfd:0x80545b07e2e5118e",
+    "placeId": "ChIJ_Twhb3OnwokRjhHl4gdbVIA"
+}

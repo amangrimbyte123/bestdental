@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "5401 W Broad St, Richmond, VA 23230",
+    "latitude": 37.5867413,
+    "longitude": -77.50084439999999,
+    "rating": 4.1,
+    "ratingCount": 608,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/richmond-central/1018",
+    "phoneNumber": "(804) 285-3492",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnd-2kevrezeHC7ROQZKRDZ6IenGamLr3OvVRidGuwN2mSE-GSQ-taNaa-72vcIgkDFBf1NydNdvdMP-0DhZwAUyQqdW8WI22Tr1OsWzKjJODMcTl1fgLsVX5rtK3ehLrcwvf7l",
+    "cid": "8108509707039299945",
+    "fid": "0x89b11469d0e2166f:0x7087369e29e25969",
+    "placeId": "ChIJbxbi0GkUsYkRaVniKZ42h3A"
+}

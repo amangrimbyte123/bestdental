@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Moore P Michael DDS",
+    "address": "2232 St Clair Ave, East Liverpool, OH 43920",
+    "latitude": 40.640434,
+    "longitude": -80.5736347,
+    "rating": 4.9,
+    "ratingCount": 37,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.smilesbymoore.com/",
+    "phoneNumber": "(330) 385-0717",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=C8KZAqmkTEqRmjkMjda_bQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=73.36451&pitch=0&thumbfov=100",
+    "cid": "6645809316095128234",
+    "fid": "0x883416c45b8b08c7:0x5c3aa85caad4f2aa",
+    "placeId": "ChIJxwiLW8QWNIgRqvLUqlyoOlw"
+}

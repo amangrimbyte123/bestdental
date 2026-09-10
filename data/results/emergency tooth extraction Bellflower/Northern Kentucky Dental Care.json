@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Northern Kentucky Dental Care",
+    "address": "2710 Alexandria Pike, Highland Heights, KY 41076",
+    "latitude": 39.033011699999996,
+    "longitude": -84.4522314,
+    "rating": 4.9,
+    "ratingCount": 1170,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.northernkentuckydentalcare.com/",
+    "phoneNumber": "(859) 781-3090",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.northernkentuckydentalcare.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXFX4jJzYTmRX0arHrUPyDiciC5IJx-SW879mlFpTR9MBO_7YfR_4R4dFY4XtDkGw8BcyacWAuZKCwcFDRGIM7TBNIEEl-LvhnMxMJaD91P5LciP2BNX8B7G-GIy4YVykuRTMdZX858ls6",
+    "cid": "14658979714147757106",
+    "fid": "0x8841b02d35f459b7:0xcb6f2862276f2c32",
+    "placeId": "ChIJt1n0NS2wQYgRMixvJ2Iob8s"
+}

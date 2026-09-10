@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Athens Dental Associates",
+    "address": "1020 Hawthorne Ave, Athens, GA 30606",
+    "latitude": 33.970292199999996,
+    "longitude": -83.41241219999999,
+    "rating": 4.9,
+    "ratingCount": 483,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.athensdentalassociates.com/",
+    "phoneNumber": "(706) 549-1370",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/athensdentalassociates/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBwoI4_W4CyzuiBG9ZJJ49_DsZ1TZ_B6b_lr6eGli5dNs5Qh4pdOxs-q5xEhuVJkB4eu1l2PxJX9W-Bnz7Nho8t-ny-o00-1ByFO20D25NHqCtUQP412-nXwJqEbiwyM5FpxZr",
+    "cid": "5891706120759331704",
+    "fid": "0x88f66d4fb81fce27:0x51c38b8050dacb78",
+    "placeId": "ChIJJ84fuE9t9ogReMvaUICLw1E"
+}

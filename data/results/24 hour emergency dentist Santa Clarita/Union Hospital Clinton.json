@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Union Hospital Clinton",
+    "address": "801 S Main St, Clinton, IN 47842",
+    "latitude": 39.6529769,
+    "longitude": -87.3990712,
+    "rating": 2.9,
+    "ratingCount": 69,
+    "type": "Doctor",
+    "types": [
+        "Doctor",
+        "Hospital",
+        "General hospital"
+    ],
+    "website": "http://www.myunionhealth.org/",
+    "phoneNumber": "(765) 832-1234",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnnnbQXD1IguPx_jilIyUlmX30YnUC7EgVLfg4Jt32wkRjducizU4V8MonGMhzNoYtZuEW9-GepkF0bSKP7PP8c4fNNw82tPcSIjY0vNRfwimbJZfPwf2SPrDCQqDyQeQkqaOsK_Q",
+    "cid": "2577772125430679527",
+    "fid": "0x886d5d3d20e1751f:0x23c61617283307e7",
+    "placeId": "ChIJH3XhID1dbYgR5wczKBcWxiM"
+}

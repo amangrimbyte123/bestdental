@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Centro Médico Bonanza - San José",
+    "address": "Detrás del Banco Central, diagonal a Correos de Costa Rica, en el Edificio Trifami, 5to Piso, Oficina 507. Saliendo del ascensor a mano izquierda San José, San José Province, Centro, 10000, Costa Rica",
+    "latitude": 9.934785399999999,
+    "longitude": -84.0797073,
+    "rating": 4.9,
+    "ratingCount": 105,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Family practice physician",
+        "Gynecologist",
+        "Laboratory",
+        "Medical Center",
+        "Orthodontist",
+        "Physical therapist",
+        "Radiologist",
+        "Teeth whitening service"
+    ],
+    "website": "https://centrosmedicosbonanzacr.com/",
+    "phoneNumber": "+506 4001 6479",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlte6oWP99r2NxBbpJKQzXg6YaAWTfiHlJE6_IpvODmqdd5taK8lgulj-d7dMmDWpqQhA8YtMlFiLty01xw0Ydy2uSrurkY8w2KXz4B5X1avrxkFNn-Zh1ad40Ou5hI635TechGpVo-enU",
+    "cid": "13675524766115858730",
+    "fid": "0x8fa0e3d5cb2037b7:0xbdc939519964892a",
+    "placeId": "ChIJtzcgy9XjoI8RKolkmVE5yb0"
+}

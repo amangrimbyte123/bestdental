@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "1 Teterboro Landing Dr, Teterboro, NJ 07608",
+    "latitude": 40.8624557,
+    "longitude": -74.062508,
+    "rating": 4.2,
+    "ratingCount": 14643,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3159-teterboro-nj/?veh=seo_loc",
+    "phoneNumber": "(201) 375-4002",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktgtMg_WDDfhMYEi-cMu2-68fuP73oT494Q0sDv_x1ziWZKFV9ljGKR0CEz_TpEkJft9lo6c9FZYNcT2pRO7QAwdsxx3dm82HN00_Rq8JqbHu1j7uYNHN5D90de3Z4rtI3Zzmp",
+    "cid": "4319525017508186534",
+    "fid": "0x89c2f9beacbb0167:0x3bf2091e1afd09a6",
+    "placeId": "ChIJZwG7rL75wokRpgn9Gh4J8js"
+}

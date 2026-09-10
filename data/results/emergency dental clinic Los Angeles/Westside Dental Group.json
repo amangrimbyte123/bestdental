@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "Westside Dental Group",
+    "address": "4001 MacArthur Blvd, New Orleans, LA 70114",
+    "latitude": 29.924202899999997,
+    "longitude": -90.0149809,
+    "rating": 4.9,
+    "ratingCount": 239,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://westsidedentalgroup.com/",
+    "phoneNumber": "(504) 368-7000",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn30u6Pq4LKiwhS4WrNMeQ57XmOg0P1zEsoSOEjW-qTx0mBfq58X2SUCvLWq3f105xhsLVMJvqY6itX8fjmJNnaNCsvko40uJWdwM5CofIFFYLw8lnwz8cttgqao_keEysjWiA",
+    "cid": "6108955980101241044",
+    "fid": "0x8620a774377ba403:0x54c75f18e66ec8d4",
+    "placeId": "ChIJA6R7N3SnIIYR1Mhu5hhfx1Q"
+}

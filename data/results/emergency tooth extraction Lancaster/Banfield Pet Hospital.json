@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Banfield Pet Hospital",
+    "address": "1700 Fruitville Pike Ste K, Lancaster, PA 17601",
+    "latitude": 40.0693518,
+    "longitude": -76.3187787,
+    "rating": 4.3,
+    "ratingCount": 338,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "https://www.banfield.com/locations/veterinarians/pa/lancaster/lnr?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local",
+    "phoneNumber": "(717) 481-2977",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "7 AM–5 PM",
+        "Sunday": "9:30 AM–4 PM",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.banfield.com/visit-information/schedule-appointment/guest?hospitalId=392?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm98GSPFtR6_K-QetBqzaA2nSA8t3FcsuFpKIapjDugvSgk-Kmo7Kmbk6wV2Qr41eaa4Ao2Li2r-Il5STkA_VVbts5mUZt8U6y6bp8hFTzZuEZFII8mdtL0Mm_gg3geNyg5354o3VbWtLw",
+    "cid": "4032909189630590373",
+    "fid": "0x89c62381bcfdfed5:0x37f7c58a6b56fda5",
+    "placeId": "ChIJ1f79vIEjxokRpf1Wa4rF9zc"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Mountain Orthodontics",
+    "address": "426 Cleveland St Suite 2, Blairsville, GA 30512",
+    "latitude": 34.8701461,
+    "longitude": -83.9547216,
+    "rating": 5,
+    "ratingCount": 93,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.mtnortho.com/",
+    "phoneNumber": "(706) 745-5090",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.mtnortho.com/contact/complimentary-orthodontic-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleURd_0INZNyAeyPx9LilHfmCQcZ_oPi5_1ZYVRKf45SWH1JZiXfmw6KV2syiQChsJ7IcLMNInEDE0AwYWtKZXCxzWlbVBT6kCQr1CvdaY58yqUpVZVwjPuPuTjipto4LkmrkcBw",
+    "cid": "8988941478109424433",
+    "fid": "0x885f178901a41b89:0x7cbf22a61d7cab31",
+    "placeId": "ChIJiRukAYkXX4gRMat8HaYiv3w"
+}

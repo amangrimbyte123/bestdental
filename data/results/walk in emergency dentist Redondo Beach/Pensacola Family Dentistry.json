@@ -1,0 +1,26 @@
+{
+    "position": 5,
+    "title": "Pensacola Family Dentistry",
+    "latitude": 30.530469,
+    "longitude": -87.362599,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "phoneNumber": "(850) 477-7574",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "13798930132092239637",
+    "fid": "0xc5b5bc84aa1127:0xbf7fa5d863cabf15",
+    "placeId": "ChIJJxGqhLy1xQARFb_KY9ilf78"
+}

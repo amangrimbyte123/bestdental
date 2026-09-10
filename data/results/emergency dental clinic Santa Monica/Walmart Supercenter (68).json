@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1010 MS-12, Starkville, MS 39759",
+    "latitude": 33.4447031,
+    "longitude": -88.85117869999999,
+    "rating": 3.9,
+    "ratingCount": 2734,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/112-starkville-ms/?veh=seo_loc",
+    "phoneNumber": "(662) 324-0374",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNTPXSH8qT4l2ZBRGFISGGx_lmL9npKWpas3gh4bFyvSLCl8EiNmBYAYRTcOg_mcsa3yBJby7SbqeO2ArVMZ0CxQOTNSaUqjPyVQ7ow5d7qUr_9bqjYiWEbhq4bJ5KgKdriRbd",
+    "cid": "12832983116870338412",
+    "fid": "0x888135f1a31f6d23:0xb217ea2719a4476c",
+    "placeId": "ChIJI20fo_E1gYgRbEekGSfqF7I"
+}

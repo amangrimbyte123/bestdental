@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "2241 Rockford St, Mt Airy, NC 27030",
+    "latitude": 36.4718464,
+    "longitude": -80.6186422,
+    "rating": 3.9,
+    "ratingCount": 4117,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1039-mount-airy-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 719-2300",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkt_-yPUhZ7bDmoAecYB0xEVoq39udtWIx0tsLei2fGD2q6jKwGX2r09FPq8hfMktpidGx6ioDJisSfkESFNO8_UebG5O8j8RTxwSWxRPH6maJU_FdhftQ3btDRpcf7HFjPCNkn",
+    "cid": "13672840801442462462",
+    "fid": "0x88523b39863e91d3:0xbdbfb0446071fafe",
+    "placeId": "ChIJ05E-hjk7UogR_vpxYESwv70"
+}

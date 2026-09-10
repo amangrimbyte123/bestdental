@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Holland Hospital",
+    "address": "602 Michigan Ave, Holland, MI 49423",
+    "latitude": 42.7751504,
+    "longitude": -86.1143512,
+    "rating": 4.6,
+    "ratingCount": 1646,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Emergency care service",
+        "Emergency room",
+        "General hospital",
+        "Intensivist",
+        "Internist",
+        "Podiatrist",
+        "Psychiatrist",
+        "Social worker",
+        "Surgeon"
+    ],
+    "website": "https://www.hollandhospital.org/hh/home.aspx",
+    "phoneNumber": "(616) 392-5141",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqxOQvTc2ZpF9PJX2xP9-883zJ64OooldVr2RfENAWQjP7xXF4KHdXfVW75-KWjbas636Uqs-aGPNSANlUEsoWwK9FouspUJYwPYwCK8WMyo_fbkBRzEMq0VACv75rlu447ycgZg",
+    "cid": "4107076154216109520",
+    "fid": "0x8819f294b600e4f1:0x38ff4400858755d0",
+    "placeId": "ChIJ8eQAtpTyGYgR0FWHhQBE_zg"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Robinwood Smiles",
+    "address": "11110 Medical Campus Rd #148, Hagerstown, MD 21742",
+    "latitude": 39.6221208,
+    "longitude": -77.6838717,
+    "rating": 5,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.robinwoodsmiles.com/",
+    "phoneNumber": "(240) 313-9660",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.robinwoodsmiles.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkP6gMHkh0fbWjdgcQ0mfhY-hp84WgiLV0z8kjgkcJeDSx6bDCMbWiG57TBUkrYZ4o11jd94VM_caWsjslxSWmeqBEa0hHkdCfcwBZ7DvpHMZcT9M1aDkAOZTXaR-MLSfxHFScWO91Nrl0V",
+    "cid": "11091143964543652995",
+    "fid": "0x89c9edb641d92dab:0x99eba8ac1f579483",
+    "placeId": "ChIJqy3ZQbbtyYkRg5RXH6yo65k"
+}

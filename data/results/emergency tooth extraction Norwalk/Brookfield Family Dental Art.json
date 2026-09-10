@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Brookfield Family Dental Art",
+    "address": "533 Federal Rd, Brookfield, CT 06804",
+    "latitude": 41.4634406,
+    "longitude": -73.4085133,
+    "rating": 4.8,
+    "ratingCount": 254,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.brookfieldfamilydentaloffice.com/",
+    "phoneNumber": "(203) 740-1014",
+    "openingHours": {
+        "Tuesday": "9 AM–1 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "9 AM–1 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.brookfieldfamilydentaloffice.com/",
+        "https://www.brookfieldfamilydentalart.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkBwCLHcEsl1wBI3_Nbc08XwslL5V2KJraUDMuIu7MTjjy8ws2CAXeCr1PqbCTbkw6yZZF5PIlHBBldE906RDJt1IprnE5LgFOBYmG-WvR-oG2AP_E-kWhJTTl1zEhmX88dnGa",
+    "cid": "1524659253620813033",
+    "fid": "0x89e7f90ee50665e7:0x1528ad835f94ace9",
+    "placeId": "ChIJ52UG5Q7554kR6ayUX4OtKBU"
+}

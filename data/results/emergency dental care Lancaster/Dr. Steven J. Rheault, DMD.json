@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Dr. Steven J. Rheault, DMD",
+    "address": "951 Rohrerstown Rd, Lancaster, PA 17601",
+    "latitude": 40.0593448,
+    "longitude": -76.3583593,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(717) 394-9231",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bLknT0xsjyCmNcqGs9PJ7Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=22.01455&pitch=0&thumbfov=100",
+    "cid": "1353126372805175431",
+    "fid": "0x89c62403448b7b2b:0x12c745445343e887",
+    "placeId": "ChIJK3uLRAMkxokRh-hDU0RFxxI"
+}

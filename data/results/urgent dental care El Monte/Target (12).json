@@ -1,0 +1,38 @@
+{
+    "position": 10,
+    "title": "Target",
+    "address": "9841 Northlake Centre Pkwy, Charlotte, NC 28216, United States",
+    "latitude": 35.3501319,
+    "longitude": -80.859703,
+    "rating": 4,
+    "ratingCount": 1120,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby shop",
+        "Clothing Shop",
+        "Electronics Retail and Repair Shop",
+        "Home Furniture Shop",
+        "Homewares Shop",
+        "Office supplies shop",
+        "Outdoor furniture shop",
+        "Shoe Shop",
+        "Toy Shop"
+    ],
+    "website": "https://www.target.com/sl/charlotte-north/2080",
+    "phoneNumber": "+1 704-526-3648",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 am–10 pm",
+        "Wednesday": "7 am–10 pm",
+        "Thursday": "7 am–10 pm",
+        "Friday": "7 am–10 pm",
+        "Saturday": "7 am–10 pm",
+        "Sunday": "7 am–10 pm",
+        "Monday": "7 am–10 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxX6USm_y9boVlEcMavJ4fGjjMWnY2nJSpBNaA_B9NWZLXDyACCt8C1tNgkluoS7dPC413O4I8SW6zI1CQ6sQfLTtRdqyH4wZAtaK9l-Na8mdv8-94tdZROo7jUfgxS038IQhI",
+    "cid": "5058957438069124228",
+    "fid": "0x8856a6ff465fbd7d:0x463506fc85ee2c84",
+    "placeId": "ChIJfb1fRv-mVogRhCzuhfwGNUY"
+}

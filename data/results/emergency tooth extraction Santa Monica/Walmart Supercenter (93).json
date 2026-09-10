@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2111 N Jackson St, Tullahoma, TN 37388",
+    "latitude": 35.3897784,
+    "longitude": -86.2398279,
+    "rating": 3.9,
+    "ratingCount": 2705,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/667-tullahoma-tn/?veh=seo_loc",
+    "phoneNumber": "(931) 455-1382",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvXxBcNbySaqoGZdDlDbqLIyrZOxHavPrvmaeYMw0GZYjcngxfY4qvobCPHvFxt4cNbp8eNcVJga7gsWTK3TzhcjpsLydc7mxaKBylP4P381n2smhJp3EAF6FG4tFweTtazxzt",
+    "cid": "16142750086581378470",
+    "fid": "0x88616268f843acc1:0xe00691ad0096dda6",
+    "placeId": "ChIJwaxD-GhiYYgRpt2WAK2RBuA"
+}

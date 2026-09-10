@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Dorsey Peter DDS",
+    "address": "3447 5th Ave, Lake Charles, LA 70607",
+    "latitude": 30.194948099999998,
+    "longitude": -93.1888685,
+    "rating": 3.9,
+    "ratingCount": 39,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(337) 478-2014",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFlzKk5st9v9kzD7p6MBV1cIq5mnK1eW6rQQJ4n8ltyKBKgPMc_EfmtGpxTkAmtC790YM55dtWIFIy8sSwzEAisBGXotg2VcGyQJ4ECqK17LOZOrFmjzybxEqZHtXSLmfCkOmV",
+    "cid": "15405379930617530534",
+    "fid": "0x863b86b9f1c250a9:0xd5cae76cfa63c8a6",
+    "placeId": "ChIJqVDC8bmGO4YRpshj-mznytU"
+}

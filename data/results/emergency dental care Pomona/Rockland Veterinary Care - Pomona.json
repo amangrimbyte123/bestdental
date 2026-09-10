@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Rockland Veterinary Care - Pomona",
+    "address": "1545 US-202, Pomona, NY 10970",
+    "latitude": 41.182062099999996,
+    "longitude": -74.04968079999999,
+    "rating": 4.7,
+    "ratingCount": 279,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://rocklandvet.com/",
+    "phoneNumber": "(845) 354-1800",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://rocklandvet.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaGmrYPI4Cm7e0LHZeNOEgvs0H5T3czMepkeXjC0rGlLvhBeaIGIqRFwO6yc91ZO_0WdiA3rwBmOkHSkhFpUxV4K_NyhVJvH2-NP0TvW1Xg3WHAoI9aYqm3fcjNCx4K0Qi_q4",
+    "cid": "598021830194229808",
+    "fid": "0x89c2dcbe91ab0523:0x84c99afa4a7f230",
+    "placeId": "ChIJIwWrkb7cwokRMPKnpK-ZTAg"
+}

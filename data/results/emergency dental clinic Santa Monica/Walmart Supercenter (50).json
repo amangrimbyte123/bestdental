@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "1521 W Granada Blvd, Ormond Beach, FL 32174",
+    "latitude": 29.258848099999998,
+    "longitude": -81.114685,
+    "rating": 3.9,
+    "ratingCount": 8054,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/613-ormond-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(386) 672-2104",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7FTC_ChQDLw2yc6Xx_JedOeFDMDBhbkbS02IzBxU5lMzhKNXixm5sF8pak69SchaRKGEdM5ExPF57kN4M_MSsX19hVBxM96QXXBvL561cFDCNykZmx8iUqTQaiBMp8wuqV758",
+    "cid": "11055191707861216336",
+    "fid": "0x88e6dc55d187a8d3:0x996bee490ee96c50",
+    "placeId": "ChIJ06iH0VXc5ogRUGzpDknua5k"
+}

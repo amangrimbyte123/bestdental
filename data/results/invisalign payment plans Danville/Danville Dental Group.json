@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Danville Dental Group",
+    "address": "31 Mountain View Dr, Danville, VT 05828",
+    "latitude": 44.412312,
+    "longitude": -72.13654799999999,
+    "rating": 4.9,
+    "ratingCount": 63,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.danvilledentalgroup.com/",
+    "phoneNumber": "(802) 684-1133",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/bristol-park-dental?lid=330995&rwg_token=AE37R_jzr3o9e5qFDe0jgX0FlSMjJ-JGWZhCsJpgOZi0O6fTi1KBPEyHXPYAat1SEdQB0lEaqrIyGr4e5R16MS83LwrXVBb8uQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTVyjWbcAOouyfUD7FRIOC5huEa4mjUp9rTtt10fWVND7_iaGCzdTt4bJAZSutACesMXPaL187kqqM2qoAxRHavsUPWJbUyXfw4e_h0hLgvWR7ADvmLwKgFyANERy2OlI-VSCmXndduN8",
+    "cid": "7434675160579100568",
+    "fid": "0x4cb44eaab18965c1:0x672d45aafebccf98",
+    "placeId": "ChIJwWWJsapOtEwRmM-8_qpFLWc"
+}

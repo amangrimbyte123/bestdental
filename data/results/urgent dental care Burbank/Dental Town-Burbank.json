@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Dental Town-Burbank",
+    "address": "7917 S Harlem Ave, Burbank, IL 60459",
+    "latitude": 41.7468747,
+    "longitude": -87.7987438,
+    "rating": 4.5,
+    "ratingCount": 174,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.dentaltownchicago.com/dentist/burbank/index.php",
+    "phoneNumber": "(708) 538-9000",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/dental-town?lid=318230&rwg_token=AE37R_iJYTDF929VrU2u1ZkeJV6FY6GOam8VMFlAWBP_Ircm8BugpclRn4-BOVKnoeZPIsIO668T8km1iRLcWqrdYOUOFULKPWQMSeYKW7lKbtxtD9uC8XQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLzpubSdFWc5KvQmDH7UINi4h56CpXDx_XIrQpM9GQedl6eiJXA1Kg6OGsQzNUcnvXBeHRO0Pr3IXP611LrZlmDsTwxrvaUIsGezHmpondqr4yyWfsM6RBnRZ3GUU4JRcMP-c",
+    "cid": "5849645156141532524",
+    "fid": "0x880e37a1f1cd5e65:0x512e1d46d9e6856c",
+    "placeId": "ChIJZV7N8aE3DogRbIXm2UYdLlE"
+}

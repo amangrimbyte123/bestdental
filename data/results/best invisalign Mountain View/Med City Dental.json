@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Med City Dental",
+    "address": "3400 E River Rd NE, Rochester, MN 55906",
+    "latitude": 44.0590926,
+    "longitude": -92.45824309999999,
+    "rating": 5,
+    "ratingCount": 179,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.medcitydental.com/",
+    "phoneNumber": "(507) 289-8707",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "http://www.medcitydental.com/schedule-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkznxes6RH-ryqqHQLBIUGMWcAx1_qTs3yBjuS3r5ItSZQwxy1UoaaQbu8lqZ9wzLQ3CKkKp5dAdCJyjtfbOAeSg729daqll2MbY-4uDtGrC3NdYcgTh1RIs67ZrSH8UciyIC_yNlqTRz-Y",
+    "cid": "11677959876384329348",
+    "fid": "0x87f75f63278ee99d:0xa21072a295270e84",
+    "placeId": "ChIJnemOJ2Nf94cRhA4nlaJyEKI"
+}

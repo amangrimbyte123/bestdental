@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "NAPA AUTOPRO - Tiny's Ltd",
+    "address": "184 Carnegie St, Ingersoll, ON N5C 0B8, Canada",
+    "latitude": 43.0481024,
+    "longitude": -80.8783657,
+    "rating": 4.7,
+    "ratingCount": 219,
+    "type": "Vehicle repair shop",
+    "types": [
+        "Vehicle repair shop",
+        "Auto electrical service",
+        "Vehicle Tuning Service",
+        "Brake shop",
+        "Vehicle Repair",
+        "Mechanic",
+        "Oil change service",
+        "Repair service",
+        "Tyre Shop",
+        "Vehicle inspection service"
+    ],
+    "website": "https://www.tinyslt.com/?utm_source=G&utm_medium=local&utm_campaign=google-local",
+    "phoneNumber": "+1 519-425-0033",
+    "openingHours": {
+        "Tuesday": "8 am–5 pm",
+        "Wednesday": "8 am–5 pm",
+        "Thursday": "8 am–5 pm",
+        "Friday": "8 am–5 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–5 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlO8dp7zPhyYoqCPTlm2H61Yfem1uYJb7yCj5g_y1pvzNQUcK5df8Kc9pT_C28qe-O64_78QMSVOeCKvzGhI6R7sYNyacuHUFZAYuCkNUsBSJ4nf0hHwUYsWVem-rsd3J32JCusLmzjCsom",
+    "cid": "3061339228901810529",
+    "fid": "0x882e9c5e3372a1f7:0x2a7c0fcf1ba92161",
+    "placeId": "ChIJ96FyM16cLogRYSGpG88PfCo"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Rodem Tree Family Dentistry",
+    "address": "5001 W St Joseph Hwy, Lansing, MI 48917",
+    "latitude": 42.7262264,
+    "longitude": -84.62062209999999,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.rodemtreefamilydentistry.com/",
+    "phoneNumber": "(517) 321-0924",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aWgikzBiLeaacJ-1-e5Rvw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=177.94733&pitch=0&thumbfov=100",
+    "cid": "10653729737403328298",
+    "fid": "0x8822bfef15fff91f:0x93d9a6c012f0e72a",
+    "placeId": "ChIJH_n_Fe-_IogRKufwEsCm2ZM"
+}

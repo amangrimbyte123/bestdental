@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Henry Orthodontics",
+    "address": "503 Westwood Way, Laurinburg, NC 28352",
+    "latitude": 34.7704562,
+    "longitude": -79.4816268,
+    "rating": 4.9,
+    "ratingCount": 192,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://laurinburg.orthoisfun.com/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=Website",
+    "phoneNumber": "(910) 276-4140",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://laurinburg.orthoisfun.com/contact-us/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=AppointmentRequest"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHCNlM51XO0PLcmU1ci43XNwb8jsDGeZBVn__LCyb2E8w9J5fzF6eiH4vXOKSl5YCpJ1ZgBwGrSix-kOMGMpvt1vMuVyiHyQirE7w6O0wEPUv4By0jaggxD2lc7uE32AwsHcaF",
+    "cid": "16603598941753271052",
+    "fid": "0x8854d60fe2add25b:0xe66bd5449441630c",
+    "placeId": "ChIJW9Kt4g_WVIgRDGNBlETVa-Y"
+}

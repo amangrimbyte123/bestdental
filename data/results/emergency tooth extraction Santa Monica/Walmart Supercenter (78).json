@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "2801 Cunningham Dr, Cincinnati, OH 45241",
+    "latitude": 39.2490692,
+    "longitude": -84.4293975,
+    "rating": 3.6,
+    "ratingCount": 7223,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3749-cincinnati-oh/?veh=seo_loc",
+    "phoneNumber": "(513) 769-1124",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCv77cCQgrWlnVsPcQBsqg6lxP9eyZWujJtA93-4X4G0fTf61hTHs8Hrkk2hgZG73RXlFNnm7QhyX25fagkLKaxyb1t1jr5wK4eI5SyijT4ZRZsNRkHLuQPRiFTX2OSclsLtOp6w",
+    "cid": "6605112250035098515",
+    "fid": "0x884052126c788635:0x5baa129894ec5393",
+    "placeId": "ChIJNYZ4bBJSQIgRk1PslJgSqls"
+}

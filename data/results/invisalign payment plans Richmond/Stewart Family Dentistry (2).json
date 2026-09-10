@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Stewart Family Dentistry",
+    "address": "2902 Hungary Spring Rd A, Richmond, VA 23228",
+    "latitude": 37.6236515,
+    "longitude": -77.5256285,
+    "rating": 4.5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.rvasmile.com/",
+    "phoneNumber": "(804) 672-1400",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQv_1pWB0MNG4c-AAJ8WeV-VKGdaXIG545SZ6us2oM0lHyl0CILtxwIobSzXQsQJ2ngcFV5z8YDfOPzKiaBSVOb-XWrzc6EhG3hlRb2RyeH-R-sE_ll2IQfHex5C1ZpNtnqcUncA",
+    "cid": "11673076858227147166",
+    "fid": "0x89b1150fb3a0f029:0xa1ff198e5276419e",
+    "placeId": "ChIJKfCgsw8VsYkRnkF2Uo4Z_6E"
+}

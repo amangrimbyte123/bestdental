@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Aquia Dental Care",
+    "address": "2712 Richmond Hwy suite201, Stafford, VA 22554",
+    "latitude": 38.453748399999995,
+    "longitude": -77.404704,
+    "rating": 4.9,
+    "ratingCount": 484,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.aquiadentalcare.com/",
+    "phoneNumber": "(540) 720-8630",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaNNi5h9Xgz7RsJTpqbA9EmjAtb3p9OwVszA1S5ngyT0YC6ezEsCiSriRlRGpVktNTosKjMGw51edS85U35-WkQbC5xT37QD62m2K0y54tJ_Lqia80iR4NF1aFwRE-6rcfjEVc_NmPSCps",
+    "cid": "2663082072888225005",
+    "fid": "0x89b6efc159bb8dfd:0x24f52b092236aced",
+    "placeId": "ChIJ_Y27WcHvtokR7aw2Igkr9SQ"
+}

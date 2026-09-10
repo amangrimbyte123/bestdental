@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Avenue Dentaire - Dre Diana Heckler & Dre Jane Lee",
+    "address": "63 Westminster North, Montréal-Ouest, QC H4X 1Y8, Canada",
+    "latitude": 45.453383099999996,
+    "longitude": -73.64610379999999,
+    "rating": 5,
+    "ratingCount": 11,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://avenuedentaire.ca/",
+    "phoneNumber": "+1 514-369-0255",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=IETtlZDKrhT6hzvewaH6VA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=29.013893&pitch=0&thumbfov=100",
+    "cid": "12894152368172695863",
+    "fid": "0x4cc9173d587a7261:0xb2f13b4340b20137",
+    "placeId": "ChIJYXJ6WD0XyUwRNwGyQEM78bI"
+}

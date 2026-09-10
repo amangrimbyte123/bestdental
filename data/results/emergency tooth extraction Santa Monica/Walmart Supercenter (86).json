@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "1275 E 2nd St, Franklin, OH 45005",
+    "latitude": 39.5663433,
+    "longitude": -84.2776051,
+    "rating": 3.7,
+    "ratingCount": 4038,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3784-franklin-oh/?veh=seo_loc",
+    "phoneNumber": "(937) 704-0568",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNVs2Z_xePd3bi9E3NQdByne3qviHi-lmTq3Yo0rj7grRxHeOe2Enhm8XQQhBrjRT8gzduU6omi3kpnDv-_Z7QQyC8pe8rGyoVVbdggi9GhpUrcnyCTPhaU3woFjY5d7jQTSbLsQ",
+    "cid": "14040482445435255410",
+    "fid": "0x884061dba9044813:0xc2d9d064fb46ba72",
+    "placeId": "ChIJE0gEqdthQIgRcrpG-2TQ2cI"
+}

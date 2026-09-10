@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Dental Emergency Center",
+    "address": "1475 Buford Dr Ste 204, Lawrenceville, GA 30043",
+    "latitude": 34.0054801,
+    "longitude": -83.9863513,
+    "rating": 4.9,
+    "ratingCount": 100,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentalemergencycenter.net/",
+    "phoneNumber": "(404) 689-3334",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "7 AM–3 PM",
+        "Sunday": "7 AM–3 PM",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.dentalemergencycenter.net/",
+        "https://patient.portal.archy.com/self-booking/d6cf8179-9563-4214-808e-bb1e665f866b?rwg_token=AE37R_jdz2hqy4SglbuGoqO9MrwNkqOPmGfdfh0hjkRm8VQICL6isu1ePP8XyZr5G0hAS0uMY4rywtzxgLvbaz-RlQ72g6s6gAAp2LZtWU2LGL4avthkScU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk01s-VqX0noR14toIbjOXTi0FaItsQXtKzELAwda2aJPoavwEHfiMgZ7RRoZsTe2KOk2T0kEs6MN9gyIf_bBzAbxds4Y-mtzN40-Gb1FaKTkWzQ-NpnqbKDlx-OdcY1UKMBPHeb_ZqfG1e",
+    "cid": "7798811255333746090",
+    "fid": "0x88f5bd5c62628ef9:0x6c3af184507c75aa",
+    "placeId": "ChIJ-Y5iYly99YgRqnV8UITxOmw"
+}

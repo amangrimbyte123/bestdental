@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Country Isles Dental",
+    "address": "1130 Weston Rd, Weston, FL 33326",
+    "latitude": 26.1053681,
+    "longitude": -80.363153,
+    "rating": 5,
+    "ratingCount": 257,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://countryislesdental.com/",
+    "phoneNumber": "(954) 384-8222",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3ryE918DLtwkVDDjAUI8RNFy6DJB-uAVc_lkUX_BCv4n0buEbYcmkVHY_pdfEtutyKulpyzd7_1BOT6IUgH2Boa_71RyT-PMT5W34oZMV52E2EZ-ILiwaJ0y26IKnDK1z_-RE",
+    "cid": "744931648881691851",
+    "fid": "0x88d909f854dcb383:0xa568763498a0ccb",
+    "placeId": "ChIJg7PcVPgJ2YgRywyKSWOHVgo"
+}

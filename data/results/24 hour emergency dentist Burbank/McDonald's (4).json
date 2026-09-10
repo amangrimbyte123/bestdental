@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "McDonald's",
+    "address": "1650 Indian Trail Lilburn Rd NW, Norcross, GA 30093",
+    "latitude": 33.923798999999995,
+    "longitude": -84.172342,
+    "rating": 3.5,
+    "ratingCount": 2417,
+    "type": "Fast food restaurant",
+    "types": [
+        "Fast food restaurant",
+        "Breakfast restaurant",
+        "Coffee shop",
+        "Hamburger restaurant",
+        "Restaurant",
+        "Sandwich shop"
+    ],
+    "website": "https://www.mcdonalds.com/us/en-us/location/GA/NORCROSS/1650-INDIAN-TRAIL-LILBURN-RD/11911.html?cid=RF:YXT:GMB::Clicks",
+    "phoneNumber": "(770) 564-3895",
+    "description": "Classic, long-running fast-food chain known for its burgers & fries.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9vIMZJR9jFf2_sep2S201NwlWg_rFaZkirrKRn1aslRziZoVo3fJWDIGGTWb6iwqK1eZLDFCjUygmC7IXhfU_Q6rgHHcZuyasr71K3b9VcowA0labp-xJCceVCBwwy3B5X2o",
+    "cid": "14161117016688776495",
+    "fid": "0x88f5a6c0be1ac13b:0xc48664e5da79552f",
+    "placeId": "ChIJO8EavsCm9YgRL1V52uVkhsQ"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 12,
+    "title": "South Dental at Sunny Isles",
+    "address": "16850 Collins Ave #113c, Sunny Isles Beach, FL 33160",
+    "latitude": 25.932085299999997,
+    "longitude": -80.1232122,
+    "rating": 4.8,
+    "ratingCount": 185,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://southdental.org/",
+    "phoneNumber": "(786) 707-4757",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://sunnyisles.mysouthdental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlztrfBSI0hNG-tY-ccRvtMrsJ2xG4n78TWgTl7A8QaO8dGD2JhhF4GnhFQR1DtujQTv9PGmv4JnajkpeSEhDtkuJguQJVLZw68cJKGr07oORXEApYIe8G7jfn1lVTXU62tckEW",
+    "cid": "4562132560431239363",
+    "fid": "0x88d9ad18dcc328f1:0x3f4ff3647abf50c3",
+    "placeId": "ChIJ8SjD3Bit2YgRw1C_emTzTz8"
+}

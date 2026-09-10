@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "Brendan's Service Station",
+    "address": "76-36 164th St, Flushing, NY 11366",
+    "latitude": 40.7245851,
+    "longitude": -73.8052751,
+    "rating": 4.6,
+    "ratingCount": 281,
+    "type": "Auto repair shop",
+    "types": [
+        "Auto repair shop",
+        "Gas station"
+    ],
+    "website": "https://brendansservice.com/",
+    "phoneNumber": "(718) 380-0944",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "7 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1Ja3AJlBDqSoFs_-aKQ8BQnPVkvR1fdLnN1vT9mEEfVhwpe4HpdqpYk4ZpkIKH7pqUBrV490D_NvtIHBOmvwnfSZL2OywuJEaKz2CaUY_4CcgYaifEkh-vwX4McfOUPAR4aat",
+    "cid": "7735301746587927595",
+    "fid": "0x89c260fa1f9533db:0x6b594ff483d5042b",
+    "placeId": "ChIJ2zOVH_pgwokRKwTVg_RPWWs"
+}

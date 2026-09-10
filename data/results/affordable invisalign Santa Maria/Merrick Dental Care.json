@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Merrick Dental Care",
+    "address": "1846 Merrick Ave, Merrick, NY 11566",
+    "latitude": 40.672801199999995,
+    "longitude": -73.5561906,
+    "rating": 3.5,
+    "ratingCount": 223,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.merrickdental.com/",
+    "phoneNumber": "(516) 378-1725",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2KheFe38xsurh716hImngg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=237.94098&pitch=0&thumbfov=100",
+    "cid": "6603390023863126578",
+    "fid": "0x89c27ea1ca483685:0x5ba3f43d8db84a32",
+    "placeId": "ChIJhTZIyqF-wokRMkq4jT30o1s"
+}

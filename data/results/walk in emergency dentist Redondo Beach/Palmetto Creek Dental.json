@@ -1,0 +1,27 @@
+{
+    "position": 2,
+    "title": "Palmetto Creek Dental",
+    "address": "12650 Santa Piedro St, Lillian, AL 36549",
+    "latitude": 30.409497599999998,
+    "longitude": -87.4422436,
+    "rating": 3.3,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(251) 961-3737",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Z9bXL04CNCKvP_wzbTgSyQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=102.97881&pitch=0&thumbfov=100",
+    "cid": "2899502891611873711",
+    "fid": "0x8890a40a93033ef3:0x283d1a8487be61af",
+    "placeId": "ChIJ8z4DkwqkkIgRr2G-h4QaPSg"
+}

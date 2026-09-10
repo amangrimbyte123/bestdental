@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Mr. Dent by Dr. Edison Ventura",
+    "address": "1A Calle Poniente 10, San Vicente, El Salvador",
+    "latitude": 13.645288899999999,
+    "longitude": -88.7858833,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+503 6302 7723",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrMabhJmFwJrZISAXr3cTyPNOoNL4nWTauvJVE7vpMMeYo50uOQaF_OsTbzPPEau8jqZnrVY7D8-pSMi7eb9XCJOl2ni7fkk8ezbYL1BLBZ9046Y8IpzFLYlbr69gOtgpGAQPB5joCh1Xr",
+    "cid": "13745283773618989845",
+    "fid": "0x8f64a9d972708a71:0xbec10ec437802b15",
+    "placeId": "ChIJcYpwctmpZI8RFSuAN8QOwb4"
+}

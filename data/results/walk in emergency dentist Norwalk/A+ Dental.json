@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "A+ Dental",
+    "address": "2660 Main St #217, Bridgeport, CT 06606",
+    "latitude": 41.199064299999996,
+    "longitude": -73.2016083,
+    "rating": 4.6,
+    "ratingCount": 25,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Denture care center",
+        "Endodontist",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drmadera.com/",
+    "phoneNumber": "(203) 576-1608",
+    "openingHours": {
+        "Tuesday": "11 AM–6 PM",
+        "Wednesday": "11 AM–6 PM",
+        "Thursday": "11 AM–6 PM",
+        "Friday": "11 AM–6 PM",
+        "Saturday": "11 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFUZgrDeCn4z9MYFXtWo10lSkyCppEsUITvmGTpIfVXlPmyMYiSqM4TiQW5-bBBnLsDqI6JrbTJquSia_iimF5UG8nc0aYrJ9cpYkUGwacUtGhIS6Oy9HxYTIJ6rLlbmXrKSWkcQ",
+    "cid": "12880471597113359876",
+    "fid": "0x89e80e8c4bc61f1b:0xb2c0a0ac85733e04",
+    "placeId": "ChIJGx_GS4wO6IkRBD5zhaygwLI"
+}

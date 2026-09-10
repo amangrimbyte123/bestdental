@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "H. Andrew Fratkin, DDS",
+    "address": "2301 N Parham Rd #2, Richmond, VA 23229",
+    "latitude": 37.62059,
+    "longitude": -77.556218,
+    "rating": 5,
+    "ratingCount": 88,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.fratkindds.com/",
+    "phoneNumber": "(804) 346-4066",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EFMnheT8jtGvj3Bpx-NNDw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=32.92056&pitch=0&thumbfov=100",
+    "cid": "17325364207301216157",
+    "fid": "0x89b1152c273b9fcd:0xf0700ef3ec74c79d",
+    "placeId": "ChIJzZ87JywVsYkRncd07PMOcPA"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Hyland Dental Centre",
+    "address": "1725 Richmond St, London, ON N5X 3Y2, Canada",
+    "latitude": 43.027660499999996,
+    "longitude": -81.2838088,
+    "rating": 4.9,
+    "ratingCount": 152,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://hylanddental.ca/",
+    "phoneNumber": "+1 519-679-0808",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "9 AM–9 PM",
+        "Sunday": "9 AM–9 PM",
+        "Monday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://hylanddental.ca/book-an-appointment-for-dental-care/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjR0Ztxv-XJeHsMdebDj6rb33ENhRDySc3f1QOU3mp_VsMDONpO-S42vCX5q36UVO6zGanCMWUz0IQ622K6_2mBoRISnx9JUv7jZ2DWbBHp6asrJ09xuel3Jjn_4kyhp3koFSJuw",
+    "cid": "12319366595489605831",
+    "fid": "0x882eefb3e8728895:0xaaf72ea5d5f8a8c7",
+    "placeId": "ChIJlYhy6LPvLogRx6j41aUu96o"
+}

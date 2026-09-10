@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "Rifkin Dental Group",
+    "address": "1000 Abernathy Rd NE Ste 330, Atlanta, GA 30328",
+    "latitude": 33.9348279,
+    "longitude": -84.35460169999999,
+    "rating": 5,
+    "ratingCount": 841,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://rifkindentalatlanta.com/",
+    "phoneNumber": "(470) 523-2762",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://allsmilesdds.com/?code=FImk35&svc=exam-cleaning&rwg_token=AE37R_gtXlW8zCNfZDgZhrbG_BAiPT6F-9FwGvpQVTKUYl5sClDohrpiZ00hezp9lA4P4V7t5M5UtvpxhfZ_p_HIYclGG0rfrg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmWkJKsvKfifNeY8s5-82AVx5mpc4wp2Q_YlzduLIsZ4dos1xO4IOgco7I-HDmJLc_PFhYGkUM9GtOsmKKKVKWZCyQXM0Noa0NCMXv1KD0iGnHTqSIuJpKvyz-1ASRYk2pRGJEmTNXEiCA",
+    "cid": "6602724993290027304",
+    "fid": "0x88f509553639c701:0x5ba197660ea54128",
+    "placeId": "ChIJAcc5NlUJ9YgRKEGlDmaXoVs"
+}

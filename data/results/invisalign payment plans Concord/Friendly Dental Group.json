@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Friendly Dental Group",
+    "address": "160 Concord Commons Pl SW D1, Concord, NC 28027",
+    "latitude": 35.3894763,
+    "longitude": -80.6219462,
+    "rating": 4.5,
+    "ratingCount": 365,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://friendlydentalgroup.com/locations/concord/",
+    "phoneNumber": "(704) 784-0056",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1LLVi1Gwlx2BHi7YFAx2fFpSRAiyeYaYGpquq0rBSKrqB_U22xGp_EQMDzPfQFoD-NaXohuN1xJEMCYAr97ACSOeB-s0F-zg30hU6XSuAAKBbTL1AjCsedIh9m_iMHjscpayq",
+    "cid": "16379524715092645222",
+    "fid": "0x88540fee2187bacf:0xe34fc2f228d41566",
+    "placeId": "ChIJz7qHIe4PVIgRZhXUKPLCT-M"
+}

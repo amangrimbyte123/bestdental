@@ -1,0 +1,38 @@
+{
+    "position": 1,
+    "title": "Glendale Family Dental",
+    "address": "65-03 Myrtle Ave, Glendale, NY 11385",
+    "latitude": 40.7013445,
+    "longitude": -73.8901253,
+    "rating": 5,
+    "ratingCount": 229,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://gfamdentalnyc.com/",
+    "phoneNumber": "(718) 821-1453",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://gfamdentalnyc.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmgajvjTmGUqRr67NGtv3Pyg41ynCOztl8nTT5bmNoySJnx4Vyrv6NVXhRqRRLSZZajseUkAqG8oiq2Bx5NrQTdXjk3hTorovfJR5899LHe7JQNfkVTMqwXZbetdOiO-gAncQDIA",
+    "cid": "11061261959942082398",
+    "fid": "0x89c25ddd15c698cf:0x99817f25c1e38f5e",
+    "placeId": "ChIJz5jGFd1dwokRXo_jwSV_gZk"
+}

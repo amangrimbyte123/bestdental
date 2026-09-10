@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Pearl Dental",
+    "address": "1055 Summer St #3, Stamford, CT 06905",
+    "latitude": 41.0605584,
+    "longitude": -73.5405251,
+    "rating": 4.7,
+    "ratingCount": 264,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.pearlcares.com/",
+    "phoneNumber": "(203) 252-2000",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmN28c4erNfOXJw1oISuNMr6AL03d_WRyc8sDYFug4-10rrTKejwCpaxHG7xzJcnH2ylxgN9w5FE_I5hyyKaqiAOO8yk4_adLLMWzdTH3jQwHNQcYGbbY0B5FPIVKfaOzOsPEJw",
+    "cid": "8939512389412887325",
+    "fid": "0x89c2a1e95f41b6ef:0x7c0f872794289b1d",
+    "placeId": "ChIJ77ZBX-mhwokRHZsolCeHD3w"
+}

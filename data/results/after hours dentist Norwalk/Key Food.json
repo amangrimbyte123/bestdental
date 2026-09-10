@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Key Food",
+    "address": "717 West Ave, Norwalk, CT 06850",
+    "latitude": 41.1159411,
+    "longitude": -73.4147004,
+    "rating": 4.3,
+    "ratingCount": 130,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Grocery store"
+    ],
+    "website": "https://keyfoodstores.keyfood.com/store/keyFood/en/store-locator?query=06850&radius=5&services=",
+    "phoneNumber": "(203) 956-0241",
+    "description": "Chain offering groceries & household goods, such as cleaning supplies & beauty products.",
+    "openingHours": {
+        "Tuesday": "7 AM–9 PM",
+        "Wednesday": "7 AM–9 PM",
+        "Thursday": "7 AM–9 PM",
+        "Friday": "7 AM–9 PM",
+        "Saturday": "7 AM–9 PM",
+        "Sunday": "7 AM–9 PM",
+        "Monday": "7 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJTfWw35XLI9gHUJnHfDWIEaIBhVGjKnUfPMz4sniKUphLIrxrONupr9D9kmnPqHal7JRhu4csr7kCdPjIKcqznecYq1rHMA_IEWQhf8lvmhLsOGHEU0AFlE9aJnc8E4hd9eXP9HlUo2U4",
+    "cid": "17881684704143895877",
+    "fid": "0x89e81c327bffe00f:0xf828817f48086d45",
+    "placeId": "ChIJD-D_ezIc6IkRRW0ISH-BKPg"
+}

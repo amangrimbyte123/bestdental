@@ -1,0 +1,25 @@
+{
+    "position": 12,
+    "title": "Bardwell Jan",
+    "address": "18125 Sloane Ave, Lakewood, OH 44107",
+    "latitude": 41.485979,
+    "longitude": -81.8235922,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(216) 226-8686",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wdXYHV7kPsdj75WO6EX7OQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=166.68439&pitch=0&thumbfov=100",
+    "cid": "7201567452479631586",
+    "fid": "0x8830f28a1459e3bf:0x63f11b71471030e2",
+    "placeId": "ChIJv-NZFIryMIgR4jAQR3Eb8WM"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Daniel Island Dentistry",
+    "address": "210 Seven Farms Drive #103, Daniel Island, SC 29492",
+    "latitude": 32.8612193,
+    "longitude": -79.9057461,
+    "rating": 4.9,
+    "ratingCount": 183,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.danielislanddentistry.com/",
+    "phoneNumber": "(843) 881-4545",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/1ef71175-866b-4fa3-8b27-d4a424ba151c/request-appointment?source=GOOGLE_BUSINESS_PROFILE",
+        "https://www.localmed.com/widgets/cc57865f-a56d-4c78-a363-fee99dd0250d/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVpY-ZYQXzslnItccpVgeybWozKndkfGNaRAMlMsNCecHID3iABbcnsrUtSgATWy25W12aqasJL2NFzmrs0oRfQwtmwcQK4Cg7p21U2c6c2-2uzyjptIF1ug4k6Sugh31tnCFx",
+    "cid": "12338011107632996680",
+    "fid": "0x88fe6fef87b8815d:0xab396bbb9949e148",
+    "placeId": "ChIJXYG4h-9v_ogRSOFJmbtrOas"
+}

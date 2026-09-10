@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "781 Leonard Ave, Albemarle, NC 28001",
+    "latitude": 35.3400032,
+    "longitude": -80.175749,
+    "rating": 3.9,
+    "ratingCount": 3103,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1133-albemarle-nc/?veh=seo_loc",
+    "phoneNumber": "(704) 983-6830",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYsC5iVTzsVxRbZJH8DsuPA0JjeTKj8ugbm9HnUynzrwpeXSOBN-uLQyuZk5YX8YF19D1TKtpxRg8WKbC99LDP2Sc96KAiV4czefXAkn50IcjUjVjoKW8oBh1_FcK0m9yunHIPCQ",
+    "cid": "5343797917155218155",
+    "fid": "0x88547cb2b2866c6d:0x4a28fbe49b8252eb",
+    "placeId": "ChIJbWyGsrJ8VIgR61KCm-T7KEo"
+}

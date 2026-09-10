@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Scott A Creisher DDS",
+    "address": "1059 Columbia Ave Unit 201, Lancaster, PA 17603",
+    "latitude": 40.039116199999995,
+    "longitude": -76.32914439999999,
+    "rating": 4.9,
+    "ratingCount": 92,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.lancasterdentistpa.com/",
+    "phoneNumber": "(717) 394-2641",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pBj22D9nUqCkbi-SOUcxBw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=347.08066&pitch=0&thumbfov=100",
+    "cid": "4800623820997697089",
+    "fid": "0x89c6245b5346d577:0x429f3dee2ed89e41",
+    "placeId": "ChIJd9VGU1skxokRQZ7YLu49n0I"
+}

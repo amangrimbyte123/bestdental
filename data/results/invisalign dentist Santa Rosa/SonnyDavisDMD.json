@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "SonnyDavisDMD",
+    "address": "201 Eglin Pkwy SE, Fort Walton Beach, FL 32548",
+    "latitude": 30.4047445,
+    "longitude": -86.6058681,
+    "rating": 4.9,
+    "ratingCount": 79,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(866) 332-0335",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntmIqlOjYreSbzjyxGxKzY2JJpl5QVNtYsvkAU7tN8_54XIQWihD57X5qGqpHU3_bRhgyu9d4weanf1pTEk90U4_pHuNzYuQDNphfok4R4jrtfFTmgxcu_AxeCEOTGDupF5XfN",
+    "cid": "8326592737781940443",
+    "fid": "0x88913f3a216a8a95:0x738dfffa94d700db",
+    "placeId": "ChIJlYpqITo_kYgR2wDXlPr_jXM"
+}

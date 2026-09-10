@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Dental Arts of Great Valley",
+    "address": "183 Lancaster Ave, Malvern, PA 19355",
+    "latitude": 40.041841999999995,
+    "longitude": -75.537196,
+    "rating": 4.8,
+    "ratingCount": 460,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.dentalartsofgv.com/",
+    "phoneNumber": "(610) 540-7008",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8:30 AM–3 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentalartsofgv.com/#patientresources"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPfhxDKm98m8w5m0Jtsfp5W8uf2lxw4Lmz2WbUm9r0de_9wIwz9T0f3mSrrTBvHJujrBijoFwHa4WqTSH17FFNJ11nPRzOFiUDCeBR3-1dzuzcFjiOO2kA4-fodjRgnENKuVY",
+    "cid": "4213116930346949581",
+    "fid": "0x89c6f2ae7aa74c89:0x3a77ff86ae839bcd",
+    "placeId": "ChIJiUyneq7yxokRzZuDrob_dzo"
+}

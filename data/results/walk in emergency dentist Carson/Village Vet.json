@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Village Vet",
+    "address": "5733 St Joseph Ave Ste B, Stevensville, MI 49127",
+    "latitude": 42.0137816,
+    "longitude": -86.519431,
+    "rating": 4.7,
+    "ratingCount": 165,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://villagevetmi.com/",
+    "phoneNumber": "(269) 235-9380",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–6 PM",
+        "Wednesday": "8 AM–1 PM, 2–6 PM",
+        "Thursday": "8 AM–1 PM, 2–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–6 PM"
+    },
+    "bookingLinks": [
+        "https://villagevetmi.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNoaYbikPV7rcx-lWPQzJdLKgQuQ64WtGmjQyIx-24dLxgNBiSdBZZOsinSpw0sitgy0q2MD7Rnd113DpU-DrEy9UngGp-Cb7D02Y0JDgFrBAuF8VWB6kCh5tU27W2CgRxr6FP9Q",
+    "cid": "6463988911395963177",
+    "fid": "0x8810dcc77f695fe7:0x59b4b3aacfd20129",
+    "placeId": "ChIJ519pf8fcEIgRKQHSz6qztFk"
+}

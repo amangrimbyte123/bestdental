@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Gardner Orthodontics",
+    "address": "1065 Johnnie Dodds Blvd, Mt Pleasant, SC 29464",
+    "latitude": 32.8116325,
+    "longitude": -79.8604404,
+    "rating": 5,
+    "ratingCount": 145,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://gardnerortho.com/",
+    "phoneNumber": "(843) 881-0767",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllmBvdHfAp1Yz1g8c_8QqKsmqq6xskJXuuuO8aYcxTODlzlYtXzmZSkOtKGYINbBrYdw1Z6SENgcj3i6pQJIopMPepV2ITYHMGVeJ5wyrv9mQ-FnCMI5wHUn0JoHWRnW5pQVXXIQ",
+    "cid": "6938859643629722567",
+    "fid": "0x88fe71ac6f371257:0x604bc8150cd7dbc7",
+    "placeId": "ChIJVxI3b6xx_ogRx9vXDBXIS2A"
+}

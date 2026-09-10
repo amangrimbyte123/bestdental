@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Houlton Regional Hospital",
+    "address": "20 Hartford St, Houlton, ME 04730",
+    "latitude": 46.133663,
+    "longitude": -67.8431232,
+    "rating": 2.6,
+    "ratingCount": 40,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital department"
+    ],
+    "website": "http://www.houltonregional.org/",
+    "phoneNumber": "(207) 532-2900",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPjk3CpLUp2g2gPG33weBa7PWN8HWS9aTYvdieVD6NGcntMHzLXYmVtdgwcaocIcHt8vRdYpdhjZ-i9aGLxCWvRK9CiCHB9rjXPpMmR4c6GkmTij7lUe4QOhsTP7aLjcTnANtoWQ",
+    "cid": "16369374003527384022",
+    "fid": "0x4ca4c18b55bd381f:0xe32bb2ed73c37bd6",
+    "placeId": "ChIJHzi9VYvBpEwR1nvDc-2yK-M"
+}

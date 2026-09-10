@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "4200 Dodge St, Dubuque, IA 52003",
+    "latitude": 42.4875903,
+    "longitude": -90.7363519,
+    "rating": 3.5,
+    "ratingCount": 3477,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2004-dubuque-ia/?veh=seo_loc",
+    "phoneNumber": "(563) 582-1003",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDb_hlpSj9i3Osvo3Q23ApEJ7_oN3tHtO2cPn84w9LX43agzivKu_nTPxSDdTk76cjecxKUSVTm_Uj9M1I-Pa4QJW-eHyASR-Wzb3omZxWpn2jVtZCYkr8Kuw4yA-yYBuBlIAliA",
+    "cid": "8074623915437967033",
+    "fid": "0x87e32deacec8fba1:0x700ed3ab7e8dc6b9",
+    "placeId": "ChIJofvIzuot44cRucaNfqvTDnA"
+}

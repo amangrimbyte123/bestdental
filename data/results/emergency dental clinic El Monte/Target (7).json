@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "180 Somerville Ave, Somerville, MA 02143",
+    "latitude": 42.376404099999995,
+    "longitude": -71.0901677,
+    "rating": 4,
+    "ratingCount": 1063,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/somerville/1441",
+    "phoneNumber": "(617) 776-4036",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmeuAO4GIhqzGBNYvIhaTBj27rrjXPw3E4DCvYj2h7Uxwz-O6E0S56FZ-pfpJcEpSDhrgSeDbmlP-B5GnE8QAFoUGacf7FyvIml2d2fnNNcFTbPDLnKfTLKfdlWGqNv1kJACO8",
+    "cid": "3722936472423671531",
+    "fid": "0x89e370c9c3a99d7f:0x33aa86ff2828a6eb",
+    "placeId": "ChIJf52pw8lw44kR66YoKP-GqjM"
+}

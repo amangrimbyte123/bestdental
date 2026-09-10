@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Memorial Hospital",
+    "address": "1454 N Co Rd 2050, Carthage, IL 62321",
+    "latitude": 40.4080736,
+    "longitude": -91.1130369,
+    "rating": 2.9,
+    "ratingCount": 64,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "http://www.mhtlc.org/",
+    "phoneNumber": "(217) 357-8500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvyNQnuAfLEA0D8b9PpYdB1ZOGye28GD5mYKcv1jE2xZj4NESLJGYDVMhh4c6nk4w3FiXsivLCL01D6M7mSnJpMJvfrIIzlKvpNguCbl9wtW3G6V47-YCKTjgxx1EpjCVyzV68",
+    "cid": "15052541564237200815",
+    "fid": "0x87e0ceea52b969db:0xd0e55ecd07293daf",
+    "placeId": "ChIJ22m5UurO4IcRrz0pB81e5dA"
+}

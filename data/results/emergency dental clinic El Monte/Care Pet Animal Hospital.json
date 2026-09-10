@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Care Pet Animal Hospital",
+    "address": "2485 Monument Rd Ste 9, Jacksonville, FL 32225",
+    "latitude": 30.359168399999998,
+    "longitude": -81.50139,
+    "rating": 4.5,
+    "ratingCount": 274,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Cat boarding service",
+        "Dog day care center",
+        "Kennel",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "https://www.carepetanimalhospital.com/",
+    "phoneNumber": "(904) 549-5883",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBomWgs4ZHHn9Lfa_v186rvlnZdVPtosxJneqUYi0NnaFpTTePM-97X4bqWOzpQMdwO_Lj0D__7u2qDvRKbm8hYKJot-g78mP7TMUnEscT_-czNx-d8Z0LG9GOHvN3by-Xy7FbzA",
+    "cid": "5472298838153528323",
+    "fid": "0x88e44cbbb5ccdaab:0x4bf182ccc0ec8403",
+    "placeId": "ChIJq9rMtbtM5IgRA4TswMyC8Us"
+}

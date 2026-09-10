@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Haskell Plumbing & Drain",
+    "address": "45 Colpitts Rd Ste 132, Weston, MA 02493",
+    "latitude": 42.3660356,
+    "longitude": -71.3044158,
+    "rating": 5,
+    "ratingCount": 23,
+    "type": "Plumber",
+    "types": [
+        "Plumber"
+    ],
+    "website": "https://haskellplumbingweston.com/",
+    "phoneNumber": "(781) 903-4044",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxCG6Ze8dNJx-BkBC_X6mEQ9yDLSo6UHs-MHCmED1qTsbkAeQ3BBQKMRgIOEc2HfvH-Odzc4m3jGfO3PTxiYq5ieiVfveqaFW8NeWQRqS7zK12Q9r5o75drLEnGSpQYfhEkT0BDhtWL9M",
+    "cid": "18445112033277767413",
+    "fid": "0x89e385a88cb224fd:0xfffa33aaf9cdeef5",
+    "placeId": "ChIJ_SSyjKiF44kR9e7N-aoz-v8"
+}

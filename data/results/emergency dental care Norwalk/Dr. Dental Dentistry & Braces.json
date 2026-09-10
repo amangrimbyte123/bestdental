@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "1990 W Main St, Stamford, CT 06902",
+    "latitude": 41.047084999999996,
+    "longitude": -73.5641117,
+    "rating": 4.4,
+    "ratingCount": 629,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/connecticuit/stamford/",
+    "phoneNumber": "(203) 327-1100",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2442&rwg_token=AE37R_jyk96vdYDSSU7zTM0xCGvDZllDxv2ohL_uRlR7Yr0w-Cf_g8-DiGHnAPfM8CEz2kTmD15rFbRdrSOuK2hWvzXx9f_ykQ%3D%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2442,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgIw11oGKCAXhhW7GdBB-qjMF0460Utsgo-zyARHQDmaUuqTvAAJLEmWgJfcR6DsNZGnbfnXtIKaob2LreliExrffGLj6eLBzUGNFGH7PRvKQL9_MXoEZIkjbw2wCqdOsPiloW",
+    "cid": "342031645904660388",
+    "fid": "0x89c298aa0cd0b939:0x4bf23f84416e7a4",
+    "placeId": "ChIJObnQDKqYwokRpOcWRPgjvwQ"
+}

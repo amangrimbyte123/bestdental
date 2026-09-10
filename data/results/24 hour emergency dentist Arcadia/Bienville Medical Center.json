@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Bienville Medical Center",
+    "address": "1175 Pine St, Arcadia, LA 71001",
+    "latitude": 32.5539637,
+    "longitude": -92.9134222,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "http://bienvillemedicalcenter.net/",
+    "phoneNumber": "(318) 263-4700",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQCPQIC0YyXiaphGAnz8-nut12Yk2yMs9rMwq-tqAcAj7blPdKEGqJdGKgAFUSRyjykvezxO30xaeSYc60553UEFKXFcoKQrj0G13S5Y_IthGZQEImK0XHcMyE_X5ym5xf7lND",
+    "cid": "15808841328119940272",
+    "fid": "0x8631bb1ed9209545:0xdb64496dd91a84b0",
+    "placeId": "ChIJRZUg2R67MYYRsIQa2W1JZNs"
+}

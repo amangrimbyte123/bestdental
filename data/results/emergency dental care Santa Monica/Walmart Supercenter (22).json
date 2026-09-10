@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "580 US-9, Lanoka Harbor, NJ 08734",
+    "latitude": 39.858549599999996,
+    "longitude": -74.1788107,
+    "rating": 4,
+    "ratingCount": 3383,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5414-lanoka-harbor-nj/?veh=seo_loc",
+    "phoneNumber": "(609) 242-4231",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnw4SCWpmf4pgcWz3VkyvDvGTP0bx7wQt8SgI2NFvm7KCBXzO3yWoptwjmru69xMMaz_kUOZ-drrXlhqr6jlvpAtczWTMlne_4rTZd875Xo8udjsOcdqroZFjx35V_jnk_fsqAT-g",
+    "cid": "16953010401398715840",
+    "fid": "0x89c1a02c6ba6450b:0xeb453123a0df75c0",
+    "placeId": "ChIJC0WmayygwYkRwHXfoCMxRes"
+}

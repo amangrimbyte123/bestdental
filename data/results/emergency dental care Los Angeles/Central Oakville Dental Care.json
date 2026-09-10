@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Central Oakville Dental Care",
+    "address": "407 Iroquois Shore Rd #6b, Oakville, ON L6H 1M3, Canada",
+    "latitude": 43.4661279,
+    "longitude": -79.684969,
+    "rating": 5,
+    "ratingCount": 116,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://codentalcare.ca/",
+    "phoneNumber": "+1 905-337-2888",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://codentalcare.ca/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBSLARnniwOqGJDJ8rxVg1sYQXhb3xM5OCYnRoyzfba-1T1uvNCRGF2K2R1Xn-6J9k1HNooHJqmmGM7RS_bzdPiAAVS9m39gq2_akrgpKhspRBCJTvWDVhrh3KFLBfCnFyi90I",
+    "cid": "6448074771797884503",
+    "fid": "0x882b5de171b54f15:0x597c29d7722bbe57",
+    "placeId": "ChIJFU-1ceFdK4gRV74rctcpfFk"
+}

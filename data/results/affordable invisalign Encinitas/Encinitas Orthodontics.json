@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Encinitas Orthodontics",
+    "address": "317 N El Camino Real Ste 203, Encinitas, CA 92024",
+    "latitude": 33.054665899999996,
+    "longitude": -117.26081429999999,
+    "rating": 4.9,
+    "ratingCount": 304,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.encinitasortho.com/",
+    "phoneNumber": "(760) 942-4040",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://encinitasortho.com/schedule-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFIHxpT6BrorGZFJpd3Zu6RH484Sca9DxBUHW--W-p47JYlH-X0srpLLXyO1IE0LG-ZKIA8TXRkcmNohBYu3Kj5kmhT1qAGLwpeevzzbt9egh00KTE69NVNxPC1T3SIOJd81ILuxCv_TOf",
+    "cid": "8977533464110931782",
+    "fid": "0x80dc0b8f3b4d3e35:0x7c969b1edf839f46",
+    "placeId": "ChIJNT5NO48L3IARRp-D3x6blnw"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1536 Egg Harbor Rd, Sturgeon Bay, WI 54235",
+    "latitude": 44.852688199999996,
+    "longitude": -87.3588942,
+    "rating": 3.8,
+    "ratingCount": 1605,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1316-sturgeon-bay-wi/?veh=seo_loc",
+    "phoneNumber": "(920) 746-0402",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlv534EOfgNzDp_efCtbU_VwfT0-PzqGs96pETl6gugOgcBf5FWEiET7uifip8w_vlLsEifwR8Fn_Bq1FqrCLnlt6YL1I2AF2CfhWqC81Hry1xiDJ8Xv-K5SEw9BI8Xk8_8882W",
+    "cid": "7990706098627463206",
+    "fid": "0x881d5af3073e9661:0x6ee4b0dc313cc826",
+    "placeId": "ChIJYZY-B_NaHYgRJsg8Mdyw5G4"
+}

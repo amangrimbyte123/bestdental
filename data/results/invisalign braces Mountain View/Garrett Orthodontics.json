@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Garrett Orthodontics",
+    "address": "1640 Palmetto Grande Dr, Mt Pleasant, SC 29464",
+    "latitude": 32.8285,
+    "longitude": -79.830252,
+    "rating": 4.9,
+    "ratingCount": 39,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.charlestonorthodonticspecialists.com/locations/mt-pleasant/",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.charlestonorthodonticspecialists.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmv-EScuAmgBo9j1muLOpXAq24t7ZzR8xeUz9x5QfEOBmNHonHR92O9EuyP1fElYrAugPBgRqD0EYi7y2JRY6cmzPGj4x218c5rSLVaGQo5HEpoqv5cHEzsu2_RqapE-um96A8loA",
+    "cid": "10611999722337358797",
+    "fid": "0x88fe71f67800f045:0x93456585ce7653cd",
+    "placeId": "ChIJRfAAePZx_ogRzVN2zoVlRZM"
+}

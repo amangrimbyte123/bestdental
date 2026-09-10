@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Beloit Memorial Hospital",
+    "address": "1969 W Hart Rd, Beloit, WI 53511",
+    "latitude": 42.548853199999996,
+    "longitude": -89.0080105,
+    "rating": 2.4,
+    "ratingCount": 235,
+    "type": "Doctor",
+    "types": [
+        "Doctor",
+        "General hospital"
+    ],
+    "website": "https://www.beloithealthsystem.org/",
+    "phoneNumber": "(608) 364-5011",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMKRBDtugTiFUVKfeNtMCbQbJd8DUlmMZRMB1RXZO_QaFOLMJHYN4LjZZ2ZS8djQtIsTK3i5yIEOFrL63uEAMp-V0i19jnr4sabe67UvWkqZ5kuZ3x0WBzzEYtiD5_tzJC8jF5AA",
+    "cid": "2486666981331662658",
+    "fid": "0x88061df791014f7b:0x22826a71d0f77742",
+    "placeId": "ChIJe08BkfcdBogRQnf30HFqgiI"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Naamans Dental",
+    "address": "2018 Naamans Rd, Wilmington, DE 19810",
+    "latitude": 39.823237,
+    "longitude": -75.496436,
+    "rating": 4.9,
+    "ratingCount": 400,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.naamansdental.com/",
+    "phoneNumber": "(302) 475-3743",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSty0FLmMrc4UEVYwh2p8rzBcqrwgD_o81AVDU241X33EUg5_NHsyhRckGkYHRiKkTzWg_EzVn0mdSh5pJFfbL1tlDtxUrh117HsT_2audV7zmzwf04QkcXUDjuZjba-tT0nCOtmRNtIA",
+    "cid": "2275446681213305011",
+    "fid": "0x89c6e4ec8aecd803:0x1f9402b3630f80b3",
+    "placeId": "ChIJA9jsiuzkxokRs4APY7MClB8"
+}

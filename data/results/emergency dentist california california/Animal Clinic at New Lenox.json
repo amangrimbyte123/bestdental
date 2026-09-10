@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "Animal Clinic at New Lenox",
+    "address": "1328 N Cedar Rd, New Lenox, IL 60451",
+    "latitude": 41.5305986,
+    "longitude": -87.9659393,
+    "rating": 4.7,
+    "ratingCount": 297,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "http://animalclinicnewlenox.com/",
+    "phoneNumber": "(815) 485-4477",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/64351ac24e2c6?r=8&rwg_token=AE37R_gC_VFWgai0uf9Z_X9ET4POYv50NpvnYF8dPLw_EIOrTGFsPLdO-Pwn2h79BnNziRIzijfyoK3aF-aExX5dPS0_NsoV-A%3D%3D",
+        "http://animal-clinic-at-new-lenox.book-myvet.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmccHwHTGfWxSyi7XU0kSxIZMTa_o6jubL0bMKmCIIYtIe8Kgt2etIGXjyV2_UZLz33F3fkFvqON4ZMIWqgQ2-0XZPvLaIxYTKTAXqUWVl6LdoWWfd-hlpwulZDf_4h6kqKo5iB",
+    "cid": "15135550953008345917",
+    "fid": "0x880e691ba63d82f5:0xd20c476671e3333d",
+    "placeId": "ChIJ9YI9phtpDogRPTPjcWZHDNI"
+}

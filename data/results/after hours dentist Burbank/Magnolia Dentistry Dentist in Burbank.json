@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Magnolia Dentistry | Dentist in Burbank",
+    "address": "2800 W Magnolia Blvd, Burbank, CA 91505",
+    "latitude": 34.1706584,
+    "longitude": -118.337949,
+    "rating": 4.7,
+    "ratingCount": 349,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.magnoliadentistry.com/",
+    "phoneNumber": "(818) 846-9041",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "bookingLinks": [
+        "https://patient.modento.io/magnolia-dentistry/consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnURPnRyhh-hcgvSqek8My_6k9WZpT5_DvnpPzjhVbfRibJIwQrrfRGKAh_UJlxfUlSL_xVfCd0js4KWY8R5TbsT-WsMi8hZoxEcZErNmr7ZmzcSxbymVcM6Fjbftk3FZyt3rtH",
+    "cid": "12709261792900988353",
+    "fid": "0x80c2957c5ba30927:0xb0605e439b4ebdc1",
+    "placeId": "ChIJJwmjW3yVwoARwb1Om0NeYLA"
+}

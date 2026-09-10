@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Fremont Family Dentistry",
+    "address": "102 S Sycamore St, Fremont, NC 27830",
+    "latitude": 35.5428199,
+    "longitude": -77.9737777,
+    "rating": 4.9,
+    "ratingCount": 275,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.fremontncdentist.com/",
+    "phoneNumber": "(919) 242-5500",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/fremontfd?rwg_token=AE37R_jQrAXeUbfbbovnPawH0VArVvA7TDDTC9ixMQjoHcCnDlVwWy3ltV27PX7pO2naVpXhD6a2HQ_vSx8K95xWy5_4r8YIng%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIFI7N4urd_n8ZqNApRPMEeKbf_NpE2vjYbupkDYzCIpC-NeMKh0EoZLSDbCywzbzPRO_tLsnhbOdT_v82PyLiOkj8npjIYWuvbKw-vdTGvXRXOlHNOBr5renAvmyrxjShJqVilQ",
+    "cid": "4270008309494262997",
+    "fid": "0x89ac1db332f75b47:0x3b421def1b5f2cd5",
+    "placeId": "ChIJR1v3MrMdrIkR1SxfG-8dQjs"
+}

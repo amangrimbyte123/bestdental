@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "VCU School of Dentistry",
+    "address": "520 N 12th St, Richmond, VA 23298",
+    "latitude": 37.541829199999995,
+    "longitude": -77.42915909999999,
+    "rating": 4.2,
+    "ratingCount": 301,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "University"
+    ],
+    "website": "http://www.dentistry.vcu.edu/",
+    "phoneNumber": "(804) 828-9190",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEDlqRNxON1EPKhEZYs11HwxumIPVaO0JWlhLkVyEcvKNY40g3pKs1KL8epmgpHMOGf_qLzCHQykMkTsKbQfkJU2w155s3IKRAdWeBkiwNUKZNUgjTp707JdvJlGJ2noo8Ehk",
+    "cid": "13349458016617772882",
+    "fid": "0x89b11126b25f23cf:0xb942cd56707e3752",
+    "placeId": "ChIJzyNfsiYRsYkRUjd-cFbNQrk"
+}

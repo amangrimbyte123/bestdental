@@ -1,0 +1,41 @@
+{
+    "position": 6,
+    "title": "DentArt Chicago",
+    "address": "2016 S Michigan Ave, Chicago, IL 60616",
+    "latitude": 41.854926999999996,
+    "longitude": -87.6240615,
+    "rating": 4.9,
+    "ratingCount": 651,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Prosthodontist",
+        "Surgical center"
+    ],
+    "website": "https://www.dentartchicago.com/",
+    "phoneNumber": "(312) 465-5912",
+    "openingHours": {
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dentartchicago.com/contact/",
+        "https://api.leadconnectorhq.com/widget/group/oc4LnUVcDbT0suR4zmvF?rwg_token=AE37R_iPsNU-8XfTiT5z3QsupdSybaah1jgHCkTG_1b5dZTGlEzUzKGse4Yrs5cdwsPClyOpnZOUOvh8rmIp7V0mRDg_gevkln7hguSuQwdm3XGS9d6LhtI%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQytseaoZSCmlkfaOymvbyYYjHaqOmJojetzaht2M4LCS4oJFLr__ktOSaF39JpfOcdXZClZXZ06f6w6NKC2eFARlu3ogXgErUUWkcLPG4hRsEvBWEYkG7a_GGP5JBn1FAUac",
+    "cid": "9882238431355917252",
+    "fid": "0x880e2dad81c52bbf:0x8924c37eb6aed3c4",
+    "placeId": "ChIJvyvFga0tDogRxNOutn7DJIk"
+}

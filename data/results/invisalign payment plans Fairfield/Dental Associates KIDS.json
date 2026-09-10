@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dental Associates KIDS",
+    "address": "2397 Black Rock Tpke #3229, Fairfield, CT 06825",
+    "latitude": 41.1831797,
+    "longitude": -73.2562256,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://dentalassociateskids.com/fairfield/",
+    "phoneNumber": "(203) 372-8961",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=l1R1ZP2yxa5fe0UynV7F8g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=87.32496&pitch=0&thumbfov=100",
+    "cid": "12900278645218279038",
+    "fid": "0x89e80ff4ac9b3123:0xb306ff1447cafe7e",
+    "placeId": "ChIJIzGbrPQP6IkRfv7KRxT_BrM"
+}

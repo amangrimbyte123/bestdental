@@ -1,0 +1,39 @@
+{
+    "position": 11,
+    "title": "Elite Dental of Natick",
+    "address": "232 Pond St, Natick, MA 01760",
+    "latitude": 42.2777513,
+    "longitude": -71.3757964,
+    "rating": 4.8,
+    "ratingCount": 1004,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://elitedentalofnatick.com/",
+    "phoneNumber": "(508) 319-9339",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/a8fb05e022fc4c518a52f6e32533af0c/ScheduleNow"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_X2z7XLluJ8n0o5BwKVLy9QNkQ_6en8lbKzNnVRgTPpNUe3NN2ELCiMBrtYn1YhUXcpzK9Xh6CE3nG1ydlD3N-Bf6T-JELv1kmzctuR1NJhB78ZGQKYXTveJwK_8T96fEcRw",
+    "cid": "3113866361022182114",
+    "fid": "0x89e387dbf1c505b9:0x2b36acf516c3f2e2",
+    "placeId": "ChIJuQXF8duH44kR4vLDFvWsNis"
+}

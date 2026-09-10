@@ -1,0 +1,34 @@
+{
+    "position": 19,
+    "title": "Lakeview Dental Care of Linwood Affiliated with The Smilist Dental",
+    "address": "214 New Rd, Linwood, NJ 08221",
+    "latitude": 39.3579862,
+    "longitude": -74.5685056,
+    "rating": 4.9,
+    "ratingCount": 1560,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.lakeviewdentalcare.com/location/linwood/",
+    "phoneNumber": "(609) 653-0980",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7:30 PM",
+        "Wednesday": "7:30 AM–7:30 PM",
+        "Thursday": "7:30 AM–7:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/thesmilist?lid=150542",
+        "https://nexhealth.info/book/appt/thesmilist?lid=150542&rwg_token=AE37R_gQe3VhJ3aRAWI_VDqUoN2tIWKIz8-_auXgVvmMNbMARX8oedpA-y087dbOYCQfX5IKdKtZsGqDXkS_6c-ILCV1A3dyXA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3fHgGimRVcSiyILnFAY7_LgHq1AmeMQf9YVLQhqK1bVsHHLNlTPr6Nb85cpqAx3S_qjL1vQ1HDvzcZjLCYGgp6f6fcq9-CpFn-Gm3UzebMPhCW6w3MHMC4pOm1Wxt2KRBTqWF",
+    "cid": "15189224487411895833",
+    "fid": "0x89c0ea7384ea3729:0xd2caf73201d9ce19",
+    "placeId": "ChIJKTfqhHPqwIkRGc7ZATL3ytI"
+}

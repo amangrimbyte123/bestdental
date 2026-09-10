@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Clínica Médica e Dentária Mont’Alverne",
+    "address": "R. da Esperança n° 14, 9700-073 Angra do Heroísmo, Portugal",
+    "latitude": 38.6564202,
+    "longitude": -27.2205244,
+    "rating": 4.8,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical clinic",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "+351 961 932 211",
+    "openingHours": {
+        "Tuesday": "12:30–10 PM",
+        "Wednesday": "12:30–10 PM",
+        "Thursday": "12:30–10 PM",
+        "Friday": "12:30–10 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12:30–10 PM"
+    },
+    "bookingLinks": [
+        "https://wa.me/+351961932211"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl80pXY53GK9XxTsHb9fKBl4Zu5KLUzt6HDZGnaND_KB1BYVEeNTv-huQUD-EVkEb2-MDPlXo3WoELfcR80YZK_BjgpPPTB70WJF8znaJuOkOFYHis1FoRCBsuThvI_UCmTG_6Qnw",
+    "cid": "10746726042842569742",
+    "fid": "0xb467fd17d6640b5:0x95240a65ba121c0e",
+    "placeId": "ChIJtUBmfdF_RgsRDhwSumUKJJU"
+}

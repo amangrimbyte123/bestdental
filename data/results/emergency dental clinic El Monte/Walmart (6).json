@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart",
+    "address": "2300 Dixwell Ave, Hamden, CT 06514",
+    "latitude": 41.3736477,
+    "longitude": -72.91900799999999,
+    "rating": 3.9,
+    "ratingCount": 2562,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3545-hamden-ct?veh=seo_loc",
+    "phoneNumber": "(203) 230-0285",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlcpLx91cLKWuoR-BwEN9lXHllJaOMARAJfweWVyjZSHzlW5nRoknBeCDnLco8dW8gqXz1vFwMMl-R3Q9Hk9BNdfFgumNwS5dwbiIiGs0_39GfE8qzJXWUTB2FjhSf1WZOT7a8R",
+    "cid": "3967743375822866248",
+    "fid": "0x89e7da689b54a011:0x371041940bd4c748",
+    "placeId": "ChIJEaBUm2ja54kRSMfUC5RBEDc"
+}

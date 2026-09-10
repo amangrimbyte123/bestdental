@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Montefiore Hospital",
+    "address": "111 E 210th St, Bronx, NY 10467",
+    "latitude": 40.8803814,
+    "longitude": -73.8799291,
+    "rating": 3,
+    "ratingCount": 769,
+    "type": "General hospital",
+    "types": [
+        "General hospital"
+    ],
+    "website": "http://www.montefiore.org/",
+    "phoneNumber": "(718) 920-4321",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTv7Zit-eEenTfImemv6b-kXW5Xv5AbEKMOcFwNOTJf-AwbdfG_N5wpS8wHC0UHPgKCNqdRjsDbS3biRBP5GdaquW34Wl6KA422wwlq_UQ0eJn1oC7W1plbrBCDJXUACXRvrftGA",
+    "cid": "13692742670339328252",
+    "fid": "0x89c2f30d1c212ae7:0xbe0664e95268c8fc",
+    "placeId": "ChIJ5yohHA3zwokR_MhoUulkBr4"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Appel Orthodontics",
+    "address": "211 Geiger Rd, Philadelphia, PA 19115",
+    "latitude": 40.10908,
+    "longitude": -75.0487199,
+    "rating": 5,
+    "ratingCount": 1736,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://appelortho.com/",
+    "phoneNumber": "(215) 676-3070",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–6 PM"
+    },
+    "bookingLinks": [
+        "https://appelortho.com/schedule-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkW_qsEdrG5i4I2qRZb6eRnCkOSXFEcxRO_gWJPW8G9F2U3DXyHolJgnLzVvNJpvqZu7JxjTXEnPaijJ1puBFeYAxrfsixtVhITLmNAeom3wApr94CV7MwM7UbeWcRejslvqrfv",
+    "cid": "380087057263687827",
+    "fid": "0x89c6b3b7d7a5d765:0x546572a2fecf893",
+    "placeId": "ChIJZdel17ezxokRk_jsLypXRgU"
+}

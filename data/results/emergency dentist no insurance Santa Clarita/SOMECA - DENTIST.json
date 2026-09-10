@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "SOMECA - DENTIST",
+    "address": "Cra. 42g #80-115, Nte. Centro Historico, Barranquilla, Atlántico, Colombia",
+    "latitude": 10.995397899999999,
+    "longitude": -74.8175196,
+    "rating": 3.8,
+    "ratingCount": 162,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.someca.co/",
+    "phoneNumber": "+57 605 3100030",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4HkW0LAwN4S4jZGs1i-r4U2DJS0SVMEqXs5mevylmcAcz6SP0cUvD1aNTmbDr5CIAZ_G08jnPeImlJfdnxiviMuqD-YdVFAyTUluG5m6TcYd2R1GDaA_zIyvwzZnrrdxevP5m",
+    "cid": "8321973125985322923",
+    "fid": "0x8ef42d06777635a7:0x737d967764b3c7ab",
+    "placeId": "ChIJpzV2dwYt9I4Rq8ezZHeWfXM"
+}

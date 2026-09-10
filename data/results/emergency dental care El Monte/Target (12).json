@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "60 Shining Willow Way, La Plata, MD 20646",
+    "latitude": 38.541151,
+    "longitude": -76.98174999999999,
+    "rating": 4,
+    "ratingCount": 303,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/laplata/2133",
+    "phoneNumber": "(301) 934-5900",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnu_-UOodB5Q_v2rzBcaoL5wMmc9kMI0HeDaT77LKNNfjXMf_PHHAmHsos89pNR4Pwmt1kWBQRYZGP1ObMQ_jMsIJ32ruIPCmLbxfc2oJMLcv_2jVnWGZJDJ5GM00n660C_vZL_",
+    "cid": "5715693828608060333",
+    "fid": "0x89b708f220e15cdb:0x4f5239410b136bad",
+    "placeId": "ChIJ21zhIPIIt4kRrWsTC0E5Uk8"
+}

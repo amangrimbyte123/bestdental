@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Cleveland Clinic Weston Hospital",
+    "address": "3100 Weston Rd, Weston, FL 33331",
+    "latitude": 26.0817052,
+    "longitude": -80.36481959999999,
+    "rating": 2.9,
+    "ratingCount": 1360,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Cancer treatment center",
+        "General hospital",
+        "Hospital",
+        "Mammography service",
+        "Medical diagnostic imaging center",
+        "Medical laboratory",
+        "Pharmacy"
+    ],
+    "website": "https://my.clevelandclinic.org/florida/locations/weston-hospital",
+    "phoneNumber": "(954) 659-5000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKUslurJ-3H6N_6Vl9wpleLXbFU8z-DmdJjGb3rV9R-UTSyLudeFysvJW8RiWYvc754xwim1z93npQ9n8F7mDOT6MyI2meBz6ruh2w8ORhf8SXsdl2Tz6L1uBXTRylR42OHtpc",
+    "cid": "8933836604378178114",
+    "fid": "0x88d9a0b56a39a1df:0x7bfb5d0ee557e242",
+    "placeId": "ChIJ36E5arWg2YgRQuJX5Q5d-3s"
+}

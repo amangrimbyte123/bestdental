@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "The Dental Club",
+    "address": "1200 Linden Ave, Stratford, CT 06615",
+    "latitude": 41.1920332,
+    "longitude": -73.1342421,
+    "rating": 5,
+    "ratingCount": 53,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://the-dental-club.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+    "phoneNumber": "(203) 378-0182",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/the-dental-club-142406?LocIdent=343117&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_cCWNwaExBUy08wauofPARQ-lo_3AfwdPaV1kCFINcu1TZMYw-entity&rwg_token=AE37R_h8iKdMrQiKdIZy7lJ87eHHmZPAhbkjVZeIgLPC-E3KuBS2h7G5orki-F1lcnTpw60hSLsZVwKA5BP9c58314kBJQ8k__LBLb8TLHEZLwP-r4S8M6c%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm6k1wEQ4BXy9Nnx1qibbDJ7gg4UnpoylwjNbP28zU9wgKuwL81Mr8BTVZXoYIxBEAHhh-u19ju1j_GMfAT8qipQ8Xk0QOuvpOAm7pyHnv18TN_caDziXN2vi7bhLNzdRBirkClr0nPRIQ",
+    "cid": "904832364304393188",
+    "fid": "0x89e80d6311322495:0xc8e9c3dc7a3e3e4",
+    "placeId": "ChIJlSQyEWMN6IkR5OOjxz2cjgw"
+}

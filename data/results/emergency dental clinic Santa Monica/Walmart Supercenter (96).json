@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "6000 Ogeechee Rd, Savannah, GA 31419",
+    "latitude": 31.999711599999998,
+    "longitude": -81.2579061,
+    "rating": 3.8,
+    "ratingCount": 6972,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/635-savannah-ga/?veh=seo_loc",
+    "phoneNumber": "(912) 921-0882",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXWQi2s-KyHQGpOJhBxL-l7o0BTSMIJr4Oio4g4AEHK8ifz3_-X9Ipb0_KQ--IJGOW6cdDMCqsEAdaPlzyqkCM4--71EuwWxY89_lvl5hgPxxMX0XXNOR6kf9lmADXrWR80IJ1",
+    "cid": "6290411511737980263",
+    "fid": "0x88fb0964acebf50f:0x574c07f1202b9567",
+    "placeId": "ChIJD_XrrGQJ-4gRZ5UrIPEHTFc"
+}

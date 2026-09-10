@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "East Mill Animal Hospital",
+    "address": "57 High St, North Andover, MA 01845",
+    "latitude": 42.702596,
+    "longitude": -71.1247456,
+    "rating": 4.9,
+    "ratingCount": 52,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://www.eastmillanimal.com/",
+    "phoneNumber": "(978) 933-9339",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://eastmillanimal.use1.ezyvet.com/external/portal"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTp_Vwpk-8K9R5uUSM94oELGop6iwjzFuRixjO33RPLYeJIFCZV9tsLKqmd0hxqOhje9xVv-0y4Fr_6W2xmYCWVjvY0gB6ihyUuOyw0o3K-7tSrrzTakGgDtQNwBR44gab_T4",
+    "cid": "10951121150716791197",
+    "fid": "0x89e30769c59f2ccb:0x97fa32aa40bdc99d",
+    "placeId": "ChIJyyyfxWkH44kRncm9QKoy-pc"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Nova Family Dental Center",
+    "address": "3533 Columbia Pike, Arlington, VA 22204",
+    "latitude": 38.8609995,
+    "longitude": -77.0938358,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.familydentalcenter.net/",
+    "phoneNumber": "(703) 705-9003",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.familydentalcenter.net/online-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKmp4nO0JY_ZX2QrTO7fouxWljErEgbrZD-uf74nhUm4ZvBrXy15muPdsYHzZ6LNn5l-AreQftfKvtd0wXS0873AwA4GwklV6eD1VAUc6vjuzUyJPwZ7znPhqMIGC4fJq2U5GGXQ8Ptr4G",
+    "cid": "12292562230017365364",
+    "fid": "0x89b7b7d8133d08ad:0xaa97f4382b919574",
+    "placeId": "ChIJrQg9E9i3t4kRdJWRKzj0l6o"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "CLINICA DENTAL LOS ANGELES",
+    "address": "22500, Malpaisillo, Nicaragua",
+    "latitude": 12.5940506,
+    "longitude": -86.6804002,
+    "rating": 4.8,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Hospital"
+    ],
+    "phoneNumber": "+505 8915 3022",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–12 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjCx2ZTWJZA_krGUP0rvsV2nPBV_-lqFMLiPRT-Z7HpkQz16LqSFYFqzurmezILH0WOtsLEVlSDsPA9tvNtA86XNMg5UwOL1dMUEKTjImGK-_nelPubVAjIQBFLYqkmXw_y4U",
+    "cid": "16366861038746174379",
+    "fid": "0x8f7111e742576523:0xe322c5663ea583ab",
+    "placeId": "ChIJI2VXQucRcY8Rq4OlPmbFIuM"
+}

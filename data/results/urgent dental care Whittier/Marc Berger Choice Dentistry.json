@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Marc Berger Choice Dentistry",
+    "address": "928 Woodrow St, Columbia, SC 29205",
+    "latitude": 34.0022802,
+    "longitude": -81.0048427,
+    "rating": 5,
+    "ratingCount": 269,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://mbchoicedentistry.com/",
+    "phoneNumber": "(803) 888-2012",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/710/index.html?amp%3Bmode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIroBVt44vybqkKqRYakgPEB7-1hNWt-FUigce7eWQJ3FWWiTYZ0ak1hyGQgEcDSQquKxwPTaaA0H-AJ_aX3b3rsbunOq_bjj1g_66eKVMXnjkBKi22kfLPLOElBR8fjdXPM8z6Q",
+    "cid": "68291461756912784",
+    "fid": "0x88f8a54b488104ad:0xf29eb8ff368490",
+    "placeId": "ChIJrQSBSEul-IgRkIQ2_7ie8gA"
+}

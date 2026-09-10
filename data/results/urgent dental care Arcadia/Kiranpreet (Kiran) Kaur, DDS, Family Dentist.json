@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Kiranpreet (Kiran) Kaur, DDS, Family Dentist",
+    "address": "563 Epsilon Dr Ste 100, Pittsburgh, PA 15238",
+    "latitude": 40.4976923,
+    "longitude": -79.8769772,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://kaurdentalpgh.com/",
+    "phoneNumber": "(412) 406-8100",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=B_Uppt0VEDj5Yzm3m8R3NQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=243.63129&pitch=0&thumbfov=100",
+    "cid": "7634664321187816376",
+    "fid": "0x8834ed1a8ea7d133:0x69f3c6bffbbfa3b8",
+    "placeId": "ChIJM9GnjhrtNIgRuKO_-7_G82k"
+}

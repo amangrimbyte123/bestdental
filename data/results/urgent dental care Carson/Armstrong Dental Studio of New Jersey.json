@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Armstrong Dental Studio of New Jersey",
+    "address": "282 Grand St, Jersey City, NJ 07302",
+    "latitude": 40.7164737,
+    "longitude": -74.0462574,
+    "rating": 4.8,
+    "ratingCount": 423,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://www.armstrongdentalstudio.com/",
+    "phoneNumber": "(212) 537-6028",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/armstrong-dental-studio-downtown-jersey-city/g/google-schedule-link?rwg_token=AE37R_hnR1LfsWDdWFzuwmNVA-zJQ0SOZStNhGFOEgoHm2YZpsannLiPsHv38ldLSdMsK0C3GVHZwcjvMnx4iruisaygmWpQIVxqr5NAp08kBV6J4y65tCw%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlqOqX0zuxKXZWZe42mAQpjB6I2SPMoKBR8n9HbRIM7-bTJ5yGNOYduELVK3u0sGoi4ZSO-l18gSJwgFH7u9xfCzcgRPHy0EdvKnl5yeONxcSP5tkAJOVZQiaNvIxfa5rWvPhzF",
+    "cid": "14573565050700178654",
+    "fid": "0x89c25177de65632d:0xca3fb433160824de",
+    "placeId": "ChIJLWNl3ndRwokR3iQIFjO0P8o"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "PERKADENT",
+    "address": "1878 SW 57th Ave, Miami, FL 33155",
+    "latitude": 25.754196099999998,
+    "longitude": -80.2878875,
+    "rating": 5,
+    "ratingCount": 301,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental implants provider",
+        "Dentist"
+    ],
+    "website": "http://www.perkadent.com/",
+    "phoneNumber": "(305) 262-9299",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvO1c83PpaVOGPj5tl62sNyIgRAZR3Bo3pIstjkxfxsUuuRNYo-JHlWb6112IP1wuxTNGGhrtVYYSzQjeiC5SHff8RSCPbP5eZLGoMd3-4dnzPW25DxGNO7pAX2Q0okkaXu_qvkA",
+    "cid": "992984567771083009",
+    "fid": "0x88d9b82fdbd5041b:0xdc7ca340d70b101",
+    "placeId": "ChIJGwTV2y-42YgRAbFwDTTKxw0"
+}

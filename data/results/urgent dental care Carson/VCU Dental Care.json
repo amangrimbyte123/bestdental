@@ -1,0 +1,36 @@
+{
+    "position": 16,
+    "title": "VCU Dental Care",
+    "address": "520 N 12th St, Richmond, VA 23298",
+    "latitude": 37.541706399999995,
+    "longitude": -77.4291271,
+    "rating": 4.5,
+    "ratingCount": 485,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental school",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://vcudentalcare.com/",
+    "phoneNumber": "(804) 828-9190",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQs5P7GIofq7mM_aHUCfwdMTSXlP0BG6aiNdgX_rFhn7p2Sfobch26B_XtxWFXrm4_UEYoMghyEelPsXiW4D2xM3A3DT-n0edOeMpF360EUddb0fwE5Qb-Nr3WDi6HMMI84Ypa",
+    "cid": "1331686373998784765",
+    "fid": "0x89b11121505865b3:0x127b19b39a6cf0fd",
+    "placeId": "ChIJs2VYUCERsYkR_fBsmrMZexI"
+}

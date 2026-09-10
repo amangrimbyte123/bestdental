@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "MedVet Norwalk",
+    "address": "129 Glover Ave Suite 1A, Norwalk, CT 06850",
+    "latitude": 41.1507466,
+    "longitude": -73.42811549999999,
+    "rating": 4.8,
+    "ratingCount": 673,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet store",
+        "Veterinarian"
+    ],
+    "website": "https://www.medvet.com/location/norwalk/",
+    "phoneNumber": "(203) 838-6626",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://www.medvet.com/schedule-online-appointment/?locationid=MVN-N-29"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_7xfahgU2HVQvtcNuMN-JrkXJ8rx-N0jC13-pYNQlp_HRtfm5piNZhQIXU5k_DhmyFCVCT5YXpiSJPSirvfWy1l0qEqSQZmkbH46w28FVuM15E7VYch14cOac4jyA0Q4kCDJOuQ",
+    "cid": "9147097692795850311",
+    "fid": "0x89e81db1cdc1709f:0x7ef104e360e44e47",
+    "placeId": "ChIJn3DBzbEd6IkRR07kYOME8X4"
+}

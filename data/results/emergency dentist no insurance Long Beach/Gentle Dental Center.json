@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "Gentle Dental Center",
+    "address": "3497 Holland Rd #113, Virginia Beach, VA 23452",
+    "latitude": 36.8089356,
+    "longitude": -76.0934904,
+    "rating": 4.2,
+    "ratingCount": 80,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://gentledentalcenter.com/",
+    "phoneNumber": "(757) 431-1300",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://gentledentalcenter.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGGuDLXqvOczqsm68Bsx7wf4Jw4wXny0xxJwPQuJQhipz1h9yi1wLM6DWtrhINRXzsBqQkFMhQzlyGQmG-2Y7NIhfeK1H1MFM7HD20M1vTFSqxtggZm9nO5H8s2wWLPYyaMcIy",
+    "cid": "1546088980530884635",
+    "fid": "0x89babffa469de6c1:0x1574cfbc7bb0701b",
+    "placeId": "ChIJweadRvq_uokRG3Cwe7zPdBU"
+}

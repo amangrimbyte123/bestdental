@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "316 Indian Ridge Blvd, Mishawaka, IN 46545",
+    "latitude": 41.7151036,
+    "longitude": -86.1812155,
+    "rating": 3.8,
+    "ratingCount": 6071,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2678-mishawaka-in/?veh=seo_loc",
+    "phoneNumber": "(574) 243-9188",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTdyQ_2NJ_eckCvWiRNgii0LMkRdzLveWaYvEm8bWMAY5DszycLPoes7AM7LpQZCvgO8Xj9hOf6S0BrahGj8WZxERkeZiW1uFMuj-9U_vw4gpRDEVbLdok50qY96mJf8AaYg3e",
+    "cid": "2791924755785283436",
+    "fid": "0x8816d218def74f2f:0x26bee8c5ec33776c",
+    "placeId": "ChIJL0_33hjSFogRbHcz7MXoviY"
+}

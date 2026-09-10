@@ -1,0 +1,40 @@
+{
+    "position": 18,
+    "title": "Apple Tree Dental",
+    "address": "3429 Wonderland Rd S Unit 6, London, ON N6L 0E3, Canada",
+    "latitude": 42.92734,
+    "longitude": -81.27922,
+    "rating": 4.9,
+    "ratingCount": 27,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://appletreedental.ca/",
+    "phoneNumber": "+1 226-667-4600",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9:30 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://appletreedental.ca/book-your-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBAOiQw8jn-OzCXgpTgH3UHqtzwTzxiDHXNtQGzxpD5gh4HybX9BDUmTEF0L2TU5HrSqovkOiHtOc2LcWrf0ND25UfD3njNQP_YtBMLHIp8dIcJpcP3AITRgjm9E5aFFZF_easbQ",
+    "cid": "9559769607349047847",
+    "fid": "0x882ef182f64b72a3:0x84ab1fcedc9d9227",
+    "placeId": "ChIJo3JL9oLxLogRJ5Kd3M4fq4Q"
+}

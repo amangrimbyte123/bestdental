@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Dentistry of Venice",
+    "address": "1515 S Tamiami Trl Ste 3, Venice, FL 34285",
+    "latitude": 27.078032399999998,
+    "longitude": -82.42812099999999,
+    "rating": 5,
+    "ratingCount": 258,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://dentistryofvenice.com/",
+    "phoneNumber": "(941) 441-9275",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/c4552fa9cde641d0b6f2a3809ac9e735/online-scheduling/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnOSbyyZnaqs2pb_6Wh1Mp5lcVewvNlvN1Jarwv0-XrmbEL1TX4HKv7NWU8PWI9pmvHLcO5XH-oBBsQnPJdi3odirxouUW0uwJDTXTHI8hW-E9JmrxKUkLapDw4aj5ohfueyhOX_HlW1Ka4",
+    "cid": "3819702057733329476",
+    "fid": "0x88c35bafc610058d:0x35024ec8ab061244",
+    "placeId": "ChIJjQUQxq9bw4gRRBIGq8hOAjU"
+}

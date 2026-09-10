@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "University Of Toledo Medical Pavilion",
+    "address": "125 Hospital Dr, Toledo, OH 43614",
+    "latitude": 41.6186467,
+    "longitude": -83.6175871,
+    "rating": 3.6,
+    "ratingCount": 19,
+    "type": "University hospital",
+    "types": [
+        "University hospital"
+    ],
+    "website": "https://health.utoledo.edu/directions/medicalpavilion.html",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnV9ZEpSLJqNa9K1Z17IF6LNBEo7kBucQTUyx4TR5xeL44LsNPSJbOa9p6WHSyUZPKU44stBXhpxLlFcpVMisBBNxUP378ZL-yBdHTUvmddmoJNYbJROxiAi0cGi07Z3Fb7I_VT",
+    "cid": "11336654623745086528",
+    "fid": "0x883c785e9f98aa79:0x9d53e350ed9d9440",
+    "placeId": "ChIJeaqYn154PIgRQJSd7VDjU50"
+}

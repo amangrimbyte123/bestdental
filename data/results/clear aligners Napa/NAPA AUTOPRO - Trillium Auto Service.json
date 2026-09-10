@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "NAPA AUTOPRO - Trillium Auto Service",
+    "address": "475 Upper Wellington St, Hamilton, ON L9A 3P3, Canada",
+    "latitude": 43.2410801,
+    "longitude": -79.86534549999999,
+    "rating": 4.8,
+    "ratingCount": 215,
+    "type": "Vehicle repair shop",
+    "types": [
+        "Vehicle repair shop",
+        "Shock absorbers & suspension shop",
+        "Brake shop",
+        "Car Battery Shop",
+        "Chauffeur service",
+        "Oil change service"
+    ],
+    "website": "https://trilliumauto.ca/",
+    "phoneNumber": "+1 905-385-9885",
+    "openingHours": {
+        "Tuesday": "8 am–5 pm",
+        "Wednesday": "8 am–5 pm",
+        "Thursday": "8 am–5 pm",
+        "Friday": "8 am–5 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–5 pm"
+    },
+    "bookingLinks": [
+        "https://schedule.autoops.com/e6bbeaa7bb8843c4af8e1c5d483b6e34?rwg_token=AE37R_iMPmpNsj8omdbyGgIiF5Wm6RYGpna7Z7tF7Oy00dsvdLdzhPpwsZLfkk5hchSYmSaC896cxIRM9Uk3lvvd3T4FytkS5g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkg39tcxRqsfCOuPTkzILVbHOE2FHj1IWBfXXif8sTSfKUAy7oC1-dGVTkHDtzRDj3cGKR2UerYilVcq_FAHD5l1XA69odaWidE-W54Yvpu7w9FTipVN1Lhmwddcjz1vEPZzOIfukQTXG01",
+    "cid": "1953809058815483940",
+    "fid": "0x882c9ba37066e36f:0x1b1d52fcbda32024",
+    "placeId": "ChIJb-NmcKObLIgRJCCjvfxSHRs"
+}

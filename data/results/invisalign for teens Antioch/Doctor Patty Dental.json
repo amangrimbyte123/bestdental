@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Doctor Patty Dental",
+    "address": "1025 Red Oak Ln Ste 290, Lindenhurst, IL 60046",
+    "latitude": 42.414845899999996,
+    "longitude": -88.0567586,
+    "rating": 4.9,
+    "ratingCount": 228,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.doctorpattydental.com/",
+    "phoneNumber": "(847) 395-2010",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "10:30 AM–6:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/doctor-patty-dental-185423?LocIdent=426204&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_0JYMtnXTaUWKOD0Nt-5ybA-lo_lEjeAlQN4kCoqDlxxJp0QA-entity&rwg_token=AE37R_glgSeUzYqkEaoYzzhQ-7yvAJNGB5DBOTz_i94y3kZ81SxLp6zroOwvcHIJYul-jwJ4633-ad9hn8ixggtlikKXl107aw%3D%3D",
+        "https://www.patientsreach.io/schedule/DoctorPattyDental/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gcF9Inn1PYoIV9KMSYJiXRYEjqtqOqKyBI0sB4F6_Q7QkWTsmYLFvYBu7fxoItObSd946SeXiDhtvmI0dwTI4snRrb9w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNdHWN_RbXGregxeT10zWncUkY1Th848VO8Zpa5Tw8N7wdhRDRhkD2agQjFitpy1HXME7P1S7sgIT-l80aFc9anTIqr8SQzRr5b1SVRaykAlZPScQMkR96yq0BLRd0HcwicgalGw",
+    "cid": "14844914216798940281",
+    "fid": "0x880f84f926c5e2b1:0xce03bad415726c79",
+    "placeId": "ChIJseLFJvmED4gReWxyFdS6A84"
+}

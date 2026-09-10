@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "21920 US-119, Punxsutawney, PA 15767",
+    "latitude": 40.927742699999996,
+    "longitude": -78.98102639999999,
+    "rating": 3.9,
+    "ratingCount": 1637,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2664-punxsutawney-pa/?veh=seo_loc",
+    "phoneNumber": "(814) 938-3500",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAjMpj7vvMqKzpOGc9RfFk3lIvhhrzTSr2c6HfmLUD2rC67cb3sEZ_GuNtWOU_1-EV193gvkvvwmdn65WV3pQZ56FZC0ksYRUjv23oHka-Z2P4QJKsYF_2-dqYeg7xcPobIKct",
+    "cid": "9136410098354529503",
+    "fid": "0x89cc9799a728c389:0x7ecb0c93e2b6a4df",
+    "placeId": "ChIJicMop5mXzIkR36S24pMMy34"
+}

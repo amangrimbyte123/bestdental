@@ -1,0 +1,33 @@
+{
+    "position": 15,
+    "title": "Stevenson Smiles",
+    "address": "10407 Stevenson Rd, Stevenson, MD 21153",
+    "latitude": 39.410655899999995,
+    "longitude": -76.71315,
+    "rating": 4.9,
+    "ratingCount": 353,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Training center"
+    ],
+    "website": "http://www.stevensonsmiles.com/",
+    "phoneNumber": "(410) 834-4853",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "http://www.stevensonsmiles.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhbrOVTdc95wu50MnVT61mPLkhqFFP4J35M9Q7dtGdD16rfDwTSyfmwFbFc1evV1hFh2A6lLpFvN4NpgMfn3KgcsKYiLLFEOQ-5ygTy1x-ETXK6p2Y4WqSMVxBuJ_WHRLSwr1DG3JMmJA",
+    "cid": "4742081839696072645",
+    "fid": "0x89c810c2d21acdbb:0x41cf424efeea4fc5",
+    "placeId": "ChIJu80a0sIQyIkRxU_q_k5Cz0E"
+}

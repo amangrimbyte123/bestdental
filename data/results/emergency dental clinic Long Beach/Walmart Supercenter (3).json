@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "548 CC Camp Rd, Elkin, NC 28621",
+    "latitude": 36.2759486,
+    "longitude": -80.8325888,
+    "rating": 4,
+    "ratingCount": 3568,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1337-elkin-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 526-2636",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7TUaBUhRD4-mhmBAm20_G9ccZFK3sVfiElPY0axl_o7gu7Cwc0lOWknhbelIJPuCOKd8vj3ib0PAKon7QPAp3lNEQV00zH-9Uw7TXGMY87l1dfZm9wpS8GVb5JgfFZrl8XMlM",
+    "cid": "15838077216144478917",
+    "fid": "0x8851801587550959:0xdbcc2750797fd2c5",
+    "placeId": "ChIJWQlVhxWAUYgRxdJ_eVAnzNs"
+}

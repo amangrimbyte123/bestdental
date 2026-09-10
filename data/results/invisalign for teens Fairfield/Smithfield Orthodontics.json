@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Smithfield Orthodontics",
+    "address": "18496 Canteberry Ln, Smithfield, VA 23430",
+    "latitude": 36.9571101,
+    "longitude": -76.6005594,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.smithfieldorthodontics.com/",
+    "phoneNumber": "(757) 357-7321",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.smithfieldorthodontics.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl02nypbtw_E8FeVLjBM9lwTjylUVEV9ChPCGhS6oq-AzqJowrUqSFfuPCwkEh7_7wVF3Ri8pNV-8GIJDDtroRD8VfevhpmQxZabqUBo0pKI8yZ62OX1g7mWQVPIIPdFTYyCgMUBXtT2pHS",
+    "cid": "4284236736320299382",
+    "fid": "0x89b07386ca2e4d1d:0x3b74aa9ce20ce176",
+    "placeId": "ChIJHU0uyoZzsIkRduEM4pyqdDs"
+}

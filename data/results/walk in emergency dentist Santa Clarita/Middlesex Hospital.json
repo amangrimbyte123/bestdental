@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Middlesex Hospital",
+    "address": "28 Crescent St, Middletown, CT 06457",
+    "latitude": 41.5543067,
+    "longitude": -72.6472698,
+    "rating": 2.9,
+    "ratingCount": 351,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Diagnostic center",
+        "Emergency care service",
+        "Emergency room",
+        "Home health care service",
+        "Hospice",
+        "Hospital",
+        "Internist",
+        "Radiologist",
+        "Surgical center"
+    ],
+    "website": "http://middlesexhealth.org/location-finder/middlesex-hospital",
+    "phoneNumber": "(860) 358-6000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBD_YKK-x2SIFoUWfpqAZHHJo3poAR5MjCULeFVNFDrQldgbJfiL2umYOmXsIR8dCq6FSkPrORa7Z4hQcaXEHugvN1QooRINDqjWKwNWN9ZZ7f-4zl4Iu2-rqEik7q7vRbU8Qh",
+    "cid": "4349024278652088824",
+    "fid": "0x89e64a682e235125:0x3c5ad68a109b71f8",
+    "placeId": "ChIJJVEjLmhK5okR-HGbEIrWWjw"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "405 Murtha Dr, Waynesburg, PA 15370",
+    "latitude": 39.8937728,
+    "longitude": -80.12651249999999,
+    "rating": 4.1,
+    "ratingCount": 1759,
+    "type": "Hypermarket",
+    "types": [
+        "Hypermarket",
+        "Bakery",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5446-waynesburg-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 627-3496",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncajJZD3aieLFFrMhnx1TqhpLfOROqzK3cuMWPqOsxN_xYFblZZmWi86rN7UcspZrfWvzU6osv-HMgLUMXKDqcGc0bPpBd4_OgLTc4tLSiYuDPHWoP7LBVpI9gViInREv90rBg",
+    "cid": "15202627220278582886",
+    "fid": "0x8835a028aa6996b7:0xd2fa94e8ed639e66",
+    "placeId": "ChIJt5ZpqiigNYgRZp5j7eiU-tI"
+}

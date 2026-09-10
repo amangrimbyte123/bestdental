@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Westfall Orthodontics",
+    "address": "414 E Main St, Abingdon, VA 24210",
+    "latitude": 36.713909099999995,
+    "longitude": -81.96406549999999,
+    "rating": 5,
+    "ratingCount": 1125,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://westfallorthodontics.com/location/orthodontist-in-abingdon-va/",
+    "phoneNumber": "(276) 628-1327",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://westfallorthodontics.com/free-consult/",
+        "https://api.orthoascend.io/google/redirect/pitts-westfall-orthodontics-abingdon-va?rwg_token=AE37R_jn-GDZDJiisjgzDNSkKEbSILGweoiLfnJD59epJMH_Na0o3TXiVWhEZZxaLcAbNFdJadS8VqwNqWSgi4OYtGZKk3H_kw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQnMsYxADPk4O8OP5KGcgkZIYx7Ww4tzEUhMhoNNfmfu9Np7uame6dly3acuE_fFxZMzpFXNa9dy0KU8cvXlsKw89fjuZ4We3FNJOqYguvQUckS8kAAXEXLMYiBd-59UlaCJLn",
+    "cid": "533169356803665073",
+    "fid": "0x8850136ff15e370b:0x76632b48567ecb1",
+    "placeId": "ChIJCzde8W8TUIgRsexnhbQyZgc"
+}

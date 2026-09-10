@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Amboy Pediatrics",
+    "address": "321 State St, Perth Amboy, NJ 08861",
+    "latitude": 40.5094314,
+    "longitude": -74.26750779999999,
+    "rating": 4.7,
+    "ratingCount": 704,
+    "type": "Pediatrician",
+    "types": [
+        "Pediatrician"
+    ],
+    "website": "https://amboypeds.com/",
+    "phoneNumber": "(732) 719-4333",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDJ5gH_nn0KxKcL8Ik8pNPuhjRWudIxeqBm_DFWkl9TPKlfhG2kx54EEE3mJzezFgSaSAXIJYkM1zvGwbvkSH_8pghxxb3WyOO4HKDY-63kI9xL6jMZADeZyf52366xDZC3Grk",
+    "cid": "17617314872336459217",
+    "fid": "0x89c3ca7b5ae33c0f:0xf47d46892dd225d1",
+    "placeId": "ChIJDzzjWnvKw4kR0SXSLYlGffQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Centro Médico Quirónsalud Tenerife",
+    "address": "C. Álvaro Rodríguez López, 10, 38003 Santa Cruz de Tenerife, Spain",
+    "latitude": 28.4582952,
+    "longitude": -16.2566871,
+    "rating": 4,
+    "ratingCount": 545,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Medical Center",
+        "Dental hygienist",
+        "Dental radiology",
+        "Diagnostic center",
+        "Obstetrician-gynecologist",
+        "Medical laboratory",
+        "Public medical center",
+        "Specialized clinic",
+        "Urologist"
+    ],
+    "website": "https://www.quironsalud.es/",
+    "phoneNumber": "+34 922 57 42 33",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQibu-shuBW8fH4URUlfqyVKOyjNZrT3gZ1HdZBSmLiuN5gEOl0a4H-y4Tn2fm88tLJf8DPozBqMKxYg_kncXkqxewPAI69cU2yQXZlhqqYuTk3k8ouEQFwuc19wLX--T3_jEZ",
+    "cid": "7957399783072930879",
+    "fid": "0xc41cd40d6d89cc3:0x6e6e5cf14dd51c3f",
+    "placeId": "ChIJw5zY1kDNQQwRPxzVTfFcbm4"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Emergency Dental Care 7 Days",
+    "address": "207 Hallock Rd #5, Stony Brook, NY 11790",
+    "latitude": 40.8749075,
+    "longitude": -73.12339229999999,
+    "rating": 4.1,
+    "ratingCount": 45,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.emergencydentalcareny.com/",
+    "phoneNumber": "(631) 751-8999",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=M-igAdNkd4o31xzZW-hsiw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=271.5286&pitch=0&thumbfov=100",
+    "cid": "12131645903929546555",
+    "fid": "0x89e838fa97932731:0xa85c43ac648b173b",
+    "placeId": "ChIJMSeTl_o46IkROxeLZKxDXKg"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walgreens",
+    "address": "2001 N Milwaukee Ave, Chicago, IL 60647",
+    "latitude": 41.9178305,
+    "longitude": -87.6883677,
+    "rating": 2.3,
+    "ratingCount": 462,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-2001+n+milwaukee+ave-chicago-il-60647/id=9000",
+    "phoneNumber": "(773) 772-2370",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncTbZqsFFO8waIIe6RI18AgXVNAiK6ferPwxsY66kK_8_XcOzGBR9eJSP20i8UKSEeX-KzM2Ym5sxnfxE4Y2Orm88OxXFyzG4flzUhxsI_j2ohz9MV97iUSa4Tb28h37qrQvis",
+    "cid": "727501383156569826",
+    "fid": "0x880fd2983dd3d847:0xa189aa74ca716e2",
+    "placeId": "ChIJR9jTPZjSD4gR4hanTKeaGAo"
+}

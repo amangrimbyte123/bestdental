@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "1191 Boston Post Rd, Milford, CT 06460",
+    "latitude": 41.234546099999996,
+    "longitude": -73.037826,
+    "rating": 3.7,
+    "ratingCount": 333,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/milford/2045",
+    "phoneNumber": "(203) 306-5063",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl24gwepGlS_NqzPxeXZnk11GI8exXqEDXU0zi_S6PIw4oFqn0wE1XFNlrtGxsAHbSMPT4cqrzQZYLt8Gsivoge9M-GPC9Q70kgR2PGZKRx_yLMsN0GPwsIFKl3ZJ22GCS0oTjGBw",
+    "cid": "17262879389654976372",
+    "fid": "0x89e87457ed550cff:0xef9211579ccc0774",
+    "placeId": "ChIJ_wxV7Vd06IkRdAfMnFcRku8"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Hickory Hills Dental Care",
+    "address": "1947 Florence Blvd, Florence, AL 35630",
+    "latitude": 34.823513999999996,
+    "longitude": -87.649419,
+    "rating": 4.8,
+    "ratingCount": 499,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.hickoryhillsdentalcare.com/",
+    "phoneNumber": "(256) 766-8800",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5uEz6vzy2b_8CWW9gA96PJvtGPD7cKpNS1KTpVlXkaTrLYP-HZBv4cy3SWrhXRVF2JyeiJxeBpQ_Q5V6Ru7c430jvkGUdPOi2juCaq6fpkvvzyvKCBpK1YSNU37FJ4-UTrKtv",
+    "cid": "11874246175911732404",
+    "fid": "0x887d49c8b519a819:0xa4c9cbfc0ac264b4",
+    "placeId": "ChIJGagZtchJfYgRtGTCCvzLyaQ"
+}

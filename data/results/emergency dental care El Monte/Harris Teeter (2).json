@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Harris Teeter",
+    "address": "401 M St SE, Washington, DC 20003",
+    "latitude": 38.8756768,
+    "longitude": -77.0002986,
+    "rating": 4.2,
+    "ratingCount": 3040,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Produce market",
+        "Seafood market"
+    ],
+    "website": "https://www.harristeeter.com/stores/grocery/dc/washington/the-yards/097/00383?cid=loc_09700383_gmb",
+    "phoneNumber": "(202) 554-0164",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty aids.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkamCmaRLIxOmBpWV61mUc8rSBrI9NLSVJDbsVcGeHeco27Ktb6rdwQJl-sCgjcxCHDcFiInDgpcHTluN2Ccx0uN7Gcn_Mu9FLL-kb46gdI3LtjBW6oql-VlNFHDPZWmLajJY9s",
+    "cid": "3212890490759549148",
+    "fid": "0x89b7b9d18bb215e7:0x2c967ae0f3f410dc",
+    "placeId": "ChIJ5xWyi9G5t4kR3BD08-B6liw"
+}

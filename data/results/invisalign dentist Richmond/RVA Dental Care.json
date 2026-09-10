@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "RVA Dental Care",
+    "address": "5204 Patterson Ave, Richmond, VA 23226",
+    "latitude": 37.575736,
+    "longitude": -77.507626,
+    "rating": 4.9,
+    "ratingCount": 833,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.rvadentalcare.com/",
+    "phoneNumber": "(804) 282-3838",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/rva-dental-care/g/google-schedule-link?rwg_token=AE37R_jDNEVh5OY0wO2Omb7MLqi9WiyZVkfoZCZFCioGDYQXldGsfkNV_5uDRRoPEY3dm0SI0CuuCHWyDX4pf9OKB77Uo-wyXw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbCPuAf3bXkQmmrtpF0wYCxJEtpT4xQOWkECmL1730wIH_GJAnDpvSGf1A96z4xjyNnuzdd9lJxzg3FFDc6yqJN0tDlXkuaq-1-7ookIQnNcPEiYqKMOMEEUknVAaNlGBkSiNmA-iD-4vU",
+    "cid": "10035453134501436609",
+    "fid": "0x89b1147b1e5db263:0x8b451774aa09dcc1",
+    "placeId": "ChIJY7JdHnsUsYkRwdwJqnQXRYs"
+}

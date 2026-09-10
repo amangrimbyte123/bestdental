@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Good Land Veterinary Clinic",
+    "address": "6854 N Santa Monica Blvd, Fox Point, WI 53217",
+    "latitude": 43.1416587,
+    "longitude": -87.9026107,
+    "rating": 4.8,
+    "ratingCount": 78,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://goodlandvetclinic.com/",
+    "phoneNumber": "(414) 312-4978",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmC8NcWDuTQ6KdRriy_sh9JJ4GTjYp9YuMvXikhvX8gySzriCtXPTjy5SwF8CrOgCReX6BS93OWR5GMEtIGodPyVdNwkfjNYAbu-06CpBiRDJ4OdXTPON4rRTg4GKeRWeJNmRzpAg",
+    "cid": "7842229375062033835",
+    "fid": "0x88051f727a368119:0x6cd5321113b4c5ab",
+    "placeId": "ChIJGYE2enIfBYgRq8W0ExEy1Ww"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Nova Dental",
+    "address": "240 Mulberry St 2nd Floor, Newark, NJ 07102",
+    "latitude": 40.730536099999995,
+    "longitude": -74.1710161,
+    "rating": 4.6,
+    "ratingCount": 441,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.novadentalnj.com/",
+    "phoneNumber": "(973) 755-3500",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6:30 PM",
+        "Thursday": "9 AM–6:30 PM",
+        "Friday": "9 AM–6:30 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.novadentalnj.com/schedule?utm_source=google_apt&ao=Google",
+        "https://www.tebra.com/care/practice/nova-dental-459044?lid=1714942645&rwg_token=AE37R_jbHqO1mlrXigANrjQB03pGxBQAjh1xBgB5cfSIa0tsrPA-XNryZV8Jt_pmaFIw_aJ2CsofCsoyRlJxW3Ld6nf-CK-Mry5Uc6SDQ8dLIxkAEPO1FgE%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8w8r9X5IkPr37IMnWGUmfpi7SpN-Is4A24RVRN1rsuJ-wHBA-Vl0V3D9WeV85UUKjMDH80lPDfY1UWfDB1nrHurlrDMRwQLBLE1cSgTlDtb-hPNG4AzULWQB-HdhkkzCZoWQW",
+    "cid": "8626609030586860527",
+    "fid": "0x89c253ec2a327a97:0x77b7df35244e83ef",
+    "placeId": "ChIJl3oyKuxTwokR74NOJDXft3c"
+}

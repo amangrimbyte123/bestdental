@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Morgan Dental",
+    "address": "1286 Upper James St, Hamilton, ON L9C 3B4, Canada",
+    "latitude": 43.213373999999995,
+    "longitude": -79.8887359,
+    "rating": 4.8,
+    "ratingCount": 120,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.morgandental.ca/",
+    "phoneNumber": "+1 905-529-2426",
+    "openingHours": {
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.morgandental.ca/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4_nbZr2rjTjEEz0Tek9ADeubc7j553CM2VSuOwoq1c_Hqc4EHdMRCYLkqURO1GDVsf_LbokscTOcQkDVmlAJzRevfgiuKXix_7t17-GkpdCRv-xVv8ECwrT32SO4EI3Zckr2R",
+    "cid": "5346966098493852067",
+    "fid": "0x882c9aec2cb7f6af:0x4a343d564ec849a3",
+    "placeId": "ChIJr_a3LOyaLIgRo0nITlY9NEo"
+}

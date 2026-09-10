@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Myers Gail L DDS",
+    "address": "7600 Ritchie Hwy, Glen Burnie, MD 21061",
+    "latitude": 39.1578241,
+    "longitude": -76.6191462,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(410) 760-6699",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WgLsC3diggQuWn4pHYq4VA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=173.42032&pitch=0&thumbfov=100",
+    "cid": "1818609239700021073",
+    "fid": "0x89c802e516b252e3:0x193cff77d5901f51",
+    "placeId": "ChIJ41KyFuUCyIkRUR-Q1Xf_PBk"
+}

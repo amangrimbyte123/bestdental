@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Saint Joseph Hospital - Elgin",
+    "address": "77 N Airlite St, Elgin, IL 60123",
+    "latitude": 42.0359686,
+    "longitude": -88.32744149999999,
+    "rating": 3.4,
+    "ratingCount": 610,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Medical Center"
+    ],
+    "website": "https://saintjosephelgin.com/",
+    "phoneNumber": "(847) 695-3200",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRpe4A3U2rKd-KQBnXvdVJscNkzxVP2CayoeGspDDOQCieS23x-H3aJWKGQxxmaEN5WFb_B5xrde99-cBUvLYffoVd-v2XtBq_sDfoPA2vQmSJ_rOMMDGMwx_x8-tVcNnzBFw",
+    "cid": "11241334071700094075",
+    "fid": "0x880f1ad21c223a17:0x9c013dc7712dfc7b",
+    "placeId": "ChIJFzoiHNIaD4gRe_wtccc9AZw"
+}

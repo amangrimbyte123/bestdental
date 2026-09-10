@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Steven Koos, MD, DDS",
+    "address": "4814 N Clark St Ste D, Chicago, IL 60640",
+    "latitude": 41.9695605,
+    "longitude": -87.6679102,
+    "rating": 4.7,
+    "ratingCount": 20,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental implants provider",
+        "Oral surgeon",
+        "Oral and maxillofacial surgeon"
+    ],
+    "website": "https://www.orasurgery.com/",
+    "phoneNumber": "(312) 667-8100",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "7 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=--DjwjofazBcYw5xs43r4Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=210.73549&pitch=0&thumbfov=100",
+    "cid": "13997087252143248003",
+    "fid": "0x880e2c80cc8ee857:0xc23fa4b232259283",
+    "placeId": "ChIJV-iOzIAsDogRg5IlMrKkP8I"
+}

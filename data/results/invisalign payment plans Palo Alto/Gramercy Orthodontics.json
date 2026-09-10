@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Gramercy Orthodontics",
+    "address": "200 E 15th St Ste PRB, New York, NY 10003",
+    "latitude": 40.7337844,
+    "longitude": -73.98647919999999,
+    "rating": 5,
+    "ratingCount": 171,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://gramercyorthonyc.com/",
+    "phoneNumber": "(212) 777-9177",
+    "openingHours": {
+        "Tuesday": "12–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://gramercyorthonyc.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmG4HWNzkGHTT9zSCKQCqXGJv2Kwb5cFXVHwJXofEDYHMhSn5zWQilQrMz57gLf9aq8hxRcbYqffDlH23dS2nlIbo_STowtOrb3Zjrr_CWJENJKS9-DwenhkqbtHzzaMgpSX5A",
+    "cid": "1166214503122316520",
+    "fid": "0x89c2599f037fbbfb:0x102f39e96683ace8",
+    "placeId": "ChIJ-7t_A59ZwokR6KyDZuk5LxA"
+}

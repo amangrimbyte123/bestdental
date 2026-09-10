@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Virginia Family Dentistry",
+    "address": "6441 Iron Bridge Rd, Richmond, VA 23234",
+    "latitude": 37.426628699999995,
+    "longitude": -77.49362529999999,
+    "rating": 4.9,
+    "ratingCount": 1035,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.vadentist.com/office-locations/ironbridge-courthouse/",
+    "phoneNumber": "(804) 743-8166",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=vadentist&ln=23"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQyp3GRxA2rHWC5IuTqi3BKm6OS47jMgsDL4qgajYGL3HLi_mxCV3x_u2aOnzQutL7DFXOqi8fsTSr9TsPrGIE2bWkmsfqDT-_8PqV6ugJc-lBlwreaf3ydsWO7_e6e1O04JPwLwqVAWY",
+    "cid": "3411212920107879802",
+    "fid": "0x89b10c4785c84127:0x2f571013d440cd7a",
+    "placeId": "ChIJJ0HIhUcMsYkRes1A1BMQVy8"
+}

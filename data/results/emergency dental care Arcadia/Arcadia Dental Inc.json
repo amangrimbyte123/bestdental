@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Arcadia Dental Inc",
+    "address": "1035 Main St, Hope Valley, RI 02832",
+    "latitude": 41.509425,
+    "longitude": -71.71391799999999,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.arcadiadentalri.com/",
+    "phoneNumber": "(401) 539-1090",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlA4JldxhcCYzKksWLhZkf9EgDGGRCSQA3k0uA4pbga5TFXxe7dmWcmTHzWjAuIjwz4k-sTzDdQhfQ86J640jjyQMHB3EsdYW63ykJAOVLbi0hQQNRlS290Zmgz6vfCt15-VCGJ97fjePjE",
+    "cid": "5360125615969088072",
+    "fid": "0x89e5c5a9c311c31b:0x4a62fdd93b4f3248",
+    "placeId": "ChIJG8MRw6nF5YkRSDJPO9n9Yko"
+}

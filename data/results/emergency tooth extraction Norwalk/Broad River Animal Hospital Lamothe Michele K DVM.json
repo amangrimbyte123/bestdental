@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Broad River Animal Hospital: Lamothe Michele K DVM",
+    "address": "89 New Canaan Ave, Norwalk, CT 06850",
+    "latitude": 41.126976,
+    "longitude": -73.432144,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.broadriveranimalhospital.com/",
+    "phoneNumber": "(203) 846-3495",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7Xxl2zxbJ2LBQpad_ThUkA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=148.58463&pitch=0&thumbfov=100",
+    "cid": "18125312189473119056",
+    "fid": "0x89e81dc790db4117:0xfb8a0b67809a5b50",
+    "placeId": "ChIJF0HbkMcd6IkRUFuagGcLivs"
+}

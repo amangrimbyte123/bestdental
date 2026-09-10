@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Dentist Dr Yelena Ladyzhenskaya.",
+    "address": "8686 Bay Pkwy, Brooklyn, NY 11214",
+    "latitude": 40.6007536,
+    "longitude": -73.9971753,
+    "rating": 2.3,
+    "ratingCount": 89,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 714-7000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9oxeki0RiWn7T2wkGKtb8BPG-KiMivLoQshNOdEuXxv3ASDTJwSfE8NEIgfCWIjnKMJyEIeO_EMZxWVlJWqGafqBuhbUDOiOIbNY2chmmqXp0VXW3VQ9-9sRvu5AITCrvv4vqsA",
+    "cid": "2958182657622713311",
+    "fid": "0x89c2457582bde05f:0x290d93743852a3df",
+    "placeId": "ChIJX-C9gnVFwokR36NSOHSTDSk"
+}

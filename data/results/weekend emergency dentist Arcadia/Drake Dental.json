@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Drake Dental",
+    "address": "465 S Drake Rd #1216, Kalamazoo, MI 49009",
+    "latitude": 42.288273,
+    "longitude": -85.6475869,
+    "rating": 4.7,
+    "ratingCount": 645,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drakedental.net/",
+    "phoneNumber": "(269) 344-7222",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmpdJt7z-C5C2hOXsJKVO5lKbBOx2h2DxKJuMa_TqyxSYy-WmNsjuTcr12I_mCAAoTW-dupibajltSDakaPZSOHUeZGVlIUSmDkOueANu1k0eoghp-4Dwl6V_4m_yWynVSnECZfhYmYmpU",
+    "cid": "2481534363888819147",
+    "fid": "0x8817770bf305b055:0x22702e5b31849bcb",
+    "placeId": "ChIJVbAF8wt3F4gRy5uEMVsucCI"
+}

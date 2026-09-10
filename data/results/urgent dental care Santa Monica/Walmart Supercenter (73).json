@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "201 Chamber Dr, Milford, OH 45150",
+    "latitude": 39.159445,
+    "longitude": -84.2802188,
+    "rating": 3.8,
+    "ratingCount": 4217,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5499-milford-oh/?veh=seo_loc",
+    "phoneNumber": "(513) 248-0067",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnYPqKu657gEp_qia8Ur_HtcbhWRzCYhlDXOZgceDQPMvAKOPSVEDH0M4t2aeiGxHuxhV8-tesrIN7Y5QzK7MPkQhn7v1cyS-6sDiH4QWxYCyIEjN-jmyThYC7qJux8qwWfC8Dy",
+    "cid": "17608116874722704004",
+    "fid": "0x8841aa980ac532fb:0xf45c990179687a84",
+    "placeId": "ChIJ-zLFCpiqQYgRhHpoeQGZXPQ"
+}

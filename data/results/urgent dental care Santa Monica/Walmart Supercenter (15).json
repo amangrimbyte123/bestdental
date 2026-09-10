@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2601 MacArthur Rd, Whitehall Township, PA 18052",
+    "latitude": 40.6452337,
+    "longitude": -75.4873109,
+    "rating": 3.8,
+    "ratingCount": 10197,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2145-whitehall-pa/?veh=seo_loc",
+    "phoneNumber": "(610) 266-9645",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVG1xEDL0DGT9w0t9-AlaaGyyCFZXr2i5S9G15mYP1IP_S7IB5rv1AuUABSC2rny-UFAAvoc4vMymmk7dNRQMBLViqE10hH-jH_iXuvwfoaFxfaL-jiyaVn3WB1dlGXw3k_89R",
+    "cid": "6789883787115836442",
+    "fid": "0x89c43853e9133101:0x5e3a83547d39341a",
+    "placeId": "ChIJATET6VM4xIkRGjQ5fVSDOl4"
+}

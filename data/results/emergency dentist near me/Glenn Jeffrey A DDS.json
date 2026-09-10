@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Glenn Jeffrey A DDS",
+    "address": "1665 California Ave, Cincinnati, OH 45237",
+    "latitude": 39.1758228,
+    "longitude": -84.4676846,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(513) 242-1999",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=RFix1EWoGk5v-tJMUtH6ig&cb_client=search.gws-prod.gps&w=80&h=92&yaw=166.92494&pitch=0&thumbfov=100",
+    "cid": "18143166311014221892",
+    "fid": "0x8841b2c4f0769a33:0xfbc979a21cd64844",
+    "placeId": "ChIJM5p28MSyQYgRREjWHKJ5yfs"
+}

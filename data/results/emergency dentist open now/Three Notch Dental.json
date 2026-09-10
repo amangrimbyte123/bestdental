@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Three Notch Dental",
+    "address": "23192 Three Notch Rd, California, MD 20619",
+    "latitude": 38.3050328,
+    "longitude": -76.5212293,
+    "rating": 5,
+    "ratingCount": 708,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.threenotchdental.com/",
+    "phoneNumber": "(301) 862-2231",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "7 AM–2 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9tYPAOf5hgC0pgotrSb1JpZjzHNWkUyA-ro7ON27Ef0vlld4aI_Y3qVVqZJb__R8LiapWd60yc7looK2SSqmQFMMCoqCg0uFU8pPHnPNt3hh_kmAbGXC7xVikk_7OztakahJL",
+    "cid": "504405345572547443",
+    "fid": "0x89b763c3c21c5287:0x70001fd45a8eb73",
+    "placeId": "ChIJh1IcwsNjt4kRc-uoRf0BAAc"
+}

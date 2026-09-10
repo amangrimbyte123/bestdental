@@ -1,0 +1,26 @@
+{
+    "position": 15,
+    "title": "Edward M Norman PC.",
+    "address": "810 US-63, Lancaster, MO 63548",
+    "latitude": 40.532157,
+    "longitude": -92.5406778,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(660) 457-3235",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "15664563576230801666",
+    "fid": "0x87dcd70d5b594ab5:0xd963b59402c27102",
+    "placeId": "ChIJtUpZWw3X3IcRAnHCApS1Y9k"
+}

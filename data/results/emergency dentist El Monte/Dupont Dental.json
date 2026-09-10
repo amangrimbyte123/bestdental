@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "Dupont Dental",
+    "address": "1234 19th St NW #604, Washington, DC 20036",
+    "latitude": 38.9068626,
+    "longitude": -77.0437183,
+    "rating": 5,
+    "ratingCount": 441,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dupontdental.com/",
+    "phoneNumber": "(202) 296-7714",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkB-EbPkP27SbebLg923rvb5v4r1ztgGlrw0EmPcsRk3J-vDzFyBWoGhKZ8ykWisAU1JsOpSOvE15XfYoIL-zysgXAE0ZUn0nOPI9OIepKoP2gjAla-440ccacHd1iR537dG1gI",
+    "cid": "11038209001465692205",
+    "fid": "0x89b7c990cb226b89:0x992f989a98e1c02d",
+    "placeId": "ChIJiWsiy5DJt4kRLcDhmJqYL5k"
+}

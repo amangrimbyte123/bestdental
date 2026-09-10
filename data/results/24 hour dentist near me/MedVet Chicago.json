@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "MedVet Chicago",
+    "address": "3305 N California Ave, Chicago, IL 60618",
+    "latitude": 41.9421458,
+    "longitude": -87.6975451,
+    "rating": 4.2,
+    "ratingCount": 2643,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet store",
+        "Veterinarian"
+    ],
+    "website": "https://www.medvet.com/location/chicago/",
+    "phoneNumber": "(773) 281-7110",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIb2tuziaQI0juptEDbUnr_7NxJPHSAL-GVXXu8CuWebaGWuANFO1IlhQPc0k5JzYC35KFibkF9PoGPKQ8AgP0DixTvghJuJSThBgFz1mTjyhyGGNBfEyCR4B_dGeL_Qe1KG9BfQ",
+    "cid": "12741743529172918726",
+    "fid": "0x880fd262e2733b57:0xb0d3c43b2b7be1c6",
+    "placeId": "ChIJVztz4mLSD4gRxuF7KzvE07A"
+}

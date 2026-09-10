@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Community Health Center of Central Missouri",
+    "address": "606 E Buchanan St, California, MO 65018",
+    "latitude": 38.6277105,
+    "longitude": -92.5607402,
+    "rating": 4,
+    "ratingCount": 11,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Community health center",
+        "Medical clinic",
+        "Family practice physician"
+    ],
+    "website": "http://chccmo.org/",
+    "phoneNumber": "(573) 632-2777",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVWGEp_DVvRaSVGL95y5OkeOi1_A8IlE6J7cLKx8HHJFCpKfVUTYDhFJrN1LxxO-lI73d8k4MMppJSYmLGt1zT4bm-7O2K9yntmZr8QephcCbk218uvmPvI0L9FMjr-G0vElC9",
+    "cid": "14075078186938095641",
+    "fid": "0x87c357d1b02b587b:0xc354b909be4b5819",
+    "placeId": "ChIJe1grsNFXw4cRGVhLvgm5VMM"
+}

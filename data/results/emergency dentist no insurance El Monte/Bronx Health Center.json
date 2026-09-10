@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Bronx Health Center",
+    "address": "253 E 142nd St, Bronx, NY 10451",
+    "latitude": 40.8148986,
+    "longitude": -73.9250919,
+    "rating": 4.2,
+    "ratingCount": 26,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "http://www.bronxmedcare.com/",
+    "phoneNumber": "(718) 306-6220",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfRrTaDHzd5h2C9lSNDYKqif_hABpQxNAAQUMI7Ld_a1WEOIgdaxiQvxWO1_E1_wdavqZ4tSZVaBxfRaQrzYe00R7F-3tejEPelto83FmCOg5YjaY2WYexlUQEsJJdDge9lx7oW21CnA8",
+    "cid": "2697729542777238005",
+    "fid": "0x89c2f5dab63c3385:0x257042b9d95071f5",
+    "placeId": "ChIJhTM8ttr1wokR9XFQ2blCcCU"
+}

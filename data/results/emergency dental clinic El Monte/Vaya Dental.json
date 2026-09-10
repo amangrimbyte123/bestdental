@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Vaya Dental",
+    "address": "4446 Fayetteville Rd, Raleigh, NC 27603",
+    "latitude": 35.7199816,
+    "longitude": -78.6573919,
+    "rating": 4.7,
+    "ratingCount": 684,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://vayadental.com/garner-station/",
+    "phoneNumber": "(919) 346-8020",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/8a3eabf5-0a06-4683-806e-7b46a04943cd/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmphaSdANKvs5yDC-x76N2WpTe3aqnZ4m2c2G4Fi4vupClrSsEVBAct3h_Jjx5ICBALEqKO05q4_CStsodMb8Pth13a9O_bsiSOgrFMnpg16lVq-Dddc2yg5Z3Nvg-t9xrRNgWd",
+    "cid": "2494549332727836416",
+    "fid": "0x89ac8b2e7c0f3d6f:0x229e6b66c3ee2f00",
+    "placeId": "ChIJbz0PfC6LrIkRAC_uw2ZrniI"
+}

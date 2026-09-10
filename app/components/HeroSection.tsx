@@ -13,7 +13,7 @@ interface HeroSectionProps {
   basicInfo: Partial<BasicInfo>;
   cities: HeroCity[];
   topics: HeroTopic[];
-  stats?: { listingCount?: number; cityCount?: number };
+  stats?: { listingCount?: number; cityCount?: number; stateCount?: number };
 }
 
 export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSectionProps) {
@@ -21,7 +21,7 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
   const primaryColor = basicInfo.primaryColor || '#0E7C7B';
   const secondaryColor = basicInfo.secondaryColor || '#F4A259';
   const siteName = basicInfo.siteName || 'Best Dental';
-  const tagline = basicInfo.tagline || 'Find a Trusted California Dentist Near You';
+  const tagline = basicInfo.tagline || 'Find a Trusted Dentist Near You';
   const bannerImage = basicInfo.bannerImage || '';
   const bannerAlt = basicInfo.bannerAlt || `${siteName} — ${tagline}`;
 
@@ -72,12 +72,13 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
         <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 items-center">
           <div className="text-center md:text-left space-y-6">
             <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full backdrop-blur-md border border-white/30 text-xs font-bold text-white" style={{ backgroundColor: `${secondaryColor}44` }}>
-              Trusted California Dentist Directory
+              Trusted Nationwide Dentist Directory
             </span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white leading-tight">{siteName}</h1>
             <p className="text-lg md:text-xl text-white/95 font-medium max-w-lg md:max-w-none">{tagline}</p>
             <p className="text-base text-white/90 max-w-lg md:max-w-none">
-              Compare {stats?.listingCount?.toLocaleString() || 'hundreds of'} California dental practices — reviews, hours, services and direct contact.
+              Compare {stats?.listingCount?.toLocaleString() || 'thousands of'} dental practices
+              {stats?.stateCount ? ` in ${stats.stateCount} states` : ''} — reviews, hours, services and direct contact.
             </p>
             <div className="flex flex-wrap gap-6 pt-4 border-t border-white/20 justify-center md:justify-start">
               <Stat value={stats?.listingCount?.toLocaleString() || '—'} label="Practices Listed" />
@@ -100,9 +101,10 @@ export default function HeroSection({ basicInfo, cities, topics, stats }: HeroSe
                 <div>
                   <label htmlFor="city" className="block text-sm font-semibold mb-2" style={{ color: primaryColor }}>City (Optional)</label>
                   <select id="city" value={city} onChange={(e) => setCity(e.target.value)} className="w-full px-4 py-3.5 rounded-xl text-gray-800 bg-gray-50 border-2 border-gray-200 focus:outline-none focus:border-gray-400 font-medium">
-                    <option value="">California Cities</option>
+                    <option value="">All Cities</option>
                     {cities.map((c) => (
-                      <option key={c.slug} value={c.slug}>{c.name}</option>
+                      // city names repeat across states nationwide — qualify them
+                      <option key={c.slug} value={c.slug}>{c.name}, {c.state}</option>
                     ))}
                   </select>
                 </div>

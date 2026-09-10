@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Oneida Health Hospital",
+    "address": "321 Genesee St, Oneida, NY 13421",
+    "latitude": 43.0776281,
+    "longitude": -75.6540502,
+    "rating": 2.9,
+    "ratingCount": 187,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Nursing home"
+    ],
+    "website": "https://www.oneidahealth.org/?utm_source=google&utm_medium=organic&utm_campaign=googlelocal&utm_content=hospital",
+    "phoneNumber": "(315) 363-6000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIJnK_Zg-vVYRWBGlpP1JNjoDl3cULR8_YSH7a8P7JAsjfGlElzsGB1-RUC-3qf4hWU5lrNBEwQ8Enu7Dc-F7vAb7xdpZr01bOXuLyMzbnhypC73gbVsznNJaiXFy_VqZf0gWH",
+    "cid": "12660762450463846490",
+    "fid": "0x89d976e2c350323d:0xafb4105e7d80705a",
+    "placeId": "ChIJPTJQw-J22YkRWnCAfV4QtK8"
+}

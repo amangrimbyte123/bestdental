@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Clarity Dental Group",
+    "address": "1909 E Grand Ave Ste A, Lindenhurst, IL 60046",
+    "latitude": 42.4107315,
+    "longitude": -88.035347,
+    "rating": 4.9,
+    "ratingCount": 210,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://claritydentalgroup.com/",
+    "phoneNumber": "(847) 356-0260",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientviewer.com/WebSched/25_1_6/GWT/WebSched/WebSched.html?V=32355F315F36&I=31302E31302E31312E3131&P=3630303038&R=3130303030&S=3130303030&T=3930303030&N=313135373839&K=3430343936&C=6417&UP=1&CID=30&RSC=406",
+        "https://www.zocdoc.com/practice/clarity-dental-group-132280?LocIdent=320771&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_1GVVgqAXFU-mdyOlgEtbgB-lo_4tkJrQWpvke6bW_YcCqg0R-entity&rwg_token=AE37R_gx4uE-t-h1U1fM39iSjTUCLXTLrhaiXSIAudAAePY7tzsY5oNdmenCvldFFbhn90hYJsut2bblJKHq4fl6b2_5lle-uw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8UZlE_XMM1KBo-vtvp70bEabGAfycTJ6fDWGnV18lr7wKYCKOPpcR7eYBEXepI049E-pldG-JbZqUNBISi-gC23djfWUGTq5CLDpkm3jpE375zgbJR5oZq6xKXmB2sgaIggA",
+    "cid": "1112226683137090264",
+    "fid": "0x880f850c125b5e99:0xf6f6c468618e2d8",
+    "placeId": "ChIJmV5bEgyFD4gR2OIYhkZsbw8"
+}

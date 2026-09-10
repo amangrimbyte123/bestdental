@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Del Rio Family Dental Inc",
+    "address": "10028 San Jose Blvd, Jacksonville, FL 32257",
+    "latitude": 30.195543899999997,
+    "longitude": -81.6234582,
+    "rating": 4.7,
+    "ratingCount": 211,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(904) 731-3889",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm24dZa520EaSqFCApFGW3S9JHoW38vR6XXwm6DDEyb9soLilp7h06HakQIk8-PGcS2xXdV8lHbuoacFJCYn6whbNEe8TfBkuL2Da40IJeFaXRJInjq3-U3sCUcBYSmPcsyf4SmmA",
+    "cid": "6519665785396560565",
+    "fid": "0x88e5c96b6d96ed27:0x5a7a817d38d482b5",
+    "placeId": "ChIJJ-2WbWvJ5YgRtYLUOH2Belo"
+}

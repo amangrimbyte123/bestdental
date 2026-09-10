@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Lalor Creekside Dental",
+    "address": "2521 Vestal Pkwy W, Vestal, NY 13850",
+    "latitude": 42.0680036,
+    "longitude": -76.1031904,
+    "rating": 4.9,
+    "ratingCount": 4117,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.lalordental.com/",
+    "phoneNumber": "(607) 754-2217",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/lcdental?rwg_token=AE37R_j4c54j7ioVAcAeNK9UCqHsiPOCT3X-ADFF6eV1KJuF1HlJzSWp7jeCeQnibrDmY4Yti0qH-aw7caFWaUNaNupM3HG_Sg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2-bk8Vp4G-givxktspsLdGgMIHuucObwXUwM0B9Ho4o5iu8eHs8F_pfDc-Bkbd30Nf554x1ZZYpEAP85oOieaqwdEmw9VxPHFvm_6vp53xfxyoiqb3_N8DMjIPUeDb5LDXLpx",
+    "cid": "1511172586862822001",
+    "fid": "0x89da94c38822ff95:0x14f8c37612444271",
+    "placeId": "ChIJlf8iiMOU2okRcUJEEnbD-BQ"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Wesley Orthodontics",
+    "address": "66787 Gratiot Ave, Richmond, MI 48062",
+    "latitude": 42.793906,
+    "longitude": -82.73731049999999,
+    "rating": 4,
+    "ratingCount": 9,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.wesleyortho.com/",
+    "phoneNumber": "(586) 727-3838",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://wesleyortho.com/contact/contact-richmond/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmi9vWUSzRNR_pdqWZgtfASla9hh5YDVDw0I3qhPINLr1DUCJS9BKeltHrbHxzeQ8qIPHSPIvNcOK5tMSQ-KMOc9P8qzOiNIkgjMYyKnkrYRfpLD9tUHss-cu3pO9rBUSwdCn19",
+    "cid": "13817859042120081478",
+    "fid": "0x882505400faf1ce5:0xbfc2e596b1fca046",
+    "placeId": "ChIJ5RyvD0AFJYgRRqD8sZblwr8"
+}

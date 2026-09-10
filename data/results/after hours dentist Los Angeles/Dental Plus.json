@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Dental Plus",
+    "address": "706 S 6th St, Leesville, LA 71446",
+    "latitude": 31.139872699999998,
+    "longitude": -93.2671349,
+    "rating": 3.5,
+    "ratingCount": 113,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://dentalplusllc.com/",
+    "phoneNumber": "(337) 238-3384",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=nu-WUP0nd5Gjs34sM7wVgQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=181.8817&pitch=0&thumbfov=100",
+    "cid": "7748906642414530441",
+    "fid": "0x863a43510c40f54f:0x6b89a5892ac86f89",
+    "placeId": "ChIJT_VADFFDOoYRiW_IKomliWs"
+}

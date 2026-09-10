@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Advanced Periodontics",
+    "address": "60 Washington Ave Ste 207, Hamden, CT 06518",
+    "latitude": 41.3845319,
+    "longitude": -72.8992639,
+    "rating": 4.9,
+    "ratingCount": 413,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.hamdenperio.com/",
+    "phoneNumber": "(203) 288-5916",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndWUg4Z9YLVhNyyA-BlnR9gguRhDX0hcChDQWe2Ltml0Aq72R_DR61tbVzHWVN8Jf0WhxoZ-oL3zefSUPAsbekd0LIjt-3gagnRIaLHBpqvwmRQxXuuQDXTCaSAaiK9pE4k4hI",
+    "cid": "9920195552078565054",
+    "fid": "0x89e7da81fbbfa08d:0x89ab9d4b900d8ebe",
+    "placeId": "ChIJjaC_-4Ha54kRvo4NkEudq4k"
+}

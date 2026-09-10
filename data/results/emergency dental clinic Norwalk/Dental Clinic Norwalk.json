@@ -1,0 +1,25 @@
+{
+    "position": 10,
+    "title": "Dental Clinic Norwalk",
+    "address": "60 Richards Ave, Norwalk, CT 06854",
+    "latitude": 41.0917089,
+    "longitude": -73.4500075,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental clinic"
+    ],
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ibNj0H-wQtglJsZUw9Lgtg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=56.940742&pitch=0&thumbfov=100",
+    "cid": "2148335036725318559",
+    "fid": "0x89e81f7f2375114d:0x1dd06b556289d39f",
+    "placeId": "ChIJTRF1I38f6IkRn9OJYlVr0B0"
+}

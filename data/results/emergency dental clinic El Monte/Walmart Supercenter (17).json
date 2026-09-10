@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "10500 W Colonial Dr, Ocoee, FL 34761",
+    "latitude": 28.5497509,
+    "longitude": -81.53255779999999,
+    "rating": 4,
+    "ratingCount": 8679,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/942-ocoee-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 877-6900",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcaoTvK7j7CQAF1Esk4Q-d183ZxCyw4YRdVdQbKARMQjJF2Mv5jGNuJo1gIQdgHTju1sWow3ExHMKbClP2-vG1HvzTwhRVDSL8p--FgRk_4y0f_bchZY4hUFKOg5sx89tXEh35",
+    "cid": "1311493004289625027",
+    "fid": "0x88e78289f17a0029:0x12335bf05617cbc3",
+    "placeId": "ChIJKQB68YmC54gRw8sXVvBbMxI"
+}

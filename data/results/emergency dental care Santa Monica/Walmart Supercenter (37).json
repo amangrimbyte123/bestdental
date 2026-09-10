@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "401 Supercenter Dr, Jefferson City, MO 65101",
+    "latitude": 38.54092,
+    "longitude": -92.1187898,
+    "rating": 4,
+    "ratingCount": 2483,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5477-jefferson-city-mo/?veh=seo_loc",
+    "phoneNumber": "(573) 635-3535",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnszEioAf5LY1j3i4_81gX0BeVArDsOMGVTQYZU2guIkCeoyGreMihZ3PcnI9Dl7G1-Du-ahdFlO4kZiDfIPAZq2m6OUl-RuhnwMQ2YH5nWXjLJ-zBbjnNWt_3ibbuWE37fiKsg",
+    "cid": "6490039144620752872",
+    "fid": "0x87db6730e9699b97:0x5a114037617fffe8",
+    "placeId": "ChIJl5tp6TBn24cR6P9_YTdAEVo"
+}

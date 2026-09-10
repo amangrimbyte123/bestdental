@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Quail Creek Dental",
+    "address": "1440 W Republic Rd #144, Springfield, MO 65807",
+    "latitude": 37.137540099999995,
+    "longitude": -93.3129623,
+    "rating": 4.5,
+    "ratingCount": 404,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.quailcreekdental.com/",
+    "phoneNumber": "(417) 720-4075",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlYCinXU1CbVu3wmMHL3oPxfGko-J0shg2jK99zCFdV4A3ba7yB7KVMOcZOUq5NmGBOedw5eFdLWbUu-Q2TSFclJEfrqEpTzkXCyuCpzuMelX-vQkVAyX1xOTXDhr8qH4ML2US",
+    "cid": "6699515806843884458",
+    "fid": "0x87cf644410d9f7cd:0x5cf976217a0b53aa",
+    "placeId": "ChIJzffZEERkz4cRqlMLeiF2-Vw"
+}

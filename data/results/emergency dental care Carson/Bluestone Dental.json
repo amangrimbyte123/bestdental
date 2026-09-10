@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Bluestone Dental",
+    "address": "1829 New Holland Rd Ste 7, Reading, PA 19607",
+    "latitude": 40.3000568,
+    "longitude": -75.94707749999999,
+    "rating": 4.9,
+    "ratingCount": 454,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.bluestonedental.com/",
+    "phoneNumber": "(610) 775-2226",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnB1n6VvGH5Fu5efhKa8aINB9MHTVgEGc-qSl3VmTd4lVolVdg1K37hbRJwbuyrXvYoVOCixjJD7iGZa9frF7_EYVyW9edwIm3HSmgxBRj9RMVR6W044xoVxJqwx3a-Q1eA_Szb",
+    "cid": "12564082032246691514",
+    "fid": "0x89c671001ac2a21f:0xae5c960a7cee96ba",
+    "placeId": "ChIJH6LCGgBxxokRupbufAqWXK4"
+}

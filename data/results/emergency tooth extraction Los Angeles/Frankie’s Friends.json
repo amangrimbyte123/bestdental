@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Frankie’s Friends",
+    "address": "12651 N Dale Mabry Hwy #272028, Tampa, FL 33618",
+    "latitude": 28.0615942,
+    "longitude": -82.502952,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Non-profit organization",
+    "types": [
+        "Non-profit organization"
+    ],
+    "website": "http://frankiesfriends.org/",
+    "phoneNumber": "(888) 465-7387",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=VFStRX-h-Dm_bVx3xVMqXA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=163.87126&pitch=0&thumbfov=100",
+    "cid": "8413624205856213908",
+    "fid": "0x88c2c10aefff8cdb:0x74c332a34fb00b94",
+    "placeId": "ChIJ24z_7wrBwogRlAuwT6Myw3Q"
+}

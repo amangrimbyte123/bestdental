@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Smoky Mountain Dentistry",
+    "address": "30 Miami Dr, Waynesville, NC 28785",
+    "latitude": 35.539517599999996,
+    "longitude": -82.95689759999999,
+    "rating": 4.9,
+    "ratingCount": 847,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.smokymountaindentistry.com/",
+    "phoneNumber": "(828) 218-1439",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/smokymd?rwg_token=AE37R_iUr00yCGPy7WrhK_bAVQYY4zCAFnjRLoF3t1sutVo9a2eRh5C-nPbOZB7Lf38ohWYWJ6HfL3aH3Sg4aMs6oDqZtCtxjA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQZfuDh1f_F_excg9ZmE-VTMLUxB1s57sipWWLs1nwQtmJWSCQbD_vktQXFyfTUkpj7HqFWllkRvAXKDUKBxeRFJPwSD7XQnkXHBIDDAzTTWz-1hQ0LeRh9lZ8VX0wQH6w9nVz",
+    "cid": "13268440667415900865",
+    "fid": "0x885979d6c0c0bfc1:0xb822f87ce0abf2c1",
+    "placeId": "ChIJwb_AwNZ5WYgRwfKr4Hz4Irg"
+}

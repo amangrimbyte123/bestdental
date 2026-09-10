@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Quality Dental",
+    "address": "550 Connecticut Ave, Norwalk, CT 06854",
+    "latitude": 41.0975289,
+    "longitude": -73.44552569999999,
+    "rating": 3.4,
+    "ratingCount": 48,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://qualitydentalct.com/",
+    "phoneNumber": "(203) 855-7556",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aPfTS4mMlSPLwWdTuyG0Mg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=319.53418&pitch=0&thumbfov=100",
+    "cid": "1129488908381420068",
+    "fid": "0x89e81e13be991055:0xfacc02d89d17a24",
+    "placeId": "ChIJVRCZvhMe6IkRJHrRiS3ArA8"
+}

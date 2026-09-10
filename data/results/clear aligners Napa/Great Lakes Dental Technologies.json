@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Great Lakes Dental Technologies",
+    "address": "200 Cooper Ave, Tonawanda, NY 14150",
+    "latitude": 42.986497199999995,
+    "longitude": -78.9114757,
+    "rating": 4,
+    "ratingCount": 50,
+    "type": "Dental laboratory",
+    "types": [
+        "Dental laboratory",
+        "Dental supply store"
+    ],
+    "website": "https://www.greatlakesdentaltech.com/",
+    "phoneNumber": "(716) 871-1161",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAq585KM8E154sFYTQbVi_pgZYGjkA0mNeRVMjYOWEvr7gbvCit6ToBej9MQ1NUw5xwn_VNuqiXrebSQAQjdd3C-8K8DE99VmYKETI0dG9D4OnEdt_45BLEDsi-2_HzmjCcxdm",
+    "cid": "13460893738197205896",
+    "fid": "0x89d36c616683a511:0xbaceb38938864388",
+    "placeId": "ChIJEaWDZmFs04kRiEOGOImzzro"
+}

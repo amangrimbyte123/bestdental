@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Jackson Pediatric Dentistry",
+    "address": "3386 Spring Arbor Rd #2, Jackson, MI 49203",
+    "latitude": 42.226285,
+    "longitude": -84.459897,
+    "rating": 4,
+    "ratingCount": 76,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist"
+    ],
+    "website": "https://jacksonpediatricdentistry.com/",
+    "phoneNumber": "(517) 787-1022",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8lA4n0wspFFnnB_TXZK3NjsQsP6ouLvV11rdFuWGnHG7SZRmD_PBK4shHnyTh3ohaMF-z1GJz-IlbwutyJr4t4D_f9Dy-I-5NSBOyJJPFS9EEk-HsGXfby9PoRd_mTrI7XJsd",
+    "cid": "6390735336619547470",
+    "fid": "0x883d3acebc5de775:0x58b073edd8be9b4e",
+    "placeId": "ChIJdeddvM46PYgRTpu-2O1zsFg"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Amazing Smiles Orthodontics - Dr. Paul Hwang",
+    "address": "214 W Airport Hwy, Swanton, OH 43558",
+    "latitude": 41.580779799999995,
+    "longitude": -83.891606,
+    "rating": 5,
+    "ratingCount": 74,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://amazingsmilesortho.com/",
+    "phoneNumber": "(419) 885-4796",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "2–7 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://amazingsmilesortho.com/swanton-location/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=LagqDcViEQLJHgeKggW0ww&cb_client=search.gws-prod.gps&w=80&h=92&yaw=272.03458&pitch=0&thumbfov=100",
+    "cid": "783903436791843300",
+    "fid": "0x883c68604f052f9f:0xae0fc05c02f89e4",
+    "placeId": "ChIJny8FT2BoPIgR5IkvwAX84Ao"
+}

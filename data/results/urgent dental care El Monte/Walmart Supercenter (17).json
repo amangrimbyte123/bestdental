@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "100 Mt Auburn Ave, Auburn, ME 04210, United States",
+    "latitude": 44.1177524,
+    "longitude": -70.2385494,
+    "rating": 3.6,
+    "ratingCount": 4590,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing Shop",
+        "Electronics Retail and Repair Shop",
+        "Home Furniture Shop",
+        "Supermarket",
+        "Hardware Shop",
+        "Homewares Shop",
+        "Sporting Goods Shop",
+        "Toy Shop"
+    ],
+    "website": "https://www.walmart.com/store/1868-auburn-me/?veh=seo_loc",
+    "phoneNumber": "+1 207-784-0738",
+    "openingHours": {
+        "Tuesday": "6 am–11 pm",
+        "Wednesday": "6 am–11 pm",
+        "Thursday": "6 am–11 pm",
+        "Friday": "6 am–11 pm",
+        "Saturday": "6 am–11 pm",
+        "Sunday": "6 am–11 pm",
+        "Monday": "6 am–11 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMS0p10A-EskLt9R7Zm5eFtFeYPVLr5ikqgfRVisWld5QoUM5XYFBG13pLbjU9sXqxFIoYv1dpCb96BfvNdL0ZtP9fJReiJephP6CVqacpVZjq3CTdKoA_KzluI2CRLFcU_Q",
+    "cid": "726609485450098063",
+    "fid": "0x4cb26a5a6fbcc99b:0xa156f7a2eaeb58f",
+    "placeId": "ChIJm8m8b1pqskwRj7WuLnpvFQo"
+}

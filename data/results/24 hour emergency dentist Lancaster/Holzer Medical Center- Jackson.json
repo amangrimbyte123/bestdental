@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Holzer Medical Center- Jackson",
+    "address": "500 Burlington Rd, Jackson, OH 45640",
+    "latitude": 39.032395099999995,
+    "longitude": -82.64065629999999,
+    "rating": 2.4,
+    "ratingCount": 68,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Emergency room",
+        "General hospital",
+        "Hospital",
+        "Hospital department",
+        "Medical Center",
+        "Medical laboratory",
+        "Rehabilitation center"
+    ],
+    "website": "https://www.holzer.org/locations/locations-profile/?id=7&searchId=4599aeb5-42dc-e711-8caf-2c768a4e1b84&sort=13&page=1&pageSize=10",
+    "phoneNumber": "(740) 446-5937",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5nJInXGYydZEls8_P88Yjj6uDCbllBXyJE9KsAOtPPCa9ikWyywMWvaJr4VZNgk7eRrEjiBvRz6zNxamYxjc1nrGSPTag7C9jbU49HBLFTKqDDEDys4tFxrgi62u_18ll5Y40lw",
+    "cid": "14576716377065983526",
+    "fid": "0x88464b70b35bf4ad:0xca4ae6506ea30e26",
+    "placeId": "ChIJrfRbs3BLRogRJg6jblDmSso"
+}

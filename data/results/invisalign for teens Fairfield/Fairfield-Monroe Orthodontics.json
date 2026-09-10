@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Fairfield-Monroe Orthodontics",
+    "address": "1817 Black Rock Tpke #104, Fairfield, CT 06825",
+    "latitude": 41.1797232,
+    "longitude": -73.2468629,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.drbaydur.com/",
+    "phoneNumber": "(203) 333-0050",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=mrWN47mgftv-vio2xDoKzA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=126.31386&pitch=0&thumbfov=100",
+    "cid": "18370999972083828281",
+    "fid": "0x89e80fb8b6698db7:0xfef2e72410c48639",
+    "placeId": "ChIJt41ptrgP6IkROYbEECTn8v4"
+}

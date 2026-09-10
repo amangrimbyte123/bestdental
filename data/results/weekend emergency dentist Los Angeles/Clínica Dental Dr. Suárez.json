@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Clínica Dental Dr. Suárez",
+    "address": "XVWH+68P 350 metros sur del Palacio de los Deportes, C. 12, Heredia, Limón barrio, 40101, Costa Rica",
+    "latitude": 9.9956234,
+    "longitude": -84.12173,
+    "rating": 4.9,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://drsuarez.cr/",
+    "phoneNumber": "+506 7034 0392",
+    "openingHours": {
+        "Tuesday": "7 AM–9 PM",
+        "Wednesday": "7 AM–9 PM",
+        "Thursday": "7 AM–9 PM",
+        "Friday": "7 AM–9 PM",
+        "Saturday": "7 AM–5 PM",
+        "Sunday": "7 AM–5 PM",
+        "Monday": "7 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://drsuarez.cr/cita"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSRZTLAaeFaDuKVCm-FbYXw4qUQdq1zdZUE6MB8GEoYdbp6miimUalCSIeDFjMSY-p3g6XQ_Ha-JiTq95gjSXeBLfSE2RvqeFWWp9lhYpwIzkuBFFhnVfaEo0J9f-352tmmsC56w",
+    "cid": "17297141328520577069",
+    "fid": "0x8fa0fb971c999105:0xf00bca64e432802d",
+    "placeId": "ChIJBZGZHJf7oI8RLYAy5GTKC_A"
+}

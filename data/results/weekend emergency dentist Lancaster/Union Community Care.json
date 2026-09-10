@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Union Community Care",
+    "address": "625 S Duke St, Lancaster, PA 17602",
+    "latitude": 40.031798699999996,
+    "longitude": -76.297038,
+    "rating": 3.3,
+    "ratingCount": 87,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Medical Center",
+        "Doctor",
+        "Pharmacy"
+    ],
+    "website": "https://unioncommunitycare.org/",
+    "phoneNumber": "(717) 299-6371",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–7 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPQUtBVpjvYr4RLCcbX-xHfcK9B95tWcUNc342JMqo1n_8R2A3r9BNXpYA9f6u8s9DHuI3mrHbIPPxHPNJBFsfKp7ys3Gsg9MLcNQY1yDss2QJ2dNcXsh_6nSRba_aSk4OUcwhfw",
+    "cid": "15123383362149489761",
+    "fid": "0x89c624e861bf0425:0xd1e10d0a6ef91c61",
+    "placeId": "ChIJJQS_YegkxokRYRz5bgoN4dE"
+}

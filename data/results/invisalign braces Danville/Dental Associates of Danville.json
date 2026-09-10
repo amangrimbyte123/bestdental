@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Dental Associates of Danville",
+    "address": "1000 E Lexington Ave #9, Danville, KY 40422",
+    "latitude": 37.654568,
+    "longitude": -84.7523148,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(859) 236-9277",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 AM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMPGhRDyr1Pz2Qt3y1iJvd_t3lh_uJv231HOl32zjMK5DewmSGlnmm_KiAYn4-MaXYBwSTOwHHe6yzSkB6FaTonr3Ns4f-5_01Ot2CmOKNtXmH5h5NhrJjKK6__eT4HQNu8AXa",
+    "cid": "10509307079987371227",
+    "fid": "0x8842906112a01eb5:0x91d88f1bca251cdb",
+    "placeId": "ChIJtR6gEmGQQogR2xwlyhuP2JE"
+}

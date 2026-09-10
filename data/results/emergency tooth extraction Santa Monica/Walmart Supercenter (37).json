@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "2409 E Main St, Russellville, AR 72802",
+    "latitude": 35.2801425,
+    "longitude": -93.10529849999999,
+    "rating": 4,
+    "ratingCount": 4722,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/58-russellville-ar/?veh=seo_loc",
+    "phoneNumber": "(479) 967-9777",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWC4cRp0hDKSNrOjjjKnagyNXb2042Eg91ih6AaGko1ittSD4-FWL9KPN11GyL3M2YrnDEvcYZmbe_0KWIjqW6Es2IaZyn3L1kucKLQci61ErTzwd7CMtCB66OOSgNvopxaoly",
+    "cid": "17444004533870029103",
+    "fid": "0x87cc534f2181f995:0xf2158db385a0692f",
+    "placeId": "ChIJlfmBIU9TzIcRL2mghbONFfI"
+}

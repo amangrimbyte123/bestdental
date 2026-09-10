@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "4140 W Greenfield Ave, West Milwaukee, WI 53215",
+    "latitude": 43.0187801,
+    "longitude": -87.9656507,
+    "rating": 3.7,
+    "ratingCount": 8252,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5669-west-milwaukee-wi/?veh=seo_loc",
+    "phoneNumber": "(414) 978-2004",
+    "openingHours": {
+        "Tuesday": "6 AM–9:30 PM",
+        "Wednesday": "6 AM–9:30 PM",
+        "Thursday": "6 AM–9:30 PM",
+        "Friday": "6 AM–9:30 PM",
+        "Saturday": "6 AM–9:30 PM",
+        "Sunday": "6 AM–9:30 PM",
+        "Monday": "6 AM–9:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCY7l0d8G60c6J-1qwsU6JvndLHe2IRV1ka6JiucrlRT9J0ViFwmKfbXy9D0Y9WNoUecpNO9hYy6K4MAipm65SD8iEvjtnFAeJCbD96wjo1F3e2n9W8565YID18Mqm7tOK-my2kA",
+    "cid": "2488600482602775181",
+    "fid": "0x88051a66620b3b17:0x228948f42967728d",
+    "placeId": "ChIJFzsLYmYaBYgRjXJnKfRIiSI"
+}

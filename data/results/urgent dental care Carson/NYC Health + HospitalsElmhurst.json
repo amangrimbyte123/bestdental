@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "NYC Health + Hospitals/Elmhurst",
+    "address": "79-01 Broadway, Elmhurst, NY 11373",
+    "latitude": 40.7450814,
+    "longitude": -73.8857797,
+    "rating": 3.7,
+    "ratingCount": 4054,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Emergency room",
+        "Hospital",
+        "Nutritionist",
+        "Pediatrician"
+    ],
+    "website": "https://www.nychealthandhospitals.org/elmhurst/",
+    "phoneNumber": "(718) 334-4000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPEY1drLacjA0cA4NGQKTRHTXxn5fHgZz1nFC32cTNQ3zmnemQ78SlsKaZLk15TuOiH-Nhbh4KiFfMtgR67Z3gPB0zLb2jCr41qpGkQiKAj1alEQXnGvJrkAxgZ9_fn2U3EcU",
+    "cid": "16818405044916477525",
+    "fid": "0x89c25f952277668b:0xe966fa47d6e25e55",
+    "placeId": "ChIJi2Z3IpVfwokRVV7i1kf6Zuk"
+}

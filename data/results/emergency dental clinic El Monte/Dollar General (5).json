@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Dollar General",
+    "address": "15 Garretts Chapel Rd, Chickamauga, GA 30707",
+    "latitude": 34.8602963,
+    "longitude": -85.3040486,
+    "rating": 4.3,
+    "ratingCount": 174,
+    "type": "Dollar store",
+    "types": [
+        "Dollar store",
+        "Convenience store",
+        "Discount store",
+        "Drug store",
+        "Gift shop",
+        "Grocery store",
+        "Produce market",
+        "Toy store"
+    ],
+    "website": "https://www.dollargeneral.com/store-directory/ga/chickamauga/17459",
+    "phoneNumber": "(706) 383-9590",
+    "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKfSpIgBqvzkCgWzNG0RCJXBtCPUcc9u1fEUf3BOae-ko9YGPLMG-hq5q1e4jEvt2p1jFhte5l4RNPA4GmRtaanHZpWzj86ghngRojpGSg_dyhO6jAHRNd6tYAGGnBxMvL0LzL_aKAwk6A",
+    "cid": "10642721458009976184",
+    "fid": "0x886042280133072b:0x93b28ac74c1cad78",
+    "placeId": "ChIJKwczAShCYIgReK0cTMeKspM"
+}

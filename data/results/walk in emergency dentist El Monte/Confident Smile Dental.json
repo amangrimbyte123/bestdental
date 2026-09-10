@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Confident Smile Dental",
+    "address": "81 Broadway, Newark, NJ 07104",
+    "latitude": 40.7530131,
+    "longitude": -74.1703625,
+    "rating": 4.3,
+    "ratingCount": 112,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://confidentsmilepa.com/",
+    "phoneNumber": "(862) 237-7810",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl97zkhhG8FJFb72JphSHJ6RBmmBmsug9vnkjNVWJPlCSG12652EalUAP9mb-CdkYOXzQEH1aeiJYmEs6C7ezPy1oFXd3tj5tFe-8k6J_VgL8zK_FH8P_OIc9ezbt71AtkEdpr0",
+    "cid": "13908023148584809462",
+    "fid": "0x89c25378ff071533:0xc103395da34eb3f6",
+    "placeId": "ChIJMxUH_3hTwokR9rNOo105A8E"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "VCA Aurora Animal Hospital",
+    "address": "2600 W Galena Blvd, Aurora, IL 60506",
+    "latitude": 41.764752099999995,
+    "longitude": -88.38548089999999,
+    "rating": 3.4,
+    "ratingCount": 698,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service"
+    ],
+    "website": "https://vcahospitals.com/aurora?utm_source=maps&utm_medium=organic&utm_campaign=AU_393",
+    "phoneNumber": "(630) 301-6100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/aurora/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au393"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlx-3vBLwST18oso8ex5gOCsOFSAaeqn4fGj0sX6yHYjzpORYg-PgRLtrh-Lx976JDmgyHfS3uXgSEH_1UX9sjpiYEA4Uu-pOypxNImRrbyyLp-qnb2n5NTSxe1o1iXnSY8B0hxag",
+    "cid": "5866911864949676460",
+    "fid": "0x880ee5ec0a71b045:0x516b7541c6d999ac",
+    "placeId": "ChIJRbBxCuzlDogRrJnZxkF1a1E"
+}

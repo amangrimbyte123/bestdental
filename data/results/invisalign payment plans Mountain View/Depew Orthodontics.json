@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Depew Orthodontics",
+    "address": "2748 Watts Dr, Kennesaw, GA 30144",
+    "latitude": 34.0205549,
+    "longitude": -84.6193734,
+    "rating": 4.9,
+    "ratingCount": 569,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.depewsmiles.com/",
+    "phoneNumber": "(770) 422-3939",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.depewsmiles.com/?schedule_consultation=true"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-MOEAedEe0e7XMQ3L4hAQ4IcxZiphuOsaEE5gXODEjOG1JGqQEbsQgPYrZiLYE55PlhTY28QD63B1ynHIJBYzsf1MiLw535uoDN8VorXccqZihW2QS3G8hHWm42GSHYXTeu313Q",
+    "cid": "5305136180551539699",
+    "fid": "0x88f53feee8590329:0x499fa13f96d8dbf3",
+    "placeId": "ChIJKQNZ6O4_9YgR89vYlj-hn0k"
+}

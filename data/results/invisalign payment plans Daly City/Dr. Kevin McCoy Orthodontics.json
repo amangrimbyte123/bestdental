@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Dr. Kevin McCoy Orthodontics",
+    "address": "5947 W Montrose Ave, Chicago, IL 60634",
+    "latitude": 41.9602657,
+    "longitude": -87.7764145,
+    "rating": 2.6,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://drmccoyorthodontics.com/orthodontist-vs-dentist/",
+    "phoneNumber": "(773) 286-5935",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "cid": "3228095551297829701",
+    "fid": "0x880fcbf58042c06b:0x2ccc7fccfc203b45",
+    "placeId": "ChIJa8BCgPXLD4gRRTsg_Mx_zCw"
+}

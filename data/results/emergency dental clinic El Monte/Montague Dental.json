@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Montague Dental",
+    "address": "2A Myrtle Dr, Montague, NJ 07827",
+    "latitude": 41.286144199999995,
+    "longitude": -74.7923126,
+    "rating": 4.9,
+    "ratingCount": 567,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.montaguedental.com/",
+    "phoneNumber": "(973) 293-3404",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.montaguedental.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7xFGqQL-R_4NUhnJHFhp1XUZpTe_jswi9uMIflhPwBrL5vqXDzu-84PJdRQewRVZvCRssh-moC3WGQQ-xZDBUegdDz2wt_BOht-hlulW-TZ3iRjaRidk90szz8zv1rtEglvJjCNySGG15",
+    "cid": "7174529909400012622",
+    "fid": "0x89c35cba087b1069:0x63910cf0b834074e",
+    "placeId": "ChIJaRB7CLpcw4kRTgc0uPAMkWM"
+}

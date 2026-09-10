@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Arpino Orthodontics",
+    "address": "109 W Maple Ave, Libertyville, IL 60048",
+    "latitude": 42.2847551,
+    "longitude": -87.9541958,
+    "rating": 5,
+    "ratingCount": 174,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.libertyvillebraces.com/",
+    "phoneNumber": "(847) 362-8262",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "Closed",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyiPyAGBXMqchtAg1-mSVWGKl3IDFVezbp1OiOGh0rIjPKQ_3EATDr-ydXTps_CjmqehUF4yaxaoFWQiy5u_m0LhnToIJp5Ap_FpNp9FZnRbs-NjvFuWrfiQCI_3iIf7lBeikafg",
+    "cid": "9285633186616771675",
+    "fid": "0x880f96c79fa876cf:0x80dd322f92df045b",
+    "placeId": "ChIJz3aon8eWD4gRWwTfki8y3YA"
+}

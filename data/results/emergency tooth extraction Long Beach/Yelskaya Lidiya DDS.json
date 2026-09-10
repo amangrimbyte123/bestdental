@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Yelskaya Lidiya DDS",
+    "address": "1625 Emmons Ave Apt AA, Brooklyn, NY 11235",
+    "latitude": 40.5836263,
+    "longitude": -73.9518977,
+    "rating": 3.6,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 676-9500",
+    "openingHours": {
+        "Tuesday": "11 AM–5 PM",
+        "Wednesday": "11 AM–6 PM",
+        "Thursday": "11 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBlQvgrvxgZsL-IFhqV3VhfIm_pfsa8ZnjwZvfI5FBGQ-wo174f3QXCYGNyGKjQZG7RYlhbh7cpU_ZhT6WDLBdwK6nUg8dv6NifytpMVoMRdNCiVx0rZkTGc1dkYWNf29dYf91",
+    "cid": "4238003003005729974",
+    "fid": "0x89c2445b6d2db077:0x3ad06946ff31fcb6",
+    "placeId": "ChIJd7AtbVtEwokRtvwx_0Zp0Do"
+}

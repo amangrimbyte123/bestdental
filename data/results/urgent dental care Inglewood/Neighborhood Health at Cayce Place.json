@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Neighborhood Health at Cayce Place",
+    "address": "617 S 8th St, Nashville, TN 37206",
+    "latitude": 36.167826399999996,
+    "longitude": -86.7546808,
+    "rating": 4.3,
+    "ratingCount": 103,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center",
+        "Family practice physician",
+        "Women's health clinic",
+        "Pediatric clinic"
+    ],
+    "website": "https://www.neighborhoodhealthtn.org/",
+    "phoneNumber": "(615) 227-3000",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/neighborhood-health-130654?LocIdent=326721&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_4_Ai8E85_kWK5dni9PvFZh-lo_pdeL0q3F1UWtmJOt9VC6UR-entity&rwg_token=AE37R_iV91p_rHJEBbvJ-pAHpIsXxqsY30NXPZHcZj6P5BuO7Rw6Nf0V4yEz7qu-ZVOy2CQA7jKA183uNqZ4ft4vVv03D1koSw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7MqF99BU0IJI11_R_Edz-IVFsw-kI5lXAfXBnUgnRZpRl33Lm0VDHy-cjbuBNvAYHDKkeQRWtecVtpRIgcwTKJq2DQ7HlYmh3mBkQ1AU-aG7Eka9BOVbF3e2pFYK5-_GFao-b0yeztZFI",
+    "cid": "767499026258710107",
+    "fid": "0x886466311d51a119:0xaa6b44c499bce5b",
+    "placeId": "ChIJGaFRHTFmZIgRW86bSUy0pgo"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "525 Kimball Crossing Dr, Kimball, TN 37347",
+    "latitude": 35.0404552,
+    "longitude": -85.6820024,
+    "rating": 4,
+    "ratingCount": 2722,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1089-kimball-tn/?veh=seo_loc",
+    "phoneNumber": "(423) 837-6732",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDxlhvYh6MyoLFSv_pCzTsSiO69zAzwzmI-OiGlG-cKEnybg5N7iQp_YIpNfNp-Il7l6K1BzUPDR7UN4GM9ycJ3ePpXzC7-g4WACjZpQGV275ZAx86cMaSFD0exZ8rjkI7DHWv",
+    "cid": "11201500201972016642",
+    "fid": "0x8861ac02df424f81:0x9b73b915ea022602",
+    "placeId": "ChIJgU9C3wKsYYgRAiYC6hW5c5s"
+}

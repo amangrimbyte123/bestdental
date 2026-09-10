@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "JNT Dental",
+    "address": "2008 Bremo Rd Ste 104, Richmond, VA 23226",
+    "latitude": 37.5910037,
+    "longitude": -77.5081594,
+    "rating": 4.9,
+    "ratingCount": 213,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Sleep clinic"
+    ],
+    "website": "http://www.jntdental.com/",
+    "phoneNumber": "(804) 395-6808",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.jntdental.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlyNGth27EOZUe0-wJjYzCsc_O3zEO4-joohvbcgvMQ1q0Vrio-EKsJdQSwpth7S20gzUAxSfv6PKgE6sYzJi5h9mrwkZ3KmtqNwSFRM72368LEJlUwH3qxAruGoyS8YzHyyzdD9rezPMWx",
+    "cid": "7449054208440146264",
+    "fid": "0x89b1145ce3b3b93d:0x67605b55f6b41958",
+    "placeId": "ChIJPbmz41wUsYkRWBm09lVbYGc"
+}

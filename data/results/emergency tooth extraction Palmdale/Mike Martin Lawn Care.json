@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Mike Martin Lawn Care",
+    "latitude": 40.3492629,
+    "longitude": -76.41295699999999,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Lawn care service",
+    "types": [
+        "Lawn care service",
+        "Service establishment"
+    ],
+    "website": "https://mikemartinlawncare.com/",
+    "phoneNumber": "(717) 389-5140",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "6:30 AM–5 PM",
+        "Sunday": "6:30 AM–5 PM",
+        "Monday": "6 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmusn0pWGIPrqXt4vbGU1YC_DOA0FSaN_VwoZzKIq5eWvciy5EHwm0WhR8NRrnrgTjXQnXqHYkSMCkhFnpLRFKHTN6bGO_jlcu608fZHB590HCqmEPNiRoASnhBQ_kuy00FW9MFEw",
+    "cid": "6441268577414172674",
+    "fid": "0x2290d1d6e885115b:0x5963fba4d3a85002",
+    "placeId": "ChIJWxGF6NbRkCIRAlCo06T7Y1k"
+}

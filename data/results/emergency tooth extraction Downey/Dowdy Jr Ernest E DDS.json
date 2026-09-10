@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Dowdy Jr Ernest E DDS",
+    "address": "3506 Medical Dr B, Columbia, SC 29203",
+    "latitude": 34.031326,
+    "longitude": -81.0358833,
+    "rating": 4.6,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(803) 799-5700",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SqD8FkYvHh5g76cgJ8UdeA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=160.94084&pitch=0&thumbfov=100",
+    "cid": "800686241007867499",
+    "fid": "0x88f8a4e158485f69:0xb1c9be4dbd1166b",
+    "placeId": "ChIJaV9IWOGk-IgRaxbR2-SbHAs"
+}

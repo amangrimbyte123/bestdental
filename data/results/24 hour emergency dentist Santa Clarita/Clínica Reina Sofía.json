@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "Clínica Reina Sofía",
+    "address": "Ac 127 #20-78, Bogotá, Colombia",
+    "latitude": 4.7066628999999995,
+    "longitude": -74.05188559999999,
+    "rating": 4,
+    "ratingCount": 1014,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Dermatologist",
+        "Hospital"
+    ],
+    "phoneNumber": "+57 16252111",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmFBTMO2g4dbz8KId_j_T55T2FA9nesJ3BjprNWuQIXpQD2PqenfnPCsvQYW5EcSNNYERgQisxIKQ_pO3-7aFbj1qDDvMC6wrlmlqo0hWExl5bCmx1rlJn7slQFX6ZRDS0N6sId",
+    "cid": "18403157333825040504",
+    "fid": "0x8e3f854abf367bb3:0xff6526174c443078",
+    "placeId": "ChIJs3s2v0qFP44ReDBETBcmZf8"
+}

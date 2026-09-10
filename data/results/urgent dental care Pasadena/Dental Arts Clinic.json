@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Dental Arts Clinic",
+    "address": "69 Broadway, Corner Brook, NL A2H 4C9, Canada",
+    "latitude": 48.951827099999996,
+    "longitude": -57.955481,
+    "rating": 3.5,
+    "ratingCount": 33,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.dentalarts.ca/",
+    "phoneNumber": "+1 709-639-8451",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWllPo5yFe6DM-gnLKD9Ibj7Y2UiglYFSyDAB5V4WEGCaLMAqFgzyHs975nVNutwSG9S6n01QULFw0LA12Mlg-jr1S6BS6noHPTgECeNjaQjI1kL4y64aOX4i-81SZrNMKD5WvpcTw",
+    "cid": "7060450782275382734",
+    "fid": "0x4b7bb1fb569f7d93:0x61fbc2941fa72dce",
+    "placeId": "ChIJk32fVvuxe0sRzi2nH5TC-2E"
+}

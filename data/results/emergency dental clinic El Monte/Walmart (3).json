@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart",
+    "address": "300 Walmart Dr, Gibsonia, PA 15044",
+    "latitude": 40.623138399999995,
+    "longitude": -79.94617459999999,
+    "rating": 3.9,
+    "ratingCount": 2012,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2603-gibsonia-pa?veh=seo_loc",
+    "phoneNumber": "(724) 449-2700",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmHRYwlQxDFbqXKX29D_64YHbuqtIAcwRsTLjdOEiPK7h166O9KYy66nKsxhmB2jLwv5vtDQ3yZtzxOskoHvLtAURbT0uGFwHQkmu1nrird4N1cTamJxTzrEZDoHVSZ0Ri2fMc-Q",
+    "cid": "8489432703901136888",
+    "fid": "0x88348e5aaaaaaaab:0x75d08610b49c77f8",
+    "placeId": "ChIJq6qqqlqONIgR-HectBCG0HU"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Lakeland Dental Care",
+    "address": "11 Lakeland Cir, Jackson, MS 39216",
+    "latitude": 32.3331343,
+    "longitude": -90.13222309999999,
+    "rating": 5,
+    "ratingCount": 180,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://lakelanddentalcare.net/",
+    "phoneNumber": "(601) 981-8166",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lakelanddentalcare.net/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCLIXTNVraMEF-MT-eQWe-FnpopJE_PaK2vkEcmFwH5-7EZELfLW3kWpGjzRzQbFNlUSsKwdPvR1f2J9laxvBsPs59DX-2oSZtQAto5phnHQMsXrRsofpNKv52Kfs1MINKJPRsIg",
+    "cid": "17096156028289138400",
+    "fid": "0x86282d6a9ecec4a9:0xed41bf5412d3bee0",
+    "placeId": "ChIJqcTOnmotKIYR4L7TElS_Qe0"
+}

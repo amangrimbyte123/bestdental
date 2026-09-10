@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Spring Grove Dental",
+    "address": "894 Sim Hodgin Pkwy, Richmond, IN 47374",
+    "latitude": 39.842697699999995,
+    "longitude": -84.8910464,
+    "rating": 4.9,
+    "ratingCount": 284,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "http://www.springgrovedental.com/",
+    "phoneNumber": "(765) 962-3713",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/782ffe28-c945-4f16-90be-3fb757b124c8/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQWCbmU-BclZJNX3fQ3P7Mhyv493Xy072ULKS9e6CpLzPbTNQOo-MzV2hH7YKUXjoFPXnSQmsvPsesf64yWcyx1On3VWGXCGtOncu4tvO7C4EMdkWy97P5gy1IhBk1IlzdggL59_gQS-du",
+    "cid": "4243275903187450192",
+    "fid": "0x884000f170b8baa3:0x3ae324f3bd767950",
+    "placeId": "ChIJo7q4cPEAQIgRUHl2vfMk4zo"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Dr. Louis Costa",
+    "address": "1264 Ribaut Rd #200, Beaufort, SC 29902",
+    "latitude": 32.4028035,
+    "longitude": -80.6855635,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "phoneNumber": "(844) 817-0343",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DBOC5nXU4KKtUenTWI1KpQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=255.52603&pitch=0&thumbfov=100",
+    "cid": "16054164202610162641",
+    "fid": "0x88fc0ce5c9aaaaab:0xdecbd9489e5efbd1",
+    "placeId": "ChIJq6qqyeUM_IgR0ftenkjZy94"
+}

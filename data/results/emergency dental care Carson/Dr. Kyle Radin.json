@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Dr. Kyle Radin",
+    "address": "6200 SOM Ctr Rd STE B10, Solon, OH 44139",
+    "latitude": 41.390543,
+    "longitude": -81.438294,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.goodhealthdental.com/",
+    "phoneNumber": "(440) 542-1200",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlLJapMp66JdIIxzbxR90h0Xj9ahxzr88PBCeuBEq3wVPvSByE4aGbCzyxKCEghagpeKJbtTDjjV1u11t4p-wUyCNFdPzHlqbGkItr9bawK2I3bXWQMooGIO8o3AGN7t8kh3mbXA",
+    "cid": "10865007103867284254",
+    "fid": "0x88309012b80fffff:0x96c842654c1aeb1e",
+    "placeId": "ChIJ__8PuBKQMIgRHusaTGVCyJY"
+}

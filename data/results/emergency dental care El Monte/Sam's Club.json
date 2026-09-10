@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Sam's Club",
+    "address": "4326 28th St SE, Kentwood, MI 49512",
+    "latitude": 42.9120232,
+    "longitude": -85.5603258,
+    "rating": 4.2,
+    "ratingCount": 1488,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6319-kentwood-mi",
+    "phoneNumber": "(616) 942-2656",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMCYi62zQ336xBiuNB6hiyXJRm827fFOJJrRGR2y5YecED_T6N1sitmB9CEOsgYsWN1e34EzrVcO-y44F8s3lSimI82KKhuvwUOXspJXozj-2Fr3LoMccpVrvrpc1nhPGKW9pPvw",
+    "cid": "17099447210268427624",
+    "fid": "0x8819b24408eb9a01:0xed4d70a417980568",
+    "placeId": "ChIJAZrrCESyGYgRaAWYF6RwTe0"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Immediate Emergency Dental",
+    "address": "3918 S King Dr, Chicago, IL 60653",
+    "latitude": 41.823239,
+    "longitude": -87.617626,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(877) 558-5987",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVa0guqI_XwNNs2XnR9T_hZjLicWuFXQhI1rj9yUlkS8c9lRcZpyrY3bilchLRTPwHCORdWPniAEa_oqLaWKzy_f_KsDIBVj8pBp68j2qOjgSAZwFvfqwogmYGF0P4LdDBsXYouI2mKMg",
+    "cid": "11600355869209610687",
+    "fid": "0x880e2b529c9857f7:0xa0fcbe33a45b49bf",
+    "placeId": "ChIJ91eYnFIrDogRv0lbpDO-_KA"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 9,
+    "title": "Target",
+    "address": "25 Brentwood Promenade Ct, Brentwood, MO 63144",
+    "latitude": 38.6278706,
+    "longitude": -90.3434393,
+    "rating": 3.7,
+    "ratingCount": 954,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/brentwood/1102",
+    "phoneNumber": "(314) 918-9500",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfps8T835O-v8n42ryTAbNVMliK_qiHNwcIubns-QXyYSz-wSYbf7Xu8G1xBDzfyYRmkRy7gukpbMdS7osyfsWCqCcg0SSbI23acGgciFVHBu79WS-3ZvX5lh_DNTkXb28_xsy",
+    "cid": "8343146165449113472",
+    "fid": "0x87d8cb1917091113:0x73c8cf3bccc1bf80",
+    "placeId": "ChIJExEJFxnL2IcRgL_BzDvPyHM"
+}

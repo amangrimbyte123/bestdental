@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Dr. Kevin Criscitiello",
+    "address": "7834 Forest Hill Ave suite 1, Richmond, VA 23225",
+    "latitude": 37.5339362,
+    "longitude": -77.54089549999999,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.kacdental.com/",
+    "phoneNumber": "(804) 272-2205",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl3YGPVhBBkUe24TkNYL7xrjonqqJ6osBMOMA7Rvr_4C5ShmfpElV-EKCh5I_3zH0vu9_vVEwUzX3rGl5V0ro4SGeU_Q57G5-Z_HT9PBh7c5ikqtFXTNflNe3Imd6FxCEkS1lc",
+    "cid": "14809844092868071577",
+    "fid": "0x89b11350c1c331c9:0xcd8722bc8e519099",
+    "placeId": "ChIJyTHDwVATsYkRmZBRjrwih80"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Emergency Dentistry",
+    "address": "3027 W Dakota St, Philadelphia, PA 19132",
+    "latitude": 39.9917617,
+    "longitude": -75.1825412,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(888) 817-9989",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIHIN9T--Ot1DqP55_cf2Mwb4yt_Z7BUw-8H02zl52veIwemKwrhAKOJaks8vjczbzoLN__tvfWtv1W863r0B9Ta6V9H-G1TBtw3aIBLFhSLQimkmkVUvt1YW0A8-r60V-o1_CDcp3ZQM-",
+    "cid": "8180139465356917705",
+    "fid": "0x89c6c7e8c5b5468d:0x7185b180e5c0bbc9",
+    "placeId": "ChIJjUa1xejHxokRybvA5YCxhXE"
+}

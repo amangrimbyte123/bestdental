@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "centramed salinas",
+    "address": "Av. Carlos Espinoza Larrea, 240201 Salinas, Ecuador",
+    "latitude": -2.2233435,
+    "longitude": -80.941321,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Denture care center"
+    ],
+    "phoneNumber": "+593 96 856 9822",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7–8 AM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0gyOLBpeHAATBb57FCWGKzyHl6N_h4-0BjZ3Uj0EfoEbgVeV6SH1rnTmw3VMHjHG8IzuHrAxO5ntfNcpSd2DNj8uOBKGIN12-ZhVqhxChEN35-JVJnCUGUT7Lf37Gqu2U8aPvnekXGg7-",
+    "cid": "12828528591265463204",
+    "fid": "0x902e0f007d254e03:0xb20816c90951fba4",
+    "placeId": "ChIJA04lfQAPLpARpPtRCckWCLI"
+}

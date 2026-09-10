@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Neighborhood Health at East Side",
+    "address": "905 Main St, Nashville, TN 37206",
+    "latitude": 36.176640899999995,
+    "longitude": -86.756372,
+    "rating": 3.3,
+    "ratingCount": 64,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center"
+    ],
+    "website": "http://www.neighborhoodhealthtn.org/",
+    "phoneNumber": "(615) 227-3000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/neighborhood-health-130654?LocIdent=326714&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_4_Ai8E85_kWK5dni9PvFZh-lo_mp1WW_gEo0eE2bDhso7s_x-entity&rwg_token=AE37R_gzGKeBa1qjVysApOepMpa1CcmFyVFSCc9d1OrlDyYDeVfr-Bi6Vn9cON_HFc_-d-fXkDJhiqslUrYJqWY12fRREgohYgubvuDiXyObi-6UC13rQGc%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm--o_B8AwssZNz8wj9v8JONyQ1o3EfJjI0TJI1QFugiQ9Qcft1CYiU4IVEN49X_hpR_XSdOVDUCDH6Wlq9-cXWTn1TNbRXKHzMxFbS6fR2ttPajiHon7dQKIcVsHdBI9kMJu12",
+    "cid": "12805440888753558721",
+    "fid": "0x886467cca5e59357:0xb1b610a4666b14c1",
+    "placeId": "ChIJV5PlpcxnZIgRwRRrZqQQtrE"
+}

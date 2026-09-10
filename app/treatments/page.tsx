@@ -8,7 +8,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const basicInfo = await getBasicInfo();
   return {
     title: `Dental Treatments & Searches | ${basicInfo?.siteName || 'Best Dental'}`,
-    description: 'Browse every dental treatment and local search on Best Dental — same-day crowns, Invisalign, CEREC, emergency dentistry, implants and more across California.',
+    description: 'Browse every dental treatment and local search on Best Dental — same-day crowns, Invisalign, CEREC, emergency dentistry, implants and more, nationwide.',
     alternates: { canonical: '/treatments' },
   };
 }
@@ -30,7 +30,7 @@ export default async function TreatmentsPage() {
       <section className="pt-[112px] pb-12 text-white" style={{ background: `linear-gradient(135deg, ${primaryColor}, ${primaryColor}cc)` }}>
         <div className="container mx-auto px-4">
           <h1 className="text-3xl md:text-5xl font-extrabold mb-3">Dental Treatments &amp; Searches</h1>
-          <p className="text-white/90 max-w-2xl">{keywords.length.toLocaleString()} local California searches across {topics.length} treatment {topics.length === 1 ? 'category' : 'categories'}.</p>
+          <p className="text-white/90 max-w-2xl">{keywords.length.toLocaleString()} local searches across {topics.length} treatment {topics.length === 1 ? 'category' : 'categories'}.</p>
         </div>
       </section>
 

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "5710 McFarland Blvd, Northport, AL 35476",
+    "latitude": 33.2364082,
+    "longitude": -87.61489859999999,
+    "rating": 3.9,
+    "ratingCount": 3716,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2306-northport-al/?veh=seo_loc",
+    "phoneNumber": "(205) 333-7820",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRYEzwt8coqj96x2feASr4ourTXJy2nSPm_UCxo3PwvFL1uSKf6k20uibI_vW5riIAwl0_vnwKEliykIScoDh1vleWpDlMaTfz-QztW9-wH55r-DuzQCBwrsGFd-2Sp4cY61Kpdw",
+    "cid": "17994069205361013772",
+    "fid": "0x888603532bc20643:0xf9b7c69b0956b40c",
+    "placeId": "ChIJQwbCK1MDhogRDLRWCZvGt_k"
+}

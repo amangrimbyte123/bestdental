@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Geisinger Medical Center",
+    "address": "100 N Academy Ave, Danville, PA 17822",
+    "latitude": 40.9673508,
+    "longitude": -76.6063786,
+    "rating": 3.2,
+    "ratingCount": 554,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital",
+        "Medical Center"
+    ],
+    "website": "https://www.geisinger.org/patient-care/find-a-location/geisinger-medical-center",
+    "phoneNumber": "(570) 271-6211",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5uTCcxvt1K6gp569Pu__nUU3GG4vKdyuB9ZTSs52n0FiuJdy_rTTy4XVeQIJcG2RpilDjQl_xRqBsRAM3q-8a8dHwPVZso4BTJkiqCbEIiLRSwtaNEbSqx-KpRDoT5_NWkZKncg",
+    "cid": "14229138488539390644",
+    "fid": "0x89cf652f9361a67d:0xc5780e10ed3aa2b4",
+    "placeId": "ChIJfaZhky9lz4kRtKI67RAOeMU"
+}

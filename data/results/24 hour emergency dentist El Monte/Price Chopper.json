@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "Price Chopper",
+    "address": "2515 Erie Blvd E, Syracuse, NY 13224",
+    "latitude": 43.0547608,
+    "longitude": -76.101962,
+    "rating": 4.1,
+    "ratingCount": 2135,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "ATM",
+        "Bakery",
+        "Butcher shop deli",
+        "Deli",
+        "Grocery delivery service",
+        "Grocery store",
+        "Organic food store",
+        "Produce market"
+    ],
+    "website": "https://www.pricechopper.com/stores/ny/syracuse/price-chopper-172.html",
+    "phoneNumber": "(315) 449-2314",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWns2yuRqAIa_kJq8fS1tI8IxeNmbYHcCxKP3erUiemSpD6KbWIxN5c2ukLL4T2o9KyrHSGHTEmL_tJVn-myJ0kaoVYspVX1sE_UuYkohgRupipyFc-7N8tpZ8iErtIrAZhnMLWr3g",
+    "cid": "9855257548644294026",
+    "fid": "0x89d9f3273131ad75:0x88c4e8866cee1d8a",
+    "placeId": "ChIJda0xMSfz2YkRih3ubIboxIg"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Johnson Matthew S DDS",
+    "address": "8903 Regents Park Dr, Tampa, FL 33647",
+    "latitude": 28.146293699999998,
+    "longitude": -82.3517933,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.johnsonorthodontics.com/",
+    "phoneNumber": "(813) 994-9121",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4QF5o6xG8imfxLSAGjd6Bg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=325.7594&pitch=0&thumbfov=100",
+    "cid": "10521198845472692405",
+    "fid": "0x88c2b6f783f8d9af:0x9202ce9b33a658b5",
+    "placeId": "ChIJr9n4g_e2wogRtVimM5vOApI"
+}

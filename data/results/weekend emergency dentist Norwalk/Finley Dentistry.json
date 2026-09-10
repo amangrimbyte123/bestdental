@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Finley Dentistry",
+    "address": "3130 W Sylvania Ave, Toledo, OH 43613",
+    "latitude": 41.6920161,
+    "longitude": -83.6197301,
+    "rating": 4.8,
+    "ratingCount": 557,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://finleydentistry.com/",
+    "phoneNumber": "(419) 472-6645",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldH-Xaw5mYI-hy5iE9vZLQoXOEr8noPqlEs02F7rdPzMl7ll1B1N7UXEB_y2bb1so0KXFxDXzuRd-gMC8z5Cy_XBEHps5htEfFmD2z7I-W57rzzTpd8KhZlS3MZ1otdRW_Ak8HhQ",
+    "cid": "15602101799487540963",
+    "fid": "0x883c7f11edafea41:0xd885ccec53f00ee3",
+    "placeId": "ChIJQeqv7RF_PIgR4w7wU-zMhdg"
+}

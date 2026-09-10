@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Ferri Orthodontics",
+    "address": "5801 Washington Ave, Mt Pleasant, WI 53406",
+    "latitude": 42.7185586,
+    "longitude": -87.8503617,
+    "rating": 5,
+    "ratingCount": 25,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://ferriorthodontics.com/",
+    "phoneNumber": "(262) 884-7700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEq8rXh3eeToXh-Bre-KAoGGw0ZXzAYuMWZDZN8iNCS0miFvCO0AtnhjEUTRK-T71K-iq0rl-jVUrPxtnmsVS4UouKNpAJBHWS4Ni6YMzblfbIAqBNhseJTsll7cgkKtiVGyeUQn3mMMPA",
+    "cid": "10304222790417912483",
+    "fid": "0x880543b41afd90df:0x8efff408a55812a3",
+    "placeId": "ChIJ35D9GrRDBYgRoxJYpQj0_44"
+}

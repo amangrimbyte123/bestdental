@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Clinica Dental Proboca Canarias",
+    "address": "C. Don Quijote, 12, 38203 La Laguna, Santa Cruz de Tenerife, Spain",
+    "latitude": 28.4863885,
+    "longitude": -16.3232982,
+    "rating": 4.9,
+    "ratingCount": 783,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.probocacanarias.es/",
+    "phoneNumber": "+34 922 26 47 16",
+    "openingHours": {
+        "Tuesday": "1–8 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "1–8 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "http://www.probocacanarias.es/contactar-proboca-canarias/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-Om6SuF8KP63ClKPTAjQlidhrkeD_kwpSvx423tvwGcKAfLZ-5ZkM83U409GNi_gQxHF58CRhaBJQkcZNdYRuYbBeRNQPne9Ta4-b46UrE7UvC2BexcD69X1gV0STNM5hIDps",
+    "cid": "17459249495748016392",
+    "fid": "0xc41cd957c4da7a9:0xf24bb6e9cefa7908",
+    "placeId": "ChIJqadNfJXNQQwRCHn6zum2S_I"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Pier Dental",
+    "address": "8351 Blind Pass Rd, St Pete Beach, FL 33706",
+    "latitude": 27.7489732,
+    "longitude": -82.7541789,
+    "rating": 5,
+    "ratingCount": 150,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "https://pierdental.net/",
+    "phoneNumber": "(727) 363-6169",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5I0a-lL-wy2kHNey_1k5AQf1xt69RcTwOMzMPRekNbrT6M08HT6UHs5x7FxwzEfTxIYYCqxofFxVowOLOkvRal117IChYT8ks7HM2pwc80eRgRdIJv90s6eqnkEfPuUk63OM5XG9XBgW7",
+    "cid": "9029280033807715687",
+    "fid": "0x88c2fd6cfe7314c9:0x7d4e725a00a2cd67",
+    "placeId": "ChIJyRRz_mz9wogRZ82iAFpyTn0"
+}

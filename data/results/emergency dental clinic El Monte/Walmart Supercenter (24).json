@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "2292 Main St, Green Bay, WI 54311",
+    "latitude": 44.4785113,
+    "longitude": -87.9709744,
+    "rating": 3.8,
+    "ratingCount": 4220,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1908-green-bay-wi/?veh=seo_loc",
+    "phoneNumber": "(920) 465-1333",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGPPxgsNZw8nSF0q_ZyozN_wGk1axvAUu3XIyW13hjzIciWW5QayhSLYayLPUhhSVNYmQjRdwNsF16eaFu5BEfsF5c3xn9P6m_g8spdAzGGWHAMx50XRR9Oa3wnotvzgWeUsRc",
+    "cid": "16530306220179145",
+    "fid": "0x8802e45ee9c37ffd:0x3aba39d6483ec9",
+    "placeId": "ChIJ_X_D6V7kAogRyT5I1jm6OgA"
+}

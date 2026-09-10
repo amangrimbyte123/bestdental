@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Swain Susan DDS",
+    "address": "1200 Bald Ridge Marina Rd #200, Cumming, GA 30041",
+    "latitude": 34.210422,
+    "longitude": -84.116351,
+    "rating": 3.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://cummingdental.com/",
+    "phoneNumber": "(770) 781-8650",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fe0KNITof23W3aiYdtXAXQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=22.354467&pitch=0&thumbfov=100",
+    "cid": "1604746586798362832",
+    "fid": "0x88f585423aedcd0b:0x16453484b4a310d0",
+    "placeId": "ChIJC83tOkKF9YgR0BCjtIQ0RRY"
+}

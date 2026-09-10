@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Dr. Matt Sieverding",
+    "address": "675 S 11th St, Marion, IA 52302",
+    "latitude": 42.0221418,
+    "longitude": -91.5977534,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.cottagegrovedentalcare.com/",
+    "phoneNumber": "(319) 377-9877",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XVFmVyk9THTZLXd05Xnhzg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=117.89867&pitch=0&thumbfov=100",
+    "cid": "7459991234013249895",
+    "fid": "0x87e4f399079e635b:0x67873680aae34167",
+    "placeId": "ChIJW2OeB5nz5IcRZ0HjqoA2h2c"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Southwest Brooklyn Dental Practice, PLLC",
+    "address": "215-219 54th St, Brooklyn, NY 11220",
+    "latitude": 40.646583,
+    "longitude": -74.018596,
+    "rating": 4.3,
+    "ratingCount": 125,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://nyulangone.org/locations/southwest-brooklyn-dental-practice",
+    "phoneNumber": "(347) 377-5100",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ND5XrKVSFne4Lq_tabgyOw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=80.40789&pitch=0&thumbfov=100",
+    "cid": "15634288038208215226",
+    "fid": "0x89c25ab6f515bd07:0xd8f82623018a18ba",
+    "placeId": "ChIJB70V9bZawokRuhiKASMm-Ng"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Century Dental",
+    "address": "617 75th Ave, St Pete Beach, FL 33706",
+    "latitude": 27.741458299999998,
+    "longitude": -82.75346739999999,
+    "rating": 4.9,
+    "ratingCount": 768,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.centurydental.org/",
+    "phoneNumber": "(727) 367-3313",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.centurydental.org/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQJWW60FuApyouwOADZ9qtfdP0mh99X-zZdTQW9ODY_DWTphoISfZnmGjTtZtInsUBnGOd-gu1vds719RzE7i2mfgN4YROj7QNIeSW2xRYGxQxKWgQStTYkxsW8LoAKxpFWWv9nRlD2y9v",
+    "cid": "6467564260662534933",
+    "fid": "0x88c2fd5c2cefda23:0x59c1676daecd6315",
+    "placeId": "ChIJI9rvLFz9wogRFWPNrm1nwVk"
+}

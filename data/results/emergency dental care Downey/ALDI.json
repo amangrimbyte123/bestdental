@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "ALDI",
+    "address": "3060 Main St, Buffalo, NY 14214",
+    "latitude": 42.94856,
+    "longitude": -78.829681,
+    "rating": 4.3,
+    "ratingCount": 1534,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Grocery store"
+    ],
+    "website": "https://info.aldi.us/stores/l/ny/buffalo/3060-main-st/f877",
+    "phoneNumber": "(855) 955-2534",
+    "description": "Retail chain selling a range of grocery items, meat & dairy.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnl6H75xwltfMH_DLUK37voPLmOfC5LHRxi5XanJwZnCQCfuXeDmT-Vp9UbVoeh8gyMYjOnsEvP8ImzBPRg_Cl0mtqjfTvZS65FR9yVsR6IPw02RFEkExUBpKR07-B0nvD2QTI",
+    "cid": "4609032648654723230",
+    "fid": "0x89d372a5a94e6863:0x3ff692c6353e189e",
+    "placeId": "ChIJY2hOqaVy04kRnhg-NcaS9j8"
+}

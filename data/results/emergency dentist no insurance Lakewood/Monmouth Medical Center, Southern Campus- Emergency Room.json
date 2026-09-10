@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Monmouth Medical Center, Southern Campus- Emergency Room",
+    "address": "600 River Ave, Lakewood, NJ 08701",
+    "latitude": 40.0728252,
+    "longitude": -74.2195029,
+    "rating": 3.2,
+    "ratingCount": 63,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Medical Center",
+        "Hospital"
+    ],
+    "website": "http://www.barnabashealth.org/Monmouth-Medical-Center-Southern-Campus.aspx",
+    "phoneNumber": "(732) 363-1900",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "6259787249195614659",
+    "fid": "0x89c178801076d443:0x56df3b565dd301c3",
+    "placeId": "ChIJQ9R2EIB4wYkRwwHTXVY731Y"
+}

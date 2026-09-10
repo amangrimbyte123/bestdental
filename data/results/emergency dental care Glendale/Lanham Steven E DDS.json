@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Lanham Steven E DDS",
+    "address": "2020 Laurel St, Columbia, SC 29204",
+    "latitude": 34.0129258,
+    "longitude": -81.0232855,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.southcarolinadentalcenter.com/",
+    "phoneNumber": "(803) 254-4543",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rkWawoeZzj0OLuHlI7rReA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=167.51137&pitch=0&thumbfov=100",
+    "cid": "4491176220612592824",
+    "fid": "0x88f8a52f6569f06b:0x3e53dcfa354b84b8",
+    "placeId": "ChIJa_BpZS-l-IgRuIRLNfrcUz4"
+}

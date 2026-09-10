@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Adena Pike Medical Center Emergency Room",
+    "address": "100 Dawn Ln, Waverly, OH 45690",
+    "latitude": 39.1162693,
+    "longitude": -83.00427409999999,
+    "rating": 2.8,
+    "ratingCount": 15,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.adena.org/locations/detail.dT/Adena-Pike-Medical-Center",
+    "phoneNumber": "(740) 947-2186",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "3766971537781133636",
+    "fid": "0x8847020f4e321ae3:0x3446f8a7c4739144",
+    "placeId": "ChIJ4xoyTg8CR4gRRJFzxKf4RjQ"
+}

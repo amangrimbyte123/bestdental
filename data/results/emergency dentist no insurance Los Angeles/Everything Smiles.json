@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Everything Smiles",
+    "address": "400 W 65th St, Hialeah, FL 33012",
+    "latitude": 25.8809796,
+    "longitude": -80.2917829,
+    "rating": 5,
+    "ratingCount": 367,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://everythingsmiles.com/",
+    "phoneNumber": "(305) 827-0434",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://everythingsmiles.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1itPyOtKP0aldBW5keNOrFCP9L2dK7Cz_EtQqLJBpmiQ3eaH70BNK_faEv_qWMSpAun5m-g5MVBmy1y15IDMwhyt8-VpAWXQcuDT4-QwtKbfWady8WH8GTu7n5G1sf3g7d0vagw",
+    "cid": "3671333703583782793",
+    "fid": "0x88d9bb2bccb20d45:0x32f3328d4607d789",
+    "placeId": "ChIJRQ2yzCu72YgRidcHRo0y8zI"
+}

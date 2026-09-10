@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "4225 45th St, West Palm Beach, FL 33407",
+    "latitude": 26.7622963,
+    "longitude": -80.1034231,
+    "rating": 3.9,
+    "ratingCount": 5376,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4446-west-palm-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(561) 683-8300",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPvxyC3srztFuqfi6in0qDB1tlTxb_-7l2Ycx3Ux3PtGlz8e9jbSXh5mUTfKHfW8x-H7Sotl_DUiEfgrv-hOvFhwUxOszZM6XKx4z3G2_2IeKAGhhb5LYX0MaRJ67k2mSyHuo",
+    "cid": "616140146720563675",
+    "fid": "0x88d92a7404f091b1:0x88cf832f122e1db",
+    "placeId": "ChIJsZHwBHQq2YgR2-Ei8TL4jAg"
+}

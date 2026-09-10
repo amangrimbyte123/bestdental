@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "6072 US-98, Hattiesburg, MS 39402",
+    "latitude": 31.3185042,
+    "longitude": -89.3794661,
+    "rating": 3.9,
+    "ratingCount": 2735,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/916-hattiesburg-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 261-9393",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDr5kARY5IqMmmsHLJZ5h6vRDCh3pR_7RpPJqY6_XvzOTj8qHxsAIm67DIgmMxqF0qb5BBMvsFKitYi3R27FdPYpAjmTiocO-MsLP1ZqIaA6ubYpWRD9MC97X2v9w81kvHzXk",
+    "cid": "15529791043894266099",
+    "fid": "0x889d209282892d8b:0xd784e6ac8f5c48f3",
+    "placeId": "ChIJiy2JgpIgnYgR80hcj6zmhNc"
+}

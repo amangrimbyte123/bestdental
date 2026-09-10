@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Petco",
+    "address": "9670 S Western Ave, Chicago, IL 60805",
+    "latitude": 41.7167379,
+    "longitude": -87.6845939,
+    "rating": 4.3,
+    "ratingCount": 746,
+    "type": "Pet store",
+    "types": [
+        "Pet store",
+        "Fish store",
+        "Goldfish store",
+        "Pet supply store",
+        "Reptile store",
+        "Tropical fish store"
+    ],
+    "website": "https://stores.petco.com/il/chicago/pet-supplies-chicago-il-1990.html?utm_source=google&utm_campaign=locallist_1990_pcc",
+    "phoneNumber": "(708) 907-4297",
+    "description": "Chain with pet food & supplies such as toys, beds & pet technology products, plus medication.",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "9 AM–9 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.petco.com/webapp/wcs/stores/servlet/PetcoServicesBookGroomingView?catalogId=10051&langId=-1&storeId=10151&store_number=1990&ref=groom-gmb&cm_mmc=GMAPSPET-_-GMB-_-CCY-_-CCO-_-PM-_-AQU-_-NA-_-PM_GMB_Evergreen_InStoreGen_IL_Chicago_1990-_-GMB-_-MainBookNow"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluWVqEjqGmACEy8yo6De0YCOH1mZzuja4jCOlpqcHMkwED4eZsWWRdFHJmuZTqcLAuKYSthYJtZoBBLLWdIruXl5w3znvgrYemSRygiNeYt2maW0lsQtMzF2kxykP5_kSg8gujhUBNC9Fa",
+    "cid": "10323952853920605083",
+    "fid": "0x880e25f0b7a69113:0x8f460c6c07d1639b",
+    "placeId": "ChIJE5Gmt_AlDogRm2PRB2wMRo8"
+}

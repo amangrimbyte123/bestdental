@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Green Wellesley Dental",
+    "address": "332 Washington Street Mezzanine Suite, Wellesley Hills, MA 02481",
+    "latitude": 42.310303,
+    "longitude": -71.2762209,
+    "rating": 4.6,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.greenwellesleydental.net/",
+    "phoneNumber": "(781) 222-4738",
+    "openingHours": {
+        "Tuesday": "6–8 PM",
+        "Wednesday": "1–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "6–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=S1FXPR20pWbp9H5iQArEAg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=106.97814&pitch=0&thumbfov=100",
+    "cid": "17715329360841925922",
+    "fid": "0x89e381039a31f339:0xf5d97e31a007e522",
+    "placeId": "ChIJOfMxmgOB44kRIuUHoDF-2fU"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Miami Beach Dental",
+    "address": "1725 James Ave, Miami Beach, FL 33139",
+    "latitude": 25.792749099999998,
+    "longitude": -80.130515,
+    "rating": 2.9,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(239) 421-6955",
+    "openingHours": {
+        "Tuesday": "6 AM–9 PM",
+        "Wednesday": "6 AM–9 PM",
+        "Thursday": "6 AM–9 PM",
+        "Friday": "6 AM–9 PM",
+        "Saturday": "6 AM–9 PM",
+        "Sunday": "6 AM–9 PM",
+        "Monday": "6 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkThqwofkYK-9oX9-BaVi5TyBUX-jKZ1i2Uq6Kgxd-xr4jzX-FSCsU8I_PfgapBY-UkVoe0m3WkSZnpx29dGlCb7NN9VTLFwy2ZgGtb3YQoqmgJzFE5_rEPOnXHQmlgzcxh7Tin",
+    "cid": "10670126934724416189",
+    "fid": "0x88d9b4898feef117:0x9413e7ea149392bd",
+    "placeId": "ChIJF_Huj4m02YgRvZKTFOrnE5Q"
+}

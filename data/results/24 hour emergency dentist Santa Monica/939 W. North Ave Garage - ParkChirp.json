@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "939 W. North Ave Garage - ParkChirp",
+    "address": "939 W North Ave, Chicago, IL 60642",
+    "latitude": 41.9107042,
+    "longitude": -87.6529072,
+    "rating": 3.8,
+    "ratingCount": 6,
+    "type": "Parking garage",
+    "types": [
+        "Parking garage",
+        "Parking lot"
+    ],
+    "website": "http://parkchirp.com/facilities/939-west-north-avenue-parking/",
+    "phoneNumber": "(312) 347-1500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://spothero.com/facility/14226?partner=google&rwg_token=AE37R_i07BJjQh5dCeQpK9o9xaqr2cn_DV1lRt6WYiHXaquK3UQ8ImwKfdXE83JP11EeNj_peA2-OGeEnBfqLZOTP2bIiFAw0GgQBWkSwkVg78ZkFrh_O18%3D",
+        "https://www.legacyparking.com/facilities/939-west-north-avenue-parking/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=S6z6rrfLelbGCkhRhdIaQw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=234.82489&pitch=0&thumbfov=100",
+    "cid": "10955951903895237348",
+    "fid": "0x880fd3ff5b761d1f:0x980b5c359ff0b2e4",
+    "placeId": "ChIJHx12W__TD4gR5LLwnzVcC5g"
+}

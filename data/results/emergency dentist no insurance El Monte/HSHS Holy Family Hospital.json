@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "HSHS Holy Family Hospital",
+    "address": "200 Health Care Dr, Greenville, IL 62246",
+    "latitude": 38.903298199999995,
+    "longitude": -89.4081664,
+    "rating": 3.2,
+    "ratingCount": 58,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Nutritionist",
+        "Oncologist",
+        "Surgeon"
+    ],
+    "website": "https://www.hshs.org/holy-family",
+    "phoneNumber": "(618) 664-1230",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKeztho-OPnLY4QXs7ci39W0IZrfFPb-SMNhJQ4nqq3oIaEoFZCs6uxodzg0gaq2wHTMNtzRYdnxh3mVymdVgPlPbZynxQ5FR4n-VkvG1pJDP77R__P9okia-9XmyAc-HEOvZ4_ixsUCkq",
+    "cid": "13495492156446995171",
+    "fid": "0x8875cb55a53156cb:0xbb499e9d3617f2e3",
+    "placeId": "ChIJy1YxpVXLdYgR4_IXNp2eSbs"
+}

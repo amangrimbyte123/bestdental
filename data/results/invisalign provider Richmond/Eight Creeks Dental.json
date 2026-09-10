@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Eight Creeks Dental",
+    "address": "14432 Hull Street Rd, Chesterfield, VA 23832",
+    "latitude": 37.4044069,
+    "longitude": -77.6770239,
+    "rating": 5,
+    "ratingCount": 207,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://eightcreeksdental.com/",
+    "phoneNumber": "(804) 318-3218",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/8creeks?rwg_token=AE37R_jpU9gltaauHtHZL8IgUBjumNCtViip_pKOT7jjgAebALK-xcUZbs1qVoF1b7GURIUXHe2tqugEKM-CrSGAboI8OiL-zB77G5d5ror8ZV9r1tUQ5Ck%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpIej2coBQ6HlZJx_GnpHg7yG_ecT6jUI5CvJvB7jn-xfaFZb_ky0NmMpXf82tqGCtdhduYjULmPerwmhuOPyB_Nt-699IxKceKqkf-p8oTT6C5TNehDPiC-4w_s7ax9MW-os",
+    "cid": "8646538768270368837",
+    "fid": "0x89b17777c74ff20b:0x77fead32cb662045",
+    "placeId": "ChIJC_JPx3d3sYkRRSBmyzKt_nc"
+}

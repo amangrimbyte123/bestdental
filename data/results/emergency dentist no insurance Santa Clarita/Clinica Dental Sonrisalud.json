@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Clinica Dental Sonrisalud",
+    "address": "Villa Nueva, Guatemala",
+    "latitude": 14.5163943,
+    "longitude": -90.577361,
+    "rating": 4.4,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://sonrisaludgt.wixsite.com/guatemala",
+    "phoneNumber": "+502 6631 2339",
+    "openingHours": {
+        "Tuesday": "10 AM–6:30 PM",
+        "Wednesday": "10 AM–6:30 PM",
+        "Thursday": "10 AM–1:30 PM",
+        "Friday": "Closed",
+        "Saturday": "8:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–1:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6AoEddO_DU0ER5e1C92661sz65bjZyexqIUwga2B9-c6H_l5uLOWBPxnWy5pnNixUZZBIxbO0R55j_WpP_6Z2GdCXiEKcYIoMr_Arb9KC0bY-KbrApu5RMT-qeoPGXN-PAV_s",
+    "cid": "4482983110432706254",
+    "fid": "0x8589a7a730b9bced:0x3e36c163176acece",
+    "placeId": "ChIJ7by5MKeniYURzs5qF2PBNj4"
+}

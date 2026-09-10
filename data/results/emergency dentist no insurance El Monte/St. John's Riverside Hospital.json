@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "St. John's Riverside Hospital",
+    "address": "967 N Broadway, Yonkers, NY 10701",
+    "latitude": 40.9689384,
+    "longitude": -73.8862434,
+    "rating": 3.2,
+    "ratingCount": 691,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "General hospital"
+    ],
+    "website": "http://riversidehealth.org/",
+    "phoneNumber": "(914) 964-4444",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSaHXioX-F6fyWm4zk9lz2qGzPawjp6_xRH4NbdflgBO4HHvNxwzJZ3xQZI4cJcyCl9mBpCgzuqlcodfrDEi9IpuerSjDErP8u11kib7LbGm5Og2TZ0hj-KMU3i7bF2Zg3yy8oAQ",
+    "cid": "3377338873988352646",
+    "fid": "0x89c2ed8081810b15:0x2edeb7cfde318a86",
+    "placeId": "ChIJFQuBgYDtwokRhoox3s-33i4"
+}

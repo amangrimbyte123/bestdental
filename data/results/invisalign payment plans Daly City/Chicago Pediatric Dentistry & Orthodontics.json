@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Chicago Pediatric Dentistry & Orthodontics",
+    "address": "1136 S Delano Ct b202, Chicago, IL 60605",
+    "latitude": 41.8681337,
+    "longitude": -87.6330378,
+    "rating": 4.9,
+    "ratingCount": 876,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.chicagopedoortho.com/",
+    "phoneNumber": "(312) 766-0995",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.chicagopedoortho.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4e_JLlV7WCYgYYJ80GCLInZ4qfMD59IegNDz56KHFQo5Fc5qcCw_m22cPTLN0rrzzbFjxWtARO_EJZDmSCCfSwg5SMoy0vvtBAids5gikMKTr-BHvC5YUG3TMNdnXsxYe6MRfoFdafNM",
+    "cid": "18333096996271476676",
+    "fid": "0x880e2deee1e9cf67:0xfe6c3e95cf8acfc4",
+    "placeId": "ChIJZ8_p4e4tDogRxM-Kz5U-bP4"
+}

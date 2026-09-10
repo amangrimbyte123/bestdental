@@ -1,0 +1,40 @@
+{
+    "position": 4,
+    "title": "Florida Smiles Dental",
+    "address": "255 SE 14th St Suite 200, Fort Lauderdale, FL 33316",
+    "latitude": 26.1051032,
+    "longitude": -80.1403373,
+    "rating": 4.8,
+    "ratingCount": 2206,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://floridasmilesdental.com/",
+    "phoneNumber": "(954) 523-6525",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/florida-smiles-dental/g/google-schedule-link?rwg_token=AE37R_gZfYYnoMowdKDgxKwiuZpKugJLTAXYcAPuOwCC_rcP2DjJVNOdw02kie5Gx30eHMjVo4hUIxCLCybUAc1HJjatEepG-w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQlbM1CtOTqI4hJ0wOn2rDjCIyPQsxz0dXsWm-VzTyz2pluSJj0ZbPd3c2_qQC4Gw8XxOqr-wld7j0myS2lDj8Opm03KhmeEu7uUuKJeLCUp04Qn-ZKnKeZMrW7KCGN2vbHgPO",
+    "cid": "10775020254108358602",
+    "fid": "0x88d9005fd4753a83:0x95888fd525c497ca",
+    "placeId": "ChIJgzp11F8A2YgRypfEJdWPiJU"
+}

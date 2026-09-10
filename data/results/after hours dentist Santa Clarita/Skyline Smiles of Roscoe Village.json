@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Skyline Smiles of Roscoe Village",
+    "address": "2125 W Roscoe St, Chicago, IL 60618",
+    "latitude": 41.943041199999996,
+    "longitude": -87.68193409999999,
+    "rating": 4.9,
+    "ratingCount": 227,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.skylinesmiles.com/",
+    "phoneNumber": "(773) 360-1646",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://skylinesmiles.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHkSJmyXAA1y8cyIAHjhagDjNbcQidV1wPZ7RiVEorOUR4UYZVCDih9wb3VoeZsF-tGmTItomD-yVdIA39zjJ_59O8gqX-uB-US14CoJc0CM6wMtaZNnu2ST0fqwS0zxcQUHq3Ulpbq4yP",
+    "cid": "8550553869556790363",
+    "fid": "0x880fd2668e940519:0x76a9ab710bc6345b",
+    "placeId": "ChIJGQWUjmbSD4gRWzTGC3GrqXY"
+}

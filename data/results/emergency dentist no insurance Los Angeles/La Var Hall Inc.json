@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "La Var Hall Inc..",
+    "address": "526 Jefferson St #1356, Greenfield, OH 45123",
+    "latitude": 39.3503536,
+    "longitude": -83.3876126,
+    "rating": 4.6,
+    "ratingCount": 67,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(937) 981-3184",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "2–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7G6cIjFSrqzGna1mIlBBVw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=170.74739&pitch=0&thumbfov=100",
+    "cid": "18178655944826794899",
+    "fid": "0x88473a4fd7ce360b:0xfc478f446571b393",
+    "placeId": "ChIJCzbO1086R4gRk7NxZUSPR_w"
+}

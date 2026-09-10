@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Best Orthodontics",
+    "address": "1028 Lee-Ann Dr NE #300, Concord, NC 28025",
+    "latitude": 35.4442229,
+    "longitude": -80.5985968,
+    "rating": 5,
+    "ratingCount": 247,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://bestorthonc.com/",
+    "phoneNumber": "(704) 782-5146",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bestorthonc.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3cWJnsZw0NucUsdtqwQ_fL1iQuafR277V9mIcJdXE5YtOGzgngM5ZVGXi20Y1d-hMOQ4LgL5uwaoF3unM7euEguGu46eGd8ltsYaQlzDTjBEMGe6sp1UExr8qDlfqOLz6Qt8Z",
+    "cid": "3980271112005321804",
+    "fid": "0x88540f235bf29b69:0x373cc37cecd3844c",
+    "placeId": "ChIJaZvyWyMPVIgRTITT7HzDPDc"
+}

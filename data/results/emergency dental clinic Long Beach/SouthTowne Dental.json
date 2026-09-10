@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "SouthTowne Dental",
+    "address": "3130 Telegraph Rd, St. Louis, MO 63125",
+    "latitude": 38.499249999999996,
+    "longitude": -90.2992297,
+    "rating": 4.9,
+    "ratingCount": 287,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "http://www.southtownedental.com/",
+    "phoneNumber": "(314) 487-8844",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVJKgg94TUzpSLwXPhwHns0S0nSwPl4gUcOZT8d909Tby00iKwVpIwwDweo5eBGZkhTLGx4e_ZXbO2Pdkfx753LIL_v5j3FEukCR1iAaYm68XwtKk_uR--z2YoOg4I9XUeyeHrKuWqW1wB",
+    "cid": "1479573394593043331",
+    "fid": "0x87d8b7db3043a4b5:0x14888029cbd65383",
+    "placeId": "ChIJtaRDMNu32IcRg1PWyymAiBQ"
+}

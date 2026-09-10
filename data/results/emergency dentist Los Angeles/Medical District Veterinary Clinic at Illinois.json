@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Medical District Veterinary Clinic at Illinois",
+    "address": "2242 W Harrison St, Chicago, IL 60612",
+    "latitude": 41.8740704,
+    "longitude": -87.6822876,
+    "rating": 4.7,
+    "ratingCount": 389,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://medicaldistrictvet.com/",
+    "phoneNumber": "(312) 226-2588",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "7 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQTOgwIGTftCClzZK3wcLcsyqn-7jb-xpUpICtAdJh9gmRVSCNUIbKpgI5_1jJ_HG-FyQ8JOFXjZrhaX1tU-iLBBG2VKVtuFYMhS4pn5H-aGX-iqTrE30x4QgbmF61wGqR6qHX",
+    "cid": "814075640529383403",
+    "fid": "0x880e2d69810c46e5:0xb4c2d7b5e0d6feb",
+    "placeId": "ChIJ5UYMgWktDogR628NXnstTAs"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Eno River Dental",
+    "address": "119 Mayo St #110, Hillsborough, NC 27278",
+    "latitude": 36.0603179,
+    "longitude": -79.1048126,
+    "rating": 4.9,
+    "ratingCount": 499,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.enoriverdental.com/",
+    "phoneNumber": "(919) 296-8822",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/erd?rwg_token=AE37R_hURxExDgi1SAWMgWro7HurE4CoqC0yjnYsqCBof-UFBmV8kbHmZb_5HmtuaOX2VNGZnaXb1zHXcN_2fgKsqkg6Vhryd9s1uXIB7hVPG8me-n8RzFU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkz0GJ7SNODNTRVnpvLpr0Ffsms5lAZldghVDv1ClhQTx23QQecex77JQnJDjcpjr5fZfTw-YSHNYe9C952CNnJZnj9ir6nxauejquHESDs4c-CxgD8pz9mJ02EMLfUbK2usM",
+    "cid": "12937926554353816181",
+    "fid": "0x89acdf03ecf38b57:0xb38cbfa7325a5275",
+    "placeId": "ChIJV4vz7APfrIkRdVJaMqe_jLM"
+}

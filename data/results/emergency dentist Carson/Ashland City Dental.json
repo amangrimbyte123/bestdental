@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Ashland City Dental",
+    "address": "189 Monroe Pl #104, Ashland City, TN 37015",
+    "latitude": 36.2498541,
+    "longitude": -87.03482729999999,
+    "rating": 4.9,
+    "ratingCount": 201,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Denture care center",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.ashlandcitydental.com/",
+    "phoneNumber": "(615) 235-5144",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://ashlandcitydental.com/",
+        "https://flexbook.me/78365dc9?rwg_token=AE37R_iLd4oVy9Yeny9qPizmC3WRJVgZ04I_oFklbtZTxc5gY0aaWljBQq_ROLD7427DwcPUMc7HKCd0CEwYAtyFvmXzap5RkrZUhW6MMKnF6dGeb2TK0s4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6S1egVFAScr0mb8J1WMsNhULlngCBCYacJI_B9mbOHUORGGSiAL8ufySx08Ko0U4PbDDxPS10YEpdR5cZ7qXB1jvflaL_LE3M396coHNXgrRp0j_-oAtzbY-d4oRREwktzh0Led5rVZrr",
+    "cid": "2529977206524497657",
+    "fid": "0x8864f3e29932e4a9:0x231c48dd6cba4ef9",
+    "placeId": "ChIJqeQymeLzZIgR-U66bN1IHCM"
+}

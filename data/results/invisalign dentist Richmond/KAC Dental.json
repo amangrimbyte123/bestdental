@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "KAC Dental",
+    "address": "7834 Forest Hill Ave suite 1, Richmond, VA 23225",
+    "latitude": 37.5339129,
+    "longitude": -77.5407965,
+    "rating": 4.9,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.kacdental.com/",
+    "phoneNumber": "(804) 272-2205",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkj5X9vynJg5zkOmLvjWJQ-bknD2d6dQJEhZbOpdsGd33sTmpoFBoWNaGH9bgtK5wnFDtrnI2Pfg3Ke3XVo1uwMTj6cHvYKqHEd_bG5q7B4INynnnpPQcvqUrgCZODkFt95_yW2",
+    "cid": "15293484677634285991",
+    "fid": "0x89b1132226b6b405:0xd43d5f49344561a7",
+    "placeId": "ChIJBbS2JiITsYkRp2FFNElfPdQ"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Fairfield Smiles By Design",
+    "address": "111 Beach Rd 2nd floor, Fairfield, CT 06824",
+    "latitude": 41.1445183,
+    "longitude": -73.2510751,
+    "rating": 4.9,
+    "ratingCount": 198,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://fairfieldsmiles.com/",
+    "phoneNumber": "(203) 254-0545",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://fairfieldsmiles.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnklFjb4hZaVmkfm1ysPWtfYNAImPIciZxHf_Sgrsy4987hYZb5d4Pe8UKmsSACip9y6QjSlJdhdqVVQLX4RymzB2yftmegKxOsd5opXvEQ3jpt2HL4ZBNKN4BjRbSCkXDWBtuG",
+    "cid": "8048644293905223463",
+    "fid": "0x89e8103e5d6aeb1f:0x6fb287577db20f27",
+    "placeId": "ChIJH-tqXT4Q6IkRJw-yfVeHsm8"
+}

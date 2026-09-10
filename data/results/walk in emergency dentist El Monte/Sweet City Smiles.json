@@ -1,0 +1,35 @@
+{
+    "position": 18,
+    "title": "Sweet City Smiles",
+    "address": "5019 W Broad St NE M213, Sugar Hill, GA 30518",
+    "latitude": 34.1068819,
+    "longitude": -84.0350314,
+    "rating": 5,
+    "ratingCount": 676,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.sweetcitysmiles.com/",
+    "phoneNumber": "(470) 655-6888",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.sweetcitysmiles.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_mS3758pNLGg-sdoUTivyudiz_mFCky-qg5O2kc88WiiFfBJTAaIJrpkvuEslyPbfncD4q64vmJgmcSEcqK7DLX2rD6-qQhwki5HSk3Zd1cQtPTiAgGrKrxlsbRVGQlLbOaZ_",
+    "cid": "889132480897502985",
+    "fid": "0x88f591f2c383c045:0xc56d547d2284f09",
+    "placeId": "ChIJRcCDw_KR9YgRCU8o0kfVVgw"
+}

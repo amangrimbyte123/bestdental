@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Gerdes Brad J DDS",
+    "address": "6932 N Santa Monica Blvd, Fox Point, WI 53217",
+    "latitude": 43.1426239,
+    "longitude": -87.90222159999999,
+    "rating": 5,
+    "ratingCount": 33,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(414) 332-6212",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yDr5UtsX84fRu9VUbvL84A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=98.918915&pitch=0&thumbfov=100",
+    "cid": "13719810187517921319",
+    "fid": "0x88051e30edb05ce3:0xbe668eacc4ca8827",
+    "placeId": "ChIJ41yw7TAeBYgRJ4jKxKyOZr4"
+}

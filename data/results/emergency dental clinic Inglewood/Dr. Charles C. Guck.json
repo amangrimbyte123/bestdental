@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Dr. Charles C. Guck",
+    "address": "201 Main St N, Southbury, CT 06488",
+    "latitude": 41.482329299999996,
+    "longitude": -73.2136369,
+    "rating": 4.7,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.drguck.com/",
+    "phoneNumber": "(203) 264-8995",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=iJ8MRkD1Ltk5r0dUmTQOrA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=258.73502&pitch=0&thumbfov=100",
+    "cid": "13236072820932356523",
+    "fid": "0x89e7ef6c3db5b147:0xb7affa1a58e029ab",
+    "placeId": "ChIJR7G1PWzv54kRqyngWBr6r7c"
+}

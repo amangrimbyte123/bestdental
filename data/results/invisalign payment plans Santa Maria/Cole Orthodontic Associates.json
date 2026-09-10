@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Cole Orthodontic Associates",
+    "address": "1082 S Michael Rd, St Marys, PA 15857",
+    "latitude": 41.4128106,
+    "longitude": -78.523343,
+    "rating": 4.8,
+    "ratingCount": 4,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.colesmiles.net/",
+    "phoneNumber": "(814) 781-7800",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDTPAf9Gab1WfVx6iqDHgeunylrLGiV9luCvkQVnfqUz0rI_MOvYzsAlJWYJIj3zeEtWnEHbkEMh6QuDUuS3Ic-W4L9EEgqq3yZfmxGPto-fFWGZjO4srTUZCxNqjsopynxF-8Yw",
+    "cid": "14402597724152291610",
+    "fid": "0x89cdac32f7a983cf:0xc7e04e5266f2611a",
+    "placeId": "ChIJz4Op9zKszYkRGmHyZlJO4Mc"
+}

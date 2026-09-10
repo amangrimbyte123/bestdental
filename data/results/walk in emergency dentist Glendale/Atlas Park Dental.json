@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Atlas Park Dental",
+    "address": "80-28 Cooper Ave #207, Glendale, NY 11385",
+    "latitude": 40.7082064,
+    "longitude": -73.8677955,
+    "rating": 4.5,
+    "ratingCount": 702,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.atlasparkdental.com/",
+    "phoneNumber": "(718) 894-2110",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3:30 PM",
+        "Sunday": "9 AM–3 PM",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.atlasparkdental.com/book-dental-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVtsUY0XjXble6ZPKlUIXfRo1jzvrnjuoly9aVhdvs1V54HwKr57MsmxJmZnnF56uhgRJI0GHLLEOUIn7jbZumZo1LjD8LA5g8IsO4kpe317iajtauvDUaJmk_vcC3CHDfEY7NP2fFDYU",
+    "cid": "12103567197117640981",
+    "fid": "0x89c25e72753e6fc5:0xa7f8823d03447115",
+    "placeId": "ChIJxW8-dXJewokRFXFEAz2C-Kc"
+}

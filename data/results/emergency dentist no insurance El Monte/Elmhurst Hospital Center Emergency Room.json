@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Elmhurst Hospital Center Emergency Room",
+    "address": "79-01 Broadway, Elmhurst, NY 11373",
+    "latitude": 40.7450814,
+    "longitude": -73.8857797,
+    "rating": 1.8,
+    "ratingCount": 262,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.nychealthandhospitals.org/elmhurst/",
+    "phoneNumber": "(718) 334-3054",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRMLKDXYBQZsF_m7MyVKq0dOqs5YOMBZzT591_MfZb1kUe16AiCpbGd7LEV-a5l_t510dalBCfge8FBxvoOr6NEFDvyoqFowE4hDcB1Kx3Gw3s1Y9O3jLTUEq1S7_qKNikkFsYIQ",
+    "cid": "10157653215702717044",
+    "fid": "0x89c25faa4a9f7081:0x8cf73bc839909274",
+    "placeId": "ChIJgXCfSqpfwokRdJKQOcg794w"
+}

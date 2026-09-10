@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Redwood Family Dental",
+    "address": "140 Maplewood Ave, Maplewood, NJ 07040",
+    "latitude": 40.731650699999996,
+    "longitude": -74.2753461,
+    "rating": 5,
+    "ratingCount": 107,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Pediatric dentist"
+    ],
+    "website": "https://redwoodfamilydentalnj.com/",
+    "phoneNumber": "(973) 763-2221",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://redwoodfamilydentalnj.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmoLJ5B2cSksBYEO8hN5NZg7u5_IgqxBH10SZG3pntRS8chLcknzPiMR1EtlwdjbD1PAzWNxDPcd723wSfDL9whLj7nXekp2k5eETpVPHSJuQsjoOqsRosPNLjYnQSlAl3pQNewB9eJu0TZ",
+    "cid": "9649255268263354235",
+    "fid": "0x89c3ac5b5ddc2c3f:0x85e90a8ae3e75f7b",
+    "placeId": "ChIJPyzcXVusw4kRe1_n44oK6YU"
+}

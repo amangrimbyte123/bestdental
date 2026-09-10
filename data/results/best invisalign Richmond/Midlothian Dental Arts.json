@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "Midlothian Dental Arts",
+    "address": "151 Le Gordon Dr #100, Midlothian, VA 23114",
+    "latitude": 37.5039349,
+    "longitude": -77.6621521,
+    "rating": 4.9,
+    "ratingCount": 308,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.midlothiandentalarts.com/",
+    "phoneNumber": "(804) 379-9177",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.midlothiandentalarts.com/contact",
+        "https://book.modento.io/midlothian-dental-arts/g/google-schedule-link?rwg_token=AE37R_j5WMtROsHQ707iqbtziCgIoaG2jopUOF-nps930NPFSnVzUsBJgYjwUgUmAtDhfP4aAJIju8qPz43xWOVVxIFF8ZwSvQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSNLxr39-ILxnl9wcF_0nHIYGhInWBVW0b-l_oZAvUMWnUyKu9u2R7N8MGzxqgGAq1z4dqeUSzLO1isMIIQ9XOapLOmINFErDH9CyLPdMuvt1PJGnKSabu-tEv6fVNmT-Yx9xc",
+    "cid": "14452757494483444464",
+    "fid": "0x89b16e047e5baab5:0xc892825e038ce2f0",
+    "placeId": "ChIJtapbfgRusYkR8OKMA16Cksg"
+}

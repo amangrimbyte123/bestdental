@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "AtDental",
+    "address": "345 E Army Trail Rd, Glendale Heights, IL 60139",
+    "latitude": 41.9359239,
+    "longitude": -88.0746612,
+    "rating": 4.5,
+    "ratingCount": 18,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://smileatdental.com/",
+    "phoneNumber": "(630) 307-9955",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlyXLBl1hskbR-He6m5EDchUYtWce-gkJohRaCOh4RMs_0dfnJSKEVfRXy4tRYbzpGqAhQiil1a-1f0m1YdAHYe18ievea22MSIQ4-08X2qVzJb8tKBqQJxPvTCfY-JSgEBXxXOtg",
+    "cid": "17939980763942212961",
+    "fid": "0x880e5540dd63cb35:0xf8f79d74681dd561",
+    "placeId": "ChIJNctj3UBVDogRYdUdaHSd9_g"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Dr. James R. Churchman, DDS",
+    "address": "3425 Louisiana Ave, Lake Charles, LA 70607",
+    "latitude": 30.194807599999997,
+    "longitude": -93.20529239999999,
+    "rating": 5,
+    "ratingCount": 44,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.lakeareadental.com/",
+    "phoneNumber": "(337) 478-1700",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bOr70x6qC7gDmlQjUG7_Bg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=83.48581&pitch=0&thumbfov=100",
+    "cid": "7826335341165860239",
+    "fid": "0x863b86631ce0c22f:0x6c9cba86ef46d58f",
+    "placeId": "ChIJL8LgHGOGO4YRj9VG74a6nGw"
+}

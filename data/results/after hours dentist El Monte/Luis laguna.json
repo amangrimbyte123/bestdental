@@ -1,0 +1,24 @@
+{
+    "position": 5,
+    "title": "Luis laguna",
+    "latitude": 23.5541269,
+    "longitude": -102.62049999999999,
+    "type": "Periodontist",
+    "types": [
+        "Periodontist",
+        "Service establishment"
+    ],
+    "phoneNumber": "+52 965 114 1847",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "13826975143865525025",
+    "fid": "0x2071810d0d7de971:0xbfe348a28842a321",
+    "placeId": "ChIJcel9DQ2BcSARIaNCiKJI478"
+}

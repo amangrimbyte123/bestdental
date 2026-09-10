@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Dr. Jeffrey O’Connell",
+    "address": "115 Technology Dr, Trumbull, CT 06611",
+    "latitude": 41.296445,
+    "longitude": -73.2313089,
+    "rating": 5,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://goldcoastpro.com/",
+    "phoneNumber": "(203) 292-9292",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlknO3jPw5NYjnD1vopZMLzuODmdHMo8syWJFOvLEp17pA3zcdEpRf7RcfjgiURdyRpRl2iEiM3NmEG3WL4vp3X-IgDmpTQkjZJYlB3gKkMfqVcdMhhW9-okhYw2TRCAyQDQ5Ot",
+    "cid": "13346337968914795073",
+    "fid": "0x89e81015854e7641:0xb937b7abb9798a41",
+    "placeId": "ChIJQXZOhRUQ6IkRQYp5uau3N7k"
+}

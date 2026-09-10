@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Riverpoint Dental Center",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 4,
+    "ratingCount": 28,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Service establishment",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0B6JBMhZE4hA_uq2fwXFeNuRBcjPigp-jIrcSnBaRXlCc5rJMz_N8IRG8LLvq65Q68TAGMdAaw_8oiKDuYmJi1ff4TJPxocqOvAWSmeIY7MDHWFsUlmAPhTSJ566pzIodzhy0ew",
+    "cid": "3742953297016470240",
+    "fid": "0x880fd2f1f8ae4615:0x33f1a4314f8b3ae0",
+    "placeId": "ChIJFUau-PHSD4gR4DqLTzGk8TM"
+}

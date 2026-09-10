@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Smithfield Dental",
+    "address": "12746 Courthouse Hwy, Smithfield, VA 23430",
+    "latitude": 36.9671193,
+    "longitude": -76.6610668,
+    "rating": 4.9,
+    "ratingCount": 766,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://smithfielddentistry.com/",
+    "phoneNumber": "(757) 347-8780",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmezJwnLJXOraP7jO51Aj5ICnclAr-zFBoxBOas38fEXsveh7ih6AKYRmKiHFQFuWBWOyhc6Xfm9BvFTeHuCcKSBrwkW0uMvZBU4v9j7xRSoQY8cahrsyXhFKIMQRiIk7wcUmGtgA",
+    "cid": "8087654968223634010",
+    "fid": "0x89b06de1cc127ae9:0x703d1f57e6e4925a",
+    "placeId": "ChIJ6XoSzOFtsIkRWpLk5lcfPXA"
+}

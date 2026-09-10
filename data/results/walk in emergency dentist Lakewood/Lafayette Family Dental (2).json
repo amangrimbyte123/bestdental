@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Lafayette Family Dental",
+    "address": "703 Pelham Rd S, Jacksonville, AL 36265",
+    "latitude": 33.807899899999995,
+    "longitude": -85.7617999,
+    "rating": 4,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(256) 435-6193",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9SImEa-7J-g6bg79TWrA4kXeyPIIJfBqWAxy0tUb2W6OWgStS8XIpgMYohsruYIquaTRSfcY4wMVC0dYW_dHTMPiN0dk4FoNzEOdQLsZU58bUVphrIDN0GFQ_Y4oIXKSQHY0dBQ",
+    "cid": "1626334363216330816",
+    "fid": "0x888a52015413f3a5:0x1691e67c95854040",
+    "placeId": "ChIJpfMTVAFSiogRQECFlXzmkRY"
+}

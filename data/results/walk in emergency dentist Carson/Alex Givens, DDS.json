@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Alex Givens, DDS",
+    "address": "3309 W Silver Lake Rd, Fenton, MI 48430",
+    "latitude": 42.803975799999996,
+    "longitude": -83.73743549999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://fentonsmiles.com/",
+    "phoneNumber": "(810) 593-2510",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "10 AM–6:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.healthysmilesdentists.com/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_9fUsq9_cZLHVnT9qqRQeQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=160.53508&pitch=0&thumbfov=100",
+    "cid": "13088902923797368538",
+    "fid": "0x882379f0bb642cc3:0xb5a51fdc78838eda",
+    "placeId": "ChIJwyxku_B5I4gR2o6DeNwfpbU"
+}

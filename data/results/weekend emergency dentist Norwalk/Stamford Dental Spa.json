@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Stamford Dental Spa",
+    "address": "124 Broad St, Stamford, CT 06901",
+    "latitude": 41.0554031,
+    "longitude": -73.5381459,
+    "rating": 4.9,
+    "ratingCount": 945,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.stamforddentalspa.com/",
+    "phoneNumber": "(203) 324-7777",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnH0TBW7Zrj0w08-mx7ZDT4GnieETtbWiuh6ZEU6opIn8_Pi65MfKpRmgLk3PO3tpEKx-VMFmsYCxeDFPjmY97wlkfH2JvI-Zsb72shVkCrnstNNs7AIhpVZb3DJFI_p_ZCTUF3",
+    "cid": "4814114302845943793",
+    "fid": "0x89c2a1e7d9b4a9f9:0x42cf2b73c1427ff1",
+    "placeId": "ChIJ-am02eehwokR8X9CwXMrz0I"
+}

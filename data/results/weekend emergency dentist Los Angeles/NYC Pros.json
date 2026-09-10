@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "NYC Pros",
+    "address": "275 Madison Ave #2900, New York, NY 10016",
+    "latitude": 40.7512014,
+    "longitude": -73.9799875,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(833) 844-0925",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=mMPyRA0G4S2viMwsI_ywhA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=124.26394&pitch=0&thumbfov=100",
+    "cid": "8234646216884321819",
+    "fid": "0x89c259011e124dc7:0x7247571af0677e1b",
+    "placeId": "ChIJx00SHgFZwokRG35n8BpXR3I"
+}

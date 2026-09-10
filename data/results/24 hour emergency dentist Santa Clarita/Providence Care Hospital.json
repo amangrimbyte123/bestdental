@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Providence Care Hospital",
+    "address": "752 King St W, Kingston, ON K7L 4X3, Canada",
+    "latitude": 44.216244599999996,
+    "longitude": -76.5285109,
+    "rating": 3.8,
+    "ratingCount": 58,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Mental health clinic",
+        "Mental health service",
+        "Rehabilitation center",
+        "Specialized hospital"
+    ],
+    "website": "http://www.providencecare.ca/",
+    "phoneNumber": "+1 613-544-4900",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkh0MKfNnSjZVhbl1HpM417HwuLEQ00PAnQ18JrFi_PKnxKgCvbwamcCGp9Oq8PCY2RUlYREfzW4dBywb4RA6XQTG44tN_oUKsbedO2s_usxGPXH6J2FfSlnkZqe9aiasAaJukmEuHaiQaF",
+    "cid": "3580939144383826632",
+    "fid": "0x4cd2ab6985f1fe45:0x31b20d2ddf4a0ac8",
+    "placeId": "ChIJRf7xhWmr0kwRyApK3y0NsjE"
+}

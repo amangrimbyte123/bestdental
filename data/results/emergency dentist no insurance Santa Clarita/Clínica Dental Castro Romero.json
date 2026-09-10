@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Clínica Dental Castro Romero.",
+    "address": "Av. Olímpica Local #1, San Salvador 1101, El Salvador",
+    "latitude": 13.699737299999999,
+    "longitude": -89.2276096,
+    "rating": 5,
+    "ratingCount": 77,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://clinicadentalcastroromero.com/",
+    "phoneNumber": "+503 6015 3755",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://clinicadentalcastroromero.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaN00laCmH5mM3TJ8lI6veIkM2QMakkW2OLSpD603vRu4GClRLpmtwjiWAKYfn4pH6t5-aMZGB1hBKJi292tDgdjTHWuykg6JR06Yxd70I-72TUL0-s29UfpcTvYeT3wvRV7rhPi7gMztJ",
+    "cid": "5812457820276429069",
+    "fid": "0x8f6331d48e00ceb3:0x50a9ff978184910d",
+    "placeId": "ChIJs84AjtQxY48RDZGEgZf_qVA"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "4550 Kester Mill Rd, Winston-Salem, NC 27103",
+    "latitude": 36.0675697,
+    "longitude": -80.3368606,
+    "rating": 3.8,
+    "ratingCount": 6056,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Hypermarket",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2472-winston-salem-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 760-9868",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkndZfF9iKZ9g_6YW8ApY4GO2d4omGzKfoArlLtkbdIJY3rbUWjbU2d4Q3PD3mkFpXtN3wc6CZ0zNcsAw5jFOqpJazq26LmWPX5PDuyymfLATcDpH9zttpfFYzzfLDMLNo5QeGajQ",
+    "cid": "12528533027200592045",
+    "fid": "0x8853b0934ac5dd69:0xadde4a68c30a68ad",
+    "placeId": "ChIJad3FSpOwU4gRrWgKw2hK3q0"
+}

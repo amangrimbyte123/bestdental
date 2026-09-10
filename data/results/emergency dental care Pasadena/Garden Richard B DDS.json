@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Garden Richard B DDS",
+    "address": "555 Benfield Rd, Severna Park, MD 21146",
+    "latitude": 39.0816776,
+    "longitude": -76.58313749999999,
+    "rating": 4.2,
+    "ratingCount": 125,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon"
+    ],
+    "website": "https://www.drrichardgarden.com/",
+    "phoneNumber": "(410) 647-0079",
+    "openingHours": {
+        "Tuesday": "7 AM–2 PM",
+        "Wednesday": "7 AM–2 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–2 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yzmweuvIvBl85dlURI24mw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=224.06927&pitch=0&thumbfov=100",
+    "cid": "10233239366120685314",
+    "fid": "0x89b7fbb285335999:0x8e03c4fc472abf02",
+    "placeId": "ChIJmVkzhbL7t4kRAr8qR_zEA44"
+}

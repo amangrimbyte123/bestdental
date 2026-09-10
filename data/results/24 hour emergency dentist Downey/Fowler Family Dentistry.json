@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Fowler Family Dentistry",
+    "address": "809 N Washington Ave, Fowler, IN 47944",
+    "latitude": 40.625549899999996,
+    "longitude": -87.323172,
+    "rating": 5,
+    "ratingCount": 397,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://fowlerfamilydentistry.com/",
+    "phoneNumber": "(765) 884-0740",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmb9zaMv8m-6DQB_HDOAS0dUHROaf55xtzzoe3UbojPA7rSH-fBlQWfGpwU3jIG_b0y9t2HpXV2mgpBg6OGLL1sNkoGnJ-gv3LDohFWJBLHw-lz3RyBn8XN-QZs4dKgJCKyyRI",
+    "cid": "13298862729160513704",
+    "fid": "0x8812624046f0e32f:0xb88f0d31184b58a8",
+    "placeId": "ChIJL-PwRkBiEogRqFhLGDENj7g"
+}

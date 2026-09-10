@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "Southern Pines Dental",
+    "address": "1416 Hazel St, Arcadia, LA 71001",
+    "latitude": 32.557886499999995,
+    "longitude": -92.9153913,
+    "rating": 4.9,
+    "ratingCount": 184,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.southernpinesdental.com/",
+    "phoneNumber": "(318) 713-3431",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://southernpinesdental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-nBs3T708W3s541y-puoWySUlw2Y5Gol02w9oaYK8i-B6QSASRknzR_QpGygTnSGXqeNZk6TOSHvaYd63ZO3rG925jkM5Q6fRlxdNRN_ac033rsfU_ZX-ifgzuhm-LlNnLEdD",
+    "cid": "975562426443552523",
+    "fid": "0x8631bb18acaf415b:0xd89e4dbac62d70b",
+    "placeId": "ChIJW0GvrBi7MYYRC9dirNvkiQ0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Westside Dental Clinic",
+    "address": "302 Lancaster Ave, Saint John, NB E2M 2L2, Canada",
+    "latitude": 45.2549779,
+    "longitude": -66.0883024,
+    "rating": 3.8,
+    "ratingCount": 10,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://westsidedentalclinic.com/",
+    "phoneNumber": "+1 506-635-8400",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cVxC-9r_5UGlJHZeorh3dA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=308.75037&pitch=0&thumbfov=100",
+    "cid": "17017174043560386776",
+    "fid": "0x4ca7b4ec9b9c13c3:0xec2925a1bb6a20d8",
+    "placeId": "ChIJwxOcm-y0p0wR2CBqu6ElKew"
+}

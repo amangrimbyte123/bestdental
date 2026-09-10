@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Napa Dental",
+    "address": "75 Napa Valley Ave Unit 5, Vaughan, ON L4H 1T8, Canada",
+    "latitude": 43.8149665,
+    "longitude": -79.6176876,
+    "rating": 4.9,
+    "ratingCount": 61,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://napadental.ca/",
+    "phoneNumber": "+1 905-893-8939",
+    "openingHours": {
+        "Tuesday": "1–3 PM",
+        "Wednesday": "1–8 PM",
+        "Thursday": "12–4 PM",
+        "Friday": "11 AM–5 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZrJeO46CXUF9FcVIz2prNXoVF_AVlO5x2xViA8e6p5JqmvDAgQvVfEHWQNZiCt4BUdFYgT3dA7lyX5urT6gJTtPgQwOPNXEsBc_T8HZotSS1fEqNJCS0rmvrnVqhhAajih0tC",
+    "cid": "439130220396130909",
+    "fid": "0x882b24583c793ba9:0x6181a9bdcd9b25d",
+    "placeId": "ChIJqTt5PFgkK4gRXbLZ3JsaGAY"
+}

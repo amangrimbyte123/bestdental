@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Animal Care Hospital",
+    "address": "406 E Railroad St, Long Beach, MS 39560",
+    "latitude": 30.3539906,
+    "longitude": -89.14282659999999,
+    "rating": 4.8,
+    "ratingCount": 239,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital"
+    ],
+    "website": "http://www.animalcarehospitallongbeach.com/",
+    "phoneNumber": "(228) 868-9479",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "Closed",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTQSUZFZoj7GAQpgD5x8O5TH2OeKjWtRO4IAftwbG4f6gvQRwz7yCqxqlDzM8c3qXRjfOIPx-K6nujDTcrtj3ypQYg59m18-avjQ5LHVcSHm7eypFbLjPbRfHfja_Cu6UggZeg7g",
+    "cid": "17722385964286445810",
+    "fid": "0x889c3cc538e113a9:0xf5f2902325a988f2",
+    "placeId": "ChIJqRPhOMU8nIgR8oipJSOQ8vU"
+}

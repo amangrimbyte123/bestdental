@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "800 Christiana Mall, Newark, DE 19702",
+    "latitude": 39.6789231,
+    "longitude": -75.64941499999999,
+    "rating": 4.1,
+    "ratingCount": 1147,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/christiana/2764",
+    "phoneNumber": "(302) 669-4009",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxCuvgMknXgDiFPwvtob7ZH2UTRjfiCumfqyalw92VbogRyEI5BdNeGd1BLtbQjH8gGbDni3oZ9v105fHHE6GHvDFZ_50L73vy_290teGIkM-wla9siH9nWy78PBMsL68WprbwUg",
+    "cid": "13032935909277248621",
+    "fid": "0x89c7013dfd671915:0xb4de4a2874e72c6d",
+    "placeId": "ChIJFRln_T0Bx4kRbSzndChK3rQ"
+}

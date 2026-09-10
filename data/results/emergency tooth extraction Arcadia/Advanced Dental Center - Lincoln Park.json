@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Advanced Dental Center - Lincoln Park",
+    "address": "3611 Fort St, Lincoln Park, MI 48146",
+    "latitude": 42.2327215,
+    "longitude": -83.179934,
+    "rating": 4.9,
+    "ratingCount": 302,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://advanceddentalcentermi.com/",
+    "phoneNumber": "(313) 986-4155",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://advanceddentalcentermi.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7JcUJywWVRw6GBmqFqgSD7c_t4VHmr18t1py5jZR2Q7SAWC-aoRN_Kb8b4jIyyAFE8v-l0Tau-w3-nudR4zun_z0G7qUv5ksRQ7vaIxXmQowCA8mK-jbd9RNiXt-jT6X3kvY",
+    "cid": "17952528833729625164",
+    "fid": "0x883b36d8de9f9553:0xf92431db92697c4c",
+    "placeId": "ChIJU5Wf3tg2O4gRTHxpktsxJPk"
+}

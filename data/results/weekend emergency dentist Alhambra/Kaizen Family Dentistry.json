@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Kaizen Family Dentistry",
+    "address": "27446 Cashford Cir STE 102, Wesley Chapel, FL 33544",
+    "latitude": 28.1899812,
+    "longitude": -82.3608363,
+    "rating": 5,
+    "ratingCount": 169,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.kaizenfamilydentistry.com/",
+    "phoneNumber": "(813) 461-3463",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.kaizenfamilydentistry.com/request-an-appointment.html",
+        "https://patient.portal.archy.com/self-booking/54d579da-5bfa-451d-9c89-68ad6dd30970?rwg_token=AE37R_hQU-Z2Xki7GkZynsgbzbUPW8-5LGlkdvX8kKx7a-bSs_frRrwAZ0DQqNWPfP6u58cDtV4qV8jC6IVXsWFPlBaOdCaqNphSRDiNoOFyLppot04qkWk%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmahOwyG4CP8-3gwQH9LESKKeR8eXPXB6SgA3eR7O45JINBTxyMCAa6MRE2-JvxWjnJtgHP1kRcajzU1O-uWRllCVdZPTwkeUsNPuymlHWphm8OULcHTOSYNxEoXiFkAw1hYF4q4hFzGEAs",
+    "cid": "6488708174381309989",
+    "fid": "0x88c2b15150827bb9:0x5a0c85b4b92be025",
+    "placeId": "ChIJuXuCUFGxwogRJeArubSFDFo"
+}

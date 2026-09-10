@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Dr. Norman C. Sommers, DDS",
+    "address": "72 Executive Dr, Norwalk, OH 44857",
+    "latitude": 41.2288692,
+    "longitude": -82.5924474,
+    "rating": 4.6,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sldds.com/",
+    "phoneNumber": "(419) 668-3606",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "cid": "1685563667771039248",
+    "fid": "0x883a3d10c6336d61:0x17645339afcc1e10",
+    "placeId": "ChIJYW0zxhA9OogREB7MrzlTZBc"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Oceanview Dental Care",
+    "address": "3061 Brighton 6th St, Brooklyn, NY 11235",
+    "latitude": 40.578238,
+    "longitude": -73.961398,
+    "rating": 2.4,
+    "ratingCount": 34,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.oceanviewdentalcare.com/",
+    "phoneNumber": "(718) 332-0202",
+    "openingHours": {
+        "Tuesday": "10:30 AM–7 PM",
+        "Wednesday": "10:30 AM–7 PM",
+        "Thursday": "10:30 AM–7 PM",
+        "Friday": "10:30 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=RcdNjx3EQg6nb__8Nhey1w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=74.906746&pitch=0&thumbfov=100",
+    "cid": "18377552976695344717",
+    "fid": "0x89c24441906e964b:0xff0a2f1058d93e4d",
+    "placeId": "ChIJS5ZukEFEwokRTT7ZWBAvCv8"
+}

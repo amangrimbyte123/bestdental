@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Mount Sinai Medical Center Aventura",
+    "address": "2845 NE 199th St, Aventura, FL 33180",
+    "latitude": 25.9611356,
+    "longitude": -80.1444332,
+    "rating": 3.6,
+    "ratingCount": 479,
+    "type": "Doctor",
+    "types": [
+        "Doctor",
+        "Hospital",
+        "Emergency room"
+    ],
+    "website": "https://www.msmc.com/",
+    "phoneNumber": "(305) 692-1010",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCMMAbPHtic6OadO-r44wnyc2SnNNC934ys7gSrwXysjOw_qSXaJNtgNzQ37JHVUYWLG-CP-GBQegcyk00nqo6T9BTOtQYtl4XLN47f5bKPspdVcQNBBg-K0Z7r3VTLBSfOaI2",
+    "cid": "2261031027192955466",
+    "fid": "0x88d9ac5f0ea7f6db:0x1f60cbbd61f9024a",
+    "placeId": "ChIJ2_anDl-s2YgRSgL5Yb3LYB8"
+}

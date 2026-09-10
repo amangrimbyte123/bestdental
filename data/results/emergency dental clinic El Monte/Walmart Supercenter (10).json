@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "8730 Liberty Rd, Randallstown, MD 21133",
+    "latitude": 39.3660521,
+    "longitude": -76.7816927,
+    "rating": 3.7,
+    "ratingCount": 6328,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3804-randallstown-md/?veh=seo_loc",
+    "phoneNumber": "(443) 576-3132",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIpz0Lb4ucdVqY2axb5Q8BrEqUFtI334Ur04BTtc_0suwo41-Rcssw10qfx1bpfvsw1wexgOfscogUGK4ST_39EbYbvRZLBPJ_rluNXhUb-UA3AHNhK8oSTx2SghZdaCBr4ih5",
+    "cid": "7240019213074625325",
+    "fid": "0x89c8184b23c42b63:0x6479b71d7250f32d",
+    "placeId": "ChIJYyvEI0sYyIkRLfNQch23eWQ"
+}

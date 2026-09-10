@@ -1,0 +1,34 @@
+{
+    "position": 18,
+    "title": "Boutique Dentistry",
+    "address": "111 Beach Rd, Fairfield, CT 06824",
+    "latitude": 41.144549399999995,
+    "longitude": -73.2510995,
+    "rating": 5,
+    "ratingCount": 64,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.fairfieldctdentistry.com/",
+    "phoneNumber": "(475) 258-7570",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.fairfieldctdentistry.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlC6A-IKWc5QMyUeqTtmO9LP1IIx7yDMrkgGI681ArigvGEpGzGsb7QrsyhYfLMrwwcjSh-TGPlbNddhPtzVjGSE5ee9eJf18cSCRS00HQgOi6if6uSl5BjG_6lzS2jEw93IV2vL7PXA0",
+    "cid": "15929451798524805590",
+    "fid": "0x89e8103e5d6a4899:0xdd10c8034dc741d6",
+    "placeId": "ChIJmUhqXT4Q6IkR1kHHTQPIEN0"
+}

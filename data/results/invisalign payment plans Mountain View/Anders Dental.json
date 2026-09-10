@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Anders Dental",
+    "address": "3094 US-70, Black Mountain, NC 28711",
+    "latitude": 35.6093233,
+    "longitude": -82.34427769999999,
+    "rating": 4.9,
+    "ratingCount": 521,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.andersdental.com/",
+    "phoneNumber": "(828) 669-8781",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/deborahgandersdds"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8sYii47GHeRDe7RRG-3rgPyPUpl6mrzz1ebvOHABki-djrfRatllnatHh4kF6oR0pqi0gMC0wVVqAdaNmZCEoDeNeYNNjLHIrp-qV6qtQln74gIKXQH6YVWLC3UseuiYmZzWWNTVwVHeV",
+    "cid": "4876849774878956599",
+    "fid": "0x8859f90a8905f89d:0x43ae0d08169a9c37",
+    "placeId": "ChIJnfgFiQr5WYgRN5yaFggNrkM"
+}

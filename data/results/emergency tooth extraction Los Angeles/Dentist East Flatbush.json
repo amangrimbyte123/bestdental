@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dentist East Flatbush",
+    "address": "5221 Church Ave Ste 15CR, Brooklyn, NY 11203",
+    "latitude": 40.652510899999996,
+    "longitude": -73.927798,
+    "rating": 5,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentalofficebrooklyn.com/about/",
+    "phoneNumber": "(347) 560-5115",
+    "openingHours": {
+        "Tuesday": "12 AM–5:30 PM",
+        "Wednesday": "12 AM–5:30 PM",
+        "Thursday": "12 AM–5:30 PM",
+        "Friday": "12 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmff9XkFsYIfXtdNoiWM-9k2yoHfOb2DTu151rrmG_TyNm-W-10QRoFPwPFRECaFds8ntIcXZdv06eIvecb2HHzNiDSuF3T4ym4v8xtMMCMCyo_fXFl5udLr_HfT5prhiWKRBAUnw",
+    "cid": "8275529312950564391",
+    "fid": "0x89ac5b5857ef8407:0x72d8961082c03627",
+    "placeId": "ChIJB4TvV1hbrIkRJzbAghCW2HI"
+}

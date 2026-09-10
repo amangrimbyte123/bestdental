@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Mountain View Orthodontics",
+    "address": "13399 Booker T Washington Hwy, Hardy, VA 24101",
+    "latitude": 37.121024,
+    "longitude": -79.71259549999999,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Sleep clinic"
+    ],
+    "website": "https://orthomv.com/",
+    "phoneNumber": "(540) 512-4227",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEkDKHrBg8LsIFbpTIImSFXj7xyg0Qk6ZM15Qr_xMsPKzcjjKkk1cywjq6PAZbUOI0m96tpXGd4wEZt1HDeJbmbam8M2Il5IulI7g7dKX4uY2xRIjkEs68Xz7r3ygEvhow2_5OXtKi9DJ3",
+    "cid": "17300394480358200740",
+    "fid": "0x884d41b4acd052b5:0xf017591e53e115a4",
+    "placeId": "ChIJtVLQrLRBTYgRpBXhUx5ZF_A"
+}

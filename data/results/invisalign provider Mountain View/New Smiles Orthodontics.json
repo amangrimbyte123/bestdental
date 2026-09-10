@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "New Smiles Orthodontics",
+    "address": "3171 Chili Ave Ste 200, Rochester, NY 14624",
+    "latitude": 43.1064338,
+    "longitude": -77.745018,
+    "rating": 4.9,
+    "ratingCount": 123,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.newsmilesortho.com/",
+    "phoneNumber": "(585) 889-8810",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUoTClov17NOY55G0ABKtC4wohNQb-6YQ_qQ0fI2tB-dzlVhqjpWJCqkN3JN60ec5do1NoncuFjvABqxIz2IQInIjoNIa4qwtKyv_o87SYBJnzTWMd3fn85FmifzllbCkP5-cHMw",
+    "cid": "6889627189483090576",
+    "fid": "0x89d1529c59e10a1b:0x5f9cdf6d10033290",
+    "placeId": "ChIJGwrhWZxS0YkRkDIDEG3fnF8"
+}

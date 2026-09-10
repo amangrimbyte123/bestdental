@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Hoffman Orthodontics",
+    "address": "521 Devonshire Ln, Crystal Lake, IL 60014",
+    "latitude": 42.2263871,
+    "longitude": -88.3287074,
+    "rating": 4.9,
+    "ratingCount": 295,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://hoffmanorthodontics.com/",
+    "phoneNumber": "(815) 459-3434",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "12–6 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnslGLBsJ7swyouCwGRWqTvjQRhVLBRaMfgnxwUC72ykfTa7DZglpNpK_dRU6Epw_xs7_v_AdIN45DvOOXtuW4q1BYPk7CuqVnjh0S1UTWQQLXNmsWDkch6aGBSkascyvAan7ztlg",
+    "cid": "2729411784933762243",
+    "fid": "0x880f6d5481bbcb65:0x25e0d18eaebde4c3",
+    "placeId": "ChIJZcu7gVRtD4gRw-S9ro7R4CU"
+}

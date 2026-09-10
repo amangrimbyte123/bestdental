@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Connolly Orthodontics",
+    "address": "3036 Senna Dr, Matthews, NC 28105",
+    "latitude": 35.1231878,
+    "longitude": -80.69366,
+    "rating": 5,
+    "ratingCount": 766,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.connollyorthodontics.com/",
+    "phoneNumber": "(704) 321-5965",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.connollyorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzFapAlOJXxbYSahjgMNZS7v3wpOfOtY2dnzRfy9zKlsVDA3UDkO18vgFkVCS581-g92wAAldznW0ZbbzlwQM9RcWeg4Txs_p4iIgbInVcaQRAgELkDLAqnY1UeVlw6hrrbXutWg",
+    "cid": "11346854786988451947",
+    "fid": "0x885423e5d4235e2f:0x9d78204f8063286b",
+    "placeId": "ChIJL14j1OUjVIgRayhjgE8geJ0"
+}

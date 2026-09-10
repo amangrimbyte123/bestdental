@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Excellence in Dentistry",
+    "address": "1523 N Market St, Troy, OH 45373",
+    "latitude": 40.0554299,
+    "longitude": -84.1886431,
+    "rating": 4.9,
+    "ratingCount": 2245,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dentistintroyohio.com/",
+    "phoneNumber": "(937) 335-4630",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistintroyohio.com/schedule-online-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaX2K6ioxJ6m7C4-CHoNo8BfwVaoURi0pzoyLDMOhV926jsVuHtj6Ddrnk-wbt55E6SuAB3w_E--vlptI11cw2SaPdtNisOY_u6KiCAUyg8MR1mtv3YzZDfciOaEe28Msii8OQ",
+    "cid": "5801508548634998059",
+    "fid": "0x883f76cc428b7801:0x508319498ac7f52b",
+    "placeId": "ChIJAXiLQsx2P4gRK_XHikkZg1A"
+}

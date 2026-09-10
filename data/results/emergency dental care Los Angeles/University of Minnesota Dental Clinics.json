@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "University of Minnesota Dental Clinics",
+    "address": "515 Delaware St SE, Minneapolis, MN 55455",
+    "latitude": 44.9729391,
+    "longitude": -93.23160879999999,
+    "rating": 3,
+    "ratingCount": 130,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://dentalclinics.umn.edu/",
+    "phoneNumber": "(612) 625-2495",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPfCbh8KS90DiiugeWN9LpKGvgkIjv4_mdqE9mQa3omLrgRQ7zzzfYwY-Y98fEgLqY4d0ww_Y2ARnJNpWUTScNFxLLOvv0B-fCkRqmV8VYUPyLvR31_XeNpU7AMyb4asvasvUE",
+    "cid": "7379362264263006717",
+    "fid": "0x52b32d23d6ddbebb:0x6668c2e1be5199fd",
+    "placeId": "ChIJu77d1iMts1IR_ZlRvuHCaGY"
+}

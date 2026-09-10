@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "Dr. Franklin A. Landers DDS",
+    "address": "3607 Woolbright Rd, Boynton Beach, FL 33436",
+    "latitude": 26.5127962,
+    "longitude": -80.1200844,
+    "rating": 4.9,
+    "ratingCount": 35,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dentalimplantsofboyntonbeach.com/",
+    "phoneNumber": "(561) 770-6752",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentalimplantsofboyntonbeach.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxBzvH-ZR6Ueao8j0dztQTKPcBORYrU-LHAwlQASP8rPMIFaFz2wmogUJ72cAxaRfMNae_rZk4vpe7cgExNOgxVm4tLse3NmxnaGiO2t1AmcENeRXyRXPyS7AJkrDSM7st7sHlr8Oyq522",
+    "cid": "11948167351633071067",
+    "fid": "0x88d9209ae4ecd49d:0xa5d06ae6f7024bdb",
+    "placeId": "ChIJndTs5Jog2YgR20sC9-Zq0KU"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Meritus Medical Center",
+    "address": "11116 Medical Campus Rd, Hagerstown, MD 21742",
+    "latitude": 39.6228538,
+    "longitude": -77.6848579,
+    "rating": 2.3,
+    "ratingCount": 482,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Emergency care physician",
+        "Health consultant",
+        "Hospital",
+        "Internist",
+        "Nurse practitioner",
+        "Nutritionist",
+        "Pharmacy",
+        "Psychiatrist",
+        "Registered general nurse",
+        "Surgeon"
+    ],
+    "website": "http://www.meritushealth.com/",
+    "phoneNumber": "(301) 790-8000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnx9r1CHwB7gvHwu0dcGoEjf-nE4XuW9W6MpZJRu4x7o5_ow022rOFlTW5DLv4QI8k7wlhlFFoqgecW7jnCSVhvn4xuor3ArRR4ITk23LM0_1jftyAiWwM8xQ8iqiRLQyPwWZJt_jy3LZik",
+    "cid": "11059399238569098341",
+    "fid": "0x89c9ed38dcf8719f:0x997ae1032422fc65",
+    "placeId": "ChIJn3H43DjtyYkRZfwiJAPhepk"
+}

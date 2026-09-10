@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Dentists on Eastcastle",
+    "address": "2000 43rd St SE, Grand Rapids, MI 49508",
+    "latitude": 42.885371,
+    "longitude": -85.6159879,
+    "rating": 4.9,
+    "ratingCount": 299,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dentistsoneastcastle.com/",
+    "phoneNumber": "(616) 455-4108",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdC56rqa54tB9xtbn2NsevzxoCh8VGJA74Zx-8CeR0posipC1zpIyDC2Ig5Otn_4eXV1-uGJ1kQPYNDVmXNMbX25mtuDqvXZYqc9Dkq2NEw5sIu0C95zYEl5cGR7kb1RxB2hg",
+    "cid": "13614643185049838852",
+    "fid": "0x8819b33b05339f91:0xbcf0edd7e496a504",
+    "placeId": "ChIJkZ8zBTuzGYgRBKWW5Nft8Lw"
+}

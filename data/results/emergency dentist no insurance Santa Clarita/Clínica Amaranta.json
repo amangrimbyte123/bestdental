@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Clínica Amaranta",
+    "address": "C. Fomento, 5, Loc G, 38003 Santa Cruz de Tenerife, Spain",
+    "latitude": 28.4581825,
+    "longitude": -16.2533205,
+    "rating": 4.8,
+    "ratingCount": 249,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Endodontist",
+        "Medical Center",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://amarantaclinica.com/",
+    "phoneNumber": "+34 692 98 72 00",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlq6llrvFVONQpkKh_agjXxQQ0Gi8N0r7tCM1mTtcUfRxvF67oX8Cf9qlJadsYSx2Ar4DoYjMho2Wy8fR7hI3bPCECC2jtwrdKWoLtw9Tj9TNwsMsfmrQP0S7Drt1oJBsUGeZD3",
+    "cid": "16104473254261029558",
+    "fid": "0xc41cd3275498255:0xdf7e95197f01fab6",
+    "placeId": "ChIJVYJJdTLNQQwRtvoBfxmVft8"
+}

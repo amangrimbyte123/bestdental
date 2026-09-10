@@ -1,0 +1,26 @@
+{
+    "position": 11,
+    "title": "J. Ryan Smith, DMD",
+    "address": "2320 Baker Rd # B, Acworth, GA 30101",
+    "latitude": 34.0553431,
+    "longitude": -84.6176801,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://mvdentalacworth.com/",
+    "phoneNumber": "(770) 615-7326",
+    "openingHours": {
+        "Tuesday": "7 AM–1 AM",
+        "Wednesday": "7 AM–1 AM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=B5xQ5jUyHe40p2EzAHxWDw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=22.231585&pitch=0&thumbfov=100",
+    "cid": "1243197193435633741",
+    "fid": "0x88f5401786da1ab1:0x1140b942bc7e584d",
+    "placeId": "ChIJsRrahhdA9YgRTVh-vEK5QBE"
+}

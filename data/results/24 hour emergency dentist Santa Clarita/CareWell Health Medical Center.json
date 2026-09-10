@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "CareWell Health Medical Center",
+    "address": "300 Central Ave, East Orange, NJ 07018",
+    "latitude": 40.7545291,
+    "longitude": -74.2131876,
+    "rating": 3.7,
+    "ratingCount": 206,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://carewellhealth.org/",
+    "phoneNumber": "(973) 672-8400",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDWH-Q63p450heX4BPwxWMP55lkWCnj5XgwLU_NVwF4WyaYAly9k51-pzAkcrpcB5aiClVqvO9IzZx-O2Ynyekt_5O7J4dNWUNz6SfpV-Ymmb3l0hqwbTPqII43XVGnTK1hmtq8A",
+    "cid": "2040684960014969772",
+    "fid": "0x89c2555ecf8e030d:0x1c51f828bc2cabac",
+    "placeId": "ChIJDQOOz15VwokRrKssvCj4URw"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Everyday Dental",
+    "address": "7764 Colerain Ave, Cincinnati, OH 45239",
+    "latitude": 39.2164879,
+    "longitude": -84.5846445,
+    "rating": 4.5,
+    "ratingCount": 3228,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://everydaydentalcare.com/",
+    "phoneNumber": "(513) 741-2253",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://everydaydentalcare.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-X9KFURHOg8XQWE2j-lgyWt9E4NyPsnb_GaA3tK0U0e5xN7gXHdTHqBSUtDpFDefQjZlgWDJgy-Hp-Hpri-uOejtWmeGazadB2EmbTV54Fzl6s4axa575y2KwlipHGxSH_0cxQw",
+    "cid": "6472244569043869743",
+    "fid": "0x88404aeab08b6f8f:0x59d20824e54fa02f",
+    "placeId": "ChIJj2-LsOpKQIgRL6BP5SQI0lk"
+}

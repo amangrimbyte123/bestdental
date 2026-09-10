@@ -1,0 +1,38 @@
+{
+    "position": 12,
+    "title": "Southern Charm Dentistry",
+    "address": "560 Woodhaven Pl NW, Concord, NC 28027",
+    "latitude": 35.4047408,
+    "longitude": -80.68851409999999,
+    "rating": 5,
+    "ratingCount": 318,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://southerncharmdentistrync.com/",
+    "phoneNumber": "(336) 502-7223",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://southerncharmdentistrync.com/free-teeth-whitening-opportunity/",
+        "https://flexbook.me/scharmdent?rwg_token=AE37R_jNrujliP51dq8_I1euovO4wv6Pj1HeyfOAeyfz9hRCypA-MDhl66w-zsqtVU0M33NMtKp99x6S0rVVZs8NqfTwOB7nEKCVB9r4jIMwRm_VM0_M3Lo%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktCjQQRSRL2hciLIoGYukqgGA1wRgv4AyY0hxfZZZ1NVo1tsYqC8ldPoYmqdDcj2dILtxoLD2ttTTcFq9v5xtgh3O7wRBskN_3a44NO8AoOUOPEJSjDbYJwya2y-oQC4k5SEkZfPby16gb",
+    "cid": "2751358547833428911",
+    "fid": "0x8854053e70d03559:0x262eca059d589baf",
+    "placeId": "ChIJWTXQcD4FVIgRr5tYnQXKLiY"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Peach Dental",
+    "address": "236 Perimeter Center Pkwy NE Suite C-30, Atlanta, GA 30346",
+    "latitude": 33.9202179,
+    "longitude": -84.3443741,
+    "rating": 4.9,
+    "ratingCount": 554,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "https://www.peachdentalatl.com/",
+    "phoneNumber": "(470) 518-0783",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/fc7c0651-bf3d-46da-9bf9-59f92a667654?rwg_token=AE37R_gyw4ov_Pc97YWWWJZ5MlGMwosB0Qi4-N8koxdUL7HZMXKxwBYmA8bm6PkB_MGomErBKGBVzgjFw_nuzzMmsq6LlDySxLi19YbfDCtdz3zwNBLU7QY%3D",
+        "https://book.modento.io/peach-dental-ga"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnB4zib0mYTMy9B4seFph_C1PCmgubaFq6SjB1lCpp0Su1WgLjof7HtVDPBZ_m8TfFggDv7TMejS7mbdWINlL1R43jzIftSfSF6sGTkRKHyGFm7ydmy9FV-noHEicb4dunnCzw",
+    "cid": "11494483009358143663",
+    "fid": "0x88f50972f01dafbb:0x9f849b65898e20af",
+    "placeId": "ChIJu68d8HIJ9YgRryCOiWWbhJ8"
+}

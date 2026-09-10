@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Tyler Automotive",
+    "address": "2801 E 62nd St, Indianapolis, IN 46220",
+    "latitude": 39.8683398,
+    "longitude": -86.11714889999999,
+    "rating": 4.8,
+    "ratingCount": 668,
+    "type": "Auto repair shop",
+    "types": [
+        "Auto repair shop",
+        "Auto air conditioning service",
+        "Auto electrical service",
+        "Brake shop",
+        "Car repair and maintenance service",
+        "Mechanic",
+        "Oil change service",
+        "Transmission shop",
+        "Vehicle inspection service",
+        "Wheel alignment service"
+    ],
+    "website": "https://www.tylerautoindy.com/",
+    "phoneNumber": "(317) 255-6759",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://booking.tekmetric.com/?shop=6ff14b10-9912-4042-8c25-5ff0f235ce18&rwg_token=AE37R_jRJtwrmKq5eDUIvPWxjvBMMgVI9BpaJRP41qvmCkLkazKuEloY_HPad2dCmgzD4NXBSHDx3x2Xc0lsBQxSVDPODxbiQw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfNIxapRiVjKIHlpjtsDJBL6jOtLTXv4mwr5VWTo95U2rrCNhFKqSQIvpy5luv-UsXP6-YA8SW8_sDj2lR29NZspJTQ4Ct8p_boHWfSRJEylSsCSFzAU8GkK9s0S8PPt_opZmCNQ",
+    "cid": "15549542320225570739",
+    "fid": "0x886b525c4fe8b613:0xd7cb125af0f2cfb3",
+    "placeId": "ChIJE7boT1xSa4gRs8_y8FoSy9c"
+}

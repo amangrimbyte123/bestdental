@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "The Valley Hospital",
+    "address": "4 Valley Health Plaza, Paramus, NJ 07652",
+    "latitude": 40.9649595,
+    "longitude": -74.07172849999999,
+    "rating": 2.9,
+    "ratingCount": 1042,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.valleyhealth.com/valley-hospital",
+    "phoneNumber": "(201) 447-8000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBjVbHSgX0Ugpwl8b_pPM0UVpnaz-tqCUvOLFzL8Dh9ujmCW8NwwRfFiTdVb2MhRVoFXgj2f5R-be9NnohMnoiHd4St9WeSmRIxWGvZxYHe61DISVUcf5sOy2pUCuf6noXiXeU54ZxN9nR",
+    "cid": "9402565385315299367",
+    "fid": "0x89c2e4b8aa8a0f1b:0x827c9f66a91a3027",
+    "placeId": "ChIJGw-KqrjkwokRJzAaqWaffII"
+}

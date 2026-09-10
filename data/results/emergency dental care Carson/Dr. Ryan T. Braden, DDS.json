@@ -1,0 +1,27 @@
+{
+    "position": 14,
+    "title": "Dr. Ryan T. Braden, DDS",
+    "address": "101 Broad St #203, Lake Geneva, WI 53147",
+    "latitude": 42.5906674,
+    "longitude": -88.4348538,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(262) 248-0120",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=FMT1PgKcwjawSTfAQQD5bg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=62.787605&pitch=0&thumbfov=100",
+    "cid": "14839234579739642126",
+    "fid": "0x88058ba5de728d35:0xcdef8d3a8813090e",
+    "placeId": "ChIJNY1y3qWLBYgRDgkTiDqN780"
+}

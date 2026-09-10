@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Benton Medical Clinic",
+    "address": "51 Benton St, Kitchener, ON N2G 3H1, Canada",
+    "latitude": 43.4476011,
+    "longitude": -80.48859209999999,
+    "rating": 3,
+    "ratingCount": 475,
+    "type": "Medical office",
+    "types": [
+        "Medical office",
+        "Urgent care center"
+    ],
+    "website": "http://bentonmedicalclinic.com/",
+    "phoneNumber": "+1 226-240-3014",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7Mgoh-8uywrekVcVSU-txENpTDVwT4HE3jqUhte-NdwaQDSsN_lDQ7ugGamaMMPtWpdYHk87EPiu2rzhovtyt7Kb6lpHDtQ_nUKlW3oOFp0oSJGPFK9MMjCCMj_ykFvPuiNQSbg",
+    "cid": "6856258643340180543",
+    "fid": "0x882bf4f205ce6d3d:0x5f2652e8fc7e3c3f",
+    "placeId": "ChIJPW3OBfL0K4gRPzx-_OhSJl8"
+}

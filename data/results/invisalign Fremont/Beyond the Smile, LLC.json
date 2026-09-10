@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Beyond the Smile, LLC",
+    "address": "711 Salem Ave, Rolla, MO 65401",
+    "latitude": 37.9388201,
+    "longitude": -91.75320479999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "(573) 364-5530",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5A_0CKFMfC7WZlpaUcyPqty_7xL3CT8plpwSEvLR4xlMhPhWiGgS8TCS0F9Ln0oEcnIaH7zup_sSDdGgFNqHWRtHhrnZm12ZWnEE6Yjf8NUVR27Zzqg_2eRuDhyp-lQQ9OzQX",
+    "cid": "1677530670757944049",
+    "fid": "0x87da549e4746373b:0x1747c941d2599af1",
+    "placeId": "ChIJOzdGR55U2ocR8ZpZ0kHJRxc"
+}

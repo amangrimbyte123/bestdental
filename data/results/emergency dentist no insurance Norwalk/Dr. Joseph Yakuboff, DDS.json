@@ -1,0 +1,26 @@
+{
+    "position": 18,
+    "title": "Dr. Joseph Yakuboff, DDS",
+    "address": "181 Main St, Norwalk, CT 06851",
+    "latitude": 41.1259666,
+    "longitude": -73.42111229999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(203) 846-0200",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "cid": "4815915655040750740",
+    "fid": "0x89e81dca81d7d40d:0x42d591c5bef25494",
+    "placeId": "ChIJDdTXgcod6IkRlFTyvsWR1UI"
+}

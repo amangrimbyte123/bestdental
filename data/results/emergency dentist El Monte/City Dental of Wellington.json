@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "City Dental of Wellington",
+    "address": "2803 S State Rd 7 Ste 100, Wellington, FL 33414",
+    "latitude": 26.6381853,
+    "longitude": -80.2055069,
+    "rating": 5,
+    "ratingCount": 315,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.citydentalofwellington.com/",
+    "phoneNumber": "(561) 249-3225",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://scheduling.simplifeye.co/#key=r7YfQhDfQCJqNx2H8NdbHeNFYr9FhRi&gaID=undefined"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlH4zMv4xJuiE19skE21PDI0fr6pxWnrQe1rm8WfDC7-tGYEbXTEUBRL0p_xhQlJHfSr1MSuYhGzOQxrXOgb4AZ4nBZVPKruGowEdWbSbd8lYzHJFjdgkhzstqfyGGtr_zNOn5BNbe0L_15",
+    "cid": "11263362004462923971",
+    "fid": "0x88d925f161a2135f:0x9c4f801134a4f0c3",
+    "placeId": "ChIJXxOiYfEl2YgRw_CkNBGAT5w"
+}

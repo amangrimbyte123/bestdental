@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "Friendly Dental Care",
+    "address": "611 N Broad St, Lancaster, OH 43130",
+    "latitude": 39.7202841,
+    "longitude": -82.60192789999999,
+    "rating": 4.9,
+    "ratingCount": 640,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://friendlydental.com/",
+    "phoneNumber": "(740) 687-6105",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwgdLtYDfWvhAchIu0TTKqS6RywMFL0EZw70jraGBklyr_xEyH46Q2L1wPZeuaZ9JUG7dKAAAXnYJX9rBVx8inr4kzVz-iDXTCizPWeEEQVDVumBA3P9al-ISKoAaWZC9ke0WgIQ",
+    "cid": "5335315771170479091",
+    "fid": "0x88478af42eb53205:0x4a0ad96d1927dbf3",
+    "placeId": "ChIJBTK1LvSKR4gR89snGW3ZCko"
+}

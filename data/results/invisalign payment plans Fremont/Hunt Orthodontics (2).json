@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Hunt Orthodontics",
+    "address": "3579 Henry St #160, Norton Shores, MI 49441",
+    "latitude": 43.189701299999996,
+    "longitude": -86.26518689999999,
+    "rating": 4.9,
+    "ratingCount": 119,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://www.drtoddhunt.com/",
+    "phoneNumber": "(231) 739-1050",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.drtoddhunt.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwCyRm6j8IflkcalaqPE-qZ2ZITtakvWsjc8Js_j3gHU6D0zDvFIRVv-ALd2Q45vJ9D233vZTwdw-I-DkrXEt-2vJ2xOEsJ0G52bdTRjNIHZYoczTa0gp2XyJaIWoPUOiASPp9Uw",
+    "cid": "10728554121121983318",
+    "fid": "0x881bd5fc67ba3375:0x94e37b217f076b56",
+    "placeId": "ChIJdTO6Z_zVG4gRVmsHfyF745Q"
+}

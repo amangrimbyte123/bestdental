@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "SmilePro Emergency Dentist 24 Hours",
+    "address": "4861 US-9, Howell Township, NJ 07731",
+    "latitude": 40.1314863,
+    "longitude": -74.2227558,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental clinic"
+    ],
+    "website": "https://www.emergencydentalservice.com/",
+    "phoneNumber": "(848) 344-8480",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=M4dWZUBzoxkgQPbxKK9Kbg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=167.05894&pitch=0&thumbfov=100",
+    "cid": "11100647279111190919",
+    "fid": "0x89c17f7900c53715:0x9a0d6be2f8543987",
+    "placeId": "ChIJFTfFAHl_wYkRhzlU-OJrDZo"
+}

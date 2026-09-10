@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Lawrence + Memorial Hospital",
+    "address": "365 Montauk Ave, New London, CT 06320",
+    "latitude": 41.3363812,
+    "longitude": -72.1056217,
+    "rating": 2.7,
+    "ratingCount": 382,
+    "type": "Doctor",
+    "types": [
+        "Doctor",
+        "General hospital",
+        "Hospital",
+        "Hospital department",
+        "Internist",
+        "Private hospital"
+    ],
+    "website": "http://www.lmhospital.org/",
+    "phoneNumber": "(860) 442-0711",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZTwL-Yghv6NQcfDG1WPhgPZaCvCil24JsMXk272t0_F3ZxTzEsr3uMd1hp8kxAsRFvfg5fgG8KPhe9Cps_AEIq5iiAjTpAhZv_zNrg4pGvOXEfpkbNGwKeqmZrmCRYmYIJu6U",
+    "cid": "13353559306024638695",
+    "fid": "0x89e60e5261a1ac51:0xb9515f704ab5d8e7",
+    "placeId": "ChIJUayhYVIO5okR59i1SnBfUbk"
+}

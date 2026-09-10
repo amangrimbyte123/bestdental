@@ -1,0 +1,34 @@
+{
+    "position": 8,
+    "title": "Sono Dental Group",
+    "address": "37 North Ave #103, Norwalk, CT 06854",
+    "latitude": 41.1217848,
+    "longitude": -73.4079325,
+    "rating": 4.5,
+    "ratingCount": 196,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "https://norwalkdentalassociates.com/meet-the-doctors/",
+    "phoneNumber": "(203) 846-2085",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.sonodentalgroup.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEBVMCOWNSVMEoyvXAZumMRLcdwVCJgP02Cze-AMkg06vBApYlHffcb4ZuGOjMu7MqjKOACQ2aYcz9plaUCGSD0M64x7yl2U6NlJ3i76agx00Surpsl1D-o62KvcGudk6QmMlojZP_d2xG",
+    "cid": "6333938466700737711",
+    "fid": "0x89e81e7d0174edbd:0x57e6ab7a10e13caf",
+    "placeId": "ChIJve10AX0e6IkRrzzhEHqr5lc"
+}

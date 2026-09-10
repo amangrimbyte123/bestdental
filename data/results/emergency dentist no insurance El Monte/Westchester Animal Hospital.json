@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "Westchester Animal Hospital",
+    "address": "384 Gramatan Ave, Mt Vernon, NY 10552",
+    "latitude": 40.9204951,
+    "longitude": -73.8377443,
+    "rating": 4.6,
+    "ratingCount": 517,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital"
+    ],
+    "phoneNumber": "(914) 668-0031",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "8:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCxci_sxoezAae1dh1Dz6INtYpPFqy5FzO8vr7NsnvTcEvnSptEVBbMeEJQNJkS_1gimqMSkRZS2qo-LYGfoSV8TGsqLaH5r63M9DLkYTYqDWR9VD_J1pHQjr5J-pb-kOPkNLr-Q",
+    "cid": "18191925640123511824",
+    "fid": "0x89c28d4c5b596123:0xfc76b3fc17e1f410",
+    "placeId": "ChIJI2FZW0yNwokREPThF_yzdvw"
+}

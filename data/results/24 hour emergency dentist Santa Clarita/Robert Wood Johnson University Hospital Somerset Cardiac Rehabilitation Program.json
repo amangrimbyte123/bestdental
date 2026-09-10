@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Robert Wood Johnson University Hospital Somerset Cardiac Rehabilitation Program",
+    "address": "331 US-206, Hillsborough Township, NJ 08844",
+    "latitude": 40.5130324,
+    "longitude": -74.6313126,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Hospital",
+        "Hospital department"
+    ],
+    "website": "https://www.rwjbh.org/treatment-care/heart-and-vascular-care/programs-and-specialties/cardiac-rehabilitation-program/",
+    "phoneNumber": "(908) 685-2453",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=66ExDgY3qjw9UEls2g7JfQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=327.3604&pitch=0&thumbfov=100",
+    "cid": "15427167882875351787",
+    "fid": "0x89c3eb7749ddcb79:0xd6184f73ed19b2eb",
+    "placeId": "ChIJecvdSXfrw4kR67IZ7XNPGNY"
+}

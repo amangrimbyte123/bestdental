@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Carolina Aesthetic Dentistry",
+    "address": "5641 Poplar Tent Rd #203, Concord, NC 28027",
+    "latitude": 35.4086729,
+    "longitude": -80.6726279,
+    "rating": 4.8,
+    "ratingCount": 47,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://carolinadds.com/",
+    "phoneNumber": "(704) 793-4211",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "cid": "791202824923614736",
+    "fid": "0x8854051b23bc7abd:0xafaeac6fcdb8e10",
+    "placeId": "ChIJvXq8IxsFVIgREI7b_Mbq-go"
+}

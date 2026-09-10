@@ -1,0 +1,40 @@
+{
+    "position": 10,
+    "title": "Piedra Dental Group",
+    "address": "10640 Griffin Rd Unit 107, Cooper City, FL 33328",
+    "latitude": 26.0632895,
+    "longitude": -80.2900999,
+    "rating": 5,
+    "ratingCount": 552,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://piedradentalgroup.com/",
+    "phoneNumber": "(954) 329-0673",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.io/schedule/Piedra-Dental-Group/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_g2D4ftLDf2n_w63CwOMi3AuP5y7quPrR4GdUQ5eyVF3LQQ46j8emTgZI5wV46K8o7TseXupIqPDO64-SYKdgel7SBP8A%3D%3D",
+        "https://www.patientsreach.com/schedule/Piedra-Dental-Group"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4XTUMkP3Eyn3RQLj97502Rmk-6bIswovH7arVPTkUEWv4jmzZTcaNlgBlHabei7cDB1fA7ZBTZuY2Mh1M3j5RMyNs_sbl_P55J1llmbixpkUcEJZJME2F5uB5Mgpq-UIqGajE",
+    "cid": "16173112819150618313",
+    "fid": "0x88d9a7c339fe53db:0xe072706b91c9fec9",
+    "placeId": "ChIJ21P-OcOn2YgRyf7JkWtwcuA"
+}

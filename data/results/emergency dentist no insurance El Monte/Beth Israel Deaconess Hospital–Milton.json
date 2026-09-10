@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Beth Israel Deaconess Hospital–Milton",
+    "address": "199 Reedsdale Rd, Milton, MA 02186",
+    "latitude": 42.2513302,
+    "longitude": -71.0772815,
+    "rating": 2.5,
+    "ratingCount": 375,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://bidmilton.org/",
+    "phoneNumber": "(617) 696-4600",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRmcKrHFLBK5_Dt239l0Mnm2B3JAHahRUcM3JREyV7vdFFCony_-XawAlOgNtwzIOImf9j51r6a-nHP1FpwzyePAnye3kH4d2RK6h4S1CBW9ncsAEc34Azxyy0Jvh9e4Qz_8TSK7NbZrVd",
+    "cid": "129129732953830506",
+    "fid": "0x89e37c3764df9ff9:0x1cac2ced6a7746a",
+    "placeId": "ChIJ-Z_fZDd844kRanSn1s7CygE"
+}

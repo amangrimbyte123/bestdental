@@ -1,0 +1,34 @@
+{
+    "position": 17,
+    "title": "St. Bernard Hospital",
+    "address": "326 W 64th St, Chicago, IL 60621",
+    "latitude": 41.778176699999996,
+    "longitude": -87.6333046,
+    "rating": 2.3,
+    "ratingCount": 327,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Anesthesiologist",
+        "General hospital",
+        "Hospital department",
+        "Pain management physician",
+        "Pathologist",
+        "Radiologist"
+    ],
+    "website": "http://www.stbh.org/",
+    "phoneNumber": "(773) 962-3900",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmo9aT4sm75ezXl1NwE2H6pjZms5TcdOuTDn3FW4JPx1RwAVBVmKVDvu-wSyy3Oqym8wJWmLpXemIctylhyb-J-v3nAzYfP7BF9tCoXSu8g4Q0VTy5j1238ZvamaIPFOVGHy8lO0tSbgynS",
+    "cid": "2234487093101964720",
+    "fid": "0x880e2ed92eb7f245:0x1f027e2c1f89adb0",
+    "placeId": "ChIJRfK3LtkuDogRsK2JHyx-Ah8"
+}

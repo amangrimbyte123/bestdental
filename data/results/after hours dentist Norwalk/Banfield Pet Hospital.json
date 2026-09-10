@@ -1,0 +1,33 @@
+{
+    "position": 15,
+    "title": "Banfield Pet Hospital",
+    "address": "500 Connecticut Ave Ste 3, Norwalk, CT 06851",
+    "latitude": 41.0992026,
+    "longitude": -73.4448475,
+    "rating": 3.8,
+    "ratingCount": 335,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://www.banfield.com/locations/veterinarians/ct/norwalk/now?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local",
+    "phoneNumber": "(475) 489-9565",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.banfield.com/visit-information/schedule-appointment/guest?hospitalId=505?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkG1sLZtLFYV4jPc2ApLE7D6UcN-wz1YtD_KDFN3VW7zVX7GDNgeY1T8z8qTdfwUV-0h9lyAziSvM34WOxJTYAAW0V6SgO5wyxAndAO_r_bI65V1Ef9VDE_10zLuwt0t8jqeEU0xH68wKA_",
+    "cid": "1010910767753575120",
+    "fid": "0x89e81e13aa81dcd9:0xe0779fcbb91bad0",
+    "placeId": "ChIJ2dyBqhMe6IkR0LqRu_x5Bw4"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Danville Smiles",
+    "address": "733 N Logan Ave #2, Danville, IL 61832",
+    "latitude": 40.1352863,
+    "longitude": -87.64435309999999,
+    "rating": 4.3,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.danvillesmiles.com/",
+    "phoneNumber": "(217) 442-0892",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvD7jfiuyZvdOl-HCdNP__OFbHResjWH9XhWHEJKHH-EhfOxSXXRmRjGFcm-rtBfcikUgj4Bhelf0MrtmuXlb_vNxfKS8juqhE_sSHLcq4fz3NdEIX2Ob7yZprDl4NhFDFj26b_OzoP4dq",
+    "cid": "10064776468186888574",
+    "fid": "0x880d5b7dcdfa1079:0x8bad44df51fd797e",
+    "placeId": "ChIJeRD6zX1bDYgRfnn9Ud9ErYs"
+}

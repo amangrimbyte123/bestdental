@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Ascend Dentistry",
+    "address": "2550 W Arrowood Rd Ste 100, Charlotte, NC 28273",
+    "latitude": 35.1479642,
+    "longitude": -80.9292729,
+    "rating": 4.9,
+    "ratingCount": 211,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.ascenddentistry.com/",
+    "phoneNumber": "(980) 306-6610",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC8000000001384&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHpFh8CqkJ6Q1nBG2GAZS1vy_tKoDc1bmo5f5pCjM6gS4LRczO_4FmMk9mQVWjWexZToz9YDyrfCM_gAHyuyCnNjBQqSEGa9vE3p3AWo_5r2fAnKsp-DzuHE-yxZaliVh85DQpk4O0NIhb",
+    "cid": "12707680466989573441",
+    "fid": "0x885699b3bf3fadb1:0xb05ac00e7a156541",
+    "placeId": "ChIJsa0_v7OZVogRQWUVeg7AWrA"
+}

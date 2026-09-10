@@ -1,0 +1,40 @@
+{
+    "position": 20,
+    "title": "Milford Family Dental",
+    "address": "219 E Main St, Milford, MA 01757",
+    "latitude": 42.1502316,
+    "longitude": -71.49922339999999,
+    "rating": 4.8,
+    "ratingCount": 180,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://milfordfamilydentalma.com/",
+    "phoneNumber": "(774) 462-5971",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.milfordfamilydentalma.com/contact-our-dentist-milford-ma/",
+        "https://book.modento.io/milfordfamilydental/g/google-schedule-link?rwg_token=AE37R_gSN62lhfA-l-u-nLiIhATAKji27Ov-vClQlMZNysOa3cVP2wQHRY4qEs9QP48oxMJxjCATY4wmmHJwC5FVEqnJKSjJjg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl40i9Yaev11ieuB2wt3ltQFf7aaMx-SsUpIcOwm6uDNA5XubJ3X2VaJI0yc89g5MpnttAvjV7I-dNz2qLHu-tW7r4KuaR6QuinxTBRW-158xBOGBdZnus3ELiBBw437RwKHRLIH_OBes8Y",
+    "cid": "12591867668837488561",
+    "fid": "0x89e47237feee92c7:0xaebf4cee23c8d7b1",
+    "placeId": "ChIJx5Lu_jdy5IkRsdfII-5Mv64"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "HPS Advanced Dental Care, PC",
+    "address": "4741 24 Mile Rd Ste C, Shelby Township, MI 48316",
+    "latitude": 42.6840002,
+    "longitude": -83.0661262,
+    "rating": 4.8,
+    "ratingCount": 238,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist"
+    ],
+    "website": "http://hpsdental.com/",
+    "phoneNumber": "(248) 652-0024",
+    "openingHours": {
+        "Tuesday": "9 AM–12 PM, 1–5 PM",
+        "Wednesday": "9 AM–12 PM, 1–5 PM",
+        "Thursday": "8 AM–12 PM, 1–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–2 PM, 3–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/0e18a041-0995-4073-8c0b-f9dfd64a8ed6/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4KWHeAVarKF8ed6Ygu0cH01T2SuwTKpFYue22ncTEnkBuDdoqLb79N1ZiPZgHcEONHWlaTWQutsQvjAyM1CksvZP4Kw6HG7_MfA8F967WrrkVBIsJbqDRVOL6ZOAVGzSGV3wc",
+    "cid": "17878600160166449616",
+    "fid": "0x8824e7cfa2735b6b:0xf81d8c1eebf691d0",
+    "placeId": "ChIJa1tzos_nJIgR0JH26x6MHfg"
+}

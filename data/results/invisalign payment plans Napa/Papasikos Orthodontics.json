@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Papasikos Orthodontics",
+    "address": "55 Park St, Montclair, NJ 07042",
+    "latitude": 40.817381999999995,
+    "longitude": -74.2164401,
+    "rating": 5,
+    "ratingCount": 425,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://papasikosortho.com/",
+    "phoneNumber": "(973) 744-2511",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://papasikosortho.com/contact-us/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmw4rWpk_-BwdcfcEcYMSqOw0HiF_T92p-8zU8VQIGeqNUaMiDQmUh8Ftyekz-b4SK2L_vVqwVeOTqcO_D4i2cJs5uHfib1zaP1GFUuimmCKsL35oKBMDETZnYLkM0dEYSMFgw",
+    "cid": "1692346877533650928",
+    "fid": "0x89c2554d60b4a023:0x177c6c84c8227ff0",
+    "placeId": "ChIJI6C0YE1VwokR8H8iyIRsfBc"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "SoBeDentist",
+    "address": "2895 Collins Ave, Miami Beach, FL 33140",
+    "latitude": 25.804560199999997,
+    "longitude": -80.12504299999999,
+    "rating": 4.7,
+    "ratingCount": 154,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.sobedentist.com/",
+    "phoneNumber": "(305) 676-9474",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.sobedentist.com/book-appt/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmf7opABRM1UB9c7vWHd9lAhD4FcwpYeuY2TJHG_2UoVFBXyaRz5SWr0BAAyFok7b7ECffMAzp-3VVihElHvDwEJediRQEHBH_br8hOnyvUivU5QVtVRYd524LZAJHvFiVD6aCK",
+    "cid": "8183279129197460795",
+    "fid": "0x88d9b3614f21e961:0x7190d902d9aebd3b",
+    "placeId": "ChIJYekhT2Gz2YgRO72u2QLZkHE"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 16,
+    "title": "White Oak Dental & Orthodontics",
+    "address": "1040 US-1 Ste 103, Avenel, NJ 07001",
+    "latitude": 40.5816395,
+    "longitude": -74.2831162,
+    "rating": 4.9,
+    "ratingCount": 808,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.whiteoakdentalnj.com/",
+    "phoneNumber": "(732) 592-3881",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/whiteoak?rwg_token=AE37R_hQI92GtfS6eYURkNCyiNK2cuH2RUSeZo1jUbsnsyF6fWuV1AEOzWP5hVNQZikUaUWlnawbYQSz7lPTiIxHsZIPOfjvnBwEm0iqWreigSq_1gBl0AY%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqVGyseHQpfiEwVhdzjWEHtGE1G9PKAxZndLPoSVB5x49Ob5I_atw67umpggt5z-s3RsvIT95tGisyoMT3we3kE15eyjV4lAIErBAwsgiGd6T7dWYu6FuLyPbuyLjurYNXayej",
+    "cid": "10897565883256572231",
+    "fid": "0x89c3b54d9d624401:0x973bee6edbec8947",
+    "placeId": "ChIJAURinU21w4kRR4ns227uO5c"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Westlake Dental Group",
+    "address": "29160 Center Ridge Rd J, Westlake, OH 44145",
+    "latitude": 41.4336409,
+    "longitude": -81.943241,
+    "rating": 4.9,
+    "ratingCount": 155,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.westlakedentalgroupoh.com/",
+    "phoneNumber": "(440) 835-4380",
+    "openingHours": {
+        "Tuesday": "7 AM–1 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pA57Eg03C80SgVUrSUmqqA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=262.78592&pitch=0&thumbfov=100",
+    "cid": "2040276963412071185",
+    "fid": "0x883093d1f878649d:0x1c5085169f96d311",
+    "placeId": "ChIJnWR4-NGTMIgREdOWnxaFUBw"
+}

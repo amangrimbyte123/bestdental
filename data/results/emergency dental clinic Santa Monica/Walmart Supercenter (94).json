@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1675 Nw, St Lucie W Blvd, Port St. Lucie, FL 34986",
+    "latitude": 27.3152013,
+    "longitude": -80.40216819999999,
+    "rating": 4,
+    "ratingCount": 5409,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3527-port-st-lucie-fl/?veh=seo_loc",
+    "phoneNumber": "(772) 873-2221",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0qZviJDYhmDuuxk3kazcyeb9nST7K4MjZSdiaohVq27elORAXp864oIrvfWrJINd03cFwSOomtDNsCHGdatYg3z5dr2fH7FkGtoCuJC7N0yyp3oeh0QzpHfeTTREkqy2aMf7I",
+    "cid": "13066138232717982276",
+    "fid": "0x88deec78f605a687:0xb5543f7ecb4e3a44",
+    "placeId": "ChIJh6YF9njs3ogRRDpOy34_VLU"
+}

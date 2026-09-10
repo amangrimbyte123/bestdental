@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Healthy Smiles",
+    "address": "7310 Esquire Ct Unit 4, Elkridge, MD 21075",
+    "latitude": 39.2087481,
+    "longitude": -76.72796319999999,
+    "rating": 4.2,
+    "ratingCount": 98,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://www.healthysmilesdental.org/",
+    "phoneNumber": "(410) 796-7371",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8:30 AM–3 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlguVG6xc0w-cSklXgNQRJOV5NiJNDWuOb3zj9ioQL3J2Er95VkGxsM2hPWi1vsaEuU-a1Odl2Boku4qVIj7GHTv6CkvSM6Ov-fD7tpaxAa-T41KWolFYeCRW5ECc-sSM6EeZAL",
+    "cid": "15122157332865335003",
+    "fid": "0x89b7e21b55ea3d9d:0xd1dcb1f93f01bedb",
+    "placeId": "ChIJnT3qVRvit4kR274BP_mx3NE"
+}

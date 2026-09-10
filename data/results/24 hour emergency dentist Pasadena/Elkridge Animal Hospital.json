@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Elkridge Animal Hospital",
+    "address": "6270 Washington Blvd, Elkridge, MD 21075",
+    "latitude": 39.2084595,
+    "longitude": -76.7258502,
+    "rating": 4.3,
+    "ratingCount": 277,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.elkridgevet.com/",
+    "phoneNumber": "(410) 379-6789",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkL04y0WQENMJ26AizVRm3rwtsmN0nerKI_VRQ5cgSQS2ENFf5kQKwt665oxJDy5SgAFvBWX9NA4QxFkH-kKlrmSoQMGlYpHF6XOEHjzJBe4PcoTm4Qg6yaX5EFONg-NxSrFh1noA",
+    "cid": "235050377167565839",
+    "fid": "0x89b7e21c73a462e9:0x34311129b64f40f",
+    "placeId": "ChIJ6WKkcxzit4kRD_RkmxIRQwM"
+}

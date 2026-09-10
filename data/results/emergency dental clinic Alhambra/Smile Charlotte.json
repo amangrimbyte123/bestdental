@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Smile Charlotte",
+    "address": "2711 Randolph Rd Ste 205, Charlotte, NC 28207",
+    "latitude": 35.201378,
+    "longitude": -80.813037,
+    "rating": 4.9,
+    "ratingCount": 298,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://smilecharlotte.com/?utm_source=gbp&utm_medium=organic&utm_campaign=smile-charlotte",
+    "phoneNumber": "(704) 377-2503",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–3:30 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilecharlotte.com/request-an-appointment/",
+        "https://d1.patientconnect365.com/Portal/Index/83a3356f4a434f56a0e06d3551480ac7/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlOQ7k4oo0xm3Nxw4Nrw2xTnu1ynsZXmgwUQGBvOeso0XaOetHImBEWGneEWKz2Elr2XYv_y8vdUuy8Ez6d9ZVMCQKIbFRTafwUNPdEljDg3_TzUqCnTKcGezp0uYdsYfmO_RNAJA",
+    "cid": "5785881571644189809",
+    "fid": "0x88569fe3d965b795:0x504b94a26e54ac71",
+    "placeId": "ChIJlbdl2eOfVogRcaxUbqKUS1A"
+}

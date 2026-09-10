@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "8288 Cincinnati Dayton Rd, West Chester Township, OH 45069",
+    "latitude": 39.3454507,
+    "longitude": -84.3928856,
+    "rating": 3.9,
+    "ratingCount": 5023,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2309-west-chester-oh/?veh=seo_loc",
+    "phoneNumber": "(513) 777-2397",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbVGFKp16NEntn4nwmiU8zYpLF3Ms2f0u3c9gLIYBH5vLwxEwRWkKEF30UJrZ3plkjrSiIjSryzGra2ugcNEb5X-HmUXpmvTMKhlDYbCWRi8SnKCtZquBXbhoyh-oHijJvbT5a9Q",
+    "cid": "12309630665789107043",
+    "fid": "0x88405086dd48a863:0xaad497df0e9d6b63",
+    "placeId": "ChIJY6hI3YZQQIgRY2udDt-X1Ko"
+}

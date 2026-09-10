@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "TelMDCare - Online Doctor",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 4.9,
+    "ratingCount": 428,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Service establishment",
+        "Home health care service"
+    ],
+    "website": "https://telmdcare.com/?utm_source=gmb&utm_medium=gmb&utm_campaign=telmdcare",
+    "phoneNumber": "(800) 230-2050",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://telmdcare.com/patient-signup"
+    ],
+    "cid": "646056556115131473",
+    "fid": "0x880e4517e5e783b3:0x8f74103cc0dfc51",
+    "placeId": "ChIJs4Pn5RdFDogRUfwNzANB9wg"
+}

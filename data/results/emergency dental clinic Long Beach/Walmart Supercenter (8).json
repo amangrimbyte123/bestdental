@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "530 S Graham Hopedale Rd, Burlington, NC 27217",
+    "latitude": 36.0914363,
+    "longitude": -79.40321569999999,
+    "rating": 3.7,
+    "ratingCount": 4375,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3612-burlington-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 226-1819",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3DEIAzc3TwPTUlnBmBWCEjmljEjxbhx6lji1MDgBmskLpjO1gipo2v7Ia9ncg4amR53XYE-hUzYtHSC-80leJTOiljdXzM1PtPCGQw1MGjvF9KtMRl6ThN65JfrlTksYMH-dA",
+    "cid": "1382470876420429128",
+    "fid": "0x88532b1f468dc397:0x132f85effd5cd548",
+    "placeId": "ChIJl8ONRh8rU4gRSNVc_e-FLxM"
+}

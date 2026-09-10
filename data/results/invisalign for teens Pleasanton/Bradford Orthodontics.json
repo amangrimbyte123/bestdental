@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Bradford Orthodontics",
+    "address": "113 Holland St W, Bradford, ON L3Z 2A7, Canada",
+    "latitude": 44.1136712,
+    "longitude": -79.5688929,
+    "rating": 5,
+    "ratingCount": 32,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.bradfordorthodontics.com/",
+    "phoneNumber": "+1 905-775-1234",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSdkRm005HtIZxTFd24SrwrjhTtD_NY03XGPJq76Bfx8MkzzNqkWaDYxvYl9TASHyShuuXeQX3fYJKTB4j-L8Uti4h3oaOiwt-cMlUGgpBvQlZJKHmGD8ifqLdd5t2ognHuzI",
+    "cid": "889199117940436850",
+    "fid": "0x882ac58308948e4d:0xc5711e2f76e2f72",
+    "placeId": "ChIJTY6UCIPFKogRci9u9-IRVww"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Edgewood Family Dentistry",
+    "address": "3225 Nichol Ave, Anderson, IN 46011",
+    "latitude": 40.1011648,
+    "longitude": -85.729558,
+    "rating": 5,
+    "ratingCount": 490,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://edgewoodfamilydentistry.net/",
+    "phoneNumber": "(765) 705-0078",
+    "openingHours": {
+        "Tuesday": "8 AM–2 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appts/gpsdental?lid=3067"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL1jVrmJUkyBTy4xT3MuQjFeyFf1gjvfpYbL4ZBD2zZlkQVWixQFaRtAVcbOG7GdCQaZFcU2IvwttB_YFy5KHFBgSgBgMaGjGzGNYbPlxVIDSa3mrPw-Kdp2zjkC85Su3KeZM9xSLDkkL8",
+    "cid": "9180985214091195726",
+    "fid": "0x8814daf95f89c3d7:0x7f696968c604f54e",
+    "placeId": "ChIJ18OJX_naFIgRTvUExmhpaX8"
+}

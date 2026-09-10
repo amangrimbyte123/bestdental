@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Gregory D Pence DMD",
+    "address": "1377 Pocono Blvd Ste 101, Mt Pocono, PA 18344",
+    "latitude": 41.1224725,
+    "longitude": -75.3569085,
+    "rating": 5,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "phoneNumber": "(570) 839-6736",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "9:30 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DWcdvjt_jskxQtSEGDDZug&cb_client=search.gws-prod.gps&w=80&h=92&yaw=294.69858&pitch=0&thumbfov=100",
+    "cid": "17013547196100654277",
+    "fid": "0x89c4f2b917802559:0xec1c430880ec34c5",
+    "placeId": "ChIJWSWAF7nyxIkRxTTsgAhDHOw"
+}

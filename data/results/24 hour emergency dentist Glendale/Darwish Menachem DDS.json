@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Darwish Menachem DDS",
+    "address": "141-02 Jewel Ave, Flushing, NY 11367",
+    "latitude": 40.729369,
+    "longitude": -73.824614,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 575-3344",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "9 AM–4 PM",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=30bKa8FJv4mjnQ4z5D-J9g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=157.20624&pitch=0&thumbfov=100",
+    "cid": "17445747916500933478",
+    "fid": "0x89c260897b6669db:0xf21bbf4c6c0c9b66",
+    "placeId": "ChIJ22lme4lgwokRZpsMbEy_G_I"
+}

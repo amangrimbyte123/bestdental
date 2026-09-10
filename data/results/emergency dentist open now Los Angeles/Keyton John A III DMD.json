@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Keyton John A III DMD",
+    "address": "1389 W Main St #2, Dothan, AL 36301",
+    "latitude": 31.226419099999998,
+    "longitude": -85.4104474,
+    "rating": 3.7,
+    "ratingCount": 24,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.keytondentistry.com/",
+    "phoneNumber": "(334) 793-9177",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM",
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=C5_5JVIih9rrDbRZ5kPGKg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=119.000694&pitch=0&thumbfov=100",
+    "cid": "12948663400440599090",
+    "fid": "0x8892925ff6d8c399:0xb3b2e4c1fb5d1232",
+    "placeId": "ChIJmcPY9l-SkogRMhJd-8HksrM"
+}

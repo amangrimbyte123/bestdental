@@ -1,0 +1,33 @@
+{
+    "position": 7,
+    "title": "Lancaster Animal Clinic",
+    "address": "1311 River Valley Blvd, Lancaster, OH 43130",
+    "latitude": 39.7320697,
+    "longitude": -82.6208623,
+    "rating": 4.5,
+    "ratingCount": 386,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet groomer"
+    ],
+    "website": "https://www.lancasteranimalclinic.com/",
+    "phoneNumber": "(740) 687-1591",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.lancasteranimalclinic.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjw-HM_KDB2XfV9Gp3HZAcMEgAZmElgBhWB71kbX6OnJy6mXjgH1XQRLuoeDXliSxPBnEgaKq1FzhF5bI9TAGBLuMYm48qJPM2heBHuOmxe74X4VL1F_sZFVBHaHs4KcB0gPNXUA",
+    "cid": "8176459445776642574",
+    "fid": "0x88478a6eaf6f1ad7:0x71789e8b91e7720e",
+    "placeId": "ChIJ1xpvr26KR4gRDnLnkYueeHE"
+}

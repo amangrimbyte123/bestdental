@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1880 N Main St, Shelbyville, TN 37160",
+    "latitude": 35.5132458,
+    "longitude": -86.45296499999999,
+    "rating": 3.9,
+    "ratingCount": 3165,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/656-shelbyville-tn/?veh=seo_loc",
+    "phoneNumber": "(931) 685-0499",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSwwRoW9b2u8P5gf91IZnQlIbEOu5KcRxolUs5bpgppDuMapKl9Ti8eExTBuEGz4VZS5ukZZL2ozRk2HOjtQR6pGG6_KKLmc4ATOVWwkA0UFstA_TYMosZqw6wmVKM0LBkW9JB",
+    "cid": "11568632974382550395",
+    "fid": "0x8863c2827b16dc5d:0xa08c0a659ef14d7b",
+    "placeId": "ChIJXdwWe4LCY4gRe03xnmUKjKA"
+}

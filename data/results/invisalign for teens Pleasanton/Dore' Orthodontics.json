@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Dore' Orthodontics",
+    "address": "608 N Ave K, Crowley, LA 70526, United States",
+    "latitude": 30.2180476,
+    "longitude": -92.36847739999999,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.doresmiles.com/",
+    "phoneNumber": "+1 337-267-7645",
+    "openingHours": {
+        "Tuesday": "8 am–5 pm",
+        "Wednesday": "8 am–5 pm",
+        "Thursday": "8 am–5 pm",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 am–5 pm"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=zlzP9hXtbNvDIicrVbqLRA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=316.5497&pitch=0&thumbfov=100",
+    "cid": "16699515829149707096",
+    "fid": "0x8624a94586677037:0xe7c0992b357b2b58",
+    "placeId": "ChIJN3BnhkWpJIYRWCt7NSuZwOc"
+}

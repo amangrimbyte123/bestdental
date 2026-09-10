@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Hilton Dental: Dr. Ragda Hindi",
+    "address": "2115 Hilton Rd, Ferndale, MI 48220",
+    "latitude": 42.463828299999996,
+    "longitude": -83.1234739,
+    "rating": 4.9,
+    "ratingCount": 450,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://hilton-dental.net/",
+    "phoneNumber": "(248) 951-2651",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/hilton-progressive-dental?location_id=7617&rwg_token=AE37R_grQRBgiYqHY1pMlmOnkSlRc7O85DgUYpyLLeqNutSOYMeCuX8-GI2uPjVnqO_uj400-rzCavKLb-0FHg7FlUf4MS37nNtshLN3cl1ibiIcYt_a618%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklvIZPoCK706G6volXWDYJH-UruH3DN5ksgY6bxPtgDNZCFkXJGNbOU0N01TByy0QZsnq9V9EDciem0x1jVKQnuZFjqV3loR2YqxGnkjqyCE5bboYWQ55OCttuttbymzIWsT_Tzg",
+    "cid": "4579594327595258053",
+    "fid": "0x8824cf0041b8be85:0x3f8dfcc6f7b590c5",
+    "placeId": "ChIJhb64QQDPJIgRxZC198b8jT8"
+}

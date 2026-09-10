@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Pappas Orthodontics",
+    "address": "3224 George Washington Memorial Hwy, Hayes, VA 23072",
+    "latitude": 37.2957647,
+    "longitude": -76.5114383,
+    "rating": 5,
+    "ratingCount": 101,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.pappasorthodontics.com/",
+    "phoneNumber": "(804) 993-7500",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk38jjYcWPNZrNCUqnYgQoCK68TMMSiVgXeuTpe4ziZDFQDzGA0TOsBZyx_SK4PUxort6zB7DdxUIDrg8O2KOb5ADMotdiibLzujJ23YF31etR34a4jrj5hTxihlXkFDeBOXgYqLFNRumuO",
+    "cid": "17595508715194649465",
+    "fid": "0x89b09cf6c7055551:0xf42fcdf393778b79",
+    "placeId": "ChIJUVUFx_acsIkReYt3k_PNL_Q"
+}

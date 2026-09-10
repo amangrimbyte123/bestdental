@@ -1,0 +1,30 @@
+{
+    "position": 17,
+    "title": "University of Michigan Health-Sparrow St. Lawrence",
+    "address": "1210 W Saginaw St, Lansing, MI 48915",
+    "latitude": 42.7415887,
+    "longitude": -84.5705318,
+    "rating": 3.3,
+    "ratingCount": 6,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Emergency room",
+        "Surgical center"
+    ],
+    "website": "https://www.uofmhealthsparrow.org/our-hospitals-services/sparrow-hospitals/sparrow-hospital-st-lawrence",
+    "phoneNumber": "(517) 364-1000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm74uuTM9VNEmx8z1qLPNZRXyHBFy0tYwGRQTWGWa0LHcphuEOc5VENpxOj6R050Kep4n7mUTWQb5wxJWoj-2u4eiFlmnRcPYGUWBd-2uZF50kpr6MPvBgsiMxaXwohZPBPcMxA",
+    "cid": "3378600301252688669",
+    "fid": "0x8822eb22e7269413:0x2ee33312ca31bb1d",
+    "placeId": "ChIJE5Qm5yLrIogRHbsxyhIz4y4"
+}

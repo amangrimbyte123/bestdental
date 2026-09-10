@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "King Orthodontics",
+    "address": "5921 Harbour Ln #300, Midlothian, VA 23112",
+    "latitude": 37.412728,
+    "longitude": -77.647654,
+    "rating": 5,
+    "ratingCount": 240,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.kingorthorva.com/",
+    "phoneNumber": "(804) 739-3399",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=U-xSDsDWcd9yBt5ETllGSw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=66.18366&pitch=0&thumbfov=100",
+    "cid": "1828433736199743320",
+    "fid": "0x89b174074c42e269:0x195fe6cbad86a758",
+    "placeId": "ChIJaeJCTAd0sYkRWKeGrcvmXxk"
+}

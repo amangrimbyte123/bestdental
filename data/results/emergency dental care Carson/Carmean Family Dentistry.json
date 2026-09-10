@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Carmean Family Dentistry",
+    "address": "6561 Whitestown Pkwy, Zionsville, IN 46077",
+    "latitude": 39.9473847,
+    "longitude": -86.34432009999999,
+    "rating": 4.8,
+    "ratingCount": 105,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://carmeanfamilydentistry.com/",
+    "phoneNumber": "(317) 344-0913",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://carmeanfamilydentistry.com/appointments/",
+        "https://patient.portal.archy.com/self-booking/7d8a753e-b16c-473d-a8c5-b33cc2834868?rwg_token=AE37R_huWz2L-nwd4bgHEmh1kIe_KJ3Y6A8SrVnKlUIH6oplpjcgLHurbfFsTnJyueiIXS3WQuwC5G6a3ItvsPkCWIkXOwNKmIopOy8in1vx8He1vAyNK9s%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvvowmUtsrZ-Lc_FTlMcsGvXJWLnZSpyTTGS44nTdagxrOYZHQ6zc4JwX3H0Ki-3qsmHRYXHCMt9geqrEF5tiq7gY-lrgm1D_MMVS3VQIITJJfPu9dUB2mtXfzWV3c9yj02Qaz",
+    "cid": "7624633328330887037",
+    "fid": "0x8813546e248c90db:0x69d0239d75c44f7d",
+    "placeId": "ChIJ25CMJG5UE4gRfU_EdZ0j0Gk"
+}

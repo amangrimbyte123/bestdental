@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Dr. Jason M. Scully, DDS",
+    "address": "69 Sherman St, Fairfield, CT 06824",
+    "latitude": 41.1397877,
+    "longitude": -73.25834069999999,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drscullyandblack.com/",
+    "phoneNumber": "(203) 255-1545",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–12 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=jqiFuFiZ2hX3cKrvPp1SyA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=59.68202&pitch=0&thumbfov=100",
+    "cid": "7408063857024626870",
+    "fid": "0x89e8106b665961e7:0x66cebad40f5cf0b6",
+    "placeId": "ChIJ52FZZmsQ6IkRtvBcD9S6zmY"
+}

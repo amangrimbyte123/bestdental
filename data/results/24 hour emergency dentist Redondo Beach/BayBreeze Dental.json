@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "BayBreeze Dental",
+    "address": "28868 Wesley Chapel Blvd, Wesley Chapel, FL 33543",
+    "latitude": 28.238671999999998,
+    "longitude": -82.33829899999999,
+    "rating": 4.9,
+    "ratingCount": 1253,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.baybreezedentalfl.com/",
+    "phoneNumber": "(813) 856-2834",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/bbd?rwg_token=AE37R_ispJxP1lO9VaLehKyrPAjBNH3Yj4mq7PBH2rgSPvX1YBniT1ysgTYe2mkRAY8VDSPrPC5lJE_DBhk0_EvZaIq2sjCm1BJvXZttdVMiRhOVN_DqH0c%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfDrPy17uVbTbe7h2XPkt5pO0Sl_UqRzchJj9HHcouau1d20dxkKURBpgbpS2_npEK-y0VSE5n7Sl7eCBnQswX0a4WdRaoPwZ1ziVYBZw5JUbRSyJBt1XsCKsRFnKVqz7yRo7b",
+    "cid": "11377455938980991134",
+    "fid": "0x88c2b1f17e871557:0x9de4d7e56a9ed09e",
+    "placeId": "ChIJVxWHfvGxwogRntCeauXX5J0"
+}

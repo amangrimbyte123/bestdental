@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1706 W Reynolds St, Pontiac, IL 61764",
+    "latitude": 40.870260599999995,
+    "longitude": -88.65985529999999,
+    "rating": 3.9,
+    "ratingCount": 1977,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1386-pontiac-il/?veh=seo_loc",
+    "phoneNumber": "(815) 844-3600",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-DWgaQ5QVuyy7MDX9_dn_29CE8FDci-6C9EOjvXQFFsI6iBPCKX8ZImUpIr_jqmwsPkiR8qiW9_4-VyW8drzugwMwkW6APEtasiPrr5KTElrdfG7APEc6Jc7xw3arvHlwe_0j",
+    "cid": "5828000283983172590",
+    "fid": "0x880c72033883b0af:0x50e1376155b153ee",
+    "placeId": "ChIJr7CDOANyDIgR7lOxVWE34VA"
+}

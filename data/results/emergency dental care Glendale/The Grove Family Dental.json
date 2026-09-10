@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "The Grove Family Dental",
+    "address": "109 S Madison St, Evansville, WI 53536",
+    "latitude": 42.7786866,
+    "longitude": -89.2995155,
+    "rating": 4.9,
+    "ratingCount": 230,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.thegrovefamilysmiles.com/",
+    "phoneNumber": "(608) 882-4441",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/mercy-dental-group?location_id=7648&rwg_token=AE37R_ghkt3R6KL2kadtacOV04c7ksbGCoAOTQZDPZYGdq0D-KMnf0HLV4wuscGwH3HzEP319ZDidGqu3rYa4BPmVFAc30KcDA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwWtFV9H_EL13_zMdwFno8vWZ47C9ET1yQ40KWgWJWyv27l5p3oGwreD08w4kRfe2840Ecp-JWyXzA286M2VLNM4sZjddFnP8nCEJ1QX7zo57TiLUWfsbqVmRSRFUBJD5d9OA",
+    "cid": "674254353173636938",
+    "fid": "0x88063136aa0d04eb:0x95b6ec3092ce74a",
+    "placeId": "ChIJ6wQNqjYxBogRSucsCcNuWwk"
+}

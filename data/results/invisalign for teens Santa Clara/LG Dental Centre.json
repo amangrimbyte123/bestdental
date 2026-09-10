@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "LG Dental Centre",
+    "address": "3080 Yonge St #4080, Toronto, ON M4N 3N1, Canada",
+    "latitude": 43.725741,
+    "longitude": -79.4031868,
+    "rating": 4.8,
+    "ratingCount": 182,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://lgdental.ca/",
+    "phoneNumber": "+1 416-224-8300",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://can3.recallmax.com/rsm/request/public/bookOnline/patient/patient.html?a=M6H25X2okXCOAilta3XpWa3cQ1_BphZ34iE"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlK5RipUmx_yYb5fIY3_nbeXCmqGHIjowXxuusXNDvLHC0mL4xiNwKUO2Bt1HSHL0aNY-C1yk1aDgA9KkXXbryqV588aP0RG5VZ-qyeHB4cBeamsDnzGhMtWYLJQLKMLOTQJH8W5A",
+    "cid": "9292847599709038842",
+    "fid": "0x882b2d6460ad32db:0x80f6d3a8047fa8fa",
+    "placeId": "ChIJ2zKtYGQtK4gR-qh_BKjT9oA"
+}

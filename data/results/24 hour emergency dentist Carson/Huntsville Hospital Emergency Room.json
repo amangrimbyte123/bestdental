@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "Huntsville Hospital Emergency Room",
+    "address": "806 Gallatin St SW, Huntsville, AL 35801",
+    "latitude": 34.721675,
+    "longitude": -86.58148709999999,
+    "rating": 3.8,
+    "ratingCount": 4669,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Emergency care service",
+        "Hospital department"
+    ],
+    "website": "https://www.huntsvillehospital.org/emergency-services",
+    "phoneNumber": "(256) 265-1000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAxmQzrtFL0FrEaMNNo4xQV4Ao-x2P48NSBJvV_phk1nid-5u9s05aS5rWFJB0UCy_lZsioCha3gYAgmAlaQP7H99i3ToyTH90HAILW8nKFsOnN9HjlnjBX8Gp80a9rDfKP02Y3g",
+    "cid": "5831461083483459685",
+    "fid": "0x88626cab538c28e3:0x50ed82f5828bd065",
+    "placeId": "ChIJ4yiMU6tsYogRZdCLgvWC7VA"
+}

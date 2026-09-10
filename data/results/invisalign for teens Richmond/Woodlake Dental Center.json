@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Woodlake Dental Center",
+    "address": "6508 Woodlake Village Cir, Midlothian, VA 23112",
+    "latitude": 37.406663,
+    "longitude": -77.6841548,
+    "rating": 5,
+    "ratingCount": 520,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.woodlakedentalcenter.net/",
+    "phoneNumber": "(804) 739-9190",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM",
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.woodlakedentalcenter.net/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmO3awOd2pa_Tt1B9n63bKb96AA57WtPvEvUy17S6v3-7b7FZj7EjcaRm33Jsjz7EDSxStkR7W20_0lqKIfHDyKDFi4dkdpLEcHpC-W5QLwxjRIvJYNA8hi3gOgtQheR1n4Fm8o9OCMMi8",
+    "cid": "5436181783548964181",
+    "fid": "0x89b176cf7d68643b:0x4b713287aee2ad55",
+    "placeId": "ChIJO2Rofc92sYkRVa3irocycUs"
+}

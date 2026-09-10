@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Brickyard Dental Group",
+    "address": "300 Rice Meadow Way, Columbia, SC 29229",
+    "latitude": 34.1554807,
+    "longitude": -80.9119176,
+    "rating": 4.9,
+    "ratingCount": 973,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service"
+    ],
+    "website": "http://www.brickyarddentalgroup.com/?utm_campaign=gmb",
+    "phoneNumber": "(803) 919-2567",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/59981da3e56242e08e346aac38e72454/brickyarddg"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleLBogSb3KW8Ta94x7bPe9vnQh-f29bsO1DO4c4qzAfmz288Fmj1w2E7q9yIY-rVMvcSuplwy467gCqBg81vbVBQ8oG6pq_H53A_DybZPrQjAVXjczAj44VzNVoPsAx82rUqYkq2mvVas",
+    "cid": "15810977135854846798",
+    "fid": "0x88f8abd83587dd21:0xdb6bdfef5673834e",
+    "placeId": "ChIJId2HNdir-IgRToNzVu_fa9s"
+}

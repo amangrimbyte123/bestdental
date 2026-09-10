@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Roland Orthodontics",
+    "address": "2088 Five Mile Line Rd, Penfield, NY 14526",
+    "latitude": 43.1321398,
+    "longitude": -77.47522699999999,
+    "rating": 5,
+    "ratingCount": 152,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.rolandortho.com/",
+    "phoneNumber": "(585) 385-8700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWG1YUOc5yn0IjKldx2DuMe2kliecgtDc3iNrHoNwH1vcOEj0pokaXCiyDttkNPUPnOcfBOAOOns6m2bCj4MzOjUX-J-1NwhepIrdnk4mT7scTImJSciQX4Hd7Z-Ae7mXwyDrpNA",
+    "cid": "5374612606250607271",
+    "fid": "0x89d6cb7c90ef1747:0x4a9675b080e762a7",
+    "placeId": "ChIJRxfvkHzL1okRp2LngLB1lko"
+}

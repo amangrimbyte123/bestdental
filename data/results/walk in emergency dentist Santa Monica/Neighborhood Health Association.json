@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Neighborhood Health Association",
+    "address": "313 Jefferson Ave, Toledo, OH 43604",
+    "latitude": 41.649671399999995,
+    "longitude": -83.5356547,
+    "rating": 2,
+    "ratingCount": 24,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "http://nhainc.org/",
+    "phoneNumber": "(419) 720-7883",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6ptrMU3wIGEYQ8ChM-BB73HjwD2lTNPZgii1MIQ-XlqAqoAVZr1ChRIHuluCZxlUaRUaWmup7opt3xRbnVTshKtnw03u4VAQ_Bg2ciDcO3hUqxLh2rmgIIuhcSaTiZfN_NQAlFw",
+    "cid": "15323253299938546065",
+    "fid": "0x883b86cf6ded44b1:0xd4a721b0b22b5191",
+    "placeId": "ChIJsUTtbc-GO4gRkVErsrAhp9Q"
+}

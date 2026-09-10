@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "54 Hazard Ave, Enfield, CT 06082",
+    "latitude": 41.9876384,
+    "longitude": -72.5751282,
+    "rating": 4.4,
+    "ratingCount": 871,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/connecticut/enfield/",
+    "phoneNumber": "(860) 745-8800",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2428&rwg_token=AE37R_h_sF4p9wj_--jTrMX-RwfAMCOJMrgMwkHwR4N9rJ4FE6ol25SnzxWO_un4Vq0Crr9zoqvjNeGwxJ8veppnCvIVLKHDJQ%3D%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2428,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2VyYb5jS6tQNFsMjvT94ywPwhTcEWZngElhlKrnAnPF_Ah8i0iayShK4Ac4jQ--IJTS09e0dTddI6SSmbCQ4v_ghiGhMesk4TK7P1VwWviUsBGf8S4OgKAZuOHqm04WaVe9Hu",
+    "cid": "16506709021314224930",
+    "fid": "0x89e6e4d2dc6db71f:0xe5139c660a2b9322",
+    "placeId": "ChIJH7dt3NLk5okRIpMrCmacE-U"
+}

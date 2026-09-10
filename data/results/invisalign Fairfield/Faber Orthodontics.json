@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Faber Orthodontics",
+    "address": "425 Broadhollow Rd #125, Melville, NY 11747",
+    "latitude": 40.776631699999996,
+    "longitude": -73.4194366,
+    "rating": 5,
+    "ratingCount": 170,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.faberortho.com/",
+    "phoneNumber": "(631) 752-9422",
+    "openingHours": {
+        "Tuesday": "12–6:30 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "9 AM–3:30 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlC1B_rlXFH3ylvyu2bOsfQ7b2IRvp7fbSrdEBaqX4QmV8F-Chqg1rVauP08ytaoxX-hvNFfMgc7OlC_NP2mXK5UYjG52DDkmAw33a-azenxYuo5KNLCXIcGQ-IIpTfzvKlof4",
+    "cid": "11143177014587206687",
+    "fid": "0x89e82a34a3ca1cfd:0x9aa48474a7c4ac1f",
+    "placeId": "ChIJ_RzKozQq6IkRH6zEp3SEpJo"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Saint Elmo Dental Co.",
+    "address": "3918 Tennessee Ave #300, Chattanooga, TN 37409",
+    "latitude": 35.009887899999995,
+    "longitude": -85.3275771,
+    "rating": 4.9,
+    "ratingCount": 544,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.stelmodental.com/",
+    "phoneNumber": "(423) 821-9771",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://stelmodental.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSVf997abzllmWIA7oaOx2-WO4mw35cV3xPTtzhbXibB0-ImkqX-VsOdFVUAzkck0VLjGJvqXaE56e6Kw4XxniVLB_Ab8B8hnFToU6JCZDt93xoi98lE78D6xva4hFqTtqFdzVs2KYSyt_",
+    "cid": "7486837937471364778",
+    "fid": "0x88605dfad8c07941:0x67e6976fe9e61eaa",
+    "placeId": "ChIJQXnA2PpdYIgRqh7m6W-X5mc"
+}

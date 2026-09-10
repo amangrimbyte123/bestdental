@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Dr. Nisha Maheshwari – Dentist",
+    "latitude": 41.4531849,
+    "longitude": -81.698983,
+    "rating": 5,
+    "ratingCount": 51,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "https://www.jeffcasteldds.com/",
+    "phoneNumber": "(216) 398-8428",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "12–7 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk4Nj6djORuUkWBE8E67t1IPzL5IaGMuO5bs3mLcabX-4XDhM33vlW8wb41rS9naf1P9AQoctj67m4s1onpByaUtMi7B13BSkSJ0G9pTZ_RBhY_h3vNMM3pG3JM2c5ojJAtU3Lz6gxhqQRg",
+    "cid": "4114254436266869373",
+    "fid": "0x8a57de6d0319db55:0x3918c49c8d43027d",
+    "placeId": "ChIJVdsZA23eV4oRfQJDjZzEGDk"
+}

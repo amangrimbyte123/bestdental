@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Specialty Dental Services",
+    "address": "7442 N Tamiami Trl, Sarasota, FL 34243",
+    "latitude": 27.407856799999998,
+    "longitude": -82.57028,
+    "rating": 4.8,
+    "ratingCount": 19,
+    "type": "Endodontist",
+    "types": [
+        "Endodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Periodontist"
+    ],
+    "website": "https://specialtydentalcareservices.com/",
+    "phoneNumber": "(941) 350-1135",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GUcmTWUbgaugzlFZQqF7IA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=244.2367&pitch=0&thumbfov=100",
+    "cid": "13841461018166377571",
+    "fid": "0x88c34045af61453b:0xc016bf75f8393c63",
+    "placeId": "ChIJO0Vhr0VAw4gRYzw5-HW_FsA"
+}

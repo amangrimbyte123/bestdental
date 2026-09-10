@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Dean Orthodontics",
+    "address": "61121 Southgate Rd, Cambridge, OH 43725",
+    "latitude": 39.9873733,
+    "longitude": -81.5745391,
+    "rating": 5,
+    "ratingCount": 237,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.deanortho.com/",
+    "phoneNumber": "(740) 439-5335",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://forms.formlync.com/dean/register"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSNvr-9W_si3yVwAbdW_dfROTKmRy3SMlbDMvJDZbdbDq2NFjb-f-QaM5aPJw_n9di4PjWcvWLVwAthgYMZjVqe80WzW2FaeZmSPe21W0qhPvJTz2JFozlPh_-TjuaRgGwqVn978eMw0Xw",
+    "cid": "8702694049901087486",
+    "fid": "0x8837ca6ec91164ad:0x78c62e2129428afe",
+    "placeId": "ChIJrWQRyW7KN4gR_opCKSEuxng"
+}

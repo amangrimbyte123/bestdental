@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Mountain View Dentistry",
+    "address": "42 Highland Rd, Bridgton, ME 04009",
+    "latitude": 44.0576836,
+    "longitude": -70.7134517,
+    "rating": 4.8,
+    "ratingCount": 262,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://mvdmaine.com/",
+    "phoneNumber": "(207) 647-3628",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://mvdmaine.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlv11DBZvU3DM5lOQ08XqyWd9PVW19KWmx6QN-wDUD5H9vV2i8ChimxtlPyPCLlepQAt45LY2keJDEjcpwUZ1SaWVsc09-XstTvx7iiPKCzhRpXv2QkAnLL9V1Ar9dW-rEeloFKUQ",
+    "cid": "7444289266742266747",
+    "fid": "0x4cb252e32849eafd:0x674f6da5856d0b7b",
+    "placeId": "ChIJ_epJKONSskwRewtthaVtT2c"
+}

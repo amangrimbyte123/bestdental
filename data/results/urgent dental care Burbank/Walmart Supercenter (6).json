@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "3132 College Dr, Baton Rouge, LA 70808",
+    "latitude": 30.4207057,
+    "longitude": -91.1426544,
+    "rating": 3.9,
+    "ratingCount": 5438,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1206-baton-rouge-la/?veh=seo_loc",
+    "phoneNumber": "(225) 952-9022",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaiJPqHXgTLCGN6GaZW4r1SMmlo92cdG8Mlv8Xmw_sxIxvM5tfnfRuDoANCcZrqT8PF7UMQxyuEzqzvZKyoFeimN7gidNloIZBsdTBGzeTWVIifR-lnTezq3KYXC6bRTvilg3B",
+    "cid": "16214587302387332158",
+    "fid": "0x8626a6af8a77a349:0xe105c93e325b343e",
+    "placeId": "ChIJSaN3iq-mJoYRPjRbMj7JBeE"
+}

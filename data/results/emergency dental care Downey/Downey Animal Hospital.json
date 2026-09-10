@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Downey Animal Hospital",
+    "address": "115 Downey Rd #9a, Guelph, ON N1C 1A2, Canada",
+    "latitude": 43.4995312,
+    "longitude": -80.2377662,
+    "rating": 4.8,
+    "ratingCount": 230,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet supply store",
+        "Veterinarian",
+        "Veterinary pharmacy"
+    ],
+    "website": "http://downeyanimalhospital.com/",
+    "phoneNumber": "+1 519-265-8387",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDBWV8uDZMbodff39E6Z9RmiVI0bx7_Msh7bX4ifW_62XFkGQq0sKMnSdRKbheCWSZEFJKWWmZjZl8g6TjCSYZjL7U54h9t6csKPkztQbOeZK02SJ6M4JphADN3Oex422bVfNB1w",
+    "cid": "9674906628464773255",
+    "fid": "0x882b851c7fde721f:0x86442c5198b70887",
+    "placeId": "ChIJH3LefxyFK4gRhwi3mFEsRIY"
+}

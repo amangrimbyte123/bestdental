@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "SmileCraft Dental",
+    "address": "15535 SW 120th St suite 5, Miami, FL 33196",
+    "latitude": 25.654973899999998,
+    "longitude": -80.44772379999999,
+    "rating": 4.9,
+    "ratingCount": 83,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://smilecraftdental.us/",
+    "phoneNumber": "(786) 929-0099",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "10 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://scheduling.simplifeye.co/#key=UL1nwU0R1PCKKSOZ4ooCT7npbGAbmGB&gaID=null",
+        "https://www.zocdoc.com/practice/smilecraft-dental-127460?LocIdent=308599&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_3AWLKLDZp0aUPNpZ2rvwSx-lo_ZRYw-c4k50e7zK1uETyKgR-entity&rwg_token=AE37R_gZn75AX-Kp_peR4ZrxRKi5QqO98bCb1OgMlY6OA0IHQLHFJrXL6dQ-KaAsqCnTtgx888u14hvkDItu5gIFmL9pk1x19lV5ZjkNsVyYsqvGRWNk5r4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-EUMmZHAZdi8KqD2PqD0nHBP3_0fqTCyUJK6q_eAFs2sxxPTK0YUGUKQNSGkW6-tvd8ccvxoYZgbiSuJFsi95hjui4YQRWcPaKDguu-6m7yM871kyU76fKnU_tb4FLLcjE1Ks",
+    "cid": "16741529799384896273",
+    "fid": "0x88d9c1a9e74ac92b:0xe855dca6f0f41311",
+    "placeId": "ChIJK8lK56nB2YgRERP08KbcVeg"
+}

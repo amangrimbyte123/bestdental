@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "MT Dental Partners",
+    "address": "2440 M St NW #601, Washington, DC 20037",
+    "latitude": 38.9050838,
+    "longitude": -77.0530101,
+    "rating": 5,
+    "ratingCount": 244,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://mtdentalpartners.com/",
+    "phoneNumber": "(202) 331-1554",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://mtdentalpartners.com/contact-us/",
+        "https://nexhealth.info/book/appt/MT_Dental_Partners?lid=107533&rwg_token=AE37R_iT30NbuOGF5Qxhndpaf3cF28oTe8UIqgDN8I1ZLbXCPxz0wCzljFVczvfuwDU_yrovyMIN2PSJPTmJIMg5G4EUPo-sCQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkepXfebAc0vSytaFkdnPV2e0q2wJfed7nrr3l0AFxes3YR5WnGX4WKa2ZkgRCtpkMV8zlapLjERieZO68GUtO5cKyBss1fl2F9GwjGoyULNe7n-X13hpqsuk98ptPhEmmk29DXusvnFM2u",
+    "cid": "7699914586784394191",
+    "fid": "0x89b7b7b44544b03b:0x6adb97855221ebcf",
+    "placeId": "ChIJO7BERbS3t4kRz-shUoWX22o"
+}

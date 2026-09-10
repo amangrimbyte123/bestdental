@@ -1,0 +1,35 @@
+{
+    "position": 14,
+    "title": "South Blvd Dentistry",
+    "address": "2400 South Blvd #201, Charlotte, NC 28203",
+    "latitude": 35.2043482,
+    "longitude": -80.8641667,
+    "rating": 4.7,
+    "ratingCount": 157,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://southblvddentistry.com/",
+    "phoneNumber": "(704) 980-0707",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/southblvd?rwg_token=AE37R_g3hsqotwSTyqdZeZ0DFkttaosovOPiy7M_ecuYDV7YfB8cqJW4bC1-EM0nVxbp3AMnaSFa2erXF-2H_oBAnuhgyBS4b05HFvk1KrlT8_jbLfbd4u4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk-SHekxQh63ozprIEAAhazLtmuHATN1qpkJYk3vG5IvoQJNwj_umkqViMQo4tfL403t1ZqkXRYT6qjbnSGy7saQdeOLtDK75W_e-r1GwlVoGbHwmDBOE6HEx-XIx-Tpjq4QnBwA",
+    "cid": "12354666040928746423",
+    "fid": "0x88569f71f355dfcf:0xab74974e7023bbb7",
+    "placeId": "ChIJz99V83GfVogRt7sjcE6XdKs"
+}

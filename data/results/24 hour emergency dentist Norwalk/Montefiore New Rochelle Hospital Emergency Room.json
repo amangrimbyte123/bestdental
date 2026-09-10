@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Montefiore New Rochelle Hospital Emergency Room",
+    "address": "16 Guion Pl, New Rochelle, NY 10801",
+    "latitude": 40.912993,
+    "longitude": -73.7874939,
+    "rating": 3,
+    "ratingCount": 48,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://montefiorenewrochelle.org/health-service/emergency-services",
+    "phoneNumber": "(914) 632-5000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7Om7iOL4c1sCuJyhg513m7et-AFEPJ-l3H82aw_7ll0lzW4Ojor0JfTcKEzjxhcKmUcnoCjVPTWO1Ftn33TcQr1xR2KC9omUlrLjvKylJGynDcUlkvsiszQ-GTIVLafxu5Y7HdwLQGD0",
+    "cid": "164037240164989464",
+    "fid": "0x89c28d9b86538b1f:0x246c70035f83a18",
+    "placeId": "ChIJH4tThpuNwokRGDr4NQDHRgI"
+}

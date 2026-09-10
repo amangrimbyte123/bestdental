@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Floridental Clinic",
+    "address": "9240 SW 72nd St Ste 115, Miami, FL 33173",
+    "latitude": 25.7012206,
+    "longitude": -80.3431636,
+    "rating": 4.7,
+    "ratingCount": 37,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental radiology",
+        "Emergency dental service"
+    ],
+    "website": "http://www.floridentalclinic.com/",
+    "phoneNumber": "(305) 595-0557",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_5QWGXlfG-Gb27-yzNc19tN1iil8CqG8onuf_uspuiJX1uwgYn6jCd4Asv0177CANQ8OYYJ71zB9aSmH-PiVTD-_cPXwDZP1OzZjbyvbXy08D6ghE6PIv4sBy_DPfVHwp88NOMQ",
+    "cid": "1349784738409450356",
+    "fid": "0x88d9c7e7aedd219f:0x12bb661170238b74",
+    "placeId": "ChIJnyHdrufH2YgRdIsjcBFmuxI"
+}

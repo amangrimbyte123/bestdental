@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Scottsdale Animal Clinic",
+    "address": "8528 S Cicero Ave, Burbank, IL 60459",
+    "latitude": 41.736961699999995,
+    "longitude": -87.7414623,
+    "rating": 4.8,
+    "ratingCount": 440,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.scottsdaleanimalclinic.com/",
+    "phoneNumber": "(708) 636-0303",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHLdSLgODLR9DgrELrJ1x9AFrvwchRaeor5OWYB0El5KA1jS1qRQeQFPGyGMDVejF3X_oHozAPtvcsM79SIZoEU3aMjvIBgE3jPl5D67arGhINPOpf9DKaTr5RPrBETsQTCUyPng",
+    "cid": "1391662864211583561",
+    "fid": "0x880e3081e267b24f:0x13502e006c6f2249",
+    "placeId": "ChIJT7Jn4oEwDogRSSJvbAAuUBM"
+}

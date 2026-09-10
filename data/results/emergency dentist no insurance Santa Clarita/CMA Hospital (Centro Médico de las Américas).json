@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "CMA Hospital (Centro Médico de las Américas)",
+    "address": "Calle 54 365, Zona Paseo Montejo, Centro, 97000 Mérida, Yuc., Mexico",
+    "latitude": 20.984146199999998,
+    "longitude": -89.6160661,
+    "rating": 3.9,
+    "ratingCount": 243,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Doctor",
+        "Private hospital"
+    ],
+    "website": "http://www.cmahospital.mx/",
+    "phoneNumber": "+52 999 926 2111",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLBMaMD2eH4JMvjdJCa9eZPmnStJdqAKFKBixjbeScto3cucb6jeio5_ZjTQI7V2FyF4XEoCTFv226DWRraKUnDnPi-Iar3KFL98aVi2Ct1EYKbaX3fji76hCy4LDX19kbg4o",
+    "cid": "964534224785920539",
+    "fid": "0x8f56715acbab26cb:0xd62b6c46212521b",
+    "placeId": "ChIJyyary1pxVo8RG1ISYsS2Yg0"
+}

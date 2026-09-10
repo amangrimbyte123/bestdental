@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Iowa Wisdom Teeth",
+    "address": "3170 E 53rd St, Davenport, IA 52807",
+    "latitude": 41.575734499999996,
+    "longitude": -90.5273179,
+    "rating": 5,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Surgical center"
+    ],
+    "website": "https://www.iowawisdomteeth.com/",
+    "phoneNumber": "(515) 686-8200",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKEjWlO5f9iJkgQ9f-Ok2xONt1cptO2JSjHidTiUbUCLTkCS2Qkety51pyqZOT2QcuFvl9bKjuJDKDdzdQZCDai9vjeCOOryE-jQzw6ep2nqb874v08Wad9nUJU94VIWkyr1c",
+    "cid": "14970262272283360113",
+    "fid": "0x87e23537217e3467:0xcfc10e3885e1bb71",
+    "placeId": "ChIJZzR-ITc14ocRcbvhhTgOwc8"
+}

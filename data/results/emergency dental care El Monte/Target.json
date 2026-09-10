@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "495 Haggerty Rd, Walled Lake, MI 48390",
+    "latitude": 42.534096999999996,
+    "longitude": -83.4418602,
+    "rating": 4.1,
+    "ratingCount": 673,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/commerce-township/896",
+    "phoneNumber": "(248) 960-7900",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlOKec1JXzQ4g5s0hz0GkMZl0z4FGt7m2lOLTGu5U-6bJxSJ-wbgg3cpl2q7GFwyFhoPa1iV0fG0nVe6YbVCPpjrQJ-jxHBfeSTF9l4rX8Nve868zXBXT23goxDljpgur7ufpI",
+    "cid": "438366250939116390",
+    "fid": "0x8824a5422fd3da73:0x61563c85cbeeb66",
+    "placeId": "ChIJc9rTL0KlJIgRZuu-XMhjFQY"
+}

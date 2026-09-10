@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Stowe Dental Associates",
+    "address": "32 Mountain Rd, Stowe, VT 05672",
+    "latitude": 44.465632,
+    "longitude": -72.68729499999999,
+    "rating": 5,
+    "ratingCount": 95,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://stowedentalassociates.com/",
+    "phoneNumber": "(802) 253-7932",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CzA5uI2vcGCo6AHK486cZA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=66.721275&pitch=0&thumbfov=100",
+    "cid": "3177019696669217158",
+    "fid": "0x4cb59655c0db0a85:0x2c170a94e0635186",
+    "placeId": "ChIJhQrbwFWWtUwRhlFj4JQKFyw"
+}

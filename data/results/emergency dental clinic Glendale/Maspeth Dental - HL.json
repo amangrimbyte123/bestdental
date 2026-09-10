@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Maspeth Dental - HL",
+    "address": "66-62 Grand Ave, Maspeth, NY 11378",
+    "latitude": 40.724937,
+    "longitude": -73.8966521,
+    "rating": 4.4,
+    "ratingCount": 157,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://maspethsmiledoc.com/",
+    "phoneNumber": "(718) 779-9000",
+    "openingHours": {
+        "Tuesday": "10 AM–7:30 PM",
+        "Wednesday": "10 AM–2 PM",
+        "Thursday": "10 AM–7:30 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–2 PM",
+        "Monday": "10 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://maspethsmiledoc.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7hW6Z88lg4-sN06gblP_TI6P9tHx5HHtL-cPdXbvRUeEVuufzCyTQ75cy__vP5llX4gDppxDNdXY3qpqHpwd_EL6bHGmzKvRkslPuqCsjMVT7mQB6Djrov0IMPfhbFeJ22wY25Q",
+    "cid": "5509505501914939003",
+    "fid": "0x89c25ff604b94a71:0x4c75b21039b33e7b",
+    "placeId": "ChIJcUq5BPZfwokRez6zORCydUw"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 11,
+    "title": "Van Buren County Hospital",
+    "address": "304 Franklin St, Keosauqua, IA 52565",
+    "latitude": 40.7368525,
+    "longitude": -91.95828499999999,
+    "rating": 4.4,
+    "ratingCount": 24,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Anesthesiologist",
+        "Audiologist",
+        "Cardiologist",
+        "Emergency care physician",
+        "Home health care service",
+        "Hospital department",
+        "Orthopedic surgeon",
+        "Pain management physician",
+        "Pulmonologist",
+        "Rheumatologist",
+        "Urologist"
+    ],
+    "website": "https://vbch.org/",
+    "phoneNumber": "(319) 293-3171",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl03baVaaOOGF35F0zQ2CYBjs_UdtwvLD9Q7DjcDE449S8M18hvrHIRSGmVxgvwAwJp_BHiS_ljlZasGgSpbaTjL4IYnze05d64gc6oYZvS7KPjYAGIol5StZdiu_rPRbtdpSBv",
+    "cid": "4279625437916274672",
+    "fid": "0x87e651ad91b28feb:0x3b6448a94eb99ff0",
+    "placeId": "ChIJ64-yka1R5ocR8J-5TqlIZDs"
+}

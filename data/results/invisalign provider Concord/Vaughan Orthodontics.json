@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Vaughan Orthodontics",
+    "address": "1611 Rutherford Rd #5, Vaughan, ON L4K 0C6, Canada",
+    "latitude": 43.842234,
+    "longitude": -79.483701,
+    "rating": 4.8,
+    "ratingCount": 125,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Health consultant"
+    ],
+    "website": "http://www.vaughanortho.com/",
+    "phoneNumber": "+1 905-303-7788",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "8:10 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1-imA9ETyIidC__CShts3famCttuBy3vXa-GzGdLG1dVhmcNnpGXhLc7nYHgyGN5petp6jRqqXTo8xFT8VSehP3h8siS29gNUoYbVfJFKKnhr2lU1yfxs529VtQc_hBFMN8s",
+    "cid": "11272278588695705397",
+    "fid": "0x882b294dc7e89b07:0x9c6f2da74072f735",
+    "placeId": "ChIJB5vox00pK4gRNfdyQKctb5w"
+}

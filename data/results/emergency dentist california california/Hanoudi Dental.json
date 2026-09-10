@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Hanoudi Dental",
+    "address": "1701 Simcoe St N, Oshawa, ON L1G 4Y1, Canada",
+    "latitude": 43.9412277,
+    "longitude": -78.8858719,
+    "rating": 4.8,
+    "ratingCount": 78,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.hanoudidental.ca/",
+    "phoneNumber": "+1 905-723-2282",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0G5WM9K5grZr27VoB0VNsldYxqlQEa6jaI71jQe8uZ94-FlNLEnpzjmkMOfzdBn9T1YnAUweuAep-VTtGsxCi1hImBlW_aKsta3oNUOQiUxR1DroUUHW2c7so1R5zDMrPDco",
+    "cid": "12384256110867105486",
+    "fid": "0x89d51cfd0cfbf677:0xabddb75177b1c6ce",
+    "placeId": "ChIJd_b7DP0c1YkRzsaxd1G33as"
+}

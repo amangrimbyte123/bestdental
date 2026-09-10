@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Southgate Dental Care",
+    "address": "1811 Crain Hwy S # A, Glen Burnie, MD 21061",
+    "latitude": 39.1412336,
+    "longitude": -76.631608,
+    "rating": 4.1,
+    "ratingCount": 137,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.southgatedental.com/",
+    "phoneNumber": "(410) 760-4455",
+    "openingHours": {
+        "Tuesday": "8 AM–7:30 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm66MTJbSfXw2n63Nf9r2_u7dyCgPMnTpwg6INxPJXgNwMMs6eVjWdWvX8U7V0Lr6vjpEEslu03pITn59CFtScQLAj03YzGx5GpM2AthpqBotoBvX9m4Ku23BGWrSNLxXDtYs4e",
+    "cid": "15776719262834507527",
+    "fid": "0x89b7fcb73ab5c41f:0xdaf22a94b6503f07",
+    "placeId": "ChIJH8S1Orf8t4kRBz9QtpQq8to"
+}

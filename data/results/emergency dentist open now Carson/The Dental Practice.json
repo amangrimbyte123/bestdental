@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "The Dental Practice",
+    "address": "1919 1st Ave E, Newton, IA 50208",
+    "latitude": 41.698678799999996,
+    "longitude": -93.0275735,
+    "rating": 4.9,
+    "ratingCount": 177,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://thedentalpractice.net/",
+    "phoneNumber": "(641) 792-2780",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5:30 PM",
+        "Wednesday": "7:30 AM–5:30 PM",
+        "Thursday": "7:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBHF-eOhORPI6ZJp1phSHTL7hGkIY0r_VckmVgQewBva0IABzdMYljYip-zPs5XXimb7VrHNJbg-l_eTjhXl93I9-h8f77kwDfgfecDo72MctZC1HvwgZAPxC6ARJMQdhpkfqU",
+    "cid": "9466925583428058929",
+    "fid": "0x87ef1cde1b292a1f:0x836146a903497f31",
+    "placeId": "ChIJHyopG94c74cRMX9JA6lGYYM"
+}

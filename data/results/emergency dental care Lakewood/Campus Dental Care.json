@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Campus Dental Care",
+    "address": "515 E Grand River Ave Ste i, East Lansing, MI 48823",
+    "latitude": 42.7339792,
+    "longitude": -84.4778317,
+    "rating": 4.8,
+    "ratingCount": 280,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.campus-dental.com/",
+    "phoneNumber": "(517) 977-0184",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltrEuK5gzibey-uqvShLl97NXLvlDW0LY48Djf-L6jtckuTj2zRQdH5U__RT6C2eEYFUnPW0MYfwIcJ-Zx20IP49-aXPthM4NeLdH1vCunccAZ0XTaiwj9icbyCCVXMIuHB48",
+    "cid": "8705363243426260111",
+    "fid": "0x8822e99dd03bf2b3:0x78cfa9bf352a248f",
+    "placeId": "ChIJs_I70J3pIogRjyQqNb-pz3g"
+}

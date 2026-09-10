@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "John D Ritter",
+    "address": "802 Bestgate Rd Ste C, Annapolis, MD 21401",
+    "latitude": 38.9949039,
+    "longitude": -76.5363141,
+    "rating": 5,
+    "ratingCount": 474,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://johndritter.com/",
+    "phoneNumber": "(410) 267-7901",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmDIk-_Ob75BC8V67W-kDjiCmq9wqrllwkw67_PEfA4672JXsbQMaPh_gPnU-wHnUQmv-nBwppdEdJVeTuXfo0IbHA-f51YwgpPyrkUsZ4oUB_WK2z8qe9OaIPSg2m7X7ydcxOQXQ",
+    "cid": "6281091575891596422",
+    "fid": "0x89b7f6ffd92780ed:0x572aeb8276b79486",
+    "placeId": "ChIJ7YAn2f_2t4kRhpS3doLrKlc"
+}

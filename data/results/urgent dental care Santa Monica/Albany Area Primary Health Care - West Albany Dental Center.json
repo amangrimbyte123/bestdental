@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Albany Area Primary Health Care - West Albany Dental Center",
+    "address": "1412 W Oakridge Dr, Albany, GA 31707",
+    "latitude": 31.5486564,
+    "longitude": -84.1899352,
+    "rating": 2.8,
+    "ratingCount": 84,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.aaphc.org/",
+    "phoneNumber": "(229) 435-2424",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fZHr0txIERpr94QSOi1XSw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=79.68562&pitch=0&thumbfov=100",
+    "cid": "14531074649558269149",
+    "fid": "0x88f27ed3ef27e21b:0xc9a8bf67a39abcdd",
+    "placeId": "ChIJG-In79N-8ogR3byao2e_qMk"
+}

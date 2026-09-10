@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "3305 C. Baramaya Suite 100, Ponce, 00728, Puerto Rico",
+    "latitude": 17.9973605,
+    "longitude": -66.642578,
+    "rating": 4.4,
+    "ratingCount": 12614,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2026-ponce-pr?veh=seo_loc",
+    "phoneNumber": "+1 787-709-4026",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5sDod9Tgb8N3o5W5M2rFvIpD2LVlyBCX8rUerroJy7h_lVtyECvL8ri_1xed8qSCiGvq7Hrs-YGgjTiKhmEUQCjKgw-vLzuSlXOL_GhUPyXOwF6QkcYPXoG9QE1llyIuH9_rL",
+    "cid": "5138160248493707825",
+    "fid": "0x8c1d2a21635db759:0x474e6985da801231",
+    "placeId": "ChIJWbddYyEqHYwRMRKA2oVpTkc"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Matthew McRae, D.M.D",
+    "address": "995 Baxter St, Athens, GA 30606",
+    "latitude": 33.9480627,
+    "longitude": -83.39117879999999,
+    "rating": 4.3,
+    "ratingCount": 17,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.drmcrae.com/",
+    "phoneNumber": "(706) 546-8480",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/dentist/matthew-mcrae-dmd-magd-317448?LocIdent=144538&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pr_9IhmPIQILkqImXEmn_yCRB-lo_YNFEaqy__kGZ7992FWEmNh-entity&rwg_token=AE37R_hxbJlKg9kcJHc60I-ZBCkdse5_h7BpZjODyRmrdvNsu8x_hzuN1otTWTAGS81rAbkLKRDlK7LCnf1LD2tAC02QrfcdUhcnuk2z5ieLWh8poIGiwxk%3D",
+        "https://patients.doctor.com/directAppointment?partner=google&provider=285749"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQTTSyK2OILDqONDDJZt4doJxdS2yjBIZrsaSx-MjHRfpPjKPa7Xed5zIgNCY0ZUpBsSmdjYlYDY6CtPcggtPiROW_MwAhaT57pUGmjIEwKTkcnzGK6Nr8xeyC0pxpvv4pz1VjDA",
+    "cid": "3424564001376210478",
+    "fid": "0x88f66d95d9224daf:0x2f867ed0ac9e8e2e",
+    "placeId": "ChIJr00i2ZVt9ogRLo6erNB-hi8"
+}

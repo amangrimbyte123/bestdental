@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Chestnut Hill Smiles",
+    "address": "9 E Highland Ave, Philadelphia, PA 19118",
+    "latitude": 40.0766341,
+    "longitude": -75.2061446,
+    "rating": 4.8,
+    "ratingCount": 414,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.chestnuthillsmile.com/",
+    "phoneNumber": "(215) 247-4660",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnx4Y-uhCcd0_LAlB4_4DofouRQBf8U0ra624iX9XykZx9CYY8z-j8L1Hu23FPdNX1nQNHz_pE2zntRlatcpinDHYTEtTcRopsFp0N7idL_s8ahdZoGoiCS1VcLaruqgjEpbDrjqw",
+    "cid": "18238927991138309593",
+    "fid": "0x89c6b979925f1a8b:0xfd1db05fbbba55d9",
+    "placeId": "ChIJixpfknm5xokR2VW6u1-wHf0"
+}

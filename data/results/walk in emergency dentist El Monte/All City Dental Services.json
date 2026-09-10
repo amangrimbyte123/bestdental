@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "All City Dental Services",
+    "address": "639 Mt Prospect Ave, Newark, NJ 07104",
+    "latitude": 40.7738253,
+    "longitude": -74.16631199999999,
+    "rating": 4.1,
+    "ratingCount": 401,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.allcitydental.net/",
+    "phoneNumber": "(973) 481-3900",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dentrix.3pointdata.com/soe/new/All+City+Dental+Services?pid=42119"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlV9fUBIupLzuySnDmKzHWU9OwSlZ-qMNZXYZm793z0qAvO1Kn570B4tZ9vSXvgFyp47jG7nOtZC0JOr1xYFm8PqT-mlRlZdblaY1vTOUmouSTW8yp3kujMMH46Doldw0FN23Uh",
+    "cid": "10452960054920110562",
+    "fid": "0x89c25456bab2d66b:0x91105fc9acdc61e2",
+    "placeId": "ChIJa9ayulZUwokR4mHcrMlfEJE"
+}

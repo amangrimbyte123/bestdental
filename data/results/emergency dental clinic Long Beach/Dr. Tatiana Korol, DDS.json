@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Dr. Tatiana Korol, DDS",
+    "address": "3049 Ocean Pkwy #301, Brooklyn, NY 11235",
+    "latitude": 40.5766177,
+    "longitude": -73.967851,
+    "rating": 3.9,
+    "ratingCount": 259,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 333-1144",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–8 PM",
+        "Friday": "10 AM–8 PM",
+        "Saturday": "10 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmssWm-CDwOEbIkXBDLT-Ww2a-GnFgggM4hVnDQv7nWrIifmQMDcuWmwcZI-ZfK_h3mbQv2xtU-ueYxmS3IUv32Nebn7EZknWashO2wgyCg_GaoJsjIC0CiADY4RhCMTKH_4JmGqA",
+    "cid": "2318370045041011960",
+    "fid": "0x89c24447062e255b:0x202c8145d0936cf8",
+    "placeId": "ChIJWyUuBkdEwokR-GyT0EWBLCA"
+}

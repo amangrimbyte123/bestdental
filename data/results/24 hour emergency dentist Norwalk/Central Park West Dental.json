@@ -1,0 +1,34 @@
+{
+    "position": 8,
+    "title": "Central Park West Dental",
+    "address": "101 Central Prk W Ste 1D, New York, NY 10023",
+    "latitude": 40.7754152,
+    "longitude": -73.97692909999999,
+    "rating": 5,
+    "ratingCount": 283,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.centralparkwestdental.com/",
+    "phoneNumber": "(212) 877-0405",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "8:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.centralparkwestdental.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnK7ErB_NSkCHrc3Kf1UmDTRMOBqNTTGdywg2tWbbbt2lf5nSBSVHn6GT1LeF-OeWMqG4n72WaM3Q_bwEiepcMM7f4VyeJTYZvBJBpE9CwjyTaGBYgtWfdqSODc6oZ5uDqSCTJugw",
+    "cid": "13737504936754869816",
+    "fid": "0x89c2588c9f3c6df3:0xbea56bf49f72f638",
+    "placeId": "ChIJ8208n4xYwokROPZyn_Rrpb4"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Ark Dental",
+    "address": "495 Connecticut Ave, Norwalk, CT 06854",
+    "latitude": 41.098131599999995,
+    "longitude": -73.44340059999999,
+    "rating": 5,
+    "ratingCount": 117,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.arkdentalct.com/",
+    "phoneNumber": "(203) 838-3321",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "12–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_yrt00O4jnpvFsgaDV1Sad0XXzh0A8XcFKAGQnzxfDRBCrHPvAJccOUP6zbpDBV3h4kWxzVHXJvlSbHEthOhjSYlObvMYSs9YOx4Jkn7aE_weoBnpNM93vFoPqm8PrlYS7w",
+    "cid": "14383248759447875151",
+    "fid": "0x89e81f93cc907ab7:0xc79b908a7ef7ee4f",
+    "placeId": "ChIJt3qQzJMf6IkRT-73foqQm8c"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "New York Dental Health, PC.",
+    "address": "2015 Grand Concourse, Bronx, NY 10453",
+    "latitude": 40.8519247,
+    "longitude": -73.9045328,
+    "rating": 1.7,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Store"
+    ],
+    "website": "http://newyorkdentalhealth.com/",
+    "phoneNumber": "(917) 801-4777",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=L3HfDODz7DngVVCIX3YQMg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=295.38968&pitch=0&thumbfov=100",
+    "cid": "16283463233993505161",
+    "fid": "0x89c2f46e3c755c93:0xe1fa7b89af50f989",
+    "placeId": "ChIJk1x1PG70wokRiflQr4l7-uE"
+}

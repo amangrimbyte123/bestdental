@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Chester Woods Family Dentistry",
+    "address": "385 Rte 24 Suite 1D, Chester, NJ 07930",
+    "latitude": 40.780844099999996,
+    "longitude": -74.6684138,
+    "rating": 5,
+    "ratingCount": 70,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://chesterwoodsfamilydentistry.com/",
+    "phoneNumber": "(908) 888-3104",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlVFwQcXNFSoQa_Y3LwzA3hKoDzAiblMRidWwDWJnVJthZgqW3lGS-lShF_paFVuQ2-jCvXkIZStSTFc35rMxNjeWe4tNDV7ZDNIveb-Jks5aBBxT4T5bnmfyURrhU2csxyqbE",
+    "cid": "4463811618254408359",
+    "fid": "0x89c399ac3157d463:0x3df2a5043a50caa7",
+    "placeId": "ChIJY9RXMayZw4kRp8pQOgSl8j0"
+}

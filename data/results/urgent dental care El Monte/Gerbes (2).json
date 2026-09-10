@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Gerbes",
+    "address": "2900 Paris Rd, Columbia, MO 65202",
+    "latitude": 38.9798245,
+    "longitude": -92.2933128,
+    "rating": 4.2,
+    "ratingCount": 1083,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Liquor store",
+        "Seafood market"
+    ],
+    "website": "https://www.gerbes.com/stores/grocery/mo/columbia/paris-road-gerbes/615/00125?cid=loc_61500125_gmb",
+    "phoneNumber": "(573) 474-1427",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmOAtL91US29GfslzKDinjVzJNjCS8sDYvn-_0w8tOf1UzJNloGpdU4_SQZv_dvCQhzbZie3EcEYhFzF_Os3MMVsSrSUAdLF50iQd-b0f83mbMVqg9Fd-XJAcp41W4KQqVvP4gPQ",
+    "cid": "12614950563524239769",
+    "fid": "0x87dcc7e5bfe6fda1:0xaf114eb35df9e199",
+    "placeId": "ChIJof3mv-XH3IcRmeH5XbNOEa8"
+}

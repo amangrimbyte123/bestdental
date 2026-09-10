@@ -1,0 +1,41 @@
+{
+    "position": 11,
+    "title": "Park Avenue Smiles",
+    "address": "169 Park Ave, Yonkers, NY 10703",
+    "latitude": 40.945884799999995,
+    "longitude": -73.89066729999999,
+    "rating": 4.6,
+    "ratingCount": 1841,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.yonkersdentalspa.com/",
+    "phoneNumber": "(914) 965-3864",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/park_avenue_smiles",
+        "https://www.yonkersdentalspa.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqXgMG_6pfWdAL_Ld6TjwhwXsQ-nuGwdg40BZfYjdLH2kFXrSuBA5UwEPs6K-FyN8iqIIHK105g--7STXZwPx8YZf6SJcM8FETFiQ7_cBmiW4RHUEoEgRA5umBjViN4bWrI9pl",
+    "cid": "16336131400850386809",
+    "fid": "0x89c2ed82613efb01:0xe2b598f4dfcaaf79",
+    "placeId": "ChIJAfs-YYLtwokRea_K3_SYteI"
+}

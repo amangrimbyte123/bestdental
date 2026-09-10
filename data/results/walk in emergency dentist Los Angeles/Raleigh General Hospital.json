@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Raleigh General Hospital",
+    "address": "1710 Harper Rd, Beckley, WV 25801",
+    "latitude": 37.787635,
+    "longitude": -81.20178969999999,
+    "rating": 3,
+    "ratingCount": 555,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "https://www.raleighgeneral.com/",
+    "phoneNumber": "(304) 256-4100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwZ4PLlfev1SU_i2BQZdk3XpWviRgaDWEDE2oZa6fOVWWBuKhG4GuAhgiOvfbi9ccu4AdqCoUWr7XJ25IpDhMW4cSmgMBvfQIJZpOS34A3p_YjlzQDJ0pJWOCGww-fcmzRgcgD",
+    "cid": "10928686473512681687",
+    "fid": "0x884ef2f0b0202e3f:0x97aa7e71eb5700d7",
+    "placeId": "ChIJPy4gsPDyTogR1wBX63F-qpc"
+}

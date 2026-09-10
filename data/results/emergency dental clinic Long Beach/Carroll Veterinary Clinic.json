@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "Carroll Veterinary Clinic",
+    "address": "12 Healthy Trail, Hillsville, VA 24343",
+    "latitude": 36.7756853,
+    "longitude": -80.7099417,
+    "rating": 4.8,
+    "ratingCount": 544,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://carrollvet.com/?utm_source=gmb&utm_medium=organic",
+    "phoneNumber": "(276) 728-4841",
+    "openingHours": {
+        "Tuesday": "7:45 AM–6 PM",
+        "Wednesday": "7:45 AM–6 PM",
+        "Thursday": "7:45 AM–6 PM",
+        "Friday": "7:45 AM–5 PM",
+        "Saturday": "8:30 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.carrollvet.com/make-an-appointment?utm_source=gmb&utm_medium=organic&utm_campaign=appointment_link",
+        "https://us.vetstoria.com/booking/667dae5b0e1b1?r=8&rwg_token=AE37R_jJXnCnQizhL22ayKM3Wkic8GLqr9rsMeeIzMQ77WfmSH-mUVN8PpyfE7uant1ty6Al3_WmtKws6LRJECtfVABjVIjm1g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxGW8neNQCJFvR2PM-o616uDZBwcG12IFK2nwPjSg3VPgeaoi0DrZOnIiloXllcQ2VQiTcXPeWm5oOM7tSzTMm8taZ-1oVwHcHp0y-8wu-xS-6CmCEKpLJpVT9CvCVGBBipPdb8dtc7NI",
+    "cid": "13490092029290523576",
+    "fid": "0x88521cb2e4526f01:0xbb366f3a2130abb8",
+    "placeId": "ChIJAW9S5LIcUogRuKswITpvNrs"
+}

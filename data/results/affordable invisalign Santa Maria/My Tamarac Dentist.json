@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "My Tamarac Dentist",
+    "address": "7030 NW 57th St, Tamarac, FL 33319",
+    "latitude": 26.194395399999998,
+    "longitude": -80.24506989999999,
+    "rating": 5,
+    "ratingCount": 2310,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.mytamaracdentist.com/",
+    "phoneNumber": "(954) 724-8486",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "8:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1HAYnHDQgyi2OCNyMAYXdzmsWUYs9p9UiNAjs5IJ0s2XmU0PK1KgxfOpxCyPb3yqKj5Lk63C_R8A-yjykckJHbdQIPFMb_4Zi3CZ7j0Hs3S551kPm9Zou8NszaP6KGdhLpSuemA",
+    "cid": "10741344799897639596",
+    "fid": "0x88d905cffbe5a9f3:0x9510ec2f77e35aac",
+    "placeId": "ChIJ86nl-88F2YgRrFrjdy_sEJU"
+}

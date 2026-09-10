@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Burbank Family Dentistry",
+    "address": "5530 W 79th St, Burbank, IL 60459",
+    "latitude": 41.749161199999996,
+    "longitude": -87.7592592,
+    "rating": 4.8,
+    "ratingCount": 18,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.burbankfamilydentistryil.com/",
+    "phoneNumber": "(708) 424-2900",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–2 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SfWKJcTPChphYtrx8XyWxw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=109.4504&pitch=0&thumbfov=100",
+    "cid": "10383636916693037566",
+    "fid": "0x880e2e73af15fafd:0x901a16c2c81ef1fe",
+    "placeId": "ChIJ_foVr3MuDogR_vEeyMIWGpA"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Farmacia Santa Mónica",
+    "address": "Ruta Nacional Secundaria 250, Provincia de Alajuela, Pital, 21006, Costa Rica",
+    "latitude": 10.4483347,
+    "longitude": -84.2792331,
+    "rating": 4.5,
+    "ratingCount": 6,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy"
+    ],
+    "phoneNumber": "+506 2473 4110",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–7 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTT8ilvy8qsuwkN1TzWU3HT4H8Ld1BkD-85bfyHAYV_9hsKycOrZ_BTSk_9LudycOiMOZ3HBmd-KwnP0swyXmy9dgeELzH3V0CTErs3r4NuHiqdilMpaMDPnT_InF8WkCo1-1hBQ",
+    "cid": "5473760194734366269",
+    "fid": "0x8fa07dc764bd9d43:0x4bf6b3e558d09e3d",
+    "placeId": "ChIJQ529ZMd9oI8RPZ7QWOWz9ks"
+}

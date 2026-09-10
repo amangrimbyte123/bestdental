@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "JailTracker",
+    "address": "625 S L Rogers Wells Blvd #176, Glasgow, KY 42141",
+    "latitude": 36.9835005,
+    "longitude": -85.9299139,
+    "rating": 4.7,
+    "ratingCount": 3,
+    "type": "Software company",
+    "types": [
+        "Software company"
+    ],
+    "website": "http://www.jailtracker.com/",
+    "phoneNumber": "(800) 768-3911",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GUhuHZbtuqVUFArbrAoO7Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=91.3212&pitch=0&thumbfov=100",
+    "cid": "9779931369964850804",
+    "fid": "0x88663dbab0bd41cf:0x87b94bc3c2744e74",
+    "placeId": "ChIJz0G9sLo9ZogRdE50wsNLuYc"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart",
+    "address": "11930 Acton Ln, Waldorf, MD 20601",
+    "latitude": 38.6393093,
+    "longitude": -76.8949749,
+    "rating": 3.9,
+    "ratingCount": 5317,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1717-waldorf-md?veh=seo_loc",
+    "phoneNumber": "(301) 705-7070",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQBSzX3981TRz6Qs3FQ_IRZ1tS1BfQ5VJ3mTiyPCbwSaJHfUe8EG9ehqZ6pk6PnErzkDbpEQ3v-21sjPG4yrhMOs7oRUfNQ2SQtMGwJRIWFqpOVg_5Nid-kCAuW3t5RpzPNTIIFA",
+    "cid": "7858766141677846106",
+    "fid": "0x89b7a13e0adec279:0x6d0ff22b17933e5a",
+    "placeId": "ChIJecLeCj6ht4kRWj6TFyvyD20"
+}

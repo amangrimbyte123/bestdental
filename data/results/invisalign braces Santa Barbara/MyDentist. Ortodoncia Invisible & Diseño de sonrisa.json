@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "MyDentist. Ortodoncia Invisible & Diseño de sonrisa",
+    "address": "Santa Ana Medical Center, Cl. 119 #7 14 Consultorio 524, Usaquén, Bogotá, Colombia",
+    "latitude": 4.6963528,
+    "longitude": -74.03219399999999,
+    "rating": 5,
+    "ratingCount": 154,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental clinic"
+    ],
+    "website": "https://mydentist.com.co/",
+    "phoneNumber": "+57 321 2315561",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=573212315561",
+        "https://ff.healthatom.io/JHGqEi"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlOY3m52uu-dNA9PwDhQLZiYOPw6cNkxTZGuWkHr1L_oclUsXTnYwS4VklPDo78AKLIjD2b_VUpJDHtQofT-mGLqZhKszUOqknp9bkpGYX4lK7WUNb-D8YHwYfw9GkWBjZI93tlOQ",
+    "cid": "14501948569698436263",
+    "fid": "0x8e3f9ab1048f18c9:0xc9414563b7dc04a7",
+    "placeId": "ChIJyRiPBLGaP44RpwTct2NFQck"
+}

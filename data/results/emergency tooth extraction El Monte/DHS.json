@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "DHS",
+    "address": "700 Main St, Little Rock, AR 72201",
+    "latitude": 34.7418348,
+    "longitude": -92.2718874,
+    "rating": 2.5,
+    "ratingCount": 62,
+    "type": "Government office",
+    "types": [
+        "Government office"
+    ],
+    "website": "http://humanservices.arkansas.gov/",
+    "phoneNumber": "(501) 682-1001",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVUwBmp6BDZqxrpVsOKWS-olvdg8FpQfvwFpDmYSmZixF6CzCYWzUAGnw6UFgqRnMOh3T3bk9MlwY_-R3tPfxKzJLJzwZniwG3dvQrTunB6E92JX3yjuhAVlwnnKmlwiiouItx8A",
+    "cid": "1805991778241064705",
+    "fid": "0x87d2bb7a9f0199f7:0x19102bf42955af01",
+    "placeId": "ChIJ95kBn3q70ocRAa9VKfQrEBk"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "1303 S Main St, Sikeston, MO 63801",
+    "latitude": 36.856936999999995,
+    "longitude": -89.58600919999999,
+    "rating": 4,
+    "ratingCount": 3779,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/9-sikeston-mo/?veh=seo_loc",
+    "phoneNumber": "(573) 472-3020",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9tz8_AkwV4L4jfeRPivmM5Ts0Qzce__jCBiZ5pSv8ACwLSUaXaRckM3Tl1UinUk6d6_LwXMP0pKB9ilopxAr9tDBHg3bUfrsnppOh0wvDxa06ouaaHEx8ufV3pd3mcRWXGfUtCA",
+    "cid": "3703747108218430407",
+    "fid": "0x887846f199dae92b:0x33665a5f233d63c7",
+    "placeId": "ChIJK-namfFGeIgRx2M9I19aZjM"
+}

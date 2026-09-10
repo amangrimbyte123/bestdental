@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Craig Downer DDS PLC",
+    "address": "601 N Main St, Mt Pleasant, MI 48858",
+    "latitude": 43.6091124,
+    "longitude": -84.777064,
+    "rating": 4.9,
+    "ratingCount": 288,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.craigdownerdds.com/",
+    "phoneNumber": "(989) 773-7232",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmr2UbEZz1eqeHJ3dNiEw9r3KqiRE7dHirR48f0LIgSroiYdvUO5-yer8CEEprjgB-riv4dOev5c3zXEvo4jSal_H5jnZOcrYOE1804tfLPLaGeLDADqt9hOkBPzSx3SpR3wddF",
+    "cid": "9232552183711830658",
+    "fid": "0x8822032fcc45b645:0x80209d4b80669282",
+    "placeId": "ChIJRbZFzC8DIogRgpJmgEudIIA"
+}

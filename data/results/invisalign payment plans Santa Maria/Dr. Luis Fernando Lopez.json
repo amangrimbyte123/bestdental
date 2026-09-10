@@ -1,0 +1,32 @@
+{
+    "position": 18,
+    "title": "Dr. Luis Fernando Lopez",
+    "address": "Cra 43A #18 Sur-135, of 617. Sao Paulo plaza, Medellín, Antioquia, Colombia",
+    "latitude": 6.1853218,
+    "longitude": -75.5791315,
+    "rating": 5,
+    "ratingCount": 115,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Endodontist"
+    ],
+    "website": "http://www.drluisflopez.com/",
+    "phoneNumber": "+57 312 2469942",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://www.drluisflopez.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfi3ussDB4ljnICaeZxQnOIO6ZlXfXSnsjtDoR8ALxh67Ug-1HU-brCHZ6DaF5pKo-_Wg7SeRn-uPzGM9Wo10oWaRFPoitk4CcextiucL8LzyaYi9B-b14O8nY_lI88rgXjrWj",
+    "cid": "13071528163492637945",
+    "fid": "0x8e46825e12a96385:0xb567659bd87e2cf9",
+    "placeId": "ChIJhWOpEl6CRo4R-Sx-2JtlZ7U"
+}

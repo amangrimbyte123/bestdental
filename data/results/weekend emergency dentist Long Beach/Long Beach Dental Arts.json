@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Long Beach Dental Arts",
+    "address": "307 Magnolia Blvd, Long Beach, NY 11561",
+    "latitude": 40.587888899999996,
+    "longitude": -73.670137,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://longbeachdentalartspc.com/",
+    "phoneNumber": "(516) 431-5858",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "7 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://longbeachdentalartspc.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJpPbHN2KhLZAieKdXwXBexrJw_6Coql15pygfMXCmNsE_t41rGZU5X1KJ3Jj6PED2vmc8JyLhZx-9IoiHLTVfb6rPIwONtwn-RwFNXNh9-SxATdiP5YbS_x9NPDFyxXXTR7MVkQ",
+    "cid": "14405707096085763937",
+    "fid": "0x89c26ff695fa3cd7:0xc7eb5a4778841761",
+    "placeId": "ChIJ1zz6lfZvwokRYReEeEda68c"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "BirchPointDental.",
+    "address": "10317 N Greenwood Ln, Hayward, WI 54843",
+    "latitude": 46.0056918,
+    "longitude": -91.5067737,
+    "rating": 5,
+    "ratingCount": 232,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "phoneNumber": "(888) 217-5145",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4KtktprD8HNj33evZWa9SA&cb_client=search.gws-prod.gps&w=360&h=120&yaw=279.497&pitch=0&thumbfov=100",
+    "cid": "12279397853668445100",
+    "fid": "0x52ac16d7a41ff26f:0xaa692f49f39a0bac",
+    "placeId": "ChIJb_IfpNcWrFIRrAua80kvaao"
+}

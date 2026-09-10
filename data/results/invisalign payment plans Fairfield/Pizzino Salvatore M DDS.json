@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Pizzino Salvatore M DDS",
+    "address": "10 John St, Southport, CT 06890",
+    "latitude": 41.1378658,
+    "longitude": -73.28663379999999,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://southportfamilydental.com/",
+    "phoneNumber": "(203) 255-5142",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=04JebPzyjGVFVxZjxDw4Wg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=249.2104&pitch=0&thumbfov=100",
+    "cid": "1462673966389106204",
+    "fid": "0x89e81a9af65454f5:0x144c76390cd5961c",
+    "placeId": "ChIJ9VRU9poa6IkRHJbVDDl2TBQ"
+}

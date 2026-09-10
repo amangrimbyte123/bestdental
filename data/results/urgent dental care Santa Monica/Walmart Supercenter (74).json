@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "200 Otis St, Northborough, MA 01532",
+    "latitude": 42.2851509,
+    "longitude": -71.6563963,
+    "rating": 4.1,
+    "ratingCount": 4275,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2158-northborough-ma/?veh=seo_loc",
+    "phoneNumber": "(508) 393-4385",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpHezsRI0Cg25Bg7eBCx581t1YGMws3S3cf2uGwS76h2fd6oc5eMOIC869ipXx4266gObS0PPuWwnXDlVfihWe7p4ep9ypo7-nSleTdio9qyzVQE41znk79YaBnjPQt5PXnjab",
+    "cid": "9405800480468418535",
+    "fid": "0x89e40a19c69958a5:0x82881db3f284bfe7",
+    "placeId": "ChIJpViZxhkK5IkR57-E8rMdiII"
+}

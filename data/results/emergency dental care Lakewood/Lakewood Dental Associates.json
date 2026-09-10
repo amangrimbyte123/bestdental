@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Lakewood Dental Associates",
+    "address": "15711 Madison Ave #104, Lakewood, OH 44107",
+    "latitude": 41.476827,
+    "longitude": -81.80787529999999,
+    "rating": 4.9,
+    "ratingCount": 667,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "http://www.lkwddental.com/",
+    "phoneNumber": "(216) 228-7950",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://lkwddental.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlATGsywDBBWz6nv0VOkoWbcciyndUHWK56GWNJyQZvkkvt7wm6uEbX3J_hAGg7JNMwuyYs0Mr_U6CEtyuWOl17WpkQAnsSk_5n1Q9nKmTpsJUt4-sZMWziif-3u7N1noc6ge57",
+    "cid": "12488132533395668213",
+    "fid": "0x8830f3ab65f244c5:0xad4ec25fc90c3cf5",
+    "placeId": "ChIJxUTyZavzMIgR9TwMyV_CTq0"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Smile-Savers Pediatric Dentistry",
+    "address": "2100 Bartow Ave, Bronx, NY 10475",
+    "latitude": 40.8681398,
+    "longitude": -73.8244287,
+    "rating": 4.7,
+    "ratingCount": 637,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.smilesaverskids.com/",
+    "phoneNumber": "(718) 708-6755",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=smilesavers&ln=1&rwg_token=AE37R_jT3tR18Frggk32dVBLaUogyK0fGiVb4C7Hc2qBrHcIEWPuTkP1idTK20H7UczglvFkxX3aHrkwOep02Io_4iZFszoISw%3D%3D#/select-reason",
+        "https://www.smilesaverspedo.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm72MRM0Ad6xNMxrVViOF2XsTxQbXoi1bwi6ix3-p8Mv-cUVKKQLgIrJb6WC2j7miHX_s3EsGNxNetEV5ivmupdPCxBUII5185m2OQcpI6-OHHsDJlrTGXiGg4KYVLoC-Z_a15r",
+    "cid": "10753962609802533052",
+    "fid": "0x89c28cb8ee0c77a9:0x953dc004451cd8bc",
+    "placeId": "ChIJqXcM7riMwokRvNgcRQTAPZU"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Dr. Lisa K. Wendling, DDS",
+    "address": "1100 S Linden Rd, Flint, MI 48532",
+    "latitude": 43.01417,
+    "longitude": -83.77346419999999,
+    "rating": 4.3,
+    "ratingCount": 7,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.wendlingortho.com/",
+    "phoneNumber": "(810) 733-3410",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fTWbKuoA0eUaJa8NPpJ5kQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=71.47557&pitch=0&thumbfov=100",
+    "cid": "3403148514045015291",
+    "fid": "0x88239d5aa32f7df3:0x2f3a698af98d34fb",
+    "placeId": "ChIJ830vo1qdI4gR-zSN-YppOi8"
+}

@@ -1,0 +1,23 @@
+{
+    "position": 18,
+    "title": "Great Smiles LLC",
+    "address": "2310 US-80, Jackson, MS 39204",
+    "latitude": 32.2907977,
+    "longitude": -90.22453949999999,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "cid": "13924945469279763781",
+    "fid": "0x862835ea8b8f3b37:0xc13f5820751afd45",
+    "placeId": "ChIJNzuPi-o1KIYRRf0adSBYP8E"
+}

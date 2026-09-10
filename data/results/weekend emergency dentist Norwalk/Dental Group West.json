@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Dental Group West",
+    "address": "5532 Central Ave, Toledo, OH 43615",
+    "latitude": 41.6770729,
+    "longitude": -83.6743734,
+    "rating": 4.6,
+    "ratingCount": 94,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentalgroupwest.com/",
+    "phoneNumber": "(419) 539-2168",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentalgroupwest.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZL72uidkl5yj_Yik_QsNOChSbJxLDTXUItpf99ySMHCeYF_34OXrnJoMuPh_iEgs2t3Ix5IbNd1-VzXsgUl7dic_I8fENYiNEBPoXGAz_waSOq6_qrbVmTsUxdrDzWu9NCi_l",
+    "cid": "15256546483225873205",
+    "fid": "0x883c7ea633e142f9:0xd3ba24319fe9cb35",
+    "placeId": "ChIJ-ULhM6Z-PIgRNcvpnzEkutM"
+}

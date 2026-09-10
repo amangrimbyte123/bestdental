@@ -1,0 +1,40 @@
+{
+    "position": 12,
+    "title": "Fairmont Dental Centre London",
+    "address": "613 Hamilton Rd, London, ON N5Z 1S8, Canada",
+    "latitude": 42.9799565,
+    "longitude": -81.2109961,
+    "rating": 4.9,
+    "ratingCount": 370,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.fairmontdental.ca/",
+    "phoneNumber": "+1 519-451-4490",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.fairmontdental.ca/contact/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnt-70kvNv3q0drsJ5M4cO3ny0DMUVowfGLddJkza9zyc7qsHwwCAP8tV1UioY388t2h3jgBMckGvV5ktu6fpi4RU7jRYb6IE2w3ONvfBV_axIWoxUA0HmwUl2TtPCMZbPB24pASlytCzM",
+    "cid": "14628759343153728992",
+    "fid": "0x882ef263069729af:0xcb03cb1db95acde0",
+    "placeId": "ChIJrymXBmPyLogR4M1auR3LA8s"
+}

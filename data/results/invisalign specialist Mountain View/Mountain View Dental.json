@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Mountain View Dental",
+    "address": "8 Clover Ln #2, Whitefield, NH 03598",
+    "latitude": 44.369349299999996,
+    "longitude": -71.616502,
+    "rating": 4.7,
+    "ratingCount": 118,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist"
+    ],
+    "website": "http://www.smilewise.net/",
+    "phoneNumber": "(603) 837-9342",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM",
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqxGiUoeG9XdDpueYWWcFpbRgt6hBF-o2cxs-4oWLiew3GhrQWSSLk-xR63FqyngUei_eSnXjWtd686066oKC48z_irzvQ8T5LH9P8Bf0v_87DN9bsniqUJELyG4jCWz5n2N8T4g",
+    "cid": "14163827579026413055",
+    "fid": "0x4cb4728fcf477f03:0xc4900623d3c015ff",
+    "placeId": "ChIJA39Hz49ytEwR_xXA0yMGkMQ"
+}

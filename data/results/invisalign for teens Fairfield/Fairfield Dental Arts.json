@@ -1,0 +1,35 @@
+{
+    "position": 19,
+    "title": "Fairfield Dental Arts",
+    "address": "320 Post Rd, Fairfield, CT 06824",
+    "latitude": 41.150830899999995,
+    "longitude": -73.2417638,
+    "rating": 5,
+    "ratingCount": 996,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://fairfielddentalarts.com/",
+    "phoneNumber": "(203) 254-3780",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://fairfielddentalarts.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVshd65p88iIbwq1SFTfGqd6yZ-fQV60tuPnwCaZFRvMcpEQmNNly0FcDQrggouEfVr8O6vqMHF1OXFmdM8wAcFkYclEe1AKxbRp4xBB5AsqyHbqI_UbeDocfB--sk7ixSatqWXg",
+    "cid": "488528109067266470",
+    "fid": "0x89e810253964a227:0x6c799ba13bf69a6",
+    "placeId": "ChIJJ6JkOSUQ6IkRpmm_E7qZxwY"
+}

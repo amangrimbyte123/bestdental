@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Value Vet Main St.",
+    "address": "938 Main St, Nashville, TN 37206",
+    "latitude": 36.176749199999996,
+    "longitude": -86.7543318,
+    "rating": 4.2,
+    "ratingCount": 360,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.valuevet.net/",
+    "phoneNumber": "(615) 244-3040",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl38olgZhV8SSIqeBz_GmTpdS07jJ-7revGCbl62Ek30nFwmXOjJPp3ySMp2mghNL7OKufRzMpUENwkbjkozQI5IDQpzX5qLMCKvHCTujGFAbcZ-bxaU3VcTb1pCGBb-7SiYAOYzA",
+    "cid": "6857812870105146192",
+    "fid": "0x886467ccd8552439:0x5f2bd8789ab82350",
+    "placeId": "ChIJOSRV2MxnZIgRUCO4mnjYK18"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Delmarva Dental Services",
+    "address": "1310 Belmont Ave Ste 301, Salisbury, MD 21804",
+    "latitude": 38.3693161,
+    "longitude": -75.5705576,
+    "rating": 4.8,
+    "ratingCount": 1043,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.delmarvadentalservices.com/",
+    "phoneNumber": "(410) 742-3000",
+    "openingHours": {
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "7:30 AM–8 PM",
+        "Thursday": "7:30 AM–8 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.delmarvadentalservices.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8TwtTwGu2ShKnIO6l_4V-x6MXpRkFYe7j_55WrffBzZBAIlslaKq6EhCFHMHeKDfbAJzGB_F9qIJIoYMGHXSS_LAwuG_SPvA1kGEIbLVCNd3ozWFXOxQ5tD8YHZvKzPWHgPQA",
+    "cid": "4698551200620199569",
+    "fid": "0x89b90308ee8cbf3f:0x41349b6c47f3be91",
+    "placeId": "ChIJP7-M7ggDuYkRkb7zR2ybNEE"
+}

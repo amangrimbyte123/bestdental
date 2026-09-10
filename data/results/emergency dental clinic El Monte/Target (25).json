@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "2155 Town Center Blvd, Orlando, FL 32837",
+    "latitude": 28.3698305,
+    "longitude": -81.4071999,
+    "rating": 4.2,
+    "ratingCount": 1643,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/hunters-creek/1790",
+    "phoneNumber": "(407) 251-5133",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNEf1fn31tohxG2l0X3jM1d_PdY_X_PyLvSOi2Wp-paQTgAC94qQSV7Gu-yi12b_9RHPKF63ZPE4b74WNYhyUh5kAvpx9Ma7RxS-JhXomrzvZmYvEiOHrZEayLDTujVEVo2qLO",
+    "cid": "13842581965640499795",
+    "fid": "0x88dd8717eb419db9:0xc01abaf4e43b0253",
+    "placeId": "ChIJuZ1B6xeH3YgRUwI75PS6GsA"
+}

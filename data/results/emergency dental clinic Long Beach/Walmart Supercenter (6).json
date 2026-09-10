@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "2628 S Main St, High Point, NC 27263",
+    "latitude": 35.925218199999996,
+    "longitude": -79.9890155,
+    "rating": 3.9,
+    "ratingCount": 4975,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1613-high-point-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 869-9633",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJAlxaJUYiprrOXg7--zNZ9EGhEvuOfr42hLfAQc5nrhviw3czieVU7sB3MSp-8cr5Y3YghNLinwmwaYOV0nvnTuIgJriQoXdm1f0MO0SZkis2V7b8cyDV1cbpj0RooRLwD_l7Hg",
+    "cid": "13295276785262166061",
+    "fid": "0x88530c1f71cc032f:0xb8824fcb780c802d",
+    "placeId": "ChIJLwPMcR8MU4gRLYAMeMtPgrg"
+}

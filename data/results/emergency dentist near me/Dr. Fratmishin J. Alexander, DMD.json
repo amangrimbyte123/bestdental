@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Dr. Fratmishin J. Alexander, DMD",
+    "address": "6408 N California Ave, Chicago, IL 60645",
+    "latitude": 41.997968199999995,
+    "longitude": -87.69980489999999,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(773) 338-6565",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DI0FGkEcR6tHyv9igqT4EQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=301.96167&pitch=0&thumbfov=100",
+    "cid": "11499148278307821132",
+    "fid": "0x880fce2051efa5fd:0x9f952e6f1c15164c",
+    "placeId": "ChIJ_aXvUSDOD4gRTBYVHG8ulZ8"
+}

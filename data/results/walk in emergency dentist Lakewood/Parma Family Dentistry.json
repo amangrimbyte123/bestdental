@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Parma Family Dentistry",
+    "address": "5998 State Rd, Parma, OH 44134",
+    "latitude": 41.399877,
+    "longitude": -81.71069829999999,
+    "rating": 4.9,
+    "ratingCount": 276,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.parmafamilydentistry.co/",
+    "phoneNumber": "(440) 884-0640",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.parmafamilydentistry.co/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-gyBcG5nOyiq7ty1SqVZPAQRP6ztRCSYdZ_3Fqi__YN4eyF4BNUArxg1gJ1cf_1t4oXPV8Cy9QnGjI_ibEzuhjI_sP3mLq7UzkRxndh054ZZEtptO8IA90SpHvsCPxfc-qt8U",
+    "cid": "8632851590686191948",
+    "fid": "0x8830efd494adc9e1:0x77ce0cc86d84314c",
+    "placeId": "ChIJ4cmtlNTvMIgRTDGEbcgMznc"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Clínica Dental Dr. Ruperto González Armendáriz - Dra. Irene Domínguez Castillo",
+    "address": "C. Suárez Guerra, 44, Primer piso, 38002 Santa Cruz de Tenerife, Spain",
+    "latitude": 28.4688344,
+    "longitude": -16.251196099999998,
+    "rating": 4.7,
+    "ratingCount": 65,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.rupertogonzalez.com/",
+    "phoneNumber": "+34 922 24 20 34",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Nc6yoDzVmfgZ5o9m6EKeag&cb_client=search.gws-prod.gps&w=80&h=92&yaw=138.73805&pitch=0&thumbfov=100",
+    "cid": "14039335614968754512",
+    "fid": "0xc41cb7e09ec38a5:0xc2d5bd5bb4b3f150",
+    "placeId": "ChIJpTjsCX7LQQwRUPGztFu91cI"
+}

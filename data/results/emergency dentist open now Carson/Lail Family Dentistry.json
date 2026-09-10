@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Lail Family Dentistry",
+    "address": "3415 Duluth Hwy, Duluth, GA 30096",
+    "latitude": 33.999646,
+    "longitude": -84.141932,
+    "rating": 4.9,
+    "ratingCount": 827,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://drlail.com/",
+    "phoneNumber": "(770) 476-2400",
+    "openingHours": {
+        "Tuesday": "7:15 AM–5 PM",
+        "Wednesday": "7:15 AM–5 PM",
+        "Thursday": "7:15 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:15 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://drlail.com/contact-us/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwx7iOF-FPFEBkwCZWffVem50GjL3bVpFpGZ1LtcpwBlnAVqYF6m5YV_6rrZFb0GVFt3MrXhkUx5jke5-khWixB9QMmF3d6es56H3IQ6eqAc6zAcBbzkbntvzp55Ze8G-bJ3U8PZgErfQ",
+    "cid": "15731061436481912119",
+    "fid": "0x88f5a2885321e3d7:0xda4ff5079d59bd37",
+    "placeId": "ChIJ1-MhU4ii9YgRN71ZnQf1T9o"
+}

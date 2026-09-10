@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Dr. Jonathan Yahav DDS",
+    "address": "400 Skokie Blvd #460, Northbrook, IL 60062",
+    "latitude": 42.1439583,
+    "longitude": -87.7967283,
+    "rating": 4.8,
+    "ratingCount": 83,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Orthodontist",
+        "Plastic surgery clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://jonathanyahav.com/",
+    "phoneNumber": "(847) 205-1000",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–1 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "1–6 PM"
+    },
+    "bookingLinks": [
+        "https://jonathanyahav.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFFHl9iXKqBeXwAeTP_4AOsCN7myn8ry3rCpWqdz9rQi-8EfeTwPr02jh56lM9mAt5D5hnEkweMlxz98fPN1wMQK6glSXo1Y2j9mBXm44ut_UZOFKV2vNDjq14AmG3ZrJ9s_bX9oDfyB26",
+    "cid": "6394650227386639333",
+    "fid": "0x880fc174dbf6c817:0x58be5c80624063e5",
+    "placeId": "ChIJF8j223TBD4gR5WNAYoBcvlg"
+}

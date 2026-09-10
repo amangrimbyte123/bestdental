@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "40-25 82nd St, Elmhurst, NY 11373",
+    "latitude": 40.746944,
+    "longitude": -73.8836645,
+    "rating": 3.6,
+    "ratingCount": 276,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/jackson-heights/3280",
+    "phoneNumber": "(929) 463-7630",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpCtLEYM8fBwJ-02Zd95h8prb2JkK88038r-LYJ1rjIrWjwZjh1c5bKjae_Bt1bFN4r6zwW5y2XzeR07ujJaQRTebLL2NYzJ8-gTqQmw-SZIRJCP14bN826EGDhZTSMcs20UIEIw",
+    "cid": "14149111342487711963",
+    "fid": "0x89c25fd14ff2d25f:0xc45bbdcd006e30db",
+    "placeId": "ChIJX9LyT9FfwokR2zBuAM29W8Q"
+}

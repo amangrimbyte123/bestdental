@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "200 S Bolingbrook Dr, Bolingbrook, IL 60440",
+    "latitude": 41.695724399999996,
+    "longitude": -88.0651863,
+    "rating": 4,
+    "ratingCount": 3812,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1596-bolingbrook-il/?veh=seo_loc",
+    "phoneNumber": "(630) 739-4800",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZwhVIuq1ngEXssCIegkDHTZfgV4Y1EQiZOeIwnIdGTGqQI5O3inKVgPjWnRuh-nnl361KpAK5OIaLNxOHbLN6XBN4lVlt1oU7xo-L17o7EAyHGUCzwpYnFccps5XgYh9U4S0i",
+    "cid": "6061752541646794958",
+    "fid": "0x880e5bb70afe9005:0x541fabd1f12db0ce",
+    "placeId": "ChIJBZD-CrdbDogRzrAt8dGrH1Q"
+}

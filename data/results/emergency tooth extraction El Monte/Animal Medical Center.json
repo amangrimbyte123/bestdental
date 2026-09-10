@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Animal Medical Center",
+    "address": "234 River Rock Blvd, Murfreesboro, TN 37128",
+    "latitude": 35.8451577,
+    "longitude": -86.43694959999999,
+    "rating": 4.1,
+    "ratingCount": 861,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet boarding service",
+        "Pet groomer",
+        "Veterinarian",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://24hrpetvet.com/",
+    "phoneNumber": "(615) 867-7575",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://24hrpetvet.com/",
+        "https://online-booking.vetengage.com/iframe.html?companyId=1&token=pub_OVTfWuu8ntoyUgZtrRzwb0X3YSVtz0Dq&locationIds=373&showLogo=true&utm_source=reserve_with_google&rwg_token=AE37R_iRMI2fFY4y9B2-JrSAxiBpLgRC821-6NmZzbjS1wnWrqsXV4oGAPzlSxnMcRZtvB7e7riqS-pHtHMNczUoGWIcCZqV5A%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlWu0VYQ48MRJRAfxVT08VbMiB-i2PQDbNx3uVCkquzewqj5rAg40LV5lDn4Spyu0V79keB8HoSNsgEqMS4DTl8XypYXUESGgtgAGx1uJriTgcFdpUFa6fVJzKctyy13R41qHpa",
+    "cid": "14990490475907158744",
+    "fid": "0x8863f7ea31ae52d9:0xd008ebaa315292d8",
+    "placeId": "ChIJ2VKuMer3Y4gR2JJSMarrCNA"
+}

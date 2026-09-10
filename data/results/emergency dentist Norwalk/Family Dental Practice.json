@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "Family Dental Practice",
+    "address": "316 Hope St, Stamford, CT 06906",
+    "latitude": 41.070839,
+    "longitude": -73.524771,
+    "rating": 4.6,
+    "ratingCount": 360,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://familydentalct.com/",
+    "phoneNumber": "(203) 353-8532",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNQkefLTI_7LMpwn5B5bHrKL8e0HL_D_W9L7hD3E9-1liw2QZj73iRtl7zs64_6s0Doaa3Y-RfumjNG1rEY_lENHryd_AjYUSnl03mosPkruwtjy4I6WI_S0NLNOGraFLUjEIU",
+    "cid": "13639101879707093249",
+    "fid": "0x89c2a1ba85de7a3d:0xbd47d2e5834dc901",
+    "placeId": "ChIJPXrehbqhwokRAclNg-XSR70"
+}

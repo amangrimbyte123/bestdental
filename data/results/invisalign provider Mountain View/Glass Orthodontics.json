@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Glass Orthodontics",
+    "address": "1303 Main St, Daphne, AL 36526",
+    "latitude": 30.5968512,
+    "longitude": -87.9030634,
+    "rating": 5,
+    "ratingCount": 241,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://glassortho.com/",
+    "phoneNumber": "(251) 626-7770",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://glassortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlevP1TQLYKQuwDL5Qa08OoIanRfIW51jcKr3YRhMMgaeNmqTdhFT0qzIXwELwFPztf4hWUrFgsF1Os2SGOMRCQFA3sOCxshmLqbFOe9ZLCthbr4kHWOPXTmY10PDAXzvEpFRPe",
+    "cid": "12111654144596928883",
+    "fid": "0x889a417b684af9ad:0xa8153d4633166973",
+    "placeId": "ChIJrflKaHtBmogRc2kWM0Y9Fag"
+}

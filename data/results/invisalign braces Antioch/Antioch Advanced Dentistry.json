@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Antioch Advanced Dentistry",
+    "address": "417 E Il Rte 173 Unit 113, Antioch, IL 60002",
+    "latitude": 42.4677745,
+    "longitude": -88.0669538,
+    "rating": 4.8,
+    "ratingCount": 242,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.antiochadvanceddentistry.com/",
+    "phoneNumber": "(847) 395-5550",
+    "openingHours": {
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–6:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=8209&elid=8000000000880&rwg_token=AE37R_g_5mo-9nfSUg4MpvNchXtPA77kpXCZJn9pfE8pXPGMP6CBJctDK5jwo068f1qeoslokwcWAVokD5LHXhoEhtgML4zR2hzLxcRadaB0xoC_E5cPo00%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKFrXfm3QuH7DqILREUtS48fBdm26t7yZcttR2fb-nJTMoGEQJVIEIk0b23MweGE1_a5oc_7vm8p7hlZqqbx95f_xyvVudPmQYmZaeBE4nup9x1FFhfTyi-wEA2U-2v-jDdEYdIWRQNZg",
+    "cid": "10449309077837232620",
+    "fid": "0x880f8911e8dce32d:0x9103673e54c0b9ec",
+    "placeId": "ChIJLePc6BGJD4gR7LnAVD5nA5E"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 1,
+    "title": "Ultra Smile Miami",
+    "address": "168 SE 1st St, Miami, FL 33131",
+    "latitude": 25.773303199999997,
+    "longitude": -80.1905185,
+    "rating": 4.8,
+    "ratingCount": 854,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://ultrasmilemiami.com/",
+    "phoneNumber": "(305) 372-1020",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/ultra-smile-miami?lid=331190&rwg_token=AE37R_iULBpRA1Pq-0W4_FXBfvBGhbOiJkBMvV8BQkPHFq4LLC7RhV7AHwepe6S-R8dUJTkJEql3ueJcYmZnlC4L9hN1L9wsIQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUIQ7WjV4OOKH1iZZ30JIf9Ziz0IX8H-tpkTrr5hGZaUleJSptewgZWyw15ZnAG23osdjk7PVFo0k5c0bURMvDNMp9kZNY9Uz4SPc3hBBfac_NlEubF4X3Kd37_7kNGvriTAOhcg",
+    "cid": "9186411631810994644",
+    "fid": "0x88d9b69c33e8f9cd:0x7f7cb0b51a9c61d4",
+    "placeId": "ChIJzfnoM5y22YgR1GGcGrWwfH8"
+}

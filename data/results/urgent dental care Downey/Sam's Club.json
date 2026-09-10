@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Sam's Club",
+    "address": "603 River Oaks W, Calumet City, IL 60409",
+    "latitude": 41.5964928,
+    "longitude": -87.5618722,
+    "rating": 4.2,
+    "ratingCount": 3404,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6489-calumet-city-il",
+    "phoneNumber": "(708) 832-1794",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyO3bid-AVyMK10D71SlzgzYUOV6EWgtBMBaUQhWny63-NAn34MXc2lqSntwCERk-e9aNJPLjeIt9uwX8vtbiXtfp6aXVNmYHUnBpWsZr7vDflKrDzSCuu_mP-XN0m7X926Arp",
+    "cid": "8222568651252029857",
+    "fid": "0x880e20408a853545:0x721c6e9f8f23d9a1",
+    "placeId": "ChIJRTWFikAgDogRodkjj59uHHI"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Newark Beth Israel Medical Center",
+    "address": "Newark, NJ 07112, United States",
+    "latitude": 40.7100478,
+    "longitude": -74.2125181,
+    "rating": 3,
+    "ratingCount": 814,
+    "type": "Medical centre",
+    "types": [
+        "Medical centre",
+        "Hospital"
+    ],
+    "website": "https://www.rwjbh.org/newark-beth-israel-medical-center/",
+    "phoneNumber": "+1 973-926-7000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWml679Fnl9hI2c_EZJN3OKbXSPxVKpnFZRU2Pjw2elawlBg5fqXK0L6MgyOZreuHP995AjfCJnMnOVNY6HeY43wCdbaN6Z3ROf3ZBrtPiy4jobvbUBJ7SXCGpNJgWDa5KXSMemr",
+    "cid": "6133321870101566139",
+    "fid": "0x89c2532a47228715:0x551defbec089d2bb",
+    "placeId": "ChIJFYciRypTwokRu9KJwL7vHVU"
+}

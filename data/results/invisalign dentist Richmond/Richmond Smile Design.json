@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Richmond Smile Design",
+    "address": "106 Alycia Dr, Richmond, KY 40475",
+    "latitude": 37.7320391,
+    "longitude": -84.308098,
+    "rating": 5,
+    "ratingCount": 857,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.richmondsmiledesign.com/",
+    "phoneNumber": "(859) 623-3818",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.richmondsmiledesign.com/schedule-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkj6V9eO-eaFz3sovqA9UmsXYlYeelHcee9oj9ZxxM1b-ZIKlYZ-o8me3D1ne8U0pCuUT9yPNU-3cQtR4DPqGoLG_OdxfBiYgbMZcggYGgeO2v5w_rfxEARUXfEtXSUdnvrf0FS_dltJjw",
+    "cid": "17489688735236704443",
+    "fid": "0x8842fdb5d2b91f0f:0xf2b7db3d87ef48bb",
+    "placeId": "ChIJDx-50rX9QogRu0jvhz3bt_I"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Tribeca Tavern",
+    "address": "500 Ledgestone Way, Cary, NC 27519",
+    "latitude": 35.7921383,
+    "longitude": -78.847731,
+    "rating": 4.3,
+    "ratingCount": 2259,
+    "priceLevel": "$20–30",
+    "type": "American restaurant",
+    "types": [
+        "American restaurant",
+        "Bar",
+        "Hamburger restaurant"
+    ],
+    "website": "http://www.tribecatavernnc.com/",
+    "phoneNumber": "(919) 465-3055",
+    "description": "Local craft beers from a sibling microbrewery, gourmet burgers & American grub in a casual setting.",
+    "openingHours": {
+        "Tuesday": "11 AM–10 PM",
+        "Wednesday": "11 AM–10 PM",
+        "Thursday": "11 AM–10 PM",
+        "Friday": "11 AM–10 PM",
+        "Saturday": "10 AM–10 PM",
+        "Sunday": "10 AM–10 PM",
+        "Monday": "11 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://tribecatavernnc.com/",
+        "https://www.opentable.com/restaurant/profile/41668?ref=1068",
+        "https://www.google.com/maps/reserve/v/dine/c/GhYcAkocNtw?source=pa&opi=79508299"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8P4ryZLmFZajCSLPgL-5FOpg9ncyUdFh7H9UkHKpC6euH_NfUbkDSAEga4_vGhDeSfgAx3UqYgKUw9EyNgAOnP2Xm0ml_O60ie3zgo1i2B7kMFG310Q0Bg1RWIHPRt3i3G8vF",
+    "cid": "2131572253576910880",
+    "fid": "0x89aced849fb0afd9:0x1d94ddabcb87d820",
+    "placeId": "ChIJ2a-wn4TtrIkRINiHy6vdlB0"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Hamtramck Dental Center",
+    "address": "9541 Joseph Campau Ave, Hamtramck, MI 48212",
+    "latitude": 42.3955528,
+    "longitude": -83.057333,
+    "rating": 2.7,
+    "ratingCount": 52,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(313) 972-4700",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9hgG7B3Zg0PvVl1yPeVbZA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=221.167&pitch=0&thumbfov=100",
+    "cid": "10180290333939746739",
+    "fid": "0x8824d241e44264db:0x8d47a81f08d247b3",
+    "placeId": "ChIJ22RC5EHSJIgRs0fSCB-oR40"
+}

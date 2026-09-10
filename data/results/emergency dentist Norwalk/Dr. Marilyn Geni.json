@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Dr. Marilyn Geni",
+    "address": "15 Imperial Ave, Westport, CT 06880",
+    "latitude": 41.1404693,
+    "longitude": -73.3578598,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.imperialdentalassociates.com/our-doctors/marilyn-geni-dmd/",
+    "phoneNumber": "(203) 227-2520",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.imperialdentalassociates.com/our-office/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvam-bHOcmckQy9QTXD31hNaXT5pq-bFJGBkRRT5NtdxKZWlWbgj5T93GIlNEMSlNaVNZm0B-Zx7f4A95xEtFz80sa3A0h40uEBiDaSCmpGVayw3r_1omybBA2jlz6Vp-G38E",
+    "cid": "14879718144941960219",
+    "fid": "0x89e81b77410bffff:0xce7f60d113332c1b",
+    "placeId": "ChIJ__8LQXcb6IkRGywzE9Fgf84"
+}

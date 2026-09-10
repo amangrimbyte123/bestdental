@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Hewko Michael P DDS",
+    "address": "5747 Pearl Rd, Parma, OH 44129",
+    "latitude": 41.405884,
+    "longitude": -81.74244499999999,
+    "rating": 3.7,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://mphdental.com/",
+    "phoneNumber": "(440) 884-4800",
+    "openingHours": {
+        "Tuesday": "10:30 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "12:30 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "8:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=H2mxx5LN1cVwuE6eMg-D2w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=116.94691&pitch=0&thumbfov=100",
+    "cid": "8544433818092012298",
+    "fid": "0x8830eee7128155df:0x7693ed498635830a",
+    "placeId": "ChIJ31WBEufuMIgRCoM1hkntk3Y"
+}

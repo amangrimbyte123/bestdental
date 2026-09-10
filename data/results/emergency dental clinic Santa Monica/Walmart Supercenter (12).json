@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "8101 W Judge Perez Dr, Chalmette, LA 70043",
+    "latitude": 29.9588756,
+    "longitude": -89.98425999999999,
+    "rating": 3.8,
+    "ratingCount": 4161,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/909-chalmette-la/?veh=seo_loc",
+    "phoneNumber": "(504) 278-2331",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGDTRKs2SWXx6y2YwP2sd8ZrO9qHsKOFVB7VhFUCgHn-8QfT090rF7ex8Y8mhLMejx0s-V61F2RHpafZHl2fmkPIU5vUYddOJfIRjqtWd1Gc1mC55EgnBWOp8SSTruTydCbXqP",
+    "cid": "8609271683833495922",
+    "fid": "0x889e1d40de526bb9:0x777a46fb89b98172",
+    "placeId": "ChIJuWtS3kAdnogRcoG5iftGenc"
+}

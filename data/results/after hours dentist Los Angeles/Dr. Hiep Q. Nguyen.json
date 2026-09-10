@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Dr. Hiep Q. Nguyen",
+    "address": "1911 W Congress St, Lafayette, LA 70506",
+    "latitude": 30.225165299999997,
+    "longitude": -92.03448739999999,
+    "rating": 4.5,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(337) 233-5532",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7Vk5g37gbPlJQBMHAS6SHw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=351.18567&pitch=0&thumbfov=100",
+    "cid": "14008428273998773107",
+    "fid": "0x86249c64dd2da3d5:0xc267ef4b9d3c3b73",
+    "placeId": "ChIJ1aMt3WScJIYRczs8nUvvZ8I"
+}

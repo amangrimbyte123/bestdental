@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Lake Harriet Veterinary",
+    "address": "4249 Bryant Ave S, Minneapolis, MN 55409",
+    "latitude": 44.9252568,
+    "longitude": -93.2906702,
+    "rating": 4.9,
+    "ratingCount": 901,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "http://www.lakeharrietvet.com/",
+    "phoneNumber": "(612) 249-7470",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/690924e61ba23?r=8&rwg_token=AE37R_hChCMDq-VHzm5yyFuywP6u_CJLJPAqPPVNbav6Lzj2vcG9O8om-lEBAd-8Smk9v1js2APD9Cg8eZBga7VMro3xZ11hXA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmly1CLJNIkGpzehot31mLEiMJe9-ndCmSpfiQc-6fal6N0boe2pM0saYFh3khAY6Ax9z_aVHHE_9fv4nTdgVnnY8YwDNEmmyndPY76AraQ1dGqHGhAveasj-Jn1jIwoLOnp279HeguNk-3",
+    "cid": "8945089848844610112",
+    "fid": "0x87f627a57ac81991:0x7c2357d30c55ea40",
+    "placeId": "ChIJkRnIeqUn9ocRQOpVDNNXI3w"
+}

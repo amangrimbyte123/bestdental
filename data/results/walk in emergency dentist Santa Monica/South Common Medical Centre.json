@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "South Common Medical Centre",
+    "address": "2110 Burnhamthorpe Rd W #3, Mississauga, ON L5L 3A2, Canada",
+    "latitude": 43.542105299999996,
+    "longitude": -79.6818892,
+    "rating": 2.9,
+    "ratingCount": 237,
+    "type": "Walk-in clinic",
+    "types": [
+        "Walk-in clinic",
+        "General practitioner"
+    ],
+    "phoneNumber": "+1 905-820-3209",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5:30 PM",
+        "Wednesday": "9:30 AM–5:30 PM",
+        "Thursday": "9:30 AM–5:30 PM",
+        "Friday": "9:30 AM–5 PM",
+        "Saturday": "9:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm86gD6FVr8Yk2hngYLArpnktzg6d2R_lzsmHmlVvo4jWofzvQ4dumlu5XWlXtWFCcsrj6c0U8GG-H2oqHtTaHwCxe-jNQ4ISEmIwylDPrIyDK6ZR1Tc6Csk4pqCNP17kWgo4bcBw",
+    "cid": "12331709565814792502",
+    "fid": "0x882b43da7d6b43b5:0xab2308838fad6136",
+    "placeId": "ChIJtUNrfdpDK4gRNmGtj4MII6s"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Edgewood Dental Care",
+    "address": "155 Barnwood Dr Suite 1, Edgewood, KY 41017",
+    "latitude": 39.0179864,
+    "longitude": -84.5756981,
+    "rating": 4.9,
+    "ratingCount": 1482,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://edgewooddentalcare.com/",
+    "phoneNumber": "(859) 474-7830",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/Edgewood-Dental-Care"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnz8hEUsL5sP50Wc9k6atmc8mpJkZvGl3YG4kgn29JHq1CHafy69tQe-nAQUo4pIvjKZj8qC6M_xnsT79dFgC0BOOmP3yawLNs0c3_FN0_GwADVHbNIUMulNAc72Z8fs_PeQUlh",
+    "cid": "13044308763437972409",
+    "fid": "0x8841b83ab437d0af:0xb506b1b5693c3bb9",
+    "placeId": "ChIJr9A3tDq4QYgRuTs8abWxBrU"
+}

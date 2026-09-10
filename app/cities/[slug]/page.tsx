@@ -43,7 +43,9 @@ export default async function CityPage({ params }: PageProps) {
   if (!city) notFound();
 
   const basicInfo = await getBasicInfo();
-  const listings = await getListingsByCityId(city.slug, 60);
+  // nationwide data puts 100+ practices in the larger metros; match the keyword
+  // pages so the list never shows fewer than the count in the city header.
+  const listings = await getListingsByCityId(city.slug, 500);
   const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
   const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
   const siteUrl = await getSiteUrl();
@@ -68,7 +70,7 @@ export default async function CityPage({ params }: PageProps) {
             <CityStats city={city} listings={listings} primaryColor={primaryColor} secondaryColor={secondaryColor} />
             <div className="my-12">
               <Link href="/cities" className="text-sm font-semibold hover:underline" style={{ color: primaryColor }}>
-                ← All California cities
+                ← All cities
               </Link>
             </div>
             <CityWhyChoose city={city} primaryColor={primaryColor} />

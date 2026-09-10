@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Crofton Pediatric Dentistry",
+    "address": "2410 Evergreen Rd Ste 101, Gambrills, MD 21054",
+    "latitude": 39.031994999999995,
+    "longitude": -76.69006999999999,
+    "rating": 3,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentistry4childrenmd.com/locations/gambrills/",
+    "phoneNumber": "(301) 635-4418",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "cid": "17402174210635533351",
+    "fid": "0x89b7eeed3a9c2e5d:0xf180f13e70650c27",
+    "placeId": "ChIJXS6cOu3ut4kRJwxlcD7xgPE"
+}

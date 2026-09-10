@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Farley Orthodontics",
+    "address": "3265 Niagara Falls Blvd, North Tonawanda, NY 14120",
+    "latitude": 43.077908699999995,
+    "longitude": -78.8653533,
+    "rating": 5,
+    "ratingCount": 64,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.farleyortho.com/",
+    "phoneNumber": "(716) 692-9292",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlB4Si6Cz6bRbrx7b3y7gh091hzRiXZNcznbt8IOUjByJGg7uiNOaKU-aYSR4Sbu5kSz0oPe7ZiRcPyaeNdkTK13ovughV_-0rPmG2Nh1JsAyeuIYodI9Bn_HnCAzPxbj3GBOpmsg",
+    "cid": "1625193986996548963",
+    "fid": "0x89d36f9433cb87a7:0x168dd9520e07b563",
+    "placeId": "ChIJp4fLM5Rv04kRY7UHDlLZjRY"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Westover Dentistry",
+    "address": "7017 Old Jahnke Rd, Richmond, VA 23225",
+    "latitude": 37.516711,
+    "longitude": -77.5243364,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.westoverdentistry.com/dental-implants-richmond-va",
+    "phoneNumber": "(804) 320-7147",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://local.demandforce.com/b/drs-stenger-cole-gupta-and-associates-pc/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHAUUvdXSZJNHVpRP5jThpjfbGRo0c8fjmvYEj0Sjbz-9pTtAznzdudo9cMvALie2jr6Fqn3brHSLe5-KIa8lWqfbXQNEwCNcRVZNeW9C-DsU8HXSXebUCq6oBm_s0U_ajqr7a",
+    "cid": "16159166173000349405",
+    "fid": "0x89b112fa62eefe49:0xe040e404f831b6dd",
+    "placeId": "ChIJSf7uYvoSsYkR3bYx-ATkQOA"
+}

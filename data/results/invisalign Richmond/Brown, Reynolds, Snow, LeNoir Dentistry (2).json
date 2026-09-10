@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Brown, Reynolds, Snow, LeNoir Dentistry",
+    "address": "10410 Ridgefield Pkwy, Richmond, VA 23233",
+    "latitude": 37.619973,
+    "longitude": -77.612146,
+    "rating": 4.9,
+    "ratingCount": 153,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.brsdentistry.com/",
+    "phoneNumber": "(804) 492-7775",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.brsdentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxymYalbD6ZPBL5LgiWTonrY-kU0MSUK0WFEZrx_vZkb5_JWmhz53p4JqfjN9tZZjlRupc0mEc5vj-PWy_h-VsL1Xibp1qgcy5EWyFVZGXsXsmUtsBy5z9pS0Ul_I-DqZqt8Ql6g",
+    "cid": "1765673448099934976",
+    "fid": "0x89b16a54b5420b8d:0x1880eea56755f300",
+    "placeId": "ChIJjQtCtVRqsYkRAPNVZ6XugBg"
+}

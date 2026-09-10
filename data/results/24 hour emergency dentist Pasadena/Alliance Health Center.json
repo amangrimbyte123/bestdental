@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Alliance Health Center",
+    "address": "5000 MS-39, Meridian, MS 39301",
+    "latitude": 32.4093771,
+    "longitude": -88.6760046,
+    "rating": 3.3,
+    "ratingCount": 230,
+    "type": "Mental health clinic",
+    "types": [
+        "Mental health clinic",
+        "Medical clinic"
+    ],
+    "website": "https://alliancehealthcenter.com/",
+    "phoneNumber": "(601) 483-6211",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrCHIJYEgAgzO2Ginu0olhMkkgB7eN4I4PUAxFSo8_ETUZJCKeqHFzL_ESC0vPkP0DCKjnwifGXUtsRuhMDkGG6S8upOz7QZ7MQ2VdRR_ujYVIPn6O6e0GQm4U5NQKoTg47KY",
+    "cid": "9062051648455614157",
+    "fid": "0x88847c59769d3c31:0x7dc2dff622709ecd",
+    "placeId": "ChIJMTyddll8hIgRzZ5wIvbfwn0"
+}

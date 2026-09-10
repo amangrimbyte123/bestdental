@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Macromédica Dominicana",
+    "address": "Av Simón Bolívar 752, Santo Domingo, Dominican Republic",
+    "latitude": 18.466801,
+    "longitude": -69.9124253,
+    "rating": 4.5,
+    "ratingCount": 678,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical Center",
+        "Medical diagnostic imaging center",
+        "Medical laboratory",
+        "Occupational health service"
+    ],
+    "website": "http://macromedicadominicana.com/",
+    "phoneNumber": "+1 809-685-0022",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "7 AM–12 AM",
+        "Sunday": "12–7 AM",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "http://www.macromedicadominicana.com/citas-online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk298L40ENkWbPb4Za0cNkHfE6N1PqMA5fflQSnTzS8f1TqkWlg6j2JJj0ahc4nGogWnAkbgRAFUsHaekyqUUARqIuJKsD3wxKHqK_Zk1kSg_L01gGEGRyhcRy4lWAenZ-1Bbg",
+    "cid": "5969638695695566309",
+    "fid": "0x8eaf89d38a8847b5:0x52d86ac3e65c45e5",
+    "placeId": "ChIJtUeIitOJr44R5UVc5sNq2FI"
+}

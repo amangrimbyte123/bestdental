@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Pensacola State College",
+    "address": "1000 College Blvd, Pensacola, FL 32504",
+    "latitude": 30.4822858,
+    "longitude": -87.20100579999999,
+    "rating": 4,
+    "ratingCount": 275,
+    "type": "College",
+    "types": [
+        "College",
+        "Educational institution"
+    ],
+    "website": "http://www.pensacolastate.edu/",
+    "phoneNumber": "(850) 484-1000",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrEZ7ou3BiAsFEvGbzrgcZTbw4AYkN0P7LkYesCiPDZBYIBGw8sPGQQKFPOzEalHFH0m1-NAxi2Xj6EGQFQSqOOpUHY9LDCIxBzCTSMHU405Ydn6eil0_YJoIWyWkf-iSWVI0v",
+    "cid": "10679088312439477408",
+    "fid": "0x8890b95ab23a0039:0x9433be3d6bfb14a0",
+    "placeId": "ChIJOQA6slq5kIgRoBT7az2-M5Q"
+}

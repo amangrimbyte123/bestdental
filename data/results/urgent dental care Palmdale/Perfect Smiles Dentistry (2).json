@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Perfect Smiles Dentistry",
+    "address": "185 Highland Ave, Seekonk, MA 02771",
+    "latitude": 41.7990913,
+    "longitude": -71.334587,
+    "rating": 4.8,
+    "ratingCount": 754,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Prosthodontist"
+    ],
+    "website": "https://perfectsmilesdentistry.net/",
+    "phoneNumber": "(508) 336-3655",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–4 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCGTxZAmEp3O38KYXRA_EeaN2W0nUxvwsAxGuN0oh_RpooN5FnQ4x_5WR3DcrVbXGvrIIsIom1ndrc2teHtWhzBbJfaPYyuj9qPoceEk4tadVR4_sLn0qBpxTKvMpq3rbXcMKaNw",
+    "cid": "6830802888882383805",
+    "fid": "0x89e45a627d1e6031:0x5ecbe3094a8bebbd",
+    "placeId": "ChIJMWAefWJa5IkRveuLSgnjy14"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1633 Martin Luther King Jr Blvd, Houma, LA 70360",
+    "latitude": 29.607729199999998,
+    "longitude": -90.75177509999999,
+    "rating": 3.9,
+    "ratingCount": 3068,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/542-houma-la/?veh=seo_loc",
+    "phoneNumber": "(985) 851-6373",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQ09oni1eMvE9ZLuKjUcHn7cyuAnc0w855wyer8_vgEBpgD-Hpu-OsIjy371ILQCM_wnLYQrxYTQq72Vmara5LdAtV5BI_iexRfEoyw3HCleC9QLCT4BEuBSLyrH3I5F88hLa0",
+    "cid": "5573195297992144061",
+    "fid": "0x86211aa98c1a8c8f:0x4d57f79870b2f4bd",
+    "placeId": "ChIJj4wajKkaIYYRvfSycJj3V00"
+}

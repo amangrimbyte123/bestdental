@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Wakefield Orthodontics",
+    "address": "1 W Water St #100, Wakefield, MA 01880",
+    "latitude": 42.5022887,
+    "longitude": -71.0702706,
+    "rating": 4.9,
+    "ratingCount": 32,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.wakefieldorthodontics.com/",
+    "phoneNumber": "(781) 245-1113",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnp5gaqkt7Lz9Zp_6EesVYCLKklROR0eSR1fre5l7ncnlxGXDwEFKl_QzUxgmWy6SBqDxxYPAeLh9o2lxeqyLhZVUhNkvHwXy685a6WncczyQjsijhZp57zJCaZzRhmBpg7IlH-",
+    "cid": "9565420671928431375",
+    "fid": "0x89e3733439e7fdb3:0x84bf336bdd78f30f",
+    "placeId": "ChIJs_3nOTRz44kRD_N43Wszv4Q"
+}

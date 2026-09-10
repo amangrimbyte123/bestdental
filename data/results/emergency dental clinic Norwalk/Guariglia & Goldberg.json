@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Guariglia & Goldberg",
+    "address": "111 East Ave #200, Norwalk, CT 06851",
+    "latitude": 41.1141788,
+    "longitude": -73.40724709999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://ggsmiles.com/",
+    "phoneNumber": "(203) 866-8585",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7zwWmOhGg8tncJXspNnLtg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=332.01083&pitch=0&thumbfov=100",
+    "cid": "7953970866721179824",
+    "fid": "0x89e81c2fe6e8b6db:0x6e622e5c80b8c8b0",
+    "placeId": "ChIJ27bo5i8c6IkRsMi4gFwuYm4"
+}

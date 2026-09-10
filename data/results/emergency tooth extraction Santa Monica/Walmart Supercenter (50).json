@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "1101 Beville Rd, Daytona Beach, FL 32119",
+    "latitude": 29.172572799999998,
+    "longitude": -81.03009089999999,
+    "rating": 3.8,
+    "ratingCount": 9749,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1391-daytona-beach-fl/?veh=seo_loc",
+    "phoneNumber": "(386) 760-7880",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBzfda9dQhsbg2HmqLzZLLPon4wbVpg7LDg4FXXdPN9s-Y3f61TopOlHJnmqfg76nk_ejtY1sw43cKAt4_U7dq1N8ozeW0lwdiJI7eeusdWefJ1QwzzzC9pMvs5Tw2nTzJh64",
+    "cid": "2569489628583947936",
+    "fid": "0x88e6d9a84751345d:0x23a8a93415cbeea0",
+    "placeId": "ChIJXTRRR6jZ5ogRoO7LFTSpqCM"
+}

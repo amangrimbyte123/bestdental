@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Lowes Foods of Clayton",
+    "address": "11711 US-70 BUS, Clayton, NC 27520",
+    "latitude": 35.6549361,
+    "longitude": -78.47706529999999,
+    "rating": 4.4,
+    "ratingCount": 1755,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Beer store",
+        "Chicken restaurant",
+        "Deli",
+        "Grocery delivery service",
+        "Supermarket",
+        "Wine store"
+    ],
+    "website": "http://www.lowesfoods.com/",
+    "phoneNumber": "(919) 550-6740",
+    "description": "Supermarket chain known for chicken prepared on-site, plus pantry staples, produce, bakery & more.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_EG9pISJFLWQmBKZCJc03a4qQU8gsNi91ukwmzlagspmfOzNG_jYsPR0lfxKCZXgC7jM-XT1uipGExbja7Gw_ov-_vIGjJlGdk6ZQ9uDp_G9w3VEhWc35zqeCCDaA6M1cPqomCw",
+    "cid": "14258787520719985599",
+    "fid": "0x89ac689d076b40d1:0xc5e163b42c499bbf",
+    "placeId": "ChIJ0UBrB51orIkRv5tJLLRj4cU"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Phamily Orthodontics - Paoli",
+    "address": "250 W Lancaster Ave Ste 230, Paoli, PA 19301",
+    "latitude": 40.0416096,
+    "longitude": -75.4989715,
+    "rating": 4.9,
+    "ratingCount": 90,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.phamilyorthodontics.com/",
+    "phoneNumber": "(610) 644-1222",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.phamilyorthodontics.com/NewPatient/Office/Paoli-WLancaster?rwg_token=AE37R_gEEy0vfBG-fivd6DDzavKLHEcU6a8rQpE5WoQYJffLrCXBVljqtyb4l5h2CdtXDoTwzUAR2mR4SutTYC2xlNJVd0LTpg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaaqsn-n4Y2tPmqvgL1DPhBu1D4hJiDrwfNK3CnE92IIV_sIefwTqX-Sf46EBsBHxsZA2F58zWCamgNFA-j6bpYhMLHJAaTBh_chdC0aOZwG_mmC40WurkiEHwG38f2oaYNPKt4w",
+    "cid": "18136208072672263903",
+    "fid": "0x89c6ed34a52cc1d3:0xfbb0c1270033bedf",
+    "placeId": "ChIJ08EspTTtxokR374zACfBsPs"
+}

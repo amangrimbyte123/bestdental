@@ -1,0 +1,36 @@
+{
+    "position": 19,
+    "title": "Tractor Supply Co.",
+    "address": "811 S Gilmer Ave, Lanett, AL 36863",
+    "latitude": 32.861155,
+    "longitude": -85.1891508,
+    "rating": 4.4,
+    "ratingCount": 120,
+    "type": "Animal feed store",
+    "types": [
+        "Animal feed store",
+        "Farm shop",
+        "Garden center",
+        "Hardware store",
+        "Home improvement store",
+        "Pet store",
+        "Pet supply store",
+        "Propane supplier"
+    ],
+    "website": "https://www.tractorsupply.com/tsc/store_Lanett-AL-36863_2442",
+    "phoneNumber": "(334) 623-0101",
+    "description": "Chain with a wide variety of agricultural & livestock supplies, plus tools, workwear & boots.",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvoBJXF5CebSQTmE2Tf14L4NnT3QiOMY3CH4NUVM5ShCAng6Vsm7g_tIJnQ2OkM2t9PSfBdpaYmV0YaswJJBb8zm05uVJ89n0c9YbrO4SyLDoKk9k2f72w5al1Sg4-K9KkYNKv-A",
+    "cid": "8036314520674962998",
+    "fid": "0x888ca3ae3180a4a1:0x6f86b97a74250e36",
+    "placeId": "ChIJoaSAMa6jjIgRNg4ldHq5hm8"
+}

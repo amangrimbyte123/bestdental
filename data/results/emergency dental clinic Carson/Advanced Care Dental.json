@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Advanced Care Dental",
+    "address": "600 Pleasant Oak Dr, Oregon, WI 53575",
+    "latitude": 42.911663999999995,
+    "longitude": -89.3744378,
+    "rating": 4.8,
+    "ratingCount": 92,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drgardocki.com/",
+    "phoneNumber": "(608) 888-8435",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.drgardocki.com/contact-us/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn164PotiaOBXBBscGzghQf4rJx2j2Z8f2nd1gEtdTbVkA8FamL5B_28EMQBPfqRtmab845U-K8s4Q7O2rb2jRepB4pTI1tQGKZjjS5fIsU_K4NElfCydOrnIPuWs_X-Lr8FiFN",
+    "cid": "3761506863451793600",
+    "fid": "0x88064b10c9d8ff07:0x34338e90203ce8c0",
+    "placeId": "ChIJB__YyRBLBogRwOg8IJCOMzQ"
+}

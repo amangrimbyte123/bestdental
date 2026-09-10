@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Peninsula Orthodontics",
+    "address": "401 Oyster Point Rd D, Newport News, VA 23602",
+    "latitude": 37.1063026,
+    "longitude": -76.508152,
+    "rating": 4.9,
+    "ratingCount": 203,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.peninsulabraces.com/",
+    "phoneNumber": "(757) 249-4203",
+    "openingHours": {
+        "Tuesday": "8:30 AM–1 PM, 2–5 PM",
+        "Wednesday": "8:30 AM–1 PM, 2–5 PM",
+        "Thursday": "8:30 AM–1 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–1 PM"
+    },
+    "bookingLinks": [
+        "http://www.peninsulabraces.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWns9TCGREGBHAoxSwkUfKtUCL2XS9qFmBKf7AedUDslx3zcKfp423AdwRwbI_Rg6OneSK8uOp-9ngwjebEyI-s5O-IrmN7pNBVIINffECiX51207JfXTdnWakx1Amnxhfq5wBQoctOlUko",
+    "cid": "11008107216101799118",
+    "fid": "0x89b0792681880b33:0x98c4a730892974ce",
+    "placeId": "ChIJMwuIgSZ5sIkRznQpiTCnxJg"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Richmond Adaptive Dental Care",
+    "address": "4712 Rte 1, Richmond, VA 23234",
+    "latitude": 37.461695899999995,
+    "longitude": -77.4430383,
+    "rating": 4.3,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.richmondadaptivedentalcare.com/",
+    "phoneNumber": "(804) 271-9828",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBl4XNRpsvnpXVg8IQJZnms3rBlPFVXbD0WQ2haMjF31cTeQR-Vhcoct95YlfT_essI24W1DiAJFMR_AqMFR9cKyZWJaE-Vck0uYDkJ7StsvJv7izGw3C5Bn_P-d8ZRgPb9BkG",
+    "cid": "313930278130114570",
+    "fid": "0x89b10e3c41d3bcdf:0x45b4decb82f600a",
+    "placeId": "ChIJ37zTQTwOsYkRCmAvuOxNWwQ"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Urgent Care Dentist",
+    "address": "821 N Dearborn St, Chicago, IL 60610",
+    "latitude": 41.8976677,
+    "longitude": -87.6295186,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Denture care center",
+    "types": [
+        "Denture care center"
+    ],
+    "phoneNumber": "(888) 217-2464",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhii_WGXkD3rEl7xFnUfXx6Wk4idPU2XHJaZVlemI0jo0S1n1kzPuozeKLU2x_vYbV0WeU11EyYWNrznCRmQWmgiG7jhjoY2Wnmt06gx11OvR1oGs4q4IRkIDEKfOIOMe_9_FswJN5Al22",
+    "cid": "6061229581671398551",
+    "fid": "0x880fd357fb59bdc5:0x541dd030d59cfc97",
+    "placeId": "ChIJxb1Z-1fTD4gRl_yc1TDQHVQ"
+}

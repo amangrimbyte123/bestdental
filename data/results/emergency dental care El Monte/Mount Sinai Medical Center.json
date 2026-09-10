@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Mount Sinai Medical Center",
+    "address": "4300 Alton Rd, Miami Beach, FL 33140",
+    "latitude": 25.8129687,
+    "longitude": -80.1413913,
+    "rating": 4,
+    "ratingCount": 2306,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "General hospital",
+        "Medical laboratory",
+        "Neonatal physician",
+        "Pharmacy"
+    ],
+    "website": "https://www.msmc.com/",
+    "phoneNumber": "(305) 674-2121",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnAstfkdI49rSh8qzPsFjQSDOrSztnxHFJcBYlv42xZ-reit0zLZq1rwuhsYZCaE0ixwKobz13xURckeQ_pD7ACEcQ1NuLUP9DdbukrfMVbypzAR8T7HXOEVVVa-SlKQ7RfvVl",
+    "cid": "615428201535023153",
+    "fid": "0x88d9b3779e3495a7:0x88a70b04940a831",
+    "placeId": "ChIJp5U0nnez2YgRMahASbBwigg"
+}

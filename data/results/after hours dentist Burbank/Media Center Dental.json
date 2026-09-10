@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Media Center Dental",
+    "address": "2901 W Olive Ave, Burbank, CA 91505",
+    "latitude": 34.1581675,
+    "longitude": -118.333084,
+    "rating": 4.8,
+    "ratingCount": 64,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.mediacenterdental.com/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=Website",
+    "phoneNumber": "(818) 473-1133",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "7 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "http://www.mediacenterdental.com/contact-us/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=AppointmentRequest"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNBdZzPaN1CXUgt2ig56G4QT6cJKQxYCTYoemeDfNSKa1KdXLX1NZTaD253_vKaKm_xQGitMQIdvmlOJp8WaPbldTS-m8aEY8QAqlzvbmw48JksX5HJ0ZU3o5AEbUSGY6nCwafOw",
+    "cid": "5443510521063795534",
+    "fid": "0x80c2bfc5357d2da3:0x4b8b3bfa5b1beb4e",
+    "placeId": "ChIJoy19NcW_woARTusbW_o7i0s"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Bison Dentistry",
+    "address": "360 Greenhaven Terrace, Tonawanda, NY 14150",
+    "latitude": 43.0078296,
+    "longitude": -78.8232532,
+    "rating": 4.9,
+    "ratingCount": 724,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://bisondentistry.com/",
+    "phoneNumber": "(716) 696-1951",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.com/schedule/86d72a24-2a3a-11ed-b5a2-02812e505b51/patient_types/",
+        "https://www.patientsreach.io/schedule/Buffalo-Dental-Associates/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_iDIOlEkaTwdC8FpTXHiNbjmUJ6vByQp1esASrhVOAowvPQGSXKRLhyMajOqNsx91Ytx6XDmBZvRdZctvAOftvHcVgEnf0a2uvAb2rjN0vz8FYVjk4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm74FJVMpxkx4V3Ofaj2d9OdAueidxaiq0AJpsiu9FVz6eVxYTul3v5sJlrbqB_FOvbcZQStv7EwSBMTiTvLt2Ky7D0KQPEwxLh_VjxgExXDQM3TP_J-lg8eCMSafs-VcH8AziR",
+    "cid": "10452254306378360125",
+    "fid": "0x89d373b52c6ecfe9:0x910ddde9c9baa53d",
+    "placeId": "ChIJ6c9uLLVz04kRPaW6yendDZE"
+}

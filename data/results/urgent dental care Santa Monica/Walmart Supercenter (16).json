@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "85 NH-101A, Amherst, NH 03031",
+    "latitude": 42.809601199999996,
+    "longitude": -71.57925709999999,
+    "rating": 3.9,
+    "ratingCount": 4560,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1796-amherst-nh/?veh=seo_loc",
+    "phoneNumber": "(603) 672-3421",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyvwSNgSzgTJuHwxZRXKxTJIVtM7xB-xD0r03s5wre3pA5c0dgaOp5y7sqypTu9UC2-8mdCQJXlTZeUd6Oo8LggH5rO6NPNqhTm9XxInQc_frXUo1rVEi0Id6NfSrbDO-I0zkbjg",
+    "cid": "359893688181385865",
+    "fid": "0x89e3c9fb1b1c9e49:0x4fe996710f4ea89",
+    "placeId": "ChIJSZ4cG_vJ44kRier0EGeZ_gQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2514 Halltown Rd, Spruce Pine, NC 28777",
+    "latitude": 35.8710141,
+    "longitude": -82.0444595,
+    "rating": 4,
+    "ratingCount": 2334,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2749-spruce-pine-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 766-9991",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdWiyLsZVyJMns9EI15aFGgZ8tinoPkRBCxKBN4poJzwK3rBOjptiBBKB3-Z_ZIedNPuSud1ic57y6ena0RBzoazVoF4UZCUZXV5sEbZrb8nQnBGsJt2kxD6L5bwcu2CT0CSBfrg",
+    "cid": "1649816568214424098",
+    "fid": "0x8850a4d5bd948ab3:0x16e5536d7cf98a22",
+    "placeId": "ChIJs4qUvdWkUIgRIor5fG1T5RY"
+}

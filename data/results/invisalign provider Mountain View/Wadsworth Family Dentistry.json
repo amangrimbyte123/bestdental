@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Wadsworth Family Dentistry",
+    "address": "1374 Reimer Rd, Wadsworth, OH 44281",
+    "latitude": 41.055036,
+    "longitude": -81.73768,
+    "rating": 4.7,
+    "ratingCount": 101,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://wadsworthdentist.com/",
+    "phoneNumber": "(330) 335-2525",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZOvnyAq87LgHp8ojc6uad3J2ZM72TgFnDVwgAcOfO2CsYndOLFg_r1KsmfUqZbSWpD-SNPnAXGWb8BeBfFlOvNZvzXjiZBlf5kpL7J9lfg02vs5kF5PUMAiPJcVD5KDeik41tRg",
+    "cid": "15123572574212893530",
+    "fid": "0x8830cc327f570415:0xd1e1b920ccccab5a",
+    "placeId": "ChIJFQRXfzLMMIgRWqvMzCC54dE"
+}

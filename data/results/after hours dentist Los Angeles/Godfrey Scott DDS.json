@@ -1,0 +1,27 @@
+{
+    "position": 18,
+    "title": "Godfrey Scott DDS",
+    "address": "127 E 5th St, Natchitoches, LA 71457",
+    "latitude": 31.751062599999997,
+    "longitude": -93.0797685,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(318) 352-4893",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UzIZ1DNy1BjL7C33Os18dQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=359.52148&pitch=0&thumbfov=100",
+    "cid": "14586618012168174132",
+    "fid": "0x86307d4038bdeeb5:0xca6e13cc81993a34",
+    "placeId": "ChIJte69OEB9MIYRNDqZgcwTbso"
+}

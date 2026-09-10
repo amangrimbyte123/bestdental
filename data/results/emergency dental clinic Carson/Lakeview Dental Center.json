@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Lakeview Dental Center",
+    "address": "615 Lake Shore Dr W, Ashland, WI 54806",
+    "latitude": 46.5895781,
+    "longitude": -90.8911897,
+    "rating": 4.7,
+    "ratingCount": 210,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.lakeviewsmiles.com/",
+    "phoneNumber": "(715) 682-2811",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=q5eJR2DFKgVw5P_5zFsD5A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=343.26855&pitch=0&thumbfov=100",
+    "cid": "14106778666912145939",
+    "fid": "0x52a9141df7445707:0xc3c55874e65b6213",
+    "placeId": "ChIJB1dE9x0UqVIRE2Jb5nRYxcM"
+}

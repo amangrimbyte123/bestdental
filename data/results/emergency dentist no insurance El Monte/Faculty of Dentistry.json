@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Faculty of Dentistry",
+    "address": "University of Toronto, 124 Edward St, Toronto, ON M5G 1X3, Canada",
+    "latitude": 43.6559795,
+    "longitude": -79.3870056,
+    "rating": 2.8,
+    "ratingCount": 13,
+    "type": "Academic department",
+    "types": [
+        "Academic department"
+    ],
+    "website": "https://www.dentistry.utoronto.ca/",
+    "phoneNumber": "+1 416-864-8000",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=of7WJ3nTbuc9NRB7lbguRA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=333.99014&pitch=0&thumbfov=100",
+    "cid": "9838389491110376589",
+    "fid": "0x882b35d2e9ed3783:0x8888fb1dbb91f48d",
+    "placeId": "ChIJgzft6dI1K4gRjfSRux37iIg"
+}

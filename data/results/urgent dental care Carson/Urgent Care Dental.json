@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Urgent Care Dental",
+    "address": "1088 Central Park Ave, Scarsdale, NY 10583",
+    "latitude": 40.986976999999996,
+    "longitude": -73.8241243,
+    "rating": 3.9,
+    "ratingCount": 87,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.emergencydentalny.com/",
+    "phoneNumber": "(914) 713-3500",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "1–6 PM",
+        "Thursday": "4–9 PM",
+        "Friday": "1–9 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGLZGxrmxhL_fZsUtBKTaWnxyqCy419qnDpnK-eqmfgkX364bZZUEWanzEmQzHZXRtwWTtvjdsqn_w1jZmR5_2-HbslhTBrpskTGV18It_2bWQR1ljH_QTNfIYVY035HkvrusG",
+    "cid": "13751250014946706155",
+    "fid": "0x89c2933f32d84a6d:0xbed64108067bc2eb",
+    "placeId": "ChIJbUrYMj-TwokR68J7BghB1r4"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Meister Dental Group",
+    "address": "5380 Pleasant Ave #3b, Fairfield, OH 45014",
+    "latitude": 39.3343671,
+    "longitude": -84.5583264,
+    "rating": 4.7,
+    "ratingCount": 155,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Medical group",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.meisterdentalgroup.com/",
+    "phoneNumber": "(513) 829-1100",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3:30 PM"
+    },
+    "cid": "14927226121335950004",
+    "fid": "0x884048f4081d94d1:0xcf282911cc294ab4",
+    "placeId": "ChIJ0ZQdCPRIQIgRtEopzBEpKM8"
+}

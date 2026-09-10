@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Great Smiles Orthodontics",
+    "address": "10A Yorkshire St c, Asheville, NC 28803",
+    "latitude": 35.556163,
+    "longitude": -82.5368956,
+    "rating": 4.9,
+    "ratingCount": 580,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://greatsmiles.com/",
+    "phoneNumber": "(828) 274-8822",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/great_smiles?lid=25802&rwg_token=AE37R_hoRbrWVFu6DBb0_hNJ_wiqBIUEg0nv7YuaICV0UDXFbXSYf9Jyfy3sKJZyKQicjiLVzoMsMe6G1Pj37nWFwziC0Makqw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlR7LJG53OVD-3XBnYCIOCnMZUFaVn42qN0JTbSuH4AJ394x4Q2nWzMCuo4gZpLxf8p5J94abkRxsTh84BZlcpN7UfdzDNsai2M0ciuuBQjk2WxTtpkMpdWIHvusMP6A3C6Fp8T9A",
+    "cid": "9599057610960913307",
+    "fid": "0x8859f31ef82fa185:0x8536b40a07d5c39b",
+    "placeId": "ChIJhaEv-B7zWYgRm8PVBwq0NoU"
+}

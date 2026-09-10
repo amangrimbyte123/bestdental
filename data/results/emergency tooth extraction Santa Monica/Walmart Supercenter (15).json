@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "8445 US-51, Millington, TN 38053",
+    "latitude": 35.358169499999995,
+    "longitude": -89.8972546,
+    "rating": 3.8,
+    "ratingCount": 4290,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/94-millington-tn/?veh=seo_loc",
+    "phoneNumber": "(901) 872-6100",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1mVgfZICceFs008Esp8f-kq8ObGSPCrbK8ud_ScX31QOJGUk-oze5gxsysT6l7gVint0HEkiljksZsvuKk2l0hvQnzJWjGjL-GrJGZfDhEiHgBwSH23gRiCGd9CqJqo3h-XZO5g",
+    "cid": "13532690529174834605",
+    "fid": "0x887f7b053e33b3c9:0xbbcdc65646c24dad",
+    "placeId": "ChIJybMzPgV7f4gRrU3CRlbGzbs"
+}

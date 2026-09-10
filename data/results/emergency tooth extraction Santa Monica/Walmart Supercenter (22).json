@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "2050 N Mall Dr, Alexandria, LA 71301",
+    "latitude": 31.278502399999997,
+    "longitude": -92.451916,
+    "rating": 3.9,
+    "ratingCount": 3562,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/539-alexandria-la/?veh=seo_loc",
+    "phoneNumber": "(318) 445-2300",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm32AsV83-nir9Kn5W_U2XuSyNMr141anNUyHMtwEeZlS3RgQTZ-3fDUvoVc_spkJHSITIVjbAF9EJcWpnRwLEBzrWYZuaSJ4y9VKZqa_4Op-8j1qIpGwJEIPCScBR3KhD4O_bj",
+    "cid": "15435267864475840192",
+    "fid": "0x86254ad11aaa222f:0xd6351657db15aec0",
+    "placeId": "ChIJLyKqGtFKJYYRwK4V21cWNdY"
+}

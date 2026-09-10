@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "The Dental Care Center",
+    "address": "545 Venture Dr, Smithfield, NC 27577",
+    "latitude": 35.5092614,
+    "longitude": -78.31819689999999,
+    "rating": 4.4,
+    "ratingCount": 534,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://thedentalcarecenter.com/",
+    "phoneNumber": "(919) 938-0525",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4 PM",
+        "Wednesday": "8:30 AM–4 PM",
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=tdcc&ln=3&rwg_token=AE37R_hSQRUM1icCJ_btRLGBSv469ft4ump61iOpOy1WQqGoqtrUwK8Uyd0tQeSJW7WPFsIYuQs1_jtsGM-TC2Ld9jhnPJVQnA%3D%3D#/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlAHss6fPeRdT3uL40bkZIzze1dSKfdB_WEdEjpGaVbqg1gdQCahgXwhgLCp9WAnJQzn0vzZsq3mP86hBru1Pkwx3sYm-d2K3u_EmlWocre_NpCK6h1GHN3ghLjLfPH0R4xYMIODKLcTLF9",
+    "cid": "10244202990776399805",
+    "fid": "0x89ac72979dfae617:0x8e2ab8581038b7bd",
+    "placeId": "ChIJF-b6nZdyrIkRvbc4EFi4Ko4"
+}

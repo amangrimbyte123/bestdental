@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "New Jersey Dental Association",
+    "address": "1 Dental Plz Ste 2, North Brunswick Township, NJ 08902",
+    "latitude": 40.4361877,
+    "longitude": -74.51160949999999,
+    "rating": 4.2,
+    "ratingCount": 17,
+    "type": "Non-profit organization",
+    "types": [
+        "Non-profit organization"
+    ],
+    "website": "http://www.njda.org/",
+    "phoneNumber": "(732) 821-9400",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "cid": "10588523276395992410",
+    "fid": "0x89c3c4748c149d51:0x92f1fdd1c989d55a",
+    "placeId": "ChIJUZ0UjHTEw4kRWtWJydH98ZI"
+}

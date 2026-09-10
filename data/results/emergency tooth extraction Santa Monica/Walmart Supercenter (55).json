@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "21400 Perry Ave, Big Rapids, MI 49307",
+    "latitude": 43.6906037,
+    "longitude": -85.5093152,
+    "rating": 3.9,
+    "ratingCount": 4400,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1719-big-rapids-mi/?veh=seo_loc",
+    "phoneNumber": "(231) 796-1443",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWle3CeLztcygHHs9yQxvWT1j-4_OcZok1VdAk16ILz2XpsmlC8KDYEi-alMIHAw-v_qBbpkB3xF64ar1PV-T50Jjkfq431xRGkyQsE2kWB_Pj5Zw7I40_VOs_j7dEAscl4g7iUwrg",
+    "cid": "14370362064309840728",
+    "fid": "0x8818d35f1e74dc3b:0xc76dc828f8efeb58",
+    "placeId": "ChIJO9x0Hl_TGIgRWOvv-CjIbcc"
+}

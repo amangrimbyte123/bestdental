@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Makar Dental",
+    "address": "99 Prospect St, Stamford, CT 06901",
+    "latitude": 41.0587708,
+    "longitude": -73.5352382,
+    "rating": 4.9,
+    "ratingCount": 192,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://makardental.com/",
+    "phoneNumber": "(203) 274-5643",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlT2ZWsfDidbewoOWqIyEYA0-zpGu1L2wSkXA7UI2pYw3_-SHff-TntU-PzGzYOFEUYiPMqjF1OGgjbKAfbG2hAdzHm7zUXtqkOvEk-YjD9ff4feXrFemBP6Fa6XBcuI4L_IbkFaZl6-2o",
+    "cid": "3148590111219310080",
+    "fid": "0x89c2a1c20da2ce51:0x2bb20a063288de00",
+    "placeId": "ChIJUc6iDcKhwokRAN6IMgYKsis"
+}

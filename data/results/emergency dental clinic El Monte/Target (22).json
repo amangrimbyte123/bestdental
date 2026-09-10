@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "3250 US-41, Marquette, MI 49855",
+    "latitude": 46.5516618,
+    "longitude": -87.4599271,
+    "rating": 4.3,
+    "ratingCount": 398,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/marquette/1334",
+    "phoneNumber": "(906) 226-0088",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8YnBlGPTO-L6c4oYthgof5LyjC0vVPZGvN52GzJpWaA76muBJfT5siff2VazSHfdcWgmyEv3V7lo_qJQ1xqXroaN6otmOK6-WtO9jIXzkxePlByjUcBuUXR6xVQt8wHR47x0",
+    "cid": "18076645568075940177",
+    "fid": "0x4d51dec727f807b3:0xfadd255eb7ce4151",
+    "placeId": "ChIJswf4J8feUU0RUUHOt14l3fo"
+}

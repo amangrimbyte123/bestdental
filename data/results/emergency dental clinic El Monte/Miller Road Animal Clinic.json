@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Miller Road Animal Clinic",
+    "address": "9328 SW 56th St, Miami, FL 33165",
+    "latitude": 25.7154389,
+    "longitude": -80.3458241,
+    "rating": 4.5,
+    "ratingCount": 208,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet groomer",
+        "Veterinarian"
+    ],
+    "website": "http://www.millerroadanimalclinic.com/",
+    "phoneNumber": "(305) 279-1646",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJWKgIDL-f4QGVp-0zDzKMrN0fVzUJWb_EMFulg2qCgcTa0ozkgQLGEiVCRq5DWtpV4nv5_dMMSqnqWIoCCAUSqbIuJe8bMMZAtKv1d6wivdLHPoVjY_S7kBrqI7cROF_nWDuZ",
+    "cid": "9021546769676195204",
+    "fid": "0x88d9c75e4105afcf:0x7d32f8fd231f5584",
+    "placeId": "ChIJz68FQV7H2YgRhFUfI_34Mn0"
+}

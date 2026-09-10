@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Lewis Cosmetic and Family Dentistry, PLLC",
+    "address": "67-11 75th St, Middle Village, NY 11379",
+    "latitude": 40.712486999999996,
+    "longitude": -73.877332,
+    "rating": 4.9,
+    "ratingCount": 75,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://davidhlewisdds.com/",
+    "phoneNumber": "(718) 326-1212",
+    "openingHours": {
+        "Tuesday": "9 AM–2 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://davidhlewisdds.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=keyqPZLx-k9op1uLIAW1RA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=90.52419&pitch=0&thumbfov=100",
+    "cid": "7460347843631272116",
+    "fid": "0x89c25e657dc81a1b:0x67887ad6507e50b4",
+    "placeId": "ChIJGxrIfWVewokRtFB-UNZ6iGc"
+}

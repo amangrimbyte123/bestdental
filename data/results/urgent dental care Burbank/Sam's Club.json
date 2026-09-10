@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Sam's Club",
+    "address": "16100 S Harlem Ave, Tinley Park, IL 60477",
+    "latitude": 41.5976189,
+    "longitude": -87.7969499,
+    "rating": 4,
+    "ratingCount": 1773,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6485-tinley-park-il",
+    "phoneNumber": "(708) 429-6069",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkFGtjE87nkKeLigESIeBTXSISPoAHi6vcDpxdIkc-2QC7W6agNt4Is2SJ4jnAPMnceqGvQP5o9cFGAN_hYMtLVFFiaF1nDWjySCMF4-2BxSI1P4oJ39KO4dIt5m63hgQ-SF9nVOA",
+    "cid": "15741877239350495157",
+    "fid": "0x880e3e157e1ed28f:0xda7661f1f54b07b5",
+    "placeId": "ChIJj9IefhU-DogRtQdL9fFhdto"
+}

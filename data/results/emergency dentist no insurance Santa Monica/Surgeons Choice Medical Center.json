@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Surgeons Choice Medical Center",
+    "address": "22401 Foster Winter Dr, Southfield, MI 48075",
+    "latitude": 42.4576534,
+    "longitude": -83.2031666,
+    "rating": 3.7,
+    "ratingCount": 102,
+    "type": "Surgical center",
+    "types": [
+        "Surgical center",
+        "Medical Center"
+    ],
+    "website": "https://surgeonschoice.com/",
+    "phoneNumber": "(248) 423-5100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://surgeonschoice.com/make_an_appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGRr9iAu-i8KLHZv-OS-e23-S8z2iQIf6VLm5UoWbPaCuRNeHZTUUNrXk8dtBI9CjABYF-FkDuT3jSdvC7XEl24-z4tpUNXGC4dPGMm1jqiTaWCGhqDRAVnPRhADB42wPe-b0tAg",
+    "cid": "7257698339538915893",
+    "fid": "0x8824c90603bcbb83:0x64b8862fd728d235",
+    "placeId": "ChIJg7u8AwbJJIgRNdIo1y-GuGQ"
+}

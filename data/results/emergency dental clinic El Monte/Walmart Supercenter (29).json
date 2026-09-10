@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "36205 US-27, Haines City, FL 33844",
+    "latitude": 28.1261962,
+    "longitude": -81.6367119,
+    "rating": 4,
+    "ratingCount": 10227,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/725-haines-city-fl/?veh=seo_loc",
+    "phoneNumber": "(863) 422-7537",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmMPd_DeIZW_lsiqbpvBG6ahxfpCN-b8ihBeC0jJ_XOCakJVqvmhWG0Z0yF33LQWKMKYXu4FdFxrWY6UNsMCMsC38cuPKu0Iy1JkO35flfHFjjkVbD387_gfEVz1yDjDaIxBpVX",
+    "cid": "6081580358487890529",
+    "fid": "0x88dd717b48caa80f:0x54661d1d4ca9da61",
+    "placeId": "ChIJD6jKSHtx3YgRYdqpTB0dZlQ"
+}

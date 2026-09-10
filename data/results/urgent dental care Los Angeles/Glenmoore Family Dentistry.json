@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Glenmoore Family Dentistry",
+    "address": "2926 Conestoga Rd, Glenmoore, PA 19343",
+    "latitude": 40.1151781,
+    "longitude": -75.69559989999999,
+    "rating": 5,
+    "ratingCount": 92,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.glenmoorefamilydentistry.com/",
+    "phoneNumber": "(484) 558-8123",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.glenmoorefamilydentistry.com/book-now"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCCogWnXtYf8_njzr8yrYWadsYRe8bx97ct9h4hk6Bk0PJERbZ0BIpqnl9y3vqm295P8iRytWHEgZ1MI8Sl7rXRxW5RB6kqERvxGiOIt-Sm-9PPW8HUwTmZJdEtcIEZMsLHBACZw",
+    "cid": "2375632636372532999",
+    "fid": "0x89c68bdeefa35747:0x20f7f14bcfcf3f07",
+    "placeId": "ChIJR1ej796LxokRBz_Pz0vx9yA"
+}

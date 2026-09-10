@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "ART Orthodontics",
+    "address": "5360 S University Dr #4, Davie, FL 33328",
+    "latitude": 26.0543476,
+    "longitude": -80.2511682,
+    "rating": 4.9,
+    "ratingCount": 86,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.artorthodontics.com/",
+    "phoneNumber": "(954) 595-2847",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.artorthodontics.com/book"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlU9kDVndQCjfZItVRsaT1yGHrhGptDbqZNqrW-04Wpd1qcdhaEl-kIJQ8HdWeINYk3qY2GgT28DX_zeBa-EjItv9dWZJ8cDv2hjQDC1jhJCeTLxGCKy76gxeBb8QntapHZSGWK",
+    "cid": "13126197629725586869",
+    "fid": "0x88d9a9b58744fadf:0xb6299f32db5e35b5",
+    "placeId": "ChIJ3_pEh7Wp2YgRtTVe2zKfKbY"
+}

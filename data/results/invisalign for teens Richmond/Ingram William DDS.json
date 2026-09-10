@@ -1,0 +1,25 @@
+{
+    "position": 16,
+    "title": "Ingram William DDS",
+    "address": "1429 Chester Blvd # B, Richmond, IN 47374",
+    "latitude": 39.8475697,
+    "longitude": -84.8881814,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(765) 935-7233",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TV_4h1ZhZhQMyfMYKyWq9w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=84.622475&pitch=0&thumbfov=100",
+    "cid": "11102159226154117646",
+    "fid": "0x884000f2a66bc889:0x9a12cafe92bdea0e",
+    "placeId": "ChIJichrpvIAQIgRDuq9kv7KEpo"
+}

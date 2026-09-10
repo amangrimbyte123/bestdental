@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "The Dental Office At Melrose Park",
+    "address": "818 N 19th Ave, Melrose Park, IL 60160",
+    "latitude": 41.8948578,
+    "longitude": -87.85700419999999,
+    "rating": 4.3,
+    "ratingCount": 24,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.thedentalofficeatmelrosepark.com/",
+    "phoneNumber": "(708) 450-1170",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "12:30–7:30 PM",
+        "Thursday": "12:30–7:30 PM",
+        "Friday": "8:30 AM–3:30 PM",
+        "Saturday": "8:30 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.thedentalofficeatmelrosepark.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRAOOzpYeDvGcgkJeZd3lHFrLgCub1HbjKj5jxmdbkPfxAU_vaYt_0hTIyZ8hDaCB1MFIjsdSR1ybFOC2xm4fb6ZU2wSvr0Qnk33wKg1sBBpBw3P4pmxZz6CsVIauRuXL4Bec",
+    "cid": "7249111652985352525",
+    "fid": "0x880e4aaa29b42c3f:0x649a04a41556314d",
+    "placeId": "ChIJPyy0KapKDogRTTFWFaQEmmQ"
+}

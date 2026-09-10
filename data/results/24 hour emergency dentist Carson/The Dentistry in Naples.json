@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "The Dentistry in Naples",
+    "address": "1001 Crosspointe Dr #2, Naples, FL 34110",
+    "latitude": 26.273605399999997,
+    "longitude": -81.7993341,
+    "rating": 4.9,
+    "ratingCount": 355,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "http://thedentistrynaples.com/",
+    "phoneNumber": "(239) 566-2422",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNq1W616zFg_DvGXYC6JruJhLpnWGe8o3G6U4TU-QmaxcTASKcNfYiGOY9eLoNrdeQ9h5K48gAuNRuOLDO-mrSTiWO-i8Ws7MUcRjjj8Rzg_tQudITANTMWrZXhB4cd_7btbaS",
+    "cid": "2654976393921779206",
+    "fid": "0x88db1ea965279e89:0x24d85ef6aec15606",
+    "placeId": "ChIJiZ4nZake24gRBlbBrvZe2CQ"
+}

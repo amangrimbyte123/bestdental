@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Dr. Grant Dasher",
+    "address": "10C Yorkshire St, Asheville, NC 28803",
+    "latitude": 35.556188999999996,
+    "longitude": -82.53628499999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "website": "https://www.ashevilledental.com/team/doctor-dasher/",
+    "phoneNumber": "(828) 277-9907",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6sK7sL_NCh2xrGCzE1uc2w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=117.0943&pitch=0&thumbfov=100",
+    "cid": "358957555781107949",
+    "fid": "0x8859f31ef56ef999:0x4fb45fec1c680ed",
+    "placeId": "ChIJmflu9R7zWYgR7YDGwf5F-wQ"
+}

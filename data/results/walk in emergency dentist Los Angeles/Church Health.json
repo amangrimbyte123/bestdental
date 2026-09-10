@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "Church Health",
+    "address": "1350 Concourse Ave Ste 142, Memphis, TN 38104",
+    "latitude": 35.1520765,
+    "longitude": -90.0155353,
+    "rating": 4.3,
+    "ratingCount": 502,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Medical clinic",
+        "Doctor",
+        "Mental health clinic",
+        "Nutritionist",
+        "Optometrist",
+        "Pharmacy",
+        "Physical therapy clinic"
+    ],
+    "website": "http://churchhealth.org/",
+    "phoneNumber": "(901) 272-0003",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–12 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7XgfQzs8dDF85GOmoy30_wcYZx_Q7b0FvdL0b6gTnFGHfCCqt8vaNdOlR9Y6AT0neWUZZp4hSjqvHZuN7FVrxDuzSB9nm9KE2SFYsQx0LWn1zsNItuxjSKUiXiI4aEWlr7jqxVg",
+    "cid": "6504055510864471673",
+    "fid": "0x87d57e3c33cc6311:0x5a430c06f47fa679",
+    "placeId": "ChIJEWPMMzx-1YcReaZ_9AYMQ1o"
+}

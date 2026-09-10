@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Access Dental Care",
+    "address": "513 White Oak St Ste D, Asheboro, NC 27203",
+    "latitude": 35.7129209,
+    "longitude": -79.8149225,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.accessdentalcare.org/",
+    "phoneNumber": "(336) 626-7232",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=a8abp3tr1643yTYUrJ8mOg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=228.12485&pitch=0&thumbfov=100",
+    "cid": "17763277546186746780",
+    "fid": "0x88536928c126e301:0xf683d6d07b222b9c",
+    "placeId": "ChIJAeMmwShpU4gRnCsie9DWg_Y"
+}

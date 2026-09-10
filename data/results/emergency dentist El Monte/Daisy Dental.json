@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Daisy Dental",
+    "latitude": 38.8938062,
+    "longitude": -77.01447259999999,
+    "rating": 4.9,
+    "ratingCount": 22,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://daisydentaldc.com/",
+    "phoneNumber": "(202) 496-0891",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXMAf2gKnFLJRbWDoKTtzLH8Fw-yYST8TGZpya8Q63HrzX0cDlG9mmjHsDQ8-yOiS68_xpbg2vUYFJrFGxKS9LUDUf8NKyRtaUFvtVzSLEl7ygQGGlIScTII6QvQKsKhYJEvIEKA",
+    "cid": "8491457936462111823",
+    "fid": "0x2504cf345888288b:0x75d7b800e7fee44f",
+    "placeId": "ChIJiyiIWDTPBCURT-T-5wC413U"
+}

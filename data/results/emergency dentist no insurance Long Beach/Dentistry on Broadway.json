@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Dentistry on Broadway",
+    "address": "133 Broadway, Lynbrook, NY 11563",
+    "latitude": 40.6543049,
+    "longitude": -73.6764417,
+    "rating": 5,
+    "ratingCount": 303,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist",
+        "Endodontist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.dentistryonbroadway.com/",
+    "phoneNumber": "(516) 336-8478",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn-EZrtNGLM6fjORQ7tTIBoiGbNIcjh_fENeVIZJia1r4-bwkQAgrnq3tLdviPoCwDXJ8p3uDTyS80kbrM3sF4YrqBUJOLWZWV7NxU7QbxQlPoZIHHlQqYhZTDWXGdm8ykv_9tfqQ",
+    "cid": "15985683145077453093",
+    "fid": "0x89c264bfd2af6413:0xddd88e1fea4a7125",
+    "placeId": "ChIJE2Sv0r9kwokRJXFK6h-O2N0"
+}

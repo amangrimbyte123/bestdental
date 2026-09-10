@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Adirondack Orthodontics",
+    "address": "939 NY-146 Ste 400, Clifton Park, NY 12065",
+    "latitude": 42.8687019,
+    "longitude": -73.80308529999999,
+    "rating": 4.9,
+    "ratingCount": 430,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://adirondackorthodontics.com/",
+    "phoneNumber": "(518) 631-9771",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "9 AM–4 PM",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://adirondackorthodontics.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmQuyBr3goXAB_QE1vqp95Wcvf4UXWXlReXoRuO5RgORPOY2bo_ULUGdREEnH0WR_---0rK6CI9W6kxxJF5w4gcAYgsBRS0ZVN9FnQjMSbaNov7cnLzw-KgrzW3RY57kATfos",
+    "cid": "9503252043268823529",
+    "fid": "0x89de6e3f5211d70d:0x83e255620a0b19e9",
+    "placeId": "ChIJDdcRUj9u3okR6RkLCmJV4oM"
+}

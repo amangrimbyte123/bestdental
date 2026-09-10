@@ -1,0 +1,40 @@
+{
+    "position": 6,
+    "title": "Old Greenwich Dental Center",
+    "address": "182 Sound Beach Ave, Old Greenwich, CT 06870",
+    "latitude": 41.0325796,
+    "longitude": -73.5680064,
+    "rating": 4.8,
+    "ratingCount": 507,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Endodontist",
+        "Orthodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://oldgreenwichdental.com/",
+    "phoneNumber": "(475) 252-5177",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/underbitedental?lid=23547&rwg_token=AE37R_irtemUzXb2tgM5ICYvBq_aVnrtypcGbqoTIix2UUJnj9pTVSgi0guG9FF-mF6L0Eh6h3ZgJ_Y_f3LW05ccr1EZRHoEyg%3D%3D",
+        "https://app.nexhealth.com/appt/underbitedental?lid=23547"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmNra2t_GDVSMlSW4VS6NWBJwoGwrhnRJ96bVbz8J42GuNLkk_nNVQdtgHi4P2Agp4bPqH-Fp7oFdecWdBRvUcBa-RFakON9o2aRTt2zLHla3J7raFN4nMsGmipIVuk5nAJVehNGG6Iqoe",
+    "cid": "15086358073802235696",
+    "fid": "0x89c298b655aa1721:0xd15d82bcb7541f30",
+    "placeId": "ChIJIReqVbaYwokRMB9Ut7yCXdE"
+}

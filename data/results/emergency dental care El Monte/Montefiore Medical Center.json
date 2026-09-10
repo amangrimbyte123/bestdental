@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Montefiore Medical Center",
+    "address": "951 Prospect Ave, Bronx, NY 10459",
+    "latitude": 40.8224969,
+    "longitude": -73.9007029,
+    "rating": 2.3,
+    "ratingCount": 109,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "http://www.montefiore.org/",
+    "phoneNumber": "(718) 860-8440",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhdt1-CZPnAJ6Avj2wIYz3LBz7Aq_z-5ZAC87Ieho9umcKv8u3Kuwm-lxYOxP3BxSLKH_DrVt6YsByL2Osnhm8R4svDCjUl1tHDdIXyUKBd5GSXUOmhmnr2D604y7I6fzjCgU",
+    "cid": "5860094041519421683",
+    "fid": "0x89c2f44d555ceabb:0x51533c7b8f25f8f3",
+    "placeId": "ChIJu-pcVU30wokR8_glj3s8U1E"
+}

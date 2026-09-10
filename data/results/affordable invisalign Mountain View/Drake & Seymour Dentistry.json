@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Drake & Seymour Dentistry",
+    "address": "1215 SE Industry Dr, Oxford, NC 27565",
+    "latitude": 36.3128466,
+    "longitude": -78.5534624,
+    "rating": 5,
+    "ratingCount": 766,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.myoxforddentist.com/",
+    "phoneNumber": "(919) 693-9555",
+    "openingHours": {
+        "Tuesday": "7 AM–2:30 PM",
+        "Wednesday": "7 AM–2:30 PM",
+        "Thursday": "7 AM–2:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–2:30 PM"
+    },
+    "bookingLinks": [
+        "https://myoxforddentist.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkm09IGPOnpzKKFBe2HL3szt4-k6q3Ha-1o_RSZZxnR4Ir-g6f10NFQp2HxQDE2htzDc5CmPo3Gkz6fHZaBHCJ9I41IbO5PBoUicNSEjdu1uFfrF-X524A8Q260VAHgGtTuNzEP",
+    "cid": "5783891666200544434",
+    "fid": "0x89ada408b90746e7:0x504482d37739c4b2",
+    "placeId": "ChIJ50YHuQikrYkRssQ5d9OCRFA"
+}

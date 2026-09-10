@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Unique Dental Spa",
+    "address": "736 Holcomb Bridge Rd, Norcross, GA 30071",
+    "latitude": 33.9461566,
+    "longitude": -84.2241432,
+    "rating": 4.8,
+    "ratingCount": 427,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://uniquedentalspa.com/",
+    "phoneNumber": "(470) 422-7804",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "11 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/soe/new/dental?pid=ASC8000000001074&amp;mode=externalLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWliBHm4WZII1U60brw3mRBe52XcRaytOVUkwqutUxWq9G1_F7IaKzoBFvsPRe4nEu4wkn944Ony44QBZXWoKblI1gkWTjTeFXroMXkZMetv3Ad5AzR_sUpJkUwvXqOmroKZ_KMYsx1dt64",
+    "cid": "12111797310700519540",
+    "fid": "0x88f5a1557b7cf305:0xa815bf7ba7d60074",
+    "placeId": "ChIJBfN8e1Wh9YgRdADWp3u_Fag"
+}

@@ -1,0 +1,25 @@
+{
+    "position": 8,
+    "title": "Robertsdale Dental Care",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://robertsdaledental.com/",
+    "phoneNumber": "(251) 947-3636",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "17793727269045353239",
+    "fid": "0x87f54f72decb02a9:0xf6f004ad0da13b17",
+    "placeId": "ChIJqQLL3nJP9YcRFzuhDa0E8PY"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Hennepin County Medical Center Emergency Room",
+    "address": "727 S 8th St, Minneapolis, MN 55404",
+    "latitude": 44.9717774,
+    "longitude": -93.2622336,
+    "rating": 2.5,
+    "ratingCount": 146,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.hcmc.org/",
+    "phoneNumber": "(612) 873-6963",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksdKyVToBnJT8J6qFk0_hTJwW1hM68bVKlXoEcBvHCK_Yreif4pfnFJgTvWwMncZcThP4CHSnjuJZDoBlCk6cPbOgN5Jv2O6cMWHXH2hPISLLlr_qQh-PgbOWXIN6fNs5sNye17zqRj9JO",
+    "cid": "14716334359139940672",
+    "fid": "0x52b332a00e380a6b:0xcc3aec2110697940",
+    "placeId": "ChIJawo4DqAys1IRQHlpECHsOsw"
+}

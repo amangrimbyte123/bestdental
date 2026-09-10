@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Bradenton Family Medical Center",
+    "address": "4805 26th St W, Bradenton, FL 34207",
+    "latitude": 27.455749599999997,
+    "longitude": -82.58722809999999,
+    "rating": 3,
+    "ratingCount": 111,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center",
+        "Family practice physician",
+        "Obstetrician-gynecologist"
+    ],
+    "website": "https://mcr.health/location/bradenton-family-medical-center/",
+    "phoneNumber": "(941) 753-7843",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEeh5_3mfbLe0NHktEUwrXwIFzf0yNyvw2G1yUJSIwdZ1g2nCN7ZuW8Hv8LvC02MXoe05Oi35_kwuZBEqcQe8AFUJ7S8RcELTPfZ2ek2piG4IBica9nlFBcHsbJPC9sx60mO1glQ",
+    "cid": "7311636502219682752",
+    "fid": "0x88c3167248eac409:0x657826a8f99573c0",
+    "placeId": "ChIJCcTqSHIWw4gRwHOV-agmeGU"
+}

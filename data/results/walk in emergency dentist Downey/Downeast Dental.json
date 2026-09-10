@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Downeast Dental",
+    "address": "192 Main St, Ellsworth, ME 04605",
+    "latitude": 44.5422739,
+    "longitude": -68.42258819999999,
+    "rating": 4.9,
+    "ratingCount": 250,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://downeastdental.com/",
+    "phoneNumber": "(207) 667-3009",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFzF_W1w25Gg3UMGUbacmOjd8VWTrIoxQIjratOedjbPUOPpLx2fWyTXCFo_HMbX4I6suWoaaKXiMQPa88ydPbpzvKJckdVT1_-MM6O8tKfdLmev2LfunD6dvqt61o_MdzpPPBXXobRBzy",
+    "cid": "7463126802468657927",
+    "fid": "0x4caef1320836198f:0x67925a4916d75b07",
+    "placeId": "ChIJjxk2CDLxrkwRB1vXFklakmc"
+}

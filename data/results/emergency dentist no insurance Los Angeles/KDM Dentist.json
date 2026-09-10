@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "KDM Dentist",
+    "address": "Rosedale Ave, Bronx, NY 10473",
+    "latitude": 40.821723,
+    "longitude": -73.8667171,
+    "rating": 1.8,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 620-4200",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bM3dZbdv3p5YoBFVadbgQA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=196.44868&pitch=0&thumbfov=100",
+    "cid": "3371634884972898168",
+    "fid": "0x89c2f5a02a045b61:0x2eca74106f1fe778",
+    "placeId": "ChIJYVsEKqD1wokReOcfbxB0yi4"
+}

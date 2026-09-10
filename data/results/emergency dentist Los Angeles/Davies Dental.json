@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Davies Dental",
+    "address": "9850 E 79th St, Indianapolis, IN 46256",
+    "latitude": 39.8995165,
+    "longitude": -85.9931539,
+    "rating": 4.8,
+    "ratingCount": 302,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.daviesdental.com/",
+    "phoneNumber": "(317) 288-5388",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.daviesdental.com/schedule"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlRC2S4N_vooBFYRTKXEYvDS_WSXPhm0vBFtICmJzTtjEHnnvRNGYoQgnyZnvYf76nobxeWNGXO_8HxsUQ5iFkgjTFfjSKWwHwSc8oL5_ElPn3j_OoqXvH5eSjt_ZJ2BU16xnTu",
+    "cid": "16463178074103279450",
+    "fid": "0x886b4b47a0511845:0xe478f53b94ecef5a",
+    "placeId": "ChIJRRhRoEdLa4gRWu_slDv1eOQ"
+}

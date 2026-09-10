@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Stark State College",
+    "address": "6200 Frank Ave NW, North Canton, OH 44720",
+    "latitude": 40.8701182,
+    "longitude": -81.4395535,
+    "rating": 4.1,
+    "ratingCount": 176,
+    "type": "College",
+    "types": [
+        "College"
+    ],
+    "website": "https://www.starkstate.edu/",
+    "phoneNumber": "(330) 494-6170",
+    "openingHours": {
+        "Tuesday": "8 AM–6:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkppIiHG6zVFdJN4QuXyp10kdbP3PjMBwy1hIaQXh9mC_MoEC0YoNr0IWffeJAf6QcaZpYTIAiiG1wfDbilMgIqmqODKqDG3-lbRIrnzyDtHWFiEUaH4xyGlBereajcq65FnkCxhg",
+    "cid": "12434655132765543492",
+    "fid": "0x8836d6ba7d4fc341:0xac90c4f62cfa5c44",
+    "placeId": "ChIJQcNPfbrWNogRRFz6LPbEkKw"
+}

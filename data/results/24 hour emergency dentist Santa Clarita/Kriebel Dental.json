@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Kriebel Dental",
+    "address": "WVQW+C3H, Av. de las Américas, San José, Sabana Nte, 10108, Costa Rica",
+    "latitude": 9.9385724,
+    "longitude": -84.1047512,
+    "rating": 5,
+    "ratingCount": 146,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Dental clinic",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://kriebeldental.com/",
+    "phoneNumber": "+506 2290 3939",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnpJCIGFRlMZ7_i3xqQMMa6fcke2eP3f304dOgxQUnMY_4nmC3nA1vefUL8liN6sSCqiSV_rHq-uGTwue9qCG_Axxn1FGgsFf3xrgAI-isPETtAW17igxC22__mvJBBTpXsJWXbhw",
+    "cid": "7386205282561410125",
+    "fid": "0x8fa0fcaabd516acb:0x66811292192fc44d",
+    "placeId": "ChIJy2pRvar8oI8RTcQvGZISgWY"
+}

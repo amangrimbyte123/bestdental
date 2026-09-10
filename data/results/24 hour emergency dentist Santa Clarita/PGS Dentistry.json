@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "PGS Dentistry",
+    "address": "36600 Heritage Dr, Richmond, MI 48062",
+    "latitude": 42.7987823,
+    "longitude": -82.743782,
+    "rating": 4.8,
+    "ratingCount": 197,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental laboratory",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.pgsdentistry.com/",
+    "phoneNumber": "(586) 727-3815",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.pgsdentistry.com/richmond-mi-office"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmG9-TFK20PVC1ADsuxJhbw1QwJD-R5mCCdbUbHDmbVqLAJw3Cz-ucWLkD6zu691vqvkNFIRs6WC0C34Mxb9NC3UR-ItVXmTSA5Rvlu39XsWcW6t9cAJdGl0QABgGnVC5-0buwmKA",
+    "cid": "16774509620438323369",
+    "fid": "0x88250550771599bd:0xe8cb079fe79950a9",
+    "placeId": "ChIJvZkVd1AFJYgRqVCZ558Hy-g"
+}

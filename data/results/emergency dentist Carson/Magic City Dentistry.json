@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Magic City Dentistry",
+    "address": "2117 1st Ave N, Birmingham, AL 35203",
+    "latitude": 33.515318,
+    "longitude": -86.80351139999999,
+    "rating": 4.9,
+    "ratingCount": 716,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.magiccitydentistry.com/",
+    "phoneNumber": "(205) 238-6800",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoy5GBrfmzOvdWMoNmF-g9jzPMoeciin1T-_p2PT9vxn9Qb4Taw6mylasbUUs2zR65jNOAAHMxNf4rd14pXgY-kXFY350XxlIyqBOTsdKrFqF1guC9OkePd-oIaJwJPKvfMNBg",
+    "cid": "9816618967110369649",
+    "fid": "0x88891b315a8e31f9:0x883ba2f09df9c171",
+    "placeId": "ChIJ-TGOWjEbiYgRccH5nfCiO4g"
+}

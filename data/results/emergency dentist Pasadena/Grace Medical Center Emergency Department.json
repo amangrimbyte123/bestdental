@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Grace Medical Center Emergency Department",
+    "address": "2000 W Baltimore St, Baltimore, MD 21223",
+    "latitude": 39.2883819,
+    "longitude": -76.6495963,
+    "rating": 1.8,
+    "ratingCount": 45,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.lifebridgehealth.org/locations/grace-medical-center-emergency-department",
+    "phoneNumber": "(410) 362-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhwrBL5eEQ13BRz32-1SvWJmkQJDMRBvw2kq61cDbCqNGY6ONFPE_yqqfmwdOzOIsc5g_ce7XZHxnfWfdf6I3qjTFLm1SE3i-YAyACr8qNB06i1vNhrZNvfioIv-wG-q45dO8Z",
+    "cid": "12281615335777483870",
+    "fid": "0x89c81ca91712b06f:0xaa711013bd01bc5e",
+    "placeId": "ChIJb7ASF6kcyIkRXrwBvRMQcao"
+}

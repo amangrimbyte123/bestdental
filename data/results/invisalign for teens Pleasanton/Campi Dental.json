@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Campi Dental",
+    "address": "2041 NJ-35, Wall Township, NJ 07719",
+    "latitude": 40.1479145,
+    "longitude": -74.0583546,
+    "rating": 5,
+    "ratingCount": 566,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.campidental.com/",
+    "phoneNumber": "(732) 449-2228",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.campidental.com/patient-information/scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxJpCHH--SKG6N_CTOR7rOEGwV4mZuP3PE48-dtYLcJ-wGF8BHwoU2_MEuHdcKEvtuPCU3t7ElfWwFCLQb5ykDhnb6fuT61y8zKlPrGu97maCRPr8zoq8BCDULpJkCPYk3QS27",
+    "cid": "5740768788368018530",
+    "fid": "0x89c187be645c8b25:0x4fab4ecc10534c62",
+    "placeId": "ChIJJYtcZL6HwYkRYkxTEMxOq08"
+}

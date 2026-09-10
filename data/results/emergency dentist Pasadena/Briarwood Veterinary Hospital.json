@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Briarwood Veterinary Hospital",
+    "address": "8213 Saginaw Rd, Grand Blanc, MI 48439",
+    "latitude": 42.9126188,
+    "longitude": -83.60834589999999,
+    "rating": 4.8,
+    "ratingCount": 261,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://briarwoodveterinaryhosp.com/",
+    "phoneNumber": "(810) 695-6055",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/66abba679fd29?r=8&rwg_token=AE37R_glej5c-xHS_uFWyMNM-63q3I8fMHVG2X5z0gIhOwQ0XRxjtQPxPAWsRMXL1gcWaP65zD1eVwzrDNhz_XgpZDy8PMhwcg%3D%3D",
+        "http://briarwood-veterinary-hospital.book-myvet.online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2D3AR-aYCFJ5jqNnNSAkYLmSdznGndiI-WZvpwHw9-XZ3vs363vY01C8--RfAPRwjAqFfXBnkVzosdzcJIQdXeh3660xw-qFDowDBKLxkPE15wR8nViQKFiviK8p3yHcWyQnH",
+    "cid": "15622022408882087602",
+    "fid": "0x88237de420f1ed6f:0xd8cc929ca29be6b2",
+    "placeId": "ChIJb-3xIOR9I4gRsuabopySzNg"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Mi Plaza Dental-- (Dentista)",
+    "address": "3991 Nolensville Pk, Nashville, TN 37211",
+    "latitude": 36.0843357,
+    "longitude": -86.7283937,
+    "rating": 4.8,
+    "ratingCount": 440,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.miplazadental.com/",
+    "phoneNumber": "(615) 750-5088",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.meetaxle.com/onlinescheduling.aspx?practice=Mi+Plaza+Dental&marketingtype=Google&rwg_token=AE37R_jqVqzGGKhuAd1n12yeNILJZ2qgVUpyZs_N09wnviLYNla8MHUUltFbTILPuUsvUDCSCLpC9vWRS44ZJF5Gry-MIj8RTyqA6WcBM3I2kmDecxfREi4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzd_IISgb3KkrI-i1pD0AFpZp0SSU6YZXZio-Gf52FQ1plQwnOHr_S3giKvc1evnEZjbSSmuSRaHgQVy4RVmqy_NJW1zo9NktwPgDDL5Fk3rCG5E1AVeSZPAhKbthgdXLPTOgUfA",
+    "cid": "3801421371671874537",
+    "fid": "0x88646fa938250495:0x34c15c98c4148be9",
+    "placeId": "ChIJlQQlOKlvZIgR6YsUxJhcwTQ"
+}

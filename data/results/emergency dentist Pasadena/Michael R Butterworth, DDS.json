@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Michael R Butterworth, DDS",
+    "address": "31059 Dupont Blvd, Dagsboro, DE 19939",
+    "latitude": 38.5536856,
+    "longitude": -75.2667649,
+    "rating": 4.9,
+    "ratingCount": 75,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dagsborodentist.com/",
+    "phoneNumber": "(302) 732-9850",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "cid": "12419106661335020877",
+    "fid": "0x89b8dcb2f0dff88b:0xac5987b5908fb54d",
+    "placeId": "ChIJi_jf8LLcuIkRTbWPkLWHWaw"
+}

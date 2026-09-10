@@ -1,0 +1,34 @@
+{
+    "position": 1,
+    "title": "Darien Dental Associates",
+    "address": "106 Noroton Ave #205, Darien, CT 06820",
+    "latitude": 41.0677422,
+    "longitude": -73.4895406,
+    "rating": 4.9,
+    "ratingCount": 209,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://dentist-darien.com/",
+    "phoneNumber": "(203) 655-9922",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dentist-darien.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAgXI0LQ-uMnKCdTrydQGvS9kfmaWXr74Sj_d3EpXZLlFrPCG4CIrERVM-3DfJ7EvO7E1e-flbq6nHAHG72J9triLQIHWH8CLoFt7A5haLAyJg-JDFadbHlqsvstzozQa5UxtO",
+    "cid": "5896907558270689315",
+    "fid": "0x89e81e22fa3915f7:0x51d6062e5c0a6023",
+    "placeId": "ChIJ9xU5-iIe6IkRI2AKXC4G1lE"
+}

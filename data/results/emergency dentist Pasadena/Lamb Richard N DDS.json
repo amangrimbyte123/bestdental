@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Lamb Richard N DDS",
+    "address": "1600 E Fort Ave, Baltimore, MD 21230",
+    "latitude": 39.268679999999996,
+    "longitude": -76.59216599999999,
+    "rating": 4.8,
+    "ratingCount": 37,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://drlambdds.com/",
+    "phoneNumber": "(410) 332-0555",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=909V_Hn-uqc5zzFJc-oqig&cb_client=search.gws-prod.gps&w=80&h=92&yaw=60.636005&pitch=0&thumbfov=100",
+    "cid": "6042921176634789157",
+    "fid": "0x89c8039e5f96ec4b:0x53dcc4cb1b008d25",
+    "placeId": "ChIJS-yWX54DyIkRJY0AG8vE3FM"
+}

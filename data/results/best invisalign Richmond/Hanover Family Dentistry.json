@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Hanover Family Dentistry",
+    "address": "7239 Mechanicsville Tpke #3, Mechanicsville, VA 23111",
+    "latitude": 37.610117699999996,
+    "longitude": -77.352203,
+    "rating": 4.4,
+    "ratingCount": 17,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist"
+    ],
+    "website": "http://hanoverfamilydentistry.com/",
+    "phoneNumber": "(804) 730-9414",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "http://hanoverfamilydentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkoZ3kPeHloofDAhFa3JFSw0mAlD-C9E7t9RXrOSUCq4_yV-uvUA-aLxT4pU0BHJzJ6NGliNOLjnkiLXpoggqxsN7Eyv4yFjcPcyARQiqY0F-4XlWYpqwTH4viruQdMF0H5ZVaI7Q",
+    "cid": "13447248629078627785",
+    "fid": "0x89b119decc392c09:0xba9e3961ae9715c9",
+    "placeId": "ChIJCSw5zN4ZsYkRyRWXrmE5nro"
+}

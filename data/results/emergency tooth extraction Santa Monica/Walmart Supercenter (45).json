@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "3701 E Calumet St, Appleton, WI 54915",
+    "latitude": 44.2410849,
+    "longitude": -88.3515405,
+    "rating": 3.7,
+    "ratingCount": 4867,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2958-appleton-wi/?veh=seo_loc",
+    "phoneNumber": "(920) 996-0573",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlr0saBqu5t4UXZLM3OWJrhU8wRoRJKwkjgfADdgq2z1RaPUimsc-2b6Qhy7i_lLIsYdkGAr2hqaKsJAtUuQHifq792rbmAFEtic5YFX_sA2mAXN6J4jv81OGntUDKbRSIdFJ2B",
+    "cid": "11464644758352828583",
+    "fid": "0x8803b07065aedee5:0x9f1a99aa59aa18a7",
+    "placeId": "ChIJ5d6uZXCwA4gRpxiqWaqZGp8"
+}

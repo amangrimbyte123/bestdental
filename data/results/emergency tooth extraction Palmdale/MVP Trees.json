@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "MVP Trees",
+    "latitude": 45.2241024,
+    "longitude": -92.92581349999999,
+    "rating": 4.8,
+    "ratingCount": 6,
+    "type": "Tree service",
+    "types": [
+        "Tree service",
+        "Service establishment"
+    ],
+    "website": "http://mvptrees.com/",
+    "phoneNumber": "(651) 354-1438",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmflUEg3MCBxcGNbIGrjRKV0SEpx29XKIr-SuYRL4xxkqaX_Yk3Al8_AAJcV4pChCfISwWDd49K18cYSZLo1eWQDRKj2Du1S2G7ocvcX8OpVfJOfSaCPBnCGtYyilpwH-rb7Iuagg",
+    "cid": "17065354776517955173",
+    "fid": "0x8f6b49c07d6b8e77:0xecd451c0cc5e4e65",
+    "placeId": "ChIJd45rfcBJa48RZU5ezMBR1Ow"
+}

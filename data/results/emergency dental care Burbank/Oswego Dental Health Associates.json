@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Oswego Dental Health Associates",
+    "address": "12 New St, Oswego, NY 13126",
+    "latitude": 43.448108399999995,
+    "longitude": -76.5402466,
+    "rating": 2.9,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://oswegodentalhealthassociates.com/",
+    "phoneNumber": "(315) 342-5800",
+    "openingHours": {
+        "Tuesday": "7:30 AM–3:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM",
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "7:30–11:30 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–3:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=DpS2eU-_kTK-zL4Qt5BdRg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=79.461876&pitch=0&thumbfov=100",
+    "cid": "2584811654979471149",
+    "fid": "0x89d76353aa893955:0x23df18815a57472d",
+    "placeId": "ChIJVTmJqlNj14kRLUdXWoEY3yM"
+}

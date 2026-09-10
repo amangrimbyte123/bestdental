@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Connecticut East Dental Center",
+    "address": "281 Hartford Turnpike #210, Vernon, CT 06066",
+    "latitude": 41.8268148,
+    "longitude": -72.4933508,
+    "rating": 4.3,
+    "ratingCount": 68,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://cteastdentalcenter.com/",
+    "phoneNumber": "(860) 875-5989",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBFh9SOrPIG_huhRzgTXnxqkP_8oK-mF6exgxuIRILOOG0s1xPb9h9mjR4GaWFLwjofmjFg4HRclj_DlR530-VzTsXRV8dtriIVzC_4oXnUKkZ-aEohc7Yc4mjhSiaaHJReK5g",
+    "cid": "15575829190428977250",
+    "fid": "0x89e6f7dc2f0092e5:0xd828761fd9ade862",
+    "placeId": "ChIJ5ZIAL9z35okRYuit2R92KNg"
+}

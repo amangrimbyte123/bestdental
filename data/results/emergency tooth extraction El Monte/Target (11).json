@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "2887 S Rochester Rd, Rochester Hills, MI 48307",
+    "latitude": 42.637389299999995,
+    "longitude": -83.12921399999999,
+    "rating": 3.8,
+    "ratingCount": 517,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/rochester/351",
+    "phoneNumber": "(248) 853-1590",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmC8VEEm8NVH-QjXrnz34ON1PHLn_DkfSkYQeL1fwDT0xz-V_imzZw_IM3B8Mojkkv9Nx9q15ycPqfk1LeOXwfpMWORQNEXY4oSI94udnxq0-Cy7DeqwfZZOBwWkja10IITyVT5",
+    "cid": "10787687058391718111",
+    "fid": "0x8824c25d844e915f:0x95b59039578458df",
+    "placeId": "ChIJX5FOhF3CJIgR31iEVzmQtZU"
+}

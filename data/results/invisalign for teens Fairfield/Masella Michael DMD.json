@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Masella Michael DMD",
+    "address": "195 Fairfield Ave STE 3A, West Caldwell, NJ 07006",
+    "latitude": 40.861053,
+    "longitude": -74.2852824,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "http://www.masellafamilydental.com/",
+    "phoneNumber": "(973) 226-3242",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UostsHJDpDxvt70bFqanPw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=283.64438&pitch=0&thumbfov=100",
+    "cid": "12176089532539077022",
+    "fid": "0x89c300ebd19246f5:0xa8fa28eb0c58019e",
+    "placeId": "ChIJ9UaS0esAw4kRngFYDOso-qg"
+}

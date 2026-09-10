@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Sinai-Grace Hospital: Emergency Room",
+    "address": "6071 Outer Dr W, Detroit, MI 48235",
+    "latitude": 42.4180364,
+    "longitude": -83.1816608,
+    "rating": 1.8,
+    "ratingCount": 216,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.sinaigrace.org/emergency",
+    "phoneNumber": "(313) 966-3300",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfygUrnB0tnX2etDe8sHoOI9OcJd19tlzF5euIcQhEXUTolZemfi7v9t3FOfzFp7E2S_L_UwVRC1uNsoxomZfQ8uN8T_37kBjtuv-lzgEhia0eY3RhKScJk5eYrPxGMZ4E7sE",
+    "cid": "13504027302873966854",
+    "fid": "0x8824cbe6675b5959:0xbb67f148d8faa906",
+    "placeId": "ChIJWVlbZ-bLJIgRBqn62EjxZ7s"
+}

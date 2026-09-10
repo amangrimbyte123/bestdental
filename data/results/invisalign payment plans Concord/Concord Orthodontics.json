@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Concord Orthodontics",
+    "address": "16 Foundry St #202, Concord, NH 03301",
+    "latitude": 43.235130999999996,
+    "longitude": -71.5393363,
+    "rating": 4.6,
+    "ratingCount": 25,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.concordorthodontics.net/",
+    "phoneNumber": "(603) 333-2538",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmLkgp0AaWpO0fY6q-aBwQvQ1F_O7KyF9KrBQ_o3vzOMNW6PPPZc5LuDh1WnbSB5mPGDK9uibn5robjYMs5Msp2KUgzRJBczmf72uAXV8Ka9y8tbsp5kKdHiy79-Rs6VefOyze-1Wjdy_j9",
+    "cid": "18389637208693160231",
+    "fid": "0x89e26b1a82743c0b:0xff351d9bdc763927",
+    "placeId": "ChIJCzx0ghpr4okRJzl23JsdNf8"
+}

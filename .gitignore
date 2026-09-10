@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# scraped source images under data/results/ — build inputs only.
+# download-images.mjs mirrors the ones the site needs into public/listings/,
+# which IS committed. These originals are multi-GB and must stay local.
+data/results/**/*.jpg
+data/results/**/*.jpeg
+data/results/**/*.png
+data/results/**/*.webp
+data/results/**/*.gif

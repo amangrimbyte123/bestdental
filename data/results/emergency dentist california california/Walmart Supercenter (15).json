@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "5511 Deep Lake Rd, Oviedo, FL 32765",
+    "latitude": 28.617290099999998,
+    "longitude": -81.259971,
+    "rating": 4.2,
+    "ratingCount": 4540,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5894-oviedo-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 618-5013",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm76LdP-2D8hvXkbkBdCAVJGNZeh7NbO2n4Xve6Ej74si_GeR3q2dojIpA3ENEacRBeI6Z6Hyb9niD2mIFDOiz99TW5J_lgHnJpenXv8_H8LxURZ5a-C_roaP_gUji7QyAKojE8XQ",
+    "cid": "13963505235236979947",
+    "fid": "0x88e76f2ed5e08775:0xc1c85607959b84eb",
+    "placeId": "ChIJdYfg1S5v54gR64SblQdWyME"
+}

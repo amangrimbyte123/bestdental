@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "12 Month Smiles LLC",
+    "address": "86 Tunxis Hill Rd, Fairfield, CT 06825",
+    "latitude": 41.1772305,
+    "longitude": -73.2246672,
+    "rating": 4.9,
+    "ratingCount": 117,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.12monthsmiles.com/",
+    "phoneNumber": "(475) 282-4551",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=pi1HLuYojDpQmoQPkrevqg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=36.6541&pitch=0&thumbfov=100",
+    "cid": "353765115864078197",
+    "fid": "0x89e80e4a43a677ab:0x4e8d37fa100d775",
+    "placeId": "ChIJq3emQ0oO6IkRddcAoX_T6AQ"
+}

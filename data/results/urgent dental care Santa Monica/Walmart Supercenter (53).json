@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "2711 Greenway Dr, Jackson, MS 39204",
+    "latitude": 32.2879559,
+    "longitude": -90.2683852,
+    "rating": 3.9,
+    "ratingCount": 4439,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/903-jackson-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 922-3406",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_pQ8oJCObzxzYDcpv9SOuQgimczBnm60yKAcSgflcUYA3qdzBSNnlVnh33R3dXEh3SEUn9q9I-YIwtCPubV4L0N5SfQnwNLLeCC8-wvDTLTcZWZEMJiOU-wVwiZcJNLv-aUMMFA",
+    "cid": "224133671253652542",
+    "fid": "0x862835b630357b9f:0x31c4862f147343e",
+    "placeId": "ChIJn3s1MLY1KIYRPjRH8WJIHAM"
+}

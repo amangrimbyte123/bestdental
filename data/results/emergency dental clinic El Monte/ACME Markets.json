@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "ACME Markets",
+    "address": "690 Millbrook Ave, Randolph, NJ 07869",
+    "latitude": 40.827087899999995,
+    "longitude": -74.5720213,
+    "rating": 4,
+    "ratingCount": 532,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Deli",
+        "E-commerce service",
+        "Florist",
+        "Grocery delivery service",
+        "Organic food store",
+        "Produce market",
+        "Supermarket"
+    ],
+    "website": "https://local.acmemarkets.com/nj/randolph/690-millbrook-ave.html",
+    "phoneNumber": "(973) 895-2699",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPZ2F_o_QB2AgWC_DFoGjrbNO7XgICNnYv7LjBXqn2SAIgd1yqhP1NHtYLoPHYl5rimELeVW7ms7NYqaGY4SwWsGId-dliPcyp5pHACmGpUiQLL8HotalH8chQk4Gi005KFkIFCRitDCI",
+    "cid": "100852683084458525",
+    "fid": "0x89c3a1c8c777ff39:0x1664cfb1de4ea1d",
+    "placeId": "ChIJOf93x8ihw4kRHerkHftMZgE"
+}

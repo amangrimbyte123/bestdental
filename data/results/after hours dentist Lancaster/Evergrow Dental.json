@@ -1,0 +1,35 @@
+{
+    "position": 19,
+    "title": "Evergrow Dental",
+    "address": "1860 Oregon Pike Ste 102, Lancaster, PA 17601",
+    "latitude": 40.078314,
+    "longitude": -76.2957962,
+    "rating": 5,
+    "ratingCount": 108,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.evergrowdental.com/",
+    "phoneNumber": "(717) 740-8844",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/evergrow?rwg_token=AE37R_iglbUd_3sBZneMFIVYhS9BsrPDe7XhUCshKmMYgMuGV6MxpDbR7fmUOTJgAjrEmxIz1DhaUbwm46UcXsmy9plxDGmkD12HNf4cJ2ZLuYiIwCvdn08%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkT_5kfNl1ke9d-J1C5xOiX-GGU9iVny9ZyYLW6NXVX2shfGFuw757Eh41Od0uzSlbw-Hm3px4tHlJAXD1JaHJmC0J3RncZgVObDAC2yBBbueT9Sp2Loq6PHtHi2C51dhdg0cw",
+    "cid": "15906654475762755559",
+    "fid": "0x89c6238dada8b331:0xdcbfc9f7f8b767e7",
+    "placeId": "ChIJMbOorY0jxokR52e3-PfJv9w"
+}

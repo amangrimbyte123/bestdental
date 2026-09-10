@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Baptist Hospital",
+    "address": "123 Baptist Wy, Pensacola, FL 32503",
+    "latitude": 30.468570099999997,
+    "longitude": -87.22964189999999,
+    "rating": 3.5,
+    "ratingCount": 1494,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.ebaptisthealthcare.org/",
+    "phoneNumber": "(448) 227-8478",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNqT4zCWBqlNOZKWnK2IfekYrQ3JuwF823Ef-HCa-ZvlIFtFH4LT50Yt0oqkKlXOS5NuKW7J_mwrCN4KBvWnU02EXk-J3v--6rcX0mRux9jwW9zNQO1cS3_rt5Bq0wT3wMCLax",
+    "cid": "6731689530132990036",
+    "fid": "0x8890bf68021843db:0x5d6bc3f62dcb0854",
+    "placeId": "ChIJ20MYAmi_kIgRVAjLLfbDa10"
+}

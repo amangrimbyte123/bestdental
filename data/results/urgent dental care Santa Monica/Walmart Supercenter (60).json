@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "5511 Murfreesboro Rd, La Vergne, TN 37086",
+    "latitude": 36.0147957,
+    "longitude": -86.54558999999999,
+    "rating": 4,
+    "ratingCount": 4752,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/7020-la-vergne-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 984-0066",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEtkUOOmPWCZWK3XVHlrl3MeG_O8nRKf9S73aiRBKFIsKWI3kWWECyFDDK92n9atUVCyj6IsiGfG5nAeM9rd9ilU0MFDYLGvnqomeCw8X1KnpEIAhb5eM4z_OgYn-iUEtLoXwHdw",
+    "cid": "10097065041856971522",
+    "fid": "0x88640d0c652b236f:0x8c1ffb28b5e64302",
+    "placeId": "ChIJbyMrZQwNZIgRAkPmtSj7H4w"
+}

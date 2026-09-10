@@ -1,0 +1,36 @@
+{
+    "position": 14,
+    "title": "Dr. Dental",
+    "address": "723 Foxon Rd, East Haven, CT 06513",
+    "latitude": 41.3235263,
+    "longitude": -72.8543787,
+    "rating": 4.4,
+    "ratingCount": 1248,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/connecticut/dentist-in-east-haven-ct/",
+    "phoneNumber": "(203) 466-7400",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2433&rwg_token=AE37R_gGfmI2iQJ2buhCi39Zb5cvdBbX6LO-x7fwqqJRn8wfe_dIQgmVYXGn6M2XiJQDaFLUSQuj9LMmovIXSCitvMcfyjImQOu5dol_LXjctcdrznkP6bY%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2433,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1Ef8XODn5zotJ3CB5-owON0SxY3x4P3ntzz8aLyO-vCBJU7zrk3Kh_yuGX1RUWC2yHlxE6VxDoJfOIMsB36QLwRHGcVyGiYQpcMl9Shmn_UY3oW2jUfKxyr2SNiZsQTwviLoTUw",
+    "cid": "8431155300452397365",
+    "fid": "0x89e7d726ff9af7d1:0x75017b13599df135",
+    "placeId": "ChIJ0fea_ybX54kRNfGdWRN7AXU"
+}

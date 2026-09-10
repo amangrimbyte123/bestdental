@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "A Beautiful Smile Dentistry",
+    "address": "1315 Anderson Ave Apt A, Fort Lee, NJ 07024",
+    "latitude": 40.8425673,
+    "longitude": -73.9800511,
+    "rating": 4.7,
+    "ratingCount": 80,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "https://www.abeautifulsmiledentistry.com/",
+    "phoneNumber": "(201) 224-4400",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–3 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.abeautifulsmiledentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKX12PIT3GEOClp7E0-uMII8T9uvCjUxxE9ISSFdx_JFsgEd-8NgFndJBlzRXim3xZfrmfqNGIwo84X7Gnmxaa0HnEnBrajzNCAQ6zQCX4TPvnVfdFPojnvEcYWFSP_hC_zeMT",
+    "cid": "946356635719010490",
+    "fid": "0x89c2f6fcd90dc8fd:0xd2222589edd88ba",
+    "placeId": "ChIJ_cgN2fz2wokRuojdnlgiIg0"
+}

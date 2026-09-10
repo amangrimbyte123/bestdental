@@ -1,0 +1,25 @@
+{
+    "position": 15,
+    "title": "Affordable dental Care",
+    "latitude": 38.5061876,
+    "longitude": -89.11945449999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "https://stlouisdentures.com/",
+    "phoneNumber": "(618) 533-6709",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "cid": "13170179940789664936",
+    "fid": "0x770640f2f5fefc3:0xb6c5e0e0a6be3ca8",
+    "placeId": "ChIJw-9fLw9kcAcRqDy-puDgxbY"
+}

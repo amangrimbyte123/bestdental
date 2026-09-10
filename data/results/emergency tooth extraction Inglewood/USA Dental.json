@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "USA Dental",
+    "address": "10190 SW Vlg Pkwy Ste. 105, Port St. Lucie, FL 34987",
+    "latitude": 27.2796195,
+    "longitude": -80.4347957,
+    "rating": 4.9,
+    "ratingCount": 1174,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://usadental.com/",
+    "phoneNumber": "(772) 230-2000",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbbA4MCNXfhB7JP0LaNkmUMpE4JdDTCUuj_tTeQaLzncAA_KuYz7rm9Jck0GsPykCz0hURK03JB1LeYrq_4hDAqPeYM5ZS2hIt4Eu2s6BIgNqio8wUOrn0WyHLEiPzip9WdPwjwg",
+    "cid": "3695864803408527973",
+    "fid": "0x88deebabc63e77d3:0x334a59750908c265",
+    "placeId": "ChIJ03c-xqvr3ogRZcIICXVZSjM"
+}

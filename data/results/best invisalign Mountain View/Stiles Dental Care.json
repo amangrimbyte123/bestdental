@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Stiles Dental Care",
+    "address": "25 N Main St, Medford, NJ 08055",
+    "latitude": 39.900501399999996,
+    "longitude": -74.8231684,
+    "rating": 4.9,
+    "ratingCount": 86,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.medfordsmiles.com/",
+    "phoneNumber": "(609) 654-0033",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.medfordsmiles.com/book-now/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlv5vcpN0HPCK0wxZI1Uvj8Zd7NZk3D6aicmWI2GUKMgxLZr7iH2NGYum9evZOmNU2-e8wmRgSYGr3YL1A0pH13si-y8NrahN8pUSy4vkn8kUchpI8jQkNZipVd6-BcixLQCd0o",
+    "cid": "2477071382872593553",
+    "fid": "0x89c1371c38b786e5:0x2260534c73681491",
+    "placeId": "ChIJ5Ya3OBw3wYkRkRRoc0xTYCI"
+}

@@ -1,0 +1,41 @@
+{
+    "position": 2,
+    "title": "Redwood Dental Troy",
+    "address": "111 E Long Lake Rd, Troy, MI 48085",
+    "latitude": 42.5928829,
+    "longitude": -83.1471244,
+    "rating": 4.8,
+    "ratingCount": 1008,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Cosmetic dentist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://redwooddental.com/locations/troy/",
+    "phoneNumber": "(248) 879-2300",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/smile_partners_usa?lid=71944",
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=71944&rwg_token=AE37R_hPxHgfzfMI7_MWHAEYSQuJq7cxLfYF8CkXj6tWB8mXjNAIXXG75TYB7nofDpDw1D-MNQvYTZ1X621SAWcriSmWfiuIfA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWntbtKtfGNHLMT5TdC66WuKfeTs8Abu3X5YVaVRZEA0z99Yn4YyNVy2NI64wwhNT0zruqWIKAaJsEOCCz505BPafsgDKAQIXhFQNBBmnKfdB2NzTEJtTJ30nJgP-SY0asvRmRrz",
+    "cid": "2778350183203039501",
+    "fid": "0x8824c3ed9408c701:0x268eaec57375690d",
+    "placeId": "ChIJAccIlO3DJIgRDWl1c8WujiY"
+}

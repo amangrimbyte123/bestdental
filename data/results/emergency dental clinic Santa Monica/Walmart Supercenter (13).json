@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "6100 Ronald Reagan Dr, Lake St Louis, MO 63367",
+    "latitude": 38.772525699999996,
+    "longitude": -90.78636159999999,
+    "rating": 3.9,
+    "ratingCount": 3261,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5313-lake-saint-louis-mo/?veh=seo_loc",
+    "phoneNumber": "(636) 625-2101",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgyE16V6_N3sKdB1B9dKJl5pZ7i0vUMsDTehheiY2635U-ykkhM5BTFZLZ5rs-_zH70F7aV_oTT70mHf73ChoiGtfIntJ-5YhAe712omagXx0GphLbjtBy9Pz98oeNRtaTuo7w",
+    "cid": "9172697255024234686",
+    "fid": "0x87dece538ce0d993:0x7f4bf78dedeb90be",
+    "placeId": "ChIJk9ngjFPO3ocRvpDr7Y33S38"
+}

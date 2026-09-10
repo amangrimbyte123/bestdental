@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Danville Dental Associates",
+    "address": "5011 Riverside Dr, Danville, VA 24541",
+    "latitude": 36.5925833,
+    "longitude": -79.4646448,
+    "rating": 4.8,
+    "ratingCount": 436,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.danvilledentalassociates.com/",
+    "phoneNumber": "(434) 822-0500",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHliRlHKvJ0vYTWs8qRSRpeMwC39TxEOv-YpcJz2KSOVQ92DYTRCxnpvlGRGEHamfZSWYFcuLjluimXi4JBsPevAyDwRb6_GwZO35I3ByO0lBl0PXO4X2jGcCkl_90gkKCz2idOg",
+    "cid": "10515733476138959702",
+    "fid": "0x8852b3e738a194c9:0x91ef63e1bdf24356",
+    "placeId": "ChIJyZShOOezUogRVkPyveFj75E"
+}

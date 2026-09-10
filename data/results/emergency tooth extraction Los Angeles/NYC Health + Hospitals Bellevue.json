@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "NYC Health + Hospitals / Bellevue",
+    "address": "462 1st Ave, New York, NY 10016",
+    "latitude": 40.7396865,
+    "longitude": -73.9762044,
+    "rating": 4.4,
+    "ratingCount": 6378,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Emergency care service",
+        "Hospital",
+        "Rehabilitation center"
+    ],
+    "website": "http://www.nychealthandhospitals.org/bellevue/",
+    "phoneNumber": "(212) 562-4141",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzu1suNQoq3lDRAvGThDo1cOwFgk5F4aB2Q_f1cO_zvwd5UFwqPVAs_7wbzo3QzQn-904oV_2iHM1WUXBqorCX7jOCtCzRNNdFLlv4A-CQmYR4bK4MVI7rz4A9CNQjWV7gFH3UfRYMbcun",
+    "cid": "7467693700886689760",
+    "fid": "0x89c2590c212fc7a9:0x67a293dafcc5f7e0",
+    "placeId": "ChIJqccvIQxZwokR4PfF_NqTomc"
+}

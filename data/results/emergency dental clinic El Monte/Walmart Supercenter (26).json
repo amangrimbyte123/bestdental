@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "1244 E Green Bay St, Shawano, WI 54166",
+    "latitude": 44.7794387,
+    "longitude": -88.5803858,
+    "rating": 3.8,
+    "ratingCount": 2292,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2271-shawano-wi/?veh=seo_loc",
+    "phoneNumber": "(715) 524-5980",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkNCcQAaij1GHQL3ffJk25qp-y3wR-IUCG4RtoUBzFBiUa1oNfNp-_qaYxGOScYSP8tj_I3mIVDJ1I-tIATQXssRmWVwkoQCR4QU4YNIhyMBRnzcsiKAX_PEI2XsBph4Um6aVD",
+    "cid": "14721894795419747985",
+    "fid": "0x880211395de6700d:0xcc4ead5105aa8691",
+    "placeId": "ChIJDXDmXTkRAogRkYaqBVGtTsw"
+}

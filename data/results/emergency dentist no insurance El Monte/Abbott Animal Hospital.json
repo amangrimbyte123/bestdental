@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Abbott Animal Hospital",
+    "address": "5534 Lawrenceville Hwy, Lilburn, GA 30047",
+    "latitude": 33.881828999999996,
+    "longitude": -84.1622778,
+    "rating": 4.7,
+    "ratingCount": 278,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "https://www.abbottanimal.com/forms/request-an-appointment",
+    "phoneNumber": "(770) 921-2121",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.abbottanimal.com/forms/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn0FoBOw0H6YOsbF5XtoBsUfPhArKmmhPMBomXA-bnEMDTBIhDyHom80Rg1J4ku3PATKM4FoCM8pFanZlj3fOM_FZSP3yVfRMQDfpVkXidGz5tnbpGIe0r5i0_oxPwdMkvqMz4QtgNYJNR-",
+    "cid": "4677493337341535900",
+    "fid": "0x88f5a44ad388e669:0x40e9cb686b7fa69c",
+    "placeId": "ChIJaeaI00qk9YgRnKZ_a2jL6UA"
+}

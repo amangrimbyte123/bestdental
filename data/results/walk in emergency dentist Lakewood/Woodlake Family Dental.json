@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Woodlake Family Dental",
+    "address": "2879 95th St Ste 131, Naperville, IL 60564",
+    "latitude": 41.7105102,
+    "longitude": -88.2036437,
+    "rating": 4.8,
+    "ratingCount": 1200,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.woodlakefamilydental.com/",
+    "phoneNumber": "(630) 753-9955",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.woodlakefamilydental.com/appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlB4ejE6c1D7GluyfdjwDWly4tRkIXABmG9a2Ah6nRwqGSVFv4ulR2P3PrO19-t6PrducDnb9jp-jBgGJsbF9mNYzpZUAxEZ-fDggL7zoIe09o3BbxMXfUavzwaU42NytwVSOYYqA",
+    "cid": "17084869334318460411",
+    "fid": "0x880ef7abc0da4227:0xed19a623da042dfb",
+    "placeId": "ChIJJ0LawKv3DogR-y0E2iOmGe0"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Baker-Curtis Karen DDS.",
+    "address": "4311 Gallatin Pike, Nashville, TN 37216",
+    "latitude": 36.2270797,
+    "longitude": -86.7258361,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(844) 817-0343",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2UTeLuurPw6XwDxdELZW9g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=196.72745&pitch=0&thumbfov=100",
+    "cid": "5372012050232906742",
+    "fid": "0x886442a37081d117:0x4a8d387f5f4013f6",
+    "placeId": "ChIJF9GBcKNCZIgR9hNAX384jUo"
+}

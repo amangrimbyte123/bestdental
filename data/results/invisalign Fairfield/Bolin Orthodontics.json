@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Bolin Orthodontics",
+    "address": "44 Old Ridgefield Rd #218, Wilton, CT 06897",
+    "latitude": 41.194850599999995,
+    "longitude": -73.4335068,
+    "rating": 4.9,
+    "ratingCount": 178,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://bolinortho.com/",
+    "phoneNumber": "(203) 762-2322",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkNc64-6alJpwz3Ft7R6LA5KOzbvW6JXg7qbEQStC1PIejKo5Z1cRf_4158Z59rhbGkqJDrpwueC7jZXrvu9bwv_hidJ3V9xorwQHon2gcTuw6kZ4329Uc8I9Sfzgi1fWyE3urw",
+    "cid": "13679249543927114218",
+    "fid": "0x89e802cfabec5bbf:0xbdd674fc03b329ea",
+    "placeId": "ChIJv1vsq88C6IkR6imzA_x01r0"
+}

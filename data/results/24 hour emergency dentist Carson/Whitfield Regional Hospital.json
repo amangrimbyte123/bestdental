@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Whitfield Regional Hospital",
+    "address": "105 US-80 #215, Demopolis, AL 36732",
+    "latitude": 32.504484999999995,
+    "longitude": -87.83639889999999,
+    "rating": 2.8,
+    "ratingCount": 100,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "http://www.bwwmh.com/",
+    "phoneNumber": "(334) 289-4000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLhX1aE9nIgVAJCLYUAoyIYueRS0mZV3M1oAIxmEnNejN62j4_Aco7FQ2HTjKwt6B8MVEj_GSvaZzmu965daM3j-NnqPQ3d5Tz4Er878olUUE4Lhuy7rawv-Wjyxgrcyz0665nHg",
+    "cid": "3366542825930864202",
+    "fid": "0x8885ac930996eaff:0x2eb85cdd0cbfb64a",
+    "placeId": "ChIJ_-qWCZOshYgRSra_DN1cuC4"
+}

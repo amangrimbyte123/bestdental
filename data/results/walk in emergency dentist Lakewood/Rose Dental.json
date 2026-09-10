@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Rose Dental",
+    "address": "5561 Broadcast Ct, Lakewood Ranch, FL 34240",
+    "latitude": 27.378317499999998,
+    "longitude": -82.419476,
+    "rating": 4.9,
+    "ratingCount": 110,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://rosedentalfl.com/",
+    "phoneNumber": "(941) 210-3975",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGAtT8hABWF3o35kDA2lP6UhtAaE6lg8OQ8HEcVlFD1QEmnXHABIhFPUThdWOFgldK4_r9gJos8C8XggYlEu1rsWm5jJsx3h9N5JHNo7eJcl5J-S-iILk9aNjBPDI7BKieYpAuZA",
+    "cid": "4339650936187336154",
+    "fid": "0x88c339f1764d8705:0x3c398988b4a335da",
+    "placeId": "ChIJBYdNdvE5w4gR2jWjtIiJOTw"
+}

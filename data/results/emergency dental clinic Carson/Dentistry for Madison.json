@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Dentistry for Madison",
+    "address": "413 W Washington Ave, Madison, WI 53703",
+    "latitude": 43.0707947,
+    "longitude": -89.3891457,
+    "rating": 4.9,
+    "ratingCount": 320,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dentistryformadison.com/",
+    "phoneNumber": "(608) 251-8790",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistryformadison.com/contact/",
+        "https://booking.one.getdeardoc.com/?location_id=c4441a1e-e557-4614-bc48-c8eb0cee0492"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjUd8dQ-C9ObfUVYdlvPLxdacuvlkz44sCcr9OECuSxYAfGWM2qA2LTjGmyvyRCllS9gWiZ-sQ5-nd5577zaU2V8FydeMG19z7l_bWknM5ySuDPxKzWdn9835DFimtrdfYvt2j",
+    "cid": "7530741059777173966",
+    "fid": "0x88065330aea49961:0x68829118237799ce",
+    "placeId": "ChIJYZmkrjBTBogRzpl3IxiRgmg"
+}

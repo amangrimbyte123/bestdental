@@ -1,0 +1,30 @@
+{
+    "position": 11,
+    "title": "United Smiles",
+    "address": "217 Virginia Ave, Appomattox, VA 24522",
+    "latitude": 37.3574416,
+    "longitude": -78.8328121,
+    "rating": 3.5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(844) 817-0343",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ySo5e6fj9jVuiRpBflX3VA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=202.12753&pitch=0&thumbfov=100",
+    "cid": "8354600980477016098",
+    "fid": "0x89b1afb64f883ad3:0x73f18153c1767822",
+    "placeId": "ChIJ0zqIT7avsYkRInh2wVOB8XM"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Dental Center at Aventura",
+    "address": "19086 NE 29th Ave, Aventura, FL 33180",
+    "latitude": 25.95168,
+    "longitude": -80.14435,
+    "rating": 4.6,
+    "ratingCount": 587,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.towncaredental.com/dentist-office/aventura-fl-33180",
+    "phoneNumber": "(786) 269-2954",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/dental-care-alliance-fl?location_id=8031&rwg_token=AE37R_gl2krB3OYQiPuelZCbvJ-mPrErettvY1OLt3d1pGmXAdsVlYV4dcTl6ItJGetQDAgJ7ySRf4iuTQy6MvezVzhB_uAJQQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhH_c9_WYlb6snH4mj9lXvIE1i8M7D0o4nHwN9E2dR7LpKNAUNJpcaEVOz0mk50acImh24HSkF2Z4NsYl7LnXeG4eEgjap55QHq7TBXaSY84dbN4vkk2ShavzLplEbEBBOlo_mZCYl1Y8",
+    "cid": "11829437661048830764",
+    "fid": "0x88d9acf8070a0461:0xa42a9ae0af717b2c",
+    "placeId": "ChIJYQQKB_is2YgRLHtxr-CaKqQ"
+}

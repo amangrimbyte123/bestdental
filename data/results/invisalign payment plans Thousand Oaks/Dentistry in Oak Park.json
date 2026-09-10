@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Dentistry in Oak Park",
+    "address": "295 Hays Blvd #103, Oakville, ON L6H 6Z3, Canada",
+    "latitude": 43.4855843,
+    "longitude": -79.7179697,
+    "rating": 4.9,
+    "ratingCount": 44,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://drplewik.com/",
+    "phoneNumber": "+1 905-257-5444",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://drplewik.com/booking"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkS_VdTeSCKL-ot2b3bIoZdNTDK_IHhj3eB8m8YXPqNpW4t2MziQ6E3RR-BkziG_Arj0JhPGAkZTRfCrTu38K_-Gx9QOfwD-Xg_RHfeHHAZB0qXao2BuUwcXfabN88gFb_jLag",
+    "cid": "525460144298350283",
+    "fid": "0x882b42ca02ff2d17:0x74acf379c8756cb",
+    "placeId": "ChIJFy3_AspCK4gRy1aHnDfPSgc"
+}

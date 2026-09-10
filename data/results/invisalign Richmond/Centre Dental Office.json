@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Centre Dental Office",
+    "address": "10156 Yonge St, Richmond Hill, ON L4C 1T6, Canada",
+    "latitude": 43.875046,
+    "longitude": -79.4382605,
+    "rating": 4.9,
+    "ratingCount": 1199,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.centredental.ca/",
+    "phoneNumber": "+1 647-559-1100",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnm0IiMXveK2F2dqG8mqpfi9-ckauw7LXX0qqf3bjR3IVKYmvp8GbFlaBj60oz15-3hWMurY4VrC7UbWUJp4DzvqqBgrYJCGEoe3NZZFaz8AKLjk_0RLmSpaJFejUjlmxQs27OK",
+    "cid": "14467041577106633509",
+    "fid": "0x882b2a4dc41809e1:0xc8c541aa2a3f7325",
+    "placeId": "ChIJ4QkYxE0qK4gRJXM_KqpBxcg"
+}

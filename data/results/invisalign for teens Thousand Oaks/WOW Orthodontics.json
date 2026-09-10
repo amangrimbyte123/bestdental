@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "WOW Orthodontics",
+    "address": "214 Ward Cir Suite 1100A, Brentwood, TN 37027",
+    "latitude": 36.031314,
+    "longitude": -86.8024729,
+    "rating": 5,
+    "ratingCount": 600,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.woworthodontics.com/",
+    "phoneNumber": "(615) 376-0969",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7:30 AM–3:30 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.woworthodontics.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNLIz4NvwWu6n0B7HwIuAUaWNGT8SVoaQhvA25wVFibcPBz4I0htN5YstmsIVB8PdxiCnYU_SIqzLptvESPmgmVuH8Rnj09fz0QfalEfPIFVymmLogJ_cAON9i2Vmm54gt8rZGGI2mrFY",
+    "cid": "4296064395198130238",
+    "fid": "0x88647b4746011855:0x3b9eafce4ffce83e",
+    "placeId": "ChIJVRgBRkd7ZIgRPuj8T86vnjs"
+}

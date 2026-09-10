@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "SKYS Dental Art",
+    "address": "1032 Park Rd, Blandon, PA 19510",
+    "latitude": 40.4407127,
+    "longitude": -75.8870136,
+    "rating": 4.7,
+    "ratingCount": 142,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Periodontist"
+    ],
+    "website": "http://www.skysdentalart.com/",
+    "phoneNumber": "(610) 926-9300",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.skysdentalart.com/book-now"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8y5jRsCpyryzQIriKZA3Zs4YQ25_abRE3gAYYxtR_eu7TzZVGm2ARFVP_G3MhkbrFIxwUOOKeY3vMvB1GgjmFZ8Hnh6-ERTzyeURgtdqkG5C-daANe4AuvEf3WE0BM1qrzaH8Bl-G-7Y",
+    "cid": "5737681526811708722",
+    "fid": "0x89c5d7903e9bccc1:0x4fa056f2f7eecd32",
+    "placeId": "ChIJwcybPpDXxYkRMs3u9_JWoE8"
+}

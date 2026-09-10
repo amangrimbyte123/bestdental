@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Stamford Veterinary Center",
+    "address": "275 Hope St, Stamford, CT 06906",
+    "latitude": 41.0697042,
+    "longitude": -73.5257994,
+    "rating": 4.6,
+    "ratingCount": 259,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Dental radiology",
+        "Dermatologist",
+        "Urgent care center",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://stamfordvetcenter.com/",
+    "phoneNumber": "(203) 817-0440",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://stamfordvetcenter.com/book-appointment-page",
+        "https://us.vetstoria.com/booking/672d24623b523?r=8&rwg_token=AE37R_iAW65Txya1FqxCoND01ZfFRCMPb4Te-vFgsuKCCUgrquCucSXzURQ90z-TLjEh7mhzZMbmoVCD50Nh3Zsg9-2y33fiAw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwQgvDPSR4uaBysjNQZCcZ6unGgVGco1DlfoJihOGLkXF6Snl0DdvLPIw4GVMaoc1NCPhRvd1sT9hJV8C-yS1UVTqv0KRhe4-tK_cpQgzgWo8x2jy6kX1Apl5juXr9F6RraLoZ",
+    "cid": "2579704412736802673",
+    "fid": "0x89c2a1a84e8b2eeb:0x23ccf37edaaf4f71",
+    "placeId": "ChIJ6y6LTqihwokRcU-v2n7zzCM"
+}

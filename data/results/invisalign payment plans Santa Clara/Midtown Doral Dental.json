@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Midtown Doral Dental",
+    "address": "7885 NW 107th Ave #5, Doral, FL 33178",
+    "latitude": 25.8454847,
+    "longitude": -80.3702042,
+    "rating": 4.9,
+    "ratingCount": 552,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://midtowndoraldental.com/",
+    "phoneNumber": "(305) 307-7017",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://midtowndoraldental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvAEcb7dFVv-yP6t5VRciXOwk7woswe7gahuCCLJW_Ck86WovMeChOc17E8kwO5N3V3AeGsWjm4dgh8VdPf0eNamEJkn-Fvw2uCcp4NJ0YPEKP23M0gcXqL6-vRWSlA_j2uRp5",
+    "cid": "8373367415322506395",
+    "fid": "0x88d9bdb250ef7fd9:0x74342d4cdc20f49b",
+    "placeId": "ChIJ2X_vULK92YgRm_Qg3EwtNHQ"
+}

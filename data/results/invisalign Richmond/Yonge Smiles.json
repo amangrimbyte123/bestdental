@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Yonge Smiles",
+    "address": "11005 Yonge St, Richmond Hill, ON L4S 1A1, Canada",
+    "latitude": 43.895472399999996,
+    "longitude": -79.4410601,
+    "rating": 4.9,
+    "ratingCount": 156,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://yongesmiles.ca/",
+    "phoneNumber": "+1 905-780-1400",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/YSDental/google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdRUPIxEZ-8YfMSrLqHMgBz1AQ2LEi2IhUPuHVuy8Bhp_kQVthi7Xu6LQzhxgWZp-Q0_BjQglOVHFaM_eAf_-yzPoUreRI-X8NOBI9QG8zwn2uOvGLp_21LjEvqnUAt355QTu9",
+    "cid": "6448459824238212843",
+    "fid": "0x882b2a6bddd483b3:0x597d880b7418b6eb",
+    "placeId": "ChIJs4PU3WsqK4gR67YYdAuIfVk"
+}

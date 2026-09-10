@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "12910 State Rd 664 S, Logan, OH 43138",
+    "latitude": 39.5382714,
+    "longitude": -82.4372219,
+    "rating": 4,
+    "ratingCount": 4137,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3282-logan-oh/?veh=seo_loc",
+    "phoneNumber": "(740) 380-1472",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcr3WfZICMWnIP-w1mifGQNLdUQWk3FPVlqgxNqBkl0y3xZkdi1ZNeo35O-fdQ2budfYFZcKdg2577WcirGTRmIupcoqtc1jx-BuCvV0aHcLv1pgnfm21ydgjDqvuA7yaS1Hg",
+    "cid": "5512483972458697067",
+    "fid": "0x8847ee4e3f040ce7:0x4c8046f7706f516b",
+    "placeId": "ChIJ5wwEP07uR4gRa1FvcPdGgEw"
+}

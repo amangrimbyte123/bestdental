@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "William L Medved DDS & Associates",
+    "address": "330 N Broad St, Lancaster, OH 43130",
+    "latitude": 39.717159699999996,
+    "longitude": -82.60154179999999,
+    "rating": 3.6,
+    "ratingCount": 24,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.medveddentistry.com/",
+    "phoneNumber": "(740) 653-9660",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=uJnpmHGhunDnrsRF0aCAKg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=342.2049&pitch=0&thumbfov=100",
+    "cid": "25330135594590464",
+    "fid": "0x88478af71f6b224b:0x59fd9fc63a6100",
+    "placeId": "ChIJSyJrH_eKR4gRAGE6xp_9WQA"
+}

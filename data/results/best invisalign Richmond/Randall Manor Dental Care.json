@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Randall Manor Dental Care",
+    "address": "1870 Richmond Rd, Staten Island, NY 10306",
+    "latitude": 40.5851335,
+    "longitude": -74.1058256,
+    "rating": 4.9,
+    "ratingCount": 107,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://randallmanordentalcare.com/",
+    "phoneNumber": "(718) 701-6257",
+    "openingHours": {
+        "Tuesday": "9:30 AM–4:30 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "9 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://randallmanordentalcare.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQHn7rD3DaGxXOHT-S6kjWE4Zz5ailmxIBE8eFHd7WYO1DNSILBCQ1LjHP4Ke-VKOLmB_BgwrEKLID4vfskhHqjn4Td2XoqCKGYEHfAT9j_E27RkU5YHmTFq92F0J15hFpshNHuw",
+    "cid": "10134399503159804342",
+    "fid": "0x89c24e155be7c687:0x8ca49ea75dbc41b6",
+    "placeId": "ChIJh8bnWxVOwokRtkG8XaeepIw"
+}

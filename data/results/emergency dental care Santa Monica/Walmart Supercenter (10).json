@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart Supercenter",
+    "address": "4500 Fayetteville Rd, Raleigh, NC 27603",
+    "latitude": 35.7189178,
+    "longitude": -78.65908809999999,
+    "rating": 3.8,
+    "ratingCount": 6452,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1372-raleigh-nc/?veh=seo_loc",
+    "phoneNumber": "(919) 772-8751",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm991Ows0Nl7BA4FExgpQTfl_EHhyDsqnvs-WBUmCnmwUkgtT_tC1wz1rjD1ueB67ipHOTLRZH1Qhwmo_3Yem_F-dv485jqx3akP96LEyDkJtNqGw1L-_FFlnlyWG0Eq-iGoIZp",
+    "cid": "1882416415283113002",
+    "fid": "0x89ac600099fef19f:0x1a1fafc198506c2a",
+    "placeId": "ChIJn_H-mQBgrIkRKmxQmMGvHxo"
+}

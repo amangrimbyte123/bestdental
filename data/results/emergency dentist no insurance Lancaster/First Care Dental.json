@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "First Care Dental",
+    "address": "2274 Wednesday St, Tallahassee, FL 32308",
+    "latitude": 30.4802611,
+    "longitude": -84.2388062,
+    "rating": 4.9,
+    "ratingCount": 1086,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.firstcaredental.org/",
+    "phoneNumber": "(850) 309-0970",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1uaiZrgDKq53Y2TUhy9h1DdPLIGtKEWAKwkjNoYxcHMJKCOcmq9pTBO48RShLWEFKPQKR4REXKiycsGc4EWqHjs3mNz7DOt8hBqJvv66kFn7od-S1hycSm2lRkLAAag411haM",
+    "cid": "3491566467009118475",
+    "fid": "0x88ec5f3ab584375d:0x30748933dfbe810b",
+    "placeId": "ChIJXTeEtTpf7IgRC4G-3zOJdDA"
+}

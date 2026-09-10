@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Summit Heights Dental Care",
+    "address": "2021 W Michigan Ave, Jackson, MI 49202",
+    "latitude": 42.2471361,
+    "longitude": -84.4388953,
+    "rating": 4.8,
+    "ratingCount": 236,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.smilejackson.com/",
+    "phoneNumber": "(517) 787-1380",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilejackson.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmE5OYcfUiOv69i20pMlypMeTFZLD8jySbncN3sitS1fMRXeZEeHDThwleCQHV_NNGkJqObVw5f8mkyWAmRdK-jcYQc3zUIbsNtLe9zZCWPhgdxH749xFIax_jmxXa3MAHWX4Q",
+    "cid": "15718454661372702939",
+    "fid": "0x883d3ab2d32a23dd:0xda232b3c0d33f0db",
+    "placeId": "ChIJ3SMq07I6PYgR2_AzDTwrI9o"
+}

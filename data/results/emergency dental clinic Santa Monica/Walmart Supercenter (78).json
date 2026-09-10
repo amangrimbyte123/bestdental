@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "3105 Dr. M.L.K. Jr Blvd, New Bern, NC 28562",
+    "latitude": 35.1008524,
+    "longitude": -77.0868569,
+    "rating": 3.9,
+    "ratingCount": 3656,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1300-new-bern-nc/?veh=seo_loc",
+    "phoneNumber": "(252) 637-6699",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0YhMrWV3uPXJeV5XXms3qkLepON3WLDf8rxLtE6MfufNJvlGWbnuDoUzxgfEJjxrMhMo-Q9PmyzyegUUuRYfXm_wi05wvxrXgWLpnHbVIZAciMJfl-o390i5etUquxpG06I2aSw",
+    "cid": "13772246959071178843",
+    "fid": "0x89a8d13ad2f1eef9:0xbf20d9a40a64305b",
+    "placeId": "ChIJ-e7x0jrRqIkRWzBkCqTZIL8"
+}

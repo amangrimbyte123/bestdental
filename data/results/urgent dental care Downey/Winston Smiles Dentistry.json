@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Winston Smiles Dentistry",
+    "address": "1410 Plaza West Rd, Winston-Salem, NC 27103",
+    "latitude": 36.0766364,
+    "longitude": -80.3078542,
+    "rating": 4.6,
+    "ratingCount": 476,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://winstonsmiles.com/",
+    "phoneNumber": "(336) 765-1881",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7iLp3eQ8au2JZno0nK47jCiZ0zZIcGbWr6_1FPpHPE8OPeO5ZhtK3FkK96qJvWzit7nDFKnLIlnSbHmNusI687xPvLxKjJJdI4bNE1IznJaj89VVYBy5EotJK7gSgR40SRNqd4XHTBDbA",
+    "cid": "17861494830020631737",
+    "fid": "0x8853b04f9ad2529d:0xf7e0c6e9e4db1cb9",
+    "placeId": "ChIJnVLSmk-wU4gRuRzb5OnG4Pc"
+}

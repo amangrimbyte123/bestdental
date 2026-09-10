@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Rapha Dental",
+    "address": "700 US-130 #204, Cinnaminson, NJ 08077",
+    "latitude": 39.994773099999996,
+    "longitude": -74.9959691,
+    "rating": 4.9,
+    "ratingCount": 278,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://raphadentalllc.com/",
+    "phoneNumber": "(856) 829-8668",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–2 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.raphadentalllc.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWku-IYgrPRb1x8x4g2SnXG-f-gda8Qrk--XIG-q-EQrMI-xgsvfnrIZwHXZAyyT3mZeZx0lqBj46xxiZovsE8oqYxWE8eKTYVJWwv_nZepnBu5AfAs4NX500pnLEK8MnrYEz7BZ",
+    "cid": "1134302046771795268",
+    "fid": "0x89c6b56b9c90a99b:0xfbdd9b3a5d4d544",
+    "placeId": "ChIJm6mQnGu1xokRRNXUpbPZvQ8"
+}

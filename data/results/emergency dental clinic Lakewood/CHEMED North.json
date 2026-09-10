@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "CHEMED North",
+    "address": "1771 Madison Ave, Lakewood, NJ 08701",
+    "latitude": 40.109090099999996,
+    "longitude": -74.2178244,
+    "rating": 4.3,
+    "ratingCount": 595,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Community health center"
+    ],
+    "website": "https://www.chemedhealth.org/",
+    "phoneNumber": "(732) 364-6666",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9:45–11:30 PM",
+        "Sunday": "9 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "bookingLinks": [
+        "https://healow.com/apps/practice/center-for-health-education-me-lakewood-nj-16178?v=1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtlOhMbHrbCkvi6WgzBjA3GcA2826kbnhWW2CmtOICAQYTJuzX2sLKxhKXX9n-gXD1aiB-eI7tnXLmZmXUqUL1MMkr2xZmTVHKqzQzU1_TIATIqzpOSaJ4tyZTO8M1kf9WwwLaAw",
+    "cid": "10020221709741009108",
+    "fid": "0x89c182008330a993:0x8b0efa8e3bc528d4",
+    "placeId": "ChIJk6kwgwCCwYkR1CjFO476Dos"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Family Dental Clinic",
+    "address": "3901 Rosehaven Dr Ste a, Charlotte, NC 28205",
+    "latitude": 35.2116223,
+    "longitude": -80.7633779,
+    "rating": 3.8,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.familydentalcharlotte.com/",
+    "phoneNumber": "(704) 536-6655",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6H-17bQBnlOcRm6fb7QO5A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=295.02197&pitch=0&thumbfov=100",
+    "cid": "11127407969434453713",
+    "fid": "0x885421cc8292ed45:0x9a6c7e97b8fdc6d1",
+    "placeId": "ChIJRe2SgswhVIgR0cb9uJd-bJo"
+}

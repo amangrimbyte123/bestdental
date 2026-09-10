@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Carulla Alhambra",
+    "address": "Cl. 114a #45-78, Suba, Bogotá, Cundinamarca, Colombia",
+    "latitude": 4.6986891,
+    "longitude": -74.057298,
+    "rating": 4.3,
+    "ratingCount": 4989,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Coffee shop",
+        "Fish store",
+        "Fresh food market",
+        "Fruit and vegetable store",
+        "Home goods store",
+        "Wine store"
+    ],
+    "website": "https://www.carulla.com/?utm_source=google&utm_medium=gmb",
+    "phoneNumber": "+57 1 800 0428800",
+    "openingHours": {
+        "Tuesday": "7 AM–9 PM",
+        "Wednesday": "7 AM–9 PM",
+        "Thursday": "7 AM–9 PM",
+        "Friday": "7 AM–9 PM",
+        "Saturday": "7 AM–9 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "7 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfChtqrecMPWGdc0enNHucLx0Z5p7P_9_A_B6MpeEIOh5ByeOrh49ibYw67eJQSJPmKEFAS9gtyhvrJx5jr_scLaRH0Vc38WkvniwkYbvYGDf55yXll3Z4NRNryDdxz-1GNGp2",
+    "cid": "8989322986557818498",
+    "fid": "0x8e3f9ac8fd602491:0x7cc07da0f9084682",
+    "placeId": "ChIJkSRg_ciaP44RgkYI-aB9wHw"
+}

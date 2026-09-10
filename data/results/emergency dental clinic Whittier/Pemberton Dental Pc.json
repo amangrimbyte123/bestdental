@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Pemberton Dental Pc",
+    "address": "100 Amesbury St #207, Lawrence, MA 01840",
+    "latitude": 42.708619899999995,
+    "longitude": -71.16424669999999,
+    "rating": 4.9,
+    "ratingCount": 107,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "phoneNumber": "(978) 687-7811",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cclWBO5ix6x5z1LxDUIPKw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=73.37909&pitch=0&thumbfov=100",
+    "cid": "10239681151680021678",
+    "fid": "0x89e307298b78d833:0x8e1aa7c15b2684ae",
+    "placeId": "ChIJM9h4iykH44kRroQmW8GnGo4"
+}

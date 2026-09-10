@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart",
+    "address": "55 S White Horse Pike, Hammonton, NJ 08037",
+    "latitude": 39.648323,
+    "longitude": -74.78503409999999,
+    "rating": 3.9,
+    "ratingCount": 2005,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2254-hammonton-nj?veh=seo_loc",
+    "phoneNumber": "(609) 567-2700",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlh2vhrh5j9i3K72CjFmVe7bWhkbfygLvy0gM2TU4KEBqoMJG6FilsKuF1eb8-nXynxzS-QWcAj2hqKb4FPWdZH2glj2uubfbQO96l9FeJwG1VeNXMSAIid3apK8nLSxcyzSgCu",
+    "cid": "175463766939337675",
+    "fid": "0x89c12874b6c0f321:0x26f5f5dcb5f03cb",
+    "placeId": "ChIJIfPAtnQowYkRywNfy11fbwI"
+}

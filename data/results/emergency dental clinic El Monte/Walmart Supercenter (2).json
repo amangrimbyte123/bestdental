@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "8651 NW 13th Terrace, Doral, FL 33126",
+    "latitude": 25.7869392,
+    "longitude": -80.3354105,
+    "rating": 4.4,
+    "ratingCount": 25366,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2091-doral-fl/?veh=seo_loc",
+    "phoneNumber": "(305) 470-4510",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkiLGEp91NlCMZvb7adwiuPIIyKzP0y6J6UenFqSTXIUPK8fQZwgQX0n7Twtw8stGhxGJLYK32pdeee--_bASUBPC4GyLcvO4vtnnE5URv46eZ_hv3S1cNR1CeGicFONWSSI7aS",
+    "cid": "8715485692465710486",
+    "fid": "0x88d9b913aec8ecef:0x78f3a00f886b0596",
+    "placeId": "ChIJ7-zIrhO52YgRlgVriA-g83g"
+}

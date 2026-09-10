@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "The Mount Sinai Hospital-Billing and Patient Financial Services",
+    "address": "1468 Madison Ave, New York, NY 10029",
+    "latitude": 40.7897459,
+    "longitude": -73.9533084,
+    "rating": 1.2,
+    "ratingCount": 100,
+    "type": "Hospital department",
+    "types": [
+        "Hospital department"
+    ],
+    "website": "https://www.mountsinai.org/locations/mount-sinai/about/billing-patient-financial-services",
+    "phoneNumber": "(212) 731-3100",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Fd48FqTallUk6HHpuLseSg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=300.54358&pitch=0&thumbfov=100",
+    "cid": "12963568612732396738",
+    "fid": "0x89c259039af632df:0xb3e7d8f8275164c2",
+    "placeId": "ChIJ3zL2mgNZwokRwmRRJ_jY57M"
+}

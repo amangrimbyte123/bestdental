@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Market Basket",
+    "address": "700 Essex St, Lawrence, MA 01840",
+    "latitude": 42.7020862,
+    "longitude": -71.1720033,
+    "rating": 4.4,
+    "ratingCount": 1623,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Supermarket"
+    ],
+    "website": "https://www.shopmarketbasket.com/",
+    "phoneNumber": "(978) 686-1001",
+    "description": "Family-owned supermarket chain with meat & seafood, plus produce, baked goods & flowers.",
+    "openingHours": {
+        "Tuesday": "7 AM–9 PM",
+        "Wednesday": "7 AM–9 PM",
+        "Thursday": "7 AM–9 PM",
+        "Friday": "7 AM–9 PM",
+        "Saturday": "7 AM–9 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "7 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklO3WzisqOC5UY3xZRI2RssgVOAldsBkGw6Eir66qm3VF0fwyClLvDlQyNQYzaXrHmqfJFyHCEOy3_Qt_E3lsPDs5wwI_r053_RF3F3Vv0Ni_7gsVIl4FQLT1Xb4V6s_94HcvJ",
+    "cid": "2773632394189398533",
+    "fid": "0x89e307974744ba3f:0x267debf7992ce205",
+    "placeId": "ChIJP7pER5cH44kRBeIsmffrfSY"
+}

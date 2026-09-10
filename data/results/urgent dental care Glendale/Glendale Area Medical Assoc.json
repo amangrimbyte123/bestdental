@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Glendale Area Medical Assoc.",
+    "address": "850 Main St, Coalport, PA 16627",
+    "latitude": 40.7477926,
+    "longitude": -78.5346288,
+    "rating": 4.5,
+    "ratingCount": 21,
+    "type": "Non-profit organization",
+    "types": [
+        "Non-profit organization",
+        "Dentist"
+    ],
+    "website": "https://www.glendale-medical.com/",
+    "phoneNumber": "(814) 672-5141",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aZ4Z1ZuR-rxlh4eLouaG7Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=3.2519214&pitch=0&thumbfov=100",
+    "cid": "3735950410167740915",
+    "fid": "0x89cc78e25fc0dc45:0x33d8c31aa885e9f3",
+    "placeId": "ChIJRdzAX-J4zIkR8-mFqBrD2DM"
+}

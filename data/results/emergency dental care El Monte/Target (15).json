@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "580 Marketplace Dr, Bel Air, MD 21014",
+    "latitude": 39.5254554,
+    "longitude": -76.3504943,
+    "rating": 4.2,
+    "ratingCount": 803,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bel-air/1002",
+    "phoneNumber": "(410) 638-7532",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRFsytekNtBXSffJ-M1vI7kjeTjTKG2XuxkYmut7mCnzXAEZlk1r3oJA2U6IsTyv2Gnjr2N-cSGuh9EU63fLJBjXFWyCbsq5Dono0EQLYqYZrj6_ThjdlMavw-IDXsy2mN3A1Z8Q",
+    "cid": "1980934495659974395",
+    "fid": "0x89c7ddc36963e231:0x1b7db16da9215efb",
+    "placeId": "ChIJMeJjacPdx4kR-14hqW2xfRs"
+}

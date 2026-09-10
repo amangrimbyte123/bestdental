@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Center For Dental Excellence",
+    "address": "625 Hopmeadow St, Simsbury, CT 06070",
+    "latitude": 41.8667908,
+    "longitude": -72.8070232,
+    "rating": 4.9,
+    "ratingCount": 274,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.ctcde.com/",
+    "phoneNumber": "(860) 658-1991",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.ctcde.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhEavIBJKZjqRRIuQ1mCFEm98_-d9c32UGEAO0xNNuOil7LsslS3xlpigw1JtMFUad7pFQQ3DU1xZRpaO-ZYJUB_Eywit7MW0uBVqNKBjfaDPpdshgOE5PypYVZqA09JWbkotN",
+    "cid": "9801199932847915986",
+    "fid": "0x89e7a9ff1be2937f:0x8804db68f1fb83d2",
+    "placeId": "ChIJf5PiG_-p54kR0oP78WjbBIg"
+}

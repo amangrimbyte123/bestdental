@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Silver Spring Animal Wellness Center",
+    "address": "6373 N Jean Nicolet Rd, Glendale, WI 53217",
+    "latitude": 43.1326594,
+    "longitude": -87.9143722,
+    "rating": 4.8,
+    "ratingCount": 229,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://silverspringanimalwellness.com/",
+    "phoneNumber": "(414) 228-7655",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/672cfd27ba8cb?r=8&rwg_token=AE37R_jEontuwJxk6AHxc3nOOLNognXJs8ZRJvs9hB6cxYdql3B_WDYAOrit8Ls7IqGNrjW-HFA8gyBuTbxJ3gmLUkZi09cNxQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlquSKNdhd0_pIR6W7OVXFGoukKqbCz7YtMEy-1x68rrFvUY1UXgZ01tJ8malLAdnd1R_Xbi4wovMoCL27w435KeIrZ3XsGrycfLqWA4OotXKqSE-6ItksnNtYOENhmdGIa6UF2MA",
+    "cid": "3140678852368556417",
+    "fid": "0x88051e7ddea7d1d3:0x2b95eec6b5026181",
+    "placeId": "ChIJ09Gn3n0eBYgRgWECtcbulSs"
+}

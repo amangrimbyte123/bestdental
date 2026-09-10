@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Children's Dental Health of Bridgeport",
+    "address": "3715 Main St Ste 301, Bridgeport, CT 06606",
+    "latitude": 41.211605899999995,
+    "longitude": -73.2104371,
+    "rating": 2.6,
+    "ratingCount": 19,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist",
+        "Dental hygienist",
+        "Dentist"
+    ],
+    "website": "http://childrensdentalbridgeport.com/",
+    "phoneNumber": "(203) 374-9420",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.childrensdentalbridgeport.com/appointment"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rWkVEztQsN8ZG-Yi3W_84g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=249.18597&pitch=0&thumbfov=100",
+    "cid": "16150897622378617065",
+    "fid": "0x89e80eea1338c039:0xe02383d1019418e9",
+    "placeId": "ChIJOcA4E-oO6IkR6RiUAdGDI-A"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "EdgeWater Dental",
+    "address": "1330 Exmouth St, Sarnia, ON N7S 4M9, Canada",
+    "latitude": 42.984924799999995,
+    "longitude": -82.3567145,
+    "rating": 4.9,
+    "ratingCount": 183,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "http://www.edgewaterdental.ca/",
+    "phoneNumber": "+1 519-541-0505",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://can4.recallmax.com/rsm/request/public/bookOnline/patient/layout.html?a=PwRzMNuHvRla1a3BuBa26P4tDFx_rlO2wFRz"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktI1geSZAURIh-vmPTOycvdYJfGH1fLj68SpDP76aLjzvXEvCJMPYbwgy6rR58v-6nG9fFuztS-eP275L8b4XQ-sPtgsag9kpuVHbqX9ovUisOuFodzVTZpBZb-MIx4hO2_Rg",
+    "cid": "17292293800322661853",
+    "fid": "0x8825836e5057651b:0xeffa9197c7ebfddd",
+    "placeId": "ChIJG2VXUG6DJYgR3f3rx5eR-u8"
+}

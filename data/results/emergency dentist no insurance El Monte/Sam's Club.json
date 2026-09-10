@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Sam's Club",
+    "address": "125 John R Rice Blvd, Murfreesboro, TN 37129",
+    "latitude": 35.848275699999995,
+    "longitude": -86.4419083,
+    "rating": 4.4,
+    "ratingCount": 2061,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6501-murfreesboro-tn",
+    "phoneNumber": "(615) 895-4246",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmwnmc5SkXaHtOl386RYiS9CMi9FVMDiBtVmDHAXwAG0AhFCUrP4U4pD4blKPh6S28RHb47F7AcBfOuNAHhkyyzlHZxkk36fQz8U1HFWi4ahFlaqi60kOYZCuV5EXEEDCGUrXN6wg",
+    "cid": "12916152015408329296",
+    "fid": "0x8863f7c28bfaebcb:0xb33f63d3475bf250",
+    "placeId": "ChIJy-v6i8L3Y4gRUPJbR9NjP7M"
+}

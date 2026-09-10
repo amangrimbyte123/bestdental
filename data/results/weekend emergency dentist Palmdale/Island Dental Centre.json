@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Island Dental Centre",
+    "address": "Suite A-4, Dewgard Plaza, Medeira Street, Nassau, Bahamas",
+    "latitude": 25.065791599999997,
+    "longitude": -77.3268554,
+    "rating": 5,
+    "ratingCount": 7,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://dentalbahamas.com/",
+    "phoneNumber": "+1 242-328-1756",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "cid": "4455960522449048222",
+    "fid": "0x892f7cbffffffffd:0x3dd6c07c89bd529e",
+    "placeId": "ChIJ_f___798L4kRnlK9iXzA1j0"
+}

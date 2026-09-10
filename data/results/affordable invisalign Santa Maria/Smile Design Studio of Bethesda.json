@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Smile Design Studio of Bethesda",
+    "address": "8201 Wisconsin Ave, Bethesda, MD 20814",
+    "latitude": 38.9920828,
+    "longitude": -77.09557269999999,
+    "rating": 4.8,
+    "ratingCount": 419,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.smiledesignstudioofbethesda.com/",
+    "phoneNumber": "(301) 907-8201",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.smiledesignstudioofbethesda.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJUrJcBg7Egbry8CIkhl0ty8bi11od_7ciMrMmHzaGkSIIO5wWTuf7XhfV9d9_rNNKkundoMe3fsMWrzeNZeaRX3pKbI11iR8rFVJodEZxyayHHYHWerhqezdEptHotd-9Udib",
+    "cid": "12375275574417254901",
+    "fid": "0x89b7c966dc82af33:0xabbdcf9162b569f5",
+    "placeId": "ChIJM6-C3GbJt4kR9Wm1YpHPvas"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Southpoint Dentistry",
+    "address": "6104 Fayetteville Rd #106, Durham, NC 27713",
+    "latitude": 35.9159378,
+    "longitude": -78.9326292,
+    "rating": 4.9,
+    "ratingCount": 430,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://southpointdentistry.com/",
+    "phoneNumber": "(919) 806-3007",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLJ8Vod0XkNaNj_5b6UaNT37iRlBkyITSeKZAbNWqFM91L_Arwm1Me2bMIEmBIkJ-qypHhc1PXzBmLyAgKT2sqIhrZtSS9rf4uWLA9_UDIQxC-iRJ9X6Yivyty57dlYfW5G3hY",
+    "cid": "11291155538962326905",
+    "fid": "0x89ace8ac4b8157ff:0x9cb23e23bb88a579",
+    "placeId": "ChIJ_1eBS6zorIkReaWIuyM-spw"
+}

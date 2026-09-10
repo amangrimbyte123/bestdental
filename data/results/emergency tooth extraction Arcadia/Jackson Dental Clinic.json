@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Jackson Dental Clinic",
+    "address": "345 N Mart Plaza, Jackson, MS 39206",
+    "latitude": 32.3510531,
+    "longitude": -90.1735971,
+    "rating": 4.7,
+    "ratingCount": 70,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://jacksondentures.com/",
+    "phoneNumber": "(601) 981-1000",
+    "openingHours": {
+        "Tuesday": "8 AM–3:30 PM",
+        "Wednesday": "8 AM–3:30 PM",
+        "Thursday": "8 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNAKDoGpm_Nzp8UFqvwV-7_jUsz1oPRwfnNz1Oe-pyZYTIsCGjgMSXIIThIJfyGi7f9lxwoHSDMHx_hopm3I3gGpAui7t8qiNv8nTjaMdNXEHaDdn1adGq46ZD9BeNzxGuliUW",
+    "cid": "2852921202119748764",
+    "fid": "0x862832cc10ef99b7:0x27979cb7c8872c9c",
+    "placeId": "ChIJt5nvEMwyKIYRnCyHyLeclyc"
+}

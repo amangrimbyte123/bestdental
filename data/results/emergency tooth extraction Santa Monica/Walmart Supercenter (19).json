@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "10606 N Mall Dr, Baton Rouge, LA 70809",
+    "latitude": 30.3768466,
+    "longitude": -91.06095169999999,
+    "rating": 3.9,
+    "ratingCount": 3215,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2132-baton-rouge-la/?veh=seo_loc",
+    "phoneNumber": "(225) 291-8104",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-jAUW6i6PxI9kZIFELkaStK1QuzC-4MuvIKAIjix2k6T0vAIB6LeefvwhVR37gNUcHYF2PydRTPDo3HJRHdzu6AAxHiPzGlFQxEt5Y91aQGlDe88nwPPaxWb-JlRxGxCJL-5-ng",
+    "cid": "204252499804130791",
+    "fid": "0x8626a52c4373c181:0x2d5a690ff4f8de7",
+    "placeId": "ChIJgcFzQyylJoYR541P_5Cm1QI"
+}

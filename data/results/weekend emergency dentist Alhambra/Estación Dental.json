@@ -1,0 +1,31 @@
+{
+    "position": 14,
+    "title": "Estación Dental",
+    "address": "Cra. 47a #114-19, Bogotá, Colombia",
+    "latitude": 4.698353399999999,
+    "longitude": -74.0580205,
+    "rating": 5,
+    "ratingCount": 509,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://estaciondental.com.co/",
+    "phoneNumber": "+57 312 5887065",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkULlN7GOpHlp7lx3hrmcU0FTF4zGrLDANit0wgXKMgaUoFyJddeI-B0qgZQ0y81rijPk-88Vle01PC4KAG5sKc2ezQFsbUxDF1iMLc-SBap7UjNd_vBb0LWhYgznmbtBqb5ydt",
+    "cid": "9547242625165533005",
+    "fid": "0x8e3f9ac8ddf37179:0x847e9e9589759f4d",
+    "placeId": "ChIJeXHz3ciaP44RTZ91iZWefoQ"
+}

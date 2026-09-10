@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "The Flossery - Functional Dentistry",
+    "address": "77 Rumford Ave, Waltham, MA 02453",
+    "latitude": 42.359340499999995,
+    "longitude": -71.2439206,
+    "rating": 4.7,
+    "ratingCount": 234,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.myflossery.com/",
+    "phoneNumber": "(781) 894-0500",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.myflossery.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYiZ8BNFLYtZInP93EkKuWDmpZSjeg6UHvbLEVr6Z4bJUUTKkhHDTBbUy2t_X-X4XeYXTSA4uIwyu-6Gnzg4LJLDFPNYB9Sj4m4zPwdRiZOQhavv2SHTp6OckEHlj3TLMS98Jr",
+    "cid": "6808598905659754761",
+    "fid": "0x89e379fa78c18b2b:0x5e7d00a195f68909",
+    "placeId": "ChIJK4vBePp544kRCYn2laEAfV4"
+}

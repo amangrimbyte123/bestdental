@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Dr. Kayla Klingensmith",
+    "address": "1860 Oregon Pike Ste 102, Lancaster, PA 17601",
+    "latitude": 40.078314,
+    "longitude": -76.2957962,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "phoneNumber": "(717) 740-8844",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKAuc4sUEAS6mAtD0klr8Aol8nUlPvgrgTgVcmOt7f5h2NDhf3Rv59Q_RRGzlox2c5FfiMNebgzwCsWzkmfkAS-prNhCKXtD0q4fDbQ6m81Z-WbnZtJTBTNmaJzhnnx8T4PG4",
+    "cid": "4019777074085590806",
+    "fid": "0x89c8f368068e8b31:0x37c91df381217716",
+    "placeId": "ChIJMYuOBmjzyIkRFnchgfMdyTc"
+}

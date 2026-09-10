@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1885 NJ-57 #100, Hackettstown, NJ 07840",
+    "latitude": 40.8163668,
+    "longitude": -74.8419638,
+    "rating": 4,
+    "ratingCount": 2375,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2503-hackettstown-nj/?veh=seo_loc",
+    "phoneNumber": "(908) 979-9342",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGMIHrjn9Y17vpavLrboz0gNiuHHAIMrNblFPDmUegOlG4KW6RxpXGd69VQHL76IG_1-avS_TIptQBicmH06dAimczv7_FeX7OgzHUYKMwbt0A6puCUrS5PSTbUTBeCSx0OcYXJg",
+    "cid": "8424568353309377233",
+    "fid": "0x89c38468b785d701:0x74ea14483500c2d1",
+    "placeId": "ChIJAdeFt2iEw4kR0cIANUgU6nQ"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Sam's Club",
+    "address": "6520 Carlisle Pike, Mechanicsburg, PA 17050",
+    "latitude": 40.2506176,
+    "longitude": -77.0256218,
+    "rating": 4.4,
+    "ratingCount": 1097,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/4994-mechanicsburg-pa",
+    "phoneNumber": "(717) 516-3041",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqQgYaG4INHSk-usInyRE6Tme9yIIB4n6iK3xKsg2TfP6HP_1nn-fa0UwChU-vGpd6wHm237tnEtF-XV0_Zt2b7nihtRiT0IkMvtzyAb9bHcglQMKJaao_tbDXSaCOjrqLc1IfJV02ZZgz",
+    "cid": "9030470764764611032",
+    "fid": "0x89c8dd47570e2bbf:0x7d52ad50a85841d8",
+    "placeId": "ChIJvysOV0fdyIkR2EFYqFCtUn0"
+}

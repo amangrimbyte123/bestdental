@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "Annapolis Dental Care",
+    "address": "101 Ridgely Ave #12-B, Annapolis, MD 21401, United States",
+    "latitude": 38.9890398,
+    "longitude": -76.5035125,
+    "rating": 4.9,
+    "ratingCount": 143,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.annapolisdentalcare.com/",
+    "phoneNumber": "+1 410-267-0766",
+    "openingHours": {
+        "Tuesday": "7 am–3 pm",
+        "Wednesday": "7 am–3 pm",
+        "Thursday": "7 am–3 pm",
+        "Friday": "8 am–2 pm",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 am–3 pm"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/24581aa9-d673-45e0-9382-1d8ec92061d5?rwg_token=AE37R_gIRnsKT8Pxenku2tCAhyb-3Xwp7ONuux52bTTSbP8LY55_iFVeU580GqRPBFt8XyzxmqZ-AVqOTCcrJZMoD82iJm0WEw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkb6eW_HGldq-qY8FuWdUA8C1HNjEtQilfDdvZ2g59MRdNsSKPXYbLsxUBlF7g88hTp2TmH0D4-sCZJ-5pAVGZTEre2BIFPmp3LrpB_7vPJPyPxjOEbPwyaxB3EEdtQ3gz4z1OsyqXVQwNG",
+    "cid": "8597428776520035622",
+    "fid": "0x89b7f70005872a65:0x775033ebce32ad26",
+    "placeId": "ChIJZSqHBQD3t4kRJq0yzuszUHc"
+}

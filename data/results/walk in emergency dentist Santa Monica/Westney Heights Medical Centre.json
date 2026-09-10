@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Westney Heights Medical Centre",
+    "address": "Westney Heights Plaza, 15 Westney Rd N #2, Ajax, ON L1T 1P4, Canada",
+    "latitude": 43.859226,
+    "longitude": -79.0402202,
+    "rating": 2.5,
+    "ratingCount": 355,
+    "type": "Walk-in clinic",
+    "types": [
+        "Walk-in clinic"
+    ],
+    "phoneNumber": "+1 905-428-8055",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8 AM–4 PM",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPUtHCFFRcKOjFeyS5t_0sMG_o5F0ByYyubTU0UJJMXw9GJg5Udswjyc8gFTUd_T2UWyI28UgRfuA0uBX4EoBe3RPPUjXy8e6PeGlw6qF9EuqlzhTdnDt9SWmqQrJNAz5_oSLc",
+    "cid": "16479595513564879285",
+    "fid": "0x89d5203e2915a081:0xe4b348ce9427d9b5",
+    "placeId": "ChIJgaAVKT4g1YkRtdknlM5Is-Q"
+}

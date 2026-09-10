@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Chen Dental",
+    "address": "2190 US Hwy 27 N, Sebring, FL 33870",
+    "latitude": 27.5030483,
+    "longitude": -81.4898104,
+    "rating": 4.8,
+    "ratingCount": 2138,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://chendental.com/",
+    "phoneNumber": "(863) 657-0391",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJXVwNtRxF5UGuXz3mnOLb5c-NGxzN1bVFZMFrhuMfdZkj1CZQv1K0xXFGsA6DFOZLWhrCWcfYYEbqIo8CS-Rox_e9QUbNxk6GOYmPJgZOuSyARG0k8h1jkBtLjXsAVX3VEsxy",
+    "cid": "15720182327684187024",
+    "fid": "0x88dcffed5f294c5d:0xda294e89b5fd4390",
+    "placeId": "ChIJXUwpX-3_3IgRkEP9tYlOKdo"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Cleveland Clinic Main Campus",
+    "address": "9500 Euclid Ave, Cleveland, OH 44195",
+    "latitude": 41.5030444,
+    "longitude": -81.6206971,
+    "rating": 3.4,
+    "ratingCount": 1287,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://my.clevelandclinic.org/locations/directions/231-cleveland-clinic-main-campus",
+    "phoneNumber": "(216) 444-2200",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEc7mg3di90w7qx48uswyC78QhDwyHhGfR9EHBm9fEthNx4dQ_nnv3XjvXKSah1YlHg2zrnD3eYl5toYUqFrbbcCxZol228iWhBvYZP9UBFn1lsc-7Y62nf6AdOtq_1r_T8IBI",
+    "cid": "2173733713593072592",
+    "fid": "0x8830fb9a2ad7ef19:0x1e2aa74bab017bd0",
+    "placeId": "ChIJGe_XKpr7MIgR0HsBq0unKh4"
+}

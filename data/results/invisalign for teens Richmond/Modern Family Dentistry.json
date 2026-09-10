@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Modern Family Dentistry",
+    "address": "3326 Taylor Rd, Chesapeake, VA 23321",
+    "latitude": 36.845336599999996,
+    "longitude": -76.42682359999999,
+    "rating": 4.9,
+    "ratingCount": 1809,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Pediatric dentist"
+    ],
+    "website": "https://modernfamilydentistryva.com/",
+    "phoneNumber": "(757) 350-7164",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.meetaxle.com/onlinescheduling.aspx?practice=Modern%20Family%20Dentistry",
+        "https://flexbook.me/modernfd?rwg_token=AE37R_gVNC_0NC779H_TwLHCoB8iKL7xg5ickTiG2LN-QgSadJocBNhS-oUCiJSBew1lKs7bkE2py3FuGk0dcrpLgaTtYdd5Kg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5owA-TAv0brE5Z3ZYl_7l8mwfbIpo7xPc9VJLHdNoJ1yUoJgg7fDg1NuCVqTWdMaRLyz6P0GnlxGaiWlknciTHgcphvhJ-2TYcW5Iog3skCsuQ13-anBWP6ZHBAgxKSIMDB73snHTNgE",
+    "cid": "3312113789043781892",
+    "fid": "0x89baa03b5f2bce2d:0x2df6fdf15ba0b104",
+    "placeId": "ChIJLc4rXzuguokRBLGgW_H99i0"
+}

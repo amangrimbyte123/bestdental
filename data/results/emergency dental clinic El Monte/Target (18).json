@@ -1,0 +1,38 @@
+{
+    "position": 3,
+    "title": "Target",
+    "address": "660 N Edwards Blvd, Lake Geneva, WI 53147",
+    "latitude": 42.598624699999995,
+    "longitude": -88.4161214,
+    "rating": 4.4,
+    "ratingCount": 366,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/lake-geneva/2348",
+    "phoneNumber": "(262) 248-5610",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl79VwKXTQZn22Q0-izmiZyS32W9ii7RHamOxmOtJp6m9kJYtJa2rRWY8h_MIk8YHD2FhAb1fGjrlKXQbEcTkNFPivCw8U0pvDAihEAvp9L3yq_WkpQGJ6NiunA7wY9AQef89tnRcnu9JwI",
+    "cid": "5251622425661559563",
+    "fid": "0x88058bc38330dc11:0x48e182c59808530b",
+    "placeId": "ChIJEdwwg8OLBYgRC1MImMWC4Ug"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Kennedy Dental",
+    "address": "8198 Tourist Center Dr, Bradenton, FL 34201",
+    "latitude": 27.389480499999998,
+    "longitude": -82.45776359999999,
+    "rating": 4.9,
+    "ratingCount": 180,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.kennedydentalcare.com/",
+    "phoneNumber": "(941) 351-9900",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6b9egHYBEFyInIBF3ZT8xhDgTMnclCJjeMqf2q4UYC1G4f41RBt0bb9-7WczP5zJwhIhWNPIJNcnBugJza0_3yUFIgim-w5LSIqawY5HwpmYeEeUZ6v_PanlD3P4T3-xKr-Y5",
+    "cid": "677825290360389191",
+    "fid": "0x88c338df1cc73569:0x9681e82a3b4fe47",
+    "placeId": "ChIJaTXHHN84w4gRR_60o4IeaAk"
+}

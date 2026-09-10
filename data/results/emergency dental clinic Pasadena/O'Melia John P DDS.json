@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "O'Melia John P DDS",
+    "address": "8894 Fort Smallwood Rd #1A, Pasadena, MD 21122",
+    "latitude": 39.1333109,
+    "longitude": -76.5176943,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.marylanddentist.com/",
+    "phoneNumber": "(410) 255-8800",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X0LijYwAJBv8ZCljKy5ahg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=244.33273&pitch=0&thumbfov=100",
+    "cid": "369224152560015845",
+    "fid": "0x89b7fec23e2aa477:0x51fbf6917d599e5",
+    "placeId": "ChIJd6QqPsL-t4kR5ZnVF2m_HwU"
+}

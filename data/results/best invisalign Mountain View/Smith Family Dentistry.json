@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Smith Family Dentistry",
+    "address": "2 W Hanover Ave Ste 201, Randolph, NJ 07869",
+    "latitude": 40.826595399999995,
+    "longitude": -74.56790289999999,
+    "rating": 5,
+    "ratingCount": 262,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dredwardjsmith.com/",
+    "phoneNumber": "(862) 407-4804",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/smith-family-dentistry-141131"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkbIvaWd3SZ-eosaK_NhcyL4_yI5v_yC7P_T7h8gBQst5j86RxD3m3lVuY2Z_ccWXPyvDIHmHK0I4A84BYyukK0JQUn5JNWvbPKP9ew2NGnvwxPXFC6hw6bw4Nw7AKfKHioAq5GZjrRUx6",
+    "cid": "17358755539608514801",
+    "fid": "0x89c3a1b8213edfb3:0xf0e6b0315135b0f1",
+    "placeId": "ChIJs98-Ibihw4kR8bA1UTGw5vA"
+}

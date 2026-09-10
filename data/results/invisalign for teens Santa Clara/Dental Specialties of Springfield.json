@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Dental Specialties of Springfield",
+    "address": "366 Cooley St, Springfield, MA 01128",
+    "latitude": 42.0944758,
+    "longitude": -72.5009281,
+    "rating": 4.9,
+    "ratingCount": 307,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.dentalspecialtiesofspringfield.com/",
+    "phoneNumber": "(413) 783-0452",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentalspecialtiesofspringfield.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEqI_9MknlkM-R_cth6KFS6d7rBaKApwEevrsXP1G69Ow6pvg_O5fIOVobNJSH7hjpsNu09hj2_pIoWXprTT9xErBBrpYR9djASYanjFP21rU7YsBUlLhjAoprItWjb9kRHaXrygjhfD5v",
+    "cid": "3876107698506052262",
+    "fid": "0x89e6e95055daf1cb:0x35cab36a509c32a6",
+    "placeId": "ChIJy_HaVVDp5okRpjKcUGqzyjU"
+}

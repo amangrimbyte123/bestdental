@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Adena Fayette Medical Center",
+    "address": "1430 Columbus Ave, Washington Court House, OH 43160",
+    "latitude": 39.5480054,
+    "longitude": -83.42730019999999,
+    "rating": 2.4,
+    "ratingCount": 44,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Emergency room",
+        "Family practice physician",
+        "Hospital",
+        "Hospital department",
+        "Internist",
+        "Physical therapy clinic",
+        "Surgeon"
+    ],
+    "website": "https://reach-redirect.kyruus.com/v2?data=eyJ1cmwiOiJodHRwczovL3d3dy5hZGVuYS5vcmcvbG9jYXRpb25zL2RldGFpbC5kVC9hZGVuYS1mYXlldHRlLW1lZGljYWwtY2VudGVyIiwicHVibGlzaGVyIjoiR29vZ2xlIEJ1c2luZXNzIFByb2ZpbGUiLCJ1dG1Tb3VyY2UiOiJnb29nbGVfYnVzaW5lc3NfcHJvZmlsZSIsImN0YVR5cGUiOiJ3ZWJzaXRlIiwiY3VzdG9tZXJDb2RlIjoiMjIwMWlkcWIiLCJtYXJrZXRhYmxlTG9jYXRpb25JZCI6IkxPQzAwMDAyMTUzMzIifQ==",
+    "phoneNumber": "(740) 335-1210",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=1TsTdQMQOqZOSFziwu6wTQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=333.6278&pitch=0&thumbfov=100",
+    "cid": "10592245196287845724",
+    "fid": "0x8847490b5c07cda9:0x92ff36e2ca93255c",
+    "placeId": "ChIJqc0HXAtJR4gRXCWTyuI2_5I"
+}

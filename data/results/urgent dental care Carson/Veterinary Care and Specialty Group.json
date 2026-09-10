@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "Veterinary Care and Specialty Group",
+    "address": "3201 Broad St, Chattanooga, TN 37408",
+    "latitude": 35.0187111,
+    "longitude": -85.3219428,
+    "rating": 4,
+    "ratingCount": 487,
+    "type": "Emergency veterinarian service",
+    "types": [
+        "Emergency veterinarian service",
+        "Veterinarian"
+    ],
+    "website": "https://vcsgvets.com/",
+    "phoneNumber": "(423) 591-0270",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKFUMYR4QSGyAry4zFCSlZMS4EsH7kV8LJGGF-r98bPIz0l-Nj3O-Q6gJ44Py1k48rkvVtvSz6pTOYv0jb3xpm4L4l4eQCPpVER6OwkbbyB_jsOI4bAMm4qoA8u-zNMbi6RtyRmg",
+    "cid": "6922276965764473270",
+    "fid": "0x88605c46913b23c7:0x6010de397d42a1b6",
+    "placeId": "ChIJxyM7kUZcYIgRtqFCfTneEGA"
+}

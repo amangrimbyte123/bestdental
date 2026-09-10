@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Denver Dental Arts",
+    "address": "7206 Austin Smiles Court Ste 103, Denver, NC 28037",
+    "latitude": 35.5173568,
+    "longitude": -81.0062866,
+    "rating": 5,
+    "ratingCount": 420,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "http://www.denverncdentalarts.com/",
+    "phoneNumber": "(704) 908-6969",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.denverncdentalarts.com/appointment/",
+        "https://www.patientsreach.io/schedule/DenverDentalArts/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_jLJtVqM7bxMoOy42D7S76eMCGeUjsyPpwtcz31HMJvTvsS4QMwMqkKj_wedv6r8EdunYVfzUconXgzaKloeyTzfqx6LjjJ9eTkHcvMRNRyJ4919-0%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkT8emQUoAMEHkNbHvIy1h-7X9syaC7drBYY0clJ4n8-jzZWVQGgXrDBqQ0usmKcYXcJbhGdgUqZA1xlu25U5LM-vAl4NHaG8lmywGfLcWRFcf29YdFHJuKuMkliN-P5c1SwjAU",
+    "cid": "4895180537948627490",
+    "fid": "0x8856b26bb8b4fe87:0x43ef2cc373d56222",
+    "placeId": "ChIJh_60uGuyVogRImLVc8Ms70M"
+}

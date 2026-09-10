@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Loch Lomond Veterinary Hospital",
+    "address": "1964 Loch Lomond Rd, Saint John, NB E2J 2A3, Canada",
+    "latitude": 45.311807599999995,
+    "longitude": -65.9680657,
+    "rating": 4.4,
+    "ratingCount": 229,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://www.lochlomondvet.ca/",
+    "phoneNumber": "+1 506-696-2550",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleX6BAfHVYu5WwIBCAn_1feOMgN-KiL0Fg0-t2P83k91t4gPSrd6LBIelb-xHQlKDLVOYFj4Ye71q8WxqRd-xxjbhNkImaXx8i9moygnOe1otk2OxOiM7bAvQ3s7gjZsu1qBTb",
+    "cid": "5782259646501867249",
+    "fid": "0x4ca7b2178bc8e233:0x503eb68344d1cef1",
+    "placeId": "ChIJM-LIixeyp0wR8c7RRIO2PlA"
+}

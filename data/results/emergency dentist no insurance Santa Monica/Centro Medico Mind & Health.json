@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Centro Medico Mind & Health",
+    "address": "Plaza Bratsi, Heredia, San Fernando, Costa Rica",
+    "latitude": 9.987617199999999,
+    "longitude": -84.1111809,
+    "rating": 4.7,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Medical Center",
+        "Doctor",
+        "Medical clinic",
+        "Nutritionist",
+        "Psychologist"
+    ],
+    "website": "https://mindandhealth.co.cr/",
+    "phoneNumber": "+506 2560 6062",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlngavyFc-JBgsGQ73uPdkGUiNtL7rkfdKAluD-2yhkMmBloGZZY4w8ZjVUdlTlatk3sIe52hETkovEbfkvkDcAfOoeCIS5vn_ja155R6GBIOqMnhIlx_NjKQdnfIr2jMFuBttU",
+    "cid": "8142195133763364561",
+    "fid": "0x8fa0fad771c656f3:0x70fee355bfe126d1",
+    "placeId": "ChIJ81bGcdf6oI8R0Sbhv1Xj_nA"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Beach Dental Group",
+    "address": "2100 Lake Ida Rd #2, Delray Beach, FL 33445",
+    "latitude": 26.472915999999998,
+    "longitude": -80.09497019999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "phoneNumber": "(561) 272-2131",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=By_TT6h92QqrUYJJ9-dbjA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=192.31755&pitch=0&thumbfov=100",
+    "cid": "4516954801742111784",
+    "fid": "0x88d8dff4f988027f:0x3eaf7275d8556428",
+    "placeId": "ChIJfwKI-fTf2IgRKGRV2HVyrz4"
+}

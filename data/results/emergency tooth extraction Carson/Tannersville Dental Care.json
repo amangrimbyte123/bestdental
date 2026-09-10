@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Tannersville Dental Care",
+    "address": "2942 PA-611 #102, Tannersville, PA 18372",
+    "latitude": 41.033805799999996,
+    "longitude": -75.3029785,
+    "rating": 3.1,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://tannersvilledentalcare.com/",
+    "phoneNumber": "(570) 620-1840",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qViR4Dkjwg0u8JTbzL-Qpw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=265.5526&pitch=0&thumbfov=100",
+    "cid": "4228093683918083713",
+    "fid": "0x89c48b657cc3440d:0x3aad34cddb029681",
+    "placeId": "ChIJDUTDfGWLxIkRgZYC2800rTo"
+}

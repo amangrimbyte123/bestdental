@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Dental One LLC",
+    "address": "71 East Ave a, Norwalk, CT 06851",
+    "latitude": 41.1191817,
+    "longitude": -73.4072934,
+    "rating": 1,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentalonellc.com/",
+    "phoneNumber": "(203) 838-5322",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7Gz5n2YHkBcRWR4qnWzWqw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=333.10867&pitch=0&thumbfov=100",
+    "cid": "5573003005971756779",
+    "fid": "0x89e81dca1a26b6e5:0x4d5748b4f72176eb",
+    "placeId": "ChIJ5bYmGsod6IkR63Yh97RIV00"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Pawtucket Orthodontics",
+    "address": "123 School St #3, Pawtucket, RI 02860",
+    "latitude": 41.873190799999996,
+    "longitude": -71.381411,
+    "rating": 5,
+    "ratingCount": 125,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.pawtucketorthodontics.com/",
+    "phoneNumber": "(401) 728-0150",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8AgzfsJ_S4TJli-uy2AzV8Ha9cilpTT1cect0ZOUkj8yAHhsiJCwdg9IU7Hi4uCJv-p1tVfLLZt9Qbzdmxw0SH-2N3TZUQpvOKw4kDrF5oHZ-E2n_GvupqXZuivTdkZbWsklCkhELk2A",
+    "cid": "2477963196364634949",
+    "fid": "0x89e45d080ccebdd7:0x22637e65f5ce3b45",
+    "placeId": "ChIJ173ODAhd5IkRRTvO9WV-YyI"
+}

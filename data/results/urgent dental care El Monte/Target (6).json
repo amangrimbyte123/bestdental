@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "4410 S US Hwy 17 92, Casselberry, FL 32707",
+    "latitude": 28.671515699999997,
+    "longitude": -81.3409728,
+    "rating": 4.2,
+    "ratingCount": 940,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/casselberry/898",
+    "phoneNumber": "(407) 830-7979",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtOay-UykZGDiZe2OHIwwQWrI8aI-FP7CZgDA3s2-0xv2LWwur3xc_Nd8B81La7XxeV30E5q60byoEHbE_o-I1EvGggUf-MntXbkWiT1QWv7ux3APc5LjTk9vcKpE5KACo--Hr-w",
+    "cid": "3163388705540008938",
+    "fid": "0x88e76df075a2703b:0x2be69d447031ebea",
+    "placeId": "ChIJO3CidfBt54gR6usxcESd5is"
+}

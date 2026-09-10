@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Enterprise Animal Hospital",
+    "address": "423 Glover Ave, Enterprise, AL 36330",
+    "latitude": 31.318713799999998,
+    "longitude": -85.8496232,
+    "rating": 4.6,
+    "ratingCount": 266,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital"
+    ],
+    "website": "http://www.enterpriseanimalhospital.vet/",
+    "phoneNumber": "(334) 347-0086",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvdX1vt-dWneawwRTIWr11uDGPaAHeImKBBQwKBphwUlfSCIyKfvCxurbWpni2tPU--EvDouFds_2f3xKnoeUtZVAC3dtuajABQR5NibY9VQUJdcXaI8AT_c71YIH7fo59gZ1BOw",
+    "cid": "7212386986069809399",
+    "fid": "0x88926c270937a303:0x64178bc03f5758f7",
+    "placeId": "ChIJA6M3CSdskogR91hXP8CLF2Q"
+}

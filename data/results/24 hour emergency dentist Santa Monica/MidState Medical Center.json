@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "MidState Medical Center",
+    "address": "435 Lewis Ave, Meriden, CT 06451",
+    "latitude": 41.5493533,
+    "longitude": -72.8007712,
+    "rating": 3,
+    "ratingCount": 32,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://midstatemedical.org/",
+    "phoneNumber": "(203) 694-8200",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=GBMFIKLSFtZMRRQT5CkdvA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=131.81934&pitch=0&thumbfov=100",
+    "cid": "9676146192615656557",
+    "fid": "0x89e7cba943f11763:0x864893b21d9acc6d",
+    "placeId": "ChIJYxfxQ6nL54kRbcyaHbKTSIY"
+}

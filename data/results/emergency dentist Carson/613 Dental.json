@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "613 Dental",
+    "address": "940 Montréal Rd, Ottawa, ON K1K 4E5, Canada",
+    "latitude": 45.4466517,
+    "longitude": -75.6279277,
+    "rating": 5,
+    "ratingCount": 261,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.613dental.ca/",
+    "phoneNumber": "+1 613-691-8467",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://www.613dental.ca/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyKm5j0TRYRo77IH1inPskfc3ebG0uPs5LvcES1urK5-EhANy9HCQvNR_SOaDDxWc2lAwDcIEuBGk2woP_txEQVca5DFayMdpa9SRpQkXZF2XhR0Jf5bKWPcOUnySNOBy2_Q-ReCECgCGq",
+    "cid": "10895871669987500337",
+    "fid": "0x4cce0fd21e25bf4b:0x9735e98e17d8e131",
+    "placeId": "ChIJS78lHtIPzkwRMeHYF47pNZc"
+}

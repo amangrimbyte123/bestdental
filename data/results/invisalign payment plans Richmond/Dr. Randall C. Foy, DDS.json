@@ -1,0 +1,27 @@
+{
+    "position": 16,
+    "title": "Dr. Randall C. Foy, DDS",
+    "address": "7229 Forest Ave Ste 105, Richmond, VA 23226",
+    "latitude": 37.604967099999996,
+    "longitude": -77.5299118,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.nofdentistry.com/",
+    "phoneNumber": "(804) 288-0102",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–1 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "cid": "12619966151106840251",
+    "fid": "0x89b114e49212df29:0xaf232059da2d46bb",
+    "placeId": "ChIJKd8SkuQUsYkRu0Yt2lkgI68"
+}

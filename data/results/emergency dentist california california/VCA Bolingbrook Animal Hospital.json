@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "VCA Bolingbrook Animal Hospital",
+    "address": "475 N Bolingbrook Dr, Bolingbrook, IL 60440",
+    "latitude": 41.7121034,
+    "longitude": -88.0693562,
+    "rating": 4.5,
+    "ratingCount": 282,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "https://vcahospitals.com/bolingbrook?utm_source=maps&utm_medium=organic&utm_campaign=AU_252",
+    "phoneNumber": "(630) 759-5700",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/bolingbrook/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au252"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2RF1dA0PBwJu-IAufXFdS0xF-c9IRRiRKypy2LfbjmdlBGUsWzkgKXzYn3Wfpbxn4hKEr-HsYxkdbDHqaF1_bwk3MNiM39xdlSut-Oexit2Ruqy-nJetdTuJs0x-rSVIILyspozUrWHws",
+    "cid": "8000099981706955825",
+    "fid": "0x880e5a47713aaab1:0x6f06108c09408c31",
+    "placeId": "ChIJsao6cUdaDogRMYxACYwQBm8"
+}

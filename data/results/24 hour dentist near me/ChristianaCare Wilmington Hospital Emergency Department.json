@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "ChristianaCare Wilmington Hospital Emergency Department",
+    "address": "501 W 14th St, Wilmington, DE 19801",
+    "latitude": 39.750971799999995,
+    "longitude": -75.5500504,
+    "rating": 2.5,
+    "ratingCount": 146,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.christianacare.org/emergency",
+    "phoneNumber": "(302) 320-4410",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpg7LY8M5KTPbHT4hjU-GSclWAOMpT8ezCbJDZ4crsPpKxEJmcMTIXUDVxdg6dfysJW3skfbltOORBv7gvH_i9qtHMy1vxg8obNih4TCKvJ1RI51bERftcpHEQHa5er0mBfHfhOhpySnAG",
+    "cid": "3253247698532755512",
+    "fid": "0x89c6fd3e3d52f70f:0x2d25db8b9d66e838",
+    "placeId": "ChIJD_dSPT79xokROOhmnYvbJS0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Brady Orthodontics",
+    "address": "28 E Broad St, West Hazleton, PA 18202",
+    "latitude": 40.958309,
+    "longitude": -75.992903,
+    "rating": 4.9,
+    "ratingCount": 25,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.bradyorthodontics.com/",
+    "phoneNumber": "(570) 455-5011",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlr7dNYL15A6w0oFQtKdW61KE8z2qOMLa37bn9QxXmMPB03wqjomPoUQKfbIv1OwKeAkhWEtQvwQVj4auJqeVFVt8roBQqNiRXNTIXCiiyH07NTYKmLNaj7MJifJBXOF302q5K_",
+    "cid": "6764468869036399343",
+    "fid": "0x89c5a38a0bee196f:0x5de03898c11a5aef",
+    "placeId": "ChIJbxnuC4qjxYkR71oawZg44F0"
+}

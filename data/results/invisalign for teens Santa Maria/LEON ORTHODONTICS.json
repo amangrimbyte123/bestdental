@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "LEON ORTHODONTICS",
+    "address": "5870 Blackshire Path, Inver Grove Heights, MN 55076",
+    "latitude": 44.863569,
+    "longitude": -93.053922,
+    "rating": 4.5,
+    "ratingCount": 56,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist",
+        "Doctor"
+    ],
+    "website": "https://leonsmiles.com/",
+    "phoneNumber": "(651) 433-7200",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkls2r8qQKMkAm4F_gX1tnXcqe4QWBh30svQzKYFu4lkbCHlUyD9F2JG10f387plpv-0d3eyPSkC-TxiaB9GcP2txNkmkJuBbTaanxrXJnmCbJ4jHezvk4PVrtTEXxhiA-SNpwx",
+    "cid": "7408149467111480043",
+    "fid": "0x87f7d3a10aa49f7f:0x66cf08b0b62ddaeb",
+    "placeId": "ChIJf5-kCqHT94cR69ottrAIz2Y"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Hometown Dental Co.",
+    "address": "1113 Indianapolis Rd, Greencastle, IN 46135",
+    "latitude": 39.646523699999996,
+    "longitude": -86.8348402,
+    "rating": 4.9,
+    "ratingCount": 843,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Orthodontist"
+    ],
+    "website": "https://www.hometowndental.co/",
+    "phoneNumber": "(765) 276-4299",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/ghd?rwg_token=AE37R_iJAmoooJgcCRbm555ZKl9OKk53Bt5q0k9Rne6TMYf4Pt0ARrm2K5V1phGNFJctVgx0v88guvMRLM8ZxIwzKBzWKpPAcw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGhaJBuRxmkJLPzEkbicb_dpNM4tAkDyAmMwyC5FzGsdggmCzQxvuwsMHpw_EX3_jrNh4fSsmO8fQNzzfgJ3D25E41sWqhMyllqU0PyL2hyZVDw51D4hTQBe9hsw4QtFuW52WT",
+    "cid": "15440194269181770655",
+    "fid": "0x886cde63a270a083:0xd64696e1d599fb9f",
+    "placeId": "ChIJg6BwomPebIgRn_uZ1eGWRtY"
+}

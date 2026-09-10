@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Medical Trust Clinic",
+    "address": "1428 Durham Regional Hwy 2, Courtice, ON L1E 2J5, Canada",
+    "latitude": 43.907485699999995,
+    "longitude": -78.80858479999999,
+    "rating": 2.2,
+    "ratingCount": 321,
+    "type": "Walk-in clinic",
+    "types": [
+        "Walk-in clinic",
+        "Urgent care center",
+        "Medical clinic"
+    ],
+    "website": "http://medicaltrustclinics.com/",
+    "phoneNumber": "+1 905-728-7915",
+    "openingHours": {
+        "Tuesday": "8 AM–7:15 PM",
+        "Wednesday": "8 AM–7:15 PM",
+        "Thursday": "8 AM–7:15 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:15 PM"
+    },
+    "bookingLinks": [
+        "https://app.insighealth.com/virtual/MTC"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7N_zlosBoBqxPHvtzbrK1ANNLx3zzx4ffcUq14PS7VnQu4QYg39JPZPzDjIvRVAdClJvZPdJ-WSnWvQxzqyL_YOP6JhXMsUeizV9UxthxfM6MoJqbhqQ5wYAB2c_NJnJc_DIz9A",
+    "cid": "1202232200306850219",
+    "fid": "0x89d51ce8cd4e9393:0x10af2fd104d379ab",
+    "placeId": "ChIJk5NOzegc1YkRq3nTBNEvrxA"
+}

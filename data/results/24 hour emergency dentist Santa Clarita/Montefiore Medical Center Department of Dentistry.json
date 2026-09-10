@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Montefiore Medical Center Department of Dentistry",
+    "address": "1575 Blondell Ave, Bronx, NY 10461",
+    "latitude": 40.8461947,
+    "longitude": -73.84605599999999,
+    "rating": 3.1,
+    "ratingCount": 37,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "https://www.montefiore.org/dentistry-contact",
+    "phoneNumber": "(888) 700-6623",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wInhn48XoaUB6exqlndZiw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=302.27722&pitch=0&thumbfov=100",
+    "cid": "5522003669269918466",
+    "fid": "0x89c2f4adb19bcbeb:0x4ca21914933cb302",
+    "placeId": "ChIJ68ubsa30wokRArM8kxQZokw"
+}

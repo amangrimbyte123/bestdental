@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Long Ridge Dental",
+    "address": "4 Long Ridge Rd, Stamford, CT 06905",
+    "latitude": 41.0716417,
+    "longitude": -73.54965399999999,
+    "rating": 4.5,
+    "ratingCount": 182,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.longridgedental.com/long-ridge-dental-stamford/",
+    "phoneNumber": "(203) 614-8943",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://longridgedental.com/online-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhTIosESsZ2qgECKymutqm84LNAodCPCV2ulNN6U4KmILiefF9TdAY3fbo6Wluf3nDjKwpOLFlBLs98Rp98zewJiijeL38LB0BR0JJ52GEUYn34Zecaf9yXRb9V1ih7DF0kTKtCw",
+    "cid": "3347179175628102831",
+    "fid": "0x89c2a18e75901779:0x2e7391b9e2e5dcaf",
+    "placeId": "ChIJeReQdY6hwokRr9zl4rmRcy4"
+}

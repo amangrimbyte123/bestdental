@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Park Dental Care",
+    "address": "408 Knickerbocker Ave #2nd, Brooklyn, NY 11237",
+    "latitude": 40.6997699,
+    "longitude": -73.9203131,
+    "rating": 4.3,
+    "ratingCount": 330,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.parkdentalbk.com/",
+    "phoneNumber": "(718) 573-3333",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/park_dental_care",
+        "https://nexhealth.info/book/appt/park_dental_care?lid=25625&rwg_token=AE37R_hi-QMEe9BKMgffRLgSPTnmCHj_0TEvc-NDcVdJWyqgnEID_21DH7PRbNKchMK0QoVig0XWqAwQgi1dQmUz0haOHFgNzw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnOddQgtim3zEHGxPvu_LV3RtDTZqABpEInCoI4Ea4tHp7XSVOSqdonCSlOIwmUs74uF7HqEiI_ia2ntTOAEJackBlC41SmnzxkrLH5ErcWor9zbq8_8Xxk9LdVHXkNqxDAVw6D3A",
+    "cid": "5674401086702781937",
+    "fid": "0x89c25c1bba0ebb3f:0x4ebf85b95e0285f1",
+    "placeId": "ChIJP7sOuhtcwokR8YUCXrmFv04"
+}

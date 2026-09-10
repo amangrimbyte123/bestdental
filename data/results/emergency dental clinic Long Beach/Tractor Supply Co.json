@@ -1,0 +1,36 @@
+{
+    "position": 18,
+    "title": "Tractor Supply Co.",
+    "address": "2565 US-76, Marion, SC 29571",
+    "latitude": 34.1839989,
+    "longitude": -79.36441339999999,
+    "rating": 4.4,
+    "ratingCount": 441,
+    "type": "Animal feed store",
+    "types": [
+        "Animal feed store",
+        "Farm shop",
+        "Garden center",
+        "Hardware store",
+        "Home improvement store",
+        "Pet store",
+        "Pet supply store",
+        "Propane supplier"
+    ],
+    "website": "https://www.tractorsupply.com/tsc/store_Marion-SC-29571_1865",
+    "phoneNumber": "(843) 423-3424",
+    "description": "Chain with a wide variety of agricultural & livestock supplies, plus tools, workwear & boots.",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNyqPsWTnLIBUiEgxMi3Q7OuW5QvmsBK2J3BHgrlmAGdnGT9zqmdB2II5CkIVZRSOziOGlUHc_dQeQF9q58MqBBIvn4RgVtix6DQEdLRBi8gcWKKl4sdfvy052w3DRFvtyZrD-rKj9aUvR",
+    "cid": "10080056473502712447",
+    "fid": "0x885553c8994ec21d:0x8be38df4cb01827f",
+    "placeId": "ChIJHcJOmchTVYgRf4IBy_SN44s"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Coral Gables Dentistry",
+    "address": "3326 Ponce de Leon Blvd, Coral Gables, FL 33134",
+    "latitude": 25.7406474,
+    "longitude": -80.25858819999999,
+    "rating": 5,
+    "ratingCount": 413,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.coralgablesdentistry.com/",
+    "phoneNumber": "(305) 567-1992",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBKz9hn0n7i7oxjkq8pDiTkQqLf-NwoAHNW1YmoQ6KnAB9M2QnE1wUdg07pbRlQdLQEjh8NAUR2vSXjZRezWn0jAKEUva0MB5FLf1JcDamHGglxU-LX1L75--BFg9RsMU6iR9S",
+    "cid": "11985259150081857920",
+    "fid": "0x88d9b79a412076c7:0xa65431b245a11980",
+    "placeId": "ChIJx3YgQZq32YgRgBmhRbIxVKY"
+}

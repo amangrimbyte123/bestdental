@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "ShopRite of Wallington",
+    "address": "375 Paterson Ave, Wallington, NJ 07057",
+    "latitude": 40.8446362,
+    "longitude": -74.1058193,
+    "rating": 4.4,
+    "ratingCount": 2890,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Fresh food market",
+        "Natural goods store",
+        "Organic food store",
+        "Produce market",
+        "Seafood market",
+        "Supermarket",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.shoprite.com/",
+    "phoneNumber": "(201) 508-8000",
+    "description": "Supermarket chain with brand-name & house-label groceries, plus a bakery & a deli.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlixQjdd7xshzHU0U8Ee9xe1OEuMv3OBsF5PHTf2vLDL0PusjcEkpnuiYhlMWp7ajF9BfZCvr3HEF8-CF8l7XuriYibPaKlcuOaCSbxBj4nAZYBxpM4OEtjuQoi84O9XJr9pm-EBQ",
+    "cid": "7024741107540343506",
+    "fid": "0x89c2f8db85dc7379:0x617ce4d19206bad2",
+    "placeId": "ChIJeXPchdv4wokR0roGktHkfGE"
+}

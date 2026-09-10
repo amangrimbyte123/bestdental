@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Richard A Osler",
+    "address": "128 NJ-70 Suite 2, Medford, NJ 08055",
+    "latitude": 39.8988203,
+    "longitude": -74.8452537,
+    "rating": 5,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.oslerdentistry.com/",
+    "phoneNumber": "(609) 953-2211",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "11 AM–5:30 PM",
+        "Friday": "8:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=SPqZrlcwJvz1gJDZwFSgEQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=140.91336&pitch=0&thumbfov=100",
+    "cid": "14623727250046913894",
+    "fid": "0x89c136ea39f1922d:0xcaf1ea743f3f0d66",
+    "placeId": "ChIJLZLxOeo2wYkRZg0_P3Tq8co"
+}

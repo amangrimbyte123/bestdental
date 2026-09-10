@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Riverside Shore Memorial Hospital",
+    "address": "20480 Market St, Onancock, VA 23417",
+    "latitude": 37.6991982,
+    "longitude": -75.7217991,
+    "rating": 3.2,
+    "ratingCount": 134,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "http://riversideonline.com/shore",
+    "phoneNumber": "(757) 302-2100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgczeRV5q7O44nr-AZUW6swLsFRQagMRoCa0OEuIJALW9l6jZHWIEoz7NCE9Ky5MqLHGuPQ4-hlWa04WZ-Zx-3Eg_g7s6UDSlRl0xBPr72da3R3lKQxcAVnVmKgANagyhNWUd1",
+    "cid": "8405884856651761428",
+    "fid": "0x89ba2b564ca494bd:0x74a7b3bda7904714",
+    "placeId": "ChIJvZSkTFYruokRFEeQp72zp3Q"
+}

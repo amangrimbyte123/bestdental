@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Advent Dental",
+    "address": "509 Madison Ave #702, New York, NY 10022",
+    "latitude": 40.759278599999995,
+    "longitude": -73.97407609999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.midtowndentistnewyork.com/",
+    "phoneNumber": "(212) 644-0004",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=_chv3f1HIKhyhi5V4OyV9w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=112.38849&pitch=0&thumbfov=100",
+    "cid": "17998690288476049781",
+    "fid": "0x89c258fb9d086d91:0xf9c83174cae35175",
+    "placeId": "ChIJkW0InftYwokRdVHjynQxyPk"
+}

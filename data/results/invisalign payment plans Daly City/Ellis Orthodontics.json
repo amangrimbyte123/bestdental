@@ -1,0 +1,34 @@
+{
+    "position": 12,
+    "title": "Ellis Orthodontics",
+    "address": "1678 Fry Rd Ste a, Greenwood, IN 46142",
+    "latitude": 39.6257482,
+    "longitude": -86.1575732,
+    "rating": 4.8,
+    "ratingCount": 224,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist"
+    ],
+    "website": "https://www.greenwoodorthodontics.com/greenwood-location/",
+    "phoneNumber": "(317) 881-1161",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "11 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.greenwoodorthodontics.com/consulation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNXi3SNHO0uvC2QB_g4kSS9ubJhz2PinaZx9Qa67nz2EFvKqb25-8nIfJJ_PxiQ6Pvcjl2ZL2Cl40Ij3FfOaeVwdTmmKl02yC8J42NmnQEY4i-vWZyiB8fkBC-cKlm7f6l3bWw",
+    "cid": "8949091390433021052",
+    "fid": "0x886b5c56d48ec799:0x7c318f348d444c7c",
+    "placeId": "ChIJmceO1FZca4gRfExEjTSPMXw"
+}

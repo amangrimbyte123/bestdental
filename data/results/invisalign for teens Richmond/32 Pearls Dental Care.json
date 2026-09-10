@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "32 Pearls Dental Care",
+    "address": "2757 Richmond Hwy Ste 119, Stafford, VA 22554",
+    "latitude": 38.455673,
+    "longitude": -77.406654,
+    "rating": 4.9,
+    "ratingCount": 784,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://32pearlsdentalcare.netlify.app/",
+    "phoneNumber": "(540) 659-2000",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlU43vE1A9HiNIZDD9J6mGQyEQnTLqsy0bmRt6vM_u83YGya22G2hpsPGE1u9T59pnm7_yi5_svvEQJjDWDPGUf2Fe5Znia4nybym20hIbaEuBuE5uRt3ljrtYukTXaRmqBE7yh",
+    "cid": "15664540713129724433",
+    "fid": "0x89b6efc365d41a19:0xd963a0c8c7bdca11",
+    "placeId": "ChIJGRrUZcPvtokREcq9x8igY9k"
+}

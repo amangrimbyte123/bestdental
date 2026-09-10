@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1501 AL-14, Selma, AL 36703",
+    "latitude": 32.433454499999996,
+    "longitude": -87.013256,
+    "rating": 4,
+    "ratingCount": 2303,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/700-selma-al/?veh=seo_loc",
+    "phoneNumber": "(334) 874-7793",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6zYmXl9fSm9JNX0BbO_oB4y6V8CPVGL_qkMytl_RwM-AOz9vxbrxnYjQ8EVfN7R2gkMpq33TzBdmIwsZzAAFVElIqcY9ggFTvyQrSHTDbFYECeFYxgeex3b0fshal6xrCe-9Z",
+    "cid": "11852993262345839458",
+    "fid": "0x888f0437f94f3a0f:0xa47e4a927f38e362",
+    "placeId": "ChIJDzpP-TcEj4gRYuM4f5JKfqQ"
+}

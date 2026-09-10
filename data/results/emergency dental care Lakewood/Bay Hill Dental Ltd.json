@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Bay Hill Dental Ltd",
+    "address": "12171 Regency Pkwy, Huntley, IL 60142",
+    "latitude": 42.1481192,
+    "longitude": -88.4355057,
+    "rating": 4.5,
+    "ratingCount": 56,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(844) 578-1789",
+    "openingHours": {
+        "Tuesday": "12:01 AM–11:59 PM",
+        "Wednesday": "12:01 AM–11:59 PM",
+        "Thursday": "12:01 AM–11:59 PM",
+        "Friday": "12:01 AM–11:59 PM",
+        "Saturday": "12:01 AM–11:59 PM",
+        "Sunday": "12:01 AM–11:59 PM",
+        "Monday": "12:01 AM–11:59 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmaEVZEm6CCAQZGIoQvY-0bqQy0xQtuJfC_rB6YbQODNalXhnsRi_Qrcaam5tAOag12uBVXzgDkEc7edIGhLfNgbyHKUOEednFdwo7naUaIdCqz_SzAhonNWz2yfnyBP9PQ6lRE",
+    "cid": "13851458170970315995",
+    "fid": "0x880f142b2a4b5579:0xc03a43d17dde1cdb",
+    "placeId": "ChIJeVVLKisUD4gR2xzefdFDOsA"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "1239 FL-436 Ste 101, Casselberry, FL 32707",
+    "latitude": 28.634751599999998,
+    "longitude": -81.3232663,
+    "rating": 4,
+    "ratingCount": 9824,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/943-casselberry-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 679-0377",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnb5y4zzHWVHkMRuy7Kor0GSHUTpJVbusc7Ux5AjllADdbi-DiCQWWgcTDVa_5yCqYrzZZzSyrRBI9ERh4gaTdM8L_PivO8yrqtFHbw0He5FE8bx7PvYgyVwDEyQtQKG64f7F7I1g",
+    "cid": "8442093221604895544",
+    "fid": "0x88e7639adfbecd6f:0x7528570e927e2b38",
+    "placeId": "ChIJb82-35pj54gROCt-kg5XKHU"
+}

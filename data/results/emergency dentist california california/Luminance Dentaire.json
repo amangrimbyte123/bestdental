@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Luminance Dentaire",
+    "address": "4655 Boul. Saint-Jean Local 102, Dollard-Des Ormeaux, Quebec H9H 2A7, Canada",
+    "latitude": 45.486318399999995,
+    "longitude": -73.8473398,
+    "rating": 4.8,
+    "ratingCount": 220,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://luminancedentaire.ca/",
+    "phoneNumber": "+1 514-696-6122",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://luminancedentaire.ca/fr/luminance-contact-fr/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTPgIwSWHg035hnThiEC2phhCVJjotXBrkkI0z88VblXLVYRJ1KwXowdy-38RMmHfNpQvyoPOmY9eGXVsiHavacGbUwpSgPsMz_M8FIeed4SwqPRuC-4eKi23wIe5g2XN5D2RcB_9BrpAT",
+    "cid": "12373788387078303924",
+    "fid": "0x4cc93bce1dd9e13f:0xabb886fa99a7f0b4",
+    "placeId": "ChIJP-HZHc47yUwRtPCnmfqGuKs"
+}

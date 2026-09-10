@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1616 W Airline Hwy, Laplace, LA 70068",
+    "latitude": 30.0747896,
+    "longitude": -90.4987642,
+    "rating": 3.7,
+    "ratingCount": 2592,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/961-la-place-la/?veh=seo_loc",
+    "phoneNumber": "(985) 652-8994",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCcp8wIGe6VBikNJJ9VPA2wnEc-6B9z7u7p11roXpvq_2vYZWL6wT7w3DUWDd--H0M6CTk_ntJ6CD-vVy6NvDS6-AVfRLWDSIXl_Cfnmlz-IUE8XGbqYCjnGH2HQ68ul6GNeJ85Q",
+    "cid": "10603563679483075274",
+    "fid": "0x8620d3d0bddcf1f7:0x93276cfc84d29aca",
+    "placeId": "ChIJ9_HcvdDTIIYRyprShPxsJ5M"
+}

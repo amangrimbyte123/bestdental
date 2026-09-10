@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Foster Hospital for Small Animals",
+    "address": "55 Willard St, North Grafton, MA 01536",
+    "latitude": 42.2466814,
+    "longitude": -71.6769693,
+    "rating": 4.1,
+    "ratingCount": 329,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service"
+    ],
+    "website": "http://vet.tufts.edu/foster-hospital-small-animals/",
+    "phoneNumber": "(508) 839-5395",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR6Zk5EtaTunTXOM5CHPImcM0TXL6hRIP01cmleR6ua976ZgPt3qf7HLJw3lfRT3EdiBLo8nmWGSZWyuacxi74vWHz0W-7zl2eAsWljbBPnsoGbqsKl-47KL64jg9-pXWQYM4yKYTTAxUh",
+    "cid": "876784355899417724",
+    "fid": "0x89e4095d7db89463:0xc2af6b9ee01247c",
+    "placeId": "ChIJY5S4fV0J5IkRfCQB7rn2Kgw"
+}

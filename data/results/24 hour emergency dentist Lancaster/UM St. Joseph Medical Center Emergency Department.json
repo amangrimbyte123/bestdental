@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "UM St. Joseph Medical Center Emergency Department",
+    "address": "7601 Osler Dr, Towson, MD 21204",
+    "latitude": 39.388477,
+    "longitude": -76.61163119999999,
+    "rating": 2.2,
+    "ratingCount": 278,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.umms.org/sjmc/locations/emergency-department",
+    "phoneNumber": "(410) 337-1000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnz-KcKTRdecwZwSMD5oz1tmKh7QPVrkx_aEKzxrZgCG1bUCaPcNwK9sOSm_coShpNtmX2Xeyfrka0KWNlHRYGieRHhEEK7FF4a9j4nl9VEFyde6kEuQLyJES45Th7Mk9Ad8yU84A",
+    "cid": "9081489653090721208",
+    "fid": "0x89c80f966a4194d7:0x7e07eeb943db9db8",
+    "placeId": "ChIJ15RBapYPyIkRuJ3bQ7nuB34"
+}

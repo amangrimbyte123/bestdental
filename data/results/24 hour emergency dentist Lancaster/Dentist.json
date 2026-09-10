@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Dentist..",
+    "address": "3646 E Main St, Whitehall, OH 43213",
+    "latitude": 39.9574131,
+    "longitude": -82.9009533,
+    "rating": 4.8,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(866) 227-7096",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpwFKuyn-xxhgDHlniZ7TSpen__dlLRdUfj7jmdBqlgFxHdFdrhdylF8h-DkHTn9YC79kT0148OCRj9ufQTI4dgEaB0NFrKNEDsqo8Q6yR955tZtq60BKgV2azHqkZSSKcEGjRhXNixtut",
+    "cid": "2966584484258819436",
+    "fid": "0x8838629b9e2eb2f9:0x292b6cdeec6ead6c",
+    "placeId": "ChIJ-bIunptiOIgRbK1u7N5sKyk"
+}

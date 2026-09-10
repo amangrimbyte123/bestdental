@@ -1,0 +1,34 @@
+{
+    "position": 1,
+    "title": "Area Dental Clinic of Watertown",
+    "address": "1149 Boughton St Bldg b, Watertown, WI 53094",
+    "latitude": 43.1960919,
+    "longitude": -88.69774679999999,
+    "rating": 4.9,
+    "ratingCount": 1627,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.areadentalclinic.com/",
+    "phoneNumber": "(920) 261-0495",
+    "openingHours": {
+        "Tuesday": "6:30 AM–1:30 PM",
+        "Wednesday": "6:30 AM–1:30 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "6:30 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–7 PM"
+    },
+    "bookingLinks": [
+        "https://areadentalclinic.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmS2NOHc_vqzD-v2iK85j9QyY_EefpGmS-zGeBE2AXNCzfpGc9xWAsBIteC-B-4Y083cR3StI0TONSDxadSYAk_yNT3cV9ht_c1lVWNaSIK1I5uLp7sMD-zZ0GiYNqTVb_yHUU",
+    "cid": "6336402677144479364",
+    "fid": "0x88042c8e111785b7:0x57ef6ca9c507e684",
+    "placeId": "ChIJt4UXEY4sBIgRhOYHxals71c"
+}

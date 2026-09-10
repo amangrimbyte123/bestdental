@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Bloomfield Oral Surgery",
+    "address": "33 Bloomfield Hills Pkwy #100, Bloomfield Hills, MI 48304",
+    "latitude": 42.5825551,
+    "longitude": -83.2414685,
+    "rating": 5,
+    "ratingCount": 325,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon"
+    ],
+    "website": "https://bloomfieldos.com/",
+    "phoneNumber": "(248) 341-8477",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bloomfieldos.com/request-a-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHsFpn0m4YC2iNqtEbWtRfN_Vry4GU724jYYP5fBgrc9_cgejUujEe9FuchZjWPchzYPYAmC5IPB21al3bG36U1D0CdVEhX7wJzQJO7iijGj7RJEdCJqIeUqqhtaOczkYq0-Q",
+    "cid": "6088111767573207184",
+    "fid": "0x8824c76dab0ac7c9:0x547d51657b139890",
+    "placeId": "ChIJyccKq23HJIgRkJgTe2VRfVQ"
+}

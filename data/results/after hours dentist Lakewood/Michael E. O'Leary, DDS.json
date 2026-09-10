@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Michael E. O'Leary, DDS",
+    "address": "13425 Detroit Ave, Lakewood, OH 44107",
+    "latitude": 41.4846375,
+    "longitude": -81.7839829,
+    "rating": 5,
+    "ratingCount": 17,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.olearydentistry.com/",
+    "phoneNumber": "(216) 226-2344",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ij7dyV8y7_Mw9oYwERidyw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=243.68979&pitch=0&thumbfov=100",
+    "cid": "590438046173082580",
+    "fid": "0x8830f21f2a5c886d:0x831a8465405b3d4",
+    "placeId": "ChIJbYhcKh_yMIgR1LMFVEaoMQg"
+}

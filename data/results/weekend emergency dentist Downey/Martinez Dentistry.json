@@ -1,0 +1,33 @@
+{
+    "position": 14,
+    "title": "Martinez Dentistry",
+    "address": "10445 N College Ave, Carmel, IN 46280",
+    "latitude": 39.9392876,
+    "longitude": -86.1455794,
+    "rating": 4.9,
+    "ratingCount": 246,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.martinezdentistryindy.com/",
+    "phoneNumber": "(317) 846-3431",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmB3YArdxtMnGhau6B_DmrEGZ5xZBwrhEaPcvY47ZhEsuDLw6M0eylbTYzUSdTMe25WArnaExvO6GQe727oo2yPZgv1qcK9LdAaiHZMNG1BOyy5SGIA12ykwejRe5ewa18hobIG",
+    "cid": "10380002373321070616",
+    "fid": "0x8814ace86c9be095:0x900d2d29b5839818",
+    "placeId": "ChIJleCbbOisFIgRGJiDtSktDZA"
+}

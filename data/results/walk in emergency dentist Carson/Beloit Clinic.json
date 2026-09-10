@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Beloit Clinic",
+    "address": "1905 Huebbe Pkwy, Beloit, WI 53511",
+    "latitude": 42.5503858,
+    "longitude": -89.010013,
+    "rating": 2.8,
+    "ratingCount": 147,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "https://www.beloithealthsystem.org/locations/beloit-clinic/",
+    "phoneNumber": "(608) 364-2200",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQhaC9PVEia-c4ftD3q1wxHTkUbJqY8blVcXw-FzDSmaaQXL9pGrcotYBHAeT9VWp5PplVbDAZjaZeTp_juJgCq7SJ06t5tWlq8FBPSDVPg6iNckbwpGu8D89t0e2Gifa1wAV1",
+    "cid": "15232790599889677667",
+    "fid": "0x88061df6fb26e679:0xd365be5804556d63",
+    "placeId": "ChIJeeYm-_YdBogRY21VBFi-ZdM"
+}

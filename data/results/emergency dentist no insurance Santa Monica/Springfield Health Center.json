@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Springfield Health Center",
+    "address": "100 River St, Springfield, VT 05156",
+    "latitude": 43.301569099999995,
+    "longitude": -72.48668049999999,
+    "rating": 2.8,
+    "ratingCount": 50,
+    "type": "Community health center",
+    "types": [
+        "Community health center",
+        "Medical clinic",
+        "Mental health service"
+    ],
+    "website": "http://www.northstarfqhc.org/springfield-health-center",
+    "phoneNumber": "(802) 886-8900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmqfV9qXwODUyPrnG6dots3q59TCOux5U70BXpeCt_CjaOm_Gg7RH_RAbxPikabcuIouEJy4SISVnTzWh2mpzmnSjzr5R3UL8UOt-UcyLYhs7UjyCSFlpypFeDZzMt5E9hIwPO",
+    "cid": "8174947943659945442",
+    "fid": "0x89e1b9b25cf3f0c1:0x71733fd78f293de2",
+    "placeId": "ChIJwfDzXLK54YkR4j0pj9c_c3E"
+}

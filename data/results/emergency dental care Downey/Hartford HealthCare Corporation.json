@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Hartford HealthCare Corporation",
+    "address": "100 Pearl St, Hartford, CT 06103",
+    "latitude": 41.7663459,
+    "longitude": -72.6748922,
+    "rating": 2.2,
+    "ratingCount": 41,
+    "type": "Medical office",
+    "types": [
+        "Medical office"
+    ],
+    "website": "https://hartfordhealthcare.org/",
+    "phoneNumber": "(860) 263-4100",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHFPlCZde9-8jWuJpQCOcCu0Bpi-xTL67WWgCJ9LfZdQkmJTLZqhp9Xsh8jR0GWzQDgluVv6xC15UL_zF1sUSt_-_JrSEqfOd12o-8dWZlh5D2xSdQm3MdeQ1ji3WbEXP_KiFO",
+    "cid": "14017490830342132617",
+    "fid": "0x89e6537be5877e99:0xc28821a470d69389",
+    "placeId": "ChIJmX6H5XtT5okRiZPWcKQhiMI"
+}

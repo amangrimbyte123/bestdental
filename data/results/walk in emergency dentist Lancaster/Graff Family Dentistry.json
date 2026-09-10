@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Graff Family Dentistry",
+    "address": "100 Deerfield Ln ste 290, Malvern, PA 19355",
+    "latitude": 40.043111499999995,
+    "longitude": -75.5368087,
+    "rating": 5,
+    "ratingCount": 188,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://graffdentistry.com/",
+    "phoneNumber": "(610) 296-9411",
+    "openingHours": {
+        "Tuesday": "12–8 PM",
+        "Wednesday": "Closed",
+        "Thursday": "7 AM–2:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQyL7y4TPtn4PYSPjgoAtbDn_kcGMfxoPLmrFnSCpVG3eIw1qEO614Pg7VctnB5G5EA0F3OOi1hTVIfsgTSlKEY2RpDpKivRYvI5T09OnsjGHOtAVkU5L3eTAwz0XfETjlCMYZSw",
+    "cid": "7413562706529993911",
+    "fid": "0x89c6f2add295eccf:0x66e24400bacdc4b7",
+    "placeId": "ChIJz-yV0q3yxokRt8TNugBE4mY"
+}

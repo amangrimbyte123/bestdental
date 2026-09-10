@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Red Rose Pet Care Center",
+    "address": "996 E Orange St, Lancaster, PA 17602",
+    "latitude": 40.0416435,
+    "longitude": -76.28367999999999,
+    "rating": 4.7,
+    "ratingCount": 281,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Animal protection organization",
+        "Pet supply store",
+        "Veterinarian"
+    ],
+    "website": "http://www.redrosepetcarecenter.com/",
+    "phoneNumber": "(717) 435-8035",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhAc5RJUtNSBgHr7MbQqzUCTWK_C_x8MJPELnT321VhMiSKKuR_7nHN7p1Pw8H458yFJPsDszCi9sN5xFW7unhJHxWeilhKCN63Wy3QMkkpL-ai8SLq7QtiGOOlvp_ZdAmnY2oLw",
+    "cid": "16732219057468675247",
+    "fid": "0x89c624b833828a45:0xe834c894e87114af",
+    "placeId": "ChIJRYqCM7gkxokRrxRx6JTINOg"
+}

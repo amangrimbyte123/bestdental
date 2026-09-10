@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Michael Weiss DDS PC",
+    "address": "14 S Cedar St, Hazleton, PA 18201",
+    "latitude": 40.952727499999995,
+    "longitude": -75.971548,
+    "rating": 1.6,
+    "ratingCount": 164,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center"
+    ],
+    "phoneNumber": "(844) 204-0234",
+    "openingHours": {
+        "Tuesday": "12:01 AM–11:59 PM",
+        "Wednesday": "12:01 AM–11:59 PM",
+        "Thursday": "12:01 AM–11:59 PM",
+        "Friday": "12:01 AM–11:59 PM",
+        "Saturday": "12:01 AM–11:59 PM",
+        "Sunday": "12:01 AM–11:59 PM",
+        "Monday": "12:01 AM–11:59 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=2MldsOEPB3cm7cT4d56fQA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=358.97748&pitch=0&thumbfov=100",
+    "cid": "4468273155289716803",
+    "fid": "0x89c5a469b6ed8877:0x3e027ec2c4751843",
+    "placeId": "ChIJd4jttmmkxYkRQxh1xMJ-Aj4"
+}

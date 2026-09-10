@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Target",
+    "address": "1129 Lake St, Oak Park, IL 60301",
+    "latitude": 41.8882397,
+    "longitude": -87.80375769999999,
+    "rating": 3.5,
+    "ratingCount": 252,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/oakpark/3270",
+    "phoneNumber": "(708) 622-9729",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWki0SOs4f2fcHTAOTUKHwpMmbNTa_jwiyoTxhkn5TDvWVru_CCONsvtDt1Wce0bvQvJrBef8j4G2Ez-3vexKcFpjiD7F_V11E_awcITdm0WGZyCxAnuMP3nAtPI4De2J5i3yeZZ",
+    "cid": "5519529807772857783",
+    "fid": "0x880e34c57c469443:0x4c994f1dcf7b35b7",
+    "placeId": "ChIJQ5RGfMU0DogRtzV7zx1PmUw"
+}

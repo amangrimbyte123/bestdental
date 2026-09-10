@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Conant Street Dental",
+    "address": "100 Cummings Center #128Q, Beverly, MA 01915",
+    "latitude": 42.5603923,
+    "longitude": -70.8869856,
+    "rating": 5,
+    "ratingCount": 22,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist"
+    ],
+    "website": "http://conantstreetdental.com/",
+    "phoneNumber": "(978) 774-3331",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsJRuQx6id3sDbAy8Rfp5JEZqvFVq73aJYsb9yYMQalox2i60psdIiR7fi8uCUpuyJHCCCHzmpa3kax5KROkAEaIVe7CGmOUnrZAH3bXhxAf-rnz_NqE3wNIz9F3waM3BIj20z",
+    "cid": "5536072142254965715",
+    "fid": "0x89e31167dd4f3857:0x4cd41448320b03d3",
+    "placeId": "ChIJVzhP3WcR44kR0wMLMkgU1Ew"
+}

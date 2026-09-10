@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Yonge Star Dental",
+    "address": "11710 Yonge St Unit E1, Richmond Hill, ON L4E 0K4, Canada",
+    "latitude": 43.9126689,
+    "longitude": -79.4473928,
+    "rating": 5,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://ysdental.ca/",
+    "phoneNumber": "+1 289-216-7888",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmZvaFK0Ww_QjlUH9CF8aIHoTQYGQKKlBq1lyTFrSJKtbx3UdKVq09NHI82Cb82sRZHxC0_r-0Y8t6vG0VIL4-qDnlvjTn1YCUv5jLhwe85RaAEhrH4K6ZsomLu85vuPSPi5P9G",
+    "cid": "6939230661457552449",
+    "fid": "0x882ad5310c809a6f:0x604d19855ead2441",
+    "placeId": "ChIJb5qADDHVKogRQSStXoUZTWA"
+}

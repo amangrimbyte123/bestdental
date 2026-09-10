@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Emergency Department - Children's Wisconsin",
+    "address": "8915 W Connell Ct, Wauwatosa, WI 53226",
+    "latitude": 43.0432789,
+    "longitude": -88.024577,
+    "rating": 2.7,
+    "ratingCount": 49,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://childrenswi.org/medical-care/emergency-services",
+    "phoneNumber": "(877) 266-8989",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJfZY2RyMTNEFXwXTU3HbKGii_Y7WPA8z53b1CNowhnkP-Js5asjJh_tucOTPEpUdSGzhkyOR7pXJ232krSQscgt1o8XgkZUMUN2f6k29kyl4ZiTKvRQw6pwX1cNce7l3qZ7fH",
+    "cid": "326286476713321212",
+    "fid": "0x8805059c825a32e3:0x48733d26382e2fc",
+    "placeId": "ChIJ4zJagpwFBYgR_OKCY9IzhwQ"
+}

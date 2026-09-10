@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Huntington Family Dental Group",
+    "address": "534 Shelton Ave, Shelton, CT 06484",
+    "latitude": 41.296479999999995,
+    "longitude": -73.14464,
+    "rating": 4.9,
+    "ratingCount": 963,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.huntingtonfamilydental.com/",
+    "phoneNumber": "(203) 361-9579",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/dental-care-alliance-ct?location_id=8239&rwg_token=AE37R_gT9cozPqrsy5ui-aywc2EYGGibjMWiTMSE4CmlbTRi8JMN5_-kJYrC08yWC_a2kptrBtfjHf9Sh4rWb4CfcxNWDu3Inw%3D%3D",
+        "https://www.huntingtonfamilydental.com/dental-appointments-near-me"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnan0EM-K4zCi1Zpb-GAj6wAiLwHNO51kuz_fvgCCBttchCB9NsnCO-r3fU_vGX1rKVaWOjL3-zT0cucBfBj_aN3lgbrn-C4mTQMkIGMsrxyT-7FUh77oCElngF_mNxsaKerQ4P",
+    "cid": "10206486318717733276",
+    "fid": "0x89e80a79e45a0135:0x8da4b93b080e099c",
+    "placeId": "ChIJNQFa5HkK6IkRnAkOCDu5pI0"
+}

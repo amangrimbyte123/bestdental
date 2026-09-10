@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Moffett & Walley Orthodontics",
+    "address": "208 Key Dr A, Madison, MS 39110",
+    "latitude": 32.4704908,
+    "longitude": -90.1428033,
+    "rating": 5,
+    "ratingCount": 270,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://mwortho.com/",
+    "phoneNumber": "(601) 898-1788",
+    "openingHours": {
+        "Tuesday": "8 AM–4:45 PM",
+        "Wednesday": "8 AM–4:45 PM",
+        "Thursday": "8 AM–4:45 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:45 PM"
+    },
+    "bookingLinks": [
+        "https://mwortho.com/free-consult"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuMZLt-vaaqWJNpa1LWWRY_T0d6TO-CjtU4UwTd8FROT_XHoEw1nhuz0CW5qBgwngA_ZrrvEibmBuVuVf5hx5Aqwd--1zXg1v-6gB99hKxw737pDJBcrxDA23XrgDa0Z669vl4MIBX_z0O",
+    "cid": "5586772340064092316",
+    "fid": "0x8629d1dd40698c81:0x4d8833d7e27f809c",
+    "placeId": "ChIJgYxpQN3RKYYRnIB_4tcziE0"
+}

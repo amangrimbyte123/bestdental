@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "My Pet's Vet",
+    "address": "2311 Good Hope Rd, Glendale, WI 53209",
+    "latitude": 43.1479217,
+    "longitude": -87.9407153,
+    "rating": 4.6,
+    "ratingCount": 104,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "http://mypetsvetmequon.com/",
+    "phoneNumber": "(414) 540-1377",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkj5Bjmc7Pr4QaQZ8iCA0yYCiMmxaFZlMWdC1IGHjQpq0BpI0r2_SxkCOSh-QUrk_-AM1Ln7xIYxMF8ZvfHAIrK15FeXmPycM85tcIReOTk0vUf6K31J-ZDWlYVID9iJ3EqLrSd4A",
+    "cid": "15544698707856255222",
+    "fid": "0x8804e14fc3d3e839:0xd7b9dd1d8e3ee8f6",
+    "placeId": "ChIJOejTw0_hBIgR9ug-jh3dudc"
+}

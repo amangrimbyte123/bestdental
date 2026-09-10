@@ -1,0 +1,34 @@
+{
+    "position": 15,
+    "title": "Dr. Maria Ana Marcelo",
+    "address": "5121 Dundas St W, Etobicoke, ON M9A 1C1, Canada",
+    "latitude": 43.644422999999996,
+    "longitude": -79.532462,
+    "rating": 4.9,
+    "ratingCount": 81,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dranamarcelo.com/",
+    "phoneNumber": "+1 416-239-8300",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "9:30 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.dranamarcelo.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE9QDlbDab-JTZlJwGZXf1aHTSkGB8Ff3oJXCwHRbp5T_3OZBT8MQxFPQTf50ZwEtS2rE05f2Iyg6pldO_VwrjjBVN1e2NxF-ztBM-vjkUsL-Rba6qTLJlz5eCui7qwTDChvPCpbSke9xG",
+    "cid": "15930163984268274032",
+    "fid": "0x882b37a354221645:0xdd134fbdf8082970",
+    "placeId": "ChIJRRYiVKM3K4gRcCkI-L1PE90"
+}

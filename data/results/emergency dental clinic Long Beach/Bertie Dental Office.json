@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Bertie Dental Office",
+    "address": "246 Bertie St, Fort Erie, ON L2A 1Z6, Canada",
+    "latitude": 42.912646599999995,
+    "longitude": -78.925888,
+    "rating": 4.9,
+    "ratingCount": 139,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.inigodentistry.com/",
+    "phoneNumber": "+1 905-871-2903",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–3:30 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUIeOanda8P3LZB1O2dqsCvgFcjnaHpE3JG0zjNnv6S4t4tv2WJRtMcBqZ67DVGGHiTqx9d3fxiHMg2JCRMT6dODFoOzQqiEuwdvaaVHBeTBbukAJIBmH7L3cX5QLUhIUfdCGwfw",
+    "cid": "3055685097822694764",
+    "fid": "0x89d3137c2bea9dad:0x2a67f968212d2d6c",
+    "placeId": "ChIJrZ3qK3wT04kRbC0tIWj5Zyo"
+}

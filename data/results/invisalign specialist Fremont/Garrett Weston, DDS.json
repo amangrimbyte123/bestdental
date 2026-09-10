@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Garrett Weston, DDS",
+    "address": "9 Railroad Way, Larchmont, NY 10538",
+    "latitude": 40.9334257,
+    "longitude": -73.75931369999999,
+    "rating": 4.2,
+    "ratingCount": 5,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.larchmontorthodontics.com/",
+    "phoneNumber": "(914) 834-0305",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=y648hzXQLMJkJARIEWE_bA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=292.42316&pitch=0&thumbfov=100",
+    "cid": "16051671395899418066",
+    "fid": "0x89c2921a73e42a59:0xdec2fe16d3e225d2",
+    "placeId": "ChIJWSrkcxqSwokR0iXi0xb-wt4"
+}

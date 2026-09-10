@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Rad Orthodontics",
+    "address": "10122 River Rd #210, Potomac, MD 20854",
+    "latitude": 39.016489,
+    "longitude": -77.209277,
+    "rating": 4.9,
+    "ratingCount": 121,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.radsmile.com/",
+    "phoneNumber": "(301) 299-3993",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.radsmile.com/newpatient/office/Potomac-River?rwg_token=AE37R_gfQ3zOkL2dXai6rZ6NLDOROYWkTqva3QhSCcFLYGUx9P3p_Fdr_aeSY6bwii96C5si2g64-t5fyi0vK5OCmxi82K18JQ%3D%3D",
+        "https://radsmile.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBoB17ruaNNl2bkVBDwM_kAVDsSQc3SKb3J4Jy4pvk--_ISgURCFAB10VlLoxZzQwB4ZTwkOA77gNlwZymGDaVwtF4rhhPIEwUkWrbRZVv8X23oMGByodFmGomOVwQAyrOw8OB0w",
+    "cid": "642350535951988410",
+    "fid": "0x89b634bb194c3a89:0x8ea1668bcb336ba",
+    "placeId": "ChIJiTpMGbs0tokRujazvGgW6gg"
+}

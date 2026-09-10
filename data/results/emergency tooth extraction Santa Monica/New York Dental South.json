@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "New York Dental South",
+    "address": "822 Inlet Square Dr, Murrells Inlet, SC 29576",
+    "latitude": 33.5820686,
+    "longitude": -79.02150429999999,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.nydentalsouth.com/",
+    "phoneNumber": "(854) 854-9001",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlivvtN1ZI0MRuG7meA4AbPKo30us24fGLeLfvOkvHycuofPNacDOeg0nOgpaDngCj9IXEcHTMHZ7MsI59Mypgs9cjYU-1YOy2dHyIRrmp0SnqGjM9OMxv5k7waFk9BXno7pYiUoEgrbOof",
+    "cid": "17718005478754536330",
+    "fid": "0x89003fd64d285f6f:0xf5e3001be196cb8a",
+    "placeId": "ChIJb18oTdY_AIkRisuW4RsA4_U"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Fleur de Lis Dental Care",
+    "address": "6000 Fleur De Lis Dr, New Orleans, LA 70124",
+    "latitude": 30.0002519,
+    "longitude": -90.11940539999999,
+    "rating": 4.7,
+    "ratingCount": 168,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center"
+    ],
+    "website": "https://www.fleurdelisdental.com/",
+    "phoneNumber": "(504) 486-3339",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/4444/index.html?mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmljW-cfeehMxgY9nQQDCSkcZ7-LxmG1Iq1pKfnNQFx3XRS1qQ1K3kAg6em04Awnf_m7LEMNAbrfhdmEU5nHAxYOEfhAOhuQKrl5iafVh9Z__FpZhgqZQ9LtfvXcnOG_8z2lnfQBg",
+    "cid": "6358920250065271100",
+    "fid": "0x8620afa3017e623b:0x583f6c46c42db93c",
+    "placeId": "ChIJO2J-AaOvIIYRPLktxEZsP1g"
+}

@@ -1,0 +1,41 @@
+{
+    "position": 20,
+    "title": "Eastgate Dental Excellence",
+    "address": "3241 Mt Carmel Rd, Cincinnati, OH 45244",
+    "latitude": 39.1136112,
+    "longitude": -84.30767759999999,
+    "rating": 4.9,
+    "ratingCount": 675,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.eastgatedentalexcellence.com/",
+    "phoneNumber": "(513) 753-0044",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/0fbb2f68-d5a3-4147-81a5-07f326975af1?rwg_token=AE37R_i4gdlohLoW1IZYYFYbvA5DfTl9VlHz6pNiWhQ_hPfJuHEW9ai_ixylpHnBoBKl6jsHaWk5py_z-kgG0_wnOgytK3kzcQ%3D%3D",
+        "https://app.nexhealth.com/appt/eastgate-dental-excellence"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDyZGSP8mIEfLhhxxXhWgRZxFjFwXJetSY9mzB1JMT7bm5ldxUxIOJ5hTpeb3kr84uqaTWmcKJSfcRR6kVOP6COIrKVaTWfitqn-URuD6N79QoxRQcS9Jy-5_x-9QUafx35AL38H80u1D-",
+    "cid": "328932243451155941",
+    "fid": "0x8841aa3403997d7f:0x4909a21f61415e5",
+    "placeId": "ChIJf32ZAzSqQYgR5RUU9iGakAQ"
+}

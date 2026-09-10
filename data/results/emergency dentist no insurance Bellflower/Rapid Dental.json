@@ -1,0 +1,26 @@
+{
+    "position": 6,
+    "title": "Rapid Dental",
+    "address": "16200 Sussex St, Detroit, MI 48235",
+    "latitude": 42.4104308,
+    "longitude": -83.1951253,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ErrYAhm76UWvcGgkedNi0g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=80.434814&pitch=0&thumbfov=100",
+    "cid": "1090128824807274734",
+    "fid": "0x8824cbb64a1b9c5b:0xf20ea63f20d38ee",
+    "placeId": "ChIJW5wbSrbLJIgR7jgN8mPqIA8"
+}

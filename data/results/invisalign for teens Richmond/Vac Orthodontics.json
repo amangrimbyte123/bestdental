@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Vac Orthodontics",
+    "address": "482 Mercantile Pl Ste 104, Fort Mill, SC 29715",
+    "latitude": 35.0586848,
+    "longitude": -80.9346388,
+    "rating": 5,
+    "ratingCount": 108,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://vacortho.com/",
+    "phoneNumber": "(803) 548-4255",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://vacortho.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnww5ytts2-6hbjMJfKVyXygqcUqyjFcynby7vDndV1V1V0CUi3z9fbzgT_WYQuao4ObtLgMlUxWtpOAWs3Tze0wdJWWCcNo1voXXiwln2S9ulDVt_EUMsXCpFWvHgZ_QRdJqS0Mg",
+    "cid": "2026965761006304421",
+    "fid": "0x88569b2e616205a7:0x1c213a9ecca8fca5",
+    "placeId": "ChIJpwViYS6bVogRpfyozJ46IRw"
+}

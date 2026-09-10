@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Mile Square Health Center South Shore, UI Health",
+    "address": "7037 S Stony Island Ave, Chicago, IL 60649",
+    "latitude": 41.7666317,
+    "longitude": -87.5854027,
+    "rating": 3.5,
+    "ratingCount": 71,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center"
+    ],
+    "website": "https://hospital.uillinois.edu/mile-square-health-center/locations/mshc-south-shore",
+    "phoneNumber": "(312) 355-5590",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-ktxr6_vTIDe6TsghcxksA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=62.49209&pitch=0&thumbfov=100",
+    "cid": "14867534679540300871",
+    "fid": "0x880e28577b8bc0ff:0xce541804fbccfc47",
+    "placeId": "ChIJ_8CLe1coDogRR_zM-wQYVM4"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Pasadena Smiles",
+    "address": "900 Valley View Ave Unit 3, Pasadena, CA 91107",
+    "latitude": 34.1634276,
+    "longitude": -118.0684173,
+    "rating": 4.7,
+    "ratingCount": 161,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Periodontist"
+    ],
+    "website": "http://www.pasadena-smiles.com/appointment-request/",
+    "phoneNumber": "(626) 510-6633",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlC9n5tnyJiAItzY-w-82IdA11Rs1nKzS35oo0tJqK7OPiVrPbS9Lajgi8vB8QM0k06qzKvPDcuYwLL-V2vLk8_ac6eD-uRBCbTk2PMzUU6Uv9-Imfxf6Iw8au5NBve5Dg7l_DifMvGckg",
+    "cid": "8890143286575455454",
+    "fid": "0x80c2dc88879a7fdf:0x7b60223796a75cde",
+    "placeId": "ChIJ33-ah4jcwoAR3lynljciYHs"
+}

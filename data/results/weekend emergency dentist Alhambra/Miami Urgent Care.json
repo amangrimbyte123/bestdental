@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Miami Urgent Care",
+    "address": "2645 Southwest 37th Avenue Unit 502 2645, SW 37th Ave Unit 502, Miami, FL 33133",
+    "latitude": 25.7422227,
+    "longitude": -80.2539216,
+    "rating": 4.4,
+    "ratingCount": 365,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Emergency care service",
+        "Medical clinic",
+        "Walk-in clinic"
+    ],
+    "website": "http://www.miamiurgentcare.com/walkinclinicmiami.html",
+    "phoneNumber": "(305) 735-8275",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "7:30 AM–2 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.miamiurgentcare.com/schedule-online.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEhFLtrvzHppJ2iJr_dC71WbWFWKEAyRn7VJWP4J-p9rC4oJ0xhz5BbroOroXgnlHaIyRWy-6Lb20T_7woF3-We57ks6c74vJff-t6jHMDMzL14yN3WeamVgPapxu_SYuNQH4",
+    "cid": "16419657703365601088",
+    "fid": "0x88d9b7be2103b823:0xe3de57afa69ce740",
+    "placeId": "ChIJI7gDIb632YgRQOecpq9X3uM"
+}

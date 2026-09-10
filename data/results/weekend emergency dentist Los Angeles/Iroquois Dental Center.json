@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Iroquois Dental Center",
+    "address": "1163 E Ogden Ave #507, Naperville, IL 60563",
+    "latitude": 41.7954082,
+    "longitude": -88.1277463,
+    "rating": 4.5,
+    "ratingCount": 186,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Orthodontist"
+    ],
+    "website": "http://iroquoisdentalcenter.com/",
+    "phoneNumber": "(630) 416-0780",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–4:30 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCQyhG7ZUIsAZOlN6rko3xi_lIZPpOi_PJehGy9F_o6wpoyXXwoaag8-fqyytRei4LMAMuUf3i52R-kxdsQqYEhwjFDlN7LjiA0XCoa8WvlBJZNZhiZrrgd261TmvmjoZETqyZPhPScIhC",
+    "cid": "5991683128862123252",
+    "fid": "0x880e56f7821fb4b3:0x5326bc0f768724f4",
+    "placeId": "ChIJs7QfgvdWDogR9CSHdg-8JlM"
+}

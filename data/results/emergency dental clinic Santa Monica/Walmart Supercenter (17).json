@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "169 Norman Station Blvd, Mooresville, NC 28117",
+    "latitude": 35.5895309,
+    "longitude": -80.85534659999999,
+    "rating": 3.8,
+    "ratingCount": 4943,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1156-mooresville-nc/?veh=seo_loc",
+    "phoneNumber": "(704) 664-5238",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKtiTz8j3o6ixzdOhdE4iYa7TcwUNOeclZ8O3Gve3qM1wyYuPJOUQiA9k5Q1e1WaUbWNH3C-K0NfpTZazlQQTXSCHTwbm9iD-Q0Q4VggTXxM-iVYe4RZlnP-cFG7ocVhnKelN11g",
+    "cid": "11099377345073055829",
+    "fid": "0x885154e009085c4f:0x9a08e8e369190855",
+    "placeId": "ChIJT1wICeBUUYgRVQgZaePoCJo"
+}

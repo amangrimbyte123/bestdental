@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "Grosman Orthodontics & Pediatric Dentistry",
+    "address": "4401 S Flamingo Rd #109, Davie, FL 33330",
+    "latitude": 26.0650871,
+    "longitude": -80.31454769999999,
+    "rating": 4.8,
+    "ratingCount": 897,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://grosmandental.com/",
+    "phoneNumber": "(954) 236-3434",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/c/adc1fbfcc2a244ea85bebeda20171116/main-website",
+        "https://grosmandental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmQkiIHj8U3CuCIFaK0SfJNt4frbu_pkQKDSJSikTmIVL-aJu-6-VrET16uhLqiGnttqCxx17GL4W6U-L80D1f-6c9LamwdarKVZCIWQGC3ZOzQ8auvpsXK4KP8qeoj77KTH3RK2vjc-PU",
+    "cid": "15700411090280307933",
+    "fid": "0x88d9a7a3ea85ad61:0xd9e310b3c7c2dcdd",
+    "placeId": "ChIJYa2F6qOn2YgR3dzCx7MQ49k"
+}

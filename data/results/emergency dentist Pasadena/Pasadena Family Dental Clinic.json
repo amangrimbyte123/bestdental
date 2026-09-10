@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Pasadena Family Dental Clinic",
+    "address": "3 W End Industrial Park, Pasadena, NL A0L 1K0, Canada",
+    "latitude": 49.012889799999996,
+    "longitude": -57.6091918,
+    "rating": 4.5,
+    "ratingCount": 23,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.ganderfamilydental.ca/",
+    "phoneNumber": "+1 709-686-2185",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3Y7iawUy-s_JgB0a1ZlNaA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=326.5019&pitch=0&thumbfov=100",
+    "cid": "15376253423984171522",
+    "fid": "0x4b7a4a7673a35b83:0xd5636d05b0f5da02",
+    "placeId": "ChIJg1ujc3ZKeksRAtr1sAVtY9U"
+}

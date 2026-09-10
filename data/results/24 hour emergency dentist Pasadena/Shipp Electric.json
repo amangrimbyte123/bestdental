@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Shipp Electric",
+    "address": "8229 Cloverleaf Dr Ste 460, Millersville, MD 21108",
+    "latitude": 39.120109,
+    "longitude": -76.6319743,
+    "rating": 5,
+    "ratingCount": 955,
+    "type": "Electrician",
+    "types": [
+        "Electrician",
+        "Electrical installation service",
+        "Lighting consultant",
+        "Lighting contractor"
+    ],
+    "website": "https://www.needelectric.com/",
+    "phoneNumber": "(410) 571-0900",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfe2TBW5fsWOxLruA1jX-DMs04PoQmhmJ4K4zyEmFoWNzHFYspsQt3KjaMaMs10p7pp4tRnT4KU3OFUSXT4mZV-NTwGOiN8owug_gF-MqChWn2Chnrgy-D193ghvChHcJmh3zw",
+    "cid": "12775391952957290417",
+    "fid": "0x89b7f155d1b825a1:0xb14b4f4b566737b1",
+    "placeId": "ChIJoSW40VXxt4kRsTdnVktPS7E"
+}

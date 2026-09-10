@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Kellyn Hodges Orthodontics",
+    "address": "1 Belmont Ave Ste 414, Bala Cynwyd, PA 19004",
+    "latitude": 40.0051144,
+    "longitude": -75.2199761,
+    "rating": 4.3,
+    "ratingCount": 365,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.hodgesortho.com/locations/bala-cynwyd-office/",
+    "phoneNumber": "(610) 549-1302",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.hodgesortho.com/consultation"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJ1WWYUfYvHR30JIw6xsKfvsSISn_rh0nbYGgzHpTc-HQ9lPUHZ7zwUQXyOxr3sKwPsMHXBROFEz0sAMOylNCY6rCJnjmIeKFTCorUzAcEPkQ6oM-zpebI_t0vt73HSV0AIJs1uw",
+    "cid": "4847945690230134057",
+    "fid": "0x89c6c761bc6e02c7:0x43475ceb748d9529",
+    "placeId": "ChIJxwJuvGHHxokRKZWNdOtcR0M"
+}

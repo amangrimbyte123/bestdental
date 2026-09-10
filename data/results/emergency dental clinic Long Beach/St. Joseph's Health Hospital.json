@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "St. Joseph's Health Hospital",
+    "address": "301 Prospect Ave, Syracuse, NY 13203",
+    "latitude": 43.0559034,
+    "longitude": -76.1493326,
+    "rating": 2.6,
+    "ratingCount": 533,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "http://www.sjhsyr.org/",
+    "phoneNumber": "(315) 448-5111",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5Pz6o9JICWBIwQFJXYXSnOU8CZGxlT5jF6s7Dqr3ysYvaFmgufHClGjawggHMy-63AbpGuRWouXJ1j9BvQsQUkM1cpQr2lJk1FS4f0_YB0xMTf8bqHODvyv1DOJB_x9hlYs-M1A",
+    "cid": "7860111365534161918",
+    "fid": "0x89d9f3b14b6e5265:0x6d14b9a46dac9bfe",
+    "placeId": "ChIJZVJuS7Hz2YkR_pusbaS5FG0"
+}

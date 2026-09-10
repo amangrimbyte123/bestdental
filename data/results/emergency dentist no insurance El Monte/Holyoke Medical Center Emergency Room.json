@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Holyoke Medical Center: Emergency Room",
+    "address": "575 Beech St, Holyoke, MA 01040",
+    "latitude": 42.2006698,
+    "longitude": -72.6284673,
+    "rating": 2.5,
+    "ratingCount": 91,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.holyokehealth.com/",
+    "phoneNumber": "(413) 534-2500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqMvadrYCz_1TA-207kZNucqLtIiYcQSC7CAAZBZO2-fytyeagEjs0IamWMLw7-RC4tebYlLBGFmFViaHHAJxU2pj7SoBaUXEsze0welHROsowhMWvca6rgWUbctCU8nQatjuzCw",
+    "cid": "10400042784702735466",
+    "fid": "0x89e6de907ce2e231:0x90545fcf9712246a",
+    "placeId": "ChIJMeLifJDe5okRaiQSl89fVJA"
+}

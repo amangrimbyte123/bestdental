@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "My City Dental",
+    "address": "9222 Keele St #5, Vaughan, ON L4K 5A3, Canada",
+    "latitude": 43.8354351,
+    "longitude": -79.50940709999999,
+    "rating": 4.8,
+    "ratingCount": 545,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental clinic"
+    ],
+    "website": "https://mycitydental.ca/",
+    "phoneNumber": "+1 905-581-2228",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–2 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://mycitydental.ca/clear-aligners-promo/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnm3NIXYFmpwchieBEsYAelse4BGupvMQBix_Qy7d2wSJ3foxkIUP5zf4aBpC0hAz8Hn2nL42cbuhrT245A2khxgMOHRhY8AsjgZt30leqPGbpXUnnbnkZ2-Qd45pGxxUgXuckYuOqKWUr2",
+    "cid": "1631434889768350022",
+    "fid": "0x882b2ed14501c07f:0x16a4056376d23146",
+    "placeId": "ChIJf8ABRdEuK4gRRjHSdmMFpBY"
+}

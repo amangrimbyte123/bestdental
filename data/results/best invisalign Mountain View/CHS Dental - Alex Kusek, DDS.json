@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "CHS Dental - Alex Kusek, DDS",
+    "address": "317 Wingo Way #301, Mt Pleasant, SC 29464",
+    "latitude": 32.80572,
+    "longitude": -79.8933935,
+    "rating": 5,
+    "ratingCount": 236,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://chs.dental/",
+    "phoneNumber": "(843) 884-2021",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/chs-dental/g/google-schedule-link?rwg_token=AE37R_hOKbNFYE_kNiENMI6DjZZAD9phFHxe1piGsmszjg4xzvLMhbGUZPSuyuVpxxY-gfqK_ok_IC4R5wGBzh5NvlrKNDorVA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmvkZ_0cjdVcnkklGFhhijsk0wFIQBMGCR9LTd_S4f-lWqRbrkZ2ViovetApcoykrv3gL4zA3pb2z-tDlc6VNa0n24EgAFj7NpJfabG8qztCyu74woC-iqfjgiHuaejgbc_cb7MRJVEkcz1",
+    "cid": "17216048273457861227",
+    "fid": "0x88fe705f72ba97e3:0xeeebb0b0af6ed26b",
+    "placeId": "ChIJ45e6cl9w_ogRa9Jur7Cw6-4"
+}

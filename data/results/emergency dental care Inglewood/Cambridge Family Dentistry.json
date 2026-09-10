@@ -1,0 +1,39 @@
+{
+    "position": 3,
+    "title": "Cambridge Family Dentistry",
+    "address": "872 Massachusetts Ave #2-4, Cambridge, MA 02139",
+    "latitude": 42.3674477,
+    "longitude": -71.107851,
+    "rating": 5,
+    "ratingCount": 45,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.cambridgedentist.com/",
+    "phoneNumber": "(617) 868-7479",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/belmont-family-dentistry?lid=25703"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIaEXbDhMYAOPLfJqgmt99JZ-C8w1b_tlG1zeeY2mccNT-vtNagN5Nk6ATigI0Un76ob6jm-Hj7fywYzhAsFPt3Eg02hm15K1bSE2--1eui4m0ofa-deFU6iI6nxQGJ1XJmxVXpA",
+    "cid": "9880524320892932882",
+    "fid": "0x89e37750f4f085f5:0x891eac85456e5312",
+    "placeId": "ChIJ9YXw9FB344kRElNuRYWsHok"
+}

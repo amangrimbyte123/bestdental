@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Estate Dentistry",
+    "address": "12830 Yonge St #101, Richmond Hill, ON L4E 4H1, Canada",
+    "latitude": 43.9403465,
+    "longitude": -79.45415229999999,
+    "rating": 4.9,
+    "ratingCount": 59,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.estatedentistry.com/",
+    "phoneNumber": "+1 905-773-4221",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "10 AM–8 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkExHaCtUYpYl6fhHE7-rkcu8YLfz2nFgPZsiHD7opvZ5GXJbEmEIk10ariKRFk8wuyrmnAfWO_qhVZeAwlOY3YrIWYlxumJuV0-optJH40nL6MTvFASK1_Pn6Cd6GA4zkyepRtsg",
+    "cid": "15023108580939223471",
+    "fid": "0x882ad5cf53a42351:0xd07ccda8950151af",
+    "placeId": "ChIJUSOkU8_VKogRr1EBlajNfNA"
+}

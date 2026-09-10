@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Mercy Medical Center - Emergency Department",
+    "address": "1325 N Highland Ave, Aurora, IL 60506",
+    "latitude": 41.7856751,
+    "longitude": -88.32516009999999,
+    "rating": 2.7,
+    "ratingCount": 26,
+    "type": "Emergency care service",
+    "types": [
+        "Emergency care service",
+        "Hospital"
+    ],
+    "website": "http://www.presencehealth.org/",
+    "phoneNumber": "(630) 859-2222",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=n0HDESyCob0UA39PLCU0WQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=254.41335&pitch=0&thumbfov=100",
+    "cid": "6209024650589015790",
+    "fid": "0x880ee52b3d46502b:0x562ae305dc008eee",
+    "placeId": "ChIJK1BGPSvlDogR7o4A3AXjKlY"
+}

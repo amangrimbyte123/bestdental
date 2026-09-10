@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Vo Dentistry",
+    "address": "1605 Buford Dr, Lawrenceville, GA 30043",
+    "latitude": 34.009907,
+    "longitude": -83.98812319999999,
+    "rating": 4.8,
+    "ratingCount": 155,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.vodentistry.net/",
+    "phoneNumber": "(678) 985-8087",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPF-ioK8-aJzlg9XTyf2yq6wxRRlPD5HKnpyAu-T8GklGY-uTzHUnfkX3MfhKcb55IQQM7YkYWQXz0EPORy1QIALrkHcfmgHPPutqUTjac4f_C_LFe4DpClqsTDu5iR8nwVXLv",
+    "cid": "12890343712955831562",
+    "fid": "0x88f59589d488167b:0xb2e3b34f9b6c150a",
+    "placeId": "ChIJexaI1ImV9YgRChVsm0-z47I"
+}

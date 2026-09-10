@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Amburgey Dental",
+    "address": "26114 Lee Hwy, Abingdon, VA 24211",
+    "latitude": 36.7201881,
+    "longitude": -81.9082565,
+    "rating": 5,
+    "ratingCount": 81,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://www.amburgeydental.com/",
+    "phoneNumber": "(276) 258-5568",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.amburgeydental.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWnPhyUTbNF7seOWdNdcj8Nunh8VRXnPEll7CpW-ixBZA3sZzMSTKy8ZIMCd1C1xmeIUr8D6t8XRmio5kbvuvStjIjCJXnPJh24Ae89qL-BRiuVWKQVL7IEmZ4Bos1ajyLLMYpLw",
+    "cid": "206816167996619575",
+    "fid": "0x8850307b6bd61219:0x2dec235833efb37",
+    "placeId": "ChIJGRLWa3swUIgRN_s-gzXC3gI"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Pearl Dental",
+    "address": "55 River St, Sleepy Hollow, NY 10591",
+    "latitude": 41.0814492,
+    "longitude": -73.8689978,
+    "rating": 4.8,
+    "ratingCount": 84,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://pearlcares.com/",
+    "phoneNumber": "(914) 923-6688",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKdC-__iGwNr2Ko1W1mt0hrOqpGC94gWiCoYyd8TDqm054KYPu_ii-jY02OZpLMBfVXmdHFj9pGkh-hlLi6eMw_gFoPBu0TV4d9phRJvEco1gUQzevsPbZDF1Tlftr1F4TmXw",
+    "cid": "3257546635393717339",
+    "fid": "0x89c2ea970518cd13:0x2d352167d9e9545b",
+    "placeId": "ChIJE80YBZfqwokRW1Tp2WchNS0"
+}

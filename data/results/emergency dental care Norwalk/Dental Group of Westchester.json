@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Dental Group of Westchester",
+    "address": "10 Mitchell Pl Ste 102, White Plains, NY 10601",
+    "latitude": 41.0309066,
+    "longitude": -73.7652684,
+    "rating": 4.4,
+    "ratingCount": 299,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentalgroupofwestchester.com/",
+    "phoneNumber": "(914) 683-5203",
+    "openingHours": {
+        "Tuesday": "12:01 AM–11:59 PM",
+        "Wednesday": "12:01 AM–11:59 PM",
+        "Thursday": "12:01 AM–11:59 PM",
+        "Friday": "12:01 AM–11:59 PM",
+        "Saturday": "12:01 AM–11:59 PM",
+        "Sunday": "12:01 AM–11:59 PM",
+        "Monday": "12:01 AM–11:59 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/dgow?rwg_token=AE37R_gEB4G6S0kEmcpk6pHCYjU-Ww5a1KqIDLmlrY2GzplbDQ82aJ47W9xYzUBpV0OrPWK2_sHzuFqwsgu7n5nmN7_XKEfZdQ%3D%3D",
+        "http://www.aestheticpodiatry.com/schedule?utm_source=google_apt&ao=Google",
+        "https://www.tebra.com/care/practice/dental-group-of-westchester-713964?lid=1654715356&rwg_token=AE37R_hGeaHwZLoCDnlmODFkv-DhLXw1yu0y9w3kVhpOrxjlQigrJ5Xfje9BbTZxD-tqdrlYIS1UgjfaRx-z37MoiUJR99qd_g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvc2tsir2vrgwuzONWjNCiXbxYDehE6xiaUsQwRPm9WlzTmhupkYVOsQppSIZOdIagc_Dgo7Po5bnZjRIJqHpbGti0CWdILW38-6kr4pXc6DjRW-VNAjwKBfSlZxpXFPoIq_A",
+    "cid": "3213958997380630513",
+    "fid": "0x89c29430cb385c9b:0x2c9a46ae098b07f1",
+    "placeId": "ChIJm1w4yzCUwokR8QeLCa5Gmiw"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 2,
+    "title": "OPTIMUS Health Care",
+    "address": "1351 Washington Blvd, Stamford, CT 06902",
+    "latitude": 41.058045199999995,
+    "longitude": -73.5429955,
+    "rating": 2,
+    "ratingCount": 61,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Chiropractor",
+        "Community health center",
+        "Medical clinic",
+        "Medical Center",
+        "Mental health clinic",
+        "Women's health clinic"
+    ],
+    "website": "http://www.optimushealthcare.org/",
+    "phoneNumber": "(203) 621-3700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgXtmtwSusiC5oudc-2vr4Cez4bUi4OmKUQTRy3DHgSqPrdiUu6uvOdkUxDcxDN_FVIsa6DaUwzmyWSKYCN3tRaITXjnpwYJcmmowx_4CyXVqaVUPg9HGAVeBHmhjDNjaaScva",
+    "cid": "5705526884165825521",
+    "fid": "0x89c2a1ef1fbbc9f9:0x4f2e1a78d32533f1",
+    "placeId": "ChIJ-cm7H--hwokR8TMl03gaLk8"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Villa Orthodontics",
+    "address": "10120 W Broad St L, Glen Allen, VA 23060",
+    "latitude": 37.6460621,
+    "longitude": -77.57234439999999,
+    "rating": 5,
+    "ratingCount": 130,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://villaorthodontics.com/",
+    "phoneNumber": "(804) 747-0137",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://villaorthodontics.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnb169C1Fjgc1IMHhyX3pq1lKmxfLiO7fatvH8eX_LXCYwvBvzn_et7ZBKkFZ7ytZ72o3qxwUjWzSPzKLzTLeQJKN2-CuaQ-SM8g5-aeT3PhZkfupoCAtjR9zRgSxZ381Hw_xeV9AmiQsk",
+    "cid": "10799094335138242310",
+    "fid": "0x89b16ab0218e1fd7:0x95de1714edd91f06",
+    "placeId": "ChIJ1x-OIbBqsYkRBh_Z7RQX3pU"
+}

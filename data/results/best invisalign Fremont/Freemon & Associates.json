@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Freemon & Associates",
+    "address": "209 Creekstone Ridge, Woodstock, GA 30188",
+    "latitude": 34.0888567,
+    "longitude": -84.5257732,
+    "rating": 4.9,
+    "ratingCount": 622,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Periodontist"
+    ],
+    "website": "https://freemondentalassociates.com/",
+    "phoneNumber": "(770) 928-0871",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/smile_partners_usa?lid=71962",
+        "https://nexhealth.info/book/appt/smile_partners_usa?lid=71962&rwg_token=AE37R_gZZAps4vfY33z1ssEEUn2OuIwmKiRRbzj6rBVBEpSBz7xU7v12Fe8fJSBMlXv7z_ITGjckM-7yPhFXedLFYe9yOpPpkg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzvT81b7kkr-P1IOtGJzuwT39p_9Z445OXUrkMBPEvMIE4Jefp5tyW70Z9FzibIEj_Re4dIekJbjWnL01N7bBs9tYL70iaOga4xZR1eVi3rARADZR-vXcP9UcgGhfFTqeAEQ8d",
+    "cid": "14410749474660064897",
+    "fid": "0x88f56b88eeb4665d:0xc7fd444bb8429e81",
+    "placeId": "ChIJXWa07ohr9YgRgZ5CuEtE_cc"
+}

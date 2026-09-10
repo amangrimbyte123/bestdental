@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Advanced Dental Clinic",
+    "address": "665 S Pear Orchard Rd #100, Ridgeland, MS 39157",
+    "latitude": 32.4081993,
+    "longitude": -90.123992,
+    "rating": 4.8,
+    "ratingCount": 582,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://www.advanceddentalclinicpllc.com/",
+    "phoneNumber": "(601) 206-1112",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.neuralityhealth.ai/scheduler/8a530b0f-532a-49a7-873b-b975c1479c4d"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaUW9iP8GPZETmh-0US-E767Deli6LU9ua2ttjg5fvypYPn-QzlQ8piKoOF1ts1djQqQ_HIWUtf8S7z-Z1hxxi1oZD5etPdpWXhlEVHSTk6Cb3LlRyi9NYg5z7-RbPF41BViE",
+    "cid": "16902421080819675095",
+    "fid": "0x8629d2f6438f77bf:0xea91766b8e54afd7",
+    "placeId": "ChIJv3ePQ_bSKYYR169Ujmt2keo"
+}

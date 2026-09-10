@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Hennepin Health",
+    "address": "525 Portland Ave 8th floor, Minneapolis, MN 55415",
+    "latitude": 44.9745675,
+    "longitude": -93.2629056,
+    "rating": 3.6,
+    "ratingCount": 71,
+    "type": "Insurance agency",
+    "types": [
+        "Insurance agency"
+    ],
+    "website": "https://www.hennepinhealth.org/",
+    "phoneNumber": "(612) 596-1036",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZAEHcxxvEO3tzw-YESicIA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=83.51424&pitch=0&thumbfov=100",
+    "cid": "9214435124414813010",
+    "fid": "0x52b3329c32d6e70f:0x7fe03fececa09352",
+    "placeId": "ChIJD-fWMpwys1IRUpOg7Ow_4H8"
+}

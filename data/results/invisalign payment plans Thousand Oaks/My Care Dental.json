@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "My Care Dental",
+    "address": "18311 N Creek Dr a, Tinley Park, IL 60477",
+    "latitude": 41.557167799999995,
+    "longitude": -87.7956238,
+    "rating": 5,
+    "ratingCount": 889,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://mycaredental183.com/",
+    "phoneNumber": "(708) 444-7288",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://d1.patientconnect365.com/Portal/Index/6d0d2600218f4d40ab67936735af452c/RequestAppointment/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnxSJE3Vxn_-1mpHk-8ewTt2wba7Uv-BHcdn-lGmbUWRv8BLk4ccCc_r_gXq1oE62VpdGhoZBYPAavCUR7X39SgZPZa459WLkJJlhd05-lRVh78xpkYftUPlPG9zLfXvNoL3GpTJQ",
+    "cid": "8602781385927737677",
+    "fid": "0x880e15c08f82da13:0x776338174c90c14d",
+    "placeId": "ChIJE9qCj8AVDogRTcGQTBc4Y3c"
+}

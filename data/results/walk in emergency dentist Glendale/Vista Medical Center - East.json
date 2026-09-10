@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Vista Medical Center - East",
+    "address": "1324 N Sheridan Rd, Waukegan, IL 60085",
+    "latitude": 42.3780955,
+    "longitude": -87.8325924,
+    "rating": 2.8,
+    "ratingCount": 653,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "http://www.vistahealth.com/",
+    "phoneNumber": "(847) 360-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkUgzdeUBfHuOJhD0z_HKmXtpFRXQRL_NG8ebZAJ9MDsDuoS7sf6w8315cBPVv5ndTwk9c1-dRGbs79wVZ6cAUtNVWLSTl6iOn-41qVK6w4LbiGIO_IjhUn0xbPv-tZNyCqVM02",
+    "cid": "7236052401358261134",
+    "fid": "0x880ff298d33b203f:0x646b9f521f124b8e",
+    "placeId": "ChIJPyA705jyD4gRjksSH1Kfa2Q"
+}

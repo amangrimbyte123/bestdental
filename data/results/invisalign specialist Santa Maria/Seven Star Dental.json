@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Seven Star Dental",
+    "address": "7 W 7th St Ste 1, Cincinnati, OH 45202",
+    "latitude": 39.1033122,
+    "longitude": -84.5141082,
+    "rating": 4.9,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sevenstardental.com/",
+    "phoneNumber": "(513) 540-3565",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNxfLmMvFm01WtGeuaJpTCPC1GDqPrAY6CsBZD-w7IlF0bqGZdgN2R39pb-RAAR6PgVAAB0tdYYPCj_PB6nJFLNwuwxgxqes2m-Y0NluX07LJM0IOyL8sywxGDoEY15_-2Mons",
+    "cid": "15990379796902215652",
+    "fid": "0x8841b1512a239259:0xdde93db461f07fe4",
+    "placeId": "ChIJWZIjKlGxQYgR5H_wYbQ96d0"
+}

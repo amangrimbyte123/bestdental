@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Luna Dentistry",
+    "address": "539 Mt Pleasant Rd, Toronto, ON M4S 2M5, Canada",
+    "latitude": 43.702782,
+    "longitude": -79.387581,
+    "rating": 4.9,
+    "ratingCount": 236,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://lunadentistry.com/",
+    "phoneNumber": "+1 416-417-4041",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl1pJm-Mf8icJR1SG-Jg4QlyEf_qkzCKjmzEQ5_p1VguU_2ag1AHFSxIjM71JT407fNw6e-JbtsJiap3Z-vUBLOr9oItRRw9eSn6uHGzCCjko_PlRzcTsLU2EzsSHLukv2FVI-Q",
+    "cid": "17832774509396944708",
+    "fid": "0x882b33313edbe227:0xf77abdef283ee744",
+    "placeId": "ChIJJ-LbPjEzK4gRROc-KO-9evc"
+}

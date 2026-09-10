@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "California Veterinary Clinic",
+    "address": "1200 N Park Ave, California, MO 65018",
+    "latitude": 38.641557899999995,
+    "longitude": -92.5600178,
+    "rating": 4.8,
+    "ratingCount": 182,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://www.californiaveterinaryclinic.com/",
+    "phoneNumber": "(573) 796-3168",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5:30 PM",
+        "Wednesday": "8 AM–12 PM, 1–5:30 PM",
+        "Thursday": "8 AM–12 PM, 1–5:30 PM",
+        "Friday": "8 AM–12 PM, 1–5:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://booking.one.getdeardoc.com/?location_id=572cb6ef-fde2-4df0-b5ca-d70b0762e28b&rwg_token=AE37R_i2XSpaN-H9xbOjNAj2bGYAh_-QSJXPZNIuOqEmZlbhz_FAcBitLq9wgKmhwEl7MXWnYrMq3HR17z8NY8fM2Lx05b6Svg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPaHWnlMPbepjKbvYK9PRCSE3SA5TB0yUR3vX7jK4en8kPhntf3ZOlUXZVBbAIiihn-ggZA-DoOQA238J_pLQMprPs3VNh9zDp3GYGGZOlY_Pmi-Vt5fCkn_0Q6dkNb_BClYED",
+    "cid": "6610515028017528561",
+    "fid": "0x87c3563de85bc069:0x5bbd4464db5dbef1",
+    "placeId": "ChIJacBb6D1Ww4cR8b5d22REvVs"
+}

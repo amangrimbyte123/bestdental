@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart",
+    "address": "650 Main Ave, Norwalk, CT 06851",
+    "latitude": 41.159118299999996,
+    "longitude": -73.4175793,
+    "rating": 4,
+    "ratingCount": 3744,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2954-norwalk-ct?veh=seo_loc",
+    "phoneNumber": "(203) 846-4514",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7cF_PQrVnLQMVtkLcrdO9YiIthDH9T-HJAZ32l2KpvtrvuPK1FhG1QyiJQR6qL9YN0FT6FH_D2bqcJ2kflhCatOWvh4-R8hRobWjj-5m0gzdenY572DgEFPHWr-6GibIZrupd",
+    "cid": "14967337786059723910",
+    "fid": "0x89e81d1d017f0145:0xcfb6aa6a835f1486",
+    "placeId": "ChIJRQF_AR0d6IkRhhRfg2qqts8"
+}

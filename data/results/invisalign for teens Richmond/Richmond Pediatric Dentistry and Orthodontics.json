@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Richmond Pediatric Dentistry and Orthodontics",
+    "address": "8503 Patterson Ave, Richmond, VA 23229",
+    "latitude": 37.59412,
+    "longitude": -77.5630375,
+    "rating": 4.8,
+    "ratingCount": 76,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://rpdo.com/",
+    "phoneNumber": "(804) 740-7281",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://rpdo.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLHpZQhnq1G_VxSKFvOr97KDlvhdZSs3xcFt5EtVZ6Jlbo0vu86h4rMZkFY8MiRNOEvFScEtE1K7mJdSvdW2ZfiZXYr92QjfknGhE1LPfYo4t2zCPXAqOBKK2ECHZzhDK8b_YFDGpLfAxK",
+    "cid": "12658359281735256050",
+    "fid": "0x89b16b355c745409:0xafab86b32b1947f2",
+    "placeId": "ChIJCVR0XDVrsYkR8kcZK7OGq68"
+}

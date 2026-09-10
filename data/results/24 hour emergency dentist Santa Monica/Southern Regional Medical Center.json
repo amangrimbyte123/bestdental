@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Southern Regional Medical Center",
+    "address": "11 Upper Riverdale Rd, Riverdale, GA 30274",
+    "latitude": 33.5794457,
+    "longitude": -84.3895388,
+    "rating": 3,
+    "ratingCount": 3469,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "http://www.southernregional.org/",
+    "phoneNumber": "(770) 991-8000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrUJBIjtAjMxB9zIXKx2CMUvUV-w7c06TlmV8CNzjuSlWsmpo46Ldg28JhTNH3ONACk45BIKAVQrJNMG_v9O_G_uaUCcrbgNUkj4UO1VEmKg-dG89duzMhdygJHvnJNd8hGw3hVw",
+    "cid": "9937447318799646521",
+    "fid": "0x88f4fb8765d23745:0x89e8e7af8335ff39",
+    "placeId": "ChIJRTfSZYf79IgROf81g6_n6Ik"
+}

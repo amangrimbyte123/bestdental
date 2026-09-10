@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Worcester Kids Dentist",
+    "address": "41 Lancaster St, Worcester, MA 01609",
+    "latitude": 42.2716735,
+    "longitude": -71.8031893,
+    "rating": 4.7,
+    "ratingCount": 329,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://worcesterkidsdentist.com/",
+    "phoneNumber": "(508) 754-9825",
+    "openingHours": {
+        "Tuesday": "7 AM–6:30 PM",
+        "Wednesday": "7 AM–6:30 PM",
+        "Thursday": "7 AM–6:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmygDpQW29VnSLCibiQZ6GPw-jkhg7FOoGMETD6sbnlab7Cs9KruKAZAu9VvUphC6uUr43DWCu3sVU855Oe8jOadiVYzpEfElICj14L0cpjf9HVaX3VZdQXBZLHvxbCNM4VATxS",
+    "cid": "5245510619066162495",
+    "fid": "0x89e40661841e213d:0x48cbcc1dbafa5d3f",
+    "placeId": "ChIJPSEehGEG5IkRP136uh3My0g"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "Saddle Creek Orthodontics",
+    "address": "2176 West St #320, Germantown, TN 38138",
+    "latitude": 35.0903035,
+    "longitude": -89.8111933,
+    "rating": 5,
+    "ratingCount": 496,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://saddlecreekortho.com/",
+    "phoneNumber": "(901) 726-3878",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://saddlecreekortho.com/get-started/schedule-free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvFkHkCjaNy91f6uxqbbU3zlVFFwUw62mfNB3mBTSjKfmpP3YiXy6mCYNhNqsWebzvMVHDCHuHxG7gjfyN4rZyIHDeCTFUIdMhShsed3sUaG_M1BsOMSoQN1ywCq-wPRQ0mDapWw",
+    "cid": "4693564502721145977",
+    "fid": "0x887f9ba9a8a33bd7:0x4122e40c3313ac79",
+    "placeId": "ChIJ1zujqKmbf4gReawTMwzkIkE"
+}

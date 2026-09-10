@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Eat Street Dental",
+    "address": "2701 Nicollet Ave, Minneapolis, MN 55408",
+    "latitude": 44.953403699999996,
+    "longitude": -93.2775425,
+    "rating": 4.7,
+    "ratingCount": 120,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.eatstreetdental.com/",
+    "phoneNumber": "(612) 874-7674",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmENDyQ05a2XnQCUAXx-pSkAaM9WaL_MekKlLFbrvMWBxuxLIcyqmM-VhqswHd56qgJcjRbbhGENOEDsnCPK0fC6HTgUf0jO1oisur5ZLi4PU9GELuHqPNFxSVQVGbrq1BFN5U9",
+    "cid": "8153510259313182230",
+    "fid": "0x52b332b54957e547:0x71271661b6dd8616",
+    "placeId": "ChIJR-VXSbUys1IRFobdtmEWJ3E"
+}

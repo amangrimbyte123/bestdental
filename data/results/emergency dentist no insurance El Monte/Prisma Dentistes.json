@@ -1,0 +1,33 @@
+{
+    "position": 9,
+    "title": "Prisma Dentistes",
+    "address": "100 Chem. Rockland #133, Mount Royal, Quebec H3P 2V9, Canada",
+    "latitude": 45.5192419,
+    "longitude": -73.6261231,
+    "rating": 4.8,
+    "ratingCount": 173,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://www.prismadentistes.ca/en/?utm_source=GMB_Listing&utm_medium=organic&utm_campaign=GMB",
+    "phoneNumber": "+1 514-739-0097",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.prismadentistes.ca/en/?cc=book&utm_source=GMB_Listing&utm_medium=organic&utm_campaign=Appointment_GMB"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmssAEm4HelqjJsweQuYvhdoJLswxi8nMtpun64sbCUfVVysgXROwVTbc97yfMA_1eRr5lkJZvut5mQJ__3xfVHeo_YqEH_39uV3MpsCYg08Xi5HHZOPjX9QYUI7o-SREPwM40YSwkW17RO",
+    "cid": "16920739934025390926",
+    "fid": "0x4cc919a1776fd9d3:0xead28b51f0599b4e",
+    "placeId": "ChIJ09lvd6EZyUwRTptZ8FGL0uo"
+}

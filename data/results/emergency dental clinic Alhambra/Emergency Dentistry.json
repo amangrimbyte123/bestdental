@@ -1,0 +1,25 @@
+{
+    "position": 10,
+    "title": "Emergency Dentistry",
+    "address": "12973 SW 112th St, Miami, FL 33186",
+    "latitude": 25.664773699999998,
+    "longitude": -80.4058306,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(786) 983-3531",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8 AM–4 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyz__c_QsFh4j-uWvmLcP1QT7_25rtGk5OPvzKuMHhO71o0DiaXXRy0-_V4xyjIcwUOK-FLtUk1IX4bB9nBYtUuOsolYi-C7pACxboWvUXaK3CRwTqwkLkicVp6xf1igf7N_CjOQ",
+    "cid": "13773672889073462183",
+    "fid": "0x88d9c1fc520114c9:0xbf25ea843da6eba7",
+    "placeId": "ChIJyRQBUvzB2YgRp-umPYTqJb8"
+}

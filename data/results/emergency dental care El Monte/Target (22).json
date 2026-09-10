@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "3100 14th St NW Ste 201, Washington, DC 20010",
+    "latitude": 38.9296264,
+    "longitude": -77.03294369999999,
+    "rating": 3.7,
+    "ratingCount": 1150,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/columbia-heights/2259",
+    "phoneNumber": "(202) 777-3773",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWns-Vk9qYqZt_MbhnFAO5M5sTGLgFqSNcC6exlO7TNL37BkszN2ShX0D6TSVo1MfFC5gJpwY2vyUymTfl_49HqHgMH7LPccCb8wRPOrK7U6xjU1_-VsTGkDkU8Onw41UHERNVI",
+    "cid": "9903455789482751802",
+    "fid": "0x89b7c821d7205bad:0x89702491dce7b73a",
+    "placeId": "ChIJrVsg1yHIt4kROrfn3JEkcIk"
+}

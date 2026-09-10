@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Broadway Dental Clinic",
+    "address": "896 Mt Pleasant Rd, Toronto, ON M4P 2L6, Canada",
+    "latitude": 43.711273,
+    "longitude": -79.39154099999999,
+    "rating": 4.9,
+    "ratingCount": 604,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.broadwaydentalclinic.com/",
+    "phoneNumber": "+1 416-322-5156",
+    "openingHours": {
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–7 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8:30 AM–4 PM",
+        "Monday": "8:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://app.intellibooking.ca/?OfficeID=B9975C17-C30E-4CB4-9793-27542C30163D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGKKj7Yz_LRW6a9-Ag9kSVMwUGvjJXutC6027dl6bzQof2x4gkdRnK6crdxqSnOsS_TNRx_Niq6y9rmkFW0N6piv7_2ogEqCkP0qqeErveI2EaEptVU5bNVl6bqUDABwKNP3am",
+    "cid": "12752266511134931535",
+    "fid": "0x882b332f5631305f:0xb0f926d3d54eba4f",
+    "placeId": "ChIJXzAxVi8zK4gRT7pO1dMm-bA"
+}

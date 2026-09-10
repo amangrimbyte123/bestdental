@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Felton J Fred DDS",
+    "address": "606 Frederick Rd #1b, Catonsville, MD 21228",
+    "latitude": 39.272895999999996,
+    "longitude": -76.72958729999999,
+    "rating": 4.1,
+    "ratingCount": 9,
+    "type": "Dental implants periodontist",
+    "types": [
+        "Dental implants periodontist",
+        "Cosmetic dentist",
+        "Dentist",
+        "Oral surgeon"
+    ],
+    "website": "http://www.drfredfeltondds.com/",
+    "phoneNumber": "(410) 455-9893",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sDfGG9cbcJhSLJhtdDeTfQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=336.2546&pitch=0&thumbfov=100",
+    "cid": "15498172115923112817",
+    "fid": "0x89c81c2643402449:0xd714916d35761371",
+    "placeId": "ChIJSSRAQyYcyIkRcRN2NW2RFNc"
+}

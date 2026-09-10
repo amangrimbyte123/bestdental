@@ -1,0 +1,26 @@
+{
+    "position": 14,
+    "title": "Sunshine Dental Care LLC.",
+    "address": "18 Imperial Ave, Westport, CT 06880",
+    "latitude": 41.1398119,
+    "longitude": -73.35819359999999,
+    "rating": 5,
+    "ratingCount": 140,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(203) 227-8500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "2987731491455200359",
+    "fid": "0x89e81b776789753f:0x29768df6386f6c67",
+    "placeId": "ChIJP3WJZ3cb6IkRZ2xvOPaNdik"
+}

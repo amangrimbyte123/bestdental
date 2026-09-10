@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Verbic Orthodontics",
+    "address": "220 N Smith St #120, Palatine, IL 60067",
+    "latitude": 42.1145704,
+    "longitude": -88.0489163,
+    "rating": 5,
+    "ratingCount": 250,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.palatinebraces.com/",
+    "phoneNumber": "(847) 359-7980",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6wGDsgYXG2iwRpSzuz0lD9N6AzYMQ42XABR4zhULdkvzE0A785q6Th41rzKuUWcKrxLWBVUxKj04dpHsswZvVm8MbfjCg3qB2UrHaCTR7wcyJnq63UoK2W-TpSugZf5NZDuxV9Q",
+    "cid": "4188465084741961381",
+    "fid": "0x880fa4932bfee86b:0x3a206acd9a2bc6a5",
+    "placeId": "ChIJa-j-K5OkD4gRpcYrms1qIDo"
+}

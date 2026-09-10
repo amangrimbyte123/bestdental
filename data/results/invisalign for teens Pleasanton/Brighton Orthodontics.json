@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Brighton Orthodontics",
+    "address": "8641 W Grand River Ave STE 9, Brighton, MI 48116",
+    "latitude": 42.5395758,
+    "longitude": -83.7852049,
+    "rating": 4.9,
+    "ratingCount": 94,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.brightonortho.com/",
+    "phoneNumber": "(810) 229-8200",
+    "openingHours": {
+        "Tuesday": "9:30 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://www.brightonortho.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNJhwIxKmfdU_8lPU2TPuCigGwaaTc7_4OiSaPfluc-N6LwKnSVlY4mMNsQNwOYORhItjP4RBWLqmO50Y_RMzdmGuUQalaqdLSKDBxT7Zq4XA8v6Gh8CrKLjR9OJREmLTt8LQT",
+    "cid": "3011453815431799046",
+    "fid": "0x88234561cab0c993:0x29cad54a2e4ea106",
+    "placeId": "ChIJk8mwymFFI4gRBqFOLkrVyik"
+}

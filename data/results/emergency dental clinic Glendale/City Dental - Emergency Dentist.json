@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "City Dental - Emergency Dentist",
+    "address": "2467 S 17th St Unit b, Wilmington, NC 28401",
+    "latitude": 34.1977286,
+    "longitude": -77.9210707,
+    "rating": 4.9,
+    "ratingCount": 147,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://citydentalwnc.com/",
+    "phoneNumber": "(910) 833-5532",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://citydentalwnc.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1WJL_k0e5-HnokfSAboh4Gg3aqAJ1Luoc9AxUxXfk_Pcm8roYce_d9zR9y1UQK8ziRzCsn-ECLLG8H-2D6qg9SDIswpepcOTo3HhAkjnnOYW9XKRKLv3Ej7bXjvMnqgdxGvw",
+    "cid": "4306431991579221634",
+    "fid": "0x89a9f5e4ef2ae0cb:0x3bc3851473751e82",
+    "placeId": "ChIJy-Aq7-T1qYkRgh51cxSFwzs"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 7,
+    "title": "Robertsdale Dental Care",
+    "address": "21721 AL-59, Robertsdale, AL 36567",
+    "latitude": 30.5414456,
+    "longitude": -87.7088654,
+    "rating": 4.5,
+    "ratingCount": 174,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Oral surgeon"
+    ],
+    "website": "https://robertsdaledental.com/",
+    "phoneNumber": "(251) 947-3636",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://link.roadsideconnect.io/widget/form/hNYKBgm0TVQXUEaCNXaX",
+        "https://robertsdaledental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAMvTAREWjAoHQLUe0-Ep_9fPnAHn_HnxdDF_lvSlA4xFcISA_70qPYYW4iDaesNBouTf2GmUPkzBkkfeMh7FAdpWK3IEIHBjBWB0w7QzBB2OIh471PU1DgC_5wo-b6qUcq4djLL1njC1D",
+    "cid": "518871948731060970",
+    "fid": "0x889a6d77eed4a6c3:0x7336749cc0792ea",
+    "placeId": "ChIJw6bU7ndtmogR6pIHzElnMwc"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Oswego Hospital",
+    "address": "110 W 6th St, Oswego, NY 13126",
+    "latitude": 43.4537948,
+    "longitude": -76.5163805,
+    "rating": 2.8,
+    "ratingCount": 260,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Community health center",
+        "Non-profit organization"
+    ],
+    "website": "https://www.oswegohealth.org/",
+    "phoneNumber": "(315) 349-5511",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR04Fr-WaN_5lUtw1fT3vldl7z6BBHVgLUtfRLE7u5MjACsrviNsNU4rAoO7OK2PrIYUBvHJXJWovXihJt3fOU1oJO-qZsjJ93ocRYzWLoEfYeOYy2P76cTcsslZ400ucfrszwNQ",
+    "cid": "1058844387405799889",
+    "fid": "0x89d77cce6786ed73:0xeb1c55c3fbd21d1",
+    "placeId": "ChIJc-2GZ85814kR0SG9P1zFsQ4"
+}

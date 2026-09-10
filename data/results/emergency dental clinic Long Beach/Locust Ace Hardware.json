@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Locust Ace Hardware",
+    "address": "217 Town Centre Dr, Locust, NC 28097",
+    "latitude": 35.2592468,
+    "longitude": -80.4318618,
+    "rating": 4.7,
+    "ratingCount": 160,
+    "type": "Hardware store",
+    "types": [
+        "Hardware store",
+        "Fastener supplier",
+        "Garden center",
+        "Gift shop",
+        "Grill store",
+        "Home improvement store",
+        "Paint store",
+        "Small engine repair service",
+        "Swimming pool supply store",
+        "Tool store"
+    ],
+    "website": "http://www.acehardware.com/mystore/index.jsp?store=11978&cid=localstore11978",
+    "phoneNumber": "(704) 888-0093",
+    "description": "Hardware store stocking household tools, garden supplies, home decor & more.",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkDIWrDiMBN8RJqin0plTTDd8iLxZARJsljJCLO7cPVWhNvmnYlDIMKkg_p7mlmUypUqShyuwmHaKYhdKqzCDdY6QZIzrkJlpXTjbFQs-wGJLpEucuXSKnYr-vdhxmzeL-nS_g",
+    "cid": "14182358745752335734",
+    "fid": "0x88546b69c4a831b7:0xc4d1dc234db8f576",
+    "placeId": "ChIJtzGoxGlrVIgRdvW4TSPc0cQ"
+}

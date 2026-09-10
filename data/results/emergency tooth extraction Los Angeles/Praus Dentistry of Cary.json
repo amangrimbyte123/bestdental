@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Praus Dentistry of Cary",
+    "address": "679 Mills Park Dr, Cary, NC 27519",
+    "latitude": 35.8088349,
+    "longitude": -78.89693969999999,
+    "rating": 5,
+    "ratingCount": 231,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://bestdentistcary.com/",
+    "phoneNumber": "(919) 439-4448",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://patientportal-cs4.carestack.com/?dn=praus/#/online-appointments",
+        "https://bestdentistcary.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2UzusQGPbVA5FVLlc5m6eGfS6ndn7PyNoUGzydqhUc-6SF4jUu1khgBmIod-GcV6j6FUgzZixS5OUGGJ0vWkufbWAzHnc49XUOT3idkeId8zLetXD3RhCnMyonDpdzGu83Z7t",
+    "cid": "10088116532341350039",
+    "fid": "0x89aced89e8501e53:0x8c0030897af39e97",
+    "placeId": "ChIJUx5Q6IntrIkRl57zeokwAIw"
+}

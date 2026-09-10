@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Emery Dental Care.",
+    "address": "5555 Essen Ln, Baton Rouge, LA 70809",
+    "latitude": 30.398094,
+    "longitude": -91.1071518,
+    "rating": 3.4,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://weence.com/medical/doctors/baton-rouge/emery-dental-care/",
+    "phoneNumber": "(225) 761-0272",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=siejs80e8Vmmwt8IxOQJHw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=110.00269&pitch=0&thumbfov=100",
+    "cid": "6958003946909359217",
+    "fid": "0x8626a44537e5be09:0x608fcbb9814c5c71",
+    "placeId": "ChIJCb7lN0WkJoYRcVxMgbnLj2A"
+}

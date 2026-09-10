@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Miami Beach Community Health Center",
+    "address": "710 Alton Rd, Miami Beach, FL 33139",
+    "latitude": 25.7772115,
+    "longitude": -80.1409803,
+    "rating": 4.3,
+    "ratingCount": 1423,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center",
+        "General practitioner",
+        "Pharmacy"
+    ],
+    "website": "https://mymbchc.org/",
+    "phoneNumber": "(305) 538-8835",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn4HfSp4wlHwxs9v4qLTVIn6RypeqwgWW0y1lMgwtiNMYAC6cDtDTrRn_xnea2UulP_Nz9XkeO03sEzu-DTPAMCmQCR8EpWOxcnYKI9jfIekcCfLfz9oAo6U8ZNTIDBhr-uN53rUGRSlzU",
+    "cid": "2038924988594377374",
+    "fid": "0x88d9b48acbbc3fb7:0x1c4bb77974d5d29e",
+    "placeId": "ChIJtz-8y4q02YgRntLVdHm3Sxw"
+}

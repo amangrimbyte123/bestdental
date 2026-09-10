@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Elite Smile, LLC",
+    "address": "324 Morris Ave, Elizabeth, NJ 07208",
+    "latitude": 40.6693522,
+    "longitude": -74.2186421,
+    "rating": 4.9,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.elitesmile.com/",
+    "phoneNumber": "(908) 355-0300",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "10:30 AM–6 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.elitesmile.com/schedule-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzJaXdvRq3tXX-WAhvfU4M0ywcbEbVqYDv0dAi6V_bm0zgxhIVgw5z4ZLLJWDM5donwcHIsD3w1rdVHejqLNvIgwkK8eHiOcSpkIhnOkz9hI1Zp5SvxPah_8UGkoPZjJFrknNk_aSZDn-Y",
+    "cid": "17647748822792778888",
+    "fid": "0x89c3b2aaa853853f:0xf4e9660d73e1b488",
+    "placeId": "ChIJP4VTqKqyw4kRiLThcw1m6fQ"
+}

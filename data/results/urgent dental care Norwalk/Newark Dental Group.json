@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Newark Dental Group",
+    "address": "583 Moull St, Newark, OH 43055",
+    "latitude": 40.070723,
+    "longitude": -82.43069,
+    "rating": 4.9,
+    "ratingCount": 264,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://newarkdentalsmiles.com/",
+    "phoneNumber": "(740) 366-1988",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnc7Ey4EWJ7m9BWhdXYnEswqlFvar3DGjtMEU_B7_Gxk_z91ggdXU6N86Mwzxz7nKaWJR_e1HBkSOlfsxgy97ifhq3D9Pf_cHWE4Dk6vA9aO1dANcLVKryx6GE8Whi3AhiUjpae",
+    "cid": "673802900016323652",
+    "fid": "0x88383d78150c2f15:0x959d42ae819dc44",
+    "placeId": "ChIJFS8MFXg9OIgRRNwZ6CrUWQk"
+}

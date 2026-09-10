@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Centro Médico Odontológico Santa Teresita",
+    "address": "Neptaly Godoy y y, 170203 Quito, Ecuador",
+    "latitude": -0.10228119999999999,
+    "longitude": -78.45157499999999,
+    "rating": 4.7,
+    "ratingCount": 45,
+    "type": "Private hospital",
+    "types": [
+        "Private hospital",
+        "Pediatric dentist",
+        "Pediatrician"
+    ],
+    "phoneNumber": "+593 2-242-1182",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-vqEeivXHKZ1IcBXnRt6esttv3P9UKTFloiUgLPGbV0EooRiOuHCA1gV1TeqvMDQbZ7iCaxGsY902TWjEq4tUv3l1JOO9pr3vcne_EtGZlqQpt21rZIKaob5ipvC_US5wuMQ",
+    "cid": "5196377868416586446",
+    "fid": "0x91d58f0d24d578e5:0x481d3e23c5ac12ce",
+    "placeId": "ChIJ5XjVJA2P1ZERzhKsxSM-HUg"
+}

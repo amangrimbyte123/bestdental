@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Broad River Animal Hospital",
+    "address": "89 New Canaan Ave, Norwalk, CT 06850",
+    "latitude": 41.127043,
+    "longitude": -73.43213589999999,
+    "rating": 4.7,
+    "ratingCount": 83,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital"
+    ],
+    "website": "http://www.broadriveranimalhospital.com/",
+    "phoneNumber": "(203) 846-3495",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmUGq5REDJ43T1u2OV3-9943_A5wefLxP4pWEyg--8hCczqN-h0zsEqDGGYYN4bNjn4TKXV16pSZ7NP56b6F9lGXTHANy7pPCS62nvnxKBHO7ShQvL9K7c3JaNBrcdjBcpujVYe",
+    "cid": "9094602353512139587",
+    "fid": "0x89e81dc790db4117:0x7e3684a7be85cb43",
+    "placeId": "ChIJF0HbkMcd6IkRQ8uFvqeENn4"
+}

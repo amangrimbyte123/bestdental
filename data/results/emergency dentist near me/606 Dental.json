@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "606 Dental",
+    "address": "1047 N California Ave, Chicago, IL 60622",
+    "latitude": 41.9006839,
+    "longitude": -87.6965433,
+    "rating": 5,
+    "ratingCount": 139,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.606dental.com/",
+    "phoneNumber": "(773) 527-2606",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.606dental.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpIi2U4dCD6M99BJdHMZQe9zwH_BwY_DlTBsnFB8NrISuB6xXvgrw4lDiq4oVFMVmadCIW7x_kU3E014OWT1MgMEWmNXL4_zHh1AZAr9zRu2y40iHXfHCUCcbK6iUm-oox1DXD",
+    "cid": "14451291519440762158",
+    "fid": "0x880fd35d27cd02df:0xc88d4d1219e1b52e",
+    "placeId": "ChIJ3wLNJ13TD4gRLrXhGRJNjcg"
+}

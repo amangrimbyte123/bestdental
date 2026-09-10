@@ -1,0 +1,30 @@
+{
+    "position": 11,
+    "title": "BluePearl Pet Hospital",
+    "address": "2440 Plantation Center Dr, Matthews, NC 28105",
+    "latitude": 35.0858607,
+    "longitude": -80.733266,
+    "rating": 4.7,
+    "ratingCount": 304,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service"
+    ],
+    "website": "https://bluepearlvet.com/hospital/matthews-nc/",
+    "phoneNumber": "(704) 672-5590",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–12 AM",
+        "Saturday": "7 AM–12 AM",
+        "Sunday": "7 AM–12 AM",
+        "Monday": "7 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6BQ1hqlRdH0hOMvkPs0FpACTKApBP1j1InSqpBusgRY1WZAFD2w6wuDzsbt0fQaixt1G6K00K-67BWFekTglMAYs1plmEw3gZ0jt0EQAdwVoFnIsFKD406CxsxgBev5Bf6ZI0Waui19E",
+    "cid": "2859330336085642749",
+    "fid": "0x885427ea616d8c1f:0x27ae61ca91e20dfd",
+    "placeId": "ChIJH4xtYeonVIgR_Q3ikcphric"
+}

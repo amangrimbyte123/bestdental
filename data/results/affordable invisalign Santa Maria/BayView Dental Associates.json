@@ -1,0 +1,42 @@
+{
+    "position": 2,
+    "title": "BayView Dental Associates",
+    "address": "6220 Manatee Ave W STE 101, Bradenton, FL 34209",
+    "latitude": 27.496312999999997,
+    "longitude": -82.6241989,
+    "rating": 4.7,
+    "ratingCount": 266,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://bayviewdental.com/bradenton-manatee/",
+    "phoneNumber": "(941) 792-0435",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/parkview-dental-partners?lid=123976,123982,123983,123984,123985,123986,123987,123989,123990,123991,123993,123995,123996",
+        "https://d1.patientconnect365.com/Portal/Index/166d2ba5a52549f2b20ec2706ffe7adc/RequestAppointment/1",
+        "https://nexhealth.info/book/appt/parkview-dental-partners?lid=123976&rwg_token=AE37R_gdSAllmIgJ7LfceugIBvYbbUt6HkCNA6OFl1Dr8Z0c5s7yEl_KtVtE8a6VMahok-ROwgplV2iWxODf-yS9hwRwFO2fAQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmKXI171mGHeci2ZVjOJoOGh9PuGdgfyGwp39xiGORmnhK-PVBrvwcuG49wAj2tbcObS5ng2bsEt_Xqloc_z5Gwl0ImDP-vrs353uFI-XpmyVLHfDKFWeFOzJydOymTVl59GqhreA",
+    "cid": "1830772121125793956",
+    "fid": "0x88c3171fb30dca13:0x1968358b586430a4",
+    "placeId": "ChIJE8oNsx8Xw4gRpDBkWIs1aBk"
+}

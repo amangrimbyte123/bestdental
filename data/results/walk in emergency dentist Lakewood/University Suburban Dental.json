@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "University Suburban Dental",
+    "address": "1611 S Green Rd #157, South Euclid, OH 44121",
+    "latitude": 41.515614899999996,
+    "longitude": -81.51888,
+    "rating": 5,
+    "ratingCount": 304,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.usdsmiles.com/",
+    "phoneNumber": "(216) 381-6521",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0mBnMYRp56IdX7_enuc2-IgypS4tve6mnJpZvHj8SjHfkbcQj0VcU0jvOAYxOnqS5ch8MODXqY_otwfn0LHlTyI2PjxPDFLUj8X-bVJMWRsBvjjlqYfBkNkl8T-IWFjxgz_AtN1R3Y9is",
+    "cid": "17698046709910391888",
+    "fid": "0x8830fdf7ba5aaf1d:0xf59c17b6e27acc50",
+    "placeId": "ChIJHa9auvf9MIgRUMx64rYXnPU"
+}

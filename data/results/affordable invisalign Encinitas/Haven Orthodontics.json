@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Haven Orthodontics",
+    "address": "285 N El Camino Real Ste 217, Encinitas, CA 92024",
+    "latitude": 33.0533615,
+    "longitude": -117.2603091,
+    "rating": 5,
+    "ratingCount": 35,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://myhavenortho.com/",
+    "phoneNumber": "(760) 230-5665",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1LK4J-oQKznp5yrU9Km9KnMoNJt-XYzJ-GM3p6rKYPByASSKlpomz3DyhivOi6nw6R8js4s9d2mzAi3qQoh-u1d0VtXAupG7bD2qKLmGELaHmMWwKOGDcGrLpLoyFMKDvOixx",
+    "cid": "5515276468770711222",
+    "fid": "0x80dc0b8bff288491:0x4c8a32ba272626b6",
+    "placeId": "ChIJkYQo_4sL3IARtiYmJ7oyikw"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Glenwood Dental Care",
+    "address": "1155 N Main St Ste a, Glendale Heights, IL 60139",
+    "latitude": 41.901956899999995,
+    "longitude": -88.0628102,
+    "rating": 4.4,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.glenwooddental.care/",
+    "phoneNumber": "(630) 545-1116",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/glenwood-dental-care?lid=149357&rwg_token=AE37R_hTJzosuUFCdKNx6b-QylPHvVLNYZGcXudyoLzq4r7BlPgc0Jm7-_K0Ew63AjIN-TeZnJOQuXDvDteJUyVd1gykVWMZ2g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkQoZLyxQtRnKqwJwj1KOt_GQYny26SGX2ISW_MZ9o6KNXcXtlyBY1cXzn1ftp-mgr6LtWZU1FtvHl5IO5YATeKYjvI4wXY3vaBX2In_ojNjkanPRfCErsXRNHu8lcNccpPrApu",
+    "cid": "12569181942928020642",
+    "fid": "0x880e5332e6a494f7:0xae6eb461f97a94a2",
+    "placeId": "ChIJ95Sk5jJTDogRopR6-WG0bq4"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 19,
+    "title": "American Dental Care",
+    "address": "1515 N Main St, Conway, SC 29526",
+    "latitude": 33.849192699999996,
+    "longitude": -79.0559774,
+    "rating": 4.1,
+    "ratingCount": 318,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.youramericandentalcare.com/",
+    "phoneNumber": "(843) 488-4357",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "11 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.youramericandentalcare.com/request-an-appointment.html",
+        "https://booking.one.getdeardoc.com/?location_id=f016f0b8-0d90-4150-b301-9f4625994f0a&rwg_token=AE37R_gi_6IKSYjkz79olb57PnNGlcLZ2-Udkb8JLsjSJWMfjUWqxovJ-GoJymPsgWFIwMDP7Bgj1Xnz-8qAbXsGUpVBqAfSig%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkvk7qIMPTkJ1QSLH5LXlHk3ARIF0CORfm3fY-4I2z66O9I_8z1U3SIZKOX4RG3kfkxTAKaShzq6aFikGed9CB9N66ved3SJYla_m8D9262vqgyqQqQBEWzUrBgPI-KQKmEtqQz0Q",
+    "cid": "13500642628264939894",
+    "fid": "0x8900129dccca5241:0xbb5beaf0e13a5176",
+    "placeId": "ChIJQVLKzJ0SAIkRdlE64fDqW7s"
+}

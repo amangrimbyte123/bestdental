@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Urgent Dentist",
+    "address": "2115 Bloomingdale Rd, Glendale Heights, IL 60139",
+    "latitude": 41.9364644,
+    "longitude": -88.0791174,
+    "rating": 3,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "phoneNumber": "(630) 382-8161",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "8 AM–1 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkM4w_zwaZc5kFj15U9ezA5Z8ouvFtfnwfeHai_G2t5kZN-0Y4ScWIVFoeRSFzGz7uj6xQjneBXOMcfAVyfdOUGBVPu0-M6HyZIAUQabaT7B2_hJeYKNbnPpc7acFkjCldQHNIa",
+    "cid": "6102520464249420431",
+    "fid": "0x880fad22b238f5c1:0x54b082079a237a8f",
+    "placeId": "ChIJwfU4siKtD4gRj3ojmgeCsFQ"
+}

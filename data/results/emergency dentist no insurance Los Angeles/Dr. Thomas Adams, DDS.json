@@ -1,0 +1,26 @@
+{
+    "position": 7,
+    "title": "Dr. Thomas Adams, DDS",
+    "address": "1103 E 31st St, La Grange Park, IL 60526",
+    "latitude": 41.8349426,
+    "longitude": -87.8625132,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://1stfamilydental.com/team/dr-tom-adams/",
+    "phoneNumber": "(708) 579-5824",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=4gNPz3AE6FvDjvwOlxVWnQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=349.109&pitch=0&thumbfov=100",
+    "cid": "6477352555160892589",
+    "fid": "0x880e4bcc2b24c6ef:0x59e42dd4975574ad",
+    "placeId": "ChIJ78YkK8xLDogRrXRVl9Qt5Fk"
+}

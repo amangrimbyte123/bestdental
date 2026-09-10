@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Borinquen Health Care Center",
+    "address": "3601 N Federal Hwy, Miami, FL 33137",
+    "latitude": 25.8108878,
+    "longitude": -80.1905629,
+    "rating": 3.6,
+    "ratingCount": 440,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Community health center"
+    ],
+    "website": "http://www.borinquenhealth.org/",
+    "phoneNumber": "(305) 576-6611",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkB8G5V3j3BtfT-uMnVwzSSib7QG1_b_bOQMZ9AGn6dL01QtmFyt8Sv8g65c-jyJJvFWad43E1J7F_e-N144I8nu7Oxlr9muL7j1O7IdCmNe3loeo1AO4eRpYAi8nRA-kXk9Ut",
+    "cid": "17748981264783462529",
+    "fid": "0x88d9b15691fd9a39:0xf6510c6c147b5081",
+    "placeId": "ChIJOZr9kVax2YgRgVB7FGwMUfY"
+}

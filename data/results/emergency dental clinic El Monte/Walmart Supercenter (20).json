@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "9360 Navarre Pkwy, Navarre, FL 32566",
+    "latitude": 30.412219999999998,
+    "longitude": -86.83050569999999,
+    "rating": 4.2,
+    "ratingCount": 4465,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3439-navarre-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 939-3998",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIL5lByZR4kDLf9jXCUZI1lZF9vmKOBI4nPLn0muGsAyGQhfPNPCVAWxE15e--8JM03itrY2NzWXS9NWbObjH6HBBjcNTSMlqbG_caqik7ABs4zrgxfGUVf37ahi_fedzYZAIqGw",
+    "cid": "9914444620238744563",
+    "fid": "0x88912145432881cd:0x89972eda669cebf3",
+    "placeId": "ChIJzYEoQ0UhkYgR8-ucZtoul4k"
+}

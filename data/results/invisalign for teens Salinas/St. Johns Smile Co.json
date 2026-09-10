@@ -1,0 +1,34 @@
+{
+    "position": 16,
+    "title": "St. Johns Smile Co.",
+    "address": "40 Tavernier Dr Ste E, Ponte Vedra Beach, FL 32081",
+    "latitude": 30.1120853,
+    "longitude": -81.4223045,
+    "rating": 4.9,
+    "ratingCount": 125,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist"
+    ],
+    "website": "https://stjohnssmile.co/",
+    "phoneNumber": "(904) 807-5660",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "9 AM–2:30 PM",
+        "Friday": "8 AM–1:30 PM",
+        "Saturday": "9 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/cb945a96-55f9-4627-8e5e-7d5c9629cea4?rwg_token=AE37R_jPjvFNU1746roj_j7-WG-3K6F2gGXsqzprf79xm3JCybAFkINvleQVb2DiTcHA5F58eSGWYAoDeUFF6E4-HZPch78r5BmGQeZNoN8RhKBHWnVjTXU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKFpt7I6JlSJWpG3-_2wfkPLAN0rljf44s98EmXDJa9VpO5UePxvv7QmO-Ej1UGVrEoPorq2Lnc_TDW8i7faQLz6k4neX_CJdz9qSBfBmYo__yZd8L02nU1n71vtuNJvxdB9nOGyU1_-bu",
+    "cid": "7800559317340090159",
+    "fid": "0x88e4310010d82bb3:0x6c41275eb76b6f2f",
+    "placeId": "ChIJsyvYEAAx5IgRL29rt14nQWw"
+}

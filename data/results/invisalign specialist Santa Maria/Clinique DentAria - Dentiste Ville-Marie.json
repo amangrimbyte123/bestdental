@@ -1,0 +1,39 @@
+{
+    "position": 20,
+    "title": "Clinique DentAria - Dentiste Ville-Marie",
+    "address": "666 Sherbrooke St W Ste 202, Montreal, Quebec H3A 0B2, Canada",
+    "latitude": 45.5050275,
+    "longitude": -73.5731349,
+    "rating": 4.4,
+    "ratingCount": 96,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.411sante.com/dentiste/montreal/ville-marie-3/dentiste-ville-marie.htm",
+    "phoneNumber": "+1 514-431-3410",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://cliniquedentaria.com/nous-contacter/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLGwNkc726oyIeh1sPNK6QFdDIzOJJOMadNmNUur6AmDnVjoQJp6vPq_VabiBZyp71vOsXfe0zdybb_yXURqdRjtyq59FR_rfxXXCjkL2WrkE4RraY3_Fjp13F5vsYA590uWBi",
+    "cid": "14159445903886166608",
+    "fid": "0x4cc91a4f301f9455:0xc4807507957eaa50",
+    "placeId": "ChIJVZQfME8ayUwRUKp-lQd1gMQ"
+}

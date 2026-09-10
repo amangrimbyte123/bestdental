@@ -1,0 +1,40 @@
+{
+    "position": 13,
+    "title": "Mountainside Family Dental",
+    "address": "1100 Springfield Ave, Mountainside, NJ 07092",
+    "latitude": 40.679004299999995,
+    "longitude": -74.3317948,
+    "rating": 5,
+    "ratingCount": 372,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental insurance agency",
+        "Endodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mountainsidefamilydental.org/",
+    "phoneNumber": "(908) 232-6900",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://onlinebooking-v1.tl.getweave.com/#/userworkflow?question_no=QUESTION1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnUadA4z-w98LHkyhr5QFgLGM_S2cOkQghs2YM4bcKzbt2uSeRGHsetWADHTLHSmXsgdKbRNTA1-XaOu3j95jzvIo4VULG3ruDzDJqyF_hluNhuqpBrTXsNXboX5Ff-A9TMVEE7DQ",
+    "cid": "5166953732635816296",
+    "fid": "0x89c3b1a71b77ecdf:0x47b4b50b4ca2f168",
+    "placeId": "ChIJ3-x3G6exw4kRaPGiTAu1tEc"
+}

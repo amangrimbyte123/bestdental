@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Department of Veterans Affairs",
+    "address": "810 Vermont Ave NW, Washington, DC 20571",
+    "latitude": 38.9011802,
+    "longitude": -77.0348825,
+    "rating": 2.7,
+    "ratingCount": 110,
+    "type": "Veterans affairs department",
+    "types": [
+        "Veterans affairs department",
+        "Federal government office"
+    ],
+    "website": "https://www.va.gov/HEALTH/",
+    "phoneNumber": "(800) 827-1000",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKkqJFTm8mhHRbFU-MJJou8DZfGKrpC_MV8Mpn1S_-WTI3kuUMn4z3PUZnZST5-lbfB9j22_xZFuArM1dF5NnDNmPu1s2DBKZ5cfXagLtyuP6OBxTjqg9aWeDUvB8wPr9kRw_3gw",
+    "cid": "1103881105451957939",
+    "fid": "0x89b7b7bdc3125543:0xf51c6044cbabeb3",
+    "placeId": "ChIJQ1USw723t4kRs766TATGUQ8"
+}

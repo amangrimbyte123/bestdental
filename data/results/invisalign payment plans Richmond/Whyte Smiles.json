@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Whyte Smiles",
+    "address": "3312 N Parham Rd, Richmond, VA 23294",
+    "latitude": 37.6294556,
+    "longitude": -77.53772769999999,
+    "rating": 4.9,
+    "ratingCount": 364,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://drwhytesmile.com/",
+    "phoneNumber": "(804) 747-0105",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://drwhytesmile.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdKOawt60M4fJMkrg9gQgl41yxiowKawNlVGmT11AHsc4cjYssIVuHT_iHteZ8SUw8COIP7Qx2yAWyI0_60E6PwfrhVnH2c-90NTw3iT1XYGkbmQzPljjGh6Y7pgPYzONHPpFGsr-ZXp9W",
+    "cid": "3540683414532187988",
+    "fid": "0x89b11515965c0009:0x312308ce614ee754",
+    "placeId": "ChIJCQBclhUVsYkRVOdOYc4IIzE"
+}

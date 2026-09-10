@@ -1,0 +1,34 @@
+{
+    "position": 14,
+    "title": "Hudec Dental",
+    "address": "15509 Madison Ave, Lakewood, OH 44107",
+    "latitude": 41.4771139,
+    "longitude": -81.8052355,
+    "rating": 4.6,
+    "ratingCount": 456,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hudecdental.com/",
+    "phoneNumber": "(216) 226-8750",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/lakewood/g/google-schedule-link?rwg_token=AE37R_jSvTTFLlPIi_SmdLEMralC-wgpfxF-3AchwLexc01NoIZ_tgH2pNdNJAlWXc8rbrk0j6QM1L7t3NN3a7m9g4YgvVVabg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmoUg8oyD2kTNAiuQPZVrL_7x9gzXHVrjDYSOuc61OyP20dm11t6oSIw8h2n9Ce7fMwIlRJE1pFog3qTx2VGapQkTv3AVc3imqu3pT7VucdOb1K59BjT9NlXuVWVybIveEP3b4S",
+    "cid": "14362660249238109549",
+    "fid": "0x8830f214c57b414d:0xc7526b666975fd6d",
+    "placeId": "ChIJTUF7xRTyMIgRbf11aWZrUsc"
+}

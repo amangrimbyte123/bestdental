@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "10025 E Highland Rd, Howell, MI 48843",
+    "latitude": 42.6354243,
+    "longitude": -83.75695929999999,
+    "rating": 4.3,
+    "ratingCount": 369,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/hartland-township/1971",
+    "phoneNumber": "(810) 632-2304",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkuuKOtBSjv5QOTDMLw_qiOjdFPIckDfPfoVVmR-E54xcjJUQGBJC-1nOZxnCSffVw_MyzkJQLyPXrd0-LTbOdwYLyy2oIbA0Q8wtVS8MBE4x91Qf9pm4NmUrc3PxUvd6W3m0FiQ",
+    "cid": "8814913294468981951",
+    "fid": "0x88235cb7a3f13bd9:0x7a54dcf01ab124bf",
+    "placeId": "ChIJ2Tvxo7dcI4gRvySxGvDcVHo"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 20,
+    "title": "The Chicago Dental Studio Mayfair",
+    "address": "4401 W Lawrence Ave, Chicago, IL 60630",
+    "latitude": 41.967993,
+    "longitude": -87.7380402,
+    "rating": 4.9,
+    "ratingCount": 722,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "https://thechicagodentalstudio.com/chicago-mayfair/",
+    "phoneNumber": "(773) 725-6086",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/the-chicago-dental-studio?lid=155184",
+        "https://nexhealth.info/book/appt/the-chicago-dental-studio?lid=155184&rwg_token=AE37R_gjUofYxzvRqA24v-RsvVdXKRdgvyi_1FylRUn5VkjSGAU42uAXA1Es5aHg_q6Ft1ghj1U2RSkXlpPFybZ224rrKqJAyiV-7onDrCYU3TcUXkzhYHM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhZ24bclIvz2z_Bn_I-wF-QswptYyB96l9fTdNydiXoEXGb2H9b7zRvAuzsjocahgrv3FFOL7flARwDMg21OxCTJ9PQCoL4kY6w_1J3WX5y9cAhGIhNoE8AB45pW20mt6LEe03V-B0EKOU",
+    "cid": "16942373192086271280",
+    "fid": "0x880fcc2d6af32785:0xeb1f66a756673530",
+    "placeId": "ChIJhSfzai3MD4gRMDVnVqdmH-s"
+}

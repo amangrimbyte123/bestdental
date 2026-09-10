@@ -1,0 +1,30 @@
+{
+    "position": 13,
+    "title": "Bell & Bell Dentistry",
+    "address": "5 Physicians Park Ste 1, Frankfort, KY 40601",
+    "latitude": 38.1603184,
+    "longitude": -84.9100356,
+    "rating": 5,
+    "ratingCount": 272,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://bellandbelldentistry.com/?utm_campaign=gmb",
+    "phoneNumber": "(502) 783-6322",
+    "openingHours": {
+        "Tuesday": "8 AM–2 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://bellandbelldentistry.com/contact-us"
+    ],
+    "cid": "8065979157276526867",
+    "fid": "0x884275a881deb481:0x6ff01d4ee32c0913",
+    "placeId": "ChIJgbTegah1QogREwks404d8G8"
+}

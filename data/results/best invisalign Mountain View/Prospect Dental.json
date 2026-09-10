@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Prospect Dental",
+    "address": "1120 E Central Rd, Arlington Heights, IL 60005",
+    "latitude": 42.066828799999996,
+    "longitude": -87.96897249999999,
+    "rating": 5,
+    "ratingCount": 213,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.prospectdental.net/",
+    "phoneNumber": "(847) 890-4444",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/prospect-dental?lid=148762&rwg_token=AE37R_gdVsu56_KguwHKhx3I5y9IRQHWvvGsjPGYp_lHSfgET8hkE5nibJSLA1JbooqscY2UwNf6g4WY14cxpj7fLSVs7Mgj2Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIGJFwryD7HSv-CRMHnKmSvrWorrMsbuMZsM_Ae8H-P6a4AlBRoxsiZSmkbYdeJ8wCeG8Sq96Vmqowj5GHXzwVJCBFMR4S-V8S0DhR0dptQQYkAn2rjIgS7D0_g2x0_KJmrko",
+    "cid": "7502748223928156210",
+    "fid": "0x880fba7c41f695f1:0x681f1dc2266e4032",
+    "placeId": "ChIJ8ZX2QXy6D4gRMkBuJsIdH2g"
+}

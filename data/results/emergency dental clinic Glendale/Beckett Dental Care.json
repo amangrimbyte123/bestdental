@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Beckett Dental Care",
+    "address": "8300 Princeton Glendale Rd Ste 203, West Chester Township, OH 45069",
+    "latitude": 39.3504887,
+    "longitude": -84.46086919999999,
+    "rating": 5,
+    "ratingCount": 619,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.beckettdentalcare.com/",
+    "phoneNumber": "(513) 870-0700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlyEwOYqvmauDOJ7D8AnvLS2zBt5QcjHHC2aP6kMqFFvoAF195tdnRMFkVuxjKFWp7UlkvCDce0JLVrP0cuWeA4KReihFVuAf9GlfPZmSQ49ZHzAGkNCNR6rtvAqQHO3HErcr4-bQ",
+    "cid": "7812732730556292711",
+    "fid": "0x88404f8b6853acfb:0x6c6c670659e01e67",
+    "placeId": "ChIJ-6xTaItPQIgRZx7gWQZnbGw"
+}

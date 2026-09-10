@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Valley Ridge Dental",
+    "address": "12425 55th St N Ste B, Lake Elmo, MN 55042",
+    "latitude": 45.028379,
+    "longitude": -92.85551319999999,
+    "rating": 5,
+    "ratingCount": 260,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://valleyridgedental.com/",
+    "phoneNumber": "(651) 439-0322",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://valleyridgedental.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTCDWSchN9Pp5C7po9Ne7O5l3SrlMVNg4HCHlbTtWMUc1onruHzrcMnoJDMNNizZkt3AxbtVzq83DHWB1qchl43G7zD37RRa0jHV6Zz1ir10npr8l_LoG_mM9iU9SEKYv0dQA",
+    "cid": "4211217291293867298",
+    "fid": "0x52b2cbf1ad4ff1c3:0x3a713fd07f8dbd22",
+    "placeId": "ChIJw_FPrfHLslIRIr2Nf9A_cTo"
+}

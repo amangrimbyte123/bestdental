@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "High Ridge Family Dental",
+    "address": "838 High Ridge Rd #202, Stamford, CT 06905",
+    "latitude": 41.100423,
+    "longitude": -73.5483709,
+    "rating": 4.9,
+    "ratingCount": 242,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.highridgedental.com/",
+    "phoneNumber": "(203) 322-5153",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/highridge?rwg_token=AE37R_hsaQ_-ljpZ33JvS_9Rb3uCScpHstzoaDzYjvoyqhTq2F1hLChw_MJcCy_fcoEeXcl_jAlvttSqD8FsQae6UjmecmSB6w%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkuuuEwBFAN5_XDukKvK5fG7Ya_BFn8R54p7enbnDOyLCwMvdyfqTdlBT11H_QhxE13V0ptMQO7oge9DNBqnFuFdgKdH_7LfmVQa4wCz_W3idtdGZ13J4rOf87vXC6npBeoy3Bk",
+    "cid": "8135114184855526324",
+    "fid": "0x89c2a165f5ec7559:0x70e5bb3fdb8e1bb4",
+    "placeId": "ChIJWXXs9WWhwokRtBuO2z-75XA"
+}

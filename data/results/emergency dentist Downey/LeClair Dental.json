@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "LeClair Dental",
+    "address": "109 Colon St, Beverly, MA 01915",
+    "latitude": 42.561351599999995,
+    "longitude": -70.8726033,
+    "rating": 4.3,
+    "ratingCount": 41,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.leclairdental.com/",
+    "phoneNumber": "(978) 927-4700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltwBFVWF9t54TnBNxBuTXXZkpu9qCxfJQUV_ELo-nKKHdDA9_UWU1cGnbWt-ttkXHMxKesQgv3JvOthnHQWmuxlFMvCNRFFbBjqTaQsWJjgkHWZlzZcnP-O9qIeiTk-S5gKXn_",
+    "cid": "9204566279361449843",
+    "fid": "0x89e31691feb8475b:0x7fbd304360e0cf73",
+    "placeId": "ChIJW0e4_pEW44kRc8_gYEMwvX8"
+}

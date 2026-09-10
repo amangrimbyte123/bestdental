@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "Paradise Dental",
+    "address": "1711 Lakewood Ranch Blvd, Bradenton, FL 34211",
+    "latitude": 27.484091,
+    "longitude": -82.431972,
+    "rating": 4.9,
+    "ratingCount": 246,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.paradisedentalsmiles.com/",
+    "phoneNumber": "(941) 744-1226",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.paradisedentalsmiles.com/request-appointment/",
+        "https://app.nexhealth.com/appt/paradise-dental",
+        "https://nexhealth.info/book/appt/paradise-dental?lid=112460&rwg_token=AE37R_hHbw031ceeZR0x8-TjNMFlHBnJY1S9N1MXw_sPc9nidlZyAWSl8rDHTJGVpauQd2j2Jr9CK62RVWEmwVOO9kCS1HQ1fQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkjyj4c0p5dqZHIt42QwOlq7-BCvQ9Ta-9ugx4pkKFviMYha4Qt-q_btwjwN8Yt5CRtB8c3PHzKtx5Ppln1unYpRygs0Gmcccmemvfv1J2Z2NZatc3xzvQJmY4tj8npwyvso292",
+    "cid": "13719227392329328828",
+    "fid": "0x88c33baa90e5afd5:0xbe647ca0309928bc",
+    "placeId": "ChIJ1a_lkKo7w4gRvCiZMKB8ZL4"
+}

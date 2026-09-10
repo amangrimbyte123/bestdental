@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "St. Clair Hospital",
+    "address": "1000 Bower Hill Rd, Pittsburgh, PA 15243",
+    "latitude": 40.3778705,
+    "longitude": -80.0680261,
+    "rating": 2.7,
+    "ratingCount": 503,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://reach-redirect.kyruus.com/v2?data=eyJ1cmwiOiJodHRwczovL3d3dy5zdGNsYWlyLm9yZy8iLCJwdWJsaXNoZXIiOiJHb29nbGUgQnVzaW5lc3MgUHJvZmlsZSIsInV0bVNvdXJjZSI6Imdvb2dsZV9idXNpbmVzc19wcm9maWxlIiwiY3RhVHlwZSI6IndlYnNpdGUiLCJjdXN0b21lckNvZGUiOiJzdGNsYWlyIiwibWFya2V0YWJsZUxvY2F0aW9uSWQiOiJMT0MwMDAwMTgxNTY3In0=",
+    "phoneNumber": "(412) 942-4000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkM63YzmiOMo2DmL6zVcdp1OoVBfPAvWwe8VK3waT5Ee8b0imU6aMw_Z7GHI1Vy635DbNaAsbnYVMPOM-3IkLKAmeqt6lBnHH1KwpD4LauCuUjghbz3Xl4kYxjwf_qPGqbS_2HTTvP4Vzq8",
+    "cid": "3867219038858368232",
+    "fid": "0x8834f78f95d34e6f:0x35ab1f39f7c7d4e8",
+    "placeId": "ChIJb07TlY_3NIgR6NTH9zkfqzU"
+}

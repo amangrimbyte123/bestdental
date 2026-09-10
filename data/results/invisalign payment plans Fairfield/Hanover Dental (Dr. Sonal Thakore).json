@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Hanover Dental (Dr. Sonal Thakore)",
+    "address": "135 NJ-10, Whippany, NJ 07981",
+    "latitude": 40.8148056,
+    "longitude": -74.3992315,
+    "rating": 4.5,
+    "ratingCount": 33,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://fairfieldnjdentist.com/",
+    "phoneNumber": "(973) 396-8808",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–4 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "http://dental4.me/fairfielddentalcenter"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJZlP780KfhzJXCdIOOf0zExNpPirGWdk_z0lCjVPNj9QUcmIwM4kHLk1eqqIMX75beZc_w3JAnGyco2rIjPdF3IotStaaKbnfCqutp6X2y5_M_Bw3BRW5y_Vj20n7q45E50DbRQ",
+    "cid": "8104811731661221822",
+    "fid": "0x89c3a9583e1057f3:0x707a13542d15efbe",
+    "placeId": "ChIJ81cQPlipw4kRvu8VLVQTenA"
+}

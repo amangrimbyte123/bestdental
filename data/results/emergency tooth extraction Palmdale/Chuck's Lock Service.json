@@ -1,0 +1,27 @@
+{
+    "position": 11,
+    "title": "Chuck's Lock Service",
+    "latitude": 40.296741499999996,
+    "longitude": -76.6582274,
+    "rating": 4.6,
+    "ratingCount": 11,
+    "type": "Emergency locksmith service",
+    "types": [
+        "Emergency locksmith service",
+        "Service establishment"
+    ],
+    "website": "https://www.chuckslock.com/",
+    "phoneNumber": "(717) 533-5625",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "12486501562882844885",
+    "fid": "0x6161f33a570166c5:0xad48f703defde8d5",
+    "placeId": "ChIJxWYBVzrzYWER1ej93gP3SK0"
+}

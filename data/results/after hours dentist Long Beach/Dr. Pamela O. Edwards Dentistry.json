@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Dr. Pamela O. Edwards Dentistry",
+    "address": "116 Cove Ave Box 3849, Gulf Shores, AL 36542",
+    "latitude": 30.269131599999998,
+    "longitude": -87.68949549999999,
+    "rating": 4.9,
+    "ratingCount": 248,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Endodontist",
+        "Medical clinic",
+        "Medical supply store",
+        "Periodontist",
+        "Teeth whitening service",
+        "Walk-in clinic"
+    ],
+    "website": "https://www.drpamelaedwardsdentistry.com/",
+    "phoneNumber": "(251) 500-1025",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "9 AM–12:30 PM",
+        "Sunday": "9 AM–12:30 PM",
+        "Monday": "7 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngcEW8TYclK2iE6LMYNjTUQhTGGALYuzRpOXw9NII_zqZ8N_FIXg_AcrS2M_SMaWc1CGYjURAhFm3aTqdvDmFVQjCfOm3_7wnrLP_41b0XPll1w1DhCP35Dt8_dr2eko9h4AQ1Qg",
+    "cid": "16512603698998082909",
+    "fid": "0x889a04cfa3aba8ab:0xe5288d93a394fd5d",
+    "placeId": "ChIJq6iro88EmogRXf2Uo5ONKOU"
+}

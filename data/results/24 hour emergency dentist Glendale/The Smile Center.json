@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "The Smile Center",
+    "address": "1209 N Fraser St, Georgetown, SC 29440",
+    "latitude": 33.3908407,
+    "longitude": -79.2894637,
+    "rating": 2.4,
+    "ratingCount": 12,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider"
+    ],
+    "website": "http://thesmile.center/",
+    "phoneNumber": "(843) 492-5026",
+    "openingHours": {
+        "Tuesday": "8:30 AM–1 PM, 2–5 PM",
+        "Wednesday": "8:30 AM–1 PM, 2–5 PM",
+        "Thursday": "8:30 AM–1 PM, 2–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/ac4ee1a7-1c54-4015-8bee-b8412e01902e/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=X7payG0vH4qDseBfn8FMjQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=351.178&pitch=0&thumbfov=100",
+    "cid": "20140084372522167",
+    "fid": "0x89002c76368767d3:0x478d4ccec544b7",
+    "placeId": "ChIJ02eHNnYsAIkRt0TFzkyNRwA"
+}

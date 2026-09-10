@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Lowenstein Jeffrey DDS",
+    "address": "326 Union Ave, Framingham, MA 01702",
+    "latitude": 42.287226499999996,
+    "longitude": -71.423686,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.ljlortho.com/",
+    "phoneNumber": "(508) 875-3800",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "8 AM–5 PM",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=oVm6KU6wM63l632VQJxQvg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=123.14002&pitch=0&thumbfov=100",
+    "cid": "7013724722853786652",
+    "fid": "0x89e3884e9c6c5765:0x6155c179a213341c",
+    "placeId": "ChIJZVdsnE6I44kRHDQTonnBVWE"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Fellow Orthodontist",
+    "address": "49 E 18th St, New York, NY 10003",
+    "latitude": 40.7375877,
+    "longitude": -73.989184,
+    "rating": 5,
+    "ratingCount": 251,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://felloworthodontist.com/",
+    "phoneNumber": "(917) 451-2999",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.felloworthodontist.com/book"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3M6RsoheNYXvR5poxgb27qQc5HX95GcuhQLcizajTjiuxU5HNxgiVqfSvO1mKiB4CXlPy5_d76crddOh_zzxfETaS9hnWnwL3CRHC-Yzyph9iS51oqroajXKenmqYU7R32nWrIg",
+    "cid": "6660963118548378182",
+    "fid": "0x89c2590e3a5e7f0d:0x5c707eaa3f0de246",
+    "placeId": "ChIJDX9eOg5ZwokRRuINP6p-cFw"
+}

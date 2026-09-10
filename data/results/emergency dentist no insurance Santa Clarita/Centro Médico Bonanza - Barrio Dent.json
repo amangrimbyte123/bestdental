@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Centro Médico Bonanza - Barrio Dent",
+    "address": "11501, San José, San Pedro, Costa Rica",
+    "latitude": 9.9333168,
+    "longitude": -84.0594764,
+    "rating": 4.2,
+    "ratingCount": 103,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical Center",
+        "Gynecologist",
+        "Laboratory",
+        "Optician",
+        "Orthodontist",
+        "Pharmacy",
+        "Physical therapy clinic",
+        "Psychologist",
+        "Radiologist"
+    ],
+    "website": "https://centrosmedicosbonanzacr.com/",
+    "phoneNumber": "+506 4000 3271",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlb7_z_Rf8DoK8wmfc78r_HpAxCPiKDwnnX6QPxxYrw15PaRPs155O6C6agqOgjOQ1kg-3AY8dWCk2TlyNVM7wPPqy08F5gXUVOcBJROhG0XtRt1w9zKtnpZg7_N6O3s5hl4lIW5ZJSB-DW",
+    "cid": "14637938334175626852",
+    "fid": "0x8fa0e3a984fe250b:0xcb24675c1c9c8664",
+    "placeId": "ChIJCyX-hKnjoI8RZIacHFxnJMs"
+}

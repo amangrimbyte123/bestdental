@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "2802 W Kingshighway, Paragould, AR 72450",
+    "latitude": 36.0579417,
+    "longitude": -90.5214536,
+    "rating": 4.1,
+    "ratingCount": 3786,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/36-paragould-ar/?veh=seo_loc",
+    "phoneNumber": "(870) 236-9707",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU-CbXyeK4SeO6YRDYwBmOASolMstpK67rTMYV3P7RmvlUuvAgMl7eIPJl6_ORIGcJByzeDwBZhDBeQHTu0fimDE5adgAmBD0XC0SvdBvvMDoiAhipzK472dk5sscdMQpG_8LK",
+    "cid": "2984958924498154246",
+    "fid": "0x87d67b63c96b2e3f:0x296cb453abd83306",
+    "placeId": "ChIJPy5ryWN71ocRBjPYq1O0bCk"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "DiBartola Dental",
+    "address": "3249 Washington Pike Ste 1107, Bridgeville, PA 15017",
+    "latitude": 40.3399406,
+    "longitude": -80.11987169999999,
+    "rating": 4.5,
+    "ratingCount": 691,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.dentistbridgevillepa.com/",
+    "phoneNumber": "(412) 221-9440",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentistbridgevillepa.com/connect-with-us",
+        "https://book.modento.io/dibartola-dental-rp-pllc/g/google-schedule-link?rwg_token=AE37R_iXK4cMOsXBm3OUSsos8palpslpnmy2Q9d1YhuLx4MeIYIVIxuSGKDDmnrTaGTjrkKXSrbpJktVU76YFbZYfIMrWlzPKg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGLZT9oO9STm983-1EgSaRBFHL3tlQbjZ4XX7RRr8PqXgYi4f3GAu_2Ydkkd_w2ig61Jd6nVNsG9yKmsBoIt410SecJZVi7EoTffYfzpI5gF_Ktrs2WIt7tvLWpC0W4ck-4qPKgg",
+    "cid": "7809715625423468246",
+    "fid": "0x883457c9db1d983d:0x6c61aefbd22ef6d6",
+    "placeId": "ChIJPZgd28lXNIgR1vYu0vuuYWw"
+}

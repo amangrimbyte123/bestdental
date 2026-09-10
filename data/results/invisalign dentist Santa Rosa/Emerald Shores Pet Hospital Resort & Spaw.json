@@ -1,0 +1,30 @@
+{
+    "position": 18,
+    "title": "Emerald Shores Pet Hospital Resort & Spaw",
+    "address": "4925 US-98, Santa Rosa Beach, FL 32459",
+    "latitude": 30.3735882,
+    "longitude": -86.25980469999999,
+    "rating": 3.8,
+    "ratingCount": 124,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital"
+    ],
+    "website": "https://www.emeraldshorespethospital.com/",
+    "phoneNumber": "(850) 622-0988",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.emeraldshorespethospital.com/appointment"
+    ],
+    "cid": "3703265032202870979",
+    "fid": "0x889158a9c7a9b8ed:0x3364a3ed1193e0c3",
+    "placeId": "ChIJ7bipx6lYkYgRw-CTEe2jZDM"
+}

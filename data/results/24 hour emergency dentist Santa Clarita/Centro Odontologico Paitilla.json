@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Centro Odontologico Paitilla",
+    "address": "Av Balboa y Calle 53 Centro Especializado Paitilla, Panamá, Panama",
+    "latitude": 8.977910699999999,
+    "longitude": -79.5182763,
+    "rating": 5,
+    "ratingCount": 479,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://centroodontologicopaitilla.com/",
+    "phoneNumber": "+507 269-4693",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl83l_5rEL8CtrczUblrUa_NZPD0ze53OMggoncx51W3eMuFjCJ6GMGxtNVNJBO3Rvygb6tOhHb-VDk7WSAEFB11_H48mJHK1xOBuE1VmpSxuS2kRWEDq6K6fAA32y8UN0niPv7xXfnjuVG",
+    "cid": "2521351910332663247",
+    "fid": "0x8faca8e17526a81b:0x22fda434292185cf",
+    "placeId": "ChIJG6gmdeGorI8Rz4UhKTSk_SI"
+}

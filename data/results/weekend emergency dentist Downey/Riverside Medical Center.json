@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "Riverside Medical Center",
+    "address": "375 N Wall St, Kankakee, IL 60901, United States",
+    "latitude": 41.1240078,
+    "longitude": -87.88308049999999,
+    "rating": 2.9,
+    "ratingCount": 332,
+    "type": "Medical centre",
+    "types": [
+        "Medical centre",
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "https://www.riversidehealthcare.org/location/riverside-medical-center",
+    "phoneNumber": "+1 815-933-1671",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUSRN2FsAenlPrXELWBWPtMnurTaZ6TL1-Eo7aVfUK7pfvgH9hPBBuKWtRAW4si6mtf7jI9ZWQSBmCMYYhoxUYUsDzi5mM_HqaT4fr6k8X_3pWvuBnBXQBR2gO9-yPkSZBe6UUkQ",
+    "cid": "14554823044703188922",
+    "fid": "0x880ddd16ddb9d305:0xc9fd1e71c433f7ba",
+    "placeId": "ChIJBdO53RbdDYgRuvczxHEe_ck"
+}

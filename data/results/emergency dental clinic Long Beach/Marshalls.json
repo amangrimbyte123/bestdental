@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "Marshalls",
+    "address": "350 Washington St, Boston, MA 02108",
+    "latitude": 42.3565003,
+    "longitude": -71.0588994,
+    "rating": 4.3,
+    "ratingCount": 2036,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Children's clothing store",
+        "Clothing store",
+        "Luggage store",
+        "Men's clothing store",
+        "Swimwear store",
+        "T-shirt store",
+        "Women's clothing store"
+    ],
+    "website": "https://www.marshalls.com/",
+    "phoneNumber": "(617) 338-6205",
+    "description": "Retail chain offering brand-name clothing, accessories, shoes & housewares.",
+    "openingHours": {
+        "Tuesday": "9:30 AM–9 PM",
+        "Wednesday": "9:30 AM–9 PM",
+        "Thursday": "9:30 AM–9 PM",
+        "Friday": "9:30 AM–9 PM",
+        "Saturday": "9:30 AM–9 PM",
+        "Sunday": "9:30 AM–9 PM",
+        "Monday": "9:30 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl51_Zo7DfLi0suPOqKi9_AJjaUzKmloDHx0Nu6CGnp9_iIDQ9Ad5rPgq690ST3c6tX40NvSmlTPvSfMLM4tdjzMvHssZS8JtXgQlCkJsSx034crjgehGtjhNrfEjMpEK6w7q3Uiw",
+    "cid": "1412083587398760137",
+    "fid": "0x89e3708370927693:0x1398ba8a8c0ff6c9",
+    "placeId": "ChIJk3aScINw44kRyfYPjIq6mBM"
+}

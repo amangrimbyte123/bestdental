@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "1450 E Main St, Carbondale, IL 62901",
+    "latitude": 37.7385808,
+    "longitude": -89.1869681,
+    "rating": 3.9,
+    "ratingCount": 3604,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/196-carbondale-il/?veh=seo_loc",
+    "phoneNumber": "(618) 457-2033",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFYC01ceTw-y579BXM1ndos9xlaezesf9BECh7VYChsNvEzWjCKPGKH3QVCRRAd-nPE54VUXL86zw7uBwACCM0Qwg8PrKmXK72vLGNz92i_YWzulYdsTDK7eWsVg7ggWiILQ-Y",
+    "cid": "5139804196333678062",
+    "fid": "0x88771146a704feed:0x475440af4987edee",
+    "placeId": "ChIJ7f4Ep0YRd4gR7u2HSa9AVEc"
+}

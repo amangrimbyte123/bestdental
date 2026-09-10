@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "2720 Watson Blvd, Warner Robins, GA 31093",
+    "latitude": 32.6214516,
+    "longitude": -83.6730726,
+    "rating": 3.9,
+    "ratingCount": 5534,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1367-warner-robins-ga/?veh=seo_loc",
+    "phoneNumber": "(478) 953-7070",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHzwCUBOQoFCq8Jdjh6OhFeTs8_l63Cs-UE2RIs-7mSxqhJjmd9JoLfD2rYSyNlw63QV14YWVw-uk-91ONeSRK8ZNTOHS6a197yGmoYgzRLJE6gQ-MjKaw7fytRf5_R0qjqHXq",
+    "cid": "2200087374344310435",
+    "fid": "0x88f3e1338a47140d:0x1e8847cf769d4ea3",
+    "placeId": "ChIJDRRHijPh84gRo06dds9HiB4"
+}

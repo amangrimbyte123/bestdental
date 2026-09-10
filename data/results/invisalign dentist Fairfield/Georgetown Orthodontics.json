@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Georgetown Orthodontics",
+    "address": "73 Redding Rd, Georgetown, CT 06829",
+    "latitude": 41.259893999999996,
+    "longitude": -73.42770999999999,
+    "rating": 4.9,
+    "ratingCount": 177,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://www.georgetownorthodontics.com/",
+    "phoneNumber": "(203) 295-7151",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/georgetown-orthodontics-129188?LocIdent=312856&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_K0YvShKLE0KM3jj9hcLC1R-lo_G1pFEdOO70WgzxPnnp8_tx-entity&rwg_token=AE37R_gl1BtoaxrVioJpBQKKPWSoSxnh_3cr4I28hRyGVB71jtQGBAcCfAQhj1u5SuIMmkzZZ7c4RL0VL0aWYlO-EbHOqR37ug%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMfiLSImy8e3g246n80T2CLzUSueEU5QKCRMD4-KMlMJIMv0V_pHaEeTfoZjQt68zUQsxn6dMwGVnHimnZCWm7qdw9qV2PCdTmUGEtKFELwVU1yIjw_43pc5XgX9NTGMDjiDIuk1guWGU",
+    "cid": "11331104108156387378",
+    "fid": "0x89e80228ce73560b:0x9d402b26cfa18032",
+    "placeId": "ChIJC1ZzzigC6IkRMoChzyYrQJ0"
+}

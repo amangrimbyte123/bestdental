@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "3221 N Monroe St, Tallahassee, FL 32303",
+    "latitude": 30.488761,
+    "longitude": -84.31813559999999,
+    "rating": 3.9,
+    "ratingCount": 4533,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4427-tallahassee-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 562-8383",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIvoY6yOpkosIRIPVJrwggm-rpp7wkPOknfYYyjnKykjbzrOSy2sQZGj5K9Ia61u-qXtFkvozZ6pyjFbOrpQ7PzbW1x4ecHgDuU2q--VE74ALnJa4R-s7TgzyYQTLBjay-0BUJ",
+    "cid": "608355117963571846",
+    "fid": "0x88ecf42e62ca61a3:0x8714fc1af827286",
+    "placeId": "ChIJo2HKYi707IgRhnKCr8FPcQg"
+}

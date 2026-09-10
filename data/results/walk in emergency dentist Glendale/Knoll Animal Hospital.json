@@ -1,0 +1,32 @@
+{
+    "position": 18,
+    "title": "Knoll Animal Hospital",
+    "address": "465 Gundersen Dr, Carol Stream, IL 60188",
+    "latitude": 41.8950245,
+    "longitude": -88.10443529999999,
+    "rating": 4.7,
+    "ratingCount": 308,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "http://knollanimalhospital.com/",
+    "phoneNumber": "(630) 668-1748",
+    "openingHours": {
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "7:30 AM–8 PM",
+        "Thursday": "7:30 AM–8 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.knollanimalhospital.com/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm8wpUYH5jNd-JUOy3mlJMiioJUA9g5UmNbSki4Vjnj4Vg3dyQgbB_IilD3x-_zbn8IrAVprW1xLyK1C4ehxEL-f2HoxjeJCtJ72jHTqNqbsgFxZJhTCQmiJnshJ_TSV4hMcMNY",
+    "cid": "908171903379874800",
+    "fid": "0x880e54b1bc0f9f9b:0xc9a7988cff2a3f0",
+    "placeId": "ChIJm58PvLFUDogR8KPyz4h5mgw"
+}

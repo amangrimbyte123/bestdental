@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Walmart Supercenter",
+    "address": "4115 E Lincolnway, Sterling, IL 61081",
+    "latitude": 41.8154164,
+    "longitude": -89.6449169,
+    "rating": 3.9,
+    "ratingCount": 2155,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/891-sterling-il/?veh=seo_loc",
+    "phoneNumber": "(815) 626-7200",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnS65Tc781KKIBtnT9LCT9sNA85SIoSNsrval3tfviYrcpR0GC2iclBDo7xTNWevrfIK5C6VD7-eUw9E7dWekd0q2cslet4k_CdAhvM1Vz2oeoRitDfzZt3_03WmNXDwUPmPrsEzQ",
+    "cid": "3794036491577049139",
+    "fid": "0x8809b6ea23e702f1:0x34a720166151c033",
+    "placeId": "ChIJ8QLnI-q2CYgRM8BRYRYgpzQ"
+}

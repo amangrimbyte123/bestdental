@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Mills & Shannon Dentistry",
+    "address": "3533 Keagy Rd, Salem, VA 24153",
+    "latitude": 37.2629528,
+    "longitude": -80.02597449999999,
+    "rating": 4.8,
+    "ratingCount": 221,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://millsandshannon.com/",
+    "phoneNumber": "(540) 989-5700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmM7SW0YOaIA8IvdREtbFQ9njDJ7qA_KkPYDOdk1kEU7bPWe79awGZjJC8CNf07g6i7tHmgKvriUGlq_SRENcxmd6CT7-gMNU6qqMKwWoOB_GD9vE5VY_szwLssGsMQ1V333yES",
+    "cid": "9415418199194304969",
+    "fid": "0x884d0b9e80d80127:0x82aa48f796b981c9",
+    "placeId": "ChIJJwHYgJ4LTYgRyYG5lvdIqoI"
+}

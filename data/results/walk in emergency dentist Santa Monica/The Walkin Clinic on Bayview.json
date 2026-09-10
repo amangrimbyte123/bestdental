@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "The Walkin Clinic on Bayview",
+    "address": "9019 Bayview Ave #8, Richmond Hill, ON L4B 3M6, Canada",
+    "latitude": 43.8515514,
+    "longitude": -79.4081917,
+    "rating": 2.8,
+    "ratingCount": 74,
+    "type": "Walk-in clinic",
+    "types": [
+        "Walk-in clinic"
+    ],
+    "website": "https://www.bayviewwalkin.com/",
+    "phoneNumber": "+1 905-886-9660",
+    "openingHours": {
+        "Tuesday": "10 AM–2 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmRc2JHa5MdfXKZGFoy9yDpR-nrY13yLOcHMU6nvPBlWlLnRebhG6nHI2CjlZtRxBF29E1BA3tLZ9KU_aWQ6NDdsiDivTHNFjEEBrUY1EwE_iVeGmzEZ5XQqwXjIFOcJTVC4PHC",
+    "cid": "7699689769293859785",
+    "fid": "0x882b2b14a13db5a9:0x6adacb0ceb784bc9",
+    "placeId": "ChIJqbU9oRQrK4gRyUt46wzL2mo"
+}

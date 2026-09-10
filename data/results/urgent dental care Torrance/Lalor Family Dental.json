@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Lalor Family Dental",
+    "address": "1216 Front St, Binghamton, NY 13905",
+    "latitude": 42.1541249,
+    "longitude": -75.89647409999999,
+    "rating": 4.9,
+    "ratingCount": 1661,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://lalordental.com/",
+    "phoneNumber": "(607) 217-5581",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/lalorbgm?rwg_token=AE37R_gkfW2hKfwOy2znKdZQUrlKd3lJlePpFPqdekxEKK3nVydMupbKM87Fz7DMbMO5dLVHkvRwX6vI-IT8uXf9OUAgmR4obw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlY_12qRj-b_r-3i1Ks1z6eTnrZO3K2Mfp_CGlx1npnZxgBCupM66QwB_kMhATnvL4YoRL4UKScRcFdM7V7WwK4cbMlMj-tzUcqLp4ZBs4ky7v8nuWNgPHCDgKU3zI8dVOVVHpB",
+    "cid": "4737292279237359971",
+    "fid": "0x89dafaa8f2d014af:0x41be3e3a8d24b963",
+    "placeId": "ChIJrxTQ8qj62okRY7kkjTo-vkE"
+}

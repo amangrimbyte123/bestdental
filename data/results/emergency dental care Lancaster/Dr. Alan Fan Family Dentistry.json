@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Dr. Alan Fan Family Dentistry",
+    "address": "727 Old Lancaster Rd, Bryn Mawr, PA 19010",
+    "latitude": 40.0191953,
+    "longitude": -75.317888,
+    "rating": 4.8,
+    "ratingCount": 240,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.drfanfamilydentistry.com/",
+    "phoneNumber": "(610) 525-6700",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/dr-fan-family-dentistry?lid=113285&rwg_token=AE37R_hSQiCojeH5LaMiMYvIiaCeuM63nb7Y0iWfjpg73Lr-VLSrLAAMG5-qkpLM3Y6TqOqY1NMmwKTHfMEOGTjwiMhCZmkNYw%3D%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QniP40_lRCdL5UuM3BBHsA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=4.424363&pitch=0&thumbfov=100",
+    "cid": "9442330448827503399",
+    "fid": "0x89c6c07554b34fb3:0x8309e583fe37d327",
+    "placeId": "ChIJs0-zVHXAxokRJ9M3_oPlCYM"
+}

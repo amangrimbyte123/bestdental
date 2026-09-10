@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Lakeville Orthodontics",
+    "address": "18341 Orchard Trail, Lakeville, MN 55044",
+    "latitude": 44.683503099999996,
+    "longitude": -93.2881091,
+    "rating": 4.9,
+    "ratingCount": 212,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.lakevilleorthodontics.com/",
+    "phoneNumber": "(952) 435-4000",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.lakevilleorthodontics.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkT1AK4myv-z_OuKgwhpC9GhTcUJ7mw35-4OdNr3HSZwMSPQfrlPntHRQWurxHyBok6JZU-7ChJgu8c1YCRyMn_z85Int1z99v6hf1yOyfWr33UlBDwNZBH_1vNQOqtnB-vhyzQxjn5GCN_",
+    "cid": "14060205008158770616",
+    "fid": "0x87f6384fd19086c5:0xc31fe1f5f478c5b8",
+    "placeId": "ChIJxYaQ0U849ocRuMV49PXhH8M"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 14,
+    "title": "Chicago Police Department",
+    "address": "3420 W 63rd St, Chicago, IL 60629",
+    "latitude": 41.7791634,
+    "longitude": -87.7088776,
+    "type": "Police department",
+    "types": [
+        "Police department"
+    ],
+    "website": "https://home.chicagopolice.org/",
+    "phoneNumber": "(312) 747-8730",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksBDBeEGWPBhQA-8LoSZaSJKt9pyTX3JjCGpsLypS95MXx7TuIQD_oEvnJAmbrU7nHdQHTWby3RR1ybpn2HFjfK5-GKp82WP1gAvYUK_Gx3L51o3bVofAlbx_mjR-el7sOBMtyhw",
+    "cid": "14804190202305272093",
+    "fid": "0x880e31cd6af54d53:0xcd730c8d93b9591d",
+    "placeId": "ChIJU031as0xDogRHVm5k40Mc80"
+}

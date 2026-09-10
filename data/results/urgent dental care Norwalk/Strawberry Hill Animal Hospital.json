@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Strawberry Hill Animal Hospital",
+    "address": "350 Westport Ave, Norwalk, CT 06851",
+    "latitude": 41.1254449,
+    "longitude": -73.3922461,
+    "rating": 4.9,
+    "ratingCount": 114,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "http://strawberryhillanimalhospital.com/",
+    "phoneNumber": "(203) 847-5875",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkk_-KY72hXwhqtGuzsct6CV30mEo8-A4cEddGOdO1wv0IvMRW1UQww-1q09zbyfmY8Jo6UKeqAi8TPXPyWexC3NhR1DrA8-OHtrPojtNeVnvYTTwXPaMpH9UE2CPsdB0GeKPjk",
+    "cid": "9137352493115067483",
+    "fid": "0x89e81c6a4f986eff:0x7ece65ae43a74c5b",
+    "placeId": "ChIJ_26YT2oc6IkRW0ynQ65lzn4"
+}

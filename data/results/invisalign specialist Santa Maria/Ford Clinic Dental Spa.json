@@ -1,0 +1,36 @@
+{
+    "position": 9,
+    "title": "Ford Clinic Dental Spa",
+    "address": "Calle 53 Este Edificio Royal Center, Torre A, Piso 10, Panama",
+    "latitude": 8.978331599999999,
+    "longitude": -79.5187871,
+    "rating": 4.8,
+    "ratingCount": 82,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://www.clinicaford.com/",
+    "phoneNumber": "+507 223-4742",
+    "openingHours": {
+        "Tuesday": "8 AM–12:30 PM, 1:30–5:30 PM",
+        "Wednesday": "8 AM–12:30 PM, 1:30–5:30 PM",
+        "Thursday": "8 AM–12:30 PM, 1:30–5:30 PM",
+        "Friday": "8 AM–12:30 PM, 1:30–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12:30 PM, 1:30–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.clinicaford.com/contacto/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmW7zb6sXafZg5Z6Q-smvZ-5iddwmX0Nv5wqCx_DCveVO7YVM_13UZEmpnW8j4-F99fRuy0dtQl3bnhhoKnae87Bb47ZTkTqDw_4XHcfI-SEGV5Hr6LHpU7hFpjCp3-",
+    "cid": "4706309748866501125",
+    "fid": "0x8faca8e1732b1c4b:0x41502bc810254a05",
+    "placeId": "ChIJSxwrc-GorI8RBUolEMgrUEE"
+}

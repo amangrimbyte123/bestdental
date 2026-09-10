@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "Dental Solutions",
+    "address": "148 East Ave #1C, Norwalk, CT 06851",
+    "latitude": 41.1103575,
+    "longitude": -73.4094114,
+    "rating": 4.9,
+    "ratingCount": 389,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentalsolutionsct.com/",
+    "phoneNumber": "(203) 939-9666",
+    "openingHours": {
+        "Tuesday": "9 AM–7:30 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://form.123formbuilder.com/6404831/booking-form"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxm76RrwYjPb3Lyr327LHCF5HJ3nK1ozyqhKUN0cZJZlTw2O-30d9MRTzEhMhQGXprfKV2mT3N9egqegHvXGWRHKTqIK-d1z4ut9KoQRwa9RohxQeTSKfotknaPwCFXpV89yg50A",
+    "cid": "10228770801242883563",
+    "fid": "0x89e81c2ed45171cf:0x8df3e4d970f845eb",
+    "placeId": "ChIJz3FR1C4c6IkR60X4cNnk840"
+}

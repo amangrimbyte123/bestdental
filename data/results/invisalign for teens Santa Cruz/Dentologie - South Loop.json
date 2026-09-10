@@ -1,0 +1,39 @@
+{
+    "position": 4,
+    "title": "Dentologie - South Loop",
+    "address": "1259 S Wabash Ave, Chicago, IL 60605",
+    "latitude": 41.865847099999996,
+    "longitude": -87.62557749999999,
+    "rating": 4.4,
+    "ratingCount": 695,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentologie.com/locations/chicago/south-loop",
+    "phoneNumber": "(312) 846-6752",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://booking.dentologie.com/booking"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWno3P6sB6HwXjgNVn5A6uIStz8p81ChMk9YuRzlPHdJx7fX9CbDobMeq-H_Pu_RYuDYKq_jRJ2qGWNBG9ulQyVwvMBEmGp6wSCB8-EAXrRmZ5QmPUvtzggVVsTVI4GuZ7pVgqY3",
+    "cid": "2974338127885326058",
+    "fid": "0x880e2c9b305bc1e3:0x2946f8c4c28156ea",
+    "placeId": "ChIJ48FbMJssDogR6laBwsT4Rik"
+}

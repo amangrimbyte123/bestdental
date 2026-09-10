@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "G120 Morganton Heights Blvd, Morganton, NC 28655",
+    "latitude": 35.727237699999996,
+    "longitude": -81.7047195,
+    "rating": 4,
+    "ratingCount": 3881,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1060-morganton-nc/?veh=seo_loc",
+    "phoneNumber": "(828) 433-7696",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0Zvx9tcZoARMqDt0IbpkSajqgkl22KbMjL4hRWruQQu3csIaz9stXHuRu4JtL2uguK9VEGH7IQ6o4is0qSNR6vbZCczAVAG2DNHnC1ZPmG--r6OjTKYJ4aXQ0S8MyPqP5cGn4",
+    "cid": "6514526624849340387",
+    "fid": "0x8850ce007c267531:0x5a683f7329f827e3",
+    "placeId": "ChIJMXUmfADOUIgR4yf4KXM_aFo"
+}

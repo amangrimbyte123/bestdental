@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Family Dental Care",
+    "address": "501 Park Ave, Indianola, MS 38751",
+    "latitude": 33.4570103,
+    "longitude": -90.6439178,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://familydentalindianola.com/",
+    "phoneNumber": "(662) 887-1272",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=eXIvK-FhZI2Hmdylv3hdfA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=251.38007&pitch=0&thumbfov=100",
+    "cid": "8745428976985999412",
+    "fid": "0x862bb59f319ea7bb:0x795e0151bda88834",
+    "placeId": "ChIJu6eeMZ-1K4YRNIiovVEBXnk"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Shippan Dental Center",
+    "address": "587 Elm St, Stamford, CT 06902",
+    "latitude": 41.0482083,
+    "longitude": -73.5253393,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "phoneNumber": "(203) 658-8797",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fotKZf4moyINRNzRzOa-Nw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=188.24532&pitch=0&thumbfov=100",
+    "cid": "3346331989763007766",
+    "fid": "0x89c2a1da0145e48b:0x2e708f370e59a516",
+    "placeId": "ChIJi-RFAdqhwokRFqVZDjePcC4"
+}

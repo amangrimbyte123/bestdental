@@ -1,0 +1,31 @@
+{
+    "position": 20,
+    "title": "Hickman Orthodontics",
+    "address": "4747 Tylersville Rd, Liberty Township, OH 45011",
+    "latitude": 39.3616294,
+    "longitude": -84.4616775,
+    "rating": 4.7,
+    "ratingCount": 21,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://hickmanortho.com/",
+    "phoneNumber": "(513) 874-0200",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hickmanortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=L707w3lQqPTTOu_eFd5yPw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=130.15341&pitch=0&thumbfov=100",
+    "cid": "5531990688620737550",
+    "fid": "0x8840f86fbc663631:0x4cc59438b801f40e",
+    "placeId": "ChIJMTZmvG_4QIgRDvQBuDiUxUw"
+}

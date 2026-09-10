@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Sonoma Dental Group",
+    "address": "2425 Owen Rd # A, Fenton, MI 48430",
+    "latitude": 42.789460399999996,
+    "longitude": -83.7226117,
+    "rating": 4.8,
+    "ratingCount": 707,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Orthodontist"
+    ],
+    "website": "https://sonomadentalgroup.com/",
+    "phoneNumber": "(810) 629-7682",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://sonomadentalgroup.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVTAbrYsFnXXpsLECbw6SiNu2xZLrwd9rGvAjjGIWuMFQr7Qqh-s46p_vScErdaa2VEgNhYRzTHJJB6MF-JrwAgIimliDITQK567iPZ_PC-bXymvu6GvwUfPush-EBEyhPPw9k",
+    "cid": "8489407579663201717",
+    "fid": "0x882365b581016f3f:0x75d06f37035575b5",
+    "placeId": "ChIJP28BgbVlI4gRtXVVAzdv0HU"
+}

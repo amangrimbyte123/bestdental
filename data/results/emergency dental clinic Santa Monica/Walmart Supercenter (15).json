@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "3850 E Independence Blvd, Charlotte, NC 28205",
+    "latitude": 35.1992961,
+    "longitude": -80.7766882,
+    "rating": 3.9,
+    "ratingCount": 7293,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1666-charlotte-nc/?veh=seo_loc",
+    "phoneNumber": "(704) 535-3708",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmza_5Chr5RBUG7XMjP-Z0TspuI63w1FQ10MQTYJdbrQwoyXf09OYVjugdwtl7tuiOYYnCoCH1iEcYEI-JkwAulBK-jx5NCyhj2-0tBQ5M2GAtFI0NKC1cxgjj6SaDMMxlX7bP2lljshuxO",
+    "cid": "1318675723632911923",
+    "fid": "0x885420213d4ae5dd:0x124ce09581122633",
+    "placeId": "ChIJ3eVKPSEgVIgRMyYSgZXgTBI"
+}

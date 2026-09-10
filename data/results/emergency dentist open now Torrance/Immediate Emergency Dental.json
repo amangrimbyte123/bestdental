@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Immediate Emergency Dental",
+    "address": "6729 S Throop St, Chicago, IL 60636",
+    "latitude": 41.7714418,
+    "longitude": -87.656466,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(877) 764-9152",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzZ5AzwynF6FxxfHa1mKmo32GZ4XPtV-TZupYDzHyHv6B_rQkpa_b-pYQZB3j4zxXxhWfnNFQsGkbGnwW-KeqUJHvY6WUvCkLOVK9na8Kpw5bHB0p32FlMVdYJAswPXAwNPA8Z2GsOqxxt",
+    "cid": "17668879098270203188",
+    "fid": "0x880e2fe0cd855815:0xf53477ed17b83d34",
+    "placeId": "ChIJFViFzeAvDogRND24F-13NPU"
+}

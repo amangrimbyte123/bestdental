@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Dr. John F. Monacell, DDS",
+    "address": "1343 E Williamsburg Rd, Sandston, VA 23150",
+    "latitude": 37.5168438,
+    "longitude": -77.2906622,
+    "rating": 4.4,
+    "ratingCount": 7,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "(804) 737-6757",
+    "openingHours": {
+        "Tuesday": "8 AM–5 AM",
+        "Wednesday": "8 AM–5 AM",
+        "Thursday": "8 AM–5 AM",
+        "Friday": "8 AM–5 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 AM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NvoEkHINnOwPRNZGw82BIg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=204.4023&pitch=0&thumbfov=100",
+    "cid": "4326120735138275238",
+    "fid": "0x89b11b89608b4e3b:0x3c0977e3495e5fa6",
+    "placeId": "ChIJO06LYIkbsYkRpl9eSeN3CTw"
+}

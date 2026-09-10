@@ -1,0 +1,39 @@
+{
+    "position": 9,
+    "title": "Emerald Dental",
+    "address": "533 Main St, Wilmington, DE 19804",
+    "latitude": 39.711796299999996,
+    "longitude": -75.6505854,
+    "rating": 4.9,
+    "ratingCount": 884,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://emeralddentalde.com/",
+    "phoneNumber": "(302) 998-0500",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.emeralddentalde.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkq2DQm9zfbpwNL7IfBQ91kVBXFDtObSdoVhwlzMY8dGQppTXJdzfbHrd3B05VKf4KZO_GOnVtc4wnuYiBo_qjMHcjN2YayLIrQZpyF1aezVnfN0xifRgU_lBi9W4akpSxYGgQn",
+    "cid": "528211992188720433",
+    "fid": "0x89c701bb829f324b:0x754960220829531",
+    "placeId": "ChIJSzKfgrsBx4kRMZWCIAKWVAc"
+}

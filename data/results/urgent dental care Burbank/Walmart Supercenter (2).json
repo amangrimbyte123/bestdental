@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "7050 S Cicero Ave, Bedford Park, IL 60638",
+    "latitude": 41.765497499999995,
+    "longitude": -87.7454226,
+    "rating": 4.1,
+    "ratingCount": 8582,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1938-bedford-park-il/?veh=seo_loc",
+    "phoneNumber": "(708) 496-0230",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYke-UdPtVjsIgT3HrlaGRi9KR5n7tAUZW9CIwRW0NgHk4upjvZGyA2OMuGXA-Qi53QFEqU1QrZdmmtjgIOjWbfHmEsHx-z9JMN1u2PNwr2tSlbVzEyKAmTF9RflgycNjgdW-Zjg",
+    "cid": "4248999152279812077",
+    "fid": "0x880e30f1b2307e77:0x3af77a378292f7ed",
+    "placeId": "ChIJd34wsvEwDogR7feSgjd69zo"
+}

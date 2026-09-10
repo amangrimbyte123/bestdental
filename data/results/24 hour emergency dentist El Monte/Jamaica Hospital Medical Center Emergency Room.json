@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "Jamaica Hospital Medical Center Emergency Room",
+    "address": "Van Wyck Expy, Richmond Hill, NY 11418",
+    "latitude": 40.7004338,
+    "longitude": -73.8162629,
+    "rating": 2,
+    "ratingCount": 213,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital department"
+    ],
+    "website": "https://jamaicahospital.org/clinical-services/emergency-medicine/",
+    "phoneNumber": "(718) 206-6000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKz7OLjXQJYocZliiVptzGdk4VuHH_fEmI7APNNLA5GRClsSvB4n8mh-1b9hFaixKW6TpT0OQf3X2maoqJciobXf38dcYirLjrBi9OsSWTBu68lmS4uJIzLhc6om6kkH5_8O80",
+    "cid": "5542196998623720214",
+    "fid": "0x89c260c75c502f3f:0x4ce9d6ce7233f316",
+    "placeId": "ChIJPy9QXMdgwokRFvMzcs7W6Uw"
+}

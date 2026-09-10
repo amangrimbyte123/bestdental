@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Nymark Medical Centre",
+    "address": "4839 Leslie St, North York, ON M2J 2K8, Canada",
+    "latitude": 43.7792513,
+    "longitude": -79.3641135,
+    "rating": 2.8,
+    "ratingCount": 223,
+    "type": "Walk-in clinic",
+    "types": [
+        "Walk-in clinic",
+        "Medical clinic"
+    ],
+    "website": "https://nymarkmedicalcentre.ca/",
+    "phoneNumber": "+1 416-498-3600",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "10 AM–2 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWNg9eflUS-CGV9LpHtV4A6LaOJUMwxKTrkm6wmkO_Klh1Rs736sdbVcDu0zPg0z0BYXmxy7YQna6_SVwwZXu1k9HX7FY0j1U7Ifsy4-YeQKW4Zy6mY3WSbBZh6SzUp8lPo2DiAQ",
+    "cid": "10097612244404515035",
+    "fid": "0x89d4d2db2cdc1869:0x8c21ecd63b5db0db",
+    "placeId": "ChIJaRjcLNvS1IkR27BdO9bsIYw"
+}

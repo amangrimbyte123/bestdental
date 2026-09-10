@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Masri Orthodontics",
+    "address": "15230 Levan Rd Ste A, Livonia, MI 48154",
+    "latitude": 42.3958051,
+    "longitude": -83.4024063,
+    "rating": 4.9,
+    "ratingCount": 794,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://www.masriortho.com/",
+    "phoneNumber": "(734) 261-8860",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "9 AM–1:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.masriortho.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmS1J6lGgYtt5L1RnSg5ODYl6IWTC8vUrRYwis_puN5HAqN81YZaEJIGukx3N3aCI2lPmcdQFS6-FRdPE0olxvZr9_YrUfBvLvKt_s6Ci8h5N-xcJGRCQqbIhb8ummun2gF3FRF",
+    "cid": "6546182478002765132",
+    "fid": "0x8824b3d865069eb9:0x5ad8b647d43dbd4c",
+    "placeId": "ChIJuZ4GZdizJIgRTL091Ee22Fo"
+}

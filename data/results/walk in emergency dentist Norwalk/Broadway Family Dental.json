@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "Broadway Family Dental",
+    "address": "372 Stockton St, Brooklyn, NY 11206",
+    "latitude": 40.697423,
+    "longitude": -73.9369308,
+    "rating": 4.5,
+    "ratingCount": 433,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.broadwayfamilydentalpc.com/",
+    "phoneNumber": "(718) 455-4400",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.broadwayfamilydentalpc.com/contact/",
+        "https://www.patientsreach.io/schedule/e136cb30-13ef-11f1-b873-029f50a1a40f/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_h1sACcq7b1xbYrTKNmFaHqpnhOlvwZ1OzJsCn4glOu2Vsfbz_QVcMxI6NzTgsgfSjIdLCLx3BnOicJtzn91BGnmSEDbQ%3D%3D",
+        "https://www.patientsreach.com/schedule/e136cb30-13ef-11f1-b873-029f50a1a40f"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlD8_fZYKe1MKOSwsI1qv9V5I5Fkm3-v_O2mUNOet0Cq0NQbR1Y6Ai5kiRy0g9Hn2UI846R5AtZkIVSe28CJ3SpDbU2GhRXCoCaw2A0G8oYYu2BdUSaS9mUxLHYz25X6TpX0NP3",
+    "cid": "12902819342551375286",
+    "fid": "0x89c25c0c1fe18407:0xb31005d479d05db6",
+    "placeId": "ChIJB4ThHwxcwokRtl3QedQFELM"
+}

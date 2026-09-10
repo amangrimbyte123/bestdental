@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Beisiegel Orthodontics",
+    "address": "354 Mountain View Dr, Colchester, VT 05446",
+    "latitude": 44.509052,
+    "longitude": -73.18373,
+    "rating": 4.7,
+    "ratingCount": 27,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://mapleleaforthodontics.com/",
+    "phoneNumber": "(802) 658-4447",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "15138050647573911414",
+    "fid": "0x4cca7085e2aebbe5:0xd21528dbf083d776",
+    "placeId": "ChIJ5buu4oVwykwRdteD8NsoFdI"
+}

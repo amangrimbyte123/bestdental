@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Norwalk Animal Hospital",
+    "address": "330 Main Ave, Norwalk, CT 06851",
+    "latitude": 41.136944199999995,
+    "longitude": -73.4245426,
+    "rating": 4.6,
+    "ratingCount": 196,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.norwalkanimalhospital.com/",
+    "phoneNumber": "(203) 847-7757",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYCpTTLxe_IYVfZNiFlnK-5NYBb4QO9NIzTu6uTYtXFd-6fCC-oQh5bxGNy1WE0wpEA4CIIi_yJm0kMdoybdnZ0va3chlgCYFlbAY-m5jJgX-cGUfHQsDarEcS-lOH30f1dlCn3sAwCtA",
+    "cid": "9834544360386681144",
+    "fid": "0x89e81dae1c2022ad:0x887b51fd78ab5938",
+    "placeId": "ChIJrSIgHK4d6IkROFmreP1Re4g"
+}

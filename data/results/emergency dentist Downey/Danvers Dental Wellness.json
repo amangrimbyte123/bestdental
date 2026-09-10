@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Danvers Dental Wellness",
+    "address": "92 High St, Danvers, MA 01923",
+    "latitude": 42.5601761,
+    "longitude": -70.9309329,
+    "rating": 4.9,
+    "ratingCount": 217,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.danversdentalwellness.com/",
+    "phoneNumber": "(978) 777-5200",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.danversdentalwellness.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlG6TAKityNNatusqzqIpHzt2_JkRCdOL7yT4Cw-kJ3fmRrqoXYgflJLyEgnkK5oswo6Sgi5MFNTiHGr_S51fvzRYi_NHLT_yZtK8HA3e-eM1OfBbVbeod0TBkBMWGO5Lf5g7gz",
+    "cid": "15853070848011361486",
+    "fid": "0x89e311607f5a29c7:0xdc016bf16ed15cce",
+    "placeId": "ChIJxylaf2AR44kRzlzRbvFrAdw"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Norwick Orthodontics",
+    "address": "23851 Ford Rd, Dearborn, MI 48128",
+    "latitude": 42.3267169,
+    "longitude": -83.2707274,
+    "rating": 4.7,
+    "ratingCount": 170,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.drnorwick.com/",
+    "phoneNumber": "(313) 274-4800",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIV1H5iBqbPknKLM89ciLGZpX4QlYraF_1jOQqS55OGYGqmOLbAvAsu9uPtgw7tFWEFWR9rn_UMpWItGSrSIS_pc-H5oiEOBaf9yaatPWkVOpaq9f38gAGPD6fv68elJI0uOk",
+    "cid": "1018595226386212167",
+    "fid": "0x883b4a9321915485:0xe22c6f62ea8a547",
+    "placeId": "ChIJhVSRIZNKO4gRR6WoLvbGIg4"
+}

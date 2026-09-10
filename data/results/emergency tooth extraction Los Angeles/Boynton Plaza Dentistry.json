@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Boynton Plaza Dentistry",
+    "address": "117 N Congress Ave, Boynton Beach, FL 33426",
+    "latitude": 26.5257251,
+    "longitude": -80.091821,
+    "rating": 4.8,
+    "ratingCount": 623,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://boyntonplazadentistry.com/",
+    "phoneNumber": "(561) 247-0809",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/boyntonplazadentistry?lid=343580&rwg_token=AE37R_igDxGvJb40rY1m2DZdvQtvsgsYkd35r53j_oQpp6olJnxMTwpxNgN1P39mGm6m7Tn0tvy4XDKKlOaT3-oFBN63RmEfyNxg-W8RPs1lkDRZUuaMNEA%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMcCMcqYHfubyYQARN882G-VJ7Rxo9FnLLlh8X5a6rd4ZXfGk251l_qw-96uTdM_gJaiCa3umshulLergWgCYMYT2zdiIm5exYv7Xw6Bvt3B--en_2xGWEpVcS8vi2V-G7hPPV",
+    "cid": "1381581809253428407",
+    "fid": "0x88d8dfd3c181750f:0x132c5d55e8b12cb7",
+    "placeId": "ChIJD3WBwdPf2IgRtyyx6FVdLBM"
+}

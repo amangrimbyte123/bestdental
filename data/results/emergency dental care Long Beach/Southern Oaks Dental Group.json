@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Southern Oaks Dental Group..",
+    "address": "300 E Railroad St, Long Beach, MS 39560",
+    "latitude": 30.3529998,
+    "longitude": -89.1462986,
+    "rating": 4.7,
+    "ratingCount": 21,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.southernoaksdentalgroup.com/",
+    "phoneNumber": "(228) 864-8711",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=elPYQKsgcfcrMbhF8Exc2g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=11.587631&pitch=0&thumbfov=100",
+    "cid": "1654773229315841741",
+    "fid": "0x889c3cc5f8da1d67:0x16f6ef7c15325ecd",
+    "placeId": "ChIJZx3a-MU8nIgRzV4yFXzv9hY"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Dr. Andrew Aziz",
+    "address": "2407 Whittier Dr, Frederick, MD 21702",
+    "latitude": 39.4551388,
+    "longitude": -77.44767619999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.myfrederickdentist.com/",
+    "phoneNumber": "(301) 698-9552",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "7:30 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/dentist/andrew-aziz-dds-572749?LocIdent=354694&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pr_s7vKNJm7ck-8sOxFNK0FJw-lo_HFHNeX-uKkWzI5hOfYpXeA-entity&rwg_token=AE37R_iQYjSbB6gcb3xq4f4oPf6yb4lAQsFq7T_Hhll_RYWoIpAsn7jP3uPyI5Ya1dNaeYCKVVwDDunHzB5W2jOCdeUzuDUqN_sy6LliL1MJ3MIWlzrprt4%3D"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=YsWgyRpZudz-xui4KMnx8g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=305.01245&pitch=0&thumbfov=100",
+    "cid": "5467397473206406362",
+    "fid": "0x89c9db2346224ad3:0x4be01908cc560cda",
+    "placeId": "ChIJ00oiRiPbyYkR2gxWzAgZ4Es"
+}

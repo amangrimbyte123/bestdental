@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Edward Snyder",
+    "address": "789 Piney Forest Rd Ste 4, Danville, VA 24540",
+    "latitude": 36.6142389,
+    "longitude": -79.4065598,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.doctorsnyder.com/",
+    "phoneNumber": "(434) 792-8900",
+    "openingHours": {
+        "Tuesday": "8 AM–12:30 PM, 2–5 PM",
+        "Wednesday": "8 AM–12:30 PM, 2–5 PM",
+        "Thursday": "8 AM–12:30 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12:30 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UzUsMs92gCD4Z1eHgfLaoQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=350.9213&pitch=0&thumbfov=100",
+    "cid": "5517091883521439199",
+    "fid": "0x8852b2e12a63f0d9:0x4c90a5d6567c75df",
+    "placeId": "ChIJ2fBjKuGyUogR33V8VtalkEw"
+}

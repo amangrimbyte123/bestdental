@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Thomas Orthodontics SC",
+    "address": "110 Pike Lake Dr Ste. B, Hartford, WI 53027",
+    "latitude": 43.3191925,
+    "longitude": -88.3460813,
+    "rating": 4.6,
+    "ratingCount": 31,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.jthomasbraces.com/",
+    "phoneNumber": "(262) 251-6820",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.jthomasbraces.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVsaBQ8nyGLdPseId973N0mGxw-N0TYoeU7tWNkKPp5_qy088lZlBD2H7oP103lV7ILIa08vSiuCKCznDtkVlvu7QK3ZjDdc-VRJmNZfyLXFw0ptYOvinXt3Zu53vXE2fVEx8s_bwJiWU",
+    "cid": "5843978331039963175",
+    "fid": "0x88045a61739bd769:0x5119fb5450b79827",
+    "placeId": "ChIJadebc2FaBIgRJ5i3UFT7GVE"
+}

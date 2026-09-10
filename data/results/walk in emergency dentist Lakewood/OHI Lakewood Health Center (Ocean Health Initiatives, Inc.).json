@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "OHI Lakewood Health Center (Ocean Health Initiatives, Inc.)",
+    "address": "101 2nd St, Lakewood, NJ 08701",
+    "latitude": 40.0926906,
+    "longitude": -74.21083949999999,
+    "rating": 2.6,
+    "ratingCount": 112,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Medical Center",
+        "Family practice physician",
+        "Obstetrician-gynecologist",
+        "Nurse practitioner",
+        "Pediatric dentist",
+        "Pediatrician",
+        "Pharmacy",
+        "Podiatrist",
+        "Social worker"
+    ],
+    "website": "http://www.ohinj.org/",
+    "phoneNumber": "(732) 363-6655",
+    "openingHours": {
+        "Tuesday": "7 AM–5:30 PM",
+        "Wednesday": "7 AM–5:30 PM",
+        "Thursday": "7 AM–5:30 PM",
+        "Friday": "7 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://scheduling.athena.io/patient-scheduling/?locationId=f7eebc5b-c649-4a3b-9443-b92e6448224f"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8SLNBtm-fRGoOhgW75CP3GR0NgUYglf7B_nDnA2AhXdrNuY-EIwDtrclP22wkbE9cYLZVat0oBMjGEyMdUYMICsda_PbPs6p9W4j9F2WIJ99TvS7gnQ3EdkheBldv7Cy7kDcymQ",
+    "cid": "12524998962196771097",
+    "fid": "0x89c1820cea2050c7:0xadd1bc3221dff119",
+    "placeId": "ChIJx1Ag6gyCwYkRGfHfITK80a0"
+}

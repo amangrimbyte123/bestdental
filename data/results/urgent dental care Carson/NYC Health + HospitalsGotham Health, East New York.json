@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "NYC Health + Hospitals/Gotham Health, East New York",
+    "address": "2094 Pitkin Ave, Brooklyn, NY 11207",
+    "latitude": 40.671746,
+    "longitude": -73.8952429,
+    "rating": 2.9,
+    "ratingCount": 165,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "https://www.nychealthandhospitals.org/locations/gotham-health-east-new-york/",
+    "phoneNumber": "(844) 692-4692",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "8:30 AM–4:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://epicmychart.nychhc.org/MyChart/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnBK3-MldHCosN9xfoZg9yhiNxRhVCZxfNC2vlRZQsNCRgldn8tI8bbAGIPKZkmbrdatd1dSmqciT5ezMbpnSlZTc-xg37TR6faUkfh5yIv1fULpfXMLyZ_fRtKEVXojBXCs71y",
+    "cid": "17286748135938269153",
+    "fid": "0x89c25c518ed3e691:0xefe6ddd72c3f1fe1",
+    "placeId": "ChIJkebTjlFcwokR4R8_LNfd5u8"
+}

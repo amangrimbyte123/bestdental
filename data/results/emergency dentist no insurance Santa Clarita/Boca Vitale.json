@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Boca Vitale",
+    "address": "Kr 13 #32-98, Bogotá, Colombia",
+    "latitude": 4.6196322,
+    "longitude": -74.0684856,
+    "rating": 4.9,
+    "ratingCount": 440,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "http://www.bocavitale.com/",
+    "phoneNumber": "+57 319 3226033",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8:30 AM–5:30 PM",
+        "Saturday": "8:30 AM–5:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbPGH182xWKNR0tjtAtidsmTMQY9HKF3uu3BjFGOE1rx_M96lzIKFttDZ23NbHKTolYnqW1rkfE4nQtLhqD9p79xe-RogF-VtF0ZFw191ZSDoZFLw_vypp7hxVP3gn-tjLAWBTwJABd_Q",
+    "cid": "12122120593135370237",
+    "fid": "0x8e3f9a489aef13b7:0xa83a6c742647fffd",
+    "placeId": "ChIJtxPvmkiaP44R_f9HJnRsOqg"
+}

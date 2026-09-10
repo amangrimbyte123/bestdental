@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Urgent Care Dentist 24/7",
+    "address": "412 Mother Gaston Blvd, Brooklyn, NY 11212",
+    "latitude": 40.669058199999995,
+    "longitude": -73.9069659,
+    "rating": 4.1,
+    "ratingCount": 9,
+    "type": "Denture care center",
+    "types": [
+        "Denture care center"
+    ],
+    "phoneNumber": "(844) 455-1409",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWluH-WiwCP1OeHpmnMBOBsgW9sjNBtOzxq9kitGm1040WXVDYPxhEdnvcXGyVJSF6p5QLzuX0n2dN5qsE9veGEAG9140lYBsbJ86jVnZfV0w2mvnx0HQdHgibufFOWokjaem_KmVHV4ORc",
+    "cid": "9228736365474968790",
+    "fid": "0x89c25d0064950bd5:0x80130ed415dd74d6",
+    "placeId": "ChIJ1QuVZABdwokR1nTdFdQOE4A"
+}

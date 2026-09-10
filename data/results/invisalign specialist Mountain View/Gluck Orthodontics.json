@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Gluck Orthodontics",
+    "address": "2002 Richard Jones Rd Ste A200, Nashville, TN 37215",
+    "latitude": 36.1050945,
+    "longitude": -86.8121366,
+    "rating": 5,
+    "ratingCount": 1118,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.drgluck.com/",
+    "phoneNumber": "(615) 269-5903",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://edgebooking.ortho2.com/search?catalog=c4008ea3-84de-4e34-8046-2d9de47f1323&code=xiekwe&cellrequired=true"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleUNkyt0vqLq5p_ZhgLDYrYRC9lZGDX8K3I2UMxgADhcvyWU7DTcQp_bfZilWRDULDocf7JQkX8hUJAYOnnxeYf5jqolRjeCh2FMEMFy11sSr4rCQLC6eqjN8MJsrJBJDUZALh",
+    "cid": "3702561057435028346",
+    "fid": "0x8864646e3bd33149:0x336223aa2b9c0b7a",
+    "placeId": "ChIJSTHTO25kZIgRegucK6ojYjM"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Metuchen Dentistry",
+    "address": "652 Middlesex Ave, Metuchen, NJ 08840",
+    "latitude": 40.5407547,
+    "longitude": -74.3672163,
+    "rating": 5,
+    "ratingCount": 128,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://metuchendentist.com/",
+    "phoneNumber": "(732) 603-0030",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://metuchendentist.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAZOtbUDPgiA0_jDz_PZtgvYyT66Kds6-iGBrPM4NYRuveSrtcjqD3L7iaXquW92UzYRsKK6HTHM0QCGSsd5L4t_1UK1CMiW-_Z4vdDpEcCv4Oz7Mn0eEmhfKIUpbLCZUGbWY1",
+    "cid": "8612967459534348611",
+    "fid": "0x89c3b7d1cece3cb7:0x778768455f8b2143",
+    "placeId": "ChIJtzzOztG3w4kRQyGLX0Voh3c"
+}

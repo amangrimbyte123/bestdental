@@ -16,25 +16,25 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     metadataBase: new URL(siteUrl),
     title: {
-      default: basicInfo?.metaTitle || "Best Dental — Find a Trusted California Dentist Near You",
+      default: basicInfo?.metaTitle || "Best Dental — Find a Trusted Dentist Near You",
       template: `%s`,
     },
     description:
       basicInfo?.metaDescription ||
-      "Best Dental helps you find and compare trusted dentists across California — same-day crowns, Invisalign, emergency dental care, implants and more.",
+      "Best Dental helps you find and compare trusted dentists across the US — same-day crowns, Invisalign, emergency dental care, implants and more.",
     keywords: basicInfo?.metaKeywords,
     applicationName: basicInfo?.siteName || "Best Dental",
     openGraph: {
       type: "website",
       siteName: basicInfo?.siteName || "Best Dental",
       title: basicInfo?.ogTitle || "Best Dental",
-      description: basicInfo?.ogDescription || "Find and compare trusted California dentists near you.",
+      description: basicInfo?.ogDescription || "Find and compare trusted dentists near you.",
       images: basicInfo?.ogImage ? [basicInfo.ogImage] : [],
     },
     twitter: {
       card: "summary_large_image",
       title: basicInfo?.twitterTitle || "Best Dental",
-      description: basicInfo?.twitterDescription || "Find and compare trusted California dentists near you.",
+      description: basicInfo?.twitterDescription || "Find and compare trusted dentists near you.",
       images: basicInfo?.twitterImage ? [basicInfo.twitterImage] : [],
     },
   };

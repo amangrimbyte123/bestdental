@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "7951 Nolpark Ct, Glen Burnie, MD 21061",
+    "latitude": 39.1326848,
+    "longitude": -76.6338758,
+    "rating": 4.1,
+    "ratingCount": 715,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/glen-burnie/1003",
+    "phoneNumber": "(410) 969-2257",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlY-Btchp_BY-x9Iu98FlT9B6gDjx2NDdQoiexKH5z3Eg7-9QNkqvBV-GJYooQHm5Ejsi1O04YIG859TLx1JPkDlu2YysTC9Ac43xL7iyUSWwT3-lxfp3BwPuFXEvrGVF_U4nltYQ",
+    "cid": "15323548949238144242",
+    "fid": "0x89b7fcae83b086d9:0xd4a82e94e9a65cf2",
+    "placeId": "ChIJ2Yawg678t4kR8lym6ZQuqNQ"
+}

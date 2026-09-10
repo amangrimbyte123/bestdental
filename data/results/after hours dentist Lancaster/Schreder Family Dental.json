@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Schreder Family Dental",
+    "address": "151 Good Dr, Lancaster, PA 17603",
+    "latitude": 40.0436986,
+    "longitude": -76.3582983,
+    "rating": 4.8,
+    "ratingCount": 12,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.schrederdental.com/",
+    "phoneNumber": "(717) 394-5260",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.schrederdental.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_X4k0GFJkuFbkqIkp3Av3wXHMZYiLIDYLPrVSZo3UP_YAQWVXvQkwzshg-TU14lT8sfrhHWXEsUFNFMdzJ-el8AnEfyfx0S8ZpuOQ59Q3jPnkqapqOKWGpjHfpLeL-gZ0OliK",
+    "cid": "2585045968958930290",
+    "fid": "0x89c6242150d8eb39:0x23dfed9cd3da3d72",
+    "placeId": "ChIJOevYUCEkxokRcj3a05zt3yM"
+}

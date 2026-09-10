@@ -1,0 +1,30 @@
+{
+    "position": 15,
+    "title": "Union Community Care",
+    "address": "304 N Water St, Lancaster, PA 17603",
+    "latitude": 40.0432582,
+    "longitude": -76.3102677,
+    "rating": 3.2,
+    "ratingCount": 91,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Medical Center",
+        "Pharmacy"
+    ],
+    "website": "https://unioncommunitycare.org/",
+    "phoneNumber": "(717) 299-6371",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWln569j32iC4eyneyuNrqwH7h1BCo3bRN6GAH2DbPjtPhXyCKMoGj0aoW_Pxi9OwsZnqnG4pYV9Q6dONaYKkWuoNNN7FEJmJZflZY_mrXaXtTBiiwL1RDRmLumByy198DObfbzR",
+    "cid": "13028329029913479970",
+    "fid": "0x89c624e88a625ec7:0xb4cdec39c4e70b22",
+    "placeId": "ChIJx15iiugkxokRIgvnxDnszbQ"
+}

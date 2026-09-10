@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Jeff Davis Hospital",
+    "address": "163 S Tallahassee St, Hazlehurst, GA 31539",
+    "latitude": 31.857146999999998,
+    "longitude": -82.6071319,
+    "rating": 4.1,
+    "ratingCount": 209,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "General hospital",
+        "Pharmacy"
+    ],
+    "website": "http://www.jeffdavishospital.org/",
+    "phoneNumber": "(912) 375-7781",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrJwVwneF3FVWjj_gy2amVLca9VPTiGsDHnqXLVHEWfBYieufi1D2PhZC-DGc5eBSkHog_N_Q-4T9MI4Dotq0duGTq58oiDMOVQ1c8SpONvgjrty9_f7kRMTnvAvI9bjp-3pJZ",
+    "cid": "3870746714309404843",
+    "fid": "0x88f0418167b32de9:0x35b7a7a0e9ec28ab",
+    "placeId": "ChIJ6S2zZ4FB8IgRqyjs6aCntzU"
+}

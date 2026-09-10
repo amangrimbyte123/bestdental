@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Urgent Dental",
+    "address": "734 Elkcam Blvd #4, Deltona, FL 32725",
+    "latitude": 28.9253771,
+    "longitude": -81.25612079999999,
+    "rating": 1,
+    "ratingCount": 5,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental clinic"
+    ],
+    "website": "https://healthdev.org/office/nova-urgent-dental-deltona/",
+    "phoneNumber": "(386) 221-8136",
+    "openingHours": {
+        "Tuesday": "5 AM–11 PM",
+        "Wednesday": "5 AM–11 PM",
+        "Thursday": "5 AM–11 PM",
+        "Friday": "5 AM–11 PM",
+        "Saturday": "5 AM–11 PM",
+        "Sunday": "5 AM–11 PM",
+        "Monday": "5 AM–11 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=j7C5IFluNh5F8NlXQdgSGw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=337.1869&pitch=0&thumbfov=100",
+    "cid": "13493645589399635935",
+    "fid": "0x88e711bc81d154f7:0xbb430f2bd12e87df",
+    "placeId": "ChIJ91TRgbwR54gR34cu0SsPQ7s"
+}

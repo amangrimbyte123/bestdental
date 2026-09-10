@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Doctor Monte's Auto",
+    "address": "115 Main St N, Cambridge, MN 55008",
+    "latitude": 45.5730049,
+    "longitude": -93.22431519999999,
+    "rating": 4.5,
+    "ratingCount": 125,
+    "type": "Auto repair shop",
+    "types": [
+        "Auto repair shop",
+        "Air conditioning repair service",
+        "Auto tune up service",
+        "Brake shop",
+        "Car repair and maintenance service",
+        "Driveshaft shop",
+        "Mechanic",
+        "Oil change service",
+        "Transmission shop",
+        "Wheel alignment service"
+    ],
+    "website": "http://doctormontesauto.com/",
+    "phoneNumber": "(763) 689-9394",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlls6qlEdCW_7pWQY0fmQcuZuKy5Xr1HfaVjxVPduwXm1xJsZ817G32AvDGiOF4emaoUmpfhENMZYz2vAYST0agxqQf59eTqwJGNgwuGcwJr3Lc9r8FXoXiIRc1c9zWVlgsx4c",
+    "cid": "16439779717101120248",
+    "fid": "0x52b3aa6af46a0e83:0xe425d48d0f7beaf8",
+    "placeId": "ChIJgw5q9Gqqs1IR-Op7D43UJeQ"
+}

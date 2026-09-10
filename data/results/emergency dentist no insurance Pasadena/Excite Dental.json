@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Excite Dental",
+    "address": "1701 Shaver St #100, Pasadena, TX 77502",
+    "latitude": 29.686960199999998,
+    "longitude": -95.208641,
+    "rating": 4.8,
+    "ratingCount": 260,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.excitedental.com/",
+    "phoneNumber": "(713) 589-1888",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmoernyjkY2wKN9M5hVlMUgHXXms2-0-qc8RWDu8JJjQ1EVot5ebRe4vNeAzpsGLHFY_RQ3k24vE8NvXiPqZl4KicrZZtpUwB2CEMtMgfh442R6xLKcQB92lrMBrfatug1zRA",
+    "cid": "13855231100150274527",
+    "fid": "0x8640a2a082201ac3:0xc047ab470566d9df",
+    "placeId": "ChIJwxoggqCiQIYR39lmBUerR8A"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Snellville Family Dental",
+    "address": "2138 Scenic Hwy N Ste E, Snellville, GA 30078",
+    "latitude": 33.8628861,
+    "longitude": -84.0168047,
+    "rating": 4.8,
+    "ratingCount": 975,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.thesnellvilledentist.com/",
+    "phoneNumber": "(770) 800-7545",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6:30 PM",
+        "Wednesday": "7:30 AM–6:30 PM",
+        "Thursday": "7:30 AM–6:30 PM",
+        "Friday": "7:30 AM–6:30 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmGBrzt9x_DolUlZAzWdAjauDnxFi2c7GXoHV6yC8aKmm356z6TX2GudccC9c9WCtYmCaWhqI9HBZkRiBbPHHLUU22doklIUysD4v2MXlkofD9s9m-v--nysJ7TCo6tmI3SbYz_zZh46g0",
+    "cid": "2513609674762940432",
+    "fid": "0x88f5ba2808317ff1:0x22e222ae783af010",
+    "placeId": "ChIJ8X8xCCi69YgREPA6eK4i4iI"
+}

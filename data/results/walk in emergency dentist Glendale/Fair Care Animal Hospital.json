@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Fair Care Animal Hospital",
+    "address": "221 E St Charles Rd c, Villa Park, IL 60181",
+    "latitude": 41.8896467,
+    "longitude": -87.9726491,
+    "rating": 4.7,
+    "ratingCount": 105,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital"
+    ],
+    "website": "http://faircareanimalhospital.com/home.html",
+    "phoneNumber": "(630) 782-1212",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlmX9hX8d-8qlMvnhhMFEkf6e4WBmizwogndCJ-l9JHy_6sr8YzmGbFBtB3xWaTrOXPjCo-Ys9fipT2tARYEIJrW4WE9bhN8MtqE8jdlaSrvXOLSWp3tzeGbzr3G9zgsdiYyfGhdQ",
+    "cid": "14986180937424685081",
+    "fid": "0x880e4cd87f5d6ccf:0xcff99c2992edc819",
+    "placeId": "ChIJz2xdf9hMDogRGcjtkimc-c8"
+}

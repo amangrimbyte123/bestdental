@@ -1,0 +1,32 @@
+{
+    "position": 18,
+    "title": "South End Dental Center",
+    "address": "125 Strawberry Hill Ave Ste 201, Stamford, CT 06902",
+    "latitude": 41.0645135,
+    "longitude": -73.5327677,
+    "rating": 4.7,
+    "ratingCount": 177,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://www.southenddentalcenter.com/",
+    "phoneNumber": "(203) 964-8486",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDiLa1Pl95WcsUF4lDJNBRafAFoizbDqISBiDaskBBQjBAZURU27Vh-xDi7VRVXqvsoTnM1QcW2050VbYP0nPwJ-O4W4yKjWECyNenlU_DTOx9TseFvfCkcRN4yucaDXmFU0VJ",
+    "cid": "1280614128366751425",
+    "fid": "0x89c29f5f0659c7db:0x11c5a7c3c7a58ec1",
+    "placeId": "ChIJ28dZBl-fwokRwY6lx8OnxRE"
+}

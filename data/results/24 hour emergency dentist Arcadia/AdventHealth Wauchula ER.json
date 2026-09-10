@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "AdventHealth Wauchula ER",
+    "address": "735 S 5th Ave, Wauchula, FL 33873",
+    "latitude": 27.539421299999997,
+    "longitude": -81.80727739999999,
+    "rating": 4.5,
+    "ratingCount": 492,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.adventhealth.com/locations/hospitals/wauchula/services/emergency-care",
+    "phoneNumber": "(863) 773-3101",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhPuOu_2sAQM25obcIC_w_jd0PtfrF-7C90CHCBGqcGW6P4sCPevZF1bteyo2W7LVSYQ6cimzKuBBevu0xbsZGFihP-9Z31xNvQ0t7qPDK2jg6AOGSNNuCBIgjocYM7KDkD1cdfcZrLrXQ",
+    "cid": "5891389532186753860",
+    "fid": "0x88c2b0dbe6aa690d:0x51c26b90cb723b44",
+    "placeId": "ChIJDWmq5tuwwogRRDtyy5BrwlE"
+}

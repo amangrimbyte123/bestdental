@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Pequot Health Center",
+    "address": "52 Hazelnut Hill Rd, Groton, CT 06340",
+    "latitude": 41.357684,
+    "longitude": -72.0261409,
+    "rating": 3.7,
+    "ratingCount": 174,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "http://www.lmhospital.org/",
+    "phoneNumber": "(860) 446-8265",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk94RUSMRirEPlDGs7AhiUGlQm4p6sJin7sftEHqHkPwCxcCAAQF_Qc1_jAB_dOLOqdsgmeCPcz9R8ihU99pk-N-0CdWk7pLdVSVegAaUwVecgIUReYFYjrsVxbXp2trI7D7Inz",
+    "cid": "14398388473290341118",
+    "fid": "0x89e6095e57a061ef:0xc7d15a07d08cbafe",
+    "placeId": "ChIJ72GgV14J5okR_rqM0Ada0cc"
+}

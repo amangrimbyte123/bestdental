@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Kroger",
+    "address": "564 Crosstown Drive, Peachtree City, GA 30269",
+    "latitude": 33.377130199999996,
+    "longitude": -84.5645522,
+    "rating": 4,
+    "ratingCount": 511,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/ga/peachtree-city/braelinn-village/011/00388?cid=loc_01100388_gmb",
+    "phoneNumber": "(770) 487-3602",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnn9CvQSh0bQHyjKyclaDnhqej-2L9Slb4EYTXG6ZXYkKhCjDpNNO-XL7A_edkH3kfN1UZ5YE0CRRpE1QD5yfxEwTFxZYNvGINKfEbzICltYjtZPaQG2snJnappJ6ZjEEgLKSrH",
+    "cid": "7969627039776868026",
+    "fid": "0x88f4ebb23ee8ddd1:0x6e99cd915a3f86ba",
+    "placeId": "ChIJ0d3oPrLr9IgRuoY_WpHNmW4"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Montefiore Medical Group",
+    "address": "305 E 161st St, Bronx, NY 10451",
+    "latitude": 40.8254558,
+    "longitude": -73.9169933,
+    "rating": 2.5,
+    "ratingCount": 71,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "https://montefioreeinstein.org/patient-care/services/primary-care/mmg",
+    "phoneNumber": "(718) 579-2500",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWml0x5HeNtlmDvczaXLUzbiWuxJ2ix5LZ_1tRyl29Q6pBqNIVUvRIQos9-DKXA-Clep_0JzAtkTGYt8bupvxy2-DbEqs_fcTcsyRJmzFYwkDy8A5EpPsocBghGisx8_xuIwL7Fo-A",
+    "cid": "16187457862097523775",
+    "fid": "0x89c2f434b9b5fd4d:0xe0a5672926ed543f",
+    "placeId": "ChIJTf21uTT0wokRP1TtJilnpeA"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1471 Osceola Pkwy Unit 101, Kissimmee, FL 34744",
+    "latitude": 28.343261,
+    "longitude": -81.386544,
+    "rating": 4.2,
+    "ratingCount": 13376,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Oil change service",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2881-kissimmee-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 870-2277",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnaS_6ODAms84SftLFLzezllkSUx7YZ_1sMNqgXvuyaZYvXdqIRfgqesB90CQU5gT3Js5jBFQXDevy91l3l0rfYJtWtXZn7kBzJ_rTT7fn2LiDT8Um_kjTy8-JWVhM5-7lw70ksQw",
+    "cid": "9926260411555680530",
+    "fid": "0x88dd8658769e5489:0x89c12940b2cc9112",
+    "placeId": "ChIJiVSedliG3YgREpHMskApwYk"
+}

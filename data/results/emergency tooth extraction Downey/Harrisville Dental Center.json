@@ -1,0 +1,35 @@
+{
+    "position": 19,
+    "title": "Harrisville Dental Center",
+    "address": "1121 Shediac Rd, Moncton, NB E1A 7B6, Canada",
+    "latitude": 46.118563699999996,
+    "longitude": -64.71995059999999,
+    "rating": 4.3,
+    "ratingCount": 63,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.harrisvilledental.ca/",
+    "phoneNumber": "+1 506-858-0188",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.harrisvilledental.ca/contact-our-moncton-clinic/book-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWknuf6fjAB-PPLsrV2VzK-k0EAj20_MVdRog6lU351J9_QseWsNRj5PajAnm0a1l216e-CS1BAim2BYIESxHHlI6o0BNmTcMw0B-9NZa9ymDf9GLHgfjEQNslowEm4hBG4EthMrVg",
+    "cid": "6420781457564847744",
+    "fid": "0x4ca0bed9a1c44373:0x591b32b786914e80",
+    "placeId": "ChIJc0PEodm-oEwRgE6RhrcyG1k"
+}

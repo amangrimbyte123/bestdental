@@ -1,0 +1,30 @@
+{
+    "position": 7,
+    "title": "Kroger",
+    "address": "4009 Poplar Level Rd, Louisville, KY 40213",
+    "latitude": 38.2020134,
+    "longitude": -85.7077655,
+    "rating": 4,
+    "ratingCount": 591,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/ky/louisville/poplar-level/024/00400?cid=loc_02400400_gmb",
+    "phoneNumber": "(502) 454-3914",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfFJ4ZDBq6WCs0DSy4doI6SS1KxnEJhi_iUs-_xGCrC6skEZGUUeTvht0venphGfMQpXES4hgfkEETYfhumP05mZMAX0rv0VbJ0oQNaf1p-iqJXWNKXH-3DtD6DcRwVCYhDBHw",
+    "cid": "5058570054348802402",
+    "fid": "0x88690cf4696cb08d:0x4633a6a9b8e38962",
+    "placeId": "ChIJjbBsafQMaYgRYonjuKmmM0Y"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "Bi-State Oral and Facial Surgery",
+    "address": "3555 College Ave, Alton, IL 62002",
+    "latitude": 38.9036598,
+    "longitude": -90.1319656,
+    "rating": 4.7,
+    "ratingCount": 544,
+    "type": "Surgical center",
+    "types": [
+        "Surgical center",
+        "Oral surgeon"
+    ],
+    "website": "https://www.bistateofs.com/",
+    "phoneNumber": "(618) 462-1646",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.bistateofs.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3YoEefh4VZcP4l6L5JCSwg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=144.00597&pitch=0&thumbfov=100",
+    "cid": "6241916600367986781",
+    "fid": "0x87df4496e0882751:0x569fbe13b28c385d",
+    "placeId": "ChIJUSeI4JZE34cRXTiMshO-n1Y"
+}

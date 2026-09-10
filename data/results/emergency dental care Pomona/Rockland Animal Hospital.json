@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Rockland Animal Hospital",
+    "address": "355 Old County Rd, Rockland, ME 04841",
+    "latitude": 44.1171018,
+    "longitude": -69.12752549999999,
+    "rating": 4.7,
+    "ratingCount": 220,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "http://rocklandanimalhospital.com/",
+    "phoneNumber": "(207) 594-5850",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/663a39f20c0a8?r=8&rwg_token=AE37R_gmIVEnUK13fPzp42-_JYj7PoWkrRghBD4gS1wUmETTTwpX5J7IJjO5dnjPjf2zixXDfLFu5W-SSa9jHtG5eyRrz0wYKA%3D%3D",
+        "http://rockland-animal-hospital.book-myvet.online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkgiaYCq-pFSb8K_lQaEBgBz3Tb_nsalV11qFfb58Avf2w_HsOUA5ta-IAvjMZm-cM6qd1RMMgIEVQvKb9WnYEt9lGL0GeDYzplSTR-zks9MASjygqxQk3fKN4fbguUUidWRdas",
+    "cid": "3930990199410462082",
+    "fid": "0x4cadd026087177a9:0x368daec253670d82",
+    "placeId": "ChIJqXdxCCbQrUwRgg1nU8KujTY"
+}

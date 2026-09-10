@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Edwards Orthodontics",
+    "address": "1063 Narrows Way, Birmingham, AL 35242",
+    "latitude": 33.369583,
+    "longitude": -86.66543999999999,
+    "rating": 5,
+    "ratingCount": 55,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.edwardsorthodontics.com/",
+    "phoneNumber": "(205) 981-9100",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWm0iQSVgxe7V7lVaec5SLzlc7yrTdjAxg-05mYIwkcv4ap9DpOX176g7yD-V_M-J70QalJVHz2HCMlRGBUm_TNPH1TLTaVGnEiZz1GT82J8_4lxgNyCiHhuFDRz4MCcwmaNYfJw",
+    "cid": "7378365186284516919",
+    "fid": "0x88893dde6de74d01:0x6665380b6f98f637",
+    "placeId": "ChIJAU3nbd49iYgRN_aYbws4ZWY"
+}

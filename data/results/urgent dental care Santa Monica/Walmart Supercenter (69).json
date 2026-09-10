@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "2000 Old Fort Pkwy, Murfreesboro, TN 37129",
+    "latitude": 35.850051799999996,
+    "longitude": -86.42808529999999,
+    "rating": 4,
+    "ratingCount": 6595,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/682-murfreesboro-tn/?veh=seo_loc",
+    "phoneNumber": "(615) 893-0175",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl64kL-PlOUceaNX5MSwu0hOLoKxgKJd2XI-TdPBKaKG9VmO3yTdiPZ33dQa1Cv73g6WVpXvEj7UX-dhBAPu54c1vDTj76xbt1GvPqok-mA2-sSX2Tb-NkaecKP9-rVZkP0oxvb",
+    "cid": "6271634913879400769",
+    "fid": "0x8863f7f1926acf23:0x570952b9c2b82141",
+    "placeId": "ChIJI89qkvH3Y4gRQSG4wrlSCVc"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "7245 US-31, Indianapolis, IN 46227",
+    "latitude": 39.6604628,
+    "longitude": -86.1417865,
+    "rating": 3.8,
+    "ratingCount": 6626,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1459-indianapolis-in/?veh=seo_loc",
+    "phoneNumber": "(317) 888-7906",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlC9XsVLU598R6E1mciKdgb1gzvtqKwMJCUQFkXmlcU6ZPH7jyAaBRKO6JY1jWYfR3oMYOJlUA2Qyq_2n5_Dq9A5T9MOhU37i1mvUU6TN9iRHmZ7nc8OLmYYhaSVeoQZZB1A6w",
+    "cid": "5514364249632817488",
+    "fid": "0x886b5c65297f65f3:0x4c86f511957a4150",
+    "placeId": "ChIJ82V_KWVca4gRUEF6lRH1hkw"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Huntington Dental",
+    "address": "5956 Richmond Hwy, Alexandria, VA 22303",
+    "latitude": 38.7898601,
+    "longitude": -77.0655812,
+    "rating": 4.5,
+    "ratingCount": 68,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.huntington-dental.com/",
+    "phoneNumber": "(703) 960-8670",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–12 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3WVqS1HkqG4MwZZwi8P2PWKj3HVyQ52hZmJ_8NDLW-E4KYBJE2b26H6hN5hXbgF5xqY8FClDGykni5mXLIfEQ6JyJJe9cIzSsyJ4oIkOzgu3HhX8ucLBkaYDV5xE5icDZHwaLeQ",
+    "cid": "11291365993319230321",
+    "fid": "0x89b7b1b14a21dbaf:0x9cb2fd8bf4b7eb71",
+    "placeId": "ChIJr9shSrGxt4kRceu39Iv9spw"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "5859 28th St SE, Grand Rapids, MI 49546",
+    "latitude": 42.9144295,
+    "longitude": -85.5209127,
+    "rating": 3.8,
+    "ratingCount": 4251,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2493-grand-rapids-mi/?veh=seo_loc",
+    "phoneNumber": "(616) 949-7670",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0e3MszVvDPezA9Si2yMhko97pUqY6fbTj8DAQoPbQkT4TR46AnSCfPilPz0AHSL_M2kqbt8_FwWJYud2QaOQ5EyvCNB0YjreWOO30MXrnhA1Fwa7HV9EMwPVOSBn8475rPBdn",
+    "cid": "5445021254176403952",
+    "fid": "0x88184de0a6094681:0x4b9099fb51a2f1f0",
+    "placeId": "ChIJgUYJpuBNGIgR8PGiUfuZkEs"
+}

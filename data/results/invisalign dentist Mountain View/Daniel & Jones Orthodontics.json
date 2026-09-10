@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Daniel & Jones Orthodontics",
+    "address": "12419 Cantrell Rd, Little Rock, AR 72223",
+    "latitude": 34.797353699999995,
+    "longitude": -92.4122644,
+    "rating": 5,
+    "ratingCount": 193,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.danielortho.com/",
+    "phoneNumber": "(501) 223-8442",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.danielortho.com/free-consult",
+        "https://nexhealth.info/book/appt/Daniel_Orthodontics?lid=39286&rwg_token=AE37R_jBIE4JgY9UW6a7AyNwPZtbIaNOJyTfh_95hPrwfpT6dCgTgxxKES8CGiKe4AExlTb8o5YBjZpikJXp1QwJNI8MbXOitJXBexQBUodSZHjRyyLnL64%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkRfgMdzo3p6DydkXTMF60V7HeqyMCB13AfTHJlgJLVy6btag2_p-qcV6U3io6CnT9w4KFQ0WLyQQuG0409XXmlzc7_yBB-7XXgZpWbi3h4LpQ5Mab__1OoXP0N34uzu6joR4O",
+    "cid": "15635371330345742772",
+    "fid": "0x87d2a1a8f520fc67:0xd8fbff629c95b1b4",
+    "placeId": "ChIJZ_wg9aih0ocRtLGVnGL_-9g"
+}

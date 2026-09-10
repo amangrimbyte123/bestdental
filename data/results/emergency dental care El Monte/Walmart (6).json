@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart",
+    "address": "7081 Arundel Mills Cir, Hanover, MD 21076",
+    "latitude": 39.155594099999995,
+    "longitude": -76.73238959999999,
+    "rating": 3.9,
+    "ratingCount": 5075,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3490-hanover-md?veh=seo_loc",
+    "phoneNumber": "(410) 579-8725",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHiQduY9q35Avij4FKx-1-7o_vHfHWLq1owy0h-vjSvY7yNkbSi3jUoYIMxnxJm2VzDTrVEXCzCXdhc4qTgUB7m3squxetGVON-nINjdVcbbdwxIzvtI5gmuysxDjbQI23dMo",
+    "cid": "3720283790873532936",
+    "fid": "0x89b7e3e19d36d1d5:0x33a11a659aa91a08",
+    "placeId": "ChIJ1dE2neHjt4kRCBqpmmUaoTM"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Clinica Dental Santa Maria",
+    "address": "Carretera by pass lotificación villa nueva #12 antes del redondel unicaes, CA 12S, Santa Ana, El Salvador",
+    "latitude": 13.9847019,
+    "longitude": -89.5501249,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "+503 7684 1417",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmoFpWT4wO3YDwapqrjkLOdVxc9VcaG1nxyoFdBD4fi_SAJDpthnB1ZkjOtHxxSYzA5rFQLE0pPE18WZ0J-9StyuwHQe8Nh1vJpg9ul1-L7XFi1_eXo_C3rGjEvzqLwovI9Uw3B",
+    "cid": "8041777702029743005",
+    "fid": "0x8f62e92f3e537ba3:0x6f9a22367c23d39d",
+    "placeId": "ChIJo3tTPi_pYo8RndMjfDYimm8"
+}

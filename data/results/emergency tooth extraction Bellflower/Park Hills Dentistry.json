@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Park Hills Dentistry",
+    "address": "3122 Custer Dr, Lexington, KY 40517",
+    "latitude": 37.989164599999995,
+    "longitude": -84.45862989999999,
+    "rating": 4.8,
+    "ratingCount": 848,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://parkhillsfamilydentistry.com/",
+    "phoneNumber": "(859) 273-5020",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://parkhillsfamilydentistry.com/contact/",
+        "https://flexbook.me/parkhills?rwg_token=AE37R_gmjvIWIjrfDiHua0ea4Wr4jfLlGq_KVEWQL2fz3iRu8OkZbtsPpXI_I5W1L2zn_nAabMJ_gHQ2bRGBD4gZ23xPkBORgQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzwmetjXBR9MlSJhrLq8V6asxg8vTkb1Z_I-4cSyaJJW7slgnGGq5uwhxCypRt-xD4IrsSv4GCRKT3lhBaL-PGpD7n9l-jYKSSZs6K9Cid7XQYeJB4BTBYh-F1-n0tOpI4KDTSwQ1n7Gsd",
+    "cid": "10863840064100669474",
+    "fid": "0x88425aed60bba227:0x96c41cfaad609822",
+    "placeId": "ChIJJ6K7YO1aQogRIphgrfocxJY"
+}

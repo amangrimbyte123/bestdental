@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Sun Dental",
+    "address": "1370 W Meeting St, Lancaster, SC 29720",
+    "latitude": 34.7126929,
+    "longitude": -80.8025921,
+    "rating": 4.9,
+    "ratingCount": 256,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.sundentalsc.com/",
+    "phoneNumber": "(803) 286-9990",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkecwVE8C2y8KchdKAmYiZUeczPNbAwv8PP-biWjG_tp4msnJU-8AL93Riqrf09Bh-wnzakym5XkV59fMco-oB0q0a2OC3k5cjyMWN-TNui4vdIMIjk3-uVGLiu-ieiM0RnDJ4jiaQlpb11",
+    "cid": "8318293048065316449",
+    "fid": "0x8855d72a8c405889:0x737083747b88d661",
+    "placeId": "ChIJiVhAjCrXVYgRYdaIe3SDcHM"
+}

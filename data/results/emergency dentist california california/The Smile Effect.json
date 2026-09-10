@@ -1,0 +1,40 @@
+{
+    "position": 5,
+    "title": "The Smile Effect",
+    "address": "7220 Wisconsin Ave Ste 303, Bethesda, MD 20814",
+    "latitude": 38.981606,
+    "longitude": -77.0932289,
+    "rating": 5,
+    "ratingCount": 264,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://dentistinbethesda.com/",
+    "phoneNumber": "(240) 630-4299",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appts/smile-and-co",
+        "https://dentistinbethesda.com/appointment/",
+        "https://www.zocdoc.com/practice/the-smile-effect-89840?LocIdent=219181&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_mQcANOL7bkuSDY3iDhlSLh-lo_dnHcOuB0tk2UUd247NCyah-entity&rwg_token=AE37R_gbwAwhshCLzdKkaQd_225_KKRn_UjrQr2feOr2xDKDTJuvHOnitLsTweg1e4PJ_3QJzDJPJdfLQXpjXOyXcdi5hJbq1x0AKH-cPeTXtLApe8Jrg0M%3D",
+        "https://nexhealth.info/book/appt/smile-and-co?lid=72307&rwg_token=AE37R_i3pMWB10_eg9F1T89U1SRsexEb2RD-0zglziV2ASO4q9tyTP8W0Z6TrRz3_kwfCBPDzEgl-YBuzt8smTpfTREOFMeALOmo5KCDLVsmW0oSgrNpzd4%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkS768hKZX9oQtOalDwLqbr5pcfggGjGMw4Ytuoc7RxHriB3bWWyq5SFYpxg5Hvs-59jNhqRCi8iiAy8ilJjtf8toKnuhLwoMdZT9gx-FnFxBRigNvNGnUKtvY_4llI6fD7PCmGnQ",
+    "cid": "14754871093834673960",
+    "fid": "0x89b7c900c62f1067:0xccc3d515ceb1ef28",
+    "placeId": "ChIJZxAvxgDJt4kRKO-xzhXVw8w"
+}

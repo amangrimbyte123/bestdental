@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Stallings Dental",
+    "address": "177 Concord Plaza Shopping Center, St. Louis, MO 63128",
+    "latitude": 38.523412199999996,
+    "longitude": -90.3624002,
+    "rating": 4.9,
+    "ratingCount": 472,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://stallings.dental/",
+    "phoneNumber": "(314) 849-8888",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk3mFLjfgHwWSLti1Xsx_pXKRPR8wYJkfGbuOtFLKoGC8REJOOHhjkL0aDOPAp8OtHlWC8OUGIJmWm6pFkT-fXnuDBImzQGZsM1r3EVVSqRRFEGgjBNTo1gcvkghBlhZShQbyw",
+    "cid": "9831969995161427096",
+    "fid": "0x87d8c8d8fd54778b:0x88722c9e5be55c98",
+    "placeId": "ChIJi3dU_djI2IcRmFzlW54scog"
+}

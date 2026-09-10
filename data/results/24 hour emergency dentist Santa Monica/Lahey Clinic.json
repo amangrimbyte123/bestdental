@@ -1,0 +1,29 @@
+{
+    "position": 11,
+    "title": "Lahey Clinic",
+    "address": "41 Burlington Mall Road, Burlington, MA 01805",
+    "latitude": 42.4846966,
+    "longitude": -71.2053212,
+    "rating": 2.8,
+    "ratingCount": 735,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Hospital"
+    ],
+    "website": "https://www.lahey.org/",
+    "phoneNumber": "(781) 744-5100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkshwOfy2d9Tk48NxH2wLrh1hLpGzaRz84h5Z66IWgBDroHEV5Ye1d7Ev2zuDVgrFm6R8ovlw2JGro3aeo0-_fx9SdhF9TrxLd8Ux1fxZGuuwqMBMRlvjiwNQaPjOGn2dKpdoe3wEs_1Dg",
+    "cid": "7329654805698827242",
+    "fid": "0x89e39e31d22ca82d:0x65b82a362be9d3ea",
+    "placeId": "ChIJLags0jGe44kR6tPpKzYquGU"
+}

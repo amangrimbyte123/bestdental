@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Case Western Reserve University",
+    "address": "Wade Commons, 11451 Juniper Rd, Cleveland, OH 44106",
+    "latitude": 41.5130465,
+    "longitude": -81.6052093,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "University",
+    "types": [
+        "University"
+    ],
+    "website": "http://studentaffairs.case.edu/living/",
+    "phoneNumber": "(216) 368-1010",
+    "openingHours": {
+        "Tuesday": "8 AM–12 AM",
+        "Wednesday": "8 AM–12 AM",
+        "Thursday": "8 AM–12 AM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "11 AM–9 PM",
+        "Sunday": "12 PM–12 AM",
+        "Monday": "8 AM–12 AM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=G-t1efbcjsg5MaulVv9lEQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=245.20984&pitch=0&thumbfov=100",
+    "cid": "5402436208795179701",
+    "fid": "0x8830fb3295f86ac3:0x4af94f1bcaf1dab5",
+    "placeId": "ChIJw2r4lTL7MIgRtdrxyhtP-Uo"
+}

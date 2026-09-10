@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart",
+    "address": "11720 E Dr Martin Luther King Jr Blvd, Seffner, FL 33584, United States",
+    "latitude": 27.9842181,
+    "longitude": -82.30132329999999,
+    "rating": 3.8,
+    "ratingCount": 6107,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing Shop",
+        "Craft shop",
+        "Electronics Retail and Repair Shop",
+        "Home Furniture Shop",
+        "Supermarket",
+        "Hardware Shop",
+        "Homewares Shop",
+        "Sporting Goods Shop",
+        "Toy Shop"
+    ],
+    "website": "https://www.walmart.com/store/925-seffner-fl?veh=seo_loc",
+    "phoneNumber": "+1 813-681-6654",
+    "openingHours": {
+        "Tuesday": "6 am–11 pm",
+        "Wednesday": "6 am–11 pm",
+        "Thursday": "6 am–11 pm",
+        "Friday": "6 am–11 pm",
+        "Saturday": "6 am–11 pm",
+        "Sunday": "6 am–11 pm",
+        "Monday": "6 am–11 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk91WHMgGvavKoJZFrWXEjQaca3PyDox3Q4YEflO6xZaK-kdCAUwOw-DECUAs7kxDUuU4uYCsGjoZsgI9HN9ESkSeb0_I8bl2hQ28dMxf9J0D85PM4WwN839QFTeMk0zNR9FK4fSw",
+    "cid": "2268706847521288946",
+    "fid": "0x88c2cc0205ca0737:0x1f7c10db9200b2f2",
+    "placeId": "ChIJNwfKBQLMwogR8rIAktsQfB8"
+}

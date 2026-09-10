@@ -1,0 +1,35 @@
+{
+    "position": 2,
+    "title": "Today's Smile Center",
+    "address": "600 W Eleven Mile Rd, Berkley, MI 48072",
+    "latitude": 42.4896223,
+    "longitude": -83.1600227,
+    "rating": 4.9,
+    "ratingCount": 118,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://todayssmilecenter.com/",
+    "phoneNumber": "(248) 543-1778",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://todayssmilecenter.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIVFJAyY_ZgjCbziHQjOAoYIiGbynzcuX6R2K8d0in9XK4iKp8t___MvO6XHfDUcgKTqN_omIgnzNdimns2JnaAAZU67RIlqjGtWcy2Ope8X_OH7Vr9TXgRLM67U6a4iwkTcMgLHRCgj26",
+    "cid": "15658542999736319522",
+    "fid": "0x8824cf4c04ab5941:0xd94e51e54f767e22",
+    "placeId": "ChIJQVmrBEzPJIgRIn52T-VRTtk"
+}

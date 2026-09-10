@@ -1,0 +1,35 @@
+{
+    "position": 12,
+    "title": "Grady Dental Care",
+    "address": "10710 Medlock Bridge Rd Ste 101, Johns Creek, GA 30097",
+    "latitude": 34.0415959,
+    "longitude": -84.1842696,
+    "rating": 4.9,
+    "ratingCount": 642,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental hygienist",
+        "Dentist",
+        "Oral surgeon",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.gradydentalcare.com/",
+    "phoneNumber": "(678) 957-0770",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://gradydentalcare.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6AYdKiBK5S79_moC2cvB9DosX4w2oyctDAHINNtWfB89oEffSg6aubJ8sH73S_J5G85inhqQOAWbEJVH5ioxyyJKJ6n0J6J8KAKLeB_M7Wrg1fjB8lP24sDXUZrfTpB1BBYVTbw",
+    "cid": "5271036764808708974",
+    "fid": "0x88f598ce406684e5:0x49267c02ac72836e",
+    "placeId": "ChIJ5YRmQM6Y9YgRboNyrAJ8Jkk"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 7,
+    "title": "Durham Dental Group",
+    "address": "202 W North Carolina 54 Ste 201, Durham, NC 27713",
+    "latitude": 35.9127955,
+    "longitude": -78.9358288,
+    "rating": 4.8,
+    "ratingCount": 725,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.durhamdentalgroup.com/",
+    "phoneNumber": "(919) 322-3585",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.durhamdentalgroup.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYhuZG3eFmeTld88s1_4zI-RDWjEguvsmDkbwFNC3r5iEv1-zWhapDEmi1XJThfLowKxX6CHqaqtGrUqhWJLXrWkFV-7KbelXfGWfG-jMIuotW-LtaNiDnVrReDPwp3nYDpH8",
+    "cid": "3915158938887712953",
+    "fid": "0x89ace8b1cf6aaad1:0x3655704fbf98f0b9",
+    "placeId": "ChIJ0apqz7HorIkRufCYv09wVTY"
+}

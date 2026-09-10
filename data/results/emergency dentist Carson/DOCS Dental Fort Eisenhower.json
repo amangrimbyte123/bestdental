@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "DOCS Dental Fort Eisenhower",
+    "address": "201 3rd Ave, Fort Gordon, GA 30905",
+    "latitude": 33.408190499999996,
+    "longitude": -82.1353494,
+    "rating": 4.2,
+    "ratingCount": 145,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://docsdental.com/location/fort-eisenhower",
+    "phoneNumber": "(706) 309-8034",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.appointnow.com/?P=86&O=757&PT=0&campaignID=&utm_referrer=https%3A%2F%2Fdocsdental.health%2Flocation%2Ffort-gordon&rnd=637858703566045409"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkG3g2n10v7iiMLy1U-RMVBk8MR_Ge1ik2WKwkyDoWuJ7hRZYu_V1gRgfPH1vAt5sDJyXqngGxAQxBrFi5NVUpuB3Z6MJRzvi-AEh_yP1QhQywMmvx46AckAlM6XtUtQ6GPqn9R",
+    "cid": "6330365698762890860",
+    "fid": "0x88f9d73e20418091:0x57d9fa1035145e6c",
+    "placeId": "ChIJkYBBID7X-YgRbF4UNRD62Vc"
+}

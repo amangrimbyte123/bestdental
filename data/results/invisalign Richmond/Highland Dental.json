@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Highland Dental",
+    "address": "1001 Gibson Bay Dr, Richmond, KY 40475",
+    "latitude": 37.739329,
+    "longitude": -84.267381,
+    "rating": 4.9,
+    "ratingCount": 329,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.highlanddentalrichmond.com/",
+    "phoneNumber": "(859) 625-0204",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcZqE3bM4x42Qt8Y-hjFZUgTM86Mpdf0EYIkbREQQkChBKPqAhicdw6FO1k7Dm5add4dNot5G9GGyQB9ChNOGF6SF2BhSMFBjmRcL4EcbOtOqMCOoSyNDWrspkPD7TvZREiaAp",
+    "cid": "9955149536383117062",
+    "fid": "0x884302098b9f04ff:0x8a27cbc23a02a706",
+    "placeId": "ChIJ_wSfiwkCQ4gRBqcCOsLLJ4o"
+}

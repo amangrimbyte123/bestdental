@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Creative Toothwork",
+    "address": "9000 SW 137th Ave #205, Miami, FL 33186",
+    "latitude": 25.6828018,
+    "longitude": -80.4171145,
+    "rating": 5,
+    "ratingCount": 273,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.creativetoothwork.net/",
+    "phoneNumber": "(305) 386-4663",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://creativetoothwork.simplybook.me/v2/book?google-maps-booking-channel=1&rwg_token=AE37R_h0wfiY38zMk4WOnxKhjc6n5f2iWT685phYioX0ye13anaUkieo1GTdICV_2D6X_-z1140Do2c7_cJRFoj6R0IkzlSmSB-KSCdxANRP_DJT2IKF2S0%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnOMKfOPz-boNufpfdDkkGm2WTADl5LrTdXydaR7QJnxHPSQIlnC2ppXaeDyZ7o_y33XotnRzyFnxvLBGaLB6mslW_AXQVbij0hKxP4a8t6JCl1tkS3uLWHmS3bPiUSJQubXWcD",
+    "cid": "2618630496237488624",
+    "fid": "0x88d9c053c0cd214f:0x24573e8fee3d89f0",
+    "placeId": "ChIJTyHNwFPA2YgR8Ik97o8-VyQ"
+}

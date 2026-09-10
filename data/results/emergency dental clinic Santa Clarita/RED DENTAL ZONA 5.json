@@ -1,0 +1,25 @@
+{
+    "position": 15,
+    "title": "RED DENTAL ZONA 5.",
+    "address": "JGM3+2HJ, 36 Avenida, Cdad. de Guatemala, Guatemala",
+    "latitude": 14.6325969,
+    "longitude": -90.496096,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "http://www.reddental.com.gt/",
+    "phoneNumber": "+502 2375 4700",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8:30 AM–12:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "cid": "13684385564323533619",
+    "fid": "0x8589a25d19ac6f53:0xbde8b42af2fcd333",
+    "placeId": "ChIJU2-sGV2iiYURM9P88iq06L0"
+}

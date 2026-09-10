@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "400 Bryant Ave, Bryant, AR 72022",
+    "latitude": 34.6238568,
+    "longitude": -92.4945568,
+    "rating": 3.9,
+    "ratingCount": 4819,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3230-bryant-ar/?veh=seo_loc",
+    "phoneNumber": "(501) 847-2857",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnELUf57ZikFcOFG89PLPe55tk5G4IBHMpShF12sIW402wuxc9HzuqID9vQok3FN27GQ3V8ZaIsX_20PQtQBk-CS5mVmVBgASkEuaBZ9SOmd-y918bbjEDrIbABWqq9iYAaB6f_RQ",
+    "cid": "3558386581678069884",
+    "fid": "0x87cd57aed0dba163:0x3161edbe2e70187c",
+    "placeId": "ChIJY6Hb0K5XzYcRfBhwLr7tYTE"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Ross Eyecare Group",
+    "address": "2625 Piedmont Rd NE Ste 36, Atlanta, GA 30324",
+    "latitude": 33.82636,
+    "longitude": -84.3651539,
+    "rating": 4.9,
+    "ratingCount": 433,
+    "type": "Optometrist",
+    "types": [
+        "Optometrist"
+    ],
+    "website": "http://www.rosseyecare.com/",
+    "phoneNumber": "(404) 233-3513",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "8:45 AM–5:45 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFnf6iTj5HZnBNs6YyKZMhOy_5FpLn4ZpyH7Vo_0GYPgq-X723ThRgojb2b4n8z9tPST5qo75LKtVQjxrWnH7MtVUex0cG9MDWVYlueoczfeL7l9wyFcuFBA2ZpYzZOcGHuwus",
+    "cid": "15176953722181659258",
+    "fid": "0x88f505e88df99007:0xd29f5effd72e2a7a",
+    "placeId": "ChIJB5D5jegF9YgReiou1_9en9I"
+}

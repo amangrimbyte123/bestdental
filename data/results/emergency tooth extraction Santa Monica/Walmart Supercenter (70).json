@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "650 Centre of New England Blvd, Coventry, RI 02816",
+    "latitude": 41.6628464,
+    "longitude": -71.5553941,
+    "rating": 4.1,
+    "ratingCount": 4814,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2283-coventry-ri/?veh=seo_loc",
+    "phoneNumber": "(401) 823-7780",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwCkYTZQ7Q1cfcxfWylqS0RL8k3RIOYgcd_3jA3ssyQB7HM9dVj5LTsNtTWW1hE0U2Sc56MrMWRbj33KzleSiBalna9tHA_z427HaY1Vm-cwHKed2y25IbTjM4PnitDMIyF_H7zQ",
+    "cid": "10550369104418766573",
+    "fid": "0x89e5b548ea641e05:0x926a70cd5e22feed",
+    "placeId": "ChIJBR5k6ki15YkR7f4iXs1wapI"
+}

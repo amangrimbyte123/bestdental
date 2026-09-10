@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Nassau University Medical Center",
+    "address": "2201 Hempstead Tpke, East Meadow, NY 11554",
+    "latitude": 40.7265522,
+    "longitude": -73.553618,
+    "rating": 2.4,
+    "ratingCount": 996,
+    "type": "University hospital",
+    "types": [
+        "University hospital",
+        "General hospital",
+        "Medical Center"
+    ],
+    "website": "https://www.numc.edu/",
+    "phoneNumber": "(516) 572-0123",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_zKajY8I2AsySdxK0NZ4Y-sZGUrmYCC-OtM0OayIiynRiIKCtZ9wTpH4JYV46sToivCzEj4zKCLMgjn5M6dlxKB4I-qavZHuygSOXpk_WrhvlaDxiCdeyxXzsHgRFyglkNT-hRSkStHYb",
+    "cid": "14386306435169161920",
+    "fid": "0x89c27e06b040d07b:0xc7a66d7b1a2c92c0",
+    "placeId": "ChIJe9BAsAZ-wokRwJIsGnttpsc"
+}

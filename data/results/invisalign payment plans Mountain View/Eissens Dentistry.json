@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Eissens Dentistry",
+    "address": "1004 Lower Shiloh Way #103, Morrisville, NC 27560",
+    "latitude": 35.864947799999996,
+    "longitude": -78.8472729,
+    "rating": 4.9,
+    "ratingCount": 551,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.eissensdentistry.com/",
+    "phoneNumber": "(919) 472-0910",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwHkH5fsqD5lwbzHruupeHCkPvylt2wV2n5l4rkUGU5OHinWk-bEwue7RT5pA-EOASrPkcMnccukK-0DVdyt9lNvolAGWBrA8qo7H6dkIbYVn6naaSfcIrkHAG9bY24mybIb8Dtw",
+    "cid": "13019568982057717537",
+    "fid": "0x89acee2efef40fcb:0xb4aecd02303e8f21",
+    "placeId": "ChIJyw_0_i7urIkRIY8-MALNrrQ"
+}

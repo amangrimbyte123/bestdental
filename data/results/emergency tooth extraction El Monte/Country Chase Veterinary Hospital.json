@@ -1,0 +1,34 @@
+{
+    "position": 6,
+    "title": "Country Chase Veterinary Hospital",
+    "address": "12501 W Linebaugh Ave, Tampa, FL 33626",
+    "latitude": 28.0567556,
+    "longitude": -82.63234279999999,
+    "rating": 4.6,
+    "ratingCount": 251,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet microchip scanning station",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://www.ccvets.com/",
+    "phoneNumber": "(813) 814-1814",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/645be67d5bdef?r=8&rwg_token=AE37R_goaxoMSsqXQf_YmT3DHrfvuFK_HdgpWJQR4DGJN8K9Jk2ItSnc71OlExETCVHoXqVdNfm9FiUrDJcHm-AAuaYBIl6X_Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDlQE0VsFW95FXCHgcsZCmwSRZ2sE6c5mKTM2of-9h6S7YD2dFIr5peEyA0cq9uEu_2_yTQB8waaTb1s3EtUZrZuhagNx8l47D4EZUyrBH_6KDd0gIt_x-QawwasN9NXD6btSD",
+    "cid": "18101934671883532399",
+    "fid": "0x88c2eb7674e23249:0xfb36fdad08f1f86f",
+    "placeId": "ChIJSTLidHbrwogRb_jxCK39Nvs"
+}

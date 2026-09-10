@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "2150 Iowa Blvd, Vicksburg, MS 39180",
+    "latitude": 32.3079866,
+    "longitude": -90.8910796,
+    "rating": 3.8,
+    "ratingCount": 3223,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/708-vicksburg-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 638-9164",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTr1wEiBVr8HYbKyOeua7UlxhtuIBKv-w5yV5BWeAAjYsLR_tc2NDoJo3Zz-rtg2Z-1PIuXBYUbTYIFzfbVKWMI16ytTcAtaTdLXeASmF59n6DGj9r39vkd8B7Z_fFNSedu1uV",
+    "cid": "9172674103411131693",
+    "fid": "0x8628e08a083c5317:0x7f4be27f863ec52d",
+    "placeId": "ChIJF1M8CIrgKIYRLcU-hn_iS38"
+}

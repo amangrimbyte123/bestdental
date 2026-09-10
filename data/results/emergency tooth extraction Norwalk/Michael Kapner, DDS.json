@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "Michael Kapner, DDS",
+    "address": "153 East Ave Ste 27, Norwalk, CT 06851",
+    "latitude": 41.1106881,
+    "longitude": -73.40706349999999,
+    "rating": 4.9,
+    "ratingCount": 144,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service",
+        "General practitioner",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.michaelkapnerdds.com/",
+    "phoneNumber": "(203) 866-2886",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qsqsm7bFMyuywWspPPWrGw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=57.84407&pitch=0&thumbfov=100",
+    "cid": "3352852395316755673",
+    "fid": "0x89e81c2f5d4b0433:0x2e87b97d472c3cd9",
+    "placeId": "ChIJMwRLXS8c6IkR2TwsR325hy4"
+}

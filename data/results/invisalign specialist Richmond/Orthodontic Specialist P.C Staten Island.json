@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Orthodontic Specialist P.C: Staten Island",
+    "address": "199 Clarke Ave, Staten Island, NY 10306",
+    "latitude": 40.567679,
+    "longitude": -74.13915399999999,
+    "rating": 5,
+    "ratingCount": 690,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://orthospecialistpc.com/",
+    "phoneNumber": "(718) 987-7688",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://orthospecialistpc.com/schedule-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm167507rhULolwhNEG58wZTHBF16b94K4ay5BuyuH9KRy-45smU92itlvkDQlgUYnRsNUeaD4TLMHCeMPOdf60JoX8PP18hm6dWqVn-Sa1ZKPGGLgTpn_ODWhC9AT83EPRyew",
+    "cid": "14651219339399650232",
+    "fid": "0x89c24bee4ec69205:0xcb53965d1b3fdbb8",
+    "placeId": "ChIJBZLGTu5LwokRuNs_G12WU8s"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Richmond Hill Dental Associates",
+    "address": "108-03 Liberty Ave, South Richmond Hill, NY 11419",
+    "latitude": 40.684053999999996,
+    "longitude": -73.83347499999999,
+    "rating": 4.5,
+    "ratingCount": 12,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "(718) 641-5111",
+    "openingHours": {
+        "Tuesday": "1–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "1–7 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=K5AVChpKhYr4JXkJQcJmsw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=332.04654&pitch=0&thumbfov=100",
+    "cid": "11244896974284924713",
+    "fid": "0x89c2675a79568201:0x9c0de638581e2729",
+    "placeId": "ChIJAYJWeVpnwokRKSceWDjmDZw"
+}

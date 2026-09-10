@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "700 Exterior St, Bronx, NY 10451",
+    "latitude": 40.823963,
+    "longitude": -73.9302874,
+    "rating": 4,
+    "ratingCount": 1877,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bronx-terminal/2475",
+    "phoneNumber": "(718) 401-5651",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3whunekd9EEUu5npoIEsdUDe_uGQe60RBnsi6a5YzN5u9rlvVgaPr35OhMGYPtXyT63jDwziRWrUGUOjwaB_8g9gKBVOHU3Hd-rGn7CIEPNlNird6LLsYqddFps9lm1HmHxpBww",
+    "cid": "9687236764048932955",
+    "fid": "0x89c2f5d6d4e2ce57:0x866ffa83003dc05b",
+    "placeId": "ChIJV87i1Nb1wokRW8A9AIP6b4Y"
+}

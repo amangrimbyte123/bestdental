@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Cesario Family Dental",
+    "address": "28800 State Rte 3, Black River, NY 13612",
+    "latitude": 44.0051883,
+    "longitude": -75.7939505,
+    "rating": 4.9,
+    "ratingCount": 164,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(315) 773-4204",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBiWaO7CCE6RJrq3co6CXG-PHxDyaf8bZQf0OhOCdd-u5x21Pld5x1fBjOAbkFuzcsM_USReDQUoKvj1hTN65usmasDkSn2y7cWBM9rTZfmVogBg-OTyYQDa3LAbJ0GGyXm8s",
+    "cid": "1633350161235843747",
+    "fid": "0x89d87c64c206784b:0x16aad3515a4a1aa3",
+    "placeId": "ChIJS3gGwmR82IkRoxpKWlHTqhY"
+}

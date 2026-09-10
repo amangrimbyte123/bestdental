@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Tractor Supply Co.",
+    "address": "461 Voluntown Rd, Griswold, CT 06351",
+    "latitude": 41.5917172,
+    "longitude": -71.9698502,
+    "rating": 4.5,
+    "ratingCount": 592,
+    "type": "Animal feed store",
+    "types": [
+        "Animal feed store",
+        "Farm shop",
+        "Garden center",
+        "Hardware store",
+        "Home improvement store",
+        "Pet store",
+        "Pet supply store",
+        "Propane supplier"
+    ],
+    "website": "https://www.tractorsupply.com/tsc/store_Griswold-CT-06351_167",
+    "phoneNumber": "(860) 376-0131",
+    "description": "Chain with a wide variety of agricultural & livestock supplies, plus tools, workwear & boots.",
+    "openingHours": {
+        "Tuesday": "8 AM–9 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–9 PM",
+        "Sunday": "9 AM–7 PM",
+        "Monday": "8 AM–9 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDK5JguVg3rIaSi-vNckLPP_JZo6keW_ZZZ4Asc2E7B_TQzN9zlax-N0POhDIYQTYne1HvpK9YghFKo6JsMKNxTrCjO8mhPxO5BAp12VLLpNxvA003cegrZroM_19uTbrNONI",
+    "cid": "4461073283383483916",
+    "fid": "0x89e678155848fb57:0x3de8ea83f50ede0c",
+    "placeId": "ChIJV_tIWBV45okRDN4O9YPq6D0"
+}

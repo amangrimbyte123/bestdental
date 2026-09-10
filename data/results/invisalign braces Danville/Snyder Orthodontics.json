@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Snyder Orthodontics",
+    "address": "789 Piney Forest Rd Ste 4, Danville, VA 24540",
+    "latitude": 36.614230299999996,
+    "longitude": -79.40655319999999,
+    "rating": 5,
+    "ratingCount": 85,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.doctorsnyder.com/",
+    "phoneNumber": "(434) 792-8900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.doctorsnyder.com/forms/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQ5a6cqoqDKJ_oKscTajHt_iuyBc6V2kzq4kXVwetE5eA70R8kNrRMK3xL2LmFCdUv0Lh2ILoZUzt0dK7FLcLLPC3s-oSInHcRYJT1Ox7XC2uxmTN3Qy7G4VOlmPsZ3priUZpl",
+    "cid": "14821958079223960923",
+    "fid": "0x8852b2e12a63f0d9:0xcdb22c57cbe0155b",
+    "placeId": "ChIJ2fBjKuGyUogRWxXgy1csss0"
+}

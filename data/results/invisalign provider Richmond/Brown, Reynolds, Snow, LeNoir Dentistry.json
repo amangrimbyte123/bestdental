@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Brown, Reynolds, Snow, LeNoir Dentistry",
+    "address": "6901 Patterson Ave, Richmond, VA 23226",
+    "latitude": 37.589839999999995,
+    "longitude": -77.53030369999999,
+    "rating": 4.9,
+    "ratingCount": 305,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.brsdentistry.com/",
+    "phoneNumber": "(804) 470-9552",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.brsdentistry.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnA_mpmOO8ofnhCT4Orp9gEVjgx0oRt5YcqNVgxJr-_Bac2IJr-C0XCUcx_RavcLK2OE3EaeSykGR7NLuoiFCa0KfclrevkO_dSi29u8PQ9SFG47gS54UJUME6DTH3DTowi08lq",
+    "cid": "3761171882809982651",
+    "fid": "0x89b11492d650b6cb:0x34325de65e137ebb",
+    "placeId": "ChIJy7ZQ1pIUsYkRu34TXuZdMjQ"
+}

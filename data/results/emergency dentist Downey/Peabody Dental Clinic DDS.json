@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Peabody Dental Clinic DDS",
+    "address": "6 Essex Center Dr, Peabody, MA 01960",
+    "latitude": 42.5390006,
+    "longitude": -70.9503962,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "phoneNumber": "(978) 361-1541",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "7 AM–7 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TxGGNV9FPX8thVX1a0KaBQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=310.53586&pitch=0&thumbfov=100",
+    "cid": "1356854292197345518",
+    "fid": "0x89e313cf33edf671:0x12d483ca326308ee",
+    "placeId": "ChIJcfbtM88T44kR7ghjMsqD1BI"
+}

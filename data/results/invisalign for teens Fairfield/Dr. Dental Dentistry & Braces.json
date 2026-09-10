@@ -1,0 +1,36 @@
+{
+    "position": 5,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "594 Pequonnock St, Bridgeport, CT 06604",
+    "latitude": 41.1831175,
+    "longitude": -73.2050434,
+    "rating": 4.4,
+    "ratingCount": 892,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.mydrdental.com/location/connecticut/dr-dental-dentist-bridgeport-ct/",
+    "phoneNumber": "(203) 336-4444",
+    "openingHours": {
+        "Tuesday": "8 AM–7:30 PM",
+        "Wednesday": "8 AM–7:30 PM",
+        "Thursday": "8 AM–7:30 PM",
+        "Friday": "8 AM–7:30 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2443&rwg_token=AE37R_jA2G7VJiRWl6usJ6g4JtTUnHSsiGwJzyC78E6TxvJsFZGUthRbMbjUHqCJtMvGBBSInTnLtpCEjGXV1KXnABa2M77xQA%3D%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2443,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKn9WSXk4bS8fC-idjpxeGQfmR6xb0iiYbVnXx_7mvWkHDaS4ZF-191YudluM3gXJPaanIZynIVOS47ERzW2vD68MX3S0pX7BuKv3PRu-ERLVPvQ0kq50o_MWXRaVPYIGjzY0",
+    "cid": "14506818687193922567",
+    "fid": "0x89e80e67fdefa765:0xc95292bc4f313c07",
+    "placeId": "ChIJZafv_WcO6IkRBzwxT7ySUsk"
+}

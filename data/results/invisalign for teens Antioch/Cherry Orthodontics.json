@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Cherry Orthodontics",
+    "address": "4350 Independence Dr, Schnecksville, PA 18078",
+    "latitude": 40.6643823,
+    "longitude": -75.6018795,
+    "rating": 5,
+    "ratingCount": 33,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.cherryortho.com/",
+    "phoneNumber": "(610) 769-5100",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGLOVMI1dOJlk1y5s2MczX14pWzLq_P8dyhm4L94206QgA0hWPOXz5t2jpi_u9biLQIVOMhoMEKv6CVKiOlMZxHqC-7MXmYFTfYT0AXe8KUx7sTrvtkZJwqQZhEka_oMHqdv9HOQ",
+    "cid": "16699020648227050210",
+    "fid": "0x89c43666251f6e97:0xe7bed6cdea7c92e2",
+    "placeId": "ChIJl24fJWY2xIkR4pJ86s3Wvuc"
+}

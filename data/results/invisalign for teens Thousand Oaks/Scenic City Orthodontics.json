@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Scenic City Orthodontics",
+    "address": "3326 Jenkins Rd #101, Chattanooga, TN 37421",
+    "latitude": 35.0473788,
+    "longitude": -85.1276721,
+    "rating": 4.9,
+    "ratingCount": 899,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://sceniccityortho.com/",
+    "phoneNumber": "(423) 855-4201",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8:15 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://sceniccityortho.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxfwqt6OtTCAHxPqjZxuffoZrOlIACaqWUcnH67-3wlN3lTw3Gcx2EoEjc2oMt7NgLByYeIQtsE62u2yPgE_CIeB3HuO4OucgDGs5tLXjkXO_XOiFgITtNQaEjcVFvn-Fv_ClW",
+    "cid": "10580568139282517709",
+    "fid": "0x88606390597a1a11:0x92d5baaa17c00ecd",
+    "placeId": "ChIJERp6WZBjYIgRzQ7AF6q61ZI"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Lewicki David A DDS",
+    "address": "7555 Fredle Dr #120, Concord, OH 44077",
+    "latitude": 41.665248,
+    "longitude": -81.240471,
+    "rating": 4.9,
+    "ratingCount": 63,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Doctor"
+    ],
+    "website": "http://www.lewickiortho.com/",
+    "phoneNumber": "(440) 350-7400",
+    "openingHours": {
+        "Tuesday": "9:30 AM–3:30 PM",
+        "Wednesday": "9:30 AM–4:30 PM",
+        "Thursday": "8 AM–3:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cTlTA4X6a8vflt_M2PC3jQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=138.95874&pitch=0&thumbfov=100",
+    "cid": "3161674105507142426",
+    "fid": "0x8831a4b200c54dc5:0x2be085d9024ddb1a",
+    "placeId": "ChIJxU3FALKkMYgRGttNAtmF4Cs"
+}

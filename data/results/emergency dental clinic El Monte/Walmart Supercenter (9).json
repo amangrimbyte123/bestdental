@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "1644 S Robert St, St Paul, MN 55118",
+    "latitude": 44.8969696,
+    "longitude": -93.077496,
+    "rating": 3.5,
+    "ratingCount": 6619,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3364-saint-paul-mn/?veh=seo_loc",
+    "phoneNumber": "(651) 453-0343",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJPcDY9V0Z6rIx56b9bOxNmPjaCToFRfbYVd4EPCSicd6KF4uZ8XkFxGRw25q6tZ8lH9NLBqI7jt7gf0tpJCNmnM2CtYZq43TOJsLzVfM79mTOifMFkzfYgMdklb2s0nWRRvN7t3UDZaCg",
+    "cid": "1798426145951708470",
+    "fid": "0x87f7d4bc4edba58f:0x18f54b0d2039f536",
+    "placeId": "ChIJj6XbTrzU94cRNvU5IA1L9Rg"
+}

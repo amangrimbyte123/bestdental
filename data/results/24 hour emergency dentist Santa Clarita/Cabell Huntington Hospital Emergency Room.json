@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Cabell Huntington Hospital: Emergency Room",
+    "address": "1340 Hal Greer Boulevard, Huntington, WV 25701",
+    "latitude": 38.4088753,
+    "longitude": -82.42645759999999,
+    "rating": 2.9,
+    "ratingCount": 345,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Doctor",
+        "Hospital",
+        "Hospital department",
+        "Surgeon"
+    ],
+    "website": "http://www.cabellhuntington.org/",
+    "phoneNumber": "(304) 526-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWleY48oqrP2odhn5XfWuzICKS1P0PyxDRamdzZlrLoc1lDW9S7N53_Nsnkm7iZuzvGfRxbndPVw0mZpCd0RpUD9YUcCd6eZD2VjwShkI_lBi1wZ4RfIQSpv50PIVM7h8UNyzAT4",
+    "cid": "11774878006908740255",
+    "fid": "0x88460829f660ba71:0xa368c5294b5ae29f",
+    "placeId": "ChIJcbpg9ikIRogRn-JaSynFaKM"
+}

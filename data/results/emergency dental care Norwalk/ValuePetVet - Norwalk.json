@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "ValuePetVet - Norwalk",
+    "address": "17 Park St, Norwalk, CT 06851",
+    "latitude": 41.1205114,
+    "longitude": -73.4085794,
+    "rating": 4,
+    "ratingCount": 160,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://valuepetvet.com/locations/norwalk/",
+    "phoneNumber": "(203) 939-9590",
+    "openingHours": {
+        "Tuesday": "8:15 AM–4 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8:15 AM–4 PM",
+        "Friday": "8:15 AM–4 PM",
+        "Saturday": "9:30 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://clinichq.com/online/19e69c49-ad48-49ff-8778-fea6ddcd792b"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFSuj0JASl9T47AlCXESgFmlmOL3ElJrI_CElfci5XAizZC3CIB7RZJczYvYmpYK8T2suomJSxcrUCndd2n1RAp_cDME78Z-KDeRpelnB7RZUFcJxa4Pdne8bbXNSvGmbyPKBlGRGnpQ6H",
+    "cid": "371115160674561966",
+    "fid": "0x89e81dfa75567861:0x5267745bac4efae",
+    "placeId": "ChIJYXhWdfod6IkRru_EukV3JgU"
+}

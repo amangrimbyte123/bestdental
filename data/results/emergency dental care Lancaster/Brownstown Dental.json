@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Brownstown Dental",
+    "address": "4240 Oregon Pike, Ephrata, PA 17522",
+    "latitude": 40.132591,
+    "longitude": -76.2140458,
+    "rating": 4.9,
+    "ratingCount": 167,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://brownstowndental.net/",
+    "phoneNumber": "(717) 859-4400",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_Qi0ypZvbbf-uAdYYIiW3DarCC3I4WyHLzTBLTvNi45PqUB0aFs_5XT2cA03JkuZ33sWHc44I7dnJDUSV5aNIPiO16Mhq9SbfGq92UWqcbonZ1TtA-flxD22fVBbXEKu-MTIH",
+    "cid": "3795766505041190308",
+    "fid": "0x89c616286d5e9c07:0x34ad4586874e5da4",
+    "placeId": "ChIJB5xebSgWxokRpF1Oh4ZFrTQ"
+}

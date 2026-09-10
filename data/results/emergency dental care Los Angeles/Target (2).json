@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "2576 Berryhill Rd, Montgomery, AL 36117",
+    "latitude": 32.360439299999996,
+    "longitude": -86.1602401,
+    "rating": 4.1,
+    "ratingCount": 589,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/montgomery/1825",
+    "phoneNumber": "(334) 356-6265",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMQ1Cti7FXJ_mpMC2no9Mf_wy4wjS6HsDdNqnBRFqZh-H35fGSGwWM6glPNTOBFP1UV85TLh8zaRN9YGO6p-X5M3La0tfJz95e0Hy0ApJ5ku-1QyOf0AM_OOwhiCQu98xqZGL7tINn2iIM",
+    "cid": "6181018904055012730",
+    "fid": "0x888c2c6c1ba61039:0x55c763f1de2c5d7a",
+    "placeId": "ChIJORCmG2wsjIgRel0s3vFjx1U"
+}

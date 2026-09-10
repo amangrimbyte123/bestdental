@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Gerbes",
+    "address": "2805 W Truman Blvd, Jefferson City, MO 65109",
+    "latitude": 38.5940071,
+    "longitude": -92.2249058,
+    "rating": 4.2,
+    "ratingCount": 583,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Liquor store",
+        "Seafood market"
+    ],
+    "website": "https://www.gerbes.com/stores/grocery/mo/jefferson-city/industrial-gerbes-west/615/00122?cid=loc_61500122_gmb",
+    "phoneNumber": "(573) 893-3111",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "11 AM–6 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyL2s6WD8KH8dcp6Rzs0c-kp7r2iUAvr2yiCF6Mj4tSOHrbKiXjyDuuttDx1IcbC4P_HiFy3ntIos0EFLBhzOJBf9QtlnCodTOVJ8wjp9jFyO1iKzp9VOI5pEJIxU904PwMaS9Fw",
+    "cid": "8943163535934748048",
+    "fid": "0x87db58d4be12c1ab:0x7c1c7fda5f9df590",
+    "placeId": "ChIJq8ESvtRY24cRkPWdX9p_HHw"
+}

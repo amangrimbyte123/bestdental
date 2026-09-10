@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Drs. Heffernan & Bruneau Family Dentistry",
+    "address": "131 Main St, South Lancaster, MA 01561",
+    "latitude": 42.439477,
+    "longitude": -71.6860765,
+    "rating": 5,
+    "ratingCount": 387,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.lancasterdentaloffice.com/",
+    "phoneNumber": "(978) 365-5643",
+    "openingHours": {
+        "Tuesday": "8:30 AM–8 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–8 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.lancasterdentaloffice.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKBm2kLbV84TyROA-5e9lBv_Wp5J9rEO-0MN_AEfqQoMZrZIknoRLLc7cinqtPb5spAzHRTqM_--suTJnGmWjnvhEkTZTlIItmFAfnZqvRegDJsssLdIgDJWlQ_D1KeXjUfs9L",
+    "cid": "14662906979734640200",
+    "fid": "0x89e3f1eb35bc3017:0xcb7d1c35edadd648",
+    "placeId": "ChIJFzC8Nevx44kRSNat7TUcfcs"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Bright Edge Dentistry",
+    "address": "6 Eglinton Ave E Ste 316, Toronto, ON M4P 1A6, Canada",
+    "latitude": 43.7073822,
+    "longitude": -79.3978652,
+    "rating": 4.9,
+    "ratingCount": 204,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://brightedgedentistry.com/",
+    "phoneNumber": "+1 647-492-2180",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://brightedgedentistry.com/#Book-Appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6LteDUDwkq13kHpG_hbzEm4S7F_tE-YVN9Vlizvp_Wyks_LFhDeKbRfR9VFXcxVqcSdml-heAdTi7-INwOtUXvJVojgkNIAFRSaIJZBeogWKzxoE7vhHKFF53hxu1QmAYl01LBw",
+    "cid": "10397302776011168743",
+    "fid": "0x882b333cd104a785:0x904aa3c99a541be7",
+    "placeId": "ChIJhacE0TwzK4gR5xtUmsmjSpA"
+}

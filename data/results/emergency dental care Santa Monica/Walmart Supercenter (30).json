@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "2000 John Harden Dr, Jacksonville, AR 72076",
+    "latitude": 34.8848267,
+    "longitude": -92.1125019,
+    "rating": 4,
+    "ratingCount": 3834,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/24-jacksonville-ar/?veh=seo_loc",
+    "phoneNumber": "(501) 985-8731",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFLld6BfBU25CMrI2e9Q-YREE4v9E6wYFgT8a7CHmn3WlZ_RSaze0JKdNcnPCFN9E4sh4aOZXA1rSPUHIwA-AEkGLGZ1hkR4U0ia2kX8TwcqFud22H2LwUlf1LGX2LyqPzTm1L",
+    "cid": "14027243956649551845",
+    "fid": "0x87d2eafea1541243:0xc2aac80f1dd767e5",
+    "placeId": "ChIJQxJUof7q0ocR5WfXHQ_IqsI"
+}

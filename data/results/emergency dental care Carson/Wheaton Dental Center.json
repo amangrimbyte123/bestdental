@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Wheaton Dental Center",
+    "address": "11300 Veirs Mill Rd Suite 100B, Wheaton, MD 20902",
+    "latitude": 39.041262499999995,
+    "longitude": -77.05837389999999,
+    "rating": 4.5,
+    "ratingCount": 278,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://familydentalcenter.net/?utm_campaign=gmb",
+    "phoneNumber": "(301) 965-6677",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.familydentalcenter.net/online-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgG6fkO6TF9LnefjeX9ed_abbJgYlXBDpbq7dnMmuJWjVVK9n1reoMxapn66QTL9vxlndVATmbvVtda5YCBIvgdPykeTFKTiRltCF7YHJPJQ1wMXqc8qGLoYuyojsfRQiTVA5e",
+    "cid": "13934763382126554861",
+    "fid": "0x89b7cee2c407655b:0xc16239776cc62eed",
+    "placeId": "ChIJW2UHxOLOt4kR7S7GbHc5YsE"
+}

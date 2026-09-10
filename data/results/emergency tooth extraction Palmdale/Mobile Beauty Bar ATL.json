@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "Mobile Beauty Bar ATL",
+    "latitude": 33.7704816,
+    "longitude": -84.72961099999999,
+    "rating": 5,
+    "ratingCount": 76,
+    "type": "Beauty salon",
+    "types": [
+        "Beauty salon",
+        "Barber shop",
+        "Beauty school",
+        "Beauty supply store",
+        "Service establishment",
+        "Eyelash salon",
+        "Hair extension technician",
+        "Hair extensions supplier",
+        "Make-up artist",
+        "Nail salon",
+        "Hairdresser"
+    ],
+    "website": "http://www.mobilebeautybaratl.com/",
+    "phoneNumber": "(770) 870-8680",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "8 AM–6 PM",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://mobilebeautybaratl.as.me/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkblsKWCDIOzMO99_FBLoN6Ml17WgtxaKwDvsulZcBm3J6KyMx6Qw0g4qiMpjN0CuSWD_2IBEsAY1UQX_UtywjHAFp7SYPAYs_Z2TmcuIAWAHyAO1Pzlv1WjuiBmusJpcrPU9Z1",
+    "cid": "11328398712289986502",
+    "fid": "0xaf31d522288c6577:0x9d368e9bc00987c6",
+    "placeId": "ChIJd2WMKCLVMa8RxocJwJuONp0"
+}

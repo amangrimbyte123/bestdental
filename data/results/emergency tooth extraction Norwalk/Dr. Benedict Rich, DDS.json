@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Dr. Benedict Rich, DDS",
+    "address": "6 Eversley Ave, Norwalk, CT 06851",
+    "latitude": 41.1109521,
+    "longitude": -73.4066227,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://benrich.com/",
+    "phoneNumber": "(203) 838-2588",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://benrich.com/request-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnuT4tfW3DNgsJIc_PZpTHqw7t2-pJAPwbtxpU3wirIj2LyKI0lysYWPhhbI12a0IVhsNIgU4RdqEYqy9xz0qiVSAcl_eh4COvE1aSPwLQKflUoBzoEh95vg_Iukj7OoAMrJVlTzA",
+    "cid": "4145550594171475842",
+    "fid": "0x89e81c2f67323a87:0x3987f44d24001782",
+    "placeId": "ChIJhzoyZy8c6IkRghcAJE30hzk"
+}

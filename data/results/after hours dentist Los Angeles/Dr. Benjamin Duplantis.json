@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Dr. Benjamin Duplantis",
+    "address": "5000 Common St Ste 400, Lake Charles, LA 70607",
+    "latitude": 30.1660334,
+    "longitude": -93.2146901,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentistlakecharlesla.com/",
+    "phoneNumber": "(337) 602-9121",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=l2wI0qrENjN2OpggHDs2Yg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=154.18628&pitch=0&thumbfov=100",
+    "cid": "12449745602545907674",
+    "fid": "0x863b86fe20c00001:0xacc661a9f7baf7da",
+    "placeId": "ChIJAQDAIP6GO4YR2ve696lhxqw"
+}

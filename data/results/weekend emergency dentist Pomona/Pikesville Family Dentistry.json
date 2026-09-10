@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Pikesville Family Dentistry",
+    "address": "1864 Reisterstown Rd # C, Pikesville, MD 21208",
+    "latitude": 39.3904274,
+    "longitude": -76.74148389999999,
+    "rating": 3.4,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.pikesvillefamilydentistry.com/",
+    "phoneNumber": "(410) 484-4140",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPP3l3nh81enPlAXeuwoBUCyzXRsG721UBvlT7qbTy0ggbEd65f2zJ26Gs_pHJv5ueogJOuPCWZ1IClH9ZJZGv_6Ox5_sy9XYdo9ERuqpan29lSGd7o7nMnng5kBjtocoh1-9PEtlajtid",
+    "cid": "12574223364814364557",
+    "fid": "0x89c81754060b3431:0xae809d877a2d5f8d",
+    "placeId": "ChIJMTQLBlQXyIkRjV8teoedgK4"
+}

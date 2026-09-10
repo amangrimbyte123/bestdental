@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Wynnewood Dental Arts",
+    "address": "300 E Lancaster Ave Ste 101, Wynnewood, PA 19096",
+    "latitude": 40.0025459,
+    "longitude": -75.2815758,
+    "rating": 4.9,
+    "ratingCount": 230,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.wynnewooddentalarts.com/",
+    "phoneNumber": "(610) 642-0139",
+    "openingHours": {
+        "Tuesday": "10:30 AM–7 PM",
+        "Wednesday": "8:45 AM–6 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11:30 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://wynnewooddentalarts.com/book-an-appointment/?utm_source=GoogleOrganic&utm_medium=GMBappointment&utm_campaign=GMBAppointmentLink"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWns6seKZwFKcgCVTOst4DtyHfxbGMPZp5Qkqoonuxc28E4XSO-ws_x9vnSBHah-JN59wEf9sYvAKmTx_oD6PuGuORTtKS9gLOvlbIPK0-HN1Tk3YRPBha1Hd1aQY2Q_hI8_aYOD",
+    "cid": "15391356058156518118",
+    "fid": "0x89c6c09038a79c87:0xd59914c9b9f9cae6",
+    "placeId": "ChIJh5ynOJDAxokR5sr5uckUmdU"
+}

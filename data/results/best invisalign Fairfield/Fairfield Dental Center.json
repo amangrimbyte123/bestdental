@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Fairfield Dental Center",
+    "address": "271 US-46 D108, Fairfield, NJ 07004",
+    "latitude": 40.8776552,
+    "longitude": -74.3004098,
+    "rating": 4.9,
+    "ratingCount": 45,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://fairfieldnjdentist.com/",
+    "phoneNumber": "(973) 227-1414",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "Closed",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "http://dental4.me/fairfielddentalcenter"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndkIVfrD2cq_RYeDaBcm-9WHVMgu7pTa-DNt9X6yN3pABur0yXC7SwIoB0RpcPQiotcUSeIXjr2Rel3963h7LIPT0lEu3-DO6KL7pV1UVdfZNlt2YQ26Mhs1WlfxI-5HljVs3B",
+    "cid": "11700387601863537952",
+    "fid": "0x89c30121dfff230d:0xa26020885775f520",
+    "placeId": "ChIJDSP_3yEBw4kRIPV1V4ggYKI"
+}

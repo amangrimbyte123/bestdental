@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "121 W Elmsley Dr, Greensboro, NC 27406",
+    "latitude": 36.0023574,
+    "longitude": -79.7993774,
+    "rating": 3.9,
+    "ratingCount": 5540,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5320-greensboro-nc/?veh=seo_loc",
+    "phoneNumber": "(336) 370-0775",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-4yEqo6CJcBT6Ac_Tw8YcZPByG_SN1l0a5Z-t1q_O2vYnc10hwgf2DypPKwCS8kNNdz1YHwu6zoo9DuWG8iIeBSX_3-SQsiGh4D_I_QpyEgVFGKjieI-NRQzh_JoYm66N6ysh",
+    "cid": "7258614108449947888",
+    "fid": "0x885319df3c288afb:0x64bbc712e7cc40f0",
+    "placeId": "ChIJ-4ooPN8ZU4gR8EDM5xLHu2Q"
+}

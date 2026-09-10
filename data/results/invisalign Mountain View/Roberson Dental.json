@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Roberson Dental",
+    "address": "357 Office Park Dr, Birmingham, AL 35223",
+    "latitude": 33.4780351,
+    "longitude": -86.7782443,
+    "rating": 5,
+    "ratingCount": 248,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://robersondental.com/",
+    "phoneNumber": "(205) 871-2838",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/darrellkeithrobersondmd"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7pQnFYCDSFyoBoEyf_IadcxsHWrK2xAwYTd_agp62jUt6d9BzK36RHgjkwOllEpnqbyHDMJIpiCqsyv5byFvIBwx1Qcy-4IWX5TGxRbdOzcS_3nqe_6KVJA14oQFber3u0tZH",
+    "cid": "5761617645374327388",
+    "fid": "0x88891983a127c991:0x4ff560b8dc28ca5c",
+    "placeId": "ChIJkcknoYMZiYgRXMoo3Lhg9U8"
+}

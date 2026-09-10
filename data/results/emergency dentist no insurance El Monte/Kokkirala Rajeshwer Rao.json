@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Kokkirala Rajeshwer Rao",
+    "address": "1418 Wythe Pl, Bronx, NY 10452",
+    "latitude": 40.8399947,
+    "longitude": -73.9143505,
+    "rating": 3.7,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "phoneNumber": "(718) 681-8901",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "10 AM–7 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PtrHCfkCJPhqjwwwdy213Q&cb_client=search.gws-prod.gps&w=80&h=92&yaw=82.48238&pitch=0&thumbfov=100",
+    "cid": "12535607487248343057",
+    "fid": "0x89c2f43f255326d9:0xadf76c97d92a2011",
+    "placeId": "ChIJ2SZTJT_0wokRESAq2Zds960"
+}

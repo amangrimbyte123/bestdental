@@ -1,0 +1,32 @@
+{
+    "position": 17,
+    "title": "PENOBSCOT Community Health Center",
+    "address": "1012 Union St, Bangor, ME 04401",
+    "latitude": 44.815567,
+    "longitude": -68.8086544,
+    "rating": 3.8,
+    "ratingCount": 51,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Community health center",
+        "Family practice physician",
+        "Medical laboratory",
+        "Nurse practitioner"
+    ],
+    "website": "https://pchc.com/",
+    "phoneNumber": "(207) 404-8100",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "8 AM–4:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fONpAgCgCDake_6LVXubEg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=17.260683&pitch=0&thumbfov=100",
+    "cid": "14686430540726982670",
+    "fid": "0x4cae4ad695f8531f:0xcbd0aec3c67ad80e",
+    "placeId": "ChIJH1P4ldZKrkwRDth6xsOu0Ms"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Columbia Dental",
+    "address": "91 East Ave, Norwalk, CT 06851",
+    "latitude": 41.1170506,
+    "longitude": -73.4077345,
+    "rating": 4,
+    "ratingCount": 106,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Orthotics & prosthetics service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://columbiadental.com/",
+    "phoneNumber": "(203) 299-0111",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "11 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlohuFPybrmeK4ntBgBCpp7aJtFtR3TjF_mrdRe1_-miditncThdoKQsfm7_svp243o0oM48BXErG0cInUlqRQ4nNpJDgzS_G-dqE3WpHYd8dKE4UfmkV2_IVsSF2Ksy-g2K0_1EQ",
+    "cid": "2411529013659089746",
+    "fid": "0x89e81c308acf8cab:0x217778dc70b2bb52",
+    "placeId": "ChIJq4zPijAc6IkRUruycNx4dyE"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Dr. Carol Felder.",
+    "address": "37 North Ave #103, Norwalk, CT 06851",
+    "latitude": 41.1217848,
+    "longitude": -73.40794319999999,
+    "rating": 3.8,
+    "ratingCount": 46,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(475) 267-2892",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "9 AM–1 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Ci55zamyU_PLBPbegRnw1A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=117.00297&pitch=0&thumbfov=100",
+    "cid": "10141101757909943538",
+    "fid": "0x89e81c2cfd267d09:0x8cbc6e51a74fc4f2",
+    "placeId": "ChIJCX0m_Swc6IkR8sRPp1FuvIw"
+}

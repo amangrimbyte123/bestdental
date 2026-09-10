@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Hamilton Dental Care",
+    "address": "2 Audubon Ct, Bloomsburg, PA 17815",
+    "latitude": 41.023224299999995,
+    "longitude": -76.42374579999999,
+    "rating": 4.8,
+    "ratingCount": 187,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://www.hamilton-dental-care.com/",
+    "phoneNumber": "(570) 387-0533",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfmqzdQ30quSy_SakH7oRfL7cYsBC5ndi6kflWEaLQ88RTi_acoir5ipEkF0XJELuVxJnD7uxpSJeu27H9NAFAog4PWOZ9LeQiVjl5lsYx2NQ5yWtiFFxJwQPLj7HqiCvMlc9YgQ",
+    "cid": "579856183789082998",
+    "fid": "0x89cf7d80cddb920b:0x80c10207f8fd976",
+    "placeId": "ChIJC5LbzYB9z4kRdtmPfyAQDAg"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Delaware Dental Solutions",
+    "address": "131 Becks Woods Dr, Bear, DE 19701",
+    "latitude": 39.6168992,
+    "longitude": -75.69912149999999,
+    "rating": 4.8,
+    "ratingCount": 749,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://dedentalsolutions.com/",
+    "phoneNumber": "(302) 409-3050",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://www.dedentalsolutions.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSmK4BNrFIYztlXxDQfah2ZbITfg0CQAuU18f0vkmfFELGEqlQUj0xFqh2YI59zC4xgyGmW-sYpY3f5NZjfV7yiCO_yhRbS2DFkgISpfSPioASnTgaGpZZjqGgr0R0mjYMP3Gi",
+    "cid": "7123628392932448938",
+    "fid": "0x89c707d28576d37f:0x62dc3647e0a01aaa",
+    "placeId": "ChIJf9N2hdIHx4kRqhqg4Ec23GI"
+}

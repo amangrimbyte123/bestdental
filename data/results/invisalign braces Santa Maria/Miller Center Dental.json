@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Miller Center Dental",
+    "address": "22 Old Short Hills Rd Ste 206, Livingston, NJ 07039",
+    "latitude": 40.7695441,
+    "longitude": -74.3008424,
+    "rating": 4.8,
+    "ratingCount": 212,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://themillercenter.com/",
+    "phoneNumber": "(973) 576-5977",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–2 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/bfb92296-c848-4dbb-a3c2-bf80dba4a43f/request-appointment?source=WEBSITE"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFZ7OR6dHayrHPHmp0-MzDcwYmt04p_bV7CvsK1kqb1fJsExzFko90VA3c6cPVdMEzc72djygnPzf0t5_SAxSD1KGGbO_F3YXiOV-TA1k1rUMOlMP5g2x9yF2Bm5rj4gTgEcJsPQ",
+    "cid": "5222798296431659221",
+    "fid": "0x89c3abf98bd28725:0x487b1b61085308d5",
+    "placeId": "ChIJJYfSi_mrw4kR1QhTCGEbe0g"
+}

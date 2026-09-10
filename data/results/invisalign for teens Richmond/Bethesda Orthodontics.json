@@ -1,0 +1,30 @@
+{
+    "position": 11,
+    "title": "Bethesda Orthodontics",
+    "address": "4833 Bethesda Ave #202, Bethesda, MD 20814",
+    "latitude": 38.981016499999996,
+    "longitude": -77.0972951,
+    "rating": 4.9,
+    "ratingCount": 190,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://www.bethesdaorthodontics.com/",
+    "phoneNumber": "(301) 656-0600",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlm91NJA8QQxvNG39XVlxBJc0XP4jsk0S_3Ky4gIRJ-Tal5zw_SZPv6JUiVZ7hqKGduGe1Oufn1_DITGGdFg_bylIxuQO01zAisSEgcCfQGIMvPzTL4W_Uu7hBgFdBxP1Ugk1EO",
+    "cid": "11200647300005642289",
+    "fid": "0x89b7c97c0b7a33a1:0x9b70b16033464031",
+    "placeId": "ChIJoTN6C3zJt4kRMUBGM2CxcJs"
+}

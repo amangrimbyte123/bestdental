@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "VCA Joliet Animal Hospital",
+    "address": "220 N Hammes Ave, Joliet, IL 60435",
+    "latitude": 41.526661999999995,
+    "longitude": -88.13148799999999,
+    "rating": 4.2,
+    "ratingCount": 233,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet boarding service",
+        "Pet groomer"
+    ],
+    "website": "https://vcahospitals.com/joliet?utm_source=maps&utm_medium=organic&utm_campaign=AU_251",
+    "phoneNumber": "(815) 729-0770",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/joliet/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au251"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6vZ9cobxOFpDusIUjkSn0TysWhFSxQC5d_auwCYQ0-7PYGR83YMysTtKU7eayDv1UBAwDuUiWNNgg4XBi2sSTh77ruT5RvKlJPEg3UeI6pt13p87EuMVYZ4BWTviDYI2f61U",
+    "cid": "15801326792277023586",
+    "fid": "0x880e61a02e7c6bf9:0xdb4996ffa188db62",
+    "placeId": "ChIJ-Wt8LqBhDogRYtuIof-WSds"
+}

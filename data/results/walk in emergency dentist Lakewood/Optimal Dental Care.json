@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Optimal Dental Care",
+    "address": "2924 University Pkwy, Sarasota, FL 34243",
+    "latitude": 27.388400299999997,
+    "longitude": -82.5116918,
+    "rating": 4.9,
+    "ratingCount": 294,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://optimaldentalcarefl.com/",
+    "phoneNumber": "(941) 977-4347",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://book.allinone.dental/optimal?rwg_token=AE37R_g7103ELhb8RiVd976DmXgNLi0QxIc3bGpV-2ANpL5QtnAEjgabEHkM-sV02lR59BHJdtHD2iLuJTetVYisEf63i7I6GA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_lTBKJjGSriKXcSC7j2bHekNIy-Sw27lw9CsmNB0iJRTp1qP50Boqaw6FVRjTXwD7dis9dOvtSt39Pl2e8hrsugHsWvox0ovJEBXADIu47exbkX3nUBGlOTFlfXITlhVBfJ6qgNU_5L4",
+    "cid": "22063457651476117",
+    "fid": "0x88dee8ed63448689:0x4e62990bd54695",
+    "placeId": "ChIJiYZEY-3o3ogRlUbVC5liTgA"
+}

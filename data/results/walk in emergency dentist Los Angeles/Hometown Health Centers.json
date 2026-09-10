@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Hometown Health Centers",
+    "address": "1044 State St, Schenectady, NY 12307",
+    "latitude": 42.8011741,
+    "longitude": -73.9282207,
+    "rating": 3.5,
+    "ratingCount": 459,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Doctor",
+        "Obstetrician-gynecologist",
+        "Mental health clinic",
+        "Pediatrician"
+    ],
+    "website": "https://www.hometownhealthcenters.org/",
+    "phoneNumber": "(518) 370-1441",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnHcW1epiKWmczyGEIeWlQn4vliUw84cPGpnL7aAwY12OY3QpVSRv_y2ZhMuCURlc0YT8a9iS8X1CH_imFDCOi8urJouombsHoSHc7_DKYJV51LIFBrYo3ud4wH7nlWJgjs5aE",
+    "cid": "14411487288212732951",
+    "fid": "0x89de71f92182bac7:0xc7ffe35552fa3c17",
+    "placeId": "ChIJx7qCIflx3okRFzz6UlXj_8c"
+}

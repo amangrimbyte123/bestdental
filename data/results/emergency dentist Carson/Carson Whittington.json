@@ -1,0 +1,26 @@
+{
+    "position": 16,
+    "title": "Carson Whittington",
+    "address": "1300 N Main St, Marion, SC 29571",
+    "latitude": 34.193273,
+    "longitude": -79.39712659999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.whittingtondental.net/",
+    "phoneNumber": "(843) 423-3481",
+    "openingHours": {
+        "Tuesday": "8 AM–12:30 PM, 2–5 PM",
+        "Wednesday": "8 AM–12:30 PM, 2–5 PM",
+        "Thursday": "8 AM–12:30 PM, 2–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12:30 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=9WgDsuLtGso3kJNgC72bfA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=102.91443&pitch=0&thumbfov=100",
+    "cid": "5359825306067353693",
+    "fid": "0x885552dcae6980ad:0x4a61ecb7e24b405d",
+    "placeId": "ChIJrYBprtxSVYgRXUBL4rfsYUo"
+}

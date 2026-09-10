@@ -1,0 +1,38 @@
+{
+    "position": 19,
+    "title": "Target",
+    "address": "3020 Walter Payton Memorial Hwy, Oswego, IL 60543",
+    "latitude": 41.6962385,
+    "longitude": -88.3161863,
+    "rating": 4,
+    "ratingCount": 498,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/oswego/1402",
+    "phoneNumber": "(630) 554-4000",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaL1aWxWc05sITlNHAwW_St-P41ersrta_JH9zFe7Q5PgPPEWbSOtQfRgRamBtvz3f3r593MlJi7Wwfho9i1bPjebpkh3eGOxPMzgVSwS59ta7Fz94wzFNU3jextiH7-xAnbg",
+    "cid": "13445404666146303365",
+    "fid": "0x880ef1d9f3d11695:0xba97ac4e9b07ad85",
+    "placeId": "ChIJlRbR89nxDogRha0Hm06sl7o"
+}

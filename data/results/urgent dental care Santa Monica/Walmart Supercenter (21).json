@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1451 Woodruff Rd, Greenville, SC 29607",
+    "latitude": 34.822685899999996,
+    "longitude": -82.2812311,
+    "rating": 3.8,
+    "ratingCount": 6830,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/640-greenville-sc/?veh=seo_loc",
+    "phoneNumber": "(864) 297-3031",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJvjW95Yq_t2HAT74L92WFKu-VFEiD3Vqoq9BTmvChaZrbCFctL7keLoD4d2pgfBEqFYZOERnek4uRWgBG8Q2ZuQ0Wyd0VrrnGp_3Svnqaz6N6HoeGqnymU65EdZfKutXHNwftpQ",
+    "cid": "14259617314432581554",
+    "fid": "0x885828c1ee0cbc4b:0xc5e4566593c37fb2",
+    "placeId": "ChIJS7wM7sEoWIgRsn_Dk2VW5MU"
+}

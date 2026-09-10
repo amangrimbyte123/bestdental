@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Rand Memorial Hospital",
+    "address": "G8J4+RVM, E Mall, Freeport, Bahamas",
+    "latitude": 26.5320964,
+    "longitude": -78.6928276,
+    "rating": 3.3,
+    "ratingCount": 32,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "phoneNumber": "+1 242-350-6700",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2E6qt-Nvk7cPWiOrYMb9RHc5EFbUGECD8kJo8EhTufzm3vW13QlSTvBVOqyyq1l9P3lmmfCyIDi6UcNru8Q__t-jSEeaOnQVwz12_E9t4BbsehzLHxO6nhdW2kgpizjgPza3f",
+    "cid": "15231618434342124760",
+    "fid": "0x892727d7c1624a19:0xd3619443f540fcd8",
+    "placeId": "ChIJGUpiwdcnJ4kR2PxA9UOUYdM"
+}

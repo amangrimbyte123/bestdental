@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "ONE9 Travel Center",
+    "address": "111 Mill Branch Rd, Latta, SC 29565",
+    "latitude": 34.3402378,
+    "longitude": -79.5327248,
+    "rating": 4,
+    "ratingCount": 1305,
+    "type": "Truck stop",
+    "types": [
+        "Truck stop",
+        "Convenience store",
+        "Gas station"
+    ],
+    "website": "https://locations.pilotflyingj.com/us/sc/latta/111-mill-branch-rd",
+    "phoneNumber": "(843) 752-5047",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://pilotcompany.com/park"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxCg1hTCKLysAWjD5O7vwCl0WvZDhYwD3fd8cANLCz4KptKx66G_vpqv4ZamHahAQr1pbh3qik2bAYPESioeUc-4mvb2Q8N5o2kQBjxEjlTeZeG8SeOlqtI6wKzEgCUHHkXSAn",
+    "cid": "7903745865385078092",
+    "fid": "0x885548c42280e5e5:0x6dafbefd1d3d6d4c",
+    "placeId": "ChIJ5eWAIsRIVYgRTG09Hf2-r20"
+}

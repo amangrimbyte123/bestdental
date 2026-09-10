@@ -1,0 +1,34 @@
+{
+    "position": 5,
+    "title": "20/20 dentistry",
+    "address": "1601 Walnut St #801, Philadelphia, PA 19102",
+    "latitude": 39.9499527,
+    "longitude": -75.1676791,
+    "rating": 4.8,
+    "ratingCount": 110,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.2020-dentistry.com/",
+    "phoneNumber": "(215) 567-4949",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/dentist/pierre-mouradian-dmd-65109?LocIdent=42732&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pr_MXKwOiyt6kmQPLPOVeajXh-lo_ewUdPTVpRk2ZH_EbRuVMpR-entity&rwg_token=AE37R_hcXnQZSryV5GRxlhnqxdgS9mEgptmOzrWZTzVEWPSMBEPP-ebWX-UAWTCdabaYdlos2Ur1LRHquARZLBYgTr5N7qHTCQ%3D%3D",
+        "https://www.mogo.com/Registration/Appointment/Index"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnc9imLV2xiRpjyaZoTt7qU_Ei0wdkxrWulYqGrRgNgnP-ACG0sDzpv2nVipAmW-27DMPUdbVPyMNDzwS3CUlNE9YX-d66TPV1hHml6Rc371fkqgx_YBYSkfoP6s8nnvbuM6zwWcA",
+    "cid": "6480832157028333310",
+    "fid": "0x89c6c63074adc4db:0x59f08a82889a36fe",
+    "placeId": "ChIJ28StdDDGxokR_jaaiIKK8Fk"
+}

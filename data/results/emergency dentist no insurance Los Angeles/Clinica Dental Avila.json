@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "Clinica Dental Avila",
+    "address": "5050 W Pike Plaza Rd, Indianapolis, IN 46254",
+    "latitude": 39.834063799999996,
+    "longitude": -86.246496,
+    "rating": 4,
+    "ratingCount": 169,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist"
+    ],
+    "website": "http://www.indianapolisdentalclinic.com/team.htm",
+    "phoneNumber": "(317) 295-1470",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnAUQUrL6xF4Zyn5ckhbcwZkcmcQAU2lU8yjxrEiRZvw3HWQnjzlxfwsjuYCOONqo34iWC1QqSUAXVSLkkX66csrvqJAfMOYr_7C7idTetSd9tu8Z7ntAgY7JvoBgEC7gjRcRB76g",
+    "cid": "3685362635641884243",
+    "fid": "0x886b5608a9aa3793:0x332509ca8dee8e53",
+    "placeId": "ChIJkzeqqQhWa4gRU47ujcoJJTM"
+}

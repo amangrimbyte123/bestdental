@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "Dollar General",
+    "address": "8571A Fort Smallwood Rd, Pasadena, MD 21122",
+    "latitude": 39.1520803,
+    "longitude": -76.5191521,
+    "rating": 4.2,
+    "ratingCount": 267,
+    "type": "Dollar store",
+    "types": [
+        "Dollar store",
+        "Convenience store",
+        "Discount store",
+        "Drug store",
+        "Gift shop",
+        "Grocery store",
+        "Produce market",
+        "Toy store"
+    ],
+    "website": "https://www.dollargeneral.com/store-directory/md/pasadena/7636",
+    "phoneNumber": "(410) 793-7861",
+    "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJ11IKj5JvtpvhE9xNTUL4_RRNjgmZLxqxLnmuehHUI2NOm4_jdZnw74BQ7TgT4FSAfWOA5dPTKawoQovrkkzNJBd-DEPDFaxo5Jk8jqad67BAUJHqpmAmjYX9BrmnHQabVulNhaR549_p",
+    "cid": "15770780506056948944",
+    "fid": "0x89b7fef46b1d2e07:0xdadd1150262dfcd0",
+    "placeId": "ChIJBy4da_T-t4kR0PwtJlAR3do"
+}

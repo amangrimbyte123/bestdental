@@ -1,0 +1,40 @@
+{
+    "position": 11,
+    "title": "ONE Dental Miami",
+    "address": "1330 Coral Wy #100, Miami, FL 33145",
+    "latitude": 25.750764999999998,
+    "longitude": -80.2170019,
+    "rating": 4.8,
+    "ratingCount": 369,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Dentist",
+        "Endodontist",
+        "Facial spa",
+        "Orthodontist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.onedentalmiami.com/",
+    "phoneNumber": "(305) 285-5150",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.onedentalmiami.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU84-5vpfhHtlTSHHswLhZiB8sX5cbpRP3hr8uAnlAQsManwXP_HOz5ShzEmHVV-6b0fmjyLXlzmQWH8y5pDw5qTZf5Ou5vV2QVn2ZV93m9s9GkVYKnOsueLetSi-Si1zdNLlO",
+    "cid": "12813898431501466013",
+    "fid": "0x88d9b65bbc36ea39:0xb1d41cbb8594799d",
+    "placeId": "ChIJOeo2vFu22YgRnXmUhbsc1LE"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 10,
+    "title": "Dental Costa Rica",
+    "address": "C. 64, San José, Urbanizacion Castro, 10110, Costa Rica",
+    "latitude": 9.940825799999999,
+    "longitude": -84.1076799,
+    "rating": 4.9,
+    "ratingCount": 195,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental implants periodontist",
+        "Oral and maxillofacial surgeon",
+        "Dental clinic"
+    ],
+    "website": "http://www.dentalcostarica.cr/",
+    "phoneNumber": "+506 6144 3030",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://wa.me/50661443030?text=Deseo%20agendar%20una%20cita"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWla6f67dPpK9cDOI_uSo9UIj77dlsGAoKmtMv_QxT9JSv_g73Dixz80i_bMCcWQjVUH8NpyoLp7L8HKRnfc-ITnC5k1iwIm7NSXlGYcfNI5rU-S89b6LEvkRmbOGaef8AOApAO-S_oKxn0K",
+    "cid": "13512175662968280595",
+    "fid": "0x8fa0fb56060a60ef:0xbb84e42cc5e71613",
+    "placeId": "ChIJ72AKBlb7oI8RExbnxSzkhLs"
+}

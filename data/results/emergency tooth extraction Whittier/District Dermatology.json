@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "District Dermatology",
+    "address": "6711 Whittier Ave #101, McLean, VA 22101",
+    "latitude": 38.931529499999996,
+    "longitude": -77.1753505,
+    "rating": 4.8,
+    "ratingCount": 455,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "http://www.districtderm.com/",
+    "phoneNumber": "(703) 992-9211",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.districtderm.com/schedule?utm_source=google_apt&ao=Google"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCix6HWoFTcn3a7x0jthgMwgxFyDV8N89XH_8TIV4xUVzdvAD-ehg2V1eKkr8TfxqGld2VFsm8tGnF9j95azz8RDFwqQc1N_ZlMlpZ6ettD_PCgOvd1Kie9xEs8oOOMY7k77GA",
+    "cid": "8802055866668733234",
+    "fid": "0x89b7b543309aaaab:0x7a272f2ce9eed332",
+    "placeId": "ChIJq6qaMEO1t4kRMtPu6SwvJ3o"
+}

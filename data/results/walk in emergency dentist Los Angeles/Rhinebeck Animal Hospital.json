@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Rhinebeck Animal Hospital",
+    "address": "6450 Montgomery St, Rhinebeck, NY 12572",
+    "latitude": 41.9299043,
+    "longitude": -73.91194639999999,
+    "rating": 4.7,
+    "ratingCount": 183,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Cremation service",
+        "Emergency veterinarian service",
+        "Pet supply store",
+        "Veterinarian",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://www.rhinebeckanimalhospital.com/",
+    "phoneNumber": "(845) 876-6008",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–12 PM, 2–6 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.provetcloud.com/5656/onlinebooking/?lang=en-usequest"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqjsVg8LCdJhQHcwNfGRLf6i7YTwKvelwmmCFNuTjDKtqOBi_U0fywrf2DQa6tjepQ0ol5HNoTIpuDz-Msl8bSUYWo0ItDvfp8Q6_3KP89tChD5X4MbjacoboFDfkT8mRrqOk0dQ",
+    "cid": "16741551231952682670",
+    "fid": "0x89dd0c4785e65bf9:0xe855f025198afeae",
+    "placeId": "ChIJ-VvmhUcM3YkRrv6KGSXwVeg"
+}

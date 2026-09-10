@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Jewish General Hospital",
+    "address": "3755 Chem. de la Côte-Sainte-Catherine, Montréal, QC H3T 1E2, Canada",
+    "latitude": 45.497493299999995,
+    "longitude": -73.63001009999999,
+    "rating": 3.1,
+    "ratingCount": 1419,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cancer treatment center",
+        "General hospital",
+        "Heart hospital",
+        "Hospital",
+        "Medical laboratory",
+        "Women's health clinic",
+        "Otolaryngology clinic",
+        "Psychiatric hospital",
+        "Skin care clinic",
+        "Surgical center"
+    ],
+    "website": "https://www.jgh.ca/",
+    "phoneNumber": "+1 514-340-8222",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltVmNLJezava1W95cdCwmvh1UMPSvvYx6-uqzzRf2mgm20XIJfac-Zz8ci2luRvoasAKuR3fFV5CSyExQPtEghXEQID1eFef2-kb3YWQg4aMOfyBPnRlFV7LGb-PgdPRUAvzh85w",
+    "cid": "13548439182244837345",
+    "fid": "0x4cc919eec8ecff79:0xbc05b9a74eaff7e1",
+    "placeId": "ChIJef_syO4ZyUwR4fevTqe5Bbw"
+}

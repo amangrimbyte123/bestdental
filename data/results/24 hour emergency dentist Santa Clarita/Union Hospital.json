@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Union Hospital",
+    "address": "1606 N 7th St, Terre Haute, IN 47804",
+    "latitude": 39.485315799999995,
+    "longitude": -87.4099859,
+    "rating": 2.5,
+    "ratingCount": 398,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Anesthesiologist",
+        "Doctor",
+        "General hospital",
+        "Hospital department",
+        "Midwife",
+        "Pharmacy",
+        "Psychologist",
+        "Radiologist"
+    ],
+    "website": "http://union.health/",
+    "phoneNumber": "(812) 238-7000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEWBat8C5sLRfEOUN-ZaoE8Trfg1RidvvXXCqgE2k4tLN6yAn8-IrryZSBrp4SkZBBJQoRtE7cwDpwXUrobi3Xg2xz31FPfGzqihql117oP_02fbUA8aFSHN6cAb3Jp6K9bt45XA",
+    "cid": "2878160069043914375",
+    "fid": "0x886d6510878b164b:0x27f147556a138687",
+    "placeId": "ChIJSxaLhxBlbYgRh4YTalVH8Sc"
+}

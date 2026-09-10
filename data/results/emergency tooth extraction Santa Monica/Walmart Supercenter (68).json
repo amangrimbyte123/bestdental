@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "1693 Stringtown Rd, Grove City, OH 43123",
+    "latitude": 39.875564499999996,
+    "longitude": -83.0427017,
+    "rating": 3.8,
+    "ratingCount": 7671,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5466-grove-city-oh/?veh=seo_loc",
+    "phoneNumber": "(614) 539-8560",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncSxFTMgIalDsZGYCJKWZvlM5baiNYabUDcG1XT-cV6PHBEdLPFUWZVezgsdLJ9oX68U_F6ZTU38xzu8XYf1lBWAroqi6C5vAkHDk_1biDHajBSEGM27Wfcx9UHz2tmenO0rfu",
+    "cid": "17907756744885807262",
+    "fid": "0x883884f345310d9d:0xf88521e14f06289e",
+    "placeId": "ChIJnQ0xRfOEOIgRnigGT-Ehhfg"
+}

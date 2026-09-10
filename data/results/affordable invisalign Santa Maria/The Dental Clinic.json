@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "The Dental Clinic",
+    "address": "4869 Dundas St W Suite 201, Etobicoke, ON M9A 1B3, Canada",
+    "latitude": 43.6500965,
+    "longitude": -79.5272215,
+    "rating": 4.8,
+    "ratingCount": 130,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Periodontist"
+    ],
+    "website": "http://www.thedentalclinic.ca/",
+    "phoneNumber": "+1 416-233-9581",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–2:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWljmN5Es_biqFc_MhwzN00nPIfBP_-67m0VWjhlcvz50qwwu4PWVRaBjJ80BcnY6uJhl1iUZMKuHSvUERnxm_7tMRJ_1BIPp4d-wpLcSll7cL0g3kEiMPbTupfcz-cE8n61xMgpGw",
+    "cid": "7006301278027916497",
+    "fid": "0x882b36576d18d807:0x613b61e4323824d1",
+    "placeId": "ChIJB9gYbVc2K4gR0SQ4MuRhO2E"
+}

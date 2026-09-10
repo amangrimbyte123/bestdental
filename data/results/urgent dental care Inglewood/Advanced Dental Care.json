@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Advanced Dental Care",
+    "address": "142 Joralemon St #6e, Brooklyn, NY 11201",
+    "latitude": 40.692707999999996,
+    "longitude": -73.993561,
+    "rating": 4.5,
+    "ratingCount": 541,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "https://dentistbrooklyn.com/",
+    "phoneNumber": "(718) 395-9772",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "http://www.dentistbrooklyn.com/appointment-request/",
+        "https://nexhealth.info/book/appt/advanced-dental-care?lid=682&rwg_token=AE37R_ghl0iqyY2hSPcxcdX00a3KThtjJaTp7-SiTS5MEfZ8AIgK6BeZTsezC85gvP_k65u8kOA6tnPhppHx-8tPAyRCS_hqyQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlY-JDi6vBS7MyOzsilR8pBarhWIo01iglmzCRYs9wiq247iflCnKbEgS6PGTUhL7r36Vs6pRlMK5t3E-tYolCVPY20ieF0extOa1DVAHo1BOvvOneoTFTvuG17jy5KdHbYyeHP",
+    "cid": "10332770491863393678",
+    "fid": "0x89c25ccc236eb963:0x8f6560045927e58e",
+    "placeId": "ChIJY7luI8xcwokRjuUnWQRgZY8"
+}

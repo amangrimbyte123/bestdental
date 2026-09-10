@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Culver Dental Clinic",
+    "address": "1001 N Lake Shore Dr, Culver, IN 46511",
+    "latitude": 41.2227634,
+    "longitude": -86.4153693,
+    "rating": 3.4,
+    "ratingCount": 5,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.culverdental.com/",
+    "phoneNumber": "(574) 842-3465",
+    "openingHours": {
+        "Tuesday": "8–11:30 AM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8–11:30 AM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWma3ED4NQ16MjQdDxZW4GB_FcBuFlD6YYb5uYnEdByumDtiEQlNMdCm_MrMsSkklzAH7wle1Ro3rUOIgchsCE3ZU3NxyexLgjwJhEpFZLJ9NXWzMhqLtKlCDYYd_tau4L8l4y3sLA",
+    "cid": "3602621052381278754",
+    "fid": "0x8813fd559365cae3:0x31ff14c27787b222",
+    "placeId": "ChIJ48plk1X9E4gRIrKHd8IU_zE"
+}

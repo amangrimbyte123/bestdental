@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Athens Limestone Hospital",
+    "address": "700 Market St W, Athens, AL 35611",
+    "latitude": 34.8039061,
+    "longitude": -86.97882949999999,
+    "rating": 4.6,
+    "ratingCount": 3728,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Internist"
+    ],
+    "website": "http://www.athenslimestonehospital.com/",
+    "phoneNumber": "(256) 233-9292",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnLUcQzQlt6iH5PKgxsOxfVriaiQqkfPqTvnpqzR7FXCR81OgVMxXkEJT_UOSVrO87v5Q08NCQQSrZf2MCh8iLqzRgYHxjYCsl65FHJgVDRCCjiegMnTLJaJdgzHse58mCgt8R_",
+    "cid": "3849766419707175958",
+    "fid": "0x88628b5dfce2c4c3:0x356d1e296adfa416",
+    "placeId": "ChIJw8Ti_F2LYogRFqTfaikebTU"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Bourbon Family Dentistry",
+    "address": "909 N Washington St, Bourbon, IN 46504",
+    "latitude": 41.3025897,
+    "longitude": -86.1153975,
+    "rating": 4.8,
+    "ratingCount": 354,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Denture care center"
+    ],
+    "website": "https://www.bourbonfamilydentistry.com/",
+    "phoneNumber": "(574) 342-4385",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=8209&elid=8000000000984&rwg_token=AE37R_gXMq2X0m0fdSrypBfDeAO37GHCQ1UaIuecS883_sGredbKy-1fFm5VgKq94emqXaivAhakkMP1yvAxZHIK2WUboX91Dw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSJzo3BtpOz0Ac6cNEPN14zX3XvT7jnLV9J17-EQUKFN52a0Ntv8ge3SeapZ-roAFnmt8YEWwZvHwug0HBonuqSWyMQnucYKNGgpHOOs6lmOBJPMOQSY-2lTp9qw20cJmklGUJRGFb-5M",
+    "cid": "2322488953295268774",
+    "fid": "0x8816af3615f19cd9:0x203b2365dfeeeba6",
+    "placeId": "ChIJ2ZzxFTavFogRpuvu32UjOyA"
+}

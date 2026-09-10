@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "Walmart Supercenter",
+    "address": "16313 New Independence Pkwy, Winter Garden, FL 34787",
+    "latitude": 28.4765636,
+    "longitude": -81.62935039999999,
+    "rating": 4.3,
+    "ratingCount": 5357,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/110-winter-garden-fl/?veh=seo_loc",
+    "phoneNumber": "(407) 554-0182",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlF74t_9XG9m7riXVBO-4teX-5KXk-OMT7OESHa1BfLiweQr5zg-bEpTdtaCkHT7Pkh6wKYcLQt-yUTMcOGO-07j1NnzeoxS80prSRHYz3yndC4pnTleZxFT5lhH3hR7xWqjOxfUA",
+    "cid": "8140550840879301041",
+    "fid": "0x88e786c315916e09:0x70f90bdbfa9e41b1",
+    "placeId": "ChIJCW6RFcOG54gRsUGe-tsL-XA"
+}

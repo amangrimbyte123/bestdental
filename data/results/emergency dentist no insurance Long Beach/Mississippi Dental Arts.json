@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Mississippi Dental Arts",
+    "address": "121 E 2nd St, Pass Christian, MS 39571",
+    "latitude": 30.316374,
+    "longitude": -89.24646969999999,
+    "rating": 4.9,
+    "ratingCount": 122,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.mississippidentalarts.com/",
+    "phoneNumber": "(228) 254-1212",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–3 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–3 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkxr7hS1s46SsSfK5VmPb4TtBRs5c0J3cOiFYmoqHtg3LlVMGI6zmW_qzenQbyT0_8fvZ24tx6qdlG-s9s4tj_LbUP0woaeg-0CysjLjGynmD9n1VzAU6mSCTyl1iZTiW4H-DWy",
+    "cid": "432750647858604049",
+    "fid": "0x889c251d7021c505:0x601706be1eea811",
+    "placeId": "ChIJBcUhcB0lnIgREaju4WtwAQY"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 3,
+    "title": "Crescent City Dentistry St. Rose",
+    "address": "10964 River Rd, St Rose, LA 70087",
+    "latitude": 29.9575094,
+    "longitude": -90.30703679999999,
+    "rating": 4.4,
+    "ratingCount": 133,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.crescentcitydentistry.com/",
+    "phoneNumber": "(504) 469-9778",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://bit.ly/3PNxy6Z"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmk99rOAfM_NN066_fHT1_L9F4nxaQ4WZv0OQ5RA49AukIZjwY8BJiYTLgyX_Z-fUOkFmgPpjvKKIWoYSts8RcsZJEXxQFlG9VEYxfLNgCrCng5m-FLTL2nIJRH0PiNJhP8KB_jqvjpjeEp",
+    "cid": "17228705227137248301",
+    "fid": "0x8620c7ed0b50d5a1:0xef18a81f5b6e6c2d",
+    "placeId": "ChIJodVQC-3HIIYRLWxuWx-oGO8"
+}

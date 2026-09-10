@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Jackson Memorial Hospital",
+    "address": "1611 NW 12th Ave, Miami, FL 33136",
+    "latitude": 25.791811499999998,
+    "longitude": -80.2125805,
+    "rating": 3,
+    "ratingCount": 1903,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "https://jacksonhealth.org/locations/jackson-memorial-hospital/",
+    "phoneNumber": "(305) 585-1111",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVZE-AimLLWZmDEtS9v9zfGtmyFqHCDM1h5EDJeu4eTQbbC0CLpQ9pBNnL0QJhx0cR5e3_WKOMg1d7CpOcfTFqdiPFMDwMUbTOCBxjCghXrXkqwBkF-frkQLdFtN0xX28QgXBNJg",
+    "cid": "16059019738711498280",
+    "fid": "0x88d9b6c639e0c23d:0xdedd195e36e29e28",
+    "placeId": "ChIJPcLgOca22YgRKJ7iNl4Z3d4"
+}

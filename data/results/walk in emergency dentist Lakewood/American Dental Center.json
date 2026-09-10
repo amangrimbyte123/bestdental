@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "American Dental Center",
+    "address": "617 Woodland St, Nashville, TN 37206",
+    "latitude": 36.1733932,
+    "longitude": -86.761528,
+    "rating": 4.6,
+    "ratingCount": 94,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(615) 256-2321",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM",
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlMfBnc6puBvfyIpkQian77U3tC5wVcVkYPBAfsyIS7IQOSZAWybdqGxs_y1xkPkm52Fw7F2uPO6ZhA_o7OXMG5WkKxmAYylHxws6yogyZoo0UWge_xciW6TM1s_cd6GFRBcf2iOw",
+    "cid": "6524756407051524071",
+    "fid": "0x8864663581ee212d:0x5a8c9761f04297e7",
+    "placeId": "ChIJLSHugTVmZIgR55dC8GGXjFo"
+}

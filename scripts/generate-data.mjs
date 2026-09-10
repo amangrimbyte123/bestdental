@@ -2,14 +2,15 @@
  * generate-data.mjs — Best Dental data pipeline
  *
  * Reads the raw Google-Maps scrape under  bestdental/data/results/<keyword>/<business>.json
- * and produces clean, deduped, California-only JSON under  bestdental/data/generated/
- * (scope is controlled by SCOPE_STATE_CODES below) :
+ * and produces clean, deduped JSON under  bestdental/data/generated/
+ * (scope is controlled by SCOPE_STATE_CODES below — nationwide by default) :
  *
  *   listings.json  — every unique dental business (deduped by Google placeId)
  *   cities.json    — one row per city+state that has >=1 listing
  *   states.json    — one row per US state/territory that has >=1 listing
  *   keywords.json  — one row per scrape folder that keeps >=1 dental listing
  *   stats.json     — headline counts for the homepage
+ *   thumbnail-sources.json — dedup key -> scraped photo file, read by download-images.mjs
  *   site.json      — hand-authored site config (only created if missing; never overwritten)
  *
  * No dependencies. Run with:  npm run data
@@ -30,34 +31,36 @@ const CSV_FILES = [
 ];
 
 /* pipeline run date — build/commit time, passed in via env for reproducible sitemaps */
-const RUN_DATE = (process.env.DATA_RUN_DATE || '2026-08-29').slice(0, 10);
+const RUN_DATE = (process.env.DATA_RUN_DATE || '2026-09-10').slice(0, 10);
 
-/* Directory scope. This is a California-only directory: any listing whose parsed
-   address is outside CA is dropped, and cities/states/keywords roll up from what
-   remains. Set to null (or add more codes) to widen coverage. */
-const SCOPE_STATE_CODES = new Set(['CA']);
+/* Directory scope. null = nationwide: every listing with a parseable US address is
+   kept, and cities/states/keywords roll up from all of them. Set this to a Set of
+   state codes (e.g. new Set(['CA'])) to narrow the directory to those states —
+   anything outside is dropped, and a California-only run additionally seeds the CSV
+   plan's cities so the narrowed directory stays browsable. */
+const SCOPE_STATE_CODES = null;
 
 /* Brand name — kept here so the generated copy stays in sync with site.json. */
 const BRAND = 'Best Dental';
 
-/* Browse-order hints. The scrape is thin — very few California listings survive
-   the address filter — so cities and keyword pages are seeded from the CSV plan
-   and rendered with an "expanding coverage" state where no listing exists yet.
-   These lists surface the recognisable entries first; everything else falls back
-   to alphabetical order. */
-const CA_METRO_ORDER = [
-  'Los Angeles', 'San Diego', 'San Jose', 'San Francisco', 'Fresno', 'Sacramento',
-  'Long Beach', 'Oakland', 'Bakersfield', 'Anaheim', 'Santa Ana', 'Riverside',
-  'Stockton', 'Irvine', 'Chula Vista', 'Fremont', 'San Bernardino', 'Modesto',
-  'Fontana', 'Oxnard', 'Moreno Valley', 'Huntington Beach', 'Glendale', 'Santa Clarita',
-  'Garden Grove', 'Santa Rosa', 'Oceanside', 'Rancho Cucamonga', 'Ontario', 'Elk Grove',
-  'Corona', 'Pasadena', 'Pomona', 'Torrance', 'Escondido', 'Sunnyvale', 'Palmdale',
-  'Fullerton', 'Orange', 'Santa Barbara', 'Thousand Oaks', 'Berkeley', 'Concord',
-  'Beverly Hills', 'Santa Monica', 'Palo Alto', 'Carlsbad', 'Temecula', 'Murrieta',
+/* Browse-order hints. Cities and keyword pages rank by listing count first; these
+   lists break the ties so recognisable metros and treatments surface ahead of the
+   long tail. Anything not listed falls back to alphabetical order. */
+const METRO_ORDER = [
+  'New York', 'Los Angeles', 'Chicago', 'Houston', 'Phoenix', 'Philadelphia',
+  'San Antonio', 'San Diego', 'Dallas', 'Jacksonville', 'Austin', 'Fort Worth',
+  'San Jose', 'Columbus', 'Charlotte', 'Indianapolis', 'San Francisco', 'Seattle',
+  'Denver', 'Oklahoma City', 'Nashville', 'Washington', 'El Paso', 'Las Vegas',
+  'Boston', 'Detroit', 'Portland', 'Louisville', 'Memphis', 'Baltimore',
+  'Milwaukee', 'Albuquerque', 'Tucson', 'Fresno', 'Sacramento', 'Atlanta',
+  'Kansas City', 'Colorado Springs', 'Omaha', 'Raleigh', 'Miami', 'Virginia Beach',
+  'Long Beach', 'Oakland', 'Minneapolis', 'Tampa', 'Tulsa', 'New Orleans',
+  'Cleveland', 'Pittsburgh', 'Orlando', 'St. Louis', 'Cincinnati', 'Buffalo',
+  'Richmond', 'Birmingham', 'Hartford', 'Rochester', 'Charleston', 'Providence',
 ];
 const metroRank = (name) => {
-  const i = CA_METRO_ORDER.indexOf(name);
-  return i === -1 ? CA_METRO_ORDER.length : i;
+  const i = METRO_ORDER.indexOf(name);
+  return i === -1 ? METRO_ORDER.length : i;
 };
 
 const TOPIC_ORDER = [
@@ -72,7 +75,8 @@ const topicRank = (t) => {
 /* Local thumbnail mirror (see scripts/download-images.mjs). Maps a listing's
    dedup key (placeId || cid) to a "/listings/<id>.<ext>" path under public/.
    Absent until the first `npm run images` run — listings then fall back to the
-   remote scrape URL. */
+   remote scrape URL, or to no image at all where the scrape only saved a photo
+   file next to the JSON (those cannot be served straight out of data/). */
 const IMAGE_MAP_FILE = path.join(OUT_DIR, 'image-map.json');
 let imageMap = {};
 if (fs.existsSync(IMAGE_MAP_FILE)) {
@@ -116,6 +120,8 @@ const DENTAL_TYPES = new Set([
   'Oral and maxillofacial surgeon',
 ]);
 const DENTAL_HINT = /\b(dental|dentist|orthodont|endodont|periodont|prosthodont|denture|invisalign|oral surgeon)\b/i;
+
+const isRemoteUrl = (u) => typeof u === 'string' && /^https?:\/\//i.test(u);
 
 function slugify(s) {
   return String(s || '')
@@ -321,21 +327,34 @@ for (const folder of folders) {
     if (existing) {
       existing._keywordSlugs.add(kwSlug);
       // keep the record with the most reviews as canonical
-      if ((rec.ratingCount || 0) > (existing._ratingCount || 0)) mergeCanonical(existing, rec);
+      if ((rec.ratingCount || 0) > (existing._ratingCount || 0)) mergeCanonical(existing, rec, folder);
+      else existing._thumbFile = existing._thumbFile || localThumbFile(folder, rec);
       continue;
     }
     const draft = {
       _keywordSlugs: new Set([kwSlug]),
       _ratingCount: rec.ratingCount || 0,
+      _thumbFile: localThumbFile(folder, rec),
       raw: rec,
     };
     byPlace.set(key, draft);
   }
 }
 
-function mergeCanonical(draft, rec) {
+function mergeCanonical(draft, rec, folder) {
   draft.raw = rec;
   draft._ratingCount = rec.ratingCount || 0;
+  draft._thumbFile = localThumbFile(folder, rec) || draft._thumbFile;
+}
+
+/* The scrape saves each business photo next to its JSON and puts the bare filename
+   in `thumbnailUrl` ("Gluck Orthodontics.jpg"); older rows still carry a remote
+   Google URL. Returns the photo's path relative to data/results/, or null when the
+   row has no usable local file. `npm run images` copies these into public/. */
+function localThumbFile(folder, rec) {
+  const t = rec.thumbnailUrl;
+  if (!t || isRemoteUrl(t) || t.startsWith('/')) return null;
+  return fs.existsSync(path.join(RESULTS_DIR, folder, t)) ? `${folder}/${t}` : null;
 }
 
 function keywordSlug(folder) {
@@ -348,7 +367,8 @@ function keywordSlug(folder) {
 
 const listings = [];
 const usedSlugs = new Set();
-const folderKept = new Map(); // kwSlug -> count
+const folderKept = new Map();  // kwSlug -> count
+const thumbSources = {};       // dedup key -> scraped photo path, for download-images.mjs
 
 for (const [key, draft] of byPlace) {
   const r = draft.raw;
@@ -394,6 +414,8 @@ for (const [key, draft] of byPlace) {
   const keywordSlugs = [...draft._keywordSlugs].sort();
   for (const ks of keywordSlugs) folderKept.set(ks, (folderKept.get(ks) || 0) + 1);
 
+  if (draft._thumbFile) thumbSources[key] = draft._thumbFile;
+
   listings.push({
     title: r.title,
     slug,
@@ -405,7 +427,7 @@ for (const [key, draft] of byPlace) {
     zip: parsed?.zip || null,
     website: r.website || null,
     phone: r.phoneNumber || null,
-    thumbnail: imageMap[key] || r.thumbnailUrl || null,
+    thumbnail: imageMap[key] || (isRemoteUrl(r.thumbnailUrl) ? r.thumbnailUrl : null),
     placeId: r.placeId || null,
     cid: r.cid || null,
     fid: r.fid || null,
@@ -462,12 +484,13 @@ for (const l of listings) {
   if (l.longitude != null) s._lng.push(l.longitude);
 }
 
-/* Seed every California city named in the CSV plan, plus any city a keyword
-   folder targets, so the directory stays browsable where the scrape came back
-   empty. Seeded cities carry listingCount 0 and the pages render an "expanding
-   coverage" state. Only runs while California is in scope. */
-const caInScope = !SCOPE_STATE_CODES || SCOPE_STATE_CODES.has('CA');
-if (caInScope) {
+/* Seed every California city named in the CSV plan, plus any city a keyword folder
+   targets, so a California-scoped directory stays browsable where the scrape came
+   back empty. Seeded cities carry listingCount 0 and their pages render an
+   "expanding coverage" state. A nationwide run skips this — cities come from the
+   listings themselves, and seeding would bury real cities under empty CA ones. */
+const seedPlannedCaCities = Boolean(SCOPE_STATE_CODES && SCOPE_STATE_CODES.has('CA'));
+if (seedPlannedCaCities) {
   const seedCityNames = new Set(knownCities);
   for (const folder of folders) {
     const g = guessTargetCity(folder);
@@ -491,6 +514,12 @@ if (caInScope) {
 }
 
 const avg = (arr) => (arr.length ? Number((arr.reduce((x, y) => x + y, 0) / arr.length).toFixed(5)) : null);
+
+/* the state the homepage leads with — the best-covered one, not a hardcoded name */
+const featuredStateEntry = [...stateMap.values()]
+  .sort((a, b) => b.listingCount - a.listingCount || a.name.localeCompare(b.name))[0] || null;
+const featuredStateSlug = featuredStateEntry?.slug || null;
+const featuredStateName = featuredStateEntry?.name || null;
 
 const cities = [...cityMap.values()].map((c) => {
   const n = c.listingCount;
@@ -529,7 +558,7 @@ const states = [...stateMap.values()].map((s) => ({
   longitude: avg(s._lng),
   listingCount: s.listingCount,
   cityCount: s._cities.size,
-  featured: s.slug === 'california',
+  featured: s.slug === featuredStateSlug,
   description: `${BRAND} lists ${s.listingCount} dental practices in ${s.name} with directory pages for ${s._cities.size} cities. From routine checkups to Invisalign, same-day crowns and emergency dental care, find a rated dentist near you.`,
   seoTitle: `Dentists in ${s.name} — Find a Dentist Near You | ${BRAND}`,
   seoDescription: `Compare ${s.listingCount} dentists across ${s.name}, with city pages for ${s._cities.size} ${s.name} cities. Patient reviews, opening hours, services and direct contact.`,
@@ -562,14 +591,14 @@ for (const folder of folders) {
     listingCount: count,
     seoTitle: count
       ? `${name} — ${count} Dentists Reviewed | ${BRAND}`
-      : `${name} — California Dentist Directory | ${BRAND}`,
+      : `${name} — Dentist Directory | ${BRAND}`,
     seoDescription: count
       ? `Compare ${count} dentists for ${folder}. Patient reviews, ratings, opening hours and direct contact details.`
-      : `${BRAND} is expanding its California listings for "${folder}". Browse related ${topic} searches and nearby cities in the meantime.`,
+      : `${BRAND} is expanding its listings for "${folder}". Browse related ${topic} searches and nearby cities in the meantime.`,
     h1Title: name,
     introText: count
       ? `We found ${count} dental ${count === 1 ? 'practice' : 'practices'} matching "${folder}". Compare ratings and reviews, check hours, and reach out directly.`
-      : `We're adding California practices for "${folder}". Explore related ${topic} searches and nearby cities below while our coverage grows.`,
+      : `We're adding practices for "${folder}". Explore related ${topic} searches and nearby cities below while our coverage grows.`,
     $id: slug,
   });
 }
@@ -587,7 +616,7 @@ const stats = {
   cityCount: cities.length,
   keywordCount: keywords.length,
   avgRating: ratings.length ? Number((ratings.reduce((a, b) => a + b, 0) / ratings.length).toFixed(2)) : null,
-  featuredState: 'California',
+  featuredState: featuredStateName,
   generatedAt: RUN_DATE,
 };
 
@@ -598,6 +627,7 @@ write('cities.json', cities);
 write('states.json', states);
 write('keywords.json', keywords);
 write('stats.json', stats);
+write('thumbnail-sources.json', thumbSources);
 
 const SITE_FILE = path.join(OUT_DIR, 'site.json');
 if (!fs.existsSync(SITE_FILE)) {
@@ -616,21 +646,21 @@ if (!fs.existsSync(SITE_FILE)) {
     secondaryColor: '#F4A259',
     supportEmail: 'hello@bestdental.example.com',
     contactPhone: '(000) 000-0000',
-    metaTitle: `${BRAND} — Find a Trusted California Dentist Near You`,
-    metaDescription: `${BRAND} helps you find and compare trusted dentists across California — Invisalign, same-day crowns, emergency dental care, implants and more. Reviews, hours and direct booking.`,
-    metaKeywords: 'california dentist, dentist near me, invisalign, same day crowns, emergency dentist, dental implants, cosmetic dentist',
-    ogTitle: `${BRAND} — Find a Trusted California Dentist Near You`,
-    ogDescription: 'Compare dentists across California. Reviews, hours, services and direct contact.',
+    metaTitle: `${BRAND} — Find a Trusted Dentist Near You`,
+    metaDescription: `${BRAND} helps you find and compare trusted dentists across the United States — Invisalign, same-day crowns, emergency dental care, implants and more. Reviews, hours and direct booking.`,
+    metaKeywords: 'dentist near me, dental directory, invisalign, same day crowns, emergency dentist, dental implants, cosmetic dentist',
+    ogTitle: `${BRAND} — Find a Trusted Dentist Near You`,
+    ogDescription: 'Compare dentists across the US. Reviews, hours, services and direct contact.',
     ogImage: '/og.jpg',
     twitterTitle: BRAND,
-    twitterDescription: 'Find and compare trusted California dentists near you.',
+    twitterDescription: 'Find and compare trusted dentists near you.',
     twitterImage: '/og.jpg',
-    defaultCity: 'San Diego',
-    defaultState: 'California',
+    defaultCity: cities[0]?.name || 'New York',
+    defaultState: featuredStateName || 'New York',
     defaultService: 'Same-Day Crowns',
     schemaOrgType: 'Dentist',
     businessName: BRAND,
-    businessAddress: 'California, United States',
+    businessAddress: 'United States',
     footerText: `© ${RUN_DATE.slice(0, 4)} ${BRAND}. All rights reserved. Listings are aggregated from public sources; contact each practice to confirm details.`,
     isLive: true,
     generatedAt: RUN_DATE,
@@ -653,6 +683,7 @@ console.log(`  cities ................ ${cities.length}  (${cities.filter((c) =>
 console.log(`  states ................ ${states.length}`);
 console.log(`  keyword pages ......... ${keywords.length}  (${emptyFolders.length} awaiting listings)`);
 console.log(`  avg rating ............ ${stats.avgRating}`);
+console.log(`  scraped photos ........ ${Object.keys(thumbSources).length}  (run "npm run images" to copy them into public/listings/)`);
 console.log('');
 console.log('  top non-dental types dropped:');
 [...droppedTypes.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10)

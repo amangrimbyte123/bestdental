@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "Glendale Veterinary Clinic",
+    "address": "67-40 Myrtle Ave, Glendale, NY 11385",
+    "latitude": 40.7014053,
+    "longitude": -73.8848902,
+    "rating": 4.7,
+    "ratingCount": 442,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.glendalevetclinic.com/",
+    "phoneNumber": "(347) 599-1335",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "11 AM–5 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_IT24c94lMqbRJ6x8Odox3TeZeapSnHm135X0VZwILnqVHDngGyMIO5OJsPjnlEyLaoCECIuEn6HkPRMPYsmehLHawKAm8xw7rdJwMfagIvTezP0kkgHX-fNNf98V1tauZZTRIA",
+    "cid": "4590399026961624632",
+    "fid": "0x89c25e7f62c3f841:0x3fb45f981358ae38",
+    "placeId": "ChIJQfjDYn9ewokROK5YE5hftD8"
+}

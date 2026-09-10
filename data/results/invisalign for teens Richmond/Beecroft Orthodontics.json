@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Beecroft Orthodontics",
+    "address": "11113 Leavells Rd, Fredericksburg, VA 22407",
+    "latitude": 38.263094099999996,
+    "longitude": -77.539469,
+    "rating": 4.9,
+    "ratingCount": 597,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://beecroftortho.com/",
+    "phoneNumber": "(540) 898-2200",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/118c0b86-d3e0-46c4-8043-6782b0dac347/request-appointment?source=GOOGLE_BUSINESS_PROFILE",
+        "https://beecroftortho.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJDapGk0Iw7pnAswlR0sZFsbUQ4dkO0st4Z_huWnjivAX-1OQHAMCpAXOaVSiH2iXGH1e5k2j9YK4ouSeRI6RZvuSXsu6dB4fAV_4h3L5H_uZPWwRmc1Z_NVLJ1uDW5qnBkDu1",
+    "cid": "6835137228392413860",
+    "fid": "0x89b6c0cfd8469b0b:0x5edb49185960baa4",
+    "placeId": "ChIJC5tG2M_AtokRpLpgWRhJ214"
+}

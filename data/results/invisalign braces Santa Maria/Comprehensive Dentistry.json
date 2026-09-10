@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Comprehensive Dentistry",
+    "address": "3050 University Pkwy, Sarasota, FL 34243",
+    "latitude": 27.3882904,
+    "longitude": -82.5079734,
+    "rating": 4.8,
+    "ratingCount": 123,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://doctorcurci.com/",
+    "phoneNumber": "(941) 351-1399",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_PwZ5eTnTaG8pI6gLXL75aROiv2Ipsjm8eQKR8TUkfNM6KcoiMzehCvuB427R25YNFTCbbe5TDySyURBpniNFGB6Ztw0-t7S41IhPfIrKhsgjweqesn6uFKu4jIsmTSex2uepgwF-kSI",
+    "cid": "14340685909429664767",
+    "fid": "0x88c33f1b52841a73:0xc70459dabb013bff",
+    "placeId": "ChIJcxqEUhs_w4gR_zsBu9pZBMc"
+}

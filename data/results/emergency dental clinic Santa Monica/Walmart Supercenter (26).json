@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "567 PA-100, Bechtelsville, PA 19505",
+    "latitude": 40.3510683,
+    "longitude": -75.6304467,
+    "rating": 4,
+    "ratingCount": 2849,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5239-bechtelsville-pa/?veh=seo_loc",
+    "phoneNumber": "(610) 367-1005",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkztiEOi3EsEn-N8x3MNg4jDNqMwUlnKdD3PEmPWJGGipoeqFNTda4XahdG7-0frqJDZctKI8cvD_yaRQMF-PsstYhr8tWSzPMCjq-s6hCmQWEILnNVJ_F9d2hr4ovfTzHmpSeDwA",
+    "cid": "7232463216494698166",
+    "fid": "0x89c6818f6b433271:0x645edef9e63edeb6",
+    "placeId": "ChIJcTJDa4-BxokRtt4-5vneXmQ"
+}

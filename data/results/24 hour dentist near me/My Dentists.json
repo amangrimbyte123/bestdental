@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "My Dentists",
+    "address": "411 Billingsley Rd Ste 102, Charlotte, NC 28211",
+    "latitude": 35.191024999999996,
+    "longitude": -80.8052001,
+    "rating": 4.9,
+    "ratingCount": 322,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://mydentists.org/",
+    "phoneNumber": "(704) 375-8577",
+    "openingHours": {
+        "Tuesday": "7 AM–4:45 PM",
+        "Wednesday": "7 AM–4:45 PM",
+        "Thursday": "7 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:45 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpUrJyfSIdk0RG9fsQhPnhfUT0fSPZccEt-JauwNFyL3mV-D-GSwK8i0HORxh873-gsrHCLEvKFuLCDGHpMc5-X8PZHe1Xc9czh4HFpNiv0pdU0eoUNY61KNy_tzWl55zmzUjo",
+    "cid": "5700101695904634768",
+    "fid": "0x885420747b4ff977:0x4f1ad44abfff5790",
+    "placeId": "ChIJd_lPe3QgVIgRkFf_v0rUGk8"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 4,
+    "title": "Griffin Orthodontics",
+    "address": "927 Hartford Turnpike, Vernon, CT 06066",
+    "latitude": 41.8478984,
+    "longitude": -72.4528847,
+    "rating": 5,
+    "ratingCount": 401,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.smilesbygriffin.com/",
+    "phoneNumber": "(860) 875-1886",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://smilesbygriffin.com/locations/orthodontics-in-vernon-ct/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYGXy6NMO7xQWFCYOaKeVLWyF7D3WYJM45qaWo3ZKP2RllXrQky1_XY4WE-YMHrZT4UrYIawGKvh1C9wylElBEbSjwbsSP3u8uMX-OIfsugvb-uXaA7264cS2rFC3gJ4ukWf3E",
+    "cid": "15409298396687043411",
+    "fid": "0x89e6f7b080a4c145:0xd5d8d33ff4870b53",
+    "placeId": "ChIJRcGkgLD35okRUwuH9D_T2NU"
+}

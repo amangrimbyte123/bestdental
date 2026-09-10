@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Mascolo Dental",
+    "address": "384 Larkfield Rd, East Northport, NY 11731",
+    "latitude": 40.8666187,
+    "longitude": -73.32195089999999,
+    "rating": 4.9,
+    "ratingCount": 873,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.mascolodental.com/",
+    "phoneNumber": "(631) 597-0028",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–7 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/dental-care-alliance-njny?location_id=8202&rwg_token=AE37R_gSGWE25OP1oR9-BfveyF5Ov_8FoD9VazCewkj3ZgqsseyzELPNwsR6L45bAPRESAN4ijAoyWqfi76iSEUSlrVHJC6TL8Mj077h8A6OKaCCGmxqHGM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7Ou93anaZ5Hw9lPazFU6a_WwptQbhgrULym1nQzHz6XVFVCfgbABcms2rT_h9xy0X9UBV51Hk3xtJalYY32axvnR5o99S-iv2eKh39jqREa8uwylHeaR3nnLYsPJ4iwtErqo",
+    "cid": "2502377381145667047",
+    "fid": "0x89e825d23020b201:0x22ba3af85128e5e7",
+    "placeId": "ChIJAbIgMNIl6IkR5-UoUfg6uiI"
+}

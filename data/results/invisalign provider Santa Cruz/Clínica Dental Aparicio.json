@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Clínica Dental Aparicio",
+    "address": "Calle S. Vicente Ferrer, 90, 38002 Santa Cruz de Tenerife, Spain",
+    "latitude": 28.472220399999998,
+    "longitude": -16.252400899999998,
+    "rating": 4.8,
+    "ratingCount": 175,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Dental clinic",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://clinicadentalaparicio.com/",
+    "phoneNumber": "+34 922 24 62 62",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtrArJjqU82E9qL9jWhKbAphRM-wwwUTXeIM4sVcmuBRSOSwI_wUtxHRJlNdO6xsiAk9Or1ol5NrpckqF74QTlEb50OalqcUcjJ8jebUMcRhNlaN8PL6PTesapb5oWjAtdqNZzlw",
+    "cid": "16886909003239694138",
+    "fid": "0xc41cc85c8d1f9bd:0xea5a5a448c729f3a",
+    "placeId": "ChIJvfnRyIXMQQwROp9yjERaWuo"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Harris Orthodontics",
+    "address": "9350 Benfield Rd #100, Charlotte, NC 28269",
+    "latitude": 35.3670909,
+    "longitude": -80.7878327,
+    "rating": 5,
+    "ratingCount": 823,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.smilesbyharris.com/",
+    "phoneNumber": "(704) 597-5555",
+    "openingHours": {
+        "Tuesday": "7:40 AM–4:30 PM",
+        "Wednesday": "7:40 AM–4:30 PM",
+        "Thursday": "7:40 AM–4:30 PM",
+        "Friday": "7:40 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:40 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.smilesbyharris.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEM_Bnf085A0X_wyT20yvHCH-SN51snfvJfXLePSHj2L6PzSyALTycY6nJkN_Ml4VE1Nij50BkMlT8KNwVKHlMakN9D5MxkX-kOYYbeVGc4DSJ3yFcpzW97MlR2LQ-M2rwge2h",
+    "cid": "6175743016604522065",
+    "fid": "0x88541dc40e10d4e5:0x55b4a58d98cfd651",
+    "placeId": "ChIJ5dQQDsQdVIgRUdbPmI2ltFU"
+}

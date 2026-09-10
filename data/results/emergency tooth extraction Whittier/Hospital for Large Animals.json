@@ -1,0 +1,30 @@
+{
+    "position": 16,
+    "title": "Hospital for Large Animals",
+    "address": "53 Willard St, North Grafton, MA 01536",
+    "latitude": 42.2463785,
+    "longitude": -71.67669459999999,
+    "rating": 4.7,
+    "ratingCount": 6,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "University"
+    ],
+    "website": "https://vet.tufts.edu/hospital-large-animals",
+    "phoneNumber": "(508) 839-7926",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dE_MqMyT5mRBjdzXnb-f_A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=166.45085&pitch=0&thumbfov=100",
+    "cid": "14843687775973535389",
+    "fid": "0x89e4095d7db89463:0xcdff5f6313b5ee9d",
+    "placeId": "ChIJY5S4fV0J5IkRne61E2Nf_80"
+}

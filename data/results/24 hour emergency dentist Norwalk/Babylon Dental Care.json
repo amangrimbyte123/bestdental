@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Babylon Dental Care",
+    "address": "785 Montauk Hwy, West Babylon, NY 11704",
+    "latitude": 40.686661,
+    "longitude": -73.34876,
+    "rating": 4.9,
+    "ratingCount": 651,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.babylondentalcare.com/west-babylon-dental-office/",
+    "phoneNumber": "(631) 983-6665",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7:30 PM",
+        "Wednesday": "7:30 AM–7:30 PM",
+        "Thursday": "7:30 AM–7:30 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "7:30 AM–1:30 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.babylondentalcare.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4sJecRnmUsSCenCrYKHui3N47Iba1kDm1vys10sctdIaGg9JqwdcVInc2CA76i5IHWqDkpZIHQsZyJvVa6Ld5PdL1P2Jm2KYwPXH9clpWJ87AIsrtqyyNaDzLFe6dbFIBEZDru3LEqBU2",
+    "cid": "1454297341488531352",
+    "fid": "0x89e82cca79d9fb41:0x142eb3ba15380798",
+    "placeId": "ChIJQfvZecos6IkRmAc4FbqzLhQ"
+}

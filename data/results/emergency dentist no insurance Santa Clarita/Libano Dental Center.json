@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Libano Dental Center",
+    "address": "C. Francisco del Rosario Sánchez 101, San Pedro de Macorís 21000, Dominican Republic",
+    "latitude": 18.4496392,
+    "longitude": -69.30841339999999,
+    "rating": 5,
+    "ratingCount": 89,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental laboratory",
+        "Dental clinic",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist"
+    ],
+    "website": "http://www.libanodentalcenter.com/",
+    "phoneNumber": "+1 809-243-4444",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkosUewCrC8UUXuOQSk08SdEA2HCmRZyRuujfKRKlqMnJUiXqHHGEQKT5ENI_Qsfp6JT5J2-tv6wRSTfRDoXo5Qc5S8Gj9qvCD5malgs-R35wRaUzHV0KgvXfGjGBdkAZni1BgY_Xcg2aU",
+    "cid": "164695118905822947",
+    "fid": "0x8eaf61006d5dbcd1:0x2491d568a9f4ee3",
+    "placeId": "ChIJ0bxdbQBhr44R406filYdSQI"
+}

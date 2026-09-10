@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "DuPage Immediate Care",
+    "address": "1S210 Summit Ave, Oakbrook Terrace, IL 60181",
+    "latitude": 41.8567539,
+    "longitude": -87.9738139,
+    "rating": 4.5,
+    "ratingCount": 4248,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Free clinic"
+    ],
+    "website": "http://www.dupageimmediatecare.com/",
+    "phoneNumber": "(630) 282-6002",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "bookingLinks": [
+        "https://www.dupageimmediatecare.com/appointment/",
+        "https://www.solvhealth.com/dupage-immediate-care-oakbrook-terrace-il-gwykdA?utm_source=gmb_reserve&utm_medium=booking-times&utm_campaign=solv-lpo7Bp&rwg_token=AE37R_hyStqG7lq3zedThKJYVVFUyYmpTMDkY8MzdYBac2ft1uA8OUyl-bHdLEBtEh4wiU5hsXGBnP-rPAHq2OOQkMyRkllkFw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMTESa3F7RY11Q3V7tfP17XZdD9-Hz_M74lqeNaNhU8fjd8mBMe_Y7r_6sKeEIpcEHbnvwVmnEkJ33qWOK5jtRmNiRxgjglEg39yekx1dw9HPAmARpP4Vk7pgiJEMbCrJt-BPhWg",
+    "cid": "14745984703168753632",
+    "fid": "0x880e4daca376986f:0xcca442f5bfb7afe0",
+    "placeId": "ChIJb5h2o6xNDogR4K-3v_VCpMw"
+}

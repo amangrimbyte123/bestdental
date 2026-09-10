@@ -1,0 +1,27 @@
+{
+    "position": 20,
+    "title": "Monview Dental",
+    "address": "447 W Main St #3, Monongahela, PA 15063",
+    "latitude": 40.2039137,
+    "longitude": -79.92725709999999,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(724) 258-2220",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktzs29jIKSYfGh_HZN95UP18mqhiD3gnu9kmGPNxAsE7D9VY9WmwCFLRX943jYhblSWdUnAXksgZVQl2ZB_CLeHEzqKGRm0mZiEinj5urOeObadTgh6rziJI9FYhpw7VYeKTcS6A",
+    "cid": "6204826070034090157",
+    "fid": "0x8834fd51b2402e63:0x561bf86fa57708ad",
+    "placeId": "ChIJYy5AslH9NIgRrQh3pW_4G1Y"
+}

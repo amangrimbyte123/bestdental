@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Patino Gloria E DMD",
+    "address": "400 S Main St Ste 1-L, Wharton, NJ 07885",
+    "latitude": 40.8862854,
+    "longitude": -74.5781492,
+    "rating": 5,
+    "ratingCount": 14,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Endodontist",
+        "Periodontist"
+    ],
+    "website": "http://attentivedentist.com/",
+    "phoneNumber": "(862) 397-4282",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "7:45 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkOViMrC3vZuZTMtAYz2T0s6PEbh_bmf9rZd2a-V7e13k7-Ses18PNZ4cYH5qUnaSCsOyep3dkqRCEJ97ArqX4G1WFO67hfEFgcgROFoW8b-t_Odyr5gfEiErhQs_TlspL0aJCTyQ",
+    "cid": "13889204987510589514",
+    "fid": "0x89c30aa4e04c07db:0xc0c05e591527084a",
+    "placeId": "ChIJ2wdM4KQKw4kRSggnFVlewMA"
+}

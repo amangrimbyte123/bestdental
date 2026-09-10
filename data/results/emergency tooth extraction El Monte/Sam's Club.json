@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Sam's Club",
+    "address": "5375 N Bend Rd, Cincinnati, OH 45247",
+    "latitude": 39.187025,
+    "longitude": -84.605334,
+    "rating": 4.2,
+    "ratingCount": 1699,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/6450-cincinnati-oh",
+    "phoneNumber": "(513) 661-0800",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUVWXKwhxhntMVuCAqKe9AVbUujK5ZB-aAs9Pv-Gi3xBN_2GNXEmNm50f2oqHNd5eQxk-41ek_scYUub-teXTB4i_ljLa1lOu8oPury8RWG8CxfTh0me-k3Lj7PskTC22JGfKz",
+    "cid": "11062441416168229811",
+    "fid": "0x8841b556f93ea833:0x9985afdb4f46cbb3",
+    "placeId": "ChIJM6g--Va1QYgRs8tGT9uvhZk"
+}

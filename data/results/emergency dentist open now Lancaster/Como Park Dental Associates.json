@@ -1,0 +1,30 @@
+{
+    "position": 14,
+    "title": "Como Park Dental Associates",
+    "address": "1965 Como Park Blvd, Lancaster, NY 14086",
+    "latitude": 42.8917991,
+    "longitude": -78.67647749999999,
+    "rating": 4.5,
+    "ratingCount": 11,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://comoparkdental.com/",
+    "phoneNumber": "(716) 683-7666",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-mTZcFmeGfQG-EWbBn9Nhg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=79.65203&pitch=0&thumbfov=100",
+    "cid": "3108765836505740502",
+    "fid": "0x89d30a8d896d0e71:0x2b248e0eaecb74d6",
+    "placeId": "ChIJcQ5tiY0K04kR1nTLrg6OJCs"
+}

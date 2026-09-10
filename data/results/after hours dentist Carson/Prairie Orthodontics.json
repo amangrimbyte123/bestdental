@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "Prairie Orthodontics",
+    "address": "5024 Green Bay Rd #150, Kenosha, WI 53144",
+    "latitude": 42.5905884,
+    "longitude": -87.8825334,
+    "rating": 4.8,
+    "ratingCount": 64,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.prairieortho.com/",
+    "phoneNumber": "(844) 817-0281",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "6238901007805309726",
+    "fid": "0x880560e833d4bcf1:0x56950769570fe31e",
+    "placeId": "ChIJ8bzUM-hgBYgRHuMPV2kHlVY"
+}

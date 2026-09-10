@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Knollwood Dental Group",
+    "address": "5612 Cottage Hill Rd, Mobile, AL 36609",
+    "latitude": 30.6447969,
+    "longitude": -88.1716794,
+    "rating": 4.9,
+    "ratingCount": 496,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Endodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.knollwooddentalgroup.com/",
+    "phoneNumber": "(251) 666-3982",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-dlSmHUlZXUzCuhRDiPx6XBkv5BNz9Vr9dzWv3tBtS7sJEtDg9a3c4H0y9sDlXrI43wThkJijkjPpq2uJwAXhSCuU6VnpoV_L_43YIDc8i-2S80FS-SLgnT8k3FUGMR_LwijYuQ",
+    "cid": "14865485680638844590",
+    "fid": "0x889bb32c534113f5:0xce4cd07740225eae",
+    "placeId": "ChIJ9RNBUyyzm4gRrl4iQHfQTM4"
+}

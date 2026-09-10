@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Michael Garron Hospital",
+    "address": "825 Coxwell Ave, East York, ON M4C 3E7, Canada",
+    "latitude": 43.6899884,
+    "longitude": -79.3248881,
+    "rating": 3,
+    "ratingCount": 1453,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital",
+        "Private hospital"
+    ],
+    "website": "https://www.tehn.ca/",
+    "phoneNumber": "+1 416-461-8272",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmITjCEfEBt0wKg6DHQGeVoPSCNgp3o1DKaoZzrsGbhbFjAi8YzzocNbs4TzvEvN1pPkCBbG192eQook58Io_a0h9ViQThvkjh4huf29ypTPNfU1qEFviYiGMB7PeQiiQ08TlyQNcHdb5Y",
+    "cid": "12714070701017446263",
+    "fid": "0x89d4cc67dd15b365:0xb07173f0c758b777",
+    "placeId": "ChIJZbMV3WfM1IkRd7dYx_BzcbA"
+}

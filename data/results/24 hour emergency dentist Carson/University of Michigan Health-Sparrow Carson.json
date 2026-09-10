@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "University of Michigan Health-Sparrow Carson",
+    "address": "406 E Elm St, Carson City, MI 48811",
+    "latitude": 43.175626199999996,
+    "longitude": -84.8425377,
+    "rating": 4.7,
+    "ratingCount": 28,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital",
+        "Surgical center"
+    ],
+    "website": "https://www.uofmhealthsparrow.org/sparrowcarson",
+    "phoneNumber": "(989) 584-3131",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk5KlagDFdRru2Cvp_eDlDYIEA_HrbVnOtl0zIpcdCX-jYEHZgHb7UzQbVfgNYLl0F9aTz5-apaagkqFTZWmv8nq59Ykfi5X6VWlc0Xj4dtQv1Gw8xP7o0KxG0B8HcUl_SruII",
+    "cid": "9758386787587564752",
+    "fid": "0x88227b0bf39a1905:0x876cc114c705a4d0",
+    "placeId": "ChIJBRma8wt7IogR0KQFxxTBbIc"
+}

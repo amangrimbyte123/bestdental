@@ -1,0 +1,31 @@
+{
+    "position": 16,
+    "title": "Jewel Dental",
+    "address": "1321 Tower Rd b, Schaumburg, IL 60173",
+    "latitude": 42.0561661,
+    "longitude": -88.0464247,
+    "rating": 5,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental clinic"
+    ],
+    "website": "http://www.jeweldental.com/",
+    "phoneNumber": "(224) 333-1113",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "11 AM–7 PM",
+        "Saturday": "11 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZHbZBz_4BUUUBk2sWazs7KMYVklL8zmFGl3b7_rzCnWZryUc0MhBtARMqjGdK5uKiV4inGTKY-kjF2ouZ3lNN-DP3WAPz0b82ygX29FK7xtzYBt-iuQZvkLGWdaE8EYEVxizaHA",
+    "cid": "15447855486825716034",
+    "fid": "0x880faf8406c9dd85:0xd661ceb811d0d942",
+    "placeId": "ChIJhd3JBoSvD4gRQtnQEbjOYdY"
+}

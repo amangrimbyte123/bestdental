@@ -1,0 +1,41 @@
+{
+    "position": 20,
+    "title": "Wayne Memorial Hospital",
+    "address": "601 Park St #1445, Honesdale, PA 18431",
+    "latitude": 41.5766357,
+    "longitude": -75.2599443,
+    "rating": 2.6,
+    "ratingCount": 305,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Anesthesiologist",
+        "General hospital",
+        "Family practice physician",
+        "Obstetrician-gynecologist",
+        "Home health care service",
+        "Hospital",
+        "Hospital department",
+        "Internist",
+        "Neurologist",
+        "Pediatric dentist",
+        "Pharmacy",
+        "Pulmonologist",
+        "Surgeon"
+    ],
+    "website": "https://www.wmh.org/",
+    "phoneNumber": "(570) 253-8100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmE_lG_FrYv4VVuBgWwpbtUOS47wUapbgxgpiuHGI-OjJtveiQJlBG_jZU7iuMP_ESaf_2GBABO6u96gZkwiVOSXhcDjhXppMKyrjvKL087uP95dSWsG8ZJ5QYCjcltmBlS4eYBbw",
+    "cid": "5494373796679308675",
+    "fid": "0x89c4b49793acac29:0x4c3fefdb8e48d583",
+    "placeId": "ChIJKaysk5e0xIkRg9VIjtvvP0w"
+}

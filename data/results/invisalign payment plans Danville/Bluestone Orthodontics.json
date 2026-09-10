@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Bluestone Orthodontics",
+    "address": "1428 US-211, Luray, VA 22835",
+    "latitude": 38.6617555,
+    "longitude": -78.4972937,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.bluestoneorthodontics.com/",
+    "phoneNumber": "(540) 459-5387",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfy0dxcU1hMsLOqLNE1orrGdUt9VWVOFvXw55DiJsZlG7ZwmRfMtUbA2k-T5sfH5mf6KzbG3odStag79Oj_GroEGfDLvEz4tfbFzPwaTAu9YNLWtFV-U-GemUse54vwPFnPbeI",
+    "cid": "12499910991259911526",
+    "fid": "0x89b44de2d663c6cd:0xad789ad1b60c4566",
+    "placeId": "ChIJzcZj1uJNtIkRZkUMttGaeK0"
+}

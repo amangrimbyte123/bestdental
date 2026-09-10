@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Elite Dentistry Of Pasadena",
+    "address": "482 N Rosemead Blvd #201, Pasadena, CA 91107",
+    "latitude": 34.1546564,
+    "longitude": -118.07793269999999,
+    "rating": 5,
+    "ratingCount": 64,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "http://elitedop.com/",
+    "phoneNumber": "(626) 351-8444",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://elitedop.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl6-A507KA6wKzX7wx8KIYvogUD2qO0W2vkTnScOUZrM_lPCMTHqXc06dDZnfV9Ka7vWWLA1KRZTNTbJzkwJ2cf6unC6rOVTYfTX-CKyIbvJeCV7KDLaHRe8KMtE2FAB57kjNaI",
+    "cid": "3760549554440827250",
+    "fid": "0x80c2dc9ca589a4a7:0x343027e540b2f172",
+    "placeId": "ChIJp6SJpZzcwoARcvGyQOUnMDQ"
+}

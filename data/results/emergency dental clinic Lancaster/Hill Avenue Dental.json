@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Hill Avenue Dental",
+    "address": "945 Hill Ave Ste 550, Wyomissing, PA 19610",
+    "latitude": 40.3366101,
+    "longitude": -75.9580879,
+    "rating": 4.7,
+    "ratingCount": 120,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://familydentistryreading.com/",
+    "phoneNumber": "(610) 921-3566",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=8zKjU5AaTdc2r79yOYc_2g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=355.4915&pitch=0&thumbfov=100",
+    "cid": "16937923092997281413",
+    "fid": "0x89c67775e08de46d:0xeb0f974fe6fd1685",
+    "placeId": "ChIJbeSN4HV3xokRhRb95k-XD-s"
+}

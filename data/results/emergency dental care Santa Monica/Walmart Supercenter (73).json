@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "10105 Lima Rd, Fort Wayne, IN 46818",
+    "latitude": 41.1763431,
+    "longitude": -85.1689541,
+    "rating": 3.9,
+    "ratingCount": 4048,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4230-fort-wayne-in/?veh=seo_loc",
+    "phoneNumber": "(260) 490-6510",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPmdzI2FAzjPcxvJ2EIBtOMWr9TuiaLdXqxaHujAXx_b1TDm3SeIGfQ6wV9B-_TGRNOX5BQWPz_HlhOK6PzmfCp6-RqZNLYPJiP28rcLiz90at8IWKzQaZJGvmo_1m6LXERLxK",
+    "cid": "3370175884891071268",
+    "fid": "0x8815e2748795f905:0x2ec5451c81852324",
+    "placeId": "ChIJBfmVh3TiFYgRJCOFgRxFxS4"
+}

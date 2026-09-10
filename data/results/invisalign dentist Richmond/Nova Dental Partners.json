@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Nova Dental Partners",
+    "address": "8403 Richmond Hwy Ste I, Alexandria, VA 22309",
+    "latitude": 38.7284843,
+    "longitude": -77.1078174,
+    "rating": 4.9,
+    "ratingCount": 350,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.novadentalpartners.com/",
+    "phoneNumber": "(703) 360-1070",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.novadentalpartners.com/appointment-request",
+        "https://schedule.jarvisanalytics.com/frame/k-street-dental?location_id=9663&rwg_token=AE37R_ibEQjPpETaRIdgodiFGNOZe7GeOR9ndlqZls63M4ZSJbrAIHFaQy-grGwe1b7fD5DIOJfX0nTDcaIUxfYhLmGifCzkZA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnw9hUcrjRmYXGukWsnUpbZgneiAbK0NtS-Dq9fN-q6n4FzN8EnKvQMGeVPxfVQcCQBpieYczdPgH8lH6NLgvEkiE0ExDGzTM5F9HLiSjYp8POfnZ84v5KV_sQVT9VHFOhZKtmk7x7Byv8",
+    "cid": "11522730387689220084",
+    "fid": "0x89b7ac2b503e4e43:0x9fe8f63cd0d0a7f4",
+    "placeId": "ChIJQ04-UCust4kR9KfQ0Dz26J8"
+}

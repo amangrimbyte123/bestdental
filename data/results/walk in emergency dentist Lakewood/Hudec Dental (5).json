@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Hudec Dental",
+    "address": "26000 Lakeshore Blvd, Euclid, OH 44132",
+    "latitude": 41.620381599999995,
+    "longitude": -81.5028147,
+    "rating": 4.5,
+    "ratingCount": 853,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hudecdental.com/euclid",
+    "phoneNumber": "(216) 289-0890",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/euclid/g/google-schedule-link?rwg_token=AE37R_gL4Tsqjyaj4TFyLhHzrTAQZ3iOFr9Dt2U3X1cjqwdxA9GmedB6BmUByW6Ozn-KwECs6Yywc5Fi94jYOrFbeVv2SLjh5g%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9e_Ih-cLK_QxTJYeYAqPrFasoEtI-YVGs5fIcrsh1BuTTsCBYc9nFh4_FcDozHgeYJ1J-MFpz2JR6KMSYK82bCBoFLVMBJHyEOrTitFhSznHnVvgnsbAZHawWh571QsM5FEMnkA",
+    "cid": "3573929631524460542",
+    "fid": "0x8831aaa51195cd3f:0x319926107b4217fe",
+    "placeId": "ChIJP82VEaWqMYgR_hdCexAmmTE"
+}

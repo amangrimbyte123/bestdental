@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Bonati Dental",
+    "address": "61 Southern Blvd #6, Nesconset, NY 11767",
+    "latitude": 40.8544676,
+    "longitude": -73.15745559999999,
+    "rating": 4.9,
+    "ratingCount": 73,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.bonatidental.com/",
+    "phoneNumber": "(631) 584-7777",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "7:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMDNZOu-UCMSLraWQiV7YRNNo8kRum1FoTJZAqPRCl3AFb2GHVB5WOiJZ4grqyRsVlYQBM3wcr0p9hwxCciQ1GY0NnyxgoVpZpvRzJIgceQ8iN9sDKA9WPjuzIND4nXDzd98OANA",
+    "cid": "12751525602275996750",
+    "fid": "0x89e839be2932fea9:0xb0f684f98bf5b44e",
+    "placeId": "ChIJqf4yKb456IkRTrT1i_mE9rA"
+}

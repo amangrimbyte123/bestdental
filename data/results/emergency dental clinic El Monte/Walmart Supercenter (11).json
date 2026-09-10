@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "2320 No, Hanover Pike, Hampstead, MD 21074",
+    "latitude": 39.636821399999995,
+    "longitude": -76.8681324,
+    "rating": 4.1,
+    "ratingCount": 1707,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2850-hampstead-md/?veh=seo_loc",
+    "phoneNumber": "(410) 374-5344",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm0koU9zUwDgD6gX0yc3YXcBOF7FPBpaLuOmkS6w3QVU9K5uKNs14wElukCuzA9pdZRbphZEJwrWqQX13kjYC8E5ockWbOkrLCM9TJYUiYNN_9cGvgm1s6skNl3ZM4P5iW3-rJw",
+    "cid": "4593307747029841994",
+    "fid": "0x89c841810d0e1ba5:0x3fbeb50f3dc3784a",
+    "placeId": "ChIJpRsODYFByIkRSnjDPQ-1vj8"
+}

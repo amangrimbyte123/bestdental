@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Scottsville Family Dentistry",
+    "address": "1936 W River Rd, Scottsville, VA 24590",
+    "latitude": 37.797750199999996,
+    "longitude": -78.4636086,
+    "rating": 4.9,
+    "ratingCount": 264,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://scottsvilledds.com/",
+    "phoneNumber": "(434) 286-3326",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWxRG2F0ruycOk2YmxO9La2OQXliAHu8Zh6UA1CaExQPNYNAFt0_aQAO8jhVe6YGVImFldJnpOrqNIjNNzMArIztGKvYIWmNm8LNBjxRTCjPjic94LtLkCgWJu6nx-QVxwVgI",
+    "cid": "7304127951732264186",
+    "fid": "0x89b397709f04993f:0x655d79ac5500ccfa",
+    "placeId": "ChIJP5kEn3CXs4kR-swAVax5XWU"
+}

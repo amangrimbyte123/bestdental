@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1002 W Beacon St, Philadelphia, MS 39350",
+    "latitude": 32.7675122,
+    "longitude": -89.1275709,
+    "rating": 4,
+    "ratingCount": 2084,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/205-philadelphia-ms/?veh=seo_loc",
+    "phoneNumber": "(601) 656-4166",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgRelTT49ngFVgVklZBGRNxAa_R9Cwa5jTuWv1wgp-Q77el_-Ce0oiMdVOsVkpU0VZWwxIrLsUHrLizjJ9ijO7XUV2ZDk7wKfE5cjr1iU_G43TX7EWLhwiDWF78KYxD4oasTLP",
+    "cid": "17479447438381418365",
+    "fid": "0x8883c1a8c3e5a875:0xf29378d5cad6077d",
+    "placeId": "ChIJdajlw6jBg4gRfQfWytV4k_I"
+}

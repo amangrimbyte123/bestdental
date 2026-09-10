@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Windermere Orthodontics",
+    "address": "3120 Mathis Airport Pkwy #106, Suwanee, GA 30024",
+    "latitude": 34.110580899999995,
+    "longitude": -84.1537839,
+    "rating": 4.9,
+    "ratingCount": 502,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.windermereorthodontics.com/",
+    "phoneNumber": "(770) 888-1929",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://windermereorthodontics.com/appointment-request/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnoyvsexO4KXS4itJJXwzWsgOzqwRigUXDU2VRUHfTl6eDlDVGaseJgkNTS7lOhM3U78CFWeIBkQFu0pAySMOJeZ8LI3Udomp9V7JLCdVLsIuPA9NXIPleV8gvrenJjGb9QnKzUPA",
+    "cid": "12320998133253226501",
+    "fid": "0x88f59bda74011099:0xaafcfa85d2cf4005",
+    "placeId": "ChIJmRABdNqb9YgRBUDP0oX6_Ko"
+}

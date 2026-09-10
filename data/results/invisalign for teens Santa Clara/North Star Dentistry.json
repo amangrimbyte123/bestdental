@@ -1,0 +1,39 @@
+{
+    "position": 20,
+    "title": "North Star Dentistry",
+    "address": "714 Lakeshore Rd E Unit 5, Mississauga, ON L5G 1J6, Canada",
+    "latitude": 43.570035499999996,
+    "longitude": -79.5656781,
+    "rating": 4.6,
+    "ratingCount": 102,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://northstardentistry.ca/",
+    "phoneNumber": "+1 905-274-0442",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–3 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://northstardentistry.ca?rwg_token=AE37R_g7zzAB4Vnwny4IV5JdlVvzRXR2bPcKgWwV7fzpqgAlustNUajaaolysWBPSQ_OOVGTJ0lCMgH6IZXLH_tn_ijjvSII5GbKHXpMJFR1cDJrPqraQJM%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTYN9FC1Fz4Cj7HCutA_qIyIIM3lX_tjUBoY_sh6HX2pEzum283gh8TAvcQzRDc9aW7TGv65r4vGFSDoQXPrt7-pG1ltqNGIvUcPGKbnMoXeKXVPieMFLev0kFQrd-8gQYOJU-lw",
+    "cid": "13000177130315055815",
+    "fid": "0x882b473aad05a567:0xb469e838dd9602c7",
+    "placeId": "ChIJZ6UFrTpHK4gRxwKW3TjoabQ"
+}

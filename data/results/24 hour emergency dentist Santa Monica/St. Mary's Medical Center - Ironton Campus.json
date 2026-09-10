@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "St. Mary's Medical Center - Ironton Campus",
+    "address": "1408 Campbell Dr, Ironton, OH 45638",
+    "latitude": 38.5267353,
+    "longitude": -82.66204119999999,
+    "rating": 2.9,
+    "ratingCount": 90,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Family practice physician",
+        "Hospital",
+        "Medical Center"
+    ],
+    "website": "https://www.st-marys.org/centers-services/ironton-campus/",
+    "phoneNumber": "(740) 533-9710",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn70cIG7ZtG3X5QCtiO8lavQtoNOFAVXH5Hx0uxbVYNvZXeqRs6gC-UFgJXdDKAn4DTF9UPp96MFYvomVGlVq8urYzW1rO07-TVjIrTdyH9suxcCQlVwNyM7cLUnymbAwOQzAZq",
+    "cid": "13249843994596655543",
+    "fid": "0x884673d4c189f1b1:0xb7e0e6e99346c1b7",
+    "placeId": "ChIJsfGJwdRzRogRt8FGk-nm4Lc"
+}

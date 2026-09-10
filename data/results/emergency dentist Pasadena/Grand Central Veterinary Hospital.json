@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Grand Central Veterinary Hospital",
+    "address": "125 28th St N, St. Petersburg, FL 33713",
+    "latitude": 27.7726167,
+    "longitude": -82.67101199999999,
+    "rating": 4.6,
+    "ratingCount": 225,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet funeral service",
+        "Veterinary pharmacy"
+    ],
+    "website": "http://grandcentral.vet/",
+    "phoneNumber": "(727) 895-8387",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.grandcentral.vet/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnV4EgaqE2saYPjUWSoeq08cL1qTlZOOb1O4J3EE5DdUsJIUUMBbeqbSvnoDG7A0qouqLLYoAYhfp1hEChkCfgG-jZ4dO63Ft0uNpY8_6LDJABOJU8qSFzg80xkt8TqVjM7tuyABQ",
+    "cid": "17959823186878565206",
+    "fid": "0x88c31e02953352c9:0xf93e1c0882b88b56",
+    "placeId": "ChIJyVIzlQIew4gRVou4gggcPvk"
+}

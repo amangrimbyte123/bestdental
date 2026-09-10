@@ -1,0 +1,27 @@
+{
+    "position": 8,
+    "title": "Jon C. Rosenblitt, DDS",
+    "address": "251 Long Ridge Rd, Stamford, CT 06902",
+    "latitude": 41.0795858,
+    "longitude": -73.5533991,
+    "rating": 4.4,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(203) 348-1632",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "7 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=LzLvDBqjsxCig5jvko7FgA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=68.10639&pitch=0&thumbfov=100",
+    "cid": "3188093994661316686",
+    "fid": "0x89c2a1b1b7b0bf1f:0x2c3e6298ce58084e",
+    "placeId": "ChIJH7-wt7GhwokRTghYzphiPiw"
+}

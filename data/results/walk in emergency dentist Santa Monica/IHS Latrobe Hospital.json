@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "IHS Latrobe Hospital",
+    "address": "1Mellon Way, Latrobe, PA 15650",
+    "latitude": 40.3209181,
+    "longitude": -79.39390139999999,
+    "rating": 3.2,
+    "ratingCount": 209,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Doctor",
+        "General hospital",
+        "Social worker"
+    ],
+    "website": "https://www.excelahealth.org/locations/latrobe-hospital/",
+    "phoneNumber": "(724) 537-1000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1bAEIcSMDjklEgiwL_Q1v9De_FYWFuioNHC6DaAgTm4k1Q7AkIkdaULGp4IKU-v_euTbn4wjRfIa1pFhwTARDkE2q3NN5rbaXI3F1m_q_nIR91ZRARnNta4v7bT6xDWVP0QI",
+    "cid": "16915153116590294754",
+    "fid": "0x8834cd451f6598f3:0xeabeb223a3b4c6e2",
+    "placeId": "ChIJ85hlH0XNNIgR4sa0oyOyvuo"
+}

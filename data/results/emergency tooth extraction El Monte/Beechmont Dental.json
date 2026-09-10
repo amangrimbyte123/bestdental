@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "Beechmont Dental",
+    "address": "7801 Beechmont Ave #5, Cincinnati, OH 45255",
+    "latitude": 39.0723256,
+    "longitude": -84.3406461,
+    "rating": 4.3,
+    "ratingCount": 64,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "http://www.beechmontdental.com/",
+    "phoneNumber": "(513) 954-0361",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHGKTuh18GeITogPowe0e_GXh1hvhfWejuqLpmJ7ZkBK-ndhR_DqKnn0vYgOM2ovPiubQbbBcxYfb_jRy9fbiLcFZ-1cSu7SBCRpYqHHtuos6tH6HLCEVxm9k2Cz94aoKTOo9FEQ",
+    "cid": "16742116780332902100",
+    "fid": "0x8841a93badd4d5ad:0xe857f28217d966d4",
+    "placeId": "ChIJrdXUrTupQYgR1GbZF4LyV-g"
+}

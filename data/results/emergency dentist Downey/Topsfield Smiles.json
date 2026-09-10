@@ -1,0 +1,39 @@
+{
+    "position": 16,
+    "title": "Topsfield Smiles",
+    "address": "13 S Main St, Topsfield, MA 01983",
+    "latitude": 42.6369757,
+    "longitude": -70.95194,
+    "rating": 5,
+    "ratingCount": 362,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Denture care center",
+        "Emergency care service",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.topsfieldsmiles.com/",
+    "phoneNumber": "(978) 887-5311",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://www.topsfieldsmiles.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhuyN-ZP7yG10Z-s9VfFfcxapVdMLJN6TGa5PchiOMVmdfLOZrqFOZXjoAUH7krrHyxtdhvjMyEE-oWz-PpdBjbzu39fhVwRoGpEJAJTyEjJIAiJjQJXvoO_VsyLyCzAz9S16P",
+    "cid": "13092235957497350378",
+    "fid": "0x89e310802ddfef8f:0xb5b0f73cda39c8ea",
+    "placeId": "ChIJj-_fLYAQ44kR6sg52jz3sLU"
+}

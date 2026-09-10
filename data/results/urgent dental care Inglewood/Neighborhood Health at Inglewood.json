@@ -1,0 +1,33 @@
+{
+    "position": 2,
+    "title": "Neighborhood Health at Inglewood",
+    "address": "3904 Gallatin Pike, Nashville, TN 37216",
+    "latitude": 36.215981,
+    "longitude": -86.7289347,
+    "rating": 4.1,
+    "ratingCount": 117,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center",
+        "Family practice physician"
+    ],
+    "website": "http://www.neighborhoodhealthtn.org/",
+    "phoneNumber": "(615) 227-3000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.zocdoc.com/practice/neighborhood-health-130654?LocIdent=326718&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_4_Ai8E85_kWK5dni9PvFZh-lo_s4r00Jhi7ka-BuwYgY_bpR-entity&rwg_token=AE37R_iOuaVPdNk_ie4VS9gSSNQoHaewnwd7K70Iju_EOH_P5f95LMfpHWHKhnj5aDK50K5Il1LGJb4l2_gueXY2mMMkUc7met9Le_Gd6bcKsMu2Rf0TUMw%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm01wbRn1R1HWjs3TG3eVaAyiphBYTnCwAEQN0QXwL7vmpmqPqsKzTbf29vPqS4UAkaMqM3ELE_tFT2Hg66Mz2x0iEOY4n6Ntf86NC8SXwnwcyWKh69axNI-jETeEJoe2hBWPln1C-NcPmK",
+    "cid": "13953435455145702796",
+    "fid": "0x8864681daafc9a35:0xc1a48f9e344cf58c",
+    "placeId": "ChIJNZr8qh1oZIgRjPVMNJ6PpME"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Mevoli & Hancock Family Dentistry",
+    "address": "5415 Park St N Ste a, St. Petersburg, FL 33709",
+    "latitude": 27.821430499999998,
+    "longitude": -82.7533643,
+    "rating": 4.5,
+    "ratingCount": 52,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center"
+    ],
+    "website": "http://www.paulmevolidmd.com/",
+    "phoneNumber": "(727) 541-5606",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Wc_H7pJz8awjKQ2iGQol7w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=91.06522&pitch=0&thumbfov=100",
+    "cid": "1147619253321219316",
+    "fid": "0x88c2fca3ca50ee51:0xfed29a16b9c3cf4",
+    "placeId": "ChIJUe5QyqP8wogR9Dyca6Ep7Q8"
+}

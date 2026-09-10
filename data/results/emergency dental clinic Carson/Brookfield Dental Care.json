@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "Brookfield Dental Care",
+    "address": "17600 W Capitol Dr, Brookfield, WI 53045",
+    "latitude": 43.090798799999995,
+    "longitude": -88.1303386,
+    "rating": 4.9,
+    "ratingCount": 135,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "http://brookfielddentalcare.com/",
+    "phoneNumber": "(262) 786-4119",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlXNK--J8z2jXbNDK6Uo-lsjsGsMkObREkG3TbyaYwL0F6jUN5SaAKDm9FcnjLnJoSXJ0d0vZOwTCBJzdMdfDM_GHGNF5IzyeGyHR85SfYXfHdaQu9tpYFgJrSKxQwfSVTVgZCK",
+    "cid": "4752736217244752927",
+    "fid": "0x8805071fb895468b:0x41f51c689401dc1f",
+    "placeId": "ChIJi0aVuB8HBYgRH9wBlGgc9UE"
+}

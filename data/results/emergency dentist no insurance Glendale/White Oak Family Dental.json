@@ -1,0 +1,25 @@
+{
+    "position": 20,
+    "title": "White Oak Family Dental",
+    "latitude": 41.7914655,
+    "longitude": -88.02040199999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "https://whiteoakdownersgrove.com/",
+    "phoneNumber": "(630) 663-0554",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "16735145006108306275",
+    "fid": "0x867c44e636ca965b:0xe83f2db769bceb63",
+    "placeId": "ChIJW5bKNuZEfIYRY-u8abctP-g"
+}

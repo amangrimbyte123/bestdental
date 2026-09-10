@@ -1,0 +1,30 @@
+{
+    "position": 12,
+    "title": "Aloha Orthodontics",
+    "address": "8266 Jupiter Dr, Mechanicsville, VA 23116",
+    "latitude": 37.658319299999995,
+    "longitude": -77.38782839999999,
+    "rating": 5,
+    "ratingCount": 452,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist",
+        "Health"
+    ],
+    "website": "http://alohabraces.us/",
+    "phoneNumber": "(804) 746-7720",
+    "openingHours": {
+        "Tuesday": "7:40 AM–5 PM",
+        "Wednesday": "7:40 AM–5 PM",
+        "Thursday": "7:40 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:40 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnhHS5g7EilrQiyzJ6NY7NiaWpb8UvKTOq53bkbXqNh4TtqwjQyPTMGOEpzm6OlQA923mTYmrfyS3zVea_8nRwORYtvuHAYf3P1HFDTXsfJQT3KenZNl6G2UjGLEBnYaCbvIK0F",
+    "cid": "17128177444440600132",
+    "fid": "0x89b13d482ffb2cbd:0xedb382a301bd6e44",
+    "placeId": "ChIJvSz7L0g9sYkRRG69AaOCs-0"
+}

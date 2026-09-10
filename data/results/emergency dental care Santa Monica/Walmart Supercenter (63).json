@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart Supercenter",
+    "address": "610 Wesley Dr, Wood River, IL 62095",
+    "latitude": 38.870207,
+    "longitude": -90.070359,
+    "rating": 3.8,
+    "ratingCount": 4012,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1071-wood-river-il/?veh=seo_loc",
+    "phoneNumber": "(618) 259-0290",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2jd_RruKG6rTli_VKNQWtNVxlgy8SEQs02ym-rN_rPjemRdTZEw6tTf9DQL40gBBVF4X9KURfS46wSUGJj5j-Rb6cFeRPmVDQE0o329OjzHtnX7vDvCL-XItMwnSgkIAx4MLq",
+    "cid": "14360000784098036982",
+    "fid": "0x87df596fc7a05433:0xc748f8a16e7e8cf6",
+    "placeId": "ChIJM1Sgx29Z34cR9ox-bqH4SMc"
+}

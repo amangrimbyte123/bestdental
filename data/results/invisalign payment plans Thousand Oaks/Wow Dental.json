@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Wow Dental",
+    "address": "18525 Moross Rd, Detroit, MI 48224",
+    "latitude": 42.434553199999996,
+    "longitude": -82.9521472,
+    "rating": 4.9,
+    "ratingCount": 2082,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Pediatric dentist"
+    ],
+    "website": "https://wowdentalmi.com/",
+    "phoneNumber": "(313) 371-9880",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/WOW_dental_michigan?lid=24599&rwg_token=AE37R_jJq_mElvpdy4VJ0ZL_0lTTUh4izqZcsFqL-_T4gs1qDwKRCQ-_LJeFIsk2CW87U3DiBgRlrpNJlIzSnf47GWjy00RHoCy8BPGzGZ2DvB8WewOt_uE%3D",
+        "https://app.nexhealth.com/appt/WOW_dental_michigan"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkpe_ggC6FIgj4mjHInUgAIN0iIEjVkvOJ_zPaEYysR4HHrngt6pwCerIWis2CCIjPHzHe3Lj-rRB6xRKIUa3du5wBL0-VFJzkO79exq2dKEVUqs9152eb9SLNJYj2H-wXjMxjU",
+    "cid": "6626400421433713214",
+    "fid": "0x8824d6f5092c9723:0x5bf5b4133b0e223e",
+    "placeId": "ChIJI5csCfXWJIgRPiIOOxO09Vs"
+}

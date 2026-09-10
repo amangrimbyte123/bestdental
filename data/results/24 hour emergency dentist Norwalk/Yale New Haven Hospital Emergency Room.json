@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Yale New Haven Hospital Emergency Room",
+    "address": "20 York St, New Haven, CT 06510",
+    "latitude": 41.3037925,
+    "longitude": -72.9356763,
+    "rating": 2.1,
+    "ratingCount": 353,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.ynhh.org/services/emergency-services",
+    "phoneNumber": "(203) 688-4242",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnMcsR3ATkx_yHIc5u48R8OcyPxTqkhI7AYtMQ6ETV0yCYc1IsyMXqp4isMM3O2np1_2gr0zismKtJtpUy_rLbQTsR_5lwr7iMi9WwGyR_SP1D7iMONU-lI9rX4oy5lzq9zDc1M",
+    "cid": "16800350046225262494",
+    "fid": "0x89e7d8523d9ec231:0xe926d55adf79679e",
+    "placeId": "ChIJMcKePVLY54kRnmd531rVJuk"
+}

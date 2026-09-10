@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "1st Family Dental-Little Village",
+    "address": "4049 W 26th St, Chicago, IL 60623",
+    "latitude": 41.844014,
+    "longitude": -87.7265123,
+    "rating": 4.6,
+    "ratingCount": 228,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://1stfamilydental.com/locations",
+    "phoneNumber": "(773) 521-2800",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "7 AM–1 AM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal.carestack.com/?dn=1fd&ln=1006/#/online-appointments",
+        "https://onlineappointment.carestack.com/?dn=1fd&ln=1006&rwg_token=AE37R_jOQBzKVxn6EPl_7aDZnwk-PwWy_ShMglOg35_D4oOwwuuR8sDmlZP4mI0n_G1TjYaUPk3NGaTPXnKzbqaLcwbqGcpj7g%3D%3D#/select-reason",
+        "https://www.zocdoc.com/practice/1st-family-dental-172212?LocIdent=406506&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt__WQpczuXG0CRWFWzNi8Cwg-lo_t_ym16_rkk2sthMKGAVUeQ-entity&rwg_token=AE37R_gi2zwffS2iERP4JwHfK990LTxbRGr4_LHPDBmL9Xd0BIG5_3FA6sV1LFxe7F3S1BsWgEB-ZLUJqhBnQCo0nzVLs6pTOQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPzRbV2qOOkkOG4zWWpnJiy48OL5FEmpp-Oa0X1B-fu73lDHXw0Zmxcxy9VXIXGvHr0OcZ0TjnkXdueaAnwT9z7lwtdtoqSvoObZyy-kZcLFFs5s1cIxZuMPgzYc3c6z4gHkk",
+    "cid": "352740389101995058",
+    "fid": "0x880e32458e6cc8a7:0x4e52f83d65b8432",
+    "placeId": "ChIJp8hsjkUyDogRMoRb1oMv5QQ"
+}

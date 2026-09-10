@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Foxchase Dentist",
+    "address": "8028 Ritchie Hwy #313, Pasadena, MD 21122",
+    "latitude": 39.127407,
+    "longitude": -76.59381859999999,
+    "rating": 4.9,
+    "ratingCount": 65,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://foxchasedentist.com/",
+    "phoneNumber": "(410) 760-5300",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlcvmnzyqAoEfMs1f19izW7WTh-yo7pV9foxsCKS71GiCcrrxQ_73h8fOg3I6-O-zdGaPsQ7vMVUCr6g5JYn7B2XjkEtRsG-D0HNMhAX6k9V3Qy3gu7nLQssm8CTLVxCKGQ6V7c",
+    "cid": "2630295255983061125",
+    "fid": "0x89b7fcbe1d9756e1:0x2480af997343f885",
+    "placeId": "ChIJ4VaXHb78t4kRhfhDc5mvgCQ"
+}

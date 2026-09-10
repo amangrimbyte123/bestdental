@@ -1,0 +1,37 @@
+{
+    "position": 10,
+    "title": "Richmond Dental Spa",
+    "address": "9305 Quioccasin Rd # A, Richmond, VA 23229",
+    "latitude": 37.606939,
+    "longitude": -77.57938949999999,
+    "rating": 4.8,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://richmonddentalspa.com/",
+    "phoneNumber": "(804) 293-0898",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://go.richmonddentalspa.com/emergency-dentist-richmond-va/#rds-contact-form",
+        "https://rds.identalcloud.com/RichmondDentalSpa/Patient/_practice/1/Appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkF_tNexd5Bu6f4Qga_qw8Pb2kcSkOP_J0vXu3pSZWfH7VWnADuUTBWY3AOy7I5E7fay-8zVvo95vO8pWIqcpuoyfL_ahBov9cUVq1zwUXLpPvtV2BeKugQ7wmZYg18SwwM8Ax",
+    "cid": "10239874829656194554",
+    "fid": "0x89b16b999bdcea37:0x8e1b57e7861efdfa",
+    "placeId": "ChIJN-rcm5lrsYkR-v0ehudXG44"
+}

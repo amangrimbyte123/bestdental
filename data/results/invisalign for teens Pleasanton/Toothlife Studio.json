@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Toothlife Studio",
+    "address": "763 Woodbine Ave Unit A, Toronto, ON M4E 2A9, Canada",
+    "latitude": 43.6807768,
+    "longitude": -79.3104212,
+    "rating": 4.9,
+    "ratingCount": 232,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.toothlifestudio.ca/",
+    "phoneNumber": "+1 416-698-9697",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "11 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkC1yosq1ZtMLSfL5YNXQA4YknPnHD5AxW1TybmfdK_YD_RplKfOZXYc7v3GKkiHqeH5J-KDvQCF-33n9j9fM2oAxG2amaKru4IspvRq3dvNsVImF0kVgtyrCSU4kmerRQUKjLckg",
+    "cid": "12632470355336365413",
+    "fid": "0x89d4cd69f24200f3:0xaf4f8cdbc57a0565",
+    "placeId": "ChIJ8wBC8mnN1IkRZQV6xduMT68"
+}

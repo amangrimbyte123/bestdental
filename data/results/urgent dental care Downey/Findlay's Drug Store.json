@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Findlay's Drug Store",
+    "address": "247 Whitewood Ave W Unit #5, Temiskaming Shores, ON P0J 1P0, Canada",
+    "latitude": 47.508728,
+    "longitude": -79.680956,
+    "rating": 4.7,
+    "ratingCount": 64,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy"
+    ],
+    "website": "https://findlaysdrugstore.ca/",
+    "phoneNumber": "+1 705-647-8186",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://findlays.medmeapp.com/schedule?utm_source=google&utm_medium=rwg&rwg_token=AE37R_hHfvhOHI1x1eT13Zpr8_CSdwflXRhtIWNdyX5zVovXLP6nC3hHvJdI__ajvhFFVbnlGl3216SGBCiQodmk64dxScxUKA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn7hOm3AH37xPEF_ocX6MgMcyhJoFzCnMMe6Gd4na90iPovzapRiWwgXb3qRfFF4hiUWcDu1eqYHaI5RH2xYNcNiThSLVOwKNaENZdATILrss3WMM5iC7GeR18uUUvCN-YYdOKM",
+    "cid": "14799076830466397034",
+    "fid": "0x4d267ba66019287b:0xcd60e1f7eba9d36a",
+    "placeId": "ChIJeygZYKZ7Jk0RatOp6_fhYM0"
+}

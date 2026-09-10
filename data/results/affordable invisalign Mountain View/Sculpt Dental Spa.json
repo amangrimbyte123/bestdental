@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Sculpt Dental Spa",
+    "address": "198 Rutledge Ave #4, Charleston, SC 29403",
+    "latitude": 32.7886891,
+    "longitude": -79.9462678,
+    "rating": 5,
+    "ratingCount": 293,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.sculptdentalspa.com/",
+    "phoneNumber": "(843) 990-9136",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5:30 PM",
+        "Wednesday": "7:30 AM–3:30 PM",
+        "Thursday": "7:30 AM–3:30 PM",
+        "Friday": "7:30 AM–2:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/sculptds?rwg_token=AE37R_jzfBhrjYCR1_oes__XoalNjjugZmqd_inASjBIEv9bxQtOvvxTXfM2V0H9c-Y5f1KaQcCxCJ8_kBYm-2_aD7UgXFIo8_1p_X1KFB5SNA6Grxk69vQ%3D",
+        "https://booking.one.getdeardoc.com/?location_id=469cf978-7d26-4e82-8529-85803b613d49"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0DJvcXBQTvMul1WYBZMG6IgLSi43ErQhQyF1A-rYpBgMigcdSCX_Rt3ZAwOBWH-6PyxSeQ9nBnhgObU5OwlazuvFNAH07o0zsT-MWkM8tXZio3fdTqkm1ZDqgaGEcxJ7PtTZ6LEAqhuTX",
+    "cid": "13086880921363331552",
+    "fid": "0x88fe7b801c004ae1:0xb59df0dc57b2b9e0",
+    "placeId": "ChIJ4UoAHIB7_ogR4LmyV9zwnbU"
+}

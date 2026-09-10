@@ -1,0 +1,28 @@
+{
+    "position": 19,
+    "title": "Dr. Steven Mitchnick, DMD",
+    "address": "3051 Long Beach Rd #7, Oceanside, NY 11572",
+    "latitude": 40.6369209,
+    "longitude": -73.6395263,
+    "rating": 5,
+    "ratingCount": 28,
+    "type": "Endodontist",
+    "types": [
+        "Endodontist"
+    ],
+    "website": "http://www.stevenmitchnickdmd.com/",
+    "phoneNumber": "(516) 766-1516",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=k5doNaOOKRdCrajc_w-5qg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=327.11148&pitch=0&thumbfov=100",
+    "cid": "1615404888539336951",
+    "fid": "0x89c27b3ac8039e0d:0x166b122ff5d110f7",
+    "placeId": "ChIJDZ4DyDp7wokR9xDR9S8SaxY"
+}

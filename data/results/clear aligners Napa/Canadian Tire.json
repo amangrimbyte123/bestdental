@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Canadian Tire",
+    "address": "409 Government St, Dryden, ON P8N 2P4, Canada",
+    "latitude": 49.7875197,
+    "longitude": -92.8288846,
+    "rating": 3.7,
+    "ratingCount": 480,
+    "type": "Auto parts store",
+    "types": [
+        "Auto parts store",
+        "Department store",
+        "Garden center",
+        "Home goods store",
+        "Home improvement store",
+        "Oil change service",
+        "Party store",
+        "Sporting goods store",
+        "Tire shop"
+    ],
+    "website": "https://www.canadiantire.ca/en/store-details/on/dryden-on-188.html?utm_source=google&utm_medium=lss&utm_content=188",
+    "phoneNumber": "+1 807-223-4026",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–9 PM",
+        "Thursday": "8 AM–9 PM",
+        "Friday": "8 AM–9 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnZyHU_QnvAn-i6IY9xVtV4ymQOxal0Oqra64a9nqBEawXtQdZXU1WQoSAb3YGc_TMgUSGUAxsjLwZ4MCQMxRkQ0hFFpi-YVE5YwqcZavHR5PxSAcMywdtqW7FiUCZmC35HwYqP",
+    "cid": "6655500581655483133",
+    "fid": "0x52a2b22e5ad09b7d:0x5c5d168443fb12fd",
+    "placeId": "ChIJfZvQWi6yolIR_RL7Q4QWXVw"
+}

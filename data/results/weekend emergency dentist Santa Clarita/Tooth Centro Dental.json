@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Tooth Centro Dental",
+    "address": "13 avenida 6-20 zona 3 Edificio Medico San Lucas. Clínica 421, Torre II Quetzaltenango, Guatemala 09001, Guatemala",
+    "latitude": 14.8456538,
+    "longitude": -91.51492449999999,
+    "rating": 4.8,
+    "ratingCount": 112,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://toothcentrodental.net/",
+    "phoneNumber": "+502 7767 5622",
+    "openingHours": {
+        "Tuesday": "8:45 AM–6 PM",
+        "Wednesday": "8:45 AM–6 PM",
+        "Thursday": "8:45 AM–6 PM",
+        "Friday": "8:45 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://wa.me/50242212205",
+        "https://www.toothcentrodental.net/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksBTUqghBSK39y9o2P-R1cOk19-9Bh4omJaLqkJlb8iEhf2ccEuuIqD5aMio9huVg8Fhs2LxtIMYYrl6ngDPp_T_G6T2omUvQ9EtVHL_vJY_wOCcqzMnRw2XvcrDyh6BoxYI_oINCnHfxO",
+    "cid": "8843544482391516126",
+    "fid": "0x858ea3feaefb888d:0x7aba94da044fe3de",
+    "placeId": "ChIJjYj7rv6jjoUR3uNPBNqUuno"
+}

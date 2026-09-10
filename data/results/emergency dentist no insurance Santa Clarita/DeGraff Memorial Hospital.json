@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "DeGraff Memorial Hospital",
+    "address": "445 Tremont St, North Tonawanda, NY 14120",
+    "latitude": 43.0253283,
+    "longitude": -78.86268969999999,
+    "rating": 3.3,
+    "ratingCount": 179,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "https://www.degraffmedicalpark.org/",
+    "phoneNumber": "(716) 694-4500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlc-PImWJawy8uXOBJexPGnvROnnrBfOLvY7u837SgfLvfjvWL4cK6Hg08VelOvyavN-gNR_9dHrVGY61rLgL0J-VYdk-YVeG0UxNthVugNqf2PaAyEF-KeshLEaj6cSDP27l0",
+    "cid": "3691224266034115406",
+    "fid": "0x89d36e72e9998f31:0x3339dce9bb43f34e",
+    "placeId": "ChIJMY-Z6XJu04kRTvNDu-ncOTM"
+}

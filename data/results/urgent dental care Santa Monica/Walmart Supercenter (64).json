@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "4004 Lawrenceville Hwy, Lilburn, GA 30047",
+    "latitude": 33.9030698,
+    "longitude": -84.1101959,
+    "rating": 4.2,
+    "ratingCount": 6462,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1373-lilburn-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 921-9224",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlS7P5Aq2i2sRDpRDEM8r6WxABXpluQ3QzrOfqIGk-RbbIRgUwSie2TC_ZTEzQ3vNUKD3hFIDWwaxMgezuKGBD5IK3HVr4LIc0ZcOM7rYEY0zN2v1FShuIW54080wCj_WZIsm_xug",
+    "cid": "7120397387545442169",
+    "fid": "0x88f5a4b9b5bb5c01:0x62d0bbb2d043f779",
+    "placeId": "ChIJAVy7tbmk9YgRefdD0LK70GI"
+}

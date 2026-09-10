@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Case Dental",
+    "address": "1840 E Main St Ste 1, Onalaska, WI 54650",
+    "latitude": 43.881664099999995,
+    "longitude": -91.20899159999999,
+    "rating": 5,
+    "ratingCount": 385,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.casedentalwi.com/",
+    "phoneNumber": "(608) 783-1306",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHD716HlGpMXeQQF4IhY4Kav_gtEMkuuMmove4roTlMeB61_bdC7aGmtupIBJV-AIdeLsPH7Y45rEfazEv8lhiTMF76fAB0PSdE2drDe5amLh5mRLf2IUqxetFx277q20C2W4t",
+    "cid": "10330179738861889528",
+    "fid": "0x87feacca4493f169:0x8f5c2bbda8cce7f8",
+    "placeId": "ChIJafGTRMqs_ocR-OfMqL0rXI8"
+}

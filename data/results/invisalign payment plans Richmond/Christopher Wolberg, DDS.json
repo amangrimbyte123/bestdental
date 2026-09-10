@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Christopher Wolberg, DDS",
+    "address": "11507 Allecingie Pkwy, Richmond, VA 23235",
+    "latitude": 37.5186116,
+    "longitude": -77.6140717,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "phoneNumber": "(804) 379-9375",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mymidlothiandentist.com/request-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlhdaRiUqLFMrTPxUaOhM2sACm4jHpqXdEqZX120KRe0aLO33hdvvkicc4OSZQ01-zz-mXS7BzzD9kehXfu7CirblH8xNOl_dpQcxEzWNfcgGVpW1gsukeeddQYYtZdW0IdYZZ",
+    "cid": "13368632452217529268",
+    "fid": "0x89b16da3db01479f:0xb986ec629f2f63b4",
+    "placeId": "ChIJn0cB26NtsYkRtGMvn2Lshrk"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Walmart Supercenter",
+    "address": "101 Market Pl Blvd, Cartersville, GA 30121",
+    "latitude": 34.2030096,
+    "longitude": -84.7876383,
+    "rating": 3.8,
+    "ratingCount": 6480,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/615-cartersville-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 382-0182",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_irgBKaFkOjxwDWLPeOLApxa1FhBlywYTckCEqIlIqKQ6SwI1SnjB2V1HgrUEmpSVlougi0zuC8xkI8iuQUrVNadl0tdoyWhak7L_h_Wtu8Orv4SybYkUdtK1EmM2l1mdQNcN4A",
+    "cid": "10627803600001376632",
+    "fid": "0x88f54fec12052d1b:0x937d8b10d0b32178",
+    "placeId": "ChIJGy0FEuxP9YgReCGz0BCLfZM"
+}

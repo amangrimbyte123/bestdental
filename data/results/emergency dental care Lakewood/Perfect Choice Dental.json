@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Perfect Choice Dental",
+    "address": "284 Memorial Ct A, Crystal Lake, IL 60014",
+    "latitude": 42.2325454,
+    "longitude": -88.3116093,
+    "rating": 4.7,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.perfectchoicedental.com/",
+    "phoneNumber": "(815) 477-3700",
+    "openingHours": {
+        "Tuesday": "10:30 AM–7 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "10 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10:30 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsBOUqa8blcQ1KFBSuJTi7F1mb3vfMrhAG4QZLd7cG8irBUusCwmunQgbD9WaMuP7dBZhwQK1f67y_lbvv5lPXjZAAeVfA1Nicj8vmgBlRflAIO9VDvg-trGIlvFgnNdJPHDC_",
+    "cid": "1667566730075102908",
+    "fid": "0x880f72b0f42baf4f:0x1724631b1962debc",
+    "placeId": "ChIJT68r9LByD4gRvN5iGRtjJBc"
+}

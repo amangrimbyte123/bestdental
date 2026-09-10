@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Indy Veterinary Care",
+    "address": "917 N Front St, Philadelphia, PA 19123",
+    "latitude": 39.9632888,
+    "longitude": -75.1378459,
+    "rating": 4.9,
+    "ratingCount": 385,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://indyvetcare.com/",
+    "phoneNumber": "(215) 923-2300",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlE3i4BbgMKlUZi4QXJ7NyOjx_fo5KpnH5tGA__qALruPkdqS7vEctvMOk2nzlPVe507B1Pibox3ngQR9EDjKK_4kfJV_z8TS4PwCK7oM3Seeqrk6YS_Y2448IgU0Eg7UXIq2E7pA",
+    "cid": "4799169989581791831",
+    "fid": "0x89c152200d9194f5:0x429a13adadbce257",
+    "placeId": "ChIJ9ZSRDSBSwYkRV-K8ra0TmkI"
+}

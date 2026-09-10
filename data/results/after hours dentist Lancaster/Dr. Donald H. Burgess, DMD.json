@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Dr. Donald H. Burgess, DMD",
+    "address": "1679 Crooked Oak Dr #4207, Lancaster, PA 17601",
+    "latitude": 40.070071399999996,
+    "longitude": -76.2913514,
+    "rating": 5,
+    "ratingCount": 8,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(717) 569-0474",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5:30 PM",
+        "Wednesday": "7:30 AM–5:30 PM",
+        "Thursday": "Closed",
+        "Friday": "7:30 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CliniQUFd9xYLCttD_NWUw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=96.424416&pitch=0&thumbfov=100",
+    "cid": "12201781582564744496",
+    "fid": "0x89c6235d2a1e3b79:0xa9556fb397acdd30",
+    "placeId": "ChIJeTseKl0jxokRMN2sl7NvVak"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Mon Dentiste Lasalle",
+    "address": "7199 Newman Blvd, Lasalle, Quebec H8N 2K3, Canada",
+    "latitude": 45.443260099999996,
+    "longitude": -73.6170959,
+    "rating": 4.4,
+    "ratingCount": 192,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Orthodontist"
+    ],
+    "website": "https://mon-dentiste.ca/",
+    "phoneNumber": "+1 514-364-6458",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkwFULjSa4zaQgnhXGCrpT9ZxAlZUSZkpXaszcLZxd9uV02-zkehRPVqGmfKSHAOE-URzbfnnxF_mpkC5nLmFf-l8PhoTJaZj6svkcPPCoxoEyatK2d7Rq7u7fcei107CF7byLb",
+    "cid": "1150101278411906323",
+    "fid": "0x40552e33bd75b4f9:0xff5fb04eb76dd13",
+    "placeId": "ChIJ-bR1vTMuVUARE9126wT79Q8"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "Goodman Orthodontics - NYC",
+    "address": "440 E 57th St Apt B, New York, NY 10022",
+    "latitude": 40.7575229,
+    "longitude": -73.9616418,
+    "rating": 5,
+    "ratingCount": 274,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "https://goodortho.com/",
+    "phoneNumber": "(212) 688-4663",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "10 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://goodortho.com/in-person-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1oWgdySDKssNg0I8O-Ob6w3i-N1cy84WpmWMVGZbl9lGaCAqiA9uUx91jl5vROnN70Y65Q3DklabeAKjbxG2sftgg0X5msy6TEOLe__nIUinGSc1lsSXXIS93kDfdOOnWuhkGaw",
+    "cid": "16650930351363496961",
+    "fid": "0x89c258e731d7bf6b:0xe713fcef24ca9c01",
+    "placeId": "ChIJa7_XMedYwokRAZzKJO_8E-c"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 12,
+    "title": "Immediate Emergency Dental",
+    "address": "2534 E 25th St, Indianapolis, IN 46218",
+    "latitude": 39.803604299999996,
+    "longitude": -86.1193358,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(833) 245-6780",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmAOqiaJ647d742tmFaMDEGYF0M64EMBhNfBuPiM2b3z-k-Qgg5PqiWE5GKSWb3nwUUEpk_AO4gp4eTHHxZiiG1L-nZjVFXqVZkAHXeyG0ve8PwiHp1dT7IU0FsuS46LFK6SdJIAXBMTIE",
+    "cid": "13438565822066147515",
+    "fid": "0x886b514180ef3097:0xba7f606a22f540bb",
+    "placeId": "ChIJlzDvgEFRa4gRu0D1Impgf7o"
+}

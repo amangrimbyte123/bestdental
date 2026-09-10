@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "Tractor Supply Co.",
+    "address": "1400 W Buchanan St, California, MO 65018",
+    "latitude": 38.63634,
+    "longitude": -92.591799,
+    "rating": 4.3,
+    "ratingCount": 223,
+    "type": "Animal feed store",
+    "types": [
+        "Animal feed store",
+        "Farm shop",
+        "Garden center",
+        "Hardware store",
+        "Home improvement store",
+        "Pet store",
+        "Pet supply store",
+        "Propane supplier"
+    ],
+    "website": "https://www.tractorsupply.com/tsc/store_California-MO-65018_2800",
+    "phoneNumber": "(573) 796-2340",
+    "description": "Chain with a wide variety of agricultural & livestock supplies, plus tools, workwear & boots.",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "8 AM–7 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6mlXdfnr5xaz80fluEyJsjn2xM6K8BZuZN0mbeaHmmQRsQFwlx8b4yPlyGvX6ku1-r4vU6plPrRrtdsx-LUjdCqL7bK40Xks4VkJp2hkWMK-mUBCYokesu3TI4Uo59hI5tg8urA",
+    "cid": "1206040457935625848",
+    "fid": "0x87c3561dd7e66cdd:0x10bcb76818009e78",
+    "placeId": "ChIJ3Wzm1x1Ww4cReJ4AGGi3vBA"
+}

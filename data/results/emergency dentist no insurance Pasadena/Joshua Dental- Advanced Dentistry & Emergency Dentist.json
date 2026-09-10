@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Joshua Dental- Advanced Dentistry & Emergency Dentist",
+    "address": "777 S Arroyo Pkwy Unit 104, Pasadena, CA 91105",
+    "latitude": 34.1322745,
+    "longitude": -118.1477877,
+    "rating": 5,
+    "ratingCount": 167,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon"
+    ],
+    "website": "http://joshuadental.com/",
+    "phoneNumber": "(626) 243-7999",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "10:30 AM–7 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/joshuadent?rwg_token=AE37R_i9325CprSaT8dG9ZV_CcYoECoFOWIn68KhabDKncAqpbwc_xlSHNt79_pN4hseZJGoC2iilTEFEQ9_fgdaRQT6truCmg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmeSpRGYxWNCSRigVeOsACWtEFpr5ILVCVdtvBmi-I81YryIukmA0mttuxo7ibi9zSifRXP6WG7pf2oruln1oIq--lb7fQWJyUP_C8-Dyqvl6w1cWVD46e3fPtZRKhorYoibMvtYg",
+    "cid": "12121218474593472723",
+    "fid": "0x80c2c51248f00277:0xa83737fb4f0bd0d3",
+    "placeId": "ChIJdwLwSBLFwoAR09ALT_s3N6g"
+}

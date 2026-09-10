@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Roosevelt University",
+    "address": "430 S Michigan Ave, Chicago, IL 60605",
+    "latitude": 41.8760026,
+    "longitude": -87.6251806,
+    "rating": 4.3,
+    "ratingCount": 171,
+    "type": "Private university",
+    "types": [
+        "Private university",
+        "Graduate school",
+        "School",
+        "University"
+    ],
+    "website": "http://www.roosevelt.edu/",
+    "phoneNumber": "(312) 341-3500",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJQZSvpdBYDs6g6cAsrAiHSZf6cWqXH1Ip6ObZhNLO9dAwschQNkkWNjuizBSLdQ25QiGcwqpEqnN1zxg76-vMqpdSLsKRJblg4vPph6NLjFdLADSUS03FxrdvE3Kw9zPq8FMd",
+    "cid": "4957345201180984756",
+    "fid": "0x880e2ca21507764f:0x44cc0732016145b4",
+    "placeId": "ChIJT3YHFaIsDogRtEVhATIHzEQ"
+}

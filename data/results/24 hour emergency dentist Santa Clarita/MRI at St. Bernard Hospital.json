@@ -1,0 +1,26 @@
+{
+    "position": 7,
+    "title": "MRI at St. Bernard Hospital",
+    "address": "326 W 64th St, Chicago, IL 60621",
+    "latitude": 41.7784433,
+    "longitude": -87.63195499999999,
+    "type": "MRI center",
+    "types": [
+        "MRI center"
+    ],
+    "website": "http://www.stbh.org/our-services/radiology/",
+    "phoneNumber": "(773) 962-4030",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yAYMiCYcGNj7Uk3FpwstVw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=331.00085&pitch=0&thumbfov=100",
+    "cid": "9592796493111991291",
+    "fid": "0x880e2ed92830fe93:0x85207595ee8d9bfb",
+    "placeId": "ChIJk_4wKNkuDogR-5uN7pV1IIU"
+}

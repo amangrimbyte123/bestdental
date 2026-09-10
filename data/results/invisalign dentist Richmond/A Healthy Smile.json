@@ -1,0 +1,31 @@
+{
+    "position": 5,
+    "title": "A Healthy Smile",
+    "address": "2803 McRae Rd B2, Bon Air, VA 23235",
+    "latitude": 37.5366175,
+    "longitude": -77.5631265,
+    "rating": 4.9,
+    "ratingCount": 140,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://ahealthysmile.dental/",
+    "phoneNumber": "(888) 340-4643",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://ahealthysmile.dental/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk59WYv4rjtCBzQ_2ggN3YMHviJPA0Yd42493bv8EjoXseoWE8KvV9r4jHMq9E5vMSxg70swYYLjRB19gykzJV8O3EpyDlLps1gCZhq1umhVFLfgy9V-U7Ogdcc1rPOGkRQtw_Q",
+    "cid": "8542811337381374558",
+    "fid": "0x89b16cd49f6238b7:0x768e29a64bcbea5e",
+    "placeId": "ChIJtzhin9RssYkRXurLS6YpjnY"
+}

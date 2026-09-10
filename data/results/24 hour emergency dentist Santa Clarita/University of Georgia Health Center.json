@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "University of Georgia Health Center",
+    "address": "55 Carlton St, Athens, GA 30602",
+    "latitude": 33.935919999999996,
+    "longitude": -83.372588,
+    "rating": 3.7,
+    "ratingCount": 81,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "University hospital",
+        "Medical clinic",
+        "Pharmacy",
+        "Physical therapy clinic",
+        "Travel clinic"
+    ],
+    "website": "https://healthcenter.uga.edu/",
+    "phoneNumber": "(706) 542-1162",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlIebceFETAofiKWdoXA_00V9doKGaC46W1rtyYkboENXESFViJVejUh9gDQJ_qB0AYCp3hgorgPM2a8f9_ZYw8rGnj5M0tBZGKfKgA9LVdYVV3buTgVo49JYVe3NkDzP3GeT_I",
+    "cid": "2022574275827178875",
+    "fid": "0x88f66cfa1a6c80ab:0x1c11a0967a859d7b",
+    "placeId": "ChIJq4BsGvps9ogRe52FepagERw"
+}

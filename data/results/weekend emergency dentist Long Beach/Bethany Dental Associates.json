@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Bethany Dental Associates",
+    "address": "32895 Coastal Hwy #102, Bethany Beach, DE 19930",
+    "latitude": 38.5316183,
+    "longitude": -75.0586005,
+    "rating": 4.4,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://bethanydentalassociates.com/",
+    "phoneNumber": "(302) 537-1200",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wLcA6WPdZCsLTBhDe-nPDw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=114.40172&pitch=0&thumbfov=100",
+    "cid": "5075133770938791267",
+    "fid": "0x89b8cdfd2031c603:0x466e7f4684653563",
+    "placeId": "ChIJA8YxIP3NuIkRYzVlhEZ_bkY"
+}

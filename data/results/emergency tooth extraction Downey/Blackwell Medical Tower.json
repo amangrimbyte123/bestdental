@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Blackwell Medical Tower",
+    "address": "201 Sivley Rd SW, Huntsville, AL 35801",
+    "latitude": 34.720695299999996,
+    "longitude": -86.5820748,
+    "rating": 4.1,
+    "ratingCount": 42,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "https://www.huntsvillehospital.org/locations",
+    "phoneNumber": "(256) 265-1000",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "7 AM–5 PM",
+        "Sunday": "7 AM–5 PM",
+        "Monday": "7 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkmdyAflmndugrIBsNhNsgjXyW5tH8e3w4_o7t8erLXD2IqBuqqV9pww-0WpqgeuyCEpBM9yHfVo74i31B28fobRE3_1ipPrVwatqqS-Bh8X2qpqf0N6GfDOBs3HM72lm0C4oK5",
+    "cid": "4339456321945530036",
+    "fid": "0x88626cac9e56accb:0x3c38d8888be2eeb4",
+    "placeId": "ChIJy6xWnqxsYogRtO7ii4jYODw"
+}

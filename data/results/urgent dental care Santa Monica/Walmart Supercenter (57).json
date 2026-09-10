@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "1224 Huntsville Hwy, Fayetteville, TN 37334",
+    "latitude": 35.1366138,
+    "longitude": -86.5645201,
+    "rating": 4,
+    "ratingCount": 2150,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/314-fayetteville-tn/?veh=seo_loc",
+    "phoneNumber": "(931) 433-3010",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlk839h9OBFdiEg-7kHCPUtXVCxaGI4-CYLFKIuqjwx9B74pgRHyyRwh7G00LDjvuYsZTmTOBcEb293RLijGxb_1eQ9kw8-kRNhtszao7v4MPgfIN_qT1YmoJfLJKVPAIQ78-E",
+    "cid": "572218457794897281",
+    "fid": "0x886249c60d5b5d4b:0x7f0eda7d6c96581",
+    "placeId": "ChIJS11bDcZJYogRgWXJ1qft8Ac"
+}

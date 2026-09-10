@@ -1,0 +1,35 @@
+{
+    "position": 1,
+    "title": "Coconut Grove Dental",
+    "address": "3220 S Dixie Hwy Suite 101, Miami, FL 33133",
+    "latitude": 25.7363568,
+    "longitude": -80.2466069,
+    "rating": 4.9,
+    "ratingCount": 94,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.coconutgrovedental.com/",
+    "phoneNumber": "(305) 856-6811",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/cgdental?rwg_token=AE37R_hWGHSejh5o_grU0l6wrTOow0X6L_M5-hmeyqaXdHDuaTF114SkRSeO2B-EEGIToh1FbefJjI7mQWD5B8XCQDICdMzCged7bpFQkHd7nDr8_48K1JU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmh2tbjXT_8mhNJ8HH2orVGmCGx2LN38F6RGYE9negG5QBRSZU1-QurA5v5VYMCLPKUHBWz23XmiQkCuANY-4kvHUixjCJVxR3ZO6eKEW4cs5UtYkELCKS4hftKE8RcYDReMmVvmmM4l1Kp",
+    "cid": "16795505069360060072",
+    "fid": "0x88d9b7c77a6010c9:0xe9159edfca7a96a8",
+    "placeId": "ChIJyRBgese32YgRqJZ6yt-eFek"
+}

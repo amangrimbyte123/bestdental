@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Griffin Jacob DDS.",
+    "address": "1344 Carmichael Way, Montgomery, AL 36106",
+    "latitude": 32.3561927,
+    "longitude": -86.2388091,
+    "rating": 3,
+    "ratingCount": 19,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.healthysmilesofmontgomery.com/",
+    "phoneNumber": "(334) 244-2055",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=LXd99gxSRTHVqg8_4wdZGQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=147.4987&pitch=0&thumbfov=100",
+    "cid": "17553494053575340825",
+    "fid": "0x888c2a6864dfea71:0xf39a89d6de4a3319",
+    "placeId": "ChIJcerfZGgqjIgRGTNK3taJmvM"
+}

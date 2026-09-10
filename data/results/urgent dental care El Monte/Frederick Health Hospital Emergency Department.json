@@ -1,0 +1,29 @@
+{
+    "position": 19,
+    "title": "Frederick Health Hospital Emergency Department",
+    "address": "400 W 7th St, Frederick, MD 21701",
+    "latitude": 39.4226989,
+    "longitude": -77.4146128,
+    "rating": 2.4,
+    "ratingCount": 938,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital department"
+    ],
+    "website": "https://www.frederickhealth.org/services/emergency-care/",
+    "phoneNumber": "(240) 566-3300",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbQss7mnyR_9rDNyV_vdI68Hehmv_1tIMeRpTz9WAoEXwE9O5bSrQF9O9g9I1LYq6-r9hU84Lb4MNPe-n3klefXqy9ntSnKU-X6AjEyT4J6XYEGR2aCqNTZEQMTn_qXJtVOCngsfmMlOdc",
+    "cid": "3394440100778254848",
+    "fid": "0x89c9daf9a5a589d1:0x2f1b7949823aa200",
+    "placeId": "ChIJ0YmlpfnayYkRAKI6gkl5Gy8"
+}

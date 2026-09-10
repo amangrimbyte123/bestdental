@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Gentle Dental: Halpem Wendy DDS",
+    "address": "2015 Hamilton St #202, Allentown, PA 18104",
+    "latitude": 40.5949807,
+    "longitude": -75.4994116,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.gentledentalallentown.com/",
+    "phoneNumber": "(610) 434-8975",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Bn4G4KRWb9Pdug5T9HFU9g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=340.00754&pitch=0&thumbfov=100",
+    "cid": "116439479873350471",
+    "fid": "0x89c43a237a5a3e1d:0x19dad170baeab47",
+    "placeId": "ChIJHT5aeiM6xIkRR6uuCxetnQE"
+}

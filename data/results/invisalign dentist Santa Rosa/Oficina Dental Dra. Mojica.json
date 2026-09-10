@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Oficina Dental Dra. Mojica",
+    "address": "Av. Aguas Buenas Bloque 10-12, Bayamón, 00959, Puerto Rico",
+    "latitude": 18.3911089,
+    "longitude": -66.1460314,
+    "rating": 5,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://dramojica.com/",
+    "phoneNumber": "+1 787-785-1090",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQsQaGjQqV9_-mXl7LB7_ctRV3xgkJdu1FhZVkD9onvAf6QNykaYAtavzncT5d2FGgJgtamIYO0ZR1pwIhTdUrgBABdzmfEGtPYuwQysXIDBGjNs64RsWpcG-27UVo-kuvgvsN",
+    "cid": "7309728472330751012",
+    "fid": "0x8c036a212e1b60eb:0x65715f5125d54c24",
+    "placeId": "ChIJ62AbLiFqA4wRJEzVJVFfcWU"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 7,
+    "title": "VCA Lakewood Animal Hospital",
+    "address": "14587 Madison Ave, Lakewood, OH 44107",
+    "latitude": 41.4770468,
+    "longitude": -81.79892679999999,
+    "rating": 4.5,
+    "ratingCount": 540,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "https://vcahospitals.com/lakewood?utm_source=maps&utm_medium=organic&utm_campaign=AU_4080",
+    "phoneNumber": "(216) 226-0400",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/lakewood/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au4080"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrw-j7SqxRuXuAt2FmM6h_zaL7WRREpA-z7Z1G6MeYBuRFvpGQB8RjZEGHbVvXqhuHUdXbQG6XX2frxRXIOnx-D2W0LCG0HEx2icgcpAkmEtkNShwhtSCl6mmikXK47DWn1v8",
+    "cid": "7420766947871667011",
+    "fid": "0x8830f20d658a7cc7:0x66fbdc38e0d9b343",
+    "placeId": "ChIJx3yKZQ3yMIgRQ7PZ4Djc-2Y"
+}

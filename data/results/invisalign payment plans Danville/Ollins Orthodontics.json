@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Ollins Orthodontics",
+    "address": "653 Franklin Ave, Nutley, NJ 07110",
+    "latitude": 40.8273885,
+    "longitude": -74.1510923,
+    "rating": 4.9,
+    "ratingCount": 500,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.ollinsortho.com/",
+    "phoneNumber": "(973) 667-0771",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.ollinsortho.com/free-orthodontic-consultation/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPdNU-2o9-m5PD5h4_gov8KWo27a58q9qiIl7afwfVRcf5oeaKUElXkmbasUCf8lNfdNjnAQolwmPn3uR6uGE7_OXtqncxLX0YxDquMECPPkDAIVcfzXHGrQ1jXvgZfh0rELFQ",
+    "cid": "5484585503343361067",
+    "fid": "0x89c2ff6630914dbb:0x4c1d2974eb09bc2b",
+    "placeId": "ChIJu02RMGb_wokRK7wJ63QpHUw"
+}

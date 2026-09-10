@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Dental 456",
+    "address": "76-01 Myrtle Ave #1, Glendale, NY 11385",
+    "latitude": 40.7028957,
+    "longitude": -73.8725192,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(347) 378-6468",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=PNzHUtsXgmc8Chb98Qb63g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=335.7558&pitch=0&thumbfov=100",
+    "cid": "8078413334229310542",
+    "fid": "0x89c25ff8905bd593:0x701c4a204f845c4e",
+    "placeId": "ChIJk9VbkPhfwokRTlyETyBKHHA"
+}

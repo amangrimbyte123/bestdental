@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "2802 Outer Dr, Marion, IL 62959",
+    "latitude": 37.7481988,
+    "longitude": -88.9716035,
+    "rating": 4,
+    "ratingCount": 4858,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/216-marion-il/?veh=seo_loc",
+    "phoneNumber": "(618) 997-5618",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1-VJaXml9n09pmeYMh46rQk1j8NVDszdwuirmUdV-xFCke4KFaKyrIhfhOsmwGN94Jg9MQDDONx6JBb0-VDm3IRN9eEdFNbgToRTY6aCHia3oHJ7YDwzsErJGxO8Y2-zKrFk",
+    "cid": "12422747674335385877",
+    "fid": "0x88773a4f0bf553e1:0xac667730f7121915",
+    "placeId": "ChIJ4VP1C086d4gRFRkS9zB3Zqw"
+}

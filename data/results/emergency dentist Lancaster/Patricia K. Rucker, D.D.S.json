@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Patricia K. Rucker, D.D.S.",
+    "address": "406 Chesterfield Ave, Lancaster, SC 29720",
+    "latitude": 34.717798,
+    "longitude": -80.7628584,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(803) 283-9969",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=HDZphoO_k_1Qt1wzCsbhhQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=311.01773&pitch=0&thumbfov=100",
+    "cid": "10121962731588249379",
+    "fid": "0x8855d70900bd0fad:0x8c786f79d60f6723",
+    "placeId": "ChIJrQ-9AAnXVYgRI2cP1nlveIw"
+}

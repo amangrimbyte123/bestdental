@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Metro Market",
+    "address": "1300 Pabst Farms Cir, Oconomowoc, WI 53066",
+    "latitude": 43.075933299999996,
+    "longitude": -88.4692869,
+    "rating": 3.8,
+    "ratingCount": 409,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Bakery",
+        "Butcher shop",
+        "Cheese shop",
+        "Deli",
+        "Florist",
+        "Grocery delivery service",
+        "Health food store",
+        "Liquor store",
+        "Seafood market"
+    ],
+    "website": "https://www.metromarket.net/stores/grocery/wi/oconomowoc/metro-pabst-farms/534/00388?cid=loc_53400388_gmb",
+    "phoneNumber": "(262) 200-7425",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1AEOiJKaMiRqG_EWjPGSbNgpc552crj1uuCubLVls5oTIu0qw6MHRgfT_ECuB_Pwh77UC4KNYnZZUrH2YEAiEZOgh0bcfNlFGfhpJkV8SAHSzRRonM5mchUrJsTNEXxuEWMxo",
+    "cid": "4924294663475979049",
+    "fid": "0x8805b61078b5690f:0x44569be809d66329",
+    "placeId": "ChIJD2m1eBC2BYgRKWPWCeibVkQ"
+}

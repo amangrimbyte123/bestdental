@@ -1,0 +1,40 @@
+{
+    "position": 14,
+    "title": "Nashville Dental Center",
+    "address": "3754 Nolensville Pk, Nashville, TN 37211",
+    "latitude": 36.0903551,
+    "longitude": -86.73315029999999,
+    "rating": 4.6,
+    "ratingCount": 812,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental laboratory",
+        "Denture care center",
+        "Dentist",
+        "Orthodontist"
+    ],
+    "website": "https://www.nashvilledc.net/",
+    "phoneNumber": "(615) 331-2483",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.nashvilledc.net/contact.php"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkyc7h6taYWIyvR_9YCgzMRxY132GNDjMS9ZXkNy4L1scrAnLS-29TdJhWIEKxxx_2vD-AK1UuHQOKt4nIkMBb7dVUc_GvgTcybYF-dylcpLThHvYUlF6n_lalhzh9xvwxhNPS1",
+    "cid": "4914955074262111156",
+    "fid": "0x88646f78468fffff:0x44356d99786593b4",
+    "placeId": "ChIJ__-PRnhvZIgRtJNleJltNUQ"
+}

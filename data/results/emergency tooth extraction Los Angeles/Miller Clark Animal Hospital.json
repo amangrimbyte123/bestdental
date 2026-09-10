@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Miller Clark Animal Hospital",
+    "address": "1621 Harrison Ave, Mamaroneck, NY 10543",
+    "latitude": 40.9577458,
+    "longitude": -73.7174103,
+    "rating": 4.6,
+    "ratingCount": 207,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://millerclarkanimalhospital.com/",
+    "phoneNumber": "(914) 698-1756",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://millerclarkanimalhospital.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWne_dhxLDbGadd-RZMDCgJDT2CdJDgPxnjdHbV5f4Wx4cHgzyu4vRYXBmzfOqW4AKl_WeJNcAk17SdEI44Cgqyyx1SJ0t9vWDDdOfiTEU_xUC61tM5pV6TQ5ZIlsvLZ_6X342XzHA",
+    "cid": "1928469846952670348",
+    "fid": "0x89c29109828a522f:0x1ac34d1bbbaa748c",
+    "placeId": "ChIJL1KKggmRwokRjHSquxtNwxo"
+}

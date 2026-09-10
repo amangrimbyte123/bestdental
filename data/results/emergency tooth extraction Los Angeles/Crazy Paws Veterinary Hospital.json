@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Crazy Paws Veterinary Hospital",
+    "address": "234 King St, Cohasset, MA 02025",
+    "latitude": 42.2326829,
+    "longitude": -70.8207903,
+    "rating": 4.5,
+    "ratingCount": 86,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://crazypawsvet.com/",
+    "phoneNumber": "(781) 383-3373",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://crazypawsvet.com/veterinary-appointment-cohasset-ma/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPkWLzIG9f8UIGwvqjaDYyU-R4K5Iy5GQ6BbWAtkoTOKaZttjBpObGfzrhE8sKovWC_EZXqe6UPshFkQxZ_Q8pyTjPamGiw7vejX8JPw5fce6CxCrv-vQv7KbelR1VAnAjfn4mUsg2bCal",
+    "cid": "11388181395651538276",
+    "fid": "0x89e35dfa4143869d:0x9e0af2a46585ad64",
+    "placeId": "ChIJnYZDQfpd44kRZK2FZaTyCp4"
+}

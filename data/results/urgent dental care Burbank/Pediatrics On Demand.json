@@ -1,0 +1,41 @@
+{
+    "position": 20,
+    "title": "Pediatrics On Demand",
+    "address": "9930 SW Hwy, Oak Lawn, IL 60453",
+    "latitude": 41.7112128,
+    "longitude": -87.778285,
+    "rating": 4.4,
+    "ratingCount": 2211,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Emergency care physician",
+        "Emergency care service",
+        "Medical Center",
+        "Medical clinic",
+        "Nurse practitioner",
+        "Pediatric clinic",
+        "Pediatrician",
+        "Walk-in clinic",
+        "X-ray lab"
+    ],
+    "website": "https://www.pedsondemand.com/",
+    "phoneNumber": "(708) 424-0900",
+    "openingHours": {
+        "Tuesday": "9 AM–9 PM",
+        "Wednesday": "9 AM–9 PM",
+        "Thursday": "9 AM–9 PM",
+        "Friday": "9 AM–9 PM",
+        "Saturday": "9 AM–9 PM",
+        "Sunday": "9 AM–9 PM",
+        "Monday": "9 AM–9 PM"
+    },
+    "bookingLinks": [
+        "https://nextpatient.co/p/557/appointments",
+        "https://pedsondemand.com/schedule/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpTJje5OEIOT5zuYZlDPNOAi54NfWwf1JpQil1iBqMltqO1orY22RZEAHOf3vL3YhjMGBxFHdfyhXpbeAfwAVQETYYat_tFYHS_D9yk9fSDBcVQ6jlNcbzOU7OdzmiXzK2LMLb",
+    "cid": "14269186689353985797",
+    "fid": "0x880e3988342dbe1d:0xc60655b14cad2f05",
+    "placeId": "ChIJHb4tNIg5DogRBS-tTLFVBsY"
+}

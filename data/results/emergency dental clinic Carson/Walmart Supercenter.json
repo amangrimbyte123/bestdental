@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "4301 Chef Menteur Hwy, New Orleans, LA 70126",
+    "latitude": 30.0054584,
+    "longitude": -90.03838209999999,
+    "rating": 3.7,
+    "ratingCount": 5190,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3167-new-orleans-la/?veh=seo_loc",
+    "phoneNumber": "(504) 434-6076",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIXyY2wHBPGw_93JJK36uYlXTAhE_d1Kzxxi1_cVqYBs0KG1DTsPb6_y5NMjcD_lA-utmsTtAnh6hXyDiyt6VyNpfjeDTXyFBm7JFWHyFUFP1IEX4YnISuj4lF8wiJlUqreaz4",
+    "cid": "1830815701674597729",
+    "fid": "0x8620a8f62d5213ad:0x19685d2e3b859d61",
+    "placeId": "ChIJrRNSLfaoIIYRYZ2FOy5daBk"
+}

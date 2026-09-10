@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Big South Fork Medical Center",
+    "address": "18797 Alberta St, Oneida, TN 37841",
+    "latitude": 36.504410899999996,
+    "longitude": -84.515824,
+    "rating": 2.4,
+    "ratingCount": 83,
+    "type": "Doctor",
+    "types": [
+        "Doctor",
+        "Hospital",
+        "Emergency room",
+        "General hospital"
+    ],
+    "website": "https://bsfmedical.com/",
+    "phoneNumber": "(423) 569-8521",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTQye8ttVYzGtJTr5nQo_jB_HsqaPIJ-KbWnrnt0PuXUcb-JD_ANvkoIksoFf-VL01J1HXr5Zjiil3odsn1ppBWvIol0b12wUfZGgIfB0WS6XrL2ieXaD3KBZO0bHDLLPmbK6ebw",
+    "cid": "5491896583774164763",
+    "fid": "0x885d09f34e5f575f:0x4c3722d87b0a571b",
+    "placeId": "ChIJX1dfTvMJXYgRG1cKe9giN0w"
+}

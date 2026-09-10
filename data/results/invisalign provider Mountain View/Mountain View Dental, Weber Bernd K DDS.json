@@ -1,0 +1,26 @@
+{
+    "position": 6,
+    "title": "Mountain View Dental, Weber Bernd K DDS",
+    "address": "8 Clover Ln #2, Whitefield, NH 03598",
+    "latitude": 44.369429,
+    "longitude": -71.61643099999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.smilewise.net/",
+    "phoneNumber": "(603) 837-9342",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=r5YHpHgNS3K9DC0K4xxaTg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=300.66528&pitch=0&thumbfov=100",
+    "cid": "10459306788807391261",
+    "fid": "0x4cb473bd3cd3fb51:0x9126ec1bcfb2381d",
+    "placeId": "ChIJUfvTPL1ztEwRHTiyzxvsJpE"
+}

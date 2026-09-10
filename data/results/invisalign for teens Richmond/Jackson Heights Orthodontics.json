@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Jackson Heights Orthodontics",
+    "address": "37-43 77th St, Jackson Heights, NY 11372",
+    "latitude": 40.7479692,
+    "longitude": -73.88860989999999,
+    "rating": 4.8,
+    "ratingCount": 1378,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic"
+    ],
+    "website": "http://jhoortho.com/",
+    "phoneNumber": "(718) 335-4444",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.jhoortho.com/booking/jackson-heights"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnmIAgjY3Y2cALxUZvG89L-tnyeU0SHJ78fxAh4wWyXAIHjANQWeiwMoRETEy-4UIZkpHCfKeDsqIiasNc6rTMT87K9SUgsgGLBzYe7nhgfCat5rjgSO9H6Zfe43LavXJ8nYDm26g",
+    "cid": "18183028414218481829",
+    "fid": "0x89c25f070468d1ed:0xfc5718014253b0a5",
+    "placeId": "ChIJ7dFoBAdfwokRpbBTQgEYV_w"
+}

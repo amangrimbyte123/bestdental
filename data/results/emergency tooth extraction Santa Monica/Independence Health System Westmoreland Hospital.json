@@ -1,0 +1,30 @@
+{
+    "position": 20,
+    "title": "Independence Health System Westmoreland Hospital",
+    "address": "532 W Pittsburgh St, Greensburg, PA 15601",
+    "latitude": 40.300795699999995,
+    "longitude": -79.555127,
+    "rating": 2.3,
+    "ratingCount": 364,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Doctor",
+        "Nursing home"
+    ],
+    "website": "https://www.excelahealth.org/locations/westmoreland-hospital/",
+    "phoneNumber": "(724) 832-4000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrDlR7WcWLb2HN8dSfs9fCyHeRQ7o3l_05y7fYkfLa72MchRf2VNXK_OhgZd2in6TUd3yZVDX9rK-ZJApRGJ6QozbnVXZCX-U_3cGngoEeEFu1MxqM3uxxv6ZNKJGfb5OOHNtq",
+    "cid": "4960734331712239388",
+    "fid": "0x8834d04e5347c803:0x44d8119772caf71c",
+    "placeId": "ChIJA8hHU07QNIgRHPfKcpcR2EQ"
+}

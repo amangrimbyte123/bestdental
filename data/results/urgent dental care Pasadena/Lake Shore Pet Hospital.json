@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Lake Shore Pet Hospital",
+    "address": "4193 Mountain Rd, Pasadena, MD 21122",
+    "latitude": 39.120652,
+    "longitude": -76.515005,
+    "rating": 4.4,
+    "ratingCount": 286,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://lakeshorepethospital.com/",
+    "phoneNumber": "(410) 317-2028",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://lakeshorepethospital.com/appointment-request/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_term=appointmenturl",
+        "https://us.vetstoria.com/booking/65c63ea7374fb?r=8&rwg_token=AE37R_hbOvDwuoHhhS2FzekxOR-9KEuPENXVvSsL2R5cq-33TeZSYT_pbuEdOVcyCGwdy1TEs7aHh2ZlxOJ-PhpwiN7lKfFjkKM52a8Eu0KMd8ZQa7-sQ3Y%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZJZNyieTcfGgRGuTVVIzQneoG5kI904BWHlPwqfa4ZtJU4QJKGCrwapZzMcbc7uToA9r7Gv9rO99xjzPyOAdWmxNqruIXmxkuR_wYEphVRBpO2EwHg-wz0a8HiLUCX_yhjDkj",
+    "cid": "15176345144544080742",
+    "fid": "0x89b7fed01e7f4d19:0xd29d358051463366",
+    "placeId": "ChIJGU1_HtD-t4kRZjNGUYA1ndI"
+}

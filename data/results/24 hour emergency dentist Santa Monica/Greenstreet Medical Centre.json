@@ -1,0 +1,29 @@
+{
+    "position": 7,
+    "title": "Greenstreet Medical Centre",
+    "address": "16 Green St, Nepean, ON K2J 3R2, Canada",
+    "latitude": 45.286665,
+    "longitude": -75.7578683,
+    "rating": 4,
+    "ratingCount": 113,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Medical clinic"
+    ],
+    "website": "http://www.greenstreetmedicalcentre.ca/",
+    "phoneNumber": "+1 613-825-9799",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqCU_QKqQ1QJ4IOet0zyF2TkswPphM2wb6p_p_SirzT3cIHev3JoeeTHkdEkj50sTefjGChJ7BhFojxCjsqEj6ogkRgPtg6fPA9FmEQeo70p_NlmOA3XIEhEfYCO9HPNNoTJumDk5SF0c",
+    "cid": "4319442622152675316",
+    "fid": "0x4ccdfd0f5714a79d:0x3bf1be2df1178ff4",
+    "placeId": "ChIJnacUVw_9zUwR9I8X8S2-8Ts"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Bristol Hospital",
+    "address": "41 Brewster Rd, Bristol, CT 06010",
+    "latitude": 41.6764254,
+    "longitude": -72.9355746,
+    "rating": 2.4,
+    "ratingCount": 275,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Family practice physician",
+        "Internist",
+        "Nurse practitioner",
+        "Pharmacy",
+        "Physician assistant"
+    ],
+    "website": "http://www.bristolhospital.org/",
+    "phoneNumber": "(860) 585-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkXkOgTbueDMYSgdqyxZgy44xAZ21xFzc3r4pqGimvfgiV9ZP888P6_IIHi75Q9scRQrtwzA_9HlpcG8KakjisoQgnRnKkpHpNPxRz1US6-okL633hOZv46qHBg5FwX5EMLgwh",
+    "cid": "2023175012655841517",
+    "fid": "0x89e7ba32d112d035:0x1c13c2f46bcc40ed",
+    "placeId": "ChIJNdAS0TK654kR7UDMa_TCExw"
+}

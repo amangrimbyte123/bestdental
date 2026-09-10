@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Adam P. Sommers, DDS",
+    "address": "72 Executive Dr, Norwalk, OH 44857",
+    "latitude": 41.2288685,
+    "longitude": -82.5924519,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sldds.com/",
+    "phoneNumber": "(419) 668-3606",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–4:30 PM",
+        "Saturday": "7:30 AM–4:30 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=03p-TSvvdZpfabWtmkenrA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=216.15187&pitch=0&thumbfov=100",
+    "cid": "9347890235939048539",
+    "fid": "0x883a3d10c6336d61:0x81ba60a4707d4c5b",
+    "placeId": "ChIJYW0zxhA9OogRW0x9cKRguoE"
+}

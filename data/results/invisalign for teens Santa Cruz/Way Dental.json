@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Way Dental",
+    "address": "2424 Main St, Evanston, IL 60202",
+    "latitude": 42.0331348,
+    "longitude": -87.7067393,
+    "rating": 5,
+    "ratingCount": 302,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Oral surgeon"
+    ],
+    "website": "https://www.waydental.com/",
+    "phoneNumber": "(224) 999-1224",
+    "openingHours": {
+        "Tuesday": "10 AM–6:30 PM",
+        "Wednesday": "8:30 AM–3 PM",
+        "Thursday": "10 AM–6:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.waydental.com/request-appt-wizard#apptreq"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL0RiLh5rHsajtjimurU3k5oqqvV5dQGOIVg_MhKzTLA9SUD4bErH2CLBxgddcDjIr5Ne1Lxu1BA6P0a4S068W5Wmh2J3iYasnZh9SLNzJPgt-Gs9F7yr917NbDjeH7zB4pa9a",
+    "cid": "8795738826426299733",
+    "fid": "0x880fcfa257e4c9c5:0x7a10bddc5e403555",
+    "placeId": "ChIJxcnkV6LPD4gRVTVAXty9EHo"
+}

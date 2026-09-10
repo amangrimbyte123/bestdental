@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Haven Dental",
+    "address": "8 King St W, Stoney Creek, ON L8G 1G8, Canada",
+    "latitude": 43.217453899999995,
+    "longitude": -79.7587774,
+    "rating": 4.9,
+    "ratingCount": 107,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://haven-dental.ca/",
+    "phoneNumber": "+1 905-664-5533",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–3 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNcFmhB097eWyyxNQ3CZLo1RUaFCY-F6Zi2oU581vM_hIuFOq9SKDCbI1niBkSpMur9AqVEYMlzGNeLiCu5T5AFiuL9bbapfsd8qei5-zb2AX8rHiwMp4ZxmQVWbedoP9_9czsTGdMlGL8",
+    "cid": "15876147127656222340",
+    "fid": "0x882c99a5ef4473d9:0xdc5367b279c98e84",
+    "placeId": "ChIJ2XNE76WZLIgRhI7JebJnU9w"
+}

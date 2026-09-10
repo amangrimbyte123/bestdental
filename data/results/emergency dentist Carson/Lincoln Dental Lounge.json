@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Lincoln Dental Lounge",
+    "address": "2767 N Lincoln Ave, Chicago, IL 60614",
+    "latitude": 41.932121599999995,
+    "longitude": -87.6579158,
+    "rating": 5,
+    "ratingCount": 369,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://lincolndentallounge.com/",
+    "phoneNumber": "(312) 809-9799",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/lincolndentallounge/",
+        "https://www.lincolndentallounge.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmYnXHHXfZmosm5VWgfFRwRM3ziZg85d7K5pwPkKVsjipUVBKr2VACEvZlURPiS6X29y7CEuANvjsgyyWE0BnWq7d2P3-c9WMHl-7SSAQKwhFUNXGlAEaMiH9vPlrzzM1ezq4Z7",
+    "cid": "10453842195526420470",
+    "fid": "0x880fd301d9326747:0x911382170a5787f6",
+    "placeId": "ChIJR2cy2QHTD4gR9odXCheCE5E"
+}

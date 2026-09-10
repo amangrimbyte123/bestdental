@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Opal Dental",
+    "address": "7132 Hamilton Way, Eastampton Township, NJ 08060",
+    "latitude": 40.0062157,
+    "longitude": -74.76821869999999,
+    "rating": 4.9,
+    "ratingCount": 606,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://dentisteastampton.com/",
+    "phoneNumber": "(609) 236-2209",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://patientportal-cs5.carestack.com/?dn=opaldental/#/online-appointments/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsAuek_Z1i6x7qd-jsVWrOkrVjxmkHq-1vU7EXIBcWTx3ZMkpTMjv_vKmHQQO6WsqHC-PT9q4s_31VxG_--BqkjCYmvvnbfRYoEGr1zgxY1xB4qxVRorsFdDtQNKjueqFC7nsBjt-g7acF",
+    "cid": "2156558968030594294",
+    "fid": "0x89c147e09a8a203d:0x1deda2f49aa584f6",
+    "placeId": "ChIJPSCKmuBHwYkR9oSlmvSi7R0"
+}

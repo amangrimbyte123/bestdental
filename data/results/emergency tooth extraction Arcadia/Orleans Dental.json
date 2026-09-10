@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Orleans Dental",
+    "address": "1335 Bobby Rush Blvd, Jackson, MS 39204",
+    "latitude": 32.294511299999996,
+    "longitude": -90.2286434,
+    "rating": 4.4,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(601) 955-4653",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "8 AM–4:30 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkTypRsQkBKQJYUGH-yOYCniDrzNeW_vH08wwxvxVuEWFI-9pPVo2FI7j9mAvDKeFaoFGqxYGuCqJ02BfLxMcBdqoflyOFWNHI40VrcvgP2mdbDfyDUEzovkxq3UWr17oDGLP5_3ZKTK4Tg",
+    "cid": "5228320969131318002",
+    "fid": "0x86283476c79c678b:0x488eba3878cc5af2",
+    "placeId": "ChIJi2ecx3Y0KIYR8lrMeDi6jkg"
+}

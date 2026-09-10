@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Hackman Dentistry",
+    "address": "6595 Roswell Rd NE C, Atlanta, GA 30328",
+    "latitude": 33.9352425,
+    "longitude": -84.3789595,
+    "rating": 4.9,
+    "ratingCount": 192,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://hackmandentistry.com/",
+    "phoneNumber": "(404) 255-2252",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmIhjvpFutooc6GdXlo8tC-8ZJfVRMHbNwq0lz60F6llQVh9jocb7k3342m-QiHKKnyWGGJV8Ixp5ipV5wn8F-2laDTqtX6edY4jx70iOuQOgxKEWHxI-O-_Hnj9ZctVSrgzoF_tw",
+    "cid": "9082153282095685737",
+    "fid": "0x88f50e9fd1984557:0x7e0a4a4a6ef62069",
+    "placeId": "ChIJV0WY0Z8O9YgRaSD2bkpKCn4"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 15,
+    "title": "Advanced Dental Solutions",
+    "address": "985 Lancaster Ave, Bryn Mawr, PA 19010",
+    "latitude": 40.0237613,
+    "longitude": -75.3225434,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "phoneNumber": "(610) 527-4994",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "1–9 PM",
+        "Thursday": "Closed",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=fyPsdZS3e82eqnPk3imxQg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=26.198042&pitch=0&thumbfov=100",
+    "cid": "1737094282929680006",
+    "fid": "0x89c6bffca81aba3b:0x181b660bfb62ae86",
+    "placeId": "ChIJO7oaqPy_xokRhq5i-wtmGxg"
+}

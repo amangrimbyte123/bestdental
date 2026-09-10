@@ -1,0 +1,32 @@
+{
+    "position": 1,
+    "title": "Marshall Dental",
+    "address": "9719 SW Hwy, Oak Lawn, IL 60453",
+    "latitude": 41.7150734,
+    "longitude": -87.77311449999999,
+    "rating": 4.9,
+    "ratingCount": 83,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dentistinoaklawn.com/",
+    "phoneNumber": "(708) 423-1417",
+    "openingHours": {
+        "Tuesday": "1–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EvIoAZW-TjCmtZuzG1O2dA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=117.006386&pitch=0&thumbfov=100",
+    "cid": "3903836776253488639",
+    "fid": "0x880e3a213b333439:0x362d36dd55b1fdff",
+    "placeId": "ChIJOTQzOyE6DogR__2xVd02LTY"
+}

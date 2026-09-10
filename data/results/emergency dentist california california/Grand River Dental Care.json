@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Grand River Dental Care",
+    "address": "765 King St W, Kitchener, ON N2G 1E3, Canada",
+    "latitude": 43.455532,
+    "longitude": -80.5074889,
+    "rating": 4.8,
+    "ratingCount": 117,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://grandriverdental.ca/",
+    "phoneNumber": "+1 519-896-2669",
+    "openingHours": {
+        "Tuesday": "9:45 AM–7 PM",
+        "Wednesday": "9:45 AM–7 PM",
+        "Thursday": "9:45 AM–7 PM",
+        "Friday": "9:45 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9:45 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://grandriverdental.ca/book-online"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZNtfMjeQCydqJVzRCzlRntBR7djA95WAoFSf9zdbjm9J3_oGJZgPvmGOWxT3k3G9cxfM0ja3PoFywH-JmnP4U9lo7oNU6E4YuVZmmCiZTgmrG694UcVf4XEtRd-Kr0qpmu0PzHA",
+    "cid": "14941383671744664550",
+    "fid": "0x882bf467037ef061:0xcf5a75495f2993e6",
+    "placeId": "ChIJYfB-A2f0K4gR5pMpX0l1Ws8"
+}

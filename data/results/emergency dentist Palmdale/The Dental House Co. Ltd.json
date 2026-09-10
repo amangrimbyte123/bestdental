@@ -1,0 +1,27 @@
+{
+    "position": 1,
+    "title": "The Dental House Co. Ltd",
+    "address": "3M8C+4FW Palmdale Shopping Centre, Madeira St, Nassau, Bahamas",
+    "latitude": 25.0653725,
+    "longitude": -77.32878459999999,
+    "rating": 3.8,
+    "ratingCount": 4,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "+1 242-818-9777",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYLSY0UAmjvLmZPQ31GD-CUo3ZqIIA1hgBsswQQ3Db7PRyPXkcpZ-u5Bv6a2dEv5OjeFdmaksvudKkyst4ppMPSpCHAWgjk124ndVEyU4aIRAhlIPblzcMAaAx1s4iSoz5svDFJg",
+    "cid": "4421848801593682982",
+    "fid": "0x892f7d7637044aef:0x3d5d900e9d7a6c26",
+    "placeId": "ChIJ70oEN3Z9L4kRJmx6nQ6QXT0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Montefiore Hospital Emergency Room",
+    "address": "111 E 210th St, Bronx, NY 10467",
+    "latitude": 40.880648799999996,
+    "longitude": -73.87900139999999,
+    "rating": 2.1,
+    "ratingCount": 354,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.montefiore.org/",
+    "phoneNumber": "(718) 920-5731",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJZapa3bW9Idqmbw8KSWcbaP01mwdNHQWFFYe-Psqe0rdZ3AapkIeY6cfW-cnkI8tEndromjJHxxXH_05bQG-aYscCz3AQe1ru-z69sSl8V_0jodPoAU72kFmCxtymOmIkWw4",
+    "cid": "16305936846107878510",
+    "fid": "0x89c2f30d1ea0eb37:0xe24a532b4236a46e",
+    "placeId": "ChIJN-ugHg3zwokRbqQ2QitTSuI"
+}

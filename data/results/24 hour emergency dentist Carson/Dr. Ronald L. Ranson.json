@@ -1,0 +1,32 @@
+{
+    "position": 13,
+    "title": "Dr. Ronald L. Ranson",
+    "address": "320 E Jackson St, Morton, IL 61550",
+    "latitude": 40.6127064,
+    "longitude": -89.4545764,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.ransonfamilydental.com/",
+    "phoneNumber": "(309) 866-3026",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sgMzmOQHganFiUnUf2x3aw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=299.98904&pitch=0&thumbfov=100",
+    "cid": "5749623989601220806",
+    "fid": "0x880aff154f0191f1:0x4fcac48e443eb8c6",
+    "placeId": "ChIJ8ZEBTxX_CogRxrg-RI7Eyk8"
+}

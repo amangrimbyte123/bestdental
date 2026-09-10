@@ -1,0 +1,29 @@
+{
+    "position": 10,
+    "title": "UChicago Medicine AdventHealth GlenOaks -Emergency Room",
+    "address": "701 Winthrop Ave, Glendale Heights, IL 60139",
+    "latitude": 41.9153443,
+    "longitude": -88.0573156,
+    "rating": 4.1,
+    "ratingCount": 447,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital"
+    ],
+    "website": "https://uchicagomedicineadventhealth.org/emergency-care",
+    "phoneNumber": "(630) 545-8000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnN9ZwLbYejSYCm3w4AT7PYkb-6fIz-8BSTOPWifl4mYmXTeycYPELvcjpt7Z7jjKWoPZMtYchuj2w1IScIEOfNGJWGAdAnWZdPMAgvL1Muec7Kd9CyaITL4MjfhDziXweNcsU",
+    "cid": "2237149700179436742",
+    "fid": "0x880fad30fdb23cdb:0x1f0bf3cca49124c6",
+    "placeId": "ChIJ2zyy_TCtD4gRxiSRpMzzCx8"
+}

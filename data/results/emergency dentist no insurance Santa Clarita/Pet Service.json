@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Pet Service",
+    "address": "Cl. 34 #65c 07, Laureles - Estadio, Medellín, Laureles, Medellín, Antioquia, Colombia",
+    "latitude": 6.2397604,
+    "longitude": -75.58478629999999,
+    "rating": 4.7,
+    "ratingCount": 317,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "phoneNumber": "+57 604 3515493",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfPbfxLBknr-sm2KxBShswSaX49PyNBunAGZrVvzSO16FxuUtnLusva80TnZLTcx-GQMQI3mEx6GmPbLTeRtCb3LZGaHz3NW_daNh40oxEjoYBiUkZWjCK7jPPp8if_qnv02y2",
+    "cid": "14588383951329348973",
+    "fid": "0x8e4429afeb522009:0xca7459e941fecd6d",
+    "placeId": "ChIJCSBS668pRI4Rbc3-QelZdMo"
+}

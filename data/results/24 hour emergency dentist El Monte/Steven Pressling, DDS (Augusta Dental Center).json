@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Steven Pressling, DDS (Augusta Dental Center)",
+    "address": "3460 N Lincoln Ave, Chicago, IL 60657",
+    "latitude": 41.944893199999996,
+    "longitude": -87.6724485,
+    "rating": 4.4,
+    "ratingCount": 54,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.24hrdentist.com/",
+    "phoneNumber": "(773) 549-2800",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bk0ooRUJN2cm5zeTgxZBeA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=264.77524&pitch=0&thumbfov=100",
+    "cid": "8676541320078189005",
+    "fid": "0x880fd25b5ba736b7:0x7869445c3e4261cd",
+    "placeId": "ChIJtzanW1vSD4gRzWFCPlxEaXg"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Morrison Dental Associates",
+    "address": "114 Altama Connector, Brunswick, GA 31525",
+    "latitude": 31.2146394,
+    "longitude": -81.482205,
+    "rating": 3.1,
+    "ratingCount": 127,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.mdadental.com/",
+    "phoneNumber": "(912) 262-6688",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBgj_zLAwdj57k41-iTl1mSXREZp79zKXpjXiMtgsOfIPgV6L0WCI3nt1x1gI7fN1MFM452xhKqNDZHpdK6xFYuuAZ22DQrbpmkGX9S2b5zJD60FfD8AuvGg_lN6D5q09PniE",
+    "cid": "17487349079030977276",
+    "fid": "0x88e4d64f3e2f5039:0xf2af8b55dee552fc",
+    "placeId": "ChIJOVAvPk_W5IgR_FLl3lWLr_I"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Marshfield Medical Center-Marshfield (medical offices)",
+    "address": "1000 N Oak Ave, Marshfield, WI 54449",
+    "latitude": 44.6777546,
+    "longitude": -90.1770009,
+    "rating": 3.9,
+    "ratingCount": 794,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Cancer treatment center",
+        "Dermatologist",
+        "Laboratory",
+        "Oncologist",
+        "Optician",
+        "Pharmacy",
+        "Specialized clinic"
+    ],
+    "website": "https://www.marshfieldclinic.org/locations/marshfield-medical-center/outpatient-services",
+    "phoneNumber": "(800) 782-8581",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.marshfieldclinic.org/appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkaUgSE4FRLLUgowQrcmoSs-MHVDZii29eFVqNW0HAr35iIYvuzNt5fz4aQvPtQwZwgaPXWBmSfus5xQGp0YLvzqPXgcVMg1hcXr-uqiUIQ9B9DocrOH3O1NlYZmh79seMyEfBP",
+    "cid": "8046583558829435138",
+    "fid": "0x87ffc2ee1630bc21:0x6fab351d3786e902",
+    "placeId": "ChIJIbwwFu7C_4cRAumGNx01q28"
+}

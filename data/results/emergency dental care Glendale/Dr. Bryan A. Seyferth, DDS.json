@@ -1,0 +1,25 @@
+{
+    "position": 12,
+    "title": "Dr. Bryan A. Seyferth, DDS",
+    "address": "2620 E 62nd St, Indianapolis, IN 46220",
+    "latitude": 39.8690237,
+    "longitude": -86.11990209999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(317) 251-2371",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=avT8WysFkmj7m_CDyLJodw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=338.93524&pitch=0&thumbfov=100",
+    "cid": "6986375351313031557",
+    "fid": "0x886b525b92cc6d63:0x60f4975dda8ee185",
+    "placeId": "ChIJY23MkltSa4gRheGO2l2X9GA"
+}

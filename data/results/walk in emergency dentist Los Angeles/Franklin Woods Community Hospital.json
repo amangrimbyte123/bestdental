@@ -1,0 +1,29 @@
+{
+    "position": 18,
+    "title": "Franklin Woods Community Hospital",
+    "address": "300 Med Tech Pkwy, Johnson City, TN 37604",
+    "latitude": 36.3366615,
+    "longitude": -82.4022428,
+    "rating": 4.3,
+    "ratingCount": 1400,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "General hospital"
+    ],
+    "website": "https://www.balladhealth.org/locations/hospitals/franklin-woods",
+    "phoneNumber": "(423) 302-1000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCgIaDjxRvOZMC4B1QhcFh9JJlM17BDKZBtXGkyxMwF1zAwFZJ1VIOt5_j4am3koAkHXcLyBUCs9KJAE9hYf7qe2h6sxZ4tk-uHMBANNu2Qol5WHZYKwCyoTvWXxFCdMB9x1MskA",
+    "cid": "16235979622495055890",
+    "fid": "0x885a62c4fac912c7:0xe151c971db4c7012",
+    "placeId": "ChIJxxLJ-sRiWogREnBM23HJUeE"
+}

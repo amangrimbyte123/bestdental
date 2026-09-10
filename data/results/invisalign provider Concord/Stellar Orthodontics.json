@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Stellar Orthodontics",
+    "address": "2304 Concord Pike, Wilmington, DE 19803",
+    "latitude": 39.792907299999996,
+    "longitude": -75.547344,
+    "rating": 4.3,
+    "ratingCount": 6,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://stellarorthode.com/",
+    "phoneNumber": "(844) 727-2237",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU68COGVU3-C1Ekh0wsx7seAF3lav63VmTXqEcMkuEnWUpCwS-abJ1bRG_Tc9-wzth3GWbKpaBQetcMzgSRgoDW4nyx4k69pzCAamO9NA2sH8RgjPS7mdF4ySA4-hP2xL0-L8B",
+    "cid": "14157438858113803142",
+    "fid": "0x89c6fd3ecfac8345:0xc47953a1d32f6386",
+    "placeId": "ChIJRYOszz79xokRhmMv06FTecQ"
+}

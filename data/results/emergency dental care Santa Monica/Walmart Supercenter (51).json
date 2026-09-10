@@ -1,0 +1,38 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "5200 Westpointe Plaza Drive, Columbus, OH 43228",
+    "latitude": 39.983570799999995,
+    "longitude": -83.1452087,
+    "rating": 3.7,
+    "ratingCount": 6235,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2426-columbus-oh/?veh=seo_loc",
+    "phoneNumber": "(614) 876-7850",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnw4ZajVAV73hv4QZpZeREQ57mU6oysl7xZh19EnZ85xqpLcVqdHIRHhiX1c3VGuzzmjxsodmurvRn2amAvyUZXk-4Cte81OoOzDq6U4v6nSIh2Jh7lMdyc9xkrexnf308V2Y4",
+    "cid": "6277851171334005191",
+    "fid": "0x883890df9c64dd61:0x571f6860fc2221c7",
+    "placeId": "ChIJYd1knN-QOIgRxyEi_GBoH1c"
+}

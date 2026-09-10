@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Friendly Dental Care: Mc David Robert DDS",
+    "address": "611 N Broad St, Lancaster, OH 43130",
+    "latitude": 39.720300099999996,
+    "longitude": -82.60195809999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://friendlydental.com/",
+    "phoneNumber": "(740) 687-6105",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Pa3ojzzQzgdH4M8urTLKkQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=70.02289&pitch=0&thumbfov=100",
+    "cid": "15891157697823224121",
+    "fid": "0x88478af42eb53205:0xdc88bbbb3077b139",
+    "placeId": "ChIJBTK1LvSKR4gRObF3MLu7iNw"
+}

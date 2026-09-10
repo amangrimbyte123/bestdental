@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Santa Rosa Professional Group",
+    "address": "Local 2, Grupo Profesional Santa Rosa, piso 1, local a2, Calle Santa Rosa, Cumaná 6101, Sucre, Venezuela",
+    "latitude": 10.4723782,
+    "longitude": -64.1650652,
+    "rating": 4.2,
+    "ratingCount": 48,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Occupational safety and health",
+        "Emergency dental service"
+    ],
+    "openingHours": {
+        "Tuesday": "7:30 AM–2 AM",
+        "Wednesday": "7:30 AM–2:30 PM",
+        "Thursday": "7 AM–2:30 PM",
+        "Friday": "7:30 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "cid": "12369930900585046025",
+    "fid": "0x8c3271f1f0dff79f:0xabaad29d897fe009",
+    "placeId": "ChIJn_ff8PFxMowRCeB_iZ3Sqqs"
+}

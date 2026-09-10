@@ -1,0 +1,39 @@
+{
+    "position": 12,
+    "title": "Chattanooga Dental Home",
+    "address": "4600 Brainerd Rd, Chattanooga, TN 37411",
+    "latitude": 35.0143895,
+    "longitude": -85.23213609999999,
+    "rating": 5,
+    "ratingCount": 782,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.chattanoogadentalhome.com/",
+    "phoneNumber": "(423) 624-1313",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/78445d85-17c3-4a7b-8202-2b78681f41ef?rwg_token=AE37R_j2RHECqgNS4WftVTGP_7edMNgj9Fa5tW5Jxi4GyxpeFoUDF5mRbGwv7ub1COOwK_OsEbBIaEupzoY9_DXG6cO-4KVU8Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGAddlbkCYuhdaNIIVILSWkptxGUoBsEPCGS4Rt0lifGoYgVLWVWHPoPTfXgpPPv-Qmwn0rQMBZDoYshTl_qrpHjRZTc5D6nCpzmEud3AzM-w6U8wKfTMUEKbAYTi4Vd7OeRiLy2U--rTC",
+    "cid": "13716123198550276777",
+    "fid": "0x88606720f5673f8f:0xbe597560c1157aa9",
+    "placeId": "ChIJjz9n9SBnYIgRqXoVwWB1Wb4"
+}

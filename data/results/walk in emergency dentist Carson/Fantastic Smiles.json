@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "Fantastic Smiles",
+    "address": "1030 Peach Pkwy, Fort Valley, GA 31030",
+    "latitude": 32.5702107,
+    "longitude": -83.8715344,
+    "rating": 3.9,
+    "ratingCount": 131,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.fantasticsmilesga.com/",
+    "phoneNumber": "(478) 825-3000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.fantasticsmilesga.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnNQrVm2GnvCTS478cbL_NDdN4FsAbPEmDWx8_cw0Xz-JYYPkvDHeV1vEmIOzEldNQWZt2TkbuarjetMVYUgGhDGy3aKVhl4IGTBNe7_Z5znplP7UfaHokakhts05qCqH2ZVw",
+    "cid": "14723485548959269129",
+    "fid": "0x88f3ea75a3191cbb:0xcc54541931508109",
+    "placeId": "ChIJuxwZo3Xq84gRCYFQMRlUVMw"
+}

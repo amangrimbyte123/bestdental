@@ -1,0 +1,40 @@
+{
+    "position": 19,
+    "title": "Prairie Dental Care",
+    "address": "2424 W Indian Trail Ste d, Aurora, IL 60506",
+    "latitude": 41.7807138,
+    "longitude": -88.3771842,
+    "rating": 4.9,
+    "ratingCount": 189,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Dentist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.prairiedentists.com/",
+    "phoneNumber": "(630) 907-0330",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "2–6 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.prairiedentists.com/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmPnL6FkxK2RTco93F562j9b_2jf1JA-p5V7fhc0ile3DHc3CgtK8J9V-oJhC1Zhr3JPH2sYXW72abglup_ON5kPVCsIIKHmFvhTkD5x3MejAOKayfCx_Of_9JtWBhWP-DcgjIQAQ",
+    "cid": "1096578596257003150",
+    "fid": "0x880ee5b0d2a73d85:0xf37d46c6231f68e",
+    "placeId": "ChIJhT2n0rDlDogRjvYxYmzUNw8"
+}

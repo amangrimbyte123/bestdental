@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Troy Metro Dental",
+    "address": "3962 Rochester Rd, Troy, MI 48083",
+    "latitude": 42.5767478,
+    "longitude": -83.1270888,
+    "rating": 4.9,
+    "ratingCount": 880,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dentist",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.troymetrodental.com/",
+    "phoneNumber": "(248) 429-5555",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8:30 AM–2 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.troymetrodental.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWniEeoEkLCxjZJSEc4WGPe4inz3lxDOYEIg76fHueLVhO5uwmxIVuq-Uodfx4yUtdHkj2AiYdRf3ci5sRbZXgtMbqB56bIV7o-EscbxyCYqy_62gT_BGtqGeHuyQ4h85gUScLUevg",
+    "cid": "677819754325267137",
+    "fid": "0x8824c47ecdf63547:0x9681979ae4cd2c1",
+    "placeId": "ChIJRzX2zX7EJIgRwdJMrnkZaAk"
+}

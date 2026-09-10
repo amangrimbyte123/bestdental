@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "South Tampa Dentistry",
+    "address": "3308 S Dale Mabry Hwy, Tampa, FL 33629",
+    "latitude": 27.915108,
+    "longitude": -82.5056829,
+    "rating": 4.9,
+    "ratingCount": 4125,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://southtampadentistry.com/",
+    "phoneNumber": "(813) 835-0090",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://southtampadentistry.com/make-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0nzdZ04bVO9uWvCmD7wvA-yQyLrbIQ72RmFd4K5vQ33mTGLA7k3-4ZQ_Ta0fW6-aK96HptB8fjzEqgDW0qkFlCtsttL8mNPKS943ej01MVFQu3diCGi4W2GOSBDBpULd3LKP1",
+    "cid": "6198094563295895834",
+    "fid": "0x88c2c33190060703:0x56040e2a9988211a",
+    "placeId": "ChIJAwcGkDHDwogRGiGImSoOBFY"
+}

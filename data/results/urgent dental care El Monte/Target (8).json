@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "Target",
+    "address": "735 W Stadium Blvd, Jefferson City, MO 65109",
+    "latitude": 38.579186899999996,
+    "longitude": -92.2136752,
+    "rating": 4.3,
+    "ratingCount": 448,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/jefferson-city/752",
+    "phoneNumber": "(573) 635-8401",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlFY5QGENUuGzTxtpjjJG16v7Rw-70nVYRdbIBT1ZWOpwoTAz_dKFUrSxzRujrJYJXbSxk-vI_WDAsMK-dyR7uT2nlddN_SaesjL5yixniobddqQ2IBUBjpz3yQZSWzFgOWfqV0-g",
+    "cid": "12213889395639429375",
+    "fid": "0x87db5ecffc0ae2ab:0xa98073b180ffa8ff",
+    "placeId": "ChIJq-IK_M9e24cR_6j_gLFzgKk"
+}

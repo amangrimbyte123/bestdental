@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Winchester Dental",
+    "address": "212 Linden Dr Ste 150, Winchester, VA 22601",
+    "latitude": 39.19431,
+    "longitude": -78.188197,
+    "rating": 4.9,
+    "ratingCount": 886,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.wincdental.com/",
+    "phoneNumber": "(540) 662-4866",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/Winchester_Dental?lid=107177&rwg_token=AE37R_h4R-L94EcjjyUnY24cJRDQiM1yuUC-EwfCJcod7xzGOU4Vik_sQrpMYDZ4N4voBo4WTHgSZ5N-Qs7M76yWcr_4wx3rDg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmsBa5g9oXDrbqhlsDYWsZYHzxunjrXCnZTKOrfcTFjdyPZLtsdg27ZHrfz7H0v96XRK-K19HtMhjbhCPPtqlq2tVQXf6ve5Jdr0Q4ba4ndPCPb5WNj96YFKoQ_XzEgDZHHFbQ",
+    "cid": "8013686654967077418",
+    "fid": "0x89b5ee12d2bae7b5:0x6f36558dea99da2a",
+    "placeId": "ChIJtee60hLutYkRKtqZ6o1VNm8"
+}

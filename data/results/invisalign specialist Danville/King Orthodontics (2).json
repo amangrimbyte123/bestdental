@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "King Orthodontics",
+    "address": "302 E Lincoln St, St Joseph, IL 61873",
+    "latitude": 40.1118169,
+    "longitude": -88.0402909,
+    "rating": 5,
+    "ratingCount": 32,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.kbraces.com/",
+    "phoneNumber": "(217) 469-2225",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "1–5:15 PM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8gzWegmbk_VuFfQeaKjLTacKcBRXIZkIdr_qgNJgmgiaDxSnGBYzcCiZYLZUMUNdE_NrrN9Y0Cw2syOax996NysYF39TpaAEhcTWadP2Im5SH27GObUGFDZKBnz9wWMOLCWP0",
+    "cid": "928035700954272272",
+    "fid": "0x880d2f976c274045:0xce10b8d96429210",
+    "placeId": "ChIJRUAnbJcvDYgREJJClo0L4Qw"
+}

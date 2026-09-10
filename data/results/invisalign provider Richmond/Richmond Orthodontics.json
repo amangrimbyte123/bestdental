@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Richmond Orthodontics",
+    "address": "2000 W Nat'l Rd, Richmond, IN 47374",
+    "latitude": 39.824734,
+    "longitude": -84.93005269999999,
+    "rating": 4.9,
+    "ratingCount": 51,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://richmondorthodonticspecialists.com/",
+    "phoneNumber": "(765) 488-1072",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmVqkid0YsUXZ76qD2DV7TTwOBhPdR55H4kmNRGe7XLJOjia47Sau9Z055tgmTHVbDn8oLNbKcNr02cvL9iohm4iM4Wb1bTeSWEFo2e8A9ZAw3FXOq-V28hz6HYSlW2NVdm3_JQwQ",
+    "cid": "4817875893410481016",
+    "fid": "0x884000f16da63da3:0x42dc88994ea64378",
+    "placeId": "ChIJoz2mbfEAQIgReEOmTpmI3EI"
+}

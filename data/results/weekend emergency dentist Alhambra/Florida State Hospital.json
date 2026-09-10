@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Florida State Hospital",
+    "address": "100 N Main St, Chattahoochee, FL 32324",
+    "latitude": 30.7072281,
+    "longitude": -84.8429142,
+    "rating": 2.5,
+    "ratingCount": 79,
+    "type": "Asylum center",
+    "types": [
+        "Asylum center",
+        "Historical landmark"
+    ],
+    "website": "http://www.dcf.state.fl.us/",
+    "phoneNumber": "(850) 663-1046",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrbMyaI0QoetbUPNrW8lJ9N8UqUkoFQNpUnFtxnY0VEqB--nCGes8EWHX-qCcaS6Ukj7pgSElxK2lzZM25rP5S8w1rM_YzTODOataZ-BuoEfwqD7BFEHJhjFl-ZthLPwdPMwstRQ",
+    "cid": "7148968697739580218",
+    "fid": "0x88ecd6b3929f6eb7:0x63363d275b27933a",
+    "placeId": "ChIJt26fkrPW7IgROpMnWyc9NmM"
+}

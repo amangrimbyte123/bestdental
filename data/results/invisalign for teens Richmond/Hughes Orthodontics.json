@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Hughes Orthodontics",
+    "address": "7906 Andrus Rd Ste 18, Alexandria, VA 22306",
+    "latitude": 38.743122199999995,
+    "longitude": -77.08051499999999,
+    "rating": 5,
+    "ratingCount": 945,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.hughesortho.com/",
+    "phoneNumber": "(703) 360-8660",
+    "openingHours": {
+        "Tuesday": "8 AM–12 PM, 1–5 PM",
+        "Wednesday": "8 AM–12 PM, 1–5 PM",
+        "Thursday": "8 AM–12 PM, 1–5 PM",
+        "Friday": "8 AM–12 PM, 1–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–12 PM, 1–6 PM"
+    },
+    "bookingLinks": [
+        "https://consultation.hughesortho.com/NewPatient/Office/Alexandria-Andrus?rwg_token=AE37R_hokBjwi8msQfPLRKDfWvr2a16ki_B48t7t81w85fBrRDtRhlH_Si84c9IGfkOg1ZpqwsyJ3sU7YfGK8PQyDn2nH04ONA%3D%3D",
+        "http://www.hughesortho.com/come-see-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmTGdX9icKmo7WYVnqbS_QVoYHZaFmbXd15pZPIN7yxs5VLLDa02IMpcIYib61cWPaoIQY5rM5jdSIJfT9QgyD1WL_YnrhXs38977hM579gb6tNkzwokr0Y0Yu7b9jwUBJ4vH8w",
+    "cid": "17633322853387735102",
+    "fid": "0x89b7ae6a6c0ff53f:0xf4b625b5b5f4103e",
+    "placeId": "ChIJP_UPbGqut4kRPhD0tbUltvQ"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 7,
+    "title": "Begalla Dental Care,",
+    "address": "7381 California Ave B, Youngstown, OH 44512",
+    "latitude": 41.021966,
+    "longitude": -80.65561869999999,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(833) 205-2558",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "9 AM–2 PM",
+        "Monday": "10 AM–5 PM"
+    },
+    "cid": "1908852531428652220",
+    "fid": "0x8833fa5ff4a0c1f5:0x1a7d9b438868f4bc",
+    "placeId": "ChIJ9cGg9F_6M4gRvPRoiEObfRo"
+}

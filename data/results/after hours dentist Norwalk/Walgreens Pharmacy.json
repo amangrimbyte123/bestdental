@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Walgreens Pharmacy",
+    "address": "235 Main St, Norwalk, CT 06851",
+    "latitude": 41.1307891,
+    "longitude": -73.42406629999999,
+    "rating": 3.6,
+    "ratingCount": 17,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Medical supply store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-235+main+st-norwalk-ct-06851/id=10058",
+    "phoneNumber": "(203) 845-8767",
+    "description": "Department of the Walgreens chain providing prescription medications & other health-related items.",
+    "openingHours": {
+        "Tuesday": "9 AM–1:30 PM, 2–7 PM",
+        "Wednesday": "9 AM–1:30 PM, 2–7 PM",
+        "Thursday": "9 AM–1:30 PM, 2–7 PM",
+        "Friday": "9 AM–1:30 PM, 2–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkRvXPsRQQexUH5KXDZcdjQGAFn1aqwOZMevhNFM_q-c_3s8GigMf00jZVaVpqqCqsGyORFear_XlGmtxBPhwd9nVXILPOniPZyN9U1mUw4jWzBS-98utxI1g6tKiyBYJq8TcHv",
+    "cid": "14306164755308447868",
+    "fid": "0x89e81db69fe474cf:0xc689b50c325f887c",
+    "placeId": "ChIJz3Tkn7Yd6IkRfIhfMgy1icY"
+}

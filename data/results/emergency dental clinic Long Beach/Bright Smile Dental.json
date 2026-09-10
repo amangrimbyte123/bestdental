@@ -1,0 +1,36 @@
+{
+    "position": 2,
+    "title": "Bright Smile Dental",
+    "address": "2791 W 5th St, Brooklyn, NY 11224",
+    "latitude": 40.5808585,
+    "longitude": -73.9712674,
+    "rating": 4.9,
+    "ratingCount": 1775,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "https://www.vkdds.com/",
+    "phoneNumber": "(646) 859-7048",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientsreach.com/schedule/7ef8e676-15b9-11ec-a6f3-024289ee44cb?referralsource=3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnbtlq49XuL8DC2PP3sUKGozMN_Mip0I18h9tQD7QitcitMyklvAKj3_-Cb15Q47WV7Zem6JrB65ktxilxKWWm6ZPcq3GVjb4JBph5qnEK8gKh4g3T8ytw6Yeqfi_4-e_7DZoUrZA",
+    "cid": "17082324481245221512",
+    "fid": "0x89c2444f584cbe15:0xed109b9c12949288",
+    "placeId": "ChIJFb5MWE9EwokRiJKUEpybEO0"
+}

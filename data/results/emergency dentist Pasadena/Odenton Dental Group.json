@@ -1,0 +1,31 @@
+{
+    "position": 6,
+    "title": "Odenton Dental Group",
+    "address": "1554 Annapolis Rd, Odenton, MD 21113",
+    "latitude": 39.0996646,
+    "longitude": -76.7201161,
+    "rating": 4.9,
+    "ratingCount": 358,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist"
+    ],
+    "website": "https://www.odentondental.com/",
+    "phoneNumber": "(410) 674-7360",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm_44NBvZUjKQXpoJI2C7ppN6yEalYgHn0CcBEQZybNu8bn_0TSLQKuUMH77lP9cxFAEaii_zxH46Lg6Z8tzoNf1MEBdLN6U8DysdH9V3TKm1wFGJ93SSOJioQZlyEiKBb1Y50D",
+    "cid": "6112070451923025068",
+    "fid": "0x89b7e5af3595c4df:0x54d26fb161087cac",
+    "placeId": "ChIJ38SVNa_lt4kRrHwIYbFv0lQ"
+}

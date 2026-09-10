@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Dr. April Kern",
+    "address": "1861 Explorer St, Reston, VA 20190",
+    "latitude": 38.9592302,
+    "longitude": -77.3601735,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://pleasantvalleysmilestudio.com/",
+    "phoneNumber": "(540) 425-8184",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=BMzYfIYJozYKGwT6yxq4zg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=66.276886&pitch=0&thumbfov=100",
+    "cid": "4517393444676085603",
+    "fid": "0x89b6481e96c092af:0x3eb101675c98a763",
+    "placeId": "ChIJr5LAlh5ItokRY6eYXGcBsT4"
+}

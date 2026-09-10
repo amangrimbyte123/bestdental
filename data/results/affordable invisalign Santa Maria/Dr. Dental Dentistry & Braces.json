@@ -1,0 +1,36 @@
+{
+    "position": 10,
+    "title": "Dr. Dental: Dentistry & Braces",
+    "address": "2 Water St, Haverhill, MA 01830, United States",
+    "latitude": 42.7757903,
+    "longitude": -71.0753319,
+    "rating": 4.3,
+    "ratingCount": 636,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Paediatric Dentist"
+    ],
+    "website": "https://www.mydrdental.com/",
+    "phoneNumber": "+1 978-372-1999",
+    "openingHours": {
+        "Tuesday": "9 am–6 pm",
+        "Wednesday": "9 am–6 pm",
+        "Thursday": "9 am–6 pm",
+        "Friday": "9 am–2 pm",
+        "Saturday": "9 am–3 pm",
+        "Sunday": "Closed",
+        "Monday": "9 am–7 pm"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/drdental?lid=2468&rwg_token=AE37R_hiwuR0Js_mXrAk_mL2WytdArBuj1fWlyBBY2A-N9qrRc-NCm7RRxdb97r8Cmcx2VxhvEebjQQrmvLmG7Bm_LBvAJU-Bw%3D%3D",
+        "https://app.nexhealth.com/appt/drdental/l,2468,h:y"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPjEILA2JCwQWvFwAR3fA8XxN5XKfRo0D4mXnVNxFRsLkPBdQ9S0vIfORzkXOuNMpgDQWW7oRoG4MZB-sZi1pUmkTCEXbN-MyOnRRM9XkzJbeKWivEZXsnmklbEWszCUuDtmw2",
+    "cid": "6539720983420028765",
+    "fid": "0x89e30235b764e2c3:0x5ac1c195e2eb475d",
+    "placeId": "ChIJw-JktzUC44kRXUfr4pXBwVo"
+}

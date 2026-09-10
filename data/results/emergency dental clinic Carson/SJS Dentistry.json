@@ -1,0 +1,30 @@
+{
+    "position": 12,
+    "title": "SJS Dentistry",
+    "address": "11920 Perkins Rd Ste A, Baton Rouge, LA 70810",
+    "latitude": 30.3709423,
+    "longitude": -91.0837426,
+    "rating": 4.6,
+    "ratingCount": 31,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://sjsdentistry.com/",
+    "phoneNumber": "(225) 767-3130",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkn2nkAdEsINeP5ZM9VqUz3QVOBZPonZ0D1Ipw3ly4svoZccoNYgQxv4rqFIKm6V-F4tjl7gyL5hecjVu59_dNY9LaoQAYICc7NnYEZMJwDWfM01jhqtSx3OZBZmYYS2FlJZFs",
+    "cid": "6983863262708601387",
+    "fid": "0x8626a510d515347f:0x60ebaaa2a5a5922b",
+    "placeId": "ChIJfzQV1RClJoYRK5KlpaKq62A"
+}

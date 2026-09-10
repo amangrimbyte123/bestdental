@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "MidWest Ohio Dental Care",
+    "address": "289 Looney Rd, Piqua, OH 45356",
+    "latitude": 40.148762399999995,
+    "longitude": -84.2165558,
+    "rating": 4.6,
+    "ratingCount": 46,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.midwestohiodental.com/",
+    "phoneNumber": "(937) 778-1700",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=3p2i4RCy81aM-dk1i9OoJQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=50.1259&pitch=0&thumbfov=100",
+    "cid": "9096778108581552006",
+    "fid": "0x883f74c35b54eb01:0x7e3e3f7e328d9f86",
+    "placeId": "ChIJAetUW8N0P4gRhp-NMn4_Pn4"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Life Clinic - La Orotava",
+    "address": "C. Magnolias, 2, 38300 La Orotava, Santa Cruz de Tenerife, Spain",
+    "latitude": 28.385928,
+    "longitude": -16.532840999999998,
+    "rating": 3.1,
+    "ratingCount": 185,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Cardiologist",
+        "Emergency care service",
+        "Obstetrician-gynecologist",
+        "Hematologist",
+        "Neurophysiologist",
+        "Neurosurgeon",
+        "Oral and maxillofacial surgeon",
+        "Pediatrician",
+        "Private hospital"
+    ],
+    "website": "https://www.quironsalud.com/vida/",
+    "phoneNumber": "+34 922 33 05 50",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzIHqqFMEuyeSNUpgpByOWnRkiO4SiJWJO4USsr3EIuP9usc79e6glje6SzUtsLUmasOLy0HuDq6o9SXxoVffI0_33rf_SLYkEflAueO7jUqBarQ3-0vHtB2T0uoNXPwiTZiAI",
+    "cid": "11356576296847742865",
+    "fid": "0xc402aa9b30668d3:0x9d9aa9f8e63b1791",
+    "placeId": "ChIJ02gGs6kqQAwRkRc75vipmp0"
+}

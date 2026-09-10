@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "HandsOnDental",
+    "address": "2633 E Commercial Blvd, Fort Lauderdale, FL 33308",
+    "latitude": 26.190118899999998,
+    "longitude": -80.1096104,
+    "rating": 3.8,
+    "ratingCount": 30,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.handsondental.co/",
+    "phoneNumber": "(954) 530-5352",
+    "openingHours": {
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–6:30 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "10 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlf0lNFd0oON2zyIqq0D3JK3Oh3_godByRNHxU3TQVBCnLEugLVpshtwu3FQLICgLdkpVWBsjWzHnqSgGsGJG1Fjq3AHQ1ryjXchtFdEgqXfFFxgqtTMInBhWWV-wJzrFQi-eqACQ",
+    "cid": "5544581259021996121",
+    "fid": "0x88d9033fd2cd7d11:0x4cf24f47544b5059",
+    "placeId": "ChIJEX3N0j8D2YgRWVBLVEdP8kw"
+}

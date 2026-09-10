@@ -1,0 +1,32 @@
+{
+    "position": 4,
+    "title": "HCMC Red Building",
+    "address": "730 S 8th St, Minneapolis, MN 55415",
+    "latitude": 44.972006799999996,
+    "longitude": -93.26182899999999,
+    "rating": 2.8,
+    "ratingCount": 637,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Hospital"
+    ],
+    "website": "https://www.hennepinhealthcare.org/clinic/hcmc/",
+    "phoneNumber": "(612) 873-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://www.hennepinhealthcare.org/make-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFozsijbtm_GahAq2pya7mp3klEJv2e0lrf3kS1sNdLV350Mw9xpBlBLJ6TscJ02dB6Ekes-fTskcJHvTH9-r_S9YGVb__n1XUIIf0-LO5x0enT4kpWF15AoFrokRJN4vaQW-E",
+    "cid": "13709706915318889215",
+    "fid": "0x52b332a027a55305:0xbe42a9cd664c7aff",
+    "placeId": "ChIJBVOlJ6Ays1IR_3pMZs2pQr4"
+}

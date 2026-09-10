@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Village Orthodontics",
+    "address": "1911 N Lebanon St, Lebanon, IN 46052",
+    "latitude": 40.063715099999996,
+    "longitude": -86.471803,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://vosmiles.com/",
+    "phoneNumber": "(317) 873-6927",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "8–11:30 AM",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkG0HscqeZpBht10U7nW0uAc4Zw-Z3-UbDEPz9W2VpJpF2poaeMvudLWz4SHE0_yKqpwb46pK46c1_OYApcy3DtZagrKO53dVElprgA3FDpixH9EGNor2iyx2AYqRgtWZhOwkO0DfUQVYsc",
+    "cid": "12491769090425865942",
+    "fid": "0x88134fd741376657:0xad5badcdb309c6d6",
+    "placeId": "ChIJV2Y3QddPE4gR1sYJs82tW60"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Clínica Dentisan",
+    "address": "Av. de Veinticinco de Julio, 4, 38004 Santa Cruz de Tenerife, Spain",
+    "latitude": 28.4691089,
+    "longitude": -16.2558404,
+    "rating": 3.9,
+    "ratingCount": 33,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://clinicasdentisan.com/",
+    "phoneNumber": "+34 922 57 47 26",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQHpSwEnvH0mWd7e--dqVMXU1fSop8oF8GQoLJnHSBMnvpwLxa6X8vLnUeKM3yTuNbupQLTk-grwcLicJ2c-XoAum1Vf0SoMpNjsJnOyvrw08VYbSC66ltdZwlsnqlELO9WgKr",
+    "cid": "16608470312611568340",
+    "fid": "0xc41cc8170148681:0xe67d23c0fdd55ad4",
+    "placeId": "ChIJgYYUcIHMQQwR1FrV_cAjfeY"
+}

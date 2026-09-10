@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Kew Gardens Animal Hospital",
+    "address": "118-27 Metropolitan Ave, Kew Gardens, NY 11415",
+    "latitude": 40.7070714,
+    "longitude": -73.834243,
+    "rating": 4.5,
+    "ratingCount": 648,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://www.kewgardensanimalhospital.com/",
+    "phoneNumber": "(718) 847-7387",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "10 AM–5 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.kewgardensanimalhospital.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlYuGjCmb_F74NJkPZexs5b0H6FqTK8uGMDMZCLTmh2bFyjVFBpqwpcBcEDjFn9hLPrCBhzBZL9v6mdjnPmXNWWylI0lBj2yRA19DY9cx1KRXQpfO4HToTsF0pDhF7hmoGYXnFokQ",
+    "cid": "15014972136688877959",
+    "fid": "0x89c2618addb08137:0xd05fe59b07ba8187",
+    "placeId": "ChIJN4Gw3YphwokRh4G6B5vlX9A"
+}

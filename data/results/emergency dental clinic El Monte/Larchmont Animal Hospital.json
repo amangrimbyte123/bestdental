@@ -1,0 +1,30 @@
+{
+    "position": 9,
+    "title": "Larchmont Animal Hospital",
+    "address": "206 Hartford Rd, Mt Laurel Township, NJ 08054",
+    "latitude": 39.9685664,
+    "longitude": -74.8868701,
+    "rating": 4.8,
+    "ratingCount": 175,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Pet groomer",
+        "Veterinarian"
+    ],
+    "website": "http://larchmontanimalhospital.com/",
+    "phoneNumber": "(856) 273-8181",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlT4pJrz2L48Xo1z13JHtW8ZFcAO3mh--DHi8PR4uxQ58ryePozMLL4Emyz9CqRBci36xvSyHg0l7JI-bgF_6Oidqfc8pO45FfgTBQOhAwnHo6b123czr0A0hyQb9Uzj0Psh2_UXtX_yruY",
+    "cid": "17326622197890040646",
+    "fid": "0x89c14a0f45ebcdf7:0xf0748716aea24346",
+    "placeId": "ChIJ983rRQ9KwYkRRkOirhaHdPA"
+}

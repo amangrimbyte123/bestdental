@@ -1,0 +1,32 @@
+{
+    "position": 8,
+    "title": "Seder Orthodontics",
+    "address": "2535 N Lincoln Ave, Chicago, IL 60614",
+    "latitude": 41.927968,
+    "longitude": -87.65210499999999,
+    "rating": 4.9,
+    "ratingCount": 352,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.sederorthodontics.com/",
+    "phoneNumber": "(773) 327-2600",
+    "openingHours": {
+        "Tuesday": "1–7 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "1–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.sederorthodontics.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnp_iLOisAghOLr23OfK9lCTyruZEZqiWwY8-hjHaMtzgSLg4oXSFNEA58DXwbdT5rObgSBJHExnQh_PWVZfb9c4JdkbyByn_u9Cdh4zZf6RocRll9vERAptHJixljkRvBFQP2a",
+    "cid": "589819668407391072",
+    "fid": "0x880fd30461ff49d1:0x82f75dd08f61360",
+    "placeId": "ChIJ0Un_YQTTD4gRYBP2CN11Lwg"
+}

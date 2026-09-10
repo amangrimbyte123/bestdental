@@ -1,0 +1,32 @@
+{
+    "position": 11,
+    "title": "Taylor Dental",
+    "address": "2706 Ryan St, Lake Charles, LA 70601",
+    "latitude": 30.205272299999997,
+    "longitude": -93.2199143,
+    "rating": 3.2,
+    "ratingCount": 399,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.taylordentalgroup.com/locations/lake-charles-la",
+    "phoneNumber": "(225) 396-8987",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkR7yRUiJ7DQmWMpUq65sfnihPM3OGut7i6CyQhEPwrVdqrVznnQ9O-h6t-sND58epAhywz8FiH3tUyc4bOqmV29M6dMF2uRGoRddWJDxZPYPuuIG7s6b1ICR5BliA_t1J2dMYD",
+    "cid": "737276073209139005",
+    "fid": "0x863b87a639c95481:0xa3b54aead068f3d",
+    "placeId": "ChIJgVTJOaaHO4YRPY8Gra5UOwo"
+}

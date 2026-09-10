@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Enlace Television",
+    "address": "Cra. 24 #47 - 64, Barrancabermeja, Santander, Colombia",
+    "latitude": 7.0583217,
+    "longitude": -73.8538923,
+    "rating": 4.4,
+    "ratingCount": 82,
+    "type": "Television studio",
+    "types": [
+        "Television studio",
+        "News service"
+    ],
+    "website": "http://www.enlacetelevision.com/",
+    "phoneNumber": "+57 76228095",
+    "openingHours": {
+        "Tuesday": "5:30 AM–11 PM",
+        "Wednesday": "5:30 AM–11 PM",
+        "Thursday": "5:30 AM–11 PM",
+        "Friday": "5:30 AM–11 PM",
+        "Saturday": "5:30 AM–11 PM",
+        "Sunday": "5:30 AM–11 PM",
+        "Monday": "5:30 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnGdhlPsXiG-CdQtzLpPYpTWaS6M27Xz6e_rF_7HBFrOor7GcRSuycQzDPbSio0JqxbBpGioqPC4Tx5OdpXytw2_AifOcWQ0zIidIXVuuekWfT-HysvG7McRLNsO8k8WNcps_YjBA",
+    "cid": "11194450224003582596",
+    "fid": "0x8e42eca5f473c535:0x9b5aad2b01868a84",
+    "placeId": "ChIJNcVz9KXsQo4RhIqGASutWps"
+}

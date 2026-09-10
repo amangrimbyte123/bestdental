@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "4097 E Blue Grass Rd, Mt Pleasant, MI 48858",
+    "latitude": 43.5768499,
+    "longitude": -84.76566489999999,
+    "rating": 4.3,
+    "ratingCount": 433,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/mt-pleasant/924",
+    "phoneNumber": "(989) 773-0218",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmrMGpExjGFRidTo0Tjc-sE1EnziFWYV8_zIqtTIirm5BhgqkO7EHusWxH3piDIfphgQ263qsvzHd0tFE7QfROEplk1HfVUys1vW6yqoCNroCQ1N_MrGZ4lT7pxXIidF6tYwTHD",
+    "cid": "17502516536636007398",
+    "fid": "0x88221b3621acce49:0xf2e56e0ec996e3e6",
+    "placeId": "ChIJSc6sITYbIogR5uOWyQ5u5fI"
+}

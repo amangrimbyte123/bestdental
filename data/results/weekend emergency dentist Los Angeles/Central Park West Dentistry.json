@@ -1,0 +1,36 @@
+{
+    "position": 6,
+    "title": "Central Park West Dentistry",
+    "address": "1881 Broadway 4th Floor, New York, NY 10023",
+    "latitude": 40.7709628,
+    "longitude": -73.9824979,
+    "rating": 4.8,
+    "ratingCount": 489,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "https://cpwdentistry.com/",
+    "phoneNumber": "(212) 579-8885",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://cpwdentistry.com/schedule-an-appointment/",
+        "https://onlineappointment.carestack.com/?dn=cpwdentistry&ln=2&rwg_token=AE37R_iO343trdpwqh_Axgn60GkAaxBBDjZFq8IH4gA1ldW7Y2Dh3CV904TDvxYwyujjK5jkfyK9ADnMgtehYYcL-arP9T3jsg%3D%3D#/select-reason"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2t-cTKQxb50FRcv5sWYmLs54o6oXi9MflG8W-M4Gv_yJyBxyD75YCvoy2kHIYzzRm8SXfuq0R2cr8h9REfJF99JP02SCvJO7Fl-JnlHlNG5VHdnTiMLBIHRssPr15W2ZWYHXR",
+    "cid": "232367371773346129",
+    "fid": "0x89c258f4ccafc231:0x33988e4bbf10151",
+    "placeId": "ChIJMcKvzPRYwokRUQHxu-SIOQM"
+}

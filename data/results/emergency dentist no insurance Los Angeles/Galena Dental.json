@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Galena Dental",
+    "address": "5 W Galena Blvd, Aurora, IL 60506",
+    "latitude": 41.7580545,
+    "longitude": -88.3149667,
+    "rating": 5,
+    "ratingCount": 35,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.galenadental.com/",
+    "phoneNumber": "(630) 896-3133",
+    "openingHours": {
+        "Tuesday": "12:02 AM–11:59 PM",
+        "Wednesday": "12:02 AM–11:59 PM",
+        "Thursday": "12:02 AM–11:59 PM",
+        "Friday": "12:02 AM–11:59 PM",
+        "Saturday": "12:02 AM–11:59 PM",
+        "Sunday": "12:02 AM–11:59 PM",
+        "Monday": "12:02 AM–11:59 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=WkHQqng3BM69eujlff_QeA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=152.92706&pitch=0&thumbfov=100",
+    "cid": "2181899159511915062",
+    "fid": "0x880efab01e6479b5:0x1e47a9b9b26e5a36",
+    "placeId": "ChIJtXlkHrD6DogRNlpusrmpRx4"
+}

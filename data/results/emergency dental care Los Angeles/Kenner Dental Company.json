@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Kenner Dental Company",
+    "address": "4501 Williams Blvd Suite A, Kenner, LA 70065",
+    "latitude": 30.0366498,
+    "longitude": -90.2384994,
+    "rating": 5,
+    "ratingCount": 141,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://kennerdentalcompany.com/",
+    "phoneNumber": "(504) 370-3204",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–4 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://dental4.me/kenner/1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSF_djVB-D-Z7ENFtLYGy_l6LVH7uRF5Q8cUIENl1c34NZ5giSSeRM3NtEJpOdQ_lNxqDX9KOJ7iBQIv7uM_CydR7tQaQYxvykeZ_b0w5GRHvJHJ9WfTb7dgO5iPmBUS_f0buSgXvXiELZ",
+    "cid": "11688314408294932696",
+    "fid": "0x8620b7d84b74f7e3:0xa2353c06e97fe0d8",
+    "placeId": "ChIJ4_d0S9i3IIYR2OB_6QY8NaI"
+}

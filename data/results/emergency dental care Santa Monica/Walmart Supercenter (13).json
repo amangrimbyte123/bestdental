@@ -1,0 +1,39 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "2600 SW 19th Avenue Rd, Ocala, FL 34471",
+    "latitude": 29.1583325,
+    "longitude": -82.1664567,
+    "rating": 3.8,
+    "ratingCount": 10699,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store",
+        "Warehouse club",
+        "Warehouse store"
+    ],
+    "website": "https://www.walmart.com/store/697-ocala-fl/?veh=seo_loc",
+    "phoneNumber": "(352) 237-7155",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9RU2VvRe7hxmsjSLAPDWH2Jo9E2OdScAIgRs7rXchCpSVHwr8CYRcGt_M_d6HPyVwoVslPF5KeGvPA3YkmKXSrTUoOBdvSJ9okZUD9E_MOPFVDNsBcEm1SEpcBInYxwyA9Z4L",
+    "cid": "1895660459646019634",
+    "fid": "0x88e7d4e151fa983d:0x1a4ebd24f7f46832",
+    "placeId": "ChIJPZj6UeHU54gRMmj09yS9Tho"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 20,
+    "title": "Chicago Dental Boutique",
+    "address": "333 E Benton Pl #202, Chicago, IL 60601",
+    "latitude": 41.8851933,
+    "longitude": -87.6184652,
+    "rating": 4.9,
+    "ratingCount": 539,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.chicagodentalboutique.com/?utm_campaign=gmb&utm_medium=local&utm_source=google",
+    "phoneNumber": "(312) 868-0301",
+    "openingHours": {
+        "Tuesday": "6 AM–6 PM",
+        "Wednesday": "6 AM–6 PM",
+        "Thursday": "6 AM–6 PM",
+        "Friday": "6 AM–6 PM",
+        "Saturday": "8:30 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "6 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.chicagodentalboutique.com/contact-us/?utm_source=google&utm_medium=local&utm_campaign=appointment_clicks",
+        "https://nexhealth.info/book/appt/chicagodentalboutique?lid=1544&rwg_token=AE37R_g4DAeMNZRfA_0Wi0eU4kMcYlFvRymrakRFqALjfTa0AGxiCkZB1sL1Xc36aCbJy4ZtJ3j3ZtjprecgAAc6v2tQ9ANrpU1QGIicRAGfjom3XL8rLd8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl8DgvO7VK1vRMwimlD7PItLiSCYd_R1I5J8mmgxb8D-XXTbLUcWI-wu2PWfoRFmVB5OrAuHwaI2NysUjRDY9um-PiN3iJhIcZmH9IhOSbnm8YmX8_My6nO38J3OWxkGUl9H__K",
+    "cid": "7831703997055660497",
+    "fid": "0x880e2b57ff0b576b:0x6cafcd4a8a8271d1",
+    "placeId": "ChIJa1cL_1crDogR0XGCikrNr2w"
+}

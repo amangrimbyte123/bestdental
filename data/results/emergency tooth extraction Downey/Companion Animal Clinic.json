@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Companion Animal Clinic",
+    "address": "201 S Hill Dr, Blacksburg, VA 24060",
+    "latitude": 37.207287,
+    "longitude": -80.40053999999999,
+    "rating": 4.7,
+    "ratingCount": 478,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian"
+    ],
+    "website": "https://companion-vets.com/",
+    "phoneNumber": "(540) 551-7367",
+    "openingHours": {
+        "Tuesday": "7:30 AM–8 PM",
+        "Wednesday": "7:30 AM–8 PM",
+        "Thursday": "7:30 AM–8 PM",
+        "Friday": "7:30 AM–8 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "5–5:30 PM",
+        "Monday": "7:30 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/68892c014ee77?r=8&rwg_token=AE37R_hPFjPAu3aE2Ktf9Imcz8snehlfidK6Pc1La5uAPspu3b7GKUL3pkIIBfJ_i4t3FYiRfuL2gFKwTclZdznpjFjDIfBttA%3D%3D",
+        "http://companion-animal-clinic.book-vet.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkPfowxg0XzVt0AKVAy0FyPWoI1B_4doBh5t5s3nN0JDe_-69AYuJY9MIrD_VhRHWQcgmvTXWmm8vZ5a4aJciJfRu0yBBvliwKKXBCOD6paAWF96-e9r01tPh34KXvsqgWO36xINA",
+    "cid": "6135744824557536475",
+    "fid": "0x884d95ad48a1d635:0x55268b68cc3184db",
+    "placeId": "ChIJNdahSK2VTYgR24QxzGiLJlU"
+}

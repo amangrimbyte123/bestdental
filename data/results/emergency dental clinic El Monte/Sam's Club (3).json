@@ -1,0 +1,33 @@
+{
+    "position": 19,
+    "title": "Sam's Club",
+    "address": "15 Mill Creek Cir, Pooler, GA 31322",
+    "latitude": 32.1385541,
+    "longitude": -81.24506199999999,
+    "rating": 4.3,
+    "ratingCount": 1917,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/4820-pooler-ga",
+    "phoneNumber": "(912) 748-3767",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktfGQCKnnttNJPqHdiGlqYRxKXSxEyT1fAU4bBOqOmWGDsbsK4Q7VUEYQNiAIqQELy2JcwSLi3iDJ5IFY0LkoOENdjbd5pofoLhrw3ymqA6S4PYU7lz8s8jLEv_InMTYyX3beT",
+    "cid": "10572033579529320456",
+    "fid": "0x88fba156c6316333:0x92b768870d58b808",
+    "placeId": "ChIJM2Mxxlah-4gRCLhYDYdot5I"
+}

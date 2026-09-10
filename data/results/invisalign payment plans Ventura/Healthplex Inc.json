@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Healthplex Inc",
+    "address": "333 Earle Ovington Blvd #300, Uniondale, NY 11553",
+    "latitude": 40.7252335,
+    "longitude": -73.5937304,
+    "rating": 1.2,
+    "ratingCount": 181,
+    "type": "Dental insurance agency",
+    "types": [
+        "Dental insurance agency"
+    ],
+    "website": "https://yourdentalportal.com/Healthplex",
+    "phoneNumber": "(516) 542-2200",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=hiGgLhjzIMrkWCuI7ZjfSQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=299.1507&pitch=0&thumbfov=100",
+    "cid": "9778131040859351738",
+    "fid": "0x89c27d9afbb8ac9f:0x87b2e65ff9a46aba",
+    "placeId": "ChIJn6y4-5p9wokRumqk-V_msoc"
+}

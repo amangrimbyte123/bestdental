@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Pittsfield Neighborhood Dental Center.",
+    "address": "510 North St, Pittsfield, MA 01201",
+    "latitude": 42.4551266,
+    "longitude": -73.2510707,
+    "rating": 4.2,
+    "ratingCount": 52,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.chpberkshires.org/locations/pittsfield-neighborhood-dental-center/",
+    "phoneNumber": "(413) 447-2781",
+    "openingHours": {
+        "Tuesday": "12:01 AM–11:59 PM",
+        "Wednesday": "12:01 AM–11:59 PM",
+        "Thursday": "12:01 AM–11:59 PM",
+        "Friday": "12:01 AM–11:59 PM",
+        "Saturday": "12:01 AM–11:59 PM",
+        "Sunday": "12:01 AM–11:59 PM",
+        "Monday": "12:01 AM–11:59 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=imT37A3rLV-y_n-a4cAHfw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=162.62549&pitch=0&thumbfov=100",
+    "cid": "10744692922878196891",
+    "fid": "0x89e74f4ff916806d:0x951cd14918cefc9b",
+    "placeId": "ChIJbYAW-U9P54kRm_zOGEnRHJU"
+}

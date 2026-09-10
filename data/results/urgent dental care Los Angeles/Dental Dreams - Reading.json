@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Dental Dreams - Reading",
+    "address": "3302 N 5th Street Hwy, Reading, PA 19605",
+    "latitude": 40.384054299999995,
+    "longitude": -75.929412,
+    "rating": 3.7,
+    "ratingCount": 1317,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.dentaldreams.com/",
+    "phoneNumber": "(610) 929-4040",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/dental-dreams-reading"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnsryykR0KhbNhRPjQwD0ulGptjiTD5BL8n_LliVdw19ZWsckLsfQ0-GPFyGqwgkNqelXgzKYt-2yggj_Q67IzW2FLZLM4JnaYE2T4QHr6mRz1YvzwM12F8Q_w3BMo3STsi_gzkdQ",
+    "cid": "14748844609870474090",
+    "fid": "0x89c677a375623d05:0xccae6c07aac3ab6a",
+    "placeId": "ChIJBT1idaN3xokRaqvDqgdsrsw"
+}

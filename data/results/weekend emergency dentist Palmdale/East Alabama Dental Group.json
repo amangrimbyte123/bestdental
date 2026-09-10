@@ -1,0 +1,36 @@
+{
+    "position": 8,
+    "title": "East Alabama Dental Group",
+    "address": "1945 1st Ave, Opelika, AL 36801",
+    "latitude": 32.6349778,
+    "longitude": -85.403385,
+    "rating": 5,
+    "ratingCount": 1368,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.eastalabamadental.com/",
+    "phoneNumber": "(334) 749-5014",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.eastalabamadental.com/",
+        "https://book.modento.io/east-alabama-dental-group"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnySNDJAopj4U6WVZAfDAvjNFQ8IM7QYOx5NZkpYrPZi_2Zom6LYR0_cgU-hgkTXgrSlHK3EJZEVsrhzXEVlQEJcpd9ZsH01ThGmKL79X-9ceTBd2uebtTrauGvCh8bNk-fjKexsg",
+    "cid": "4740239681082769031",
+    "fid": "0x888c92d338c7b941:0x41c8b6e005263e87",
+    "placeId": "ChIJQbnHONOSjIgRhz4mBeC2yEE"
+}

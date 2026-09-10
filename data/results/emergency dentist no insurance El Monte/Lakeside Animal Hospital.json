@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Lakeside Animal Hospital",
+    "address": "3954 Dodson Chapel Rd, Hermitage, TN 37076",
+    "latitude": 36.1734775,
+    "longitude": -86.614892,
+    "rating": 4.7,
+    "ratingCount": 203,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "http://www.lakesidepetdoc.com/",
+    "phoneNumber": "(615) 761-9448",
+    "openingHours": {
+        "Tuesday": "7:30 AM–6 PM",
+        "Wednesday": "7:30 AM–6 PM",
+        "Thursday": "7:30 AM–6 PM",
+        "Friday": "7:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://us.vetstoria.com/booking/69baa59518fb2?r=8&rwg_token=AE37R_ipdMOO9lD_SzBhdhc2Ey_jnKJlg9W49eFmo6eBOZij6kJUlaPP2PyvFRXKCtxjigx9MxJJmfsFmg13AE2TRSpA73uAGLeBmBKJu-u_uz80frdE6r8%3D",
+        "https://vet.lc/1fh2gi"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkW8-BFA2fVceYJ6wMIP9Ua-lRPpT0l4CJpON33cb9T7lkcvvgm8Hvl2R2A6baUCotDueOPSKO9YUkEpUkv7o5_N9NbYImvwjh5k-eYjLzeCUL-jWf5ly_sEulEjhYzX83Zlik2mg",
+    "cid": "506986279359539512",
+    "fid": "0x88646afdc6ac8ca3:0x7092d55bf38e938",
+    "placeId": "ChIJo4ysxv1qZIgROOk4v1UtCQc"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "969 US-80, Demopolis, AL 36732",
+    "latitude": 32.4929354,
+    "longitude": -87.8494517,
+    "rating": 4,
+    "ratingCount": 1799,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/731-demopolis-al/?veh=seo_loc",
+    "phoneNumber": "(334) 289-2385",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWka_V_keBmBGsJjduNkKW7NEabURorqixgI_v3I3Q9DJgCUIgYjAWwinB_EvLfYVxkwuFo4NzKbAo_tdkOej05OiAzJrkREGl45Ndol8VLT6blSDE-Ews9ITMWh6xqGy1w7UizQVw",
+    "cid": "7158681322136855257",
+    "fid": "0x88859830e8cc0553:0x6358bebbf230e2d9",
+    "placeId": "ChIJUwXM6DCYhYgR2eIw8ru-WGM"
+}

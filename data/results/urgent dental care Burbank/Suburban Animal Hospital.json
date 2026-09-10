@@ -1,0 +1,29 @@
+{
+    "position": 8,
+    "title": "Suburban Animal Hospital",
+    "address": "10929 S Cicero Ave, Oak Lawn, IL 60453",
+    "latitude": 41.693559799999996,
+    "longitude": -87.7393716,
+    "rating": 4.6,
+    "ratingCount": 321,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "https://www.suburbananimal.com/",
+    "phoneNumber": "(708) 636-3600",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm123wmXQTf9R4jkUUKL2ced8V_2N_8w2CZRBI-EullN7takXunOFsUYD1igbWsN2f-yniaAl7MueEubF_3V8ugF0NjMjz5HStiiAfB6-l8saaE1OH79S1zkn4mlX7uyBDjwF7V",
+    "cid": "11986890528780638439",
+    "fid": "0x880e3ba97f58e0ab:0xa659fd6d3976d8e7",
+    "placeId": "ChIJq-BYf6k7DogR59h2OW39WaY"
+}

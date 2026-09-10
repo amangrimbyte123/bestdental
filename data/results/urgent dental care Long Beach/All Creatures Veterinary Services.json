@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "All Creatures Veterinary Services",
+    "address": "733 W Park Ave, Long Beach, NY 11561",
+    "latitude": 40.5887223,
+    "longitude": -73.68556439999999,
+    "rating": 4.7,
+    "ratingCount": 460,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "https://www.acvs.vet/",
+    "phoneNumber": "(516) 432-2946",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "8 AM–12 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkawCPEY5PZautz_WTyWq3sdF7FWrxn-RB7zuNhCNSHAjuuPkHSVUVvEik0XCMFcMUyr9jVWwOsnjufko-AOrNGdpY5Kn0STj4rkmb3NHv-l7NdIv2qlgTowzm5G4ofrE_7gIG0",
+    "cid": "15417050548169727263",
+    "fid": "0x89c26f8ed3960ea7:0xd5f45dca5fe5dd1f",
+    "placeId": "ChIJpw6W045vwokRH93lX8pd9NU"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Elkhorn Veterinary Clinic",
+    "address": "205 O'Connor Dr, Elkhorn, WI 53121",
+    "latitude": 42.649555799999995,
+    "longitude": -88.5405483,
+    "rating": 4.6,
+    "ratingCount": 237,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service"
+    ],
+    "website": "http://elkhornvet.com/",
+    "phoneNumber": "(262) 723-2644",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7 PM",
+        "Wednesday": "7:30 AM–7 PM",
+        "Thursday": "7:30 AM–7 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "7:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://elkhornvet.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1KjM26NOxLoevQtf58gIeKUykYg1gGUxrgZ95ohy-SrjGPZvq2GRHG4K_BgDRN8ls47gsbVB4gJapoNHzCsLL-CcpGGAwomqIKE1VI4Dl_h349HcQE1IFTWgpTL7eTy9r0QI",
+    "cid": "10257697835839839226",
+    "fid": "0x8805f3c8990229ad:0x8e5aa9d58686dbfa",
+    "placeId": "ChIJrSkCmcjzBYgR-tuGhtWpWo4"
+}

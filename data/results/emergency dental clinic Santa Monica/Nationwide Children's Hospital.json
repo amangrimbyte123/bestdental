@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Nationwide Children's Hospital",
+    "address": "700 Children's Dr, Columbus, OH 43205",
+    "latitude": 39.9532855,
+    "longitude": -82.9792643,
+    "rating": 3.2,
+    "ratingCount": 1092,
+    "type": "Children's hospital",
+    "types": [
+        "Children's hospital",
+        "Hospital"
+    ],
+    "website": "https://www.nationwidechildrens.org/",
+    "phoneNumber": "(614) 722-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIfzHsc-4HYRNZWcN02-vXGq8SEheq2NhjlczqEgGBfAUgK2nQwvOR7vDFn4VCU7QiQQ35T7oWPJn4T3TgTT--xfYOpS9dgpf4HvCE12UPzvh0Xrgj4cQIyG75Qo_35ClCDUmg",
+    "cid": "16500249170414411701",
+    "fid": "0x883888b880d2e113:0xe4fca932cbfc1fb5",
+    "placeId": "ChIJE-HSgLiIOIgRtR_8yzKp_OQ"
+}

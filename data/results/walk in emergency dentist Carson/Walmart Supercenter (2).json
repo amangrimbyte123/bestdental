@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "125 Pavilion Pkwy, Fayetteville, GA 30214",
+    "latitude": 33.481223299999996,
+    "longitude": -84.44335819999999,
+    "rating": 3.9,
+    "ratingCount": 5795,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/594-fayetteville-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 460-0947",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBTJe566HTeFUjH1XgkciVJZAq_VRzJ-Ww7SByLEwLJhkMkFBRpmcNKUFqXa3QBnd6JO9szfZuX8NUjc1LrKy93fChmupgc7r1Yr32ETrLgRROS8RX0rfxF8HnMRB2-yydG6Q",
+    "cid": "11078047562160534247",
+    "fid": "0x88f4efe2ac5df9b7:0x99bd21905375f2e7",
+    "placeId": "ChIJt_ldrOLv9IgR5_J1U5AhvZk"
+}

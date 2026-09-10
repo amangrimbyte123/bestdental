@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "302 Orthodontics",
+    "address": "42 Hiawatha Ln, Dover, DE 19904",
+    "latitude": 39.178081899999995,
+    "longitude": -75.5321026,
+    "rating": 4.9,
+    "ratingCount": 359,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://302orthodontics.com/",
+    "phoneNumber": "(302) 239-4600",
+    "openingHours": {
+        "Tuesday": "7:50 AM–5 PM",
+        "Wednesday": "7:50 AM–5 PM",
+        "Thursday": "7 AM–4:30 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:50 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlprR3n91OjwDcAFjaSzHw4_Dd9E75mfVtTghhT3fGvj9n9pyDAH5_vCkaF2e2wOT3yjA2K1SoIosTyxGtJpPvlW0ybEh-ucYxRRhH6jGZi3AEDs4MTxvbDQmRSTQODaeeOb0VZpA",
+    "cid": "5920353481026912404",
+    "fid": "0x89c77b35bf0e6015:0x5229521fa55b4094",
+    "placeId": "ChIJFWAOvzV7x4kRlEBbpR9SKVI"
+}

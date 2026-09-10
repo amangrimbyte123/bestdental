@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "2004 W Marler Ln, Ozark, MO 65721",
+    "latitude": 37.0011745,
+    "longitude": -93.22790359999999,
+    "rating": 3.9,
+    "ratingCount": 3708,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/379-ozark-mo/?veh=seo_loc",
+    "phoneNumber": "(417) 581-2761",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbBmkhe68p6kmq2wXNqGlSeMrpLkNEvc5hxg7RYTKJ0m3jYngLANvI1q91eAiOwXWQjYA2IUKO2Q7_IUoQ4BOfIPn-v2WJOXVzlfJmGDGb8OdkVzt74wnrBTjn6y5lVFJtegSsfQ",
+    "cid": "10457510423966728637",
+    "fid": "0x87cf7112f8e4bab5:0x91208a53077b41bd",
+    "placeId": "ChIJtbrk-BJxz4cRvUF7B1OKIJE"
+}

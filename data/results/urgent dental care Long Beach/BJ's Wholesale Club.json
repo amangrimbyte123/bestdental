@@ -1,0 +1,38 @@
+{
+    "position": 6,
+    "title": "BJ's Wholesale Club",
+    "address": "124 Sunset Blvd, New Castle, DE 19720",
+    "latitude": 39.6681928,
+    "longitude": -75.597613,
+    "rating": 3.6,
+    "ratingCount": 521,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Bakery",
+        "Deli",
+        "Electronics store",
+        "Gas station",
+        "Grocery store",
+        "Liquor store",
+        "Optician",
+        "Propane supplier",
+        "Tire shop"
+    ],
+    "website": "https://www.bjs.com/cl/new-castle/0015/?trc=locl%7Cggmb%7Cweb%7Cxlob%7Cxlob%7Clocdist%7C0015%7Cstore%7C20240816",
+    "phoneNumber": "(302) 324-8080",
+    "description": "Membership-only retail chain offering bulk groceries, electronics & more in a warehouse-like space.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk1DP8hWsfcqnXDZLYzfc6k86YzGlj_VZ_oJxPvQD4lkw3CVB6dT56jd-x4B8C5jhs-MuQM9M0586I0WZjfAQ5N_N9KOCW3Tf4_DC1Q5Qz_ppMvqss1-O8yrR1vcyFKbWkDjZT6",
+    "cid": "11176720786067181500",
+    "fid": "0x89c703eb4884154b:0x9b1bb0568f424fbc",
+    "placeId": "ChIJSxWESOsDx4kRvE9Cj1awG5s"
+}

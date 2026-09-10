@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "VCA Berwyn Animal Hospital",
+    "address": "2845 S Harlem Ave, Berwyn, IL 60402",
+    "latitude": 41.839676,
+    "longitude": -87.80282299999999,
+    "rating": 3.2,
+    "ratingCount": 143,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service"
+    ],
+    "website": "https://vcahospitals.com/berwyn?utm_source=maps&utm_medium=organic&utm_campaign=AU_131",
+    "phoneNumber": "(708) 749-4200",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://vcahospitals.com/berwyn/book-an-appointment?utm_source=maps&utm_medium=organic&utm_campaign=book-appointment&utm_content=au131"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk6hhtnah_EVa26MqqFUGaez_ZwC5sC9pKGLuBahLgt5u3xh1OTX2lzcT0CfnLHcST-ujbUBwc183yDxt7BfID8Uolk42AAJw5NMjG9cqCIO8eYRfv2nKDcij0NkQbHqVa0OyaI",
+    "cid": "2815748559225962219",
+    "fid": "0x880e3447087af407:0x27138c65697b3eeb",
+    "placeId": "ChIJB_R6CEc0DogR6z57aWWMEyc"
+}

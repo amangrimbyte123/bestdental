@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Clínica Dental Cabrera",
+    "address": "C. de Jesús y María, 25, piso 3, 38004 Santa Cruz de Tenerife, Spain",
+    "latitude": 28.4701767,
+    "longitude": -16.2566168,
+    "rating": 4.6,
+    "ratingCount": 20,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+34 922 28 71 63",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "11 AM–7 PM",
+        "Thursday": "9 AM–1 PM, 2–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkuYJxepPeiglqbgSnnGOcUCMFIL4qNNiA0yRFJCJUIRqucBpEP2rAoHM-9wSbpkcUd6fN35hfzjp0IhZ8N0InoqMEKagu4zrGzOlCyQ4BEwpS8KkScRydmiYDLeQKCIM9fjhEzKQ",
+    "cid": "6220481136500700349",
+    "fid": "0xc41cc813d52453f:0x565396a2d92474bd",
+    "placeId": "ChIJP0VSPYHMQQwRvXQk2aKWU1Y"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Vibe Dentistry",
+    "address": "1200 High Ridge Rd, Stamford, CT 06905",
+    "latitude": 41.1101616,
+    "longitude": -73.5479187,
+    "rating": 5,
+    "ratingCount": 23,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://vibedentistryct.com/",
+    "phoneNumber": "(203) 998-5070",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/vibe?rwg_token=AE37R_gN-mbUJvYwRiznRvIwC8xlAdqSDmeNIgU7_ynieV1I_Z9sgTr6oJ-ZqcdWQo7jMG0RO3Ac3YDiu-QKAYYmcVI1yWxZ_qnCsSNxDDuFO94gAS18fko%3D",
+        "https://www.zocdoc.com/practice/vibe-dentistry-ct-pllc-182678?LocIdent=418932&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_IrKh4MF80Umw0YIo0ppKEg-lo_ED1NGPj-aUGuVJmCEzp6Xg-entity&rwg_token=AE37R_h0oFxNO191fEmxVcANoTGsF65ATlfMVpJLTjDYrHBs4e2_vlVvlRZCRuOMLDZ7JDCtSOwpFTICZQN_ukc5dG8vBaCB3P4IX9weDJDDV9hOtD8toHc%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlxYcIjt6cSYWrvfgtvXtxrFuO0sRKakydpPBBgX2fSsu74kSnw_95LQUOIJxWv91lzweRWO5uNGErj35rCl05bes4zu1hZ5t9n-yAYvOZB2BYSSmuS6HMFHtbd-HaM7a2GCRVmQo8kJ6Jt",
+    "cid": "12894874790142814977",
+    "fid": "0x89c2a19a939f6897:0xb2f3cc4d399a2b01",
+    "placeId": "ChIJl2ifk5qhwokRASuaOU3M87I"
+}

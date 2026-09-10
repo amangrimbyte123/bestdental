@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Harbor Point Dental",
+    "address": "711 Canal St, Stamford, CT 06902",
+    "latitude": 41.044541599999995,
+    "longitude": -73.53419989999999,
+    "rating": 4.9,
+    "ratingCount": 542,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://harborpointdentalgroup.com/",
+    "phoneNumber": "(203) 548-0826",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.harborpointdentist.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm1MvX0gN35NKfEw44pCjCb6ugM-ljlUsw227cidjymJtdIRq34PJ2fiHx8trRgbG6pivKGlxQJOJoHCze06vihEIaF6RKi7YZqTZlK-WNyqCmX93y3hWB1DsQieJGek_IkKdVnlA",
+    "cid": "10079892607497072876",
+    "fid": "0x89c29f61d6c21a77:0x8be2f8ebc3f2f0ec",
+    "placeId": "ChIJdxrC1mGfwokR7PDyw-v44os"
+}

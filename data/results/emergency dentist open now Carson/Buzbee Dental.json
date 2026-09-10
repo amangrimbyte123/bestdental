@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Buzbee Dental",
+    "address": "1244 E Lark St, Springfield, MO 65804",
+    "latitude": 37.134844,
+    "longitude": -93.2763356,
+    "rating": 4.7,
+    "ratingCount": 315,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.buzbeedental.com/",
+    "phoneNumber": "(417) 881-1388",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnDKklt1F8WLnH1vwbCWntFjEip16PjIS5rFkm92A2AIaRvwmPLXiwbU_1b_ibNUgtd62feO0DuJNTUR_UNpbVnYw5VzfADKfLhRBvF-KIIaNlH-ACOdLmrWIxFvt18VrukiWE3OA",
+    "cid": "3242894805131334156",
+    "fid": "0x87cf64c2c4a25eaf:0x2d0113a4c7d0120c",
+    "placeId": "ChIJr16ixMJkz4cRDBLQx6QTAS0"
+}

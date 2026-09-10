@@ -1,0 +1,27 @@
+{
+    "position": 14,
+    "title": "Dr. Zena G. Jeffries, DMD",
+    "address": "4929 Centre Ave, Pittsburgh, PA 15213",
+    "latitude": 40.454204399999995,
+    "longitude": -79.94510869999999,
+    "rating": 4.5,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(412) 681-5070",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=EmzawfWFXWMX901vPwPBmQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=340.67783&pitch=0&thumbfov=100",
+    "cid": "9107876902496809830",
+    "fid": "0x8834f23c3aa268c5:0x7e65adc9874eb366",
+    "placeId": "ChIJxWiiOjzyNIgRZrNOh8mtZX4"
+}

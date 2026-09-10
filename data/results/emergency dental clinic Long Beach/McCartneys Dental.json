@@ -1,0 +1,26 @@
+{
+    "position": 3,
+    "title": "McCartneys Dental",
+    "address": "3M88+P46, Nassau, Bahamas",
+    "latitude": 25.066789,
+    "longitude": -77.3347297,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 242-356-3654",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "8:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "cid": "13413290053902144193",
+    "fid": "0x892f7cffa8f7f421:0xba25943cc41e12c1",
+    "placeId": "ChIJIfT3qP98L4kRwRIexDyUJbo"
+}

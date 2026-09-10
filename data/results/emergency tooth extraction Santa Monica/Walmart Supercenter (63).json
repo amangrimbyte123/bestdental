@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "725 N Tyndall Pkwy, Callaway, FL 32404",
+    "latitude": 30.1615166,
+    "longitude": -85.59266989999999,
+    "rating": 4,
+    "ratingCount": 6202,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1207-callaway-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 785-6011",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmmOtpiEs08386TWj872yiBnFyJxR6jvQRDivHtNfYamFHTkBKbAotkDKZ190cJOlKtBEURdGtz3E88PD8dCBXpxsfLusDYJ24CYWXhuSwjvXBvHG4XF9pLQwvE_Gkp013dB6sZwg",
+    "cid": "2471166860487099072",
+    "fid": "0x88937f6819939e55:0x224b592ab40d02c0",
+    "placeId": "ChIJVZ6TGWh_k4gRwAINtCpZSyI"
+}

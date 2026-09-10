@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Meijer",
+    "address": "3757 Plainfield Ave NE, Grand Rapids, MI 49525",
+    "latitude": 43.0332866,
+    "longitude": -85.6281376,
+    "rating": 4.1,
+    "ratingCount": 3651,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Garden center",
+        "Grocery store",
+        "Home goods store",
+        "Pet supply store",
+        "Produce market",
+        "Sporting goods store"
+    ],
+    "website": "https://www.meijer.com/shopping/store-locator/312.html?cmpid=LM:Web::::05112021::GoogleGrocery",
+    "phoneNumber": "(616) 364-6211",
+    "description": "Chain retailer featuring brand-name groceries plus apparel, electronics & more.",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBkiiSjRJR0adUBWWItet_OUdoWSgLrQFShHnoLkVmU2b7CVd8vNQvBn3xeudQWMwJ_iSb8eFNwbS4Lm6CHpzGqLw5stO7N-0E2pQvmsr_vRyakSlo_MKBZyRj8IArSmWv86I",
+    "cid": "12840115596982148227",
+    "fid": "0x8819ab6b6ad9419b:0xb231411b0912dc83",
+    "placeId": "ChIJm0HZamurGYgRg9wSCRtBMbI"
+}

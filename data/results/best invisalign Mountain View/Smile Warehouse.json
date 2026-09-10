@@ -1,0 +1,35 @@
+{
+    "position": 19,
+    "title": "Smile Warehouse",
+    "address": "129 28th St, Pittsburgh, PA 15222",
+    "latitude": 40.4579285,
+    "longitude": -79.97673739999999,
+    "rating": 4.9,
+    "ratingCount": 123,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist"
+    ],
+    "website": "https://smile-warehouse.com/",
+    "phoneNumber": "(412) 281-3955",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/smile-warehouse/g/google-schedule-link?rwg_token=AE37R_jY81O0rr5z8RIqnV77J_dlFAwLjg0HeiOQpnn4ifz6HywvdOWwCyM-WzENeW4P8L2LAz7VdmrHMZ9wiRY0ulpKQyiqFQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-TB0d7gPC1uEKNAU7l4b2-zLaALOHPzVnRRQbcdqa7rIXPfyVem6LdIK-qGMyO-JoqXKzCWRvmb4C9ItHmiVRFVArvXjnqogMByYHZ2X1t44_ZisAwhBO4YUNuZfZtC10oyo",
+    "cid": "4844415103596181031",
+    "fid": "0x8834f158151fe341:0x433ad1deb2633627",
+    "placeId": "ChIJQeMfFVjxNIgRJzZjst7ROkM"
+}

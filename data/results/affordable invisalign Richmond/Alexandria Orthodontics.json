@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Alexandria Orthodontics",
+    "address": "2616 Sherwood Hall Ln Ste 302, Alexandria, VA 22306",
+    "latitude": 38.743384999999996,
+    "longitude": -77.077409,
+    "rating": 4.9,
+    "ratingCount": 717,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://myalexandriaortho.com/",
+    "phoneNumber": "(703) 780-1418",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://myalexandriaortho.com/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkebWaj0noX3COKLyXn0YhZ45d87iTIx4THnCjnwbAPx9afUzb8YAc0oCncQcj3eFpZnOoE-oXCy1Tq4DiE1ny_3aCsEyFwq0Ro3mCUxB-g6sPS9vSKlJCvs7q-MIrkb4EPgaUM",
+    "cid": "6791933541920718320",
+    "fid": "0x89b7ae41b194e931:0x5e41cb92383ebdf0",
+    "placeId": "ChIJMemUsUGut4kR8L0-OJLLQV4"
+}

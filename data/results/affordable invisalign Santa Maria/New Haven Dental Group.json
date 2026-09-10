@@ -1,0 +1,35 @@
+{
+    "position": 13,
+    "title": "New Haven Dental Group",
+    "address": "123 York St #4L, New Haven, CT 06511",
+    "latitude": 41.3061876,
+    "longitude": -72.9324444,
+    "rating": 4.7,
+    "ratingCount": 611,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.newhavendental.com/",
+    "phoneNumber": "(203) 712-4068",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.newhavendental.com/dentist-office-new-haven.html",
+        "https://schedule.jarvisanalytics.com/frame/42-north-dental?location_id=6602&rwg_token=AE37R_iNepJa_kZ1ZRc4JzXr0v5gjZljQcUNIVj2deEH354v0JnTA7AgZ1pLdVgnW_Peqbvm6PRaihEN6ftv77yzf_XL2F4Znw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyCB1fABn5-5oIr9UkuXCIWD5d5_CtF9X4RHY0m8RHD-J1kzAPcad7olbP_qL3bGH6hBCzsRFLJS_bybtxxqjnGK4z3W3G1QqaIlBQ_DyNGMW1OaIJJue7IgPWVPwMwYzH4xZLLQ",
+    "cid": "4212510887622637409",
+    "fid": "0x89e7d84d22ed83ab:0x3a75d8555d367761",
+    "placeId": "ChIJq4PtIk3Y54kRYXc2XVXYdTo"
+}

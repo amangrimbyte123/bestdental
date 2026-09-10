@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "Dollar General",
+    "address": "3686 US-11, Riceville, TN 37370",
+    "latitude": 35.389352099999996,
+    "longitude": -84.68979929999999,
+    "rating": 4.1,
+    "ratingCount": 413,
+    "type": "Dollar store",
+    "types": [
+        "Dollar store",
+        "Convenience store",
+        "Discount store",
+        "Drug store",
+        "Gift shop",
+        "Grocery store",
+        "Produce market",
+        "Toy store"
+    ],
+    "website": "https://www.dollargeneral.com/store-directory/tn/riceville/9888",
+    "phoneNumber": "(865) 314-8647",
+    "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2AX57vqgnvGy8X7gX2LzGydUHeuBxfW-UXXsZDlVg51TjnG9c4miC3NnRamuNxCD3T3ZIBEeg78T9xR_UiHG_QuXXc5iyFTan8cY6VoNuhQpjO0cQzDC5yslFw76zrFInwlEP",
+    "cid": "7687579840615941280",
+    "fid": "0x885e3e9df914dbbd:0x6aafc5226e5e04a0",
+    "placeId": "ChIJvdsU-Z0-XogRoARebiLFr2o"
+}

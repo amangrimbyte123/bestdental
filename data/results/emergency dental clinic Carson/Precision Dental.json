@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Precision Dental",
+    "address": "5600 W Brown Deer Rd #117, Milwaukee, WI 53223",
+    "latitude": 43.178141,
+    "longitude": -87.9812772,
+    "rating": 1.1,
+    "ratingCount": 7,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(414) 357-3232",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=gu9C1kgYBijTO6ZMP7mCGg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=353.33405&pitch=0&thumbfov=100",
+    "cid": "17054465848078296312",
+    "fid": "0x8804e2f2f32082cd:0xecada25494bce4f8",
+    "placeId": "ChIJzYIg8_LiBIgR-OS8lFSirew"
+}

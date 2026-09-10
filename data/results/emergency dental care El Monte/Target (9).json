@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "8043 Challis Rd, Brighton, MI 48116",
+    "latitude": 42.5452514,
+    "longitude": -83.7927392,
+    "rating": 4.2,
+    "ratingCount": 624,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/brighton/922",
+    "phoneNumber": "(810) 229-0038",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkd7MdI4dbkAci6ISEzCoLkveBwT6gJZvdVhbTbQhfG2WFTw8H01H1aEJSoSXAR7y-KFYGqqAvoKUgVsPrrBaPAIx4H_Ud9aKe7x8FYCrOMqthueTtlii8AsHknDlM9jGGQByw",
+    "cid": "10990376067733879445",
+    "fid": "0x8823456343153cad:0x9885a8cdd93b7a95",
+    "placeId": "ChIJrTwVQ2NFI4gRlXo72c2ohZg"
+}

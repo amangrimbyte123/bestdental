@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "5119 Sunset Blvd, Lexington, SC 29072",
+    "latitude": 34.0061479,
+    "longitude": -81.1938682,
+    "rating": 4.3,
+    "ratingCount": 661,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/lexington/2277",
+    "phoneNumber": "(803) 520-2858",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhlVNG2P2sjeVU_aAhrtlSf8_mEwpTKAwDBibs0-nBSZJHVJl07AuMql--nCyasbyyDo8bV3pln_ojNcvlu_unExW6m3UP3quTheCS0faqyJ7MqgZlVOiSJn-tE8eFeKz40ZE",
+    "cid": "12842786999445734100",
+    "fid": "0x88f8978fae41b2a1:0xb23abebb63f7c2d4",
+    "placeId": "ChIJobJBro-X-IgR1ML3Y7u-OrI"
+}

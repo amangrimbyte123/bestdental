@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "Pasadena Dental Care",
+    "address": "4302 Mountain Rd, Pasadena, MD 21122",
+    "latitude": 39.121902999999996,
+    "longitude": -76.5131668,
+    "rating": 4.4,
+    "ratingCount": 33,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.pasadenadental.biz/",
+    "phoneNumber": "(410) 437-5900",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Vd3ih6qNw1JY80ulRV_HWg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=37.988163&pitch=0&thumbfov=100",
+    "cid": "15705925146208060267",
+    "fid": "0x89b7fed010c88339:0xd9f6a7b4f89b436b",
+    "placeId": "ChIJOYPIEND-t4kRa0Ob-LSn9tk"
+}

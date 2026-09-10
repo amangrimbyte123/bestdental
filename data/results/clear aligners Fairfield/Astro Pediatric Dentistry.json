@@ -1,0 +1,36 @@
+{
+    "position": 14,
+    "title": "Astro Pediatric Dentistry",
+    "address": "437 US-46 #2, Fairfield, NJ 07004",
+    "latitude": 40.8844324,
+    "longitude": -74.2882819,
+    "rating": 5,
+    "ratingCount": 15,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist",
+        "Cosmetic dentist",
+        "Dentist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://astrodentalnj.com/",
+    "phoneNumber": "(973) 567-7774",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/238cf346-7ec3-4308-a9d8-78132b7020d6?rwg_token=AE37R_gnW4wDl07O36HkyXBBI3FeKr94Uqswl1uhHy0ti3_SMZ-2cU8gaDwiwipMWEw2l_vhqQZPRSmYvtget29CnNE5r6OIXGzJsMcYOU6xhsqHH4hmaOs%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlghQNBI-DQUU_s8Gnv2NYrmI_f7rM60qb_fSAgP67XcZnDz0k02f6JPnrQTJiW_iDSNkzXP8erw-Uqpr7cvExBa8XfbkCVOaYtJ1tjm5FZmmC8PhqHjOnS36B4nUw-tUTvIfHpVkOMwAO4",
+    "cid": "4364661070536793566",
+    "fid": "0x89c301d13f0d2203:0x3c92641e62525dde",
+    "placeId": "ChIJAyINP9EBw4kR3l1SYh5kkjw"
+}

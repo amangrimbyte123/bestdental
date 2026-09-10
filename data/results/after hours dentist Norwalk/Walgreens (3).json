@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walgreens",
+    "address": "54 West Ave, Norwalk, CT 06854",
+    "latitude": 41.1037493,
+    "longitude": -73.4201617,
+    "rating": 2.6,
+    "ratingCount": 92,
+    "type": "Drug store",
+    "types": [
+        "Drug store",
+        "Beauty supply store",
+        "Contact lenses supplier",
+        "Convenience store",
+        "Cosmetics store",
+        "Greeting card shop",
+        "Perfume store",
+        "Stationery store",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walgreens.com/locator/walgreens-54+west+ave-norwalk-ct-06854/id=10177",
+    "phoneNumber": "(203) 299-1215",
+    "description": "Drugstore chain with health & beauty aids, prescriptions & photo services, plus mini-mart basics.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlu2pbwOHRHvwE4pWJC_aXdOutUbnZBn4HnUupSa66gUz1OLTfjeG5hbVVu7jyY-L_7Rs6w-dkiQAnA8lKvW37KVYC-djjJv3pwu27MCDoRHgKC5tyVKZL2E6LB6xMHypEgRwos",
+    "cid": "4886205849847135388",
+    "fid": "0x89e81e7e4e3deb7f:0x43cf4a550b92fc9c",
+    "placeId": "ChIJf-s9Tn4e6IkRnPySC1VKz0M"
+}

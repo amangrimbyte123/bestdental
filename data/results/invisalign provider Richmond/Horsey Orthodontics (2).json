@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Horsey Orthodontics",
+    "address": "313 Schofield Dr, Midlothian, VA 23113",
+    "latitude": 37.5168333,
+    "longitude": -77.69516,
+    "rating": 4.9,
+    "ratingCount": 303,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://horseyorthodontics.com/",
+    "phoneNumber": "(804) 672-3030",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://horseyorthodontics.com/lp/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlKLzAimnkkv4GX8OA4rgR5v6ExtKxjuF-Tt9ITL7NksX7_2x2waf3mnCPCN3oxKw38s6cEoDFeCROWNlJZI4NHhrGCEz0Fz-jVcOoPut8nlr8g0DT1zTvZyhaFI7goUO4L8jY7",
+    "cid": "17263514405697253812",
+    "fid": "0x89b16e33c747ce17:0xef9452e2ce6c71b4",
+    "placeId": "ChIJF85HxzNusYkRtHFszuJSlO8"
+}

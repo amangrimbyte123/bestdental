@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "115 N Randall Rd, Batavia, IL 60510",
+    "latitude": 41.8523563,
+    "longitude": -88.342907,
+    "rating": 4,
+    "ratingCount": 421,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/batavia/839",
+    "phoneNumber": "(630) 406-8152",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1cZg4kKaajP4wpCU4dnDclcSPGpaUYwkszm5-PiUfU71NvR0d7T7Hc6T0lizJQLT2a4EynDF2A1GQmcd1bp-vaU9jsW7leqGh9r8OHfKlFolzkSPOg6DyirG59BAITmAXqcSC",
+    "cid": "1407503002162751208",
+    "fid": "0x880ee33e154c66dd:0x13887485f034e6e8",
+    "placeId": "ChIJ3WZMFT7jDogR6OY08IV0iBM"
+}

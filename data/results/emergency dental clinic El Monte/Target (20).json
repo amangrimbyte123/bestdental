@@ -1,0 +1,38 @@
+{
+    "position": 4,
+    "title": "Target",
+    "address": "1001 Cormier Rd, Green Bay, WI 54304",
+    "latitude": 44.490687799999996,
+    "longitude": -88.07144819999999,
+    "rating": 4.2,
+    "ratingCount": 660,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/green-bay-west/1247",
+    "phoneNumber": "(920) 499-0494",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmA2H52XeLOGZpfAnBqjAWr6Fc7xvuX5bJcWfFHrhRxKe2EUMys3_Fo88q5PvvxeasePsp19jeruu4rM0v2RTUSW1UEv0djdozCCJ1i49pjuWEooZ3LU0mIv7jh8wx2UVPLvXVXqw",
+    "cid": "10178719876525831037",
+    "fid": "0x8802fbc9e70d14e9:0x8d4213cc6c87b37d",
+    "placeId": "ChIJ6RQN58n7AogRfbOHbMwTQo0"
+}

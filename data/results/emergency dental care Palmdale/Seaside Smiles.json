@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Seaside Smiles",
+    "address": "6512A Deer Pointe Dr, Salisbury, MD 21804",
+    "latitude": 38.3720899,
+    "longitude": -75.5193446,
+    "rating": 4.2,
+    "ratingCount": 18,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.seasidesmilesmd.com/",
+    "phoneNumber": "(410) 749-0009",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QFuBbATE4ulQGgbmWxQTbg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=263.8281&pitch=0&thumbfov=100",
+    "cid": "11387280862694759663",
+    "fid": "0x89b91cd6e7e5ce49:0x9e07bf9cba865cef",
+    "placeId": "ChIJSc7l59YcuYkR71yGupy_B54"
+}

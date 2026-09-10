@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Alexandra Byrne DMD",
+    "address": "5 Eversley Ave #101, Norwalk, CT 06851",
+    "latitude": 41.111408499999996,
+    "longitude": -73.4064598,
+    "rating": 5,
+    "ratingCount": 9,
+    "type": "Endodontist",
+    "types": [
+        "Endodontist",
+        "Dentist"
+    ],
+    "phoneNumber": "(203) 803-1849",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–1 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TvSc7uYEbLw7lXJddqGTrA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=236.12056&pitch=0&thumbfov=100",
+    "cid": "11535978551957283378",
+    "fid": "0x89e81c2f7cdb594f:0xa018075f6df06232",
+    "placeId": "ChIJT1nbfC8c6IkRMmLwbV8HGKA"
+}

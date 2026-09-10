@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Humber Valley Dental Clinic",
+    "address": "19-21 West St, Corner Brook, NL A2H 2Y6, Canada",
+    "latitude": 48.952512899999995,
+    "longitude": -57.943771399999996,
+    "rating": 3.9,
+    "ratingCount": 31,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.facebook.com/Humber-Valley-Dental-Clinic-425403037853871/",
+    "phoneNumber": "+1 709-639-9591",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=QZAYXG9yFeJd_hRVL1yTdw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=74.335526&pitch=0&thumbfov=100",
+    "cid": "13500653193404415020",
+    "fid": "0x410b92e8a0e3754f:0xbb5bf48cc49cfc2c",
+    "placeId": "ChIJT3XjoOiSC0ERLPycxIz0W7s"
+}

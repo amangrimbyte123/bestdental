@@ -1,0 +1,31 @@
+{
+    "position": 8,
+    "title": "Middle Village Dental Group",
+    "address": "74-07 Metropolitan Ave, Flushing, NY 11379",
+    "latitude": 40.713062,
+    "longitude": -73.877923,
+    "rating": 3.7,
+    "ratingCount": 114,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.middlevillagedentalgroup.com/",
+    "phoneNumber": "(718) 821-6464",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "12–7 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "9 AM–1 PM",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://middlevillagedentalgroup.com/appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlNOe8eckdC2Z2SRp-C4G6SeIsX1-JcHjfQRKlZZFW3m7pfgX4E_fj-BKxR-SHEn1wcPB1c9870RsPAYr-D-0NAKr-uw1N5oC5WclnwrwWifoWv_0xXFX422CFdWf3IcZJN4ZahMg",
+    "cid": "15044206336192653160",
+    "fid": "0x89c25e87aa661cb5:0xd0c7c1f48471a768",
+    "placeId": "ChIJtRxmqodewokRaKdxhPTBx9A"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Bell Dental",
+    "address": "5524 Bardstown Rd, Louisville, KY 40291",
+    "latitude": 38.1646801,
+    "longitude": -85.59937269999999,
+    "rating": 5,
+    "ratingCount": 463,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.belldentalky.com/",
+    "phoneNumber": "(502) 749-2355",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.belldentalky.com/appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4L0bP_rdZJGsqHUaK-oTlvm8PRB8MDndoRX6iZ_eGXvImHCuwRPA2TuzE-zcPzIBZnw0wdGcRrvDZSjZZpkxjmAg5y5oDhNyhWM1zq44JpbX5CqcXmE7zqSZvbKNVZhA6XRfc",
+    "cid": "4549932638037721450",
+    "fid": "0x8869a0a6dc6da7f9:0x3f249ba0b231c16a",
+    "placeId": "ChIJ-adt3KagaYgRasExsqCbJD8"
+}

@@ -1,0 +1,26 @@
+{
+    "position": 18,
+    "title": "John M Schmidt DMD",
+    "address": "1755 Oregon Pike Ste 102, Lancaster, PA 17601",
+    "latitude": 40.0722763,
+    "longitude": -76.29865869999999,
+    "rating": 4.6,
+    "ratingCount": 72,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(717) 569-9780",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "7261793602889030613",
+    "fid": "0x89c62368be61febf:0x64c712cea4679bd5",
+    "placeId": "ChIJv_5hvmgjxokR1ZtnpM4Sx2Q"
+}

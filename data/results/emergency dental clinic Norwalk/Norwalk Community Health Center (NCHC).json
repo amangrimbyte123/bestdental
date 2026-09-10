@@ -1,0 +1,36 @@
+{
+    "position": 12,
+    "title": "Norwalk Community Health Center (NCHC)",
+    "address": "120 Connecticut Ave, Norwalk, CT 06854",
+    "latitude": 41.105937,
+    "longitude": -73.42812719999999,
+    "rating": 3.2,
+    "ratingCount": 261,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Foot care",
+        "Obstetrician-gynecologist",
+        "Doctor",
+        "Mental health clinic",
+        "Pediatric clinic",
+        "Pediatrician",
+        "Podiatrist",
+        "Psychiatrist"
+    ],
+    "website": "https://www.norwalkchc.org/",
+    "phoneNumber": "(203) 851-1000",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlEq5hrBtEijuGQLBqyQci5dW9rAcAJTdyZHEoUeLYYl0sk9ukIhGbdrQ3WTySFqk9VIoatZONG5fUbSCmBjGvkO0LIrAPEpW8WsMf-VxVEsSCNNHeSr5yyfvNfF5QRegewaqm4og",
+    "cid": "10455851206286844749",
+    "fid": "0x89e81e887b277aa3:0x911aa5464f11234d",
+    "placeId": "ChIJo3one4ge6IkRTSMRT0alGpE"
+}

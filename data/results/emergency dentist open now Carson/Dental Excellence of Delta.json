@@ -1,0 +1,34 @@
+{
+    "position": 7,
+    "title": "Dental Excellence of Delta",
+    "address": "101 Adrian St, Delta, OH 43515",
+    "latitude": 41.5740623,
+    "longitude": -84.0099334,
+    "rating": 4.9,
+    "ratingCount": 617,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.dentalexcellencedelta.com/",
+    "phoneNumber": "(567) 341-4348",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://dentalexcellencedelta.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaunCxIXCVwN0UFlnkz2LZ87rRyMDRekzoVKRADYbhVX3ZE5YD-9Eso0nOy5DidhQy9budO2ykr_9KVS-p64WvPNs_yddGUjmpvUv6iSt93U7yfB9nZiJ2MS0EWNSxGyDp4kTuurxcq_w",
+    "cid": "7635578761694332399",
+    "fid": "0x883c437b3c31bb5b:0x69f7066dc14ec5ef",
+    "placeId": "ChIJW7sxPHtDPIgR78VOwW0G92k"
+}

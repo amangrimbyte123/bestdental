@@ -1,0 +1,30 @@
+{
+    "position": 5,
+    "title": "CommunityHealth",
+    "address": "2611 W Chicago Ave, Chicago, IL 60622",
+    "latitude": 41.895548999999995,
+    "longitude": -87.6923228,
+    "rating": 4.3,
+    "ratingCount": 75,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Community health center",
+        "Doctor"
+    ],
+    "website": "http://www.communityhealth.org/",
+    "phoneNumber": "(773) 395-9900",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–7:30 PM",
+        "Thursday": "8:30 AM–2:30 PM, 4–5:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "8:30 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwf2RSbiFS0wxcDqfdPbETU0Jh0SouzbY2iy38ceLoxTxa3en9g5RgqCu-QiMNy2epxwScsmDVnHloSuJ8q4vGicDGlaIGqO7_Rr7VP9yIyHjHAXkqJdQD-pbfuxiqR1N4HtYmzQ",
+    "cid": "9995020030507601851",
+    "fid": "0x880e2d535c0910ab:0x8ab571c30951cfbb",
+    "placeId": "ChIJqxAJXFMtDogRu89RCcNxtYo"
+}

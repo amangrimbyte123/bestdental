@@ -1,0 +1,36 @@
+{
+    "position": 17,
+    "title": "The Dental Market",
+    "address": "3713 Benson Dr #102, Raleigh, NC 27609",
+    "latitude": 35.834121499999995,
+    "longitude": -78.6198728,
+    "rating": 5,
+    "ratingCount": 140,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.thedentalmarket.com/",
+    "phoneNumber": "(919) 855-8600",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/the-dental-market-nc/patient-details"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkshMlxXpiTS7zXkvcqyQsx3lx9X_RzlwYuVhEM2TWkKiPRxB0_NLMQmQEllMPWIU1ea_NPhcdJDD0alvBX4r9mR0i_Dp83dKVQjdhFzqgy2-XmuiCWkts45PgpXhIf2wtd7rY",
+    "cid": "17059458272997070131",
+    "fid": "0x89ac58e68b1c5fe1:0xecbf5eea1696d533",
+    "placeId": "ChIJ4V8ci-ZYrIkRM9WWFupev-w"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Dr. Sopanis D. Cho",
+    "address": "6202 Evanston Ave, Indianapolis, IN 46220",
+    "latitude": 39.8690558,
+    "longitude": -86.1272513,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.chofamilydentalcare.com/",
+    "phoneNumber": "(317) 251-0085",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dESQE7g3_YTiCpKiquMuvg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=248.23318&pitch=0&thumbfov=100",
+    "cid": "14774711301706165716",
+    "fid": "0x886b52511c2093f5:0xcd0a51a62d252dd4",
+    "placeId": "ChIJ9ZMgHFFSa4gR1C0lLaZRCs0"
+}

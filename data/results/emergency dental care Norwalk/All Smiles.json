@@ -1,0 +1,32 @@
+{
+    "position": 12,
+    "title": "All Smiles",
+    "address": "761 Main Ave Ste 111, Norwalk, CT 06850",
+    "latitude": 41.1598767,
+    "longitude": -73.4208021,
+    "rating": 4.9,
+    "ratingCount": 808,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.allsmilesct.com/",
+    "phoneNumber": "(203) 908-3170",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "7 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.certify.care/NADG?IsIframe=1&LocationId=D40C0C23-E036-4121-8E53-4DDDDDC7BCE8&FacilityId=0&rwg_token=AE37R_iUMJcK4k_jCDDgkOcvmTGCSA871If5Ee5EV_YY1boqo9LNbDL1_rKH1VSsrw_YsH28cFVT1I8O7kYdcku-Rthq_1fmew%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnOLJUYeXtDMQXZ8qV-eo_6iWtI8ueHKMHfBPoC0DJuh0yQboF6awtDIiajagEQANW5QYeqAWDdoTKgd1U39EC8eu_th4jJ0MCIeKwWK8uHIJFF054C87Cy2gBg3bdZdjN0NZxL",
+    "cid": "11131880356732401745",
+    "fid": "0x89e81d1dac1b9fff:0x9a7c6234892ef851",
+    "placeId": "ChIJ_58brB0d6IkRUfguiTRifJo"
+}

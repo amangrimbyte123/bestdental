@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "3221 W 86th St, Indianapolis, IN 46268",
+    "latitude": 39.9091239,
+    "longitude": -86.21661089999999,
+    "rating": 3.8,
+    "ratingCount": 4837,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1518-indianapolis-in/?veh=seo_loc",
+    "phoneNumber": "(317) 875-0273",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkBaD50uXncKvXFyoL_ZFj1niov6feoWucj0AtYPW17G3BM0EuVjvzecZay6_QMcAH-AMjN2rNKTEISx0CROjnZn8oyYfHzjuzgtJzWZN05UzePrCyxVnn8PPMCFSlx2m8KZngyjw",
+    "cid": "6211831345491847837",
+    "fid": "0x886b5528220e7233:0x5634dbb270adaa9d",
+    "placeId": "ChIJM3IOIihVa4gRnaqtcLLbNFY"
+}

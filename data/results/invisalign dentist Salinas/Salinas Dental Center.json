@@ -1,0 +1,30 @@
+{
+    "position": 1,
+    "title": "Salinas Dental Center",
+    "address": "1313 New York Ave, Union City, NJ 07087",
+    "latitude": 40.7604354,
+    "longitude": -74.0358795,
+    "rating": 5,
+    "ratingCount": 344,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://salinasdentalcenter.com/",
+    "phoneNumber": "(201) 223-5818",
+    "openingHours": {
+        "Tuesday": "10 AM–6 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "Closed",
+        "Friday": "10 AM–6 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnN1DPssFAroukREtWxa4X7YpL-o4REyRpUlZg5m_GM6SG31Jmc1-NnYQLST7BvTCQtglIsijWJTxE4zDvXqgukUjXK3_ZEvc-yN_YNCdmxkd6Y_zXcqq6GJDufr2B1OOx-kgkZPn1FuMRD",
+    "cid": "17708627749987190317",
+    "fid": "0x89c2577f2caaedc7:0xf5c1af1d419c862d",
+    "placeId": "ChIJx-2qLH9XwokRLYacQR2vwfU"
+}

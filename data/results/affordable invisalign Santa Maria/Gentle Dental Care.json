@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Gentle Dental Care",
+    "address": "900 Peachtree St NE Suite 100A, Atlanta, GA 30309",
+    "latitude": 33.779303299999995,
+    "longitude": -84.3845154,
+    "rating": 4.8,
+    "ratingCount": 918,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.atlgentledental.com/",
+    "phoneNumber": "(678) 448-4085",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.atlgentledental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdbggbtAARefhT5SkOkl2SZIH_eXhS1VkwzS0xSSK8Ci4Fm3yTLbAsX2nw67IVnJR6cam11kIWzeDJqnIveScwkr9fEnf7wakDfpPJs5s5T9fSZG_QTmEX7_WjMlseN0S_aAF9",
+    "cid": "8437718175520674694",
+    "fid": "0x88f5046840217d83:0x7518cbf9c6c45386",
+    "placeId": "ChIJg30hQGgE9YgRhlPExvnLGHU"
+}

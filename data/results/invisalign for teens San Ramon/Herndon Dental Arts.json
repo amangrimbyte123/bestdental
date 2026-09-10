@@ -1,0 +1,39 @@
+{
+    "position": 1,
+    "title": "Herndon Dental Arts",
+    "address": "12973 Highland Crossing Dr Suite B Second Floor, Herndon, VA 20171",
+    "latitude": 38.9493909,
+    "longitude": -77.395833,
+    "rating": 4.7,
+    "ratingCount": 539,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.hdasmiles.com/",
+    "phoneNumber": "(703) 953-3307",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "7 AM–8 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "7 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.hdasmiles.com/schedule-an-appointment",
+        "https://www.localmed.com/widgets/69014b03-2a21-4453-b4c5-9a494b17ba15/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlUf30lHSpBPIMOB_LZaaz32gtTRgTMy3Wrdm_lFhzKS3_q0Ix-txSmYG1mHJYulo3Smo69bH1p5XtRn3vcGiTZleSLfZZPeNpmLMGCUOtFXMmCm7aT77ToJWIcv38wWXOuaaef",
+    "cid": "16243944380068149100",
+    "fid": "0x89b647ebd9e7541d:0xe16e15597d2a376c",
+    "placeId": "ChIJHVTn2etHtokRbDcqfVkVbuE"
+}

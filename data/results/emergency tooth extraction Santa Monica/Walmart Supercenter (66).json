@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "899 Blanding Blvd, Orange Park, FL 32065",
+    "latitude": 30.137411999999998,
+    "longitude": -81.7686727,
+    "rating": 4,
+    "ratingCount": 5466,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1225-orange-park-fl/?veh=seo_loc",
+    "phoneNumber": "(904) 272-0036",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkCJIjwEM7NfYmSYydtG0e1hLTk5E3G2Ksu0r_GK6aEsRCLkqzQoMDo-tlmlD3_bm4DFlBQCrMz74Fm9z63sGVThedIMQfkEFtgkiWCGxh8nAuDFotTWSvjK8soInQuEpRXQb6N",
+    "cid": "11254388957754839813",
+    "fid": "0x88e5c47b67c1cedd:0x9c2f9f20f70e5305",
+    "placeId": "ChIJ3c7BZ3vE5YgRBVMO9yCfL5w"
+}

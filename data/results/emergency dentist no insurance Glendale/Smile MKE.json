@@ -1,0 +1,27 @@
+{
+    "position": 7,
+    "title": "Smile MKE",
+    "latitude": 46.423669,
+    "longitude": -129.9427086,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Service establishment"
+    ],
+    "website": "http://www.smilemke.com/",
+    "phoneNumber": "(414) 500-4050",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "cid": "5609126843983033458",
+    "fid": "0x88051a2afbf4ca39:0x4dd79f256bb77472",
+    "placeId": "ChIJOcr0-yoaBYgRcnS3ayWf100"
+}

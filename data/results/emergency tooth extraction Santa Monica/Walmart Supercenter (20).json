@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "1331 US-51, Ponchatoula, LA 70454",
+    "latitude": 30.443449299999997,
+    "longitude": -90.4533352,
+    "rating": 3.9,
+    "ratingCount": 3205,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4129-ponchatoula-la/?veh=seo_loc",
+    "phoneNumber": "(985) 467-8046",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkizcu3g3MoSUXuKqvYYi00_vkGknQxw-V-Wp6xPbJXGGleiXCLpbhh3SlkWfl2TiGmjU-aoZ7XBolUtmMTcYKEwXpF28dqXlnmaH2e_lzpdvmMNZYzQv5DMrkUEXpG1_7_jcJ0Gb9EN7o",
+    "cid": "2903484635498999508",
+    "fid": "0x86272352321229c9:0x284b3fe485b8eed4",
+    "placeId": "ChIJySkSMlIjJ4YR1O64heQ_Syg"
+}

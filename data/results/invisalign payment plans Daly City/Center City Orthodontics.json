@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "Center City Orthodontics",
+    "address": "1352 South St C3, Philadelphia, PA 19147",
+    "latitude": 39.9434422,
+    "longitude": -75.1649678,
+    "rating": 4.9,
+    "ratingCount": 315,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.centercityortho.com/",
+    "phoneNumber": "(215) 800-1495",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkv_tp02W-rYodAYqOHf1CpMQmGSaHGN92nKIPZMOb3TGpD7vOY8Bdt2EMconWhIcYSePenIeVqoriVtD0YqERzKpnCwKnLw3iiYuSDfsMnuZqI9R3O4tfu4iSX8Taz9S2Ofv2wg",
+    "cid": "11706541160926813261",
+    "fid": "0x89c6c62343b79541:0xa275fd2975881c4d",
+    "placeId": "ChIJQZW3QyPGxokRTRyIdSn9daI"
+}

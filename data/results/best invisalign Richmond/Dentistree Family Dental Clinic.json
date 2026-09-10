@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Dentistree Family Dental Clinic",
+    "address": "1303 Richmond Rd, Ottawa, ON K2B 7Y4, Canada",
+    "latitude": 45.368302299999996,
+    "longitude": -75.785544,
+    "rating": 4.7,
+    "ratingCount": 671,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.dentistree.ca/",
+    "phoneNumber": "+1 613-695-0318",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–8:30 PM"
+    },
+    "bookingLinks": [
+        "https://outlook.office365.com/owa/calendar/DentistreeFamilyDentalClinic@dentistree.ca/bookings/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkcBS226kFV4b6mqn9Kgf7X6IpmZHxIoqCg9ry6vhnMnnkwKvncVWBETF-rIODLUaFC50H8SvD26Ii4Oy-_ricMo6FXl4js-1eeH9w6weirkc3PC-5tcDs4sOrTNXgHpgUgkqD2",
+    "cid": "8656974454196209121",
+    "fid": "0x4cce012a597334cb:0x7823c06643ff05e1",
+    "placeId": "ChIJyzRzWSoBzkwR4QX_Q2bAI3g"
+}

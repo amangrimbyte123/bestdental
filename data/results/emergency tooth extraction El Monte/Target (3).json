@@ -1,0 +1,38 @@
+{
+    "position": 2,
+    "title": "Target",
+    "address": "6560 E State St, Rockford, IL 61108",
+    "latitude": 42.2703164,
+    "longitude": -88.988348,
+    "rating": 4.2,
+    "ratingCount": 942,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/rockford/810",
+    "phoneNumber": "(815) 227-9788",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8YusXDxtWKjQYRJ5IpLiYk2-a-fCjFf6AlSqnKI1fWL4Z9oJ_qbfxK5ikHiqwh2CHzHfvbUu5iBA9447wDZRzH0OvARepnGBQet6_gJdpfussvXuNrnQs9Kz3l-JOUsOzluby0LNK-rAW",
+    "cid": "3244617691276149016",
+    "fid": "0x8808b8fd3af96a91:0x2d07329978768118",
+    "placeId": "ChIJkWr5Ov24CIgRGIF2eJkyBy0"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 14,
+    "title": "NeighborHealth South End",
+    "address": "1601 Washington St, Boston, MA 02118",
+    "latitude": 42.3384005,
+    "longitude": -71.0748684,
+    "rating": 4.3,
+    "ratingCount": 476,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Community health center"
+    ],
+    "website": "http://www.neighborhealth.com/",
+    "phoneNumber": "(617) 425-2000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKWslIoxsYHv2_kB8t5sILD4aj61k0VPhj8GMRaWAVC4evXpHxlvzJC9lKOlNHOL3e685wFX27dnelYv5qHqBDYrUSceO42jt1V8DYLrHSc_lxx74qOTNrdqqqUjp3JIGEskRDug",
+    "cid": "6103517372648821202",
+    "fid": "0x89e37a15211b1065:0x54b40cb66d2891d2",
+    "placeId": "ChIJZRAbIRV644kR0pEobbYMtFQ"
+}

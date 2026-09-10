@@ -1,0 +1,30 @@
+{
+    "position": 8,
+    "title": "Whip Mix Corporation",
+    "address": "361 Farmington Ave, Louisville, KY 40209",
+    "latitude": 38.200542,
+    "longitude": -85.7540684,
+    "rating": 4,
+    "ratingCount": 5,
+    "type": "Corporate office",
+    "types": [
+        "Corporate office",
+        "Dental supply store",
+        "Manufacturer"
+    ],
+    "website": "https://whipmix.com/",
+    "phoneNumber": "(502) 637-1451",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnt9gMIENoyrrIfBmyjuR8ejcyo9-ShCTtOUA_kvayhNWrORMmHhMKDxa1GluZ9csTgFIxSImVvM12ZB0bVHZWDzDsRyhE7WdACTb5SQyUiBL_j9GawOmXiW0DNDOKHzWQHGv0wjA",
+    "cid": "8792765114480493569",
+    "fid": "0x88690d773365f119:0x7a062d491a0e8401",
+    "placeId": "ChIJGfFlM3cNaYgRAYQOGkktBno"
+}

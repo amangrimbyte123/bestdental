@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Dentistry.Calm",
+    "address": "25721 Goddard Rd, Taylor, MI 48180",
+    "latitude": 42.2256655,
+    "longitude": -83.2875282,
+    "rating": 4.9,
+    "ratingCount": 366,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://thisismydentist.com/",
+    "phoneNumber": "(734) 946-7700",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrm4GvbTI0bNpNdR6PRqlgtw4gofGm21qZf_ItthW-GhiDmCanbJJor0p_BpobUZxJFIFoAqMk1Xlv6ssOtVcMdmolW6RklEF5kOPATB4c19jr9jAlBvaIGzkjqTuhEiu0q4oP7Q",
+    "cid": "2967044035972593660",
+    "fid": "0x883b485a2212d3e1:0x292d0ed4a51677fc",
+    "placeId": "ChIJ4dMSIlpIO4gR_HcWpdQOLSk"
+}

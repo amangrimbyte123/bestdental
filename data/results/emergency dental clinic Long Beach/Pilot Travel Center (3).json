@@ -1,0 +1,33 @@
+{
+    "position": 10,
+    "title": "Pilot Travel Center",
+    "address": "2015 W Lucas St, Florence, SC 29501",
+    "latitude": 34.232561,
+    "longitude": -79.8024028,
+    "rating": 3.9,
+    "ratingCount": 3892,
+    "type": "Truck stop",
+    "types": [
+        "Truck stop",
+        "Convenience store",
+        "Gas station"
+    ],
+    "website": "https://locations.pilotflyingj.com/us/sc/florence/2015-w-lucas-st",
+    "phoneNumber": "(843) 662-2646",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://pilotcompany.com/park"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsG8S8UDCGEg4KO-Z_nJjG2eMdY4yD6_imu7VlqvyhywfBLJyyIH4Savg2DUtWHJI2qYxiP0hH9ccYluU54QA3h1mqx8-RPuPVtIVL_iz8k_Eb-uhSMDweMCh7U6E6Cnrcjttq",
+    "cid": "437593508815382557",
+    "fid": "0x885566445cca6063:0x612a4fa50f5281d",
+    "placeId": "ChIJY2DKXERmVYgRHSj1UPqkEgY"
+}

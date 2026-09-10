@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Dental Clinic 3D",
+    "address": "Edificio paseo plaza, Cdad. de Guatemala 01010, Guatemala",
+    "latitude": 14.6004185,
+    "longitude": -90.5136969,
+    "rating": 4.8,
+    "ratingCount": 63,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.dentalclinic3d.com/",
+    "phoneNumber": "+502 2334 1643",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://agendamiento.softwaredentalink.com/agendas/online/f25d7af5f4d420c203ded6e40eacd3a59eda90bd"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWliT6WryzodTv5dOPPhAie9GV2nTzQ2zLtaS_7d3O80rA9eImxeX34ijKo63MhuTztdeWMeNgPjQ1dkWLu7JwmtYuEWYV71GHHb1NT0Z4w57DHeov4xym4h0xIv2Yg3tA98bDt9",
+    "cid": "17255089385119776563",
+    "fid": "0x8589a3cf792dd80f:0xef76645fd7ad7f33",
+    "placeId": "ChIJD9gtec-jiYURM3-t119kdu8"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 14,
+    "title": "Garden City Hospital",
+    "address": "6245 Inkster Rd, Garden City, MI 48135",
+    "latitude": 42.332088899999995,
+    "longitude": -83.3142787,
+    "rating": 3.8,
+    "ratingCount": 2455,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Child psychologist",
+        "Counselor",
+        "Emergency care physician",
+        "Obstetrician-gynecologist",
+        "Hospital",
+        "Hospital department",
+        "Internist",
+        "Nutritionist",
+        "Psychologist"
+    ],
+    "website": "https://www.gch.org/?utm_source=GMBlisting&utm_medium=Organic&utm_campaign=GMBWebsite",
+    "phoneNumber": "(734) 458-3300",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://er-scheduling.gch.org/en?utm_source=google&utm_medium=organic&utm_campaign=ftc-gbp-garden-city&utm_content=appointment-link"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8VvQ9EhipHN46mFiuK2G1gsUwHXPj_WckNfV49j2N8YQPavNMNXNwrxddyOkO4jmSkVjzh-Ga5719WMJT0O3Cl6wE5AV6PWWWBGM8SxJRxVDdyTbH_oVPwQHFbURqz9W6vg8r",
+    "cid": "8783452709890339733",
+    "fid": "0x883b4b14a5279577:0x79e517b3f274b395",
+    "placeId": "ChIJd5UnpRRLO4gRlbN08rMX5Xk"
+}

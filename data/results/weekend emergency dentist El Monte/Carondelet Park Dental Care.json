@@ -1,0 +1,31 @@
+{
+    "position": 2,
+    "title": "Carondelet Park Dental Care",
+    "address": "4181 Loughborough Ave, St. Louis, MO 63116",
+    "latitude": 38.5661255,
+    "longitude": -90.2767229,
+    "rating": 4.8,
+    "ratingCount": 415,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.carondeletparkdental.com/",
+    "phoneNumber": "(314) 832-2628",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8:30 AM–3:30 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.carondeletparkdental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_mWctwIuhX2CJlMe9JLg0NINjv295bilUU_OhaViAqBtCOm6L19Ic9Vu9LbPK2muip1_Azq0zM7IerEkYKXJAeaOf60EKZ9a9mH_nR_7DQtYe-5ThibVyvUVT7fHtTy3lztLeko2vKWVT",
+    "cid": "16742757319607362733",
+    "fid": "0x87d8b675cd336f1d:0xe85a391343c4a4ad",
+    "placeId": "ChIJHW8zzXW22IcRraTEQxM5Wug"
+}

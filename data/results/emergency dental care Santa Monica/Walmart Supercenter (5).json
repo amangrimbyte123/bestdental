@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "10735 Pendleton Pike, Indianapolis, IN 46236",
+    "latitude": 39.858205999999996,
+    "longitude": -85.97593239999999,
+    "rating": 3.7,
+    "ratingCount": 6500,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3529-indianapolis-in/?veh=seo_loc",
+    "phoneNumber": "(317) 823-1054",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkdNOYwLWol4e6aPTJ2iiOOb98Zs2i80QO3R-XzaDcXPzPif4ZcuPoM5VGWQSk5t8ubDdizUfh6orja8XZkZfzuU3wqo48aAypTsegEWs8L5gPQEjHt9-feNs56yTIrlFFkqfXR1A",
+    "cid": "727593259209608020",
+    "fid": "0x886b4bb1e7549e6b:0xa18ee36dc284b54",
+    "placeId": "ChIJa55U57FLa4gRVEso3DbuGAo"
+}

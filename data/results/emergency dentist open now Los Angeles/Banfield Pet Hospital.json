@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "Banfield Pet Hospital",
+    "address": "1640 New Brighton Blvd, Minneapolis, MN 55413",
+    "latitude": 45.0048344,
+    "longitude": -93.23036689999999,
+    "rating": 4.1,
+    "ratingCount": 244,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital"
+    ],
+    "website": "https://www.banfield.com/locations/veterinarians/mn/minneapolis/qua?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local",
+    "phoneNumber": "(612) 789-2337",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–6 PM",
+        "Saturday": "8 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.banfield.com/visit-information/schedule-appointment/guest?hospitalId=589?utm_source=yext&utm_medium=yext&utm_campaign=yext&cid=yext_local"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuIW14SUIHgkVbj6M3hGNaZTDgQ3pYPqLrwCxvu9miHXjL84dUWQAdHHBLhvljyBK76cIjhoUkSDotsNVc74N9K0v5jQiLqZwNzBSEMIeh5u7bJ34NT5aUu6hoRbywGEDNlLT01s6olrk",
+    "cid": "11735089805102193979",
+    "fid": "0x52b32db3dbd1415b:0xa2db6a00a86c9d3b",
+    "placeId": "ChIJW0HR27Mts1IRO51sqABq26I"
+}

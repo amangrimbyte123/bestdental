@@ -1,0 +1,33 @@
+{
+    "position": 16,
+    "title": "Avin Dental Care",
+    "address": "19366 Diamond Lake Dr, Leesburg, VA 20176",
+    "latitude": 39.081108799999996,
+    "longitude": -77.49357669999999,
+    "rating": 4.9,
+    "ratingCount": 217,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Sleep clinic"
+    ],
+    "website": "https://www.avindentalcare.com/",
+    "phoneNumber": "(703) 687-3255",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://avindentalcare.com/contact-us/",
+        "https://txt.care/MfsPkfN"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlOUbzeg5Ak5XPe3ocd8NJGCSAlEcHOOOb2qVMPWutZ8esoUYZGe5ILi50TBq-Z7ubao5n9dQtS98aPJqd0AlC7Lwnze_ENt9OAkNAbnw000MBxgUxwoAV_qmpUnxccjqsdmQ_r",
+    "cid": "17482912246575049404",
+    "fid": "0x89b6377cdf9d0cbb:0xf29fc80f506eaabc",
+    "placeId": "ChIJuwyd33w3tokRvKpuUA_In_I"
+}

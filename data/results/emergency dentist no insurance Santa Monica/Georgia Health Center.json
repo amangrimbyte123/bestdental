@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Georgia Health Center",
+    "address": "4178 Highbridge Rd, Fairfax, VT 05454",
+    "latitude": 44.691857399999996,
+    "longitude": -73.1018057,
+    "rating": 3,
+    "ratingCount": 29,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Community health center"
+    ],
+    "website": "http://www.notchvt.org/",
+    "phoneNumber": "(802) 528-2600",
+    "openingHours": {
+        "Tuesday": "7:45 AM–5 PM",
+        "Wednesday": "7:45 AM–5 PM",
+        "Thursday": "7:45 AM–5 PM",
+        "Friday": "7:45 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:45 AM–5 PM"
+    },
+    "cid": "17854487099366247027",
+    "fid": "0x4cca0dbc2585be09:0xf7c7e16b74850a73",
+    "placeId": "ChIJCb6FJbwNykwRcwqFdGvhx_c"
+}

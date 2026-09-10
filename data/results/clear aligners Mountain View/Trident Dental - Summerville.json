@@ -1,0 +1,39 @@
+{
+    "position": 16,
+    "title": "Trident Dental - Summerville",
+    "address": "604-A Nexton Square Dr, Summerville, SC 29486",
+    "latitude": 33.0415227,
+    "longitude": -80.1413008,
+    "rating": 4.9,
+    "ratingCount": 678,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://trident.dental/summerville/",
+    "phoneNumber": "(843) 701-9348",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame/trident?location_id=7369&rwg_token=AE37R_hmIyH6_7tSsdq2krgslQF2V7T-5dTcFTFtU_jmVU__BujTRQhwVawvaKj8I1EPhEwoV6j3xgn24AVCczd3YpxeQlxhQw3jT3SKgzGTLOQMU0Xg_WQ%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgDFiNExcY3E5MWFIhu7r6DgKimvTynY8V4fN3EB5XthAuAa8k5cywBJfHvnG9nKKSTxBdjNDJXfooDs-HQrBAhvU3GINTX7-t3Y_geFZRSyVWXa-lxY6Ys_hlEZBBxQ4GML5e",
+    "cid": "2803638567617604957",
+    "fid": "0x88fe8ab4c2d4fc89:0x26e8866c456ead5d",
+    "placeId": "ChIJifzUwrSK_ogRXa1uRWyG6CY"
+}

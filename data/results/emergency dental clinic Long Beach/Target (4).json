@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "564 Massachusetts Ave, Cambridge, MA 02139",
+    "latitude": 42.3644478,
+    "longitude": -71.10260439999999,
+    "rating": 3.7,
+    "ratingCount": 422,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/cambridge-central-square/3222",
+    "phoneNumber": "(617) 914-8262",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWneqfmu895EYwyNPwupVUYDEReMW7b8gkBITBcfeVmTyytR-nnXwvjbe4qfcGW8REry4RfCcBZF-6CQ4i0s177E16plsycMV-iFuiPJJ1u6Mb-gXD645AVZTerdEmxIpxW44IXg",
+    "cid": "11272553124897057925",
+    "fid": "0x89e3775407b50383:0x9c702757b1356c85",
+    "placeId": "ChIJgwO1B1R344kRhWw1sVcncJw"
+}

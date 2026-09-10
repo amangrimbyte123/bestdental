@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Angels of Assisi",
+    "address": "725 Franklin Rd SW, Roanoke, VA 24011",
+    "latitude": 37.2670421,
+    "longitude": -79.9465396,
+    "rating": 4.3,
+    "ratingCount": 1814,
+    "type": "Animal shelter",
+    "types": [
+        "Animal shelter",
+        "Animal hospital",
+        "Animal protection organization",
+        "Animal rescue service",
+        "Veterinarian"
+    ],
+    "website": "http://www.angelsofassisi.org/",
+    "phoneNumber": "(540) 344-8707",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–6 PM",
+        "Saturday": "8:30 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmHsBSu86BrnGlM9pNlYyTEKLJ2hlHz6fhm2Chh9xVjZuTatFPEV-oSU0EH48mmKd1Nq95nzbQxotXc6dNrKAxlsCJbJ4IB3Wdf5tGM3VahZbHiYbQJDuDWbZ8YHli8SOpK8wca",
+    "cid": "15880103290504079101",
+    "fid": "0x884d0db9055405f1:0xdc6175ce6b01e6fd",
+    "placeId": "ChIJ8QVUBbkNTYgR_eYBa851Ydw"
+}

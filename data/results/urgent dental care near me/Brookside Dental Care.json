@@ -1,0 +1,33 @@
+{
+    "position": 6,
+    "title": "Brookside Dental Care",
+    "address": "979 Brookside Rd, Allentown, PA 18106",
+    "latitude": 40.563753899999995,
+    "longitude": -75.55293879999999,
+    "rating": 4.9,
+    "ratingCount": 1524,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://brooksidesmiles.com/",
+    "phoneNumber": "(610) 686-9221",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://brooksidesmiles.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrt-zdNe97enao5FCVPFgqmF04cJ1i7wEYzeGCFhkX_JtxtRRRLxU_ctQmAQsHbMG078O6UNNsNwOvYa9wQhP39GMx0tvtpqfAUdumcyNWGmH-7RMMwudM6-XWWywxbA5LqYac",
+    "cid": "17439363474661841472",
+    "fid": "0x89c4305dc66fbe0b:0xf20510aeb8241a40",
+    "placeId": "ChIJC75vxl0wxIkRQBokuK4QBfI"
+}

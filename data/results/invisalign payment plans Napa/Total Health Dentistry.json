@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Total Health Dentistry",
+    "address": "524 Washington St, Huntingdon, PA 16652",
+    "latitude": 40.485788,
+    "longitude": -78.0128369,
+    "rating": 4.9,
+    "ratingCount": 148,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.totalhealthdentist.net/",
+    "phoneNumber": "(814) 643-9414",
+    "openingHours": {
+        "Tuesday": "9:30 AM–5 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.totalhealthdentist.net/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmk9EUe1m5ZTO9lxcGIkeD8un2amNnvVBAImVMCuWZG8PWtel6IuDzcMmZxvxLkQqnlwITqB1Zi5rVMLKm_08bB_AsSWSLFniLkYy-rnacVKUp3OucO2rnNOVOgOzfQHeX_Znbo",
+    "cid": "13259615767454585629",
+    "fid": "0x89cbe35099e03e57:0xb8039e49bd4c931d",
+    "placeId": "ChIJVz7gmVDjy4kRHZNMvUmeA7g"
+}

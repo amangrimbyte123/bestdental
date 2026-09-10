@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Dr. Ann V. Arthur, MD",
+    "address": "32 Union Sq E 7th Floor, New York, NY 10003",
+    "latitude": 40.7354868,
+    "longitude": -73.9892065,
+    "rating": 3.4,
+    "ratingCount": 32,
+    "type": "Pediatric ophthalmologist",
+    "types": [
+        "Pediatric ophthalmologist"
+    ],
+    "website": "http://www.usqec.com/",
+    "phoneNumber": "(212) 844-2020",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=UF5u-IqnvYcGLYZBkU1auw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=120.15515&pitch=0&thumbfov=100",
+    "cid": "1478064168875780769",
+    "fid": "0x89c25badd61705c7:0x14832387cd12eaa1",
+    "placeId": "ChIJxwUX1q1bwokRoeoSzYcjgxQ"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "MaineHealth Mid Coast Hospital",
+    "address": "123 Medical Center Dr, Brunswick, ME 04011",
+    "latitude": 43.9056576,
+    "longitude": -69.891099,
+    "rating": 3.1,
+    "ratingCount": 240,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Emergency room",
+        "Hospital",
+        "Medical diagnostic imaging center",
+        "Medical laboratory",
+        "MRI center"
+    ],
+    "website": "https://www.mainehealth.org/Mid-Coast-Hospital",
+    "phoneNumber": "(207) 373-6000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR7Z35H5n84XuKZ0wEAsV1vbfS-YIwGN3oYonm12Je2HtEL8QDBOBWKVij1lGGJWfLCMNZF7GsQcJEBA-Idl1OOIFLVVUeYueYdtk7XMaJWzKZtRFiSuvAxVmoYN6fznOThMG5",
+    "cid": "2108095898018771538",
+    "fid": "0x4cad868468abf643:0x1d41760cd1ddf252",
+    "placeId": "ChIJQ_araISGrUwRUvLd0Qx2QR0"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 5,
+    "title": "Park Avenue Smiles",
+    "address": "1177 Post Rd #2a, Fairfield, CT 06824",
+    "latitude": 41.1437309,
+    "longitude": -73.25360959999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(203) 374-9007",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–12 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JKLu8MqHdmPjsMcV9T9sOQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=234.6229&pitch=0&thumbfov=100",
+    "cid": "15933563247006588310",
+    "fid": "0x89e80ee2e08a3277:0xdd1f635a800c1d96",
+    "placeId": "ChIJdzKK4OIO6IkRlh0MgFpjH90"
+}

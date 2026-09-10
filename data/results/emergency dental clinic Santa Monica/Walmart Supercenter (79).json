@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "508 Nw Bypass 72, Greenwood, SC 29649",
+    "latitude": 34.207829499999995,
+    "longitude": -82.1920098,
+    "rating": 3.9,
+    "ratingCount": 4044,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1382-greenwood-sc/?veh=seo_loc",
+    "phoneNumber": "(864) 229-2232",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn_8nNo_bkJ7ylL0hggJe_8I2Cf_D4gf3oll-G2CyyECsSne3v_3bAXy3RCf3l5MO-xw5e78ZAYXLXe3LjjJ4cxRjdk18NuqZdjpB9mLFJ5nVp17F0ohepneOl0unNcNVcbqIIc",
+    "cid": "6966959884744251126",
+    "fid": "0x88f801b72728e53f:0x60af9d1a4693d6f6",
+    "placeId": "ChIJP-UoJ7cB-IgR9taTRhqdr2A"
+}

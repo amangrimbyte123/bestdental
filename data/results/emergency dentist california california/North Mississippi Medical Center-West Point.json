@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "North Mississippi Medical Center-West Point",
+    "address": "150 Medical Center Dr, West Point, MS 39773",
+    "latitude": 33.6194894,
+    "longitude": -88.66239259999999,
+    "rating": 3.8,
+    "ratingCount": 82,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Medical Center",
+        "Hospital",
+        "Medical clinic"
+    ],
+    "website": "https://www.nmhs.net/Locations/North-Mississippi-Medical-Center-West-Point",
+    "phoneNumber": "(662) 495-2300",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkO_-uWO_RSLJCHN9S7yL7rPChv9UGxVP7cJLNr4IhTshwjiEDeUqCAzGa_G1AScQeVAWx2PrtUbIeZHgNOqhpemisC16uxAJXBjxeJPjjnDXtR1o9YOlgeED145fh4M9RxvBJy",
+    "cid": "13456924822402346335",
+    "fid": "0x8886d0259d043e4f:0xbac099d4006dad5f",
+    "placeId": "ChIJTz4EnSXQhogRX61tANSZwLo"
+}

@@ -1,0 +1,30 @@
+{
+    "position": 10,
+    "title": "Kroger",
+    "address": "200 Gallatin Pike S, Madison, TN 37115",
+    "latitude": 36.2617936,
+    "longitude": -86.7140982,
+    "rating": 3.7,
+    "ratingCount": 936,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/tn/madison/old-hickory-sc/026/00514?cid=loc_02600514_gmb",
+    "phoneNumber": "(615) 865-7956",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmyU4lS9D2y55F8g308ycvqvqwYCY1KbU2sGutUD4gtdlJfWDmG23284-ZBriYLDH9Eh9KOtsBdYcor8Mnpcv-az-rJeHS6RcaXEwhriUo9a0Qe6T2YReif1A5f5-ZyLmj5O6mszQ",
+    "cid": "2100937389763605545",
+    "fid": "0x886442e2a0b9d061:0x1d28076cbc323429",
+    "placeId": "ChIJYdC5oOJCZIgRKTQyvGwHKB0"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1681 Eatonton Rd, Madison, GA 30650",
+    "latitude": 33.566127,
+    "longitude": -83.4798579,
+    "rating": 4,
+    "ratingCount": 2475,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1363-madison-ga/?veh=seo_loc",
+    "phoneNumber": "(706) 342-9988",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmG6b-645BWh65crXfdgZF3N4nE3tpR7I1dh3tZCOS9m9PW6cCnGMM7N4J1vywM-tY7GoFZCTUk-2mxIFBO9e-ErdMsAoXyCwU1y9HlbKiyTuXdHtUel_aU-5ln08vCpIg3WWc",
+    "cid": "13650468113461769386",
+    "fid": "0x88f686eed4021cb1:0xbd70346d08af74aa",
+    "placeId": "ChIJsRwC1O6G9ogRqnSvCG00cL0"
+}

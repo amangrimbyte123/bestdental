@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "DG Market",
+    "address": "4120 Chattanooga Valley Rd R, Flintstone, GA 30725",
+    "latitude": 34.9247061,
+    "longitude": -85.3497191,
+    "rating": 4.2,
+    "ratingCount": 508,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Convenience store",
+        "Dollar store",
+        "Drug store",
+        "Gift shop",
+        "Party store",
+        "Produce market",
+        "Toy store"
+    ],
+    "website": "https://www.dollargeneral.com/store-directory/ga/flintstone/8202",
+    "phoneNumber": "(762) 887-4012",
+    "description": "Bargain retail chain selling a range of household goods, groceries, beauty products & more.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnSyXcNoPG9pnROB_1Pp0xxYlqg1EgXVqJMSGn6dn3fDTc7xoYDY3-0du2tLxb5mWwE929eAgCPXD-42eq1gcRj3sn5WZtwVVyGeLYttWFbDP3QhyYlneAGc9QA78R5mxqpif59KTuGdOj3",
+    "cid": "11859095582562461605",
+    "fid": "0x88604366db683735:0xa493f899a40a27a5",
+    "placeId": "ChIJNTdo22ZDYIgRpScKpJn4k6Q"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Dr Grace Cholakian",
+    "address": "420 N Broadway, Jericho, NY 11753",
+    "latitude": 40.7880827,
+    "longitude": -73.53598079999999,
+    "rating": 4.6,
+    "ratingCount": 45,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(516) 433-1333",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "10 AM–1 PM",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkdGUJtnYaeGv4g2R0RmIaD5cRFnEIlN97wzBlBEVMQr99hrF2Oxq9UZucNrBTTdbzF-5hCmCY5dpWh6UhSHF9tQAMnxJ08pZtyRZ0Gzic1ltzgrlGkwVRXAFdvSLUXDr7o8g",
+    "cid": "11321734545254993352",
+    "fid": "0x89c2813fdfa86d53:0x9d1ee19573314dc8",
+    "placeId": "ChIJU22o3z-BwokRyE0xc5XhHp0"
+}

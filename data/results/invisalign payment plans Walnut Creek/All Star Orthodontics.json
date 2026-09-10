@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "All Star Orthodontics",
+    "address": "2212 John Rolfe Pkwy, Henrico, VA 23233",
+    "latitude": 37.6222305,
+    "longitude": -77.6256501,
+    "rating": 5,
+    "ratingCount": 1140,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.asosmiles.com/",
+    "phoneNumber": "(804) 419-6788",
+    "openingHours": {
+        "Tuesday": "9:30 AM–6 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "9:30 AM–6 PM",
+        "Friday": "8:30 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://forms.formlync.com/allstar/register"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqwf6FevmGPsEPxC_S0EQu2kVp8D52khjHaPnvKqHWAIjucvNiHkmbdXvOr-7dmyAmuWK_08dhf1trna9KaMI1E02Va8Py2qgKiYdWrjGHZEEzvXGXqG9R1wXSM2ioyRGPX70b",
+    "cid": "5171765942826662717",
+    "fid": "0x89b16a4b44dd20c9:0x47c5cdb94ba57b3d",
+    "placeId": "ChIJySDdREtqsYkRPXulS7nNxUc"
+}

@@ -1,0 +1,33 @@
+{
+    "position": 13,
+    "title": "Nova Dental Partners",
+    "address": "225 Reinekers Ln Ste GR2, Alexandria, VA 22314",
+    "latitude": 38.8053465,
+    "longitude": -77.0602349,
+    "rating": 4.9,
+    "ratingCount": 329,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.novadentalpartners.com/",
+    "phoneNumber": "(703) 548-6100",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/e7974e1b-45aa-434c-94a5-6a9de0078567/",
+        "https://www.novadentalpartners.com/appointment-request",
+        "https://schedule.jarvisanalytics.com/frame/k-street-dental?location_id=9688&rwg_token=AE37R_i3fhCBIJ7v7brWEMVDc_cSHAyMjZslCkdocZSzawe28vEafdWm2xzvEm95XzMzCWoNUvytProPo1IQx98QMzjI5DI5Q_9k3dL3hE58OfwEdBn4N9k%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnVAYnk6VfYsNuMoa1J-LiXpIPoRJ8WhymnyqVLURZyp9O88WZtVPaRm0dfST_vUH-TdC9h3NRXTMlhPF_jiJK0pHQ5gihR_4g5KQmamC5nI8h67Ibdi846EKTeCOaHRxIT__uT5r7Yc4en",
+    "cid": "15189754607582052248",
+    "fid": "0x89b7b1aa68c12d2f:0xd2ccd9563a47ff98",
+    "placeId": "ChIJLy3BaKqxt4kRmP9HOlbZzNI"
+}

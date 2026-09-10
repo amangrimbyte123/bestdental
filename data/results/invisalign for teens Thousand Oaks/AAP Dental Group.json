@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "AAP Dental Group",
+    "address": "5037 N Harlem Ave, Chicago, IL 60656",
+    "latitude": 41.9730158,
+    "longitude": -87.80678689999999,
+    "rating": 4.9,
+    "ratingCount": 270,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "http://www.aapdental.com/",
+    "phoneNumber": "(773) 763-3600",
+    "openingHours": {
+        "Tuesday": "9 AM–6:30 PM",
+        "Wednesday": "9:30 AM–6 PM",
+        "Thursday": "9:30 AM–6:30 PM",
+        "Friday": "9:30 AM–6:30 PM",
+        "Saturday": "8:30 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JH59T5X82VgoHt9T649wWg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=63.895702&pitch=0&thumbfov=100",
+    "cid": "3055778839793312037",
+    "fid": "0x880fcbd0b39c153b:0x2a684eaa22092125",
+    "placeId": "ChIJOxWcs9DLD4gRJSEJIqpOaCo"
+}

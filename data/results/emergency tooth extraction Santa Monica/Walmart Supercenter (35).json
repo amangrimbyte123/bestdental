@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "401 River Road, East Peoria, IL 61611",
+    "latitude": 40.683633199999996,
+    "longitude": -89.5848504,
+    "rating": 3.7,
+    "ratingCount": 5365,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1028-east-peoria-il/?veh=seo_loc",
+    "phoneNumber": "(309) 694-0513",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlt1EdnokIg1sPzJdGhuza7Ks0ksKcnElLXL0SAuTHRl2xy7edXrXEphVzHf3QvP_Z9VFfX24g8j2kYuUoohsMqZ6tRdCYKm1W0UoBLnFzZ5fEdQ7zllAY5mrKslol4Xuhci-OOb4koAIrW",
+    "cid": "16657207164431649616",
+    "fid": "0x880a59a82c8a813f:0xe72a49a9920a4b50",
+    "placeId": "ChIJP4GKLKhZCogRUEsKkqlJKuc"
+}

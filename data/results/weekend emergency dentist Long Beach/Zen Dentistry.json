@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Zen Dentistry",
+    "address": "104-20 Queens Blvd #1G, Forest Hills, NY 11375",
+    "latitude": 40.7240354,
+    "longitude": -73.85008719999999,
+    "rating": 4.9,
+    "ratingCount": 708,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.zendentistrynyc.com/queens/",
+    "phoneNumber": "(718) 896-0505",
+    "openingHours": {
+        "Tuesday": "8:30 AM–7:30 PM",
+        "Wednesday": "8:30 AM–3:30 PM",
+        "Thursday": "8:30 AM–7:30 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/zen-dentistry-queens-ny/g/google-schedule-link?rwg_token=AE37R_gvTKQfEkGc_8wcKNF18zXc-ZOs8qA3hvlN7qGf2KrQc9rmI1YMRhNu_zd5eiY8Lj0WihnMVDdgVj-VOKXj8mC5j7hRKQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhDHASPRZN0Ss0XPGB-WvzIJL9_OXb8NEczr6LRREFaMCv2MAqopup38XCTvsxduGddmhxU0D2KTNP7e7e9mkuNp_X4fppUW8c25WJJpRPE8hWjJFrLLchrWJ89_wnSzL5Ysdt",
+    "cid": "18079393910515316983",
+    "fid": "0x89c25e2436b9c7fb:0xfae6e8f90ea038f7",
+    "placeId": "ChIJ-8e5NiRewokR9zigDvno5vo"
+}

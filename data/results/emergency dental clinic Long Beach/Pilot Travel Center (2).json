@@ -1,0 +1,33 @@
+{
+    "position": 5,
+    "title": "Pilot Travel Center",
+    "address": "1504 SC-38, Latta, SC 29565",
+    "latitude": 34.344825,
+    "longitude": -79.534595,
+    "rating": 4.1,
+    "ratingCount": 1537,
+    "type": "Truck stop",
+    "types": [
+        "Truck stop",
+        "Convenience store",
+        "Gas station"
+    ],
+    "website": "https://locations.pilotflyingj.com/us/sc/latta/1504-sc-38",
+    "phoneNumber": "(843) 929-1810",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "bookingLinks": [
+        "https://pilotcompany.com/park"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm37QkeL5iMZctEupoixjp4nkK-RYo8gyf_djpuY06kyf8q89XKt3xZ8gAIzq4zm_aiK8vDz7udr2Rnsjl6BnPLTjU68Pl-tHvj77UkcvtJTw-nyhlLBGzYaoL5Qe9J_CrvHp3fPA",
+    "cid": "5656348204699505536",
+    "fid": "0x885548c1ac94958b:0x4e7f62b93b085380",
+    "placeId": "ChIJi5WUrMFIVYgRgFMIO7lif04"
+}

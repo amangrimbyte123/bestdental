@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Dixwell Dental",
+    "address": "2560 Dixwell Ave #1c, Hamden, CT 06514",
+    "latitude": 41.3799819,
+    "longitude": -72.9140843,
+    "rating": 4.9,
+    "ratingCount": 338,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.dixwelldental.com/",
+    "phoneNumber": "(203) 404-7006",
+    "openingHours": {
+        "Tuesday": "10 AM–4 PM",
+        "Wednesday": "9 AM–2 PM",
+        "Thursday": "10 AM–3 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://book.modento.io/dixwell-dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmhUabSgpyiVNuXY7ghM0Rg6ziRYxkT7J2mtYazM2Ma-AHF8m93RfkxQcT9SPn21d-xxaEWxjAp9eEHrS2JkD8RGIUOBx2Qzu2h7jsc-a3Fwy-lJ7ojR4p018HK9Tnoovjpuy-pkQ",
+    "cid": "361098254859189091",
+    "fid": "0x89e7db8ceca06ba3:0x502e0f319e53b63",
+    "placeId": "ChIJo2ug7Izb54kRYzvlGfPgAgU"
+}

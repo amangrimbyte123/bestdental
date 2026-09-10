@@ -1,0 +1,37 @@
+{
+    "position": 17,
+    "title": "Walmart Supercenter",
+    "address": "911 US-321, Lenoir City, TN 37771",
+    "latitude": 35.822043199999996,
+    "longitude": -84.26458769999999,
+    "rating": 3.9,
+    "ratingCount": 3401,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/741-lenoir-city-tn/?veh=seo_loc",
+    "phoneNumber": "(865) 986-9002",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnf4GM3_eeKV4xjrhN0sr6xnavz9j_kIywXqJsVKxW4-qgwRhEPJcOFdXdTsSXpFhU609yskwF6qah2qIROoJwpnesHgxNTe2gx2iqXfV1LTwwoWbwEzjpLBSLwa9a99i2N6vF",
+    "cid": "18083744427800559968",
+    "fid": "0x885c2ad5fbbf955b:0xfaf65dbecc008160",
+    "placeId": "ChIJW5W_-9UqXIgRYIEAzL5d9vo"
+}

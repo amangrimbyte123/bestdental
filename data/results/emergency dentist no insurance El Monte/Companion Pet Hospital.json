@@ -1,0 +1,35 @@
+{
+    "position": 16,
+    "title": "Companion Pet Hospital",
+    "address": "1524 S 5th St, Philadelphia, PA 19147",
+    "latitude": 39.9290856,
+    "longitude": -75.1537724,
+    "rating": 4.5,
+    "ratingCount": 317,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Pet groomer",
+        "Veterinary pharmacy"
+    ],
+    "website": "http://www.companion-pets.com/",
+    "phoneNumber": "(215) 987-0558",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://companion-pets.com/philadelphia-pa-veterinary-appointment/",
+        "https://us.vetstoria.com/booking/64920cd2218fc?r=8&rwg_token=AE37R_j-oz8YetYzquShMeSotndEvGHLPGAuH0h16V9QZDUsdADNyN7duyOzcmzUbgQsTF9g7Kb515-zFHKce48-oYF2IXs4HQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlPJU0k2z2SWfNx5CddBOmU-2xLStz76bOiBidhxSBfqjDYD4HMq6NFTOj0pnjM7_wkbJ4OAKF074RsBrA_pUWsz7WCZfv6ciq_bpEXXp_pn5doHH8WdRl1hKIfWESLwXCNJPe6",
+    "cid": "4908626488401444468",
+    "fid": "0x89c6c8a792dc8333:0x441ef1c8c03dbe74",
+    "placeId": "ChIJM4PckqfIxokRdL49wMjxHkQ"
+}

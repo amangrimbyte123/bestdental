@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Renaissance Family Dentistry",
+    "address": "5832 Fayetteville Rd #101, Durham, NC 27713",
+    "latitude": 35.920783,
+    "longitude": -78.93021,
+    "rating": 4.9,
+    "ratingCount": 518,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://www.renaissancefamilydentist.com/",
+    "phoneNumber": "(919) 544-7777",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4 PM",
+        "Wednesday": "7:30 AM–4 PM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/rfdsched?rwg_token=AE37R_iq7feysLpT6t4uKqtLehJaBcAZl0HpK06fyGCeuT0ltKdZSwigkgFUg1naDlR5eYsCdLXA05D6Yj4mn0IChhBs2ZJIoQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmE5NEXjUhJDmQZxxryjDnrB60MH9220YznhOr9UuTf33zQ0d7vXR2m_JG6bwtDQ6rgfxpPAID6s_heeG02LGyMeg9owUQdAdL3ToWus_Kgej2xykxBQu7JYFnbLmPU46OC0O1r",
+    "cid": "506511173813590760",
+    "fid": "0x89ace8ab21db9391:0x7077d3a9decdae8",
+    "placeId": "ChIJkZPbIavorIkR6NrsnTp9Bwc"
+}

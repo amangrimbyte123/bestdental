@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "NAPA AUTO PRO - SERVICE AUTOMOBILE ML",
+    "address": "100 Rue Jean-Proulx, Gatineau, QC J8Z 1V3, Canada",
+    "latitude": 45.466853799999996,
+    "longitude": -75.7363092,
+    "rating": 4.4,
+    "ratingCount": 85,
+    "type": "Auto repair shop",
+    "types": [
+        "Auto repair shop",
+        "Brake shop",
+        "Chauffeur service"
+    ],
+    "website": "http://www.serviceml.ca/",
+    "phoneNumber": "+1 819-771-1615",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.serviceml.ca/rendez-vous"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLamMQIDrtnYde7nBkLDd6JrdeVuoNjie1aJuIg9Q0fF7cmK_7T4Gh4hPxqvL8WDno82WG8H7rfDfowqDY3ABykhLARL5P9JiMkUsIeqlFRJ5WcPNK3JWwyEA-sZhwg_2U_kZ7Fg",
+    "cid": "4897496145130864364",
+    "fid": "0x4cce1cb7129eea0d:0x43f766cbc35ebeec",
+    "placeId": "ChIJDeqeErcczkwR7L5ew8tm90M"
+}

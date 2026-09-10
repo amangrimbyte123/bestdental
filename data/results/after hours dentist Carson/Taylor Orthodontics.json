@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Taylor Orthodontics",
+    "address": "13 Carson Place, Frankfort, KY 40601",
+    "latitude": 38.179626299999995,
+    "longitude": -84.89395239999999,
+    "rating": 4.8,
+    "ratingCount": 34,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.taylororthodontics.com/",
+    "phoneNumber": "(502) 227-1931",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkZlDY1Nm4ozzS3fiU5Dvrpz2M9lPppuK2GEQAm0k5YhZnT0wg4Qf4Jn-9pjLYC2xvlL0X0y-wcoDLZ2cGHORGrqaPdKlR8lX2ULa_xy_lvqbfRGqaTX3G2Irg1BCtVSa1LZLzO",
+    "cid": "10798966419375576832",
+    "fid": "0x884274e158334931:0x95dda2be3840d700",
+    "placeId": "ChIJMUkzWOF0QogRANdAOL6i3ZU"
+}

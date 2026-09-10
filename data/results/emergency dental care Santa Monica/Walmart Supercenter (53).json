@@ -1,0 +1,37 @@
+{
+    "position": 12,
+    "title": "Walmart Supercenter",
+    "address": "1241 E Columbus St, Kenton, OH 43326",
+    "latitude": 40.6571327,
+    "longitude": -83.58370169999999,
+    "rating": 3.9,
+    "ratingCount": 1685,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5355-kenton-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 675-1156",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrXcuKOyLjsIg5znQtQ-QfcfBIdnljI0Es5rdhmj-R_MsLrgc1W05Y0KFUUMY0aB3vvUVtyh4KHbssl4-WVN1t49zDOCq8f06tF2SOPWHuI2GWZao2i4_VzIvPsBP_8SsouP8",
+    "cid": "3390566328268223313",
+    "fid": "0x883932d3a58dff77:0x2f0db61c8fd3f351",
+    "placeId": "ChIJd_-NpdMyOYgRUfPTjxy2DS8"
+}

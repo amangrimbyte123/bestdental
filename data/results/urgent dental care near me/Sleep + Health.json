@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Sleep + Health",
+    "address": "22888 Three Notch Rd #201, California, MD 20619",
+    "latitude": 38.296496499999996,
+    "longitude": -76.5035228,
+    "rating": 5,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Health counselor",
+        "Orthodontist",
+        "Sleep clinic"
+    ],
+    "website": "https://www.sleepplushealth.com/",
+    "phoneNumber": "(301) 863-6737",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkV7o-EHgTVNITqMhx7VupeFwx_489y_0K7fd6oqQugeM_NMFbXY7P0wGirZl-21HcOEM2oqazO21FnHNTfXyihpfFNkKFgd2oOLkiF31DIZH8wkD5NTL1CVrVm2A3XsIMFdr1i",
+    "cid": "12325801033581588761",
+    "fid": "0x89b763d2e76be643:0xab0e0abc32c5f119",
+    "placeId": "ChIJQ-Zr59Jjt4kRGfHFMrwKDqs"
+}

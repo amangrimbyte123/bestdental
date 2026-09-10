@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Dental Center of Westport",
+    "address": "175 Post Rd W, Westport, CT 06880",
+    "latitude": 41.136240699999995,
+    "longitude": -73.36937499999999,
+    "rating": 5,
+    "ratingCount": 326,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dentalcenterwestport.com/",
+    "phoneNumber": "(203) 227-8700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsGrhgsJEl_l07JK0a_sXZVnbJaUez5AQrfGV_93FxPrc_TKLF1uLF3RZme2hSlaPJcEXBiSnsGJChrWwEsQI_N7t5kKyBdlNPR3W93NFBayZr_28uXJOMcCwCyC-VdNXzOZPh",
+    "cid": "12826090066202928448",
+    "fid": "0x89e81b7accb5915b:0xb1ff6cf5ad312540",
+    "placeId": "ChIJW5G1zHob6IkRQCUxrfVs_7E"
+}

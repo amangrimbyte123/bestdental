@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "Turpin Orthodontics",
+    "address": "4888 Cypress St, West Monroe, LA 71291",
+    "latitude": 32.516186999999995,
+    "longitude": -92.1831318,
+    "rating": 4.9,
+    "ratingCount": 146,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.turpinorthodontics.com/",
+    "phoneNumber": "(318) 396-6355",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://turpinorthodontics.televox.west.com/office-info/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTcgSu-CM_BLmB5LwMfh1r4O481ZO0uuZfTboX-1mnZ9bZ-d8CyIamTt5ZfRzXn6tHMPltwDw0kiwY3AKoW4Eog2WmCKPVQEfgq4m0j8a9KRc1Yye-DtBisNzKgv_c_jQPhbQ",
+    "cid": "10998206786808225224",
+    "fid": "0x862e378048021f8d:0x98a17acd35fe9dc8",
+    "placeId": "ChIJjR8CSIA3LoYRyJ3-Nc16oZg"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Fitzgerald Veterinary",
+    "address": "961 Hawkins Ave, Lake Grove, NY 11755",
+    "latitude": 40.8515526,
+    "longitude": -73.1141311,
+    "rating": 4.8,
+    "ratingCount": 180,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Veterinarian"
+    ],
+    "website": "http://fitzgeraldveterinary.com/",
+    "phoneNumber": "(631) 738-9698",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–12:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–4:30 PM",
+        "Saturday": "9–11:30 AM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncRPudLA-e3fWDwiCYIAO8S4LUyASjnPzIPtq822whywxM-e5FvF1UWQJgjKtjtYXcrDaQ24Wm01ZwhwpVhks7hFXS688udJ1M4HtVtMnPXALecHTrcPZT_ezI1S26-6cjr0TLZ24y9aas",
+    "cid": "18045153729299417982",
+    "fid": "0x89e838424c99fddd:0xfa6d43b5a0350b7e",
+    "placeId": "ChIJ3f2ZTEI46IkRfgs1oLVDbfo"
+}

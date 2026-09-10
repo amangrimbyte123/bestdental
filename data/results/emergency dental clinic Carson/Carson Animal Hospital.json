@@ -1,0 +1,35 @@
+{
+    "position": 19,
+    "title": "Carson Animal Hospital",
+    "address": "6701 Johnston St, Lafayette, LA 70503",
+    "latitude": 30.1538793,
+    "longitude": -92.0901476,
+    "rating": 4.9,
+    "ratingCount": 477,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet groomer",
+        "Veterinary pharmacy"
+    ],
+    "website": "http://www.carsonvet.com/",
+    "phoneNumber": "(337) 981-7998",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "7:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://connect.allydvm.com/practice/carson/appointment_request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm74BS6_veJm4SKm_VIC6sVpawftyQtjdB-Pq0qMDX12d6STqJJ-M8Edw5OzOd1Mi4AlNxSyzkkwjGCsORzgfD-GLs6EtE06jEGuGec2HKNeg1VsM8wrcxpCCHSrR9mH0QwTzeT3g",
+    "cid": "11791541954959209413",
+    "fid": "0x86249e3cb3352d85:0xa3a3f8ef0b7573c5",
+    "placeId": "ChIJhS01szyeJIYRxXN1C-_4o6M"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Kinston Dental Care",
+    "address": "512 Plaza Blvd, Kinston, NC 28501",
+    "latitude": 35.2842974,
+    "longitude": -77.5855984,
+    "rating": 4.9,
+    "ratingCount": 228,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://kinstondentalcare.com/",
+    "phoneNumber": "(252) 527-1111",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl4FpOoYIlSu8ERUamzQHaamVz70Xk8LCUyDTQ05Z9zksov8V56I67Faqdod1Idksvhl0W5humDnpW5FwGkTP0S7jrji68z3tT_e0_99xO2CoJ70tt7Nlm69VP8yoAstQjkBNXE5w",
+    "cid": "13353772348306089253",
+    "fid": "0x89aeb537f7837679:0xb95221331037e525",
+    "placeId": "ChIJeXaD9ze1rokRJeU3EDMhUrk"
+}

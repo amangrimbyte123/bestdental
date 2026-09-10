@@ -1,0 +1,33 @@
+{
+    "position": 8,
+    "title": "Suss Dental Group",
+    "address": "179 S Prospect Ave, Bergenfield, NJ 07621",
+    "latitude": 40.9218573,
+    "longitude": -74.007037,
+    "rating": 5,
+    "ratingCount": 338,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://sussdentalgroup.com/",
+    "phoneNumber": "(201) 384-2880",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://sussdentalgroup.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn3GXGnHglqKXR6xfeNdCbYZoPR4jO2HeeQE5TuipDhUXHKRwu1R9j0iV4FO9yNZaX5bTxMewiaMlLbGc2xGYf7B-DtxlgYNZylUrdfZCCI-HD4D0cXsxdlJbN6xfHWEGAw2JoqtnjIjoHv",
+    "cid": "13873066826007502990",
+    "fid": "0x89c2f067508d896f:0xc08708c68d6ee08e",
+    "placeId": "ChIJb4mNUGfwwokRjuBujcYIh8A"
+}

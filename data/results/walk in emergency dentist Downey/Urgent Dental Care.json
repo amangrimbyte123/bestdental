@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Urgent Dental Care",
+    "address": "2600 NJ-35, Manasquan, NJ 08736",
+    "latitude": 40.1146552,
+    "longitude": -74.06943799999999,
+    "rating": 1,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(267) 823-0222",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "8 AM–4 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWxg3fDNF0FpxJUCdyjeK5OOkhHIspwUatkmnknH7TGXwHdLmCOf7fSpTWJ_4hIL9lJfOeZdswgHoZptW_7sMPWNysXxAVmFHPp7WNsfqcLVLFa2lha5l56YVXeTTCKjOJ6zKinQ",
+    "cid": "9570683616179795246",
+    "fid": "0x89c187136426fd2f:0x84d1e60a900c352e",
+    "placeId": "ChIJL_0mZBOHwYkRLjUMkArm0YQ"
+}

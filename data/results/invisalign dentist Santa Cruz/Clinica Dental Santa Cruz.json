@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Clinica Dental Santa Cruz",
+    "address": "Urb. Santa Cruz, D-9 Calle 1, Bayamón, 00961, Puerto Rico",
+    "latitude": 18.396299,
+    "longitude": -66.146149,
+    "rating": 1.9,
+    "ratingCount": 9,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.clinicadentalsantacruzpr.com/",
+    "phoneNumber": "+1 787-779-7171",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=CKRKxIsybKUcisC_FPUKTA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=158.50175&pitch=0&thumbfov=100",
+    "cid": "16058880940828555254",
+    "fid": "0x8c036a266a32f141:0xdedc9b21d06077f6",
+    "placeId": "ChIJQfEyaiZqA4wR9ndg0CGb3N4"
+}

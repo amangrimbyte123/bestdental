@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Alani Dental Center",
+    "address": "1825 Gunbarrel Rd #400b, Chattanooga, TN 37421",
+    "latitude": 35.0258837,
+    "longitude": -85.1584804,
+    "rating": 4.9,
+    "ratingCount": 446,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.alanidental.com/",
+    "phoneNumber": "(423) 374-3300",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://alanidental.com/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlgFIiDF-tWSKktGu6x_OLnX3E-lgSi3TbwK-jSpzvaVNRCc7ldaoXcoLE6JZ3DG1cL832L63oc5Fwi3Ms7sSDA6A0-CkK9yhAO1Q4my3wb4C3_suLt72UP5WsNydg54CE9fheI",
+    "cid": "18189393207247275680",
+    "fid": "0x8860647759761d8f:0xfc6db4c01de086a0",
+    "placeId": "ChIJjx12WXdkYIgRoIbgHcC0bfw"
+}

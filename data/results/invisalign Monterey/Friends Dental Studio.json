@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Friends Dental Studio",
+    "address": "801 Monterey St #201, Coral Gables, FL 33134",
+    "latitude": 25.763921699999997,
+    "longitude": -80.27383789999999,
+    "rating": 5,
+    "ratingCount": 146,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://friends-dentalstudio.com/",
+    "phoneNumber": "(305) 240-3294",
+    "openingHours": {
+        "Tuesday": "8:30 AM–6 PM",
+        "Wednesday": "8:30 AM–6 PM",
+        "Thursday": "8:30 AM–6 PM",
+        "Friday": "8:30 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmigRKCQUx8ZE_0cPanJrQ_ZYGgumUcT4lhry4zFeKp-BR2sg0noJAz1i4nJOR0EcXEjxGFB3wiTufkGoRonahnV6NFHa-3WhHm7rnKjPBbYE6tx8cFhyzVu0n2dn2FxVI6wIdrfExZqJEx",
+    "cid": "15438199318837299393",
+    "fid": "0x88d9b76addda3e1d:0xd63f807c42f988c1",
+    "placeId": "ChIJHT7a3Wq32YgRwYj5QnyAP9Y"
+}

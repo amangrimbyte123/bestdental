@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Walmart",
+    "address": "150 Gold Star Hwy, Groton, CT 06340",
+    "latitude": 41.369895199999995,
+    "longitude": -72.0649762,
+    "rating": 4,
+    "ratingCount": 3131,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2200-groton-ct?veh=seo_loc",
+    "phoneNumber": "(860) 448-2022",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6WGrWKK1JFYE0D_uJq7lswLEZCJdJ8tfScXmj560iRSyR24bE1mC10-lvtap5RBYvA_4UOKw46UahdVqbbzQy7GCKmz3kob3kIPzeAwUfnTu9ZL5ymVFc-EKeGPOw5GAY1YMN",
+    "cid": "915284928801238047",
+    "fid": "0x89e60c1c1f36e2dd:0xcb3becb19776c1f",
+    "placeId": "ChIJ3eI2HxwM5okRH2x3Gcu-sww"
+}

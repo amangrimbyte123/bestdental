@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "Jersey City Medical Center",
+    "address": "355 Grand St, Jersey City, NJ 07302",
+    "latitude": 40.7163016,
+    "longitude": -74.0503916,
+    "rating": 4.4,
+    "ratingCount": 3803,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "website": "https://www.rwjbh.org/jersey-city-medical-center/",
+    "phoneNumber": "(201) 915-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm-rCeShHVCMdKCniOE1ICizAfxurZRPOrKY8yIRRkp6G9tFO2L6jdWaUX5Bmh7LIKtFi0syVHc8K9OREjQagK3iK33sVhNw3glJUWhWNDeVL-iyS3odQBEpTLCtV-xJJNkPSFz",
+    "cid": "1567148502985388781",
+    "fid": "0x89c250b9d8655a9d:0x15bfa142a6bab2ed",
+    "placeId": "ChIJnVpl2LlQwokR7bK6pkKhvxU"
+}

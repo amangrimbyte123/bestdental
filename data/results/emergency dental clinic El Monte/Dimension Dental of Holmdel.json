@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Dimension Dental of Holmdel",
+    "address": "101 Crawfords Corner Rd, Holmdel, NJ 07733",
+    "latitude": 40.3656364,
+    "longitude": -74.1682068,
+    "rating": 4.9,
+    "ratingCount": 312,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Periodontist"
+    ],
+    "website": "https://www.dimensiondentalcare.com/",
+    "phoneNumber": "(732) 444-8822",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/EiITbcTyT/booking/locations/7nHvy286E/services?rwg_token=AE37R_h2hvbUMORO8TjRkeZDgZ5Kaif8LwYGmpBqFWD-3kZKtxd7h0XZyrEVetHi1NHGxq_sEXuR8KrO_1lq8mfwHG67ksDz01Labl90czlbjDsiq3cLX-s%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnJKed2YTO_4CDGWlYLHVNvP_q9pSFCe-hkKRLd72t9YSwhWeaL5uzaXXN-zmqf8oprnpyZdpCIVWqKMRArQAmCS4L-qYIkXP0aQEjeI0nBb9br_cmoRg5CipYrwGZ-IHcGq2I",
+    "cid": "13321564880008015509",
+    "fid": "0x89c23328ec5c11e1:0xb8dfb4ad7d326e95",
+    "placeId": "ChIJ4RFc7CgzwokRlW4yfa2037g"
+}

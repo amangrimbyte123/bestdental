@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "SpecialtyCare",
+    "address": "3 Maryland Farms Ste 200, Brentwood, TN 37027",
+    "latitude": 36.036155,
+    "longitude": -86.793503,
+    "rating": 4.1,
+    "ratingCount": 13,
+    "type": "Hospital equipment and supplies",
+    "types": [
+        "Hospital equipment and supplies",
+        "Hospital"
+    ],
+    "website": "https://specialtycareus.com/",
+    "phoneNumber": "(800) 348-4565",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlzPgn-WEwobdP9ozAyQVgmiHC4bcwn5ERqT90q-wGNYyPTIDPRt0JHZVY2HH083TgElXTK97Ytzf8_fbgsiBomBfg9tAMErdo0SPOMHpoNr1bRdVZbV0DsKjF9sVaWm7ni031d",
+    "cid": "14963542875986163665",
+    "fid": "0x88647b26abece0b1:0xcfa92ef7287b77d1",
+    "placeId": "ChIJseDsqyZ7ZIgR0Xd7KPcuqc8"
+}

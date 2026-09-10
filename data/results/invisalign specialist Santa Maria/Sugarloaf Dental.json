@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Sugarloaf Dental",
+    "address": "4 Park St, South Deerfield, MA 01373",
+    "latitude": 42.4775,
+    "longitude": -72.6075862,
+    "rating": 4.9,
+    "ratingCount": 134,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.sugarloafdental.com/",
+    "phoneNumber": "(413) 665-4575",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkYfxOtYE2csm7D5PMrcUCm5ivAAVcQmq_EaHkJ2I4mEo-4jkMXgh-ZsLNxn-43qQOhw40qbhrL3hyBpRfPGzxB1UArMKNWTiBNoEEmrWyTzDEvAWu9HJcNgEp51vbhLZlKuGuT9g",
+    "cid": "17529065382637880214",
+    "fid": "0x89e12c9bdcec5cd5:0xf343c017b0ba4396",
+    "placeId": "ChIJ1Vzs3Jss4YkRlkO6sBfAQ_M"
+}

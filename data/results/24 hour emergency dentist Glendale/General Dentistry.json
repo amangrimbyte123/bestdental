@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "General Dentistry",
+    "address": "70-16 Fresh Pond Rd, Ridgewood, NY 11385",
+    "latitude": 40.7021565,
+    "longitude": -73.8952005,
+    "rating": 3.8,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(888) 217-4937",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9wfqu5ONprn5Qi9C_GXh6LdTXmez8kvjy906c7N27BEpJwHvPhjCfllt-HDBU4EPsDD_hloZJ8q7KMVVOQI19zWkhN9G1eatFabfvF2iUo2boZfwtvMKJp_eK2sV9tFmX6exyUAT-PPSq",
+    "cid": "1195104982111521305",
+    "fid": "0x89c25c29f154bafb:0x1095dda6380e8a19",
+    "placeId": "ChIJ-7pU8SlcwokRGYoOOKbdlRA"
+}

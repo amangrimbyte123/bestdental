@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Dr. Sutinder S. Kohli, DDS",
+    "address": "464 S Ridgewood Ave, Daytona Beach, FL 32114",
+    "latitude": 29.203336999999998,
+    "longitude": -81.0191729,
+    "rating": 4.8,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.kohlidental.com/",
+    "phoneNumber": "(386) 255-8866",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=wmpShEujsDA6YqAYRj8_5A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=257.75937&pitch=0&thumbfov=100",
+    "cid": "3587082611956474296",
+    "fid": "0x88e6d993b9792853:0x31c7e0a161a561b8",
+    "placeId": "ChIJUyh5uZPZ5ogRuGGlYaHgxzE"
+}

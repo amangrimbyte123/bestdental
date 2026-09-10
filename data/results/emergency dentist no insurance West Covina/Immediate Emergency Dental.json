@@ -1,0 +1,27 @@
+{
+    "position": 10,
+    "title": "Immediate Emergency Dental",
+    "address": "189-39 117th Rd, Jamaica, NY 11412",
+    "latitude": 40.6914911,
+    "longitude": -73.7610248,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(866) 204-1238",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnG2IbVf_C2-kAlPfhwmxUXql5ZjThzj-Dm-YRoxb8hUIJrjzwCXUXQiC_gQupgCtNW6aqPvt9QZRf2b0MVwdbP1_xqhSeLzlitQV-KLHL3hjo8Hvx_guLMmQVL3jYPw_chUMYMaA_c3Zg",
+    "cid": "9087937724575538909",
+    "fid": "0x89c2617c5825209d:0x7e1ed735e6325edd",
+    "placeId": "ChIJnSAlWHxhwokR3V4y5jXXHn4"
+}

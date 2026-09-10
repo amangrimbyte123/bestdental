@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Hunter's Creek Dental Center",
+    "address": "3924 Town Center Blvd, Orlando, FL 32837",
+    "latitude": 28.362095999999998,
+    "longitude": -81.42373479999999,
+    "rating": 4.5,
+    "ratingCount": 257,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://hunterscreekdental.com/",
+    "phoneNumber": "(407) 240-1500",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://hunterscreekdental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlDqmubOUsIjHYKUYdreWtIm1DsMUevTpzuiLPWJTYRsYNQPtEzzBp-CthKn8nIgDQTIZMLMWXx2TCbfY0e7M7yPfwxrw1Tzkz5UD3NtNgAxDLFtRvP1SIG7ZP-3mxMSKzfwG6Q",
+    "cid": "15715740413726474192",
+    "fid": "0x88dd80d354d6c6d1:0xda1986a4066abfd0",
+    "placeId": "ChIJ0cbWVNOA3YgR0L9qBqSGGdo"
+}

@@ -1,0 +1,32 @@
+{
+    "position": 5,
+    "title": "Oral Surgery Specialists",
+    "address": "275 West St #100, Annapolis, MD 21401",
+    "latitude": 38.9760196,
+    "longitude": -76.5030147,
+    "rating": 4.9,
+    "ratingCount": 848,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon",
+        "Surgical center"
+    ],
+    "website": "https://www.annapolisoss.com/",
+    "phoneNumber": "(410) 268-7790",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://www.annapolisoss.com/schedule-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxz5-zSi35J1NZJw9nKY4SNST2mxBYbuU82mQLNBTMMZAYloZyYI3_gOUoNFQ7wesSpPdmgqb34Si2zrLAuySmJL3ECi_80kwUFDyC8cHLurEMcJ3xLrWuFhc0rpY8xabzbhNJkw",
+    "cid": "6106248306192657821",
+    "fid": "0x89b7f6f7ce2c5a69:0x54bdc07b70f1ad9d",
+    "placeId": "ChIJaVoszvf2t4kRna3xcHvAvVQ"
+}

@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Virginia Family Dentistry Atlee",
+    "address": "10500 Atlee Station Rd, Ashland, VA 23005",
+    "latitude": 37.690768899999995,
+    "longitude": -77.43872329999999,
+    "rating": 4.9,
+    "ratingCount": 726,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.vadentist.com/office-locations/atlee-ashland/",
+    "phoneNumber": "(804) 550-3324",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://onlineappointment.carestack.com/?dn=vadentist&ln=22"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXQUUUaorMTLNnXG_9vNDrGMYJ2CodKBC_z4WyDkmR0kPrijGHCufYNoNyNhxvcVapN8ysXGa2mNuvY25Y_wBxw8CeLBdDiqyI4J_BoyBWOX39sBYT5QbymWxL819s4BJlg9VlUQ",
+    "cid": "14831580012966594335",
+    "fid": "0x89b13c4e8757bae1:0xcdd45b70d2a8471f",
+    "placeId": "ChIJ4bpXh048sYkRH0eo0nBb1M0"
+}

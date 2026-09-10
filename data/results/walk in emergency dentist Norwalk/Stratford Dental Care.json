@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Stratford Dental Care",
+    "address": "373 Nichols Ave, Stratford, CT 06614",
+    "latitude": 41.20191,
+    "longitude": -73.1396233,
+    "rating": 4.9,
+    "ratingCount": 270,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.stratforddentalcare.com/",
+    "phoneNumber": "(203) 377-6418",
+    "openingHours": {
+        "Tuesday": "10 AM–4 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnua7ktzVBXWbXIKcvYNqZuhbcnqPYV3enmQmLpP4_2OiJZf0qE7059n2kq39xxe1bNcKYF_iu2XIouLjCg121MabWEQcwMlclRuUVqTx5BYkHe44GnBitGsjKQtHWuiwV8lx2L",
+    "cid": "5402214299348459664",
+    "fid": "0x89e80c5e20710349:0x4af8854879336090",
+    "placeId": "ChIJSQNxIF4M6IkRkGAzeUiF-Eo"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Meijer",
+    "address": "3145 Ann Arbor-Saline Rd, Ann Arbor, MI 48103",
+    "latitude": 42.239608,
+    "longitude": -83.766545,
+    "rating": 4.2,
+    "ratingCount": 4334,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Garden center",
+        "Grocery store",
+        "Home goods store",
+        "Pet supply store",
+        "Produce market",
+        "Sporting goods store"
+    ],
+    "website": "https://www.meijer.com/shopping/store-locator/64.html?cmpid=LM:Web::::05112021::GoogleGrocery",
+    "phoneNumber": "(734) 769-7800",
+    "description": "Chain retailer featuring brand-name groceries plus apparel, electronics & more.",
+    "openingHours": {
+        "Tuesday": "6 AM–12 AM",
+        "Wednesday": "6 AM–12 AM",
+        "Thursday": "6 AM–12 AM",
+        "Friday": "6 AM–12 AM",
+        "Saturday": "6 AM–12 AM",
+        "Sunday": "6 AM–12 AM",
+        "Monday": "6 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsJYojlA_OBDxm24AEZn_CBomkaAuK6sBxFOYm0fB_7k_uc4IKLPE53jQoyIRsDI7HlKlMUj9v6oGbFdRxVNsxOsRHtpMsuP1YR0ERjhSWuWjBxUFjHFVVkvQuzxHeh3SSPLEnjQ",
+    "cid": "1651173214741395275",
+    "fid": "0x883cb01f3ab022dd:0x16ea254a5f4cf74b",
+    "placeId": "ChIJ3SKwOh-wPIgRS_dMX0ol6hY"
+}

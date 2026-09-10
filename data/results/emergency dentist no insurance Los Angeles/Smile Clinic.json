@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Smile Clinic",
+    "address": "548 E Golf Rd, Schaumburg, IL 60173",
+    "latitude": 42.0516413,
+    "longitude": -88.0671337,
+    "rating": 5,
+    "ratingCount": 41,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "http://www.smileclinicschaumburg.com/",
+    "phoneNumber": "(847) 908-8595",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqKBbW6W2TFt7bRdemEZv_3oJ50UwSzv5MyFNOttsOo6szATmdarVw_SNHGkGymexvkaMKPhADY9IDLyWj4Phirrk0KI6DC1VYIOz0qkUMVAtL8CMaXf6wx4qWjyiBSZI22ENGEq1ztstS",
+    "cid": "15161718976465927619",
+    "fid": "0x880fafb04f8234d3:0xd2693f14308cfdc3",
+    "placeId": "ChIJ0zSCT7CvD4gRw_2MMBQ_adI"
+}

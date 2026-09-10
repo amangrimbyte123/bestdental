@@ -1,0 +1,37 @@
+{
+    "position": 14,
+    "title": "Walmart Supercenter",
+    "address": "4221 Atlanta Hwy, Loganville, GA 30052",
+    "latitude": 33.8411037,
+    "longitude": -83.9110623,
+    "rating": 3.9,
+    "ratingCount": 4760,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5252-loganville-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 554-7481",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlLx0lOTaUMnWNZ0wvtu_r7HFb8H4hiHJYcdQ4YEs7GJLf0_rS5eOR_vxMNtQrYbtqKcaSamw0n4mhl2P64BMYBTKeQySEQ4KXIWHl6awqHx4C7yiAfiSWhrRapFD0BykbXys5ueg",
+    "cid": "1595678390151757674",
+    "fid": "0x88f5c7c19c49fe69:0x1624fd0aa4c33f6a",
+    "placeId": "ChIJaf5JnMHH9YgRaj_DpAr9JBY"
+}

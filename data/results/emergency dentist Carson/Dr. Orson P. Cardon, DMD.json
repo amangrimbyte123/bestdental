@@ -1,0 +1,27 @@
+{
+    "position": 3,
+    "title": "Dr. Orson P. Cardon, DMD",
+    "address": "683 Robinson Rd, Jackson, MI 49203",
+    "latitude": 42.2368977,
+    "longitude": -84.4615307,
+    "rating": 4.5,
+    "ratingCount": 39,
+    "type": "Oral surgeon",
+    "types": [
+        "Oral surgeon"
+    ],
+    "website": "http://dr-orson-p-cardon-dmd.jany.io/",
+    "phoneNumber": "(517) 787-0417",
+    "openingHours": {
+        "Tuesday": "7 AM–4:30 PM",
+        "Wednesday": "7 AM–4:30 PM",
+        "Thursday": "7 AM–4:30 PM",
+        "Friday": "7 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4:30 PM"
+    },
+    "cid": "3941910599804556719",
+    "fid": "0x883d3aea34196619:0x36b47ace2db295af",
+    "placeId": "ChIJGWYZNOo6PYgRr5WyLc56tDY"
+}

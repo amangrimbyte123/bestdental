@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "4622 Mormon Coulee Rd, La Crosse, WI 54601",
+    "latitude": 43.766182,
+    "longitude": -91.21363459999999,
+    "rating": 3.9,
+    "ratingCount": 2970,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5127-la-crosse-wi/?veh=seo_loc",
+    "phoneNumber": "(608) 788-1870",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlA3idkpkBSneBAtfP6w6B-EZog8Rhr6kBNVMav4BLN0MyYxui2PS2HPk07mhduxEkZRPZTZfDADH_k1JNDeAHf6r2wPRHBeLfqIVGWvhAY-cGz2Dx2QrnpF_jMJKsP4YbSj4Fc",
+    "cid": "15466471695960965989",
+    "fid": "0x87fc000aca754945:0xd6a3f21006630365",
+    "placeId": "ChIJRUl1ygoA_IcRZQNjBhDyo9Y"
+}

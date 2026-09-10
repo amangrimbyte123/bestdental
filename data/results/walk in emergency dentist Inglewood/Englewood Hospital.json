@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Englewood Hospital",
+    "address": "350 Engle St, Englewood, NJ 07631",
+    "latitude": 40.9042209,
+    "longitude": -73.96863789999999,
+    "rating": 3.5,
+    "ratingCount": 749,
+    "type": "General hospital",
+    "types": [
+        "General hospital"
+    ],
+    "website": "http://www.englewoodhealth.org/",
+    "phoneNumber": "(201) 894-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkl16RfmRNzXEbaBE5ue9Zg6x48IUZ3NUQ0PhHTeqmkr0wDJSdv5_4o_wxWoNAqaNdXotWagoJdc5moISdhBDdqIEB6vC7H9DlH7fXPGglnj1vH20-GbDqGLWfJN5Ze_whnwtE9",
+    "cid": "1318012335700411391",
+    "fid": "0x89c2f10f1cf367f3:0x124a853c770183ff",
+    "placeId": "ChIJ82fzHA_xwokR_4MBdzyFShI"
+}

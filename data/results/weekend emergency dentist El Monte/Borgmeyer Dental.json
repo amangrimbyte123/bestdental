@@ -1,0 +1,30 @@
+{
+    "position": 17,
+    "title": "Borgmeyer Dental",
+    "address": "5914 Leona St, St. Louis, MO 63116",
+    "latitude": 38.570532899999996,
+    "longitude": -90.26629249999999,
+    "rating": 4.9,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://borgmeyerdental.com/",
+    "phoneNumber": "(314) 351-6554",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkVlbuzzHFvjdOlReEQc4u-JJIw1rJVORWYS8ZGHngUeROqXL1Ya02llZLF-O0MuBjuGbyRPNw1aVI8o3cKMOonEGYKskJyXwszbrLyc9QQ4XZgh3FnLZbg8ooCRsiPIlPtduhv",
+    "cid": "6215034337302253652",
+    "fid": "0x87d8b5d5dbaa8af1:0x56403ccd15c19054",
+    "placeId": "ChIJ8Yqq29W12IcRVJDBFc08QFY"
+}

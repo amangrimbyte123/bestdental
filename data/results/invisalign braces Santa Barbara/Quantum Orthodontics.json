@@ -1,0 +1,33 @@
+{
+    "position": 20,
+    "title": "Quantum Orthodontics",
+    "address": "120 Toronto St S, Uxbridge, ON L9P 1H3, Canada",
+    "latitude": 44.1039148,
+    "longitude": -79.12560529999999,
+    "rating": 4.7,
+    "ratingCount": 74,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://quantumorthodontics.com/",
+    "phoneNumber": "+1 905-852-6477",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "11 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlvhoGgttCur7QRql49j-ehyYOHMc5hRMDBL7bypye3gxNVuCv_aeOMJ_Rn_hZwf46xF1-yjmJ_wEYRFaJ1el8bi8xLNKmwXXWx-yeGkz_KbT3WRC0rc6G4_QnVZmtYHEpABGo1zA",
+    "cid": "12276441091938276822",
+    "fid": "0x89d53be3c9e64c67:0xaa5eae2136fd55d6",
+    "placeId": "ChIJZ0zmyeM71YkR1lX9NiGuXqo"
+}

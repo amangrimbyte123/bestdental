@@ -1,0 +1,32 @@
+{
+    "position": 9,
+    "title": "A la Clinique Dentaire St-Denis",
+    "address": "6915 R. Saint-Denis #200, Montréal, QC H2S 2S3, Canada",
+    "latitude": 45.53705,
+    "longitude": -73.61126519999999,
+    "rating": 4.4,
+    "ratingCount": 36,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "http://www.alacliniquedentairestdenis.ca/",
+    "phoneNumber": "+1 514-273-3368",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "12–8 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn1kH7wBnHkTO0O-ehNkdq83WhvM1qdrXAY2cJaVYqWlWlawKwDIeSuVlI18PO27C4hG8tbk8YHPcBLdVIxPdmv9T2860I82JG9c41x01w2EH8cuPGDrEAX-kQqgVZdI5m9luWf",
+    "cid": "3308558493648608734",
+    "fid": "0x4cc9196b4d936983:0x2dea5c6ba486ddde",
+    "placeId": "ChIJg2mTTWsZyUwR3t2GpGtc6i0"
+}

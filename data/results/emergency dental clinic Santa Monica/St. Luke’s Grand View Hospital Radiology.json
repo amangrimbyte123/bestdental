@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "St. Luke’s Grand View Hospital Radiology",
+    "address": "700 Lawn Ave, Sellersville, PA 18960",
+    "latitude": 40.363583,
+    "longitude": -75.326214,
+    "rating": 2.3,
+    "ratingCount": 9,
+    "type": "Radiologist",
+    "types": [
+        "Radiologist"
+    ],
+    "website": "http://www.gvh.org/",
+    "phoneNumber": "(215) 453-4675",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "7 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Gg-j71SgjFwIxHxX6hGGVA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=277.46524&pitch=0&thumbfov=100",
+    "cid": "18202020755201128785",
+    "fid": "0x89c41f93a9e5c0e7:0xfc9a91703c0cf951",
+    "placeId": "ChIJ58DlqZMfxIkRUfkMPHCRmvw"
+}

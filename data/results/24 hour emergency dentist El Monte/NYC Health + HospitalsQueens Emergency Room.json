@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "NYC Health + Hospitals/Queens: Emergency Room",
+    "address": "82-68 164th St, Jamaica, NY 11432",
+    "latitude": 40.717309,
+    "longitude": -73.80440469999999,
+    "rating": 2.1,
+    "ratingCount": 160,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.nychealthandhospitals.org/queens",
+    "phoneNumber": "(718) 883-3090",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9M9YM7CMEPwGuxRjYPQFCHiy1uRA5rQCDohNAImo_Ig2ISFChqll55mM181EJv8ptOfLcdeTSEXnvAXapR3giVt2A0k1ULSJILfCKrsggVVaqqV9GEBttf9jAG-e0PhbiUlsgyQ",
+    "cid": "18147155046104531253",
+    "fid": "0x89c260e5a89f370d:0xfbd7a55ddeff8135",
+    "placeId": "ChIJDTefqOVgwokRNYH_3l2l1_s"
+}

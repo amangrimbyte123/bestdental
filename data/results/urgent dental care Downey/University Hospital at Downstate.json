@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "University Hospital at Downstate",
+    "address": "445 Lenox Rd, Brooklyn, NY 11203",
+    "latitude": 40.6550034,
+    "longitude": -73.9442519,
+    "rating": 2.8,
+    "ratingCount": 105,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Emergency care physician",
+        "Hospital department",
+        "Pharmacy"
+    ],
+    "website": "https://www.downstate.edu/",
+    "phoneNumber": "(718) 270-2987",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7n1xYhK9wT3T55oBUvRK7QlgPBqT0WErk0-nQF_K2GVS7ETcisIpq_TWQUfJ484xLgZwjdzv8zmN82Z9t1p_9aaiUoHowDJgTsKHKLj3PkGGVn5c-GpKLGqLNGEsZG9iC0HD5oQ",
+    "cid": "16597869153359952854",
+    "fid": "0x89c25b66635cfcd9:0xe6577a0e426efbd6",
+    "placeId": "ChIJ2fxcY2ZbwokR1vtuQg56V-Y"
+}

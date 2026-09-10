@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Marshfield Medical Center - Stevens Point Campus",
+    "address": "4100 WI-66, Stevens Point, WI 54482",
+    "latitude": 44.5430073,
+    "longitude": -89.5442565,
+    "rating": 3.6,
+    "ratingCount": 7,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "Hospital"
+    ],
+    "website": "https://www.marshfieldclinic.org/Locations/Centers/Stevens%20Point%20Campus%20-%20Marshfield%20Medical%20Center",
+    "phoneNumber": "(715) 997-6000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "cid": "3031296093191250622",
+    "fid": "0x880051879351a921:0x2a1153bc7bb1a2be",
+    "placeId": "ChIJIalRk4dRAIgRvqKxe7xTESo"
+}

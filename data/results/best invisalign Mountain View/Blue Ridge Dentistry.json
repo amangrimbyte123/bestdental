@@ -1,0 +1,39 @@
+{
+    "position": 2,
+    "title": "Blue Ridge Dentistry",
+    "address": "870 State Farm Rd #103A, Boone, NC 28607",
+    "latitude": 36.202858299999995,
+    "longitude": -81.65731919999999,
+    "rating": 5,
+    "ratingCount": 1389,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://brgd.com/",
+    "phoneNumber": "(828) 457-8375",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://brgd.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR-I6B5dnf1kFs6S3tTHoGEkVe0qufjSjHlO2Z7dFz-ecLMk5_BMRSq_kBxvR-OOdoj3TBfgV86TiVKZQOpDSdpUninLgEp77BXNzDfPNc3UZ-UWY0y25r0YEfbkZWoxrAYmR4vEFWLGZN",
+    "cid": "36653285971978164",
+    "fid": "0x8850fa4f6c27413f:0x8237f82a35e7b4",
+    "placeId": "ChIJP0EnbE_6UIgRtOc1Kvg3ggA"
+}

@@ -1,0 +1,39 @@
+{
+    "position": 10,
+    "title": "Virginia Center for Advanced Dentistry",
+    "address": "2330 Colony Crossing Pl, Midlothian, VA 23112",
+    "latitude": 37.4592147,
+    "longitude": -77.6571281,
+    "rating": 4.1,
+    "ratingCount": 41,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Endodontist",
+        "Oral surgeon",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://vcadentistry.com/",
+    "phoneNumber": "(804) 639-8338",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://vcadentistry.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmJt1JaeVkH-i0HPMW_cAIviEgOZ5-w7iisD6AbS0RA6vuSjX0sWoZVkFBr0YuA4_-9TBAG3Pi8AsfYA0K6Xuf33_dCpaed8fUb2nZxjtt_v3fiVFYFQ-ciGUsjYalcaWFbp1V1",
+    "cid": "2096094405152227559",
+    "fid": "0x89b171804ffe37a9:0x1d16d2c182c840e7",
+    "placeId": "ChIJqTf-T4BxsYkR50DIgsHSFh0"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "King Orthodontics",
+    "address": "1010 N Gilbert St, Danville, IL 61832",
+    "latitude": 40.140974199999995,
+    "longitude": -87.63577289999999,
+    "rating": 4.8,
+    "ratingCount": 112,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.kbraces.com/",
+    "phoneNumber": "(217) 442-4878",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30–11 AM",
+        "Thursday": "7:30 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWla1wUW1J5GmidFsF_x9DFjwkDAJpFNAqFPkDzLqxzrERMiV-cH2X1kXB37glyLrpi1K3vaKwRj3lyY4sIETLxPKvr8rk1Jc5qdkKU5UXvW5_g8I3lPPytqDcsNMRCG3nomAjGaIw",
+    "cid": "3192127753095800529",
+    "fid": "0x880d5a1598d3d3b7:0x2c4cb74760f0e6d1",
+    "placeId": "ChIJt9PTmBVaDYgR0ebwYEe3TCw"
+}

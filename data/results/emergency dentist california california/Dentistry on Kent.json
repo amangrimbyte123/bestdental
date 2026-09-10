@@ -1,0 +1,34 @@
+{
+    "position": 9,
+    "title": "Dentistry on Kent",
+    "address": "310 Kent St W, Lindsay, ON K9V 4T7, Canada",
+    "latitude": 44.352208999999995,
+    "longitude": -78.75191579999999,
+    "rating": 4.8,
+    "ratingCount": 95,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.dentistryonkent.com/",
+    "phoneNumber": "+1 705-324-0290",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "http://www.dentistryonkent.com/contact-us"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8EYW5CnbFsca3OXeAa91DbG0QgXKEAMmoEME_HzuJu1YQHCXnb0jk4z9ijdFSTS7l0gv-W2Hbe5cTo_ThCA2klT4p2zb1QJwG6cs26YAygDdE4F8c0W1knFyUaT545oFgdRrf",
+    "cid": "15557592313142873599",
+    "fid": "0x89d57be757a6d33d:0xd7e7abc7f93a8dff",
+    "placeId": "ChIJPdOmV-d71YkR_406-cer59c"
+}

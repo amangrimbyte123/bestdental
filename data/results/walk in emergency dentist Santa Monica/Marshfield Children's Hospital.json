@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Marshfield Children's Hospital",
+    "address": "611 N St Joseph Ave West Building, Marshfield, WI 54449",
+    "latitude": 44.6765574,
+    "longitude": -90.1793957,
+    "rating": 3.1,
+    "ratingCount": 21,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Children's hospital",
+        "Pediatric cardiologist",
+        "Pediatric neurologist",
+        "Pediatric oncologist",
+        "Pediatric orthopedic surgeon",
+        "Pediatric surgeon",
+        "Pediatrician",
+        "Specialized clinic",
+        "Specialized hospital"
+    ],
+    "website": "https://www.marshfieldchildrens.org/childrens-hospital",
+    "phoneNumber": "(866) 951-4321",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWli4Z0a_9ql7yE525XuByIiRqI-suD5eqadADatvtBmJ1oUCMEOg-sx5mUEj0D4wujJrV8IrbUzADsD5bcNfNH36t2lWcR_rCC3xe-1Vbd0cc_DMuWQ2WzVf8LMs9O3M5XsTkQ",
+    "cid": "17655525286084791319",
+    "fid": "0x87ffc2edf28639d9:0xf50506b46802cc17",
+    "placeId": "ChIJ2TmG8u3C_4cRF8wCaLQGBfU"
+}

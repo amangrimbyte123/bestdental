@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Mercy Health - Allen Hospital",
+    "address": "200 W Lorain St, Oberlin, OH 44074",
+    "latitude": 41.2953212,
+    "longitude": -82.2247043,
+    "rating": 3.4,
+    "ratingCount": 140,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Emergency room",
+        "Hospital department",
+        "Medical clinic"
+    ],
+    "website": "https://www.mercy.com/locations/hospitals/lorain/mercy-allen-hospital",
+    "phoneNumber": "(440) 775-1211",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnqthrgjTMjvUT-reulquWMqYkK-aAdrbMomm_GtRV_zSPOPPlAGb3ae3a9uIFG3u1rX4Uzi_X7W6OArohubtQKX5GH90ds6gEIwdlc8fD6JvOpXe6t3NWt5HrKGR167jShaEC0jKxlaEPM",
+    "cid": "12892309804383763602",
+    "fid": "0x883a0a7cc9bcd783:0xb2eaaf75f0947c92",
+    "placeId": "ChIJg9e8yXwKOogRknyU8HWv6rI"
+}

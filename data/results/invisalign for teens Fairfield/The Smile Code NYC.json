@@ -1,0 +1,39 @@
+{
+    "position": 7,
+    "title": "The Smile Code NYC",
+    "address": "1143 5th Ave, New York, NY 10128",
+    "latitude": 40.7874097,
+    "longitude": -73.9558248,
+    "rating": 4.9,
+    "ratingCount": 282,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Denture care center",
+        "Endodontist",
+        "Medical supply store",
+        "Cosmetic dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.thesmilecode.com/",
+    "phoneNumber": "(212) 452-3344",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.thesmilecode.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl9D-r2g9FHLE0iEuD5wN7E_R5yRoRskaq53rUVrlUNXrpL3Ii6IKCU2lQ2cqrArl2yyropA3aS8thTRsN06wk7QyQXmh4W3AERkmdWnWx2YKfPX4DMok8S1fG6hVlVPkul5BwL",
+    "cid": "14989632278901064308",
+    "fid": "0x89c25897c60ef2ad:0xd005df23a1a08274",
+    "placeId": "ChIJrfIOxpdYwokRdIKgoSPfBdA"
+}

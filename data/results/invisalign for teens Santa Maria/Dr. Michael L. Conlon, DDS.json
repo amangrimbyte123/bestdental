@@ -1,0 +1,26 @@
+{
+    "position": 14,
+    "title": "Dr. Michael L. Conlon, DDS",
+    "address": "4104 W Crystal Lake Rd, McHenry, IL 60050",
+    "latitude": 42.344119,
+    "longitude": -88.279192,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "(815) 344-2840",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "cid": "9856535145679910619",
+    "fid": "0x880f70fc34b80cf5:0x88c9727e2a6776db",
+    "placeId": "ChIJ9Qy4NPxwD4gR23ZnKn5yyYg"
+}

@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Michelberger Orthodontics",
+    "address": "12820 Yonge St #101, Richmond Hill, ON L4E 4H1, Canada",
+    "latitude": 43.9401319,
+    "longitude": -79.4540095,
+    "rating": 5,
+    "ratingCount": 80,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "+1 905-773-4456",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "7:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9sbdiCQXQrbIl2dTzuE2BoaL9ZUFgIaz0tYFGcWrYSXow6eSmm7F1skF_nG3a0E9a0apfnS03AIDY3oOIpT1zLmT_0EBEItLQ19UMSG0xkTYcenDt5ssIfx0L6U-icwWeQNfGEbGMqtIv",
+    "cid": "8975909404170427142",
+    "fid": "0x882ad5cf53da0161:0x7c90d60bf3aa9b06",
+    "placeId": "ChIJYQHaU8_VKogRBpuq8wvWkHw"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 3,
+    "title": "Cornerstone Family Dentistry",
+    "address": "157 Meadow Dr, Danville, IN 46122",
+    "latitude": 39.762452599999996,
+    "longitude": -86.4991519,
+    "rating": 5,
+    "ratingCount": 30,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.cornerstonefamilydentistry.com/",
+    "phoneNumber": "(317) 745-5497",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.cornerstonefamilydentistry.com/appointment",
+        "https://book.modento.io/cornerstone-west-sigg/g/google-schedule-link?rwg_token=AE37R_hgUerCFyjyuk8e9RoD0Nn5H4TiRuGXl4bh3ridst-VoQvKzt2sc-ZcoSa7iTK5wFMfl5YyknsNj5pGXRuhF-LG9aY-hViznsZIfirOqcF4mryVK_8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnIJVR9qafmfIxI9R6Z1Rj2HWLI_h-BBpMieXC3g9szX65f0B2EIx6Inqcu9yufEzMjMeF4t7d3eFMiS88gabrcSuMli1pf723D3lgHdOqdnzrBQOrRrNv8CFtxfVHpNKrkumzTp7qT4Qv5",
+    "cid": "13295366549359151968",
+    "fid": "0x886cbba0ca4165ff:0xb882a16f4d29cb60",
+    "placeId": "ChIJ_2VByqC7bIgRYMspTW-hgrg"
+}

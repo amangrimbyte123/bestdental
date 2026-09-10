@@ -1,0 +1,28 @@
+{
+    "position": 8,
+    "title": "University General Dentists",
+    "address": "10000 Kingston Pike, Knoxville, TN 37922",
+    "latitude": 35.9035667,
+    "longitude": -84.1149008,
+    "rating": 4.9,
+    "ratingCount": 243,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.utknoxvilledentists.com/",
+    "phoneNumber": "(865) 500-5700",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmz9CzcKjpeJ4OZeDhbMwPAF7wqOHMUxaPK2sYGP0BIhqwr74Bpt9PwTU0LZv4H1b-Yn-eT1QRSxNHSC3R1NnjGAc_MOafkPsHDcZ7fFTDjvRAeQiPXJ-ZcKjb719zzE7cZvyUs-g",
+    "cid": "8251296603112810036",
+    "fid": "0x885c2f812a1c6fa5:0x72827e8b14ed2634",
+    "placeId": "ChIJpW8cKoEvXIgRNCbtFIt-gnI"
+}

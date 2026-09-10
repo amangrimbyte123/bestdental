@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Family Dental Care",
+    "address": "2841 Grand Ave, Waukegan, IL 60085",
+    "latitude": 42.3700301,
+    "longitude": -87.8724519,
+    "rating": 4.4,
+    "ratingCount": 224,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://chicagofamilydentalcare.com/",
+    "phoneNumber": "(847) 360-1610",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk9OA_55NTxo0tDfHPAsX1EgaBiw0mYkcBioLrpVy2gyfs1lcpVl3R1CHoOgM3OfiT6X0EuPsuXtx_qBnk48AKbNP6i_jInVTFbmIkB_yqwSU_a5Q7n30FfeI8MnPcg4T1Wn-TY5g",
+    "cid": "13472632448586704079",
+    "fid": "0x880f92a19b8e1b53:0xbaf867d4b76964cf",
+    "placeId": "ChIJUxuOm6GSD4gRz2Rpt9Rn-Lo"
+}

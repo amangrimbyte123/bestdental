@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Belmont Dental Group",
+    "address": "57 Concord Ave, Belmont, MA 02478",
+    "latitude": 42.391536699999996,
+    "longitude": -71.1600273,
+    "rating": 4.9,
+    "ratingCount": 802,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.belmontdental.com/",
+    "phoneNumber": "(781) 653-7399",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.doctible.com/providers/book_online/belmont-dental-group-belmont-dental-group-belmont-ma"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnzRj6kc1Ggc6GSqGVMgjYsg75tGKg6kFn7NpRCV6IYGV2pNdxpEEyi3XYdOwhNDYZRHv1LjOodxp5b681oTMf1ba99VJ-i-8hXtE1qdBsjYeOWu9hbaBzBKjqawTloEe57PddO1w",
+    "cid": "6829797988318678500",
+    "fid": "0x89e377bc56fd8be3:0x5ec85115a5698de4",
+    "placeId": "ChIJ44v9Vrx344kR5I1ppRVRyF4"
+}

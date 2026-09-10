@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Jay A. Rizzo, DMD",
+    "address": "930 Red Rose Ct, Lancaster, PA 17601",
+    "latitude": 40.058099999999996,
+    "longitude": -76.3603349,
+    "rating": 2.7,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.jayrizzodental.com/",
+    "phoneNumber": "(717) 295-5590",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=z_E7rgitvotvw_TGVt0EDw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=241.3723&pitch=0&thumbfov=100",
+    "cid": "3919584927720298786",
+    "fid": "0x89c62402d623804b:0x366529b993be5922",
+    "placeId": "ChIJS4Aj1gIkxokRIlm-k7kpZTY"
+}

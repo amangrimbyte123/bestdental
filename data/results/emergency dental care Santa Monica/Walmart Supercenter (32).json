@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "38020 US-18, Prairie du Chien, WI 53821",
+    "latitude": 43.0179255,
+    "longitude": -91.1079462,
+    "rating": 3.8,
+    "ratingCount": 1888,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/882-prairie-du-chien-wi/?veh=seo_loc",
+    "phoneNumber": "(608) 326-2408",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3u-PzgZneuLxHE3Gz9CmK3mreiIF9FuqJrO3jNKitspectzJ0opEZkEYTakjsbcFusP41y5TyOCSQhCUiMV-CfpfSmqe8_5fHPTdPUruR_i4oK3Mcw79hWb7iszjnShOjrzuP",
+    "cid": "10070845151585303930",
+    "fid": "0x87fc9ad5ba35af21:0x8bc2d44ec834fd7a",
+    "placeId": "ChIJIa81utWa_IcRev00yE7Uwos"
+}

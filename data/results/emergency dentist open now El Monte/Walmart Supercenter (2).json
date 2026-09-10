@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "375 S Main St, Timberville, VA 22853",
+    "latitude": 38.6303194,
+    "longitude": -78.7754246,
+    "rating": 4.1,
+    "ratingCount": 1666,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/6952-timberville-va/?veh=seo_loc",
+    "phoneNumber": "(540) 896-0212",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl01pyYaIGKCNyb4zw5uq7ReSpukvMoZ0UFPszXWf6-D0DdHcqXm_JZsROizBf5ogptBC3PU6WbHdJLxnX3st6tHMxgc71Pj_RQLNe9d5_q3mhWQEmELxjl-FEbga1x70ylVCSRRg",
+    "cid": "16865902141925151619",
+    "fid": "0x89b4fa696c98a585:0xea0fb8a381f2d383",
+    "placeId": "ChIJhaWYbGn6tIkRg9PygaO4D-o"
+}

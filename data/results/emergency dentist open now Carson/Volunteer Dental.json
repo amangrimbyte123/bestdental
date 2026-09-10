@@ -1,0 +1,34 @@
+{
+    "position": 11,
+    "title": "Volunteer Dental",
+    "address": "1722 Memorial Dr, Clarksville, TN 37043",
+    "latitude": 36.514674,
+    "longitude": -87.311852,
+    "rating": 4.9,
+    "ratingCount": 248,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://volunteerdental.net/",
+    "phoneNumber": "(931) 645-2749",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.volunteerdental.net/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7dhBfWZD78vztK-eWkGDkXICMvHq91I_VI4caGXm9b4-xhMutSLS3CxucgaAKIO3LOlesVeSIiDNh1fQpKmsImtXNDUlsjJMq0YsUyVs1fBagAT_3jIESppFuWfC6GByFol1pmD1RDsNC",
+    "cid": "4144241116136956132",
+    "fid": "0x8864d938014baf85:0x39834d5686e960e4",
+    "placeId": "ChIJha9LATjZZIgR5GDphlZNgzk"
+}

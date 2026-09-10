@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Rucker Dentistry",
+    "address": "406 Chesterfield Ave, Lancaster, SC 29720",
+    "latitude": 34.7178174,
+    "longitude": -80.76284369999999,
+    "rating": 4.7,
+    "ratingCount": 454,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.ruckerdentistry.org/",
+    "phoneNumber": "(803) 283-9969",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmcAOvH2vHgz3E50a1l0HD7xzOLSEyhm0DAcm4rlpOCIViedXQRe9wbfj_CuD__ZXVei8tOADn14yFuWrNyG2JE6PEaaCzna8ERHgxj8sNAlyED6IO3JLOYUAzZP2gSOSwmAX0n",
+    "cid": "4395494501863236748",
+    "fid": "0x8855d70900bd0fad:0x3cffeef60bbda48c",
+    "placeId": "ChIJrQ-9AAnXVYgRjKS9C_bu_zw"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Burke Rehabilitation Hospital",
+    "address": "785 Mamaroneck Ave Building 7, White Plains, NY 10605",
+    "latitude": 41.017504699999996,
+    "longitude": -73.75234259999999,
+    "rating": 4.5,
+    "ratingCount": 403,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.burke.org/",
+    "phoneNumber": "(914) 597-2500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnKCZSiGwzaHLGY4OzXEcltg22PNcc5BnCAKODsvTM5_xHqRzcd7yYRRcCoPLjruAh7mx9sCOqJFjSho1lycuQC5ugCbbKRCirvkbboQHPEXm1uo3xGTP_3ugm2_ddXuH5Tq9NP",
+    "cid": "9987107293602558225",
+    "fid": "0x89c2941f30e37e2b:0x8a99552b68e4b111",
+    "placeId": "ChIJK37jMB-UwokREbHkaCtVmYo"
+}

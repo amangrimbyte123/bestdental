@@ -1,0 +1,28 @@
+{
+    "position": 16,
+    "title": "Strawberry Hill Dental Spa",
+    "address": "91 Strawberry Hill Ave Ste 135, Stamford, CT 06902",
+    "latitude": 41.0630257,
+    "longitude": -73.5322267,
+    "rating": 4.6,
+    "ratingCount": 10,
+    "type": "Cosmetic dentist",
+    "types": [
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(203) 614-8955",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "Closed",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "10 AM–7 PM",
+        "Monday": "Closed"
+    },
+    "cid": "8814342245989679719",
+    "fid": "0x89c2a1c0882b8c27:0x7a52d59284ef0267",
+    "placeId": "ChIJJ4wriMChwokRZwLvhJLVUno"
+}

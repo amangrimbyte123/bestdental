@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "Mount Carmel Dental",
+    "address": "5551 N University Dr #101, Coral Springs, FL 33067",
+    "latitude": 26.297794,
+    "longitude": -80.249642,
+    "rating": 4.9,
+    "ratingCount": 48,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "http://mcarmeldental.com/",
+    "phoneNumber": "(954) 796-0310",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://mcarmeldental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk8xzlz4iuuMpasTascVON2jKbRAlzzLIXPfVxDmUko8qa26GqfTByse-6BGUAG4Z4q06kdYyn_1PD9dlNUtyuNMwE6545t5NsvlrP7Ub_UeERbRQwhXo-Wg1nyPNMssKitCpSM",
+    "cid": "16226789989152871696",
+    "fid": "0x88d91ac195caa37d:0xe13123859c525510",
+    "placeId": "ChIJfaPKlcEa2YgREFVSnIUjMeE"
+}

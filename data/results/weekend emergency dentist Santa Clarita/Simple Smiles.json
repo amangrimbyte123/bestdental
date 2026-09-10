@@ -1,0 +1,36 @@
+{
+    "position": 4,
+    "title": "Simple Smiles",
+    "address": "712 W Walnut St, Johnson City, TN 37604",
+    "latitude": 36.3096179,
+    "longitude": -82.3601379,
+    "rating": 4.8,
+    "ratingCount": 467,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Endodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "http://thesimplesmiles.com/",
+    "phoneNumber": "(423) 928-5500",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.thesimplesmiles.com/contact-us/?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=AppointmentRequest"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsHhYT2E35CPhrpRxccB-pLpweNlPj0p2T_d87K85jevwU7zcuQWkrWYwSU3cEfPiQqsMb-gMGUU7a2gpaK4cYlrEp4UXxiXyNlTRZPnaD8RMkguG97gsO9IpYV0tMPoyT0S9ClcRV2oDt",
+    "cid": "11392915820473791214",
+    "fid": "0x885a7d4aabaa9067:0x9e1bc4939344b2ee",
+    "placeId": "ChIJZ5Cqq0p9WogR7rJEk5PEG54"
+}

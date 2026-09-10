@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Fairchild Jude DDS",
+    "address": "1434 Sam Houston Jones Pkwy, Moss Bluff, LA 70611",
+    "latitude": 30.3010983,
+    "longitude": -93.223327,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "phoneNumber": "(337) 478-2805",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XyHsf-agPoNRD1mH28e4UA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=355.01102&pitch=0&thumbfov=100",
+    "cid": "14710726910495900642",
+    "fid": "0x863b852c78e05223:0xcc27002f2fe343e2",
+    "placeId": "ChIJI1LgeCyFO4YR4kPjLy8AJ8w"
+}

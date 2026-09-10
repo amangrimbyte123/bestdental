@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Lancaster Family Dental",
+    "address": "387 Sterling St, Lancaster, MA 01523",
+    "latitude": 42.4326483,
+    "longitude": -71.71145489999999,
+    "rating": 5,
+    "ratingCount": 277,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.lancasterdentalma.com/",
+    "phoneNumber": "(978) 365-5302",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/d372b55b-daf2-4135-a84b-3b67e2d5618b/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn9PVzd0odV8aDVa6l6qI8VppuArJHC9RKUm5tKKo483SNd8nxcq5I91ivAuELDNZqWY_4f95fXbaEia9wMtVvPZlWOZQN0PbqvxPVuhoibJUL4ybs_l8AvLhqb9Uh3oF6QqQql2Q",
+    "cid": "7726663722134532070",
+    "fid": "0x89e3f1ad9a5f21b7:0x6b3a9fb7b8b9efe6",
+    "placeId": "ChIJtyFfmq3x44kR5u-5uLefOms"
+}

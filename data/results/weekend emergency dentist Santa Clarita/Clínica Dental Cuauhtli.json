@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Clínica Dental Cuauhtli",
+    "address": "65 Avenida Sur Bis 456, Flores Magón, 77667 Cozumel, Q.R., Mexico",
+    "latitude": 20.4982433,
+    "longitude": -86.9425085,
+    "rating": 5,
+    "ratingCount": 56,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://cozumel-dentistry.com/",
+    "phoneNumber": "+52 987 141 0773",
+    "openingHours": {
+        "Tuesday": "10 AM–8 PM",
+        "Wednesday": "10 AM–8 PM",
+        "Thursday": "10 AM–8 PM",
+        "Friday": "10 AM–8 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://www.dentaldepartures.com/book/dentist/clinica-dental-cuauhtli?utm_source=google&utm_medium=action_center&utm_campaign=book_with_google&rwg_token=AE37R_g4jlYndVQvyBxlO_doOubX0QMIjgruuoj8xkivQb2ucKik0Z_khQBuvWRtczizX3K1_9eE9iY66qpA3VB9QiNwQUoiS26ShO21I0LqA4vQ7XjT878%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkGEo3eOXZkMtbgKvh5S2HCoiCQkTWw-99ZYmd1kRSN6wnK3LCnlxd8OEEai6Ai7lduWv4Z1SnhwF0li29o0QLC9yQPAXwDcCfHHqhcm_HPShWHNCeFiS6Bc_D4coN2vPjp2cEg",
+    "cid": "5485218216655756934",
+    "fid": "0x8f4e5829686bfbfb:0x4c1f68e7f7449e86",
+    "placeId": "ChIJ-_traClYTo8Rhp5E9-doH0w"
+}

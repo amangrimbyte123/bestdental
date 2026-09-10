@@ -1,0 +1,35 @@
+{
+    "position": 9,
+    "title": "Greenwich Dental Group",
+    "address": "18 Field Point Rd, Greenwich, CT 06830",
+    "latitude": 41.0274844,
+    "longitude": -73.6293153,
+    "rating": 5,
+    "ratingCount": 894,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental radiology",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.greenwichdentalgroup.com/",
+    "phoneNumber": "(203) 869-3984",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmUA-r-d7KdxJyv8fxP75aaCNGuRmd1nD_yTo59_rZVzvzWNEhFo_DmIVSAKtkGv46FF2GJCxgC2Es9HonEMXGQA_OjR24jSN8MKmyZtlDvHgB6FsiQjmgiTcsFFZqBi-_wV2k",
+    "cid": "12459889168890144322",
+    "fid": "0x89c2984822c6be93:0xacea6b2f0c6f2642",
+    "placeId": "ChIJk77GIkiYwokRQiZvDC9r6qw"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 1,
+    "title": "Smile Dental Care",
+    "address": "4889 S Archer Ave, Chicago, IL 60632",
+    "latitude": 41.8043194,
+    "longitude": -87.719708,
+    "rating": 4.4,
+    "ratingCount": 164,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Dental clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.smiledentalcenters.com/",
+    "phoneNumber": "(773) 295-7600",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "11 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://booking.adit.com/14ccf87e-7d00-4511-b25e-511fa69a3d54"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEjR_rh8jVk9mFwWj4jjpCBwq8U5xauhlfJxHimWlRqjdvIAXR82wQY4NNgdZtwQ4bY_ImoZIL_FeOVKJTmU64OORbjw3_qIQ-jQ9vtM2ha8NplRwZfeXNwyHvFtjGDNszXtxL",
+    "cid": "5274471067704336250",
+    "fid": "0x880e31930a047a7b:0x4932af7da0979f7a",
+    "placeId": "ChIJe3oECpMxDogRep-XoH2vMkk"
+}

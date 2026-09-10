@@ -1,0 +1,39 @@
+{
+    "position": 14,
+    "title": "Neville Dental Studio",
+    "address": "155 Olde Towne Blvd, Bowling Green, KY 42103",
+    "latitude": 36.969060999999996,
+    "longitude": -86.400975,
+    "rating": 5,
+    "ratingCount": 328,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "https://www.nevilledentalstudio.com/locations/bowling-green/",
+    "phoneNumber": "(270) 282-2339",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://dental4.me/bowlinggreen"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmEQDolc1rOKFce7vDD4x3odwVotbxPKg-CpgxsaeDxnGactmagwAFkez5z2oQteiJWtjiv0vJaR796lxC6xV0GavRCIJEyJMVPFmqL83Fs4WyITTZgHFROxCVEOqjUjlNIj7DSrw",
+    "cid": "18391315548408925991",
+    "fid": "0x8865e76285077c0d:0xff3b140cc7084f27",
+    "placeId": "ChIJDXwHhWLnZYgRJ08IxwwUO_8"
+}

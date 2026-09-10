@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "University Dental Group",
+    "address": "330 Plantation St, Worcester, MA 01604",
+    "latitude": 42.2712048,
+    "longitude": -71.76997759999999,
+    "rating": 4.8,
+    "ratingCount": 692,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.universitydentalgroup.com/",
+    "phoneNumber": "(508) 753-1911",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.universitydentalgroup.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkAkkc3O52BGNEHwSAqxUqWg8dDNXs3lJodAMM2ZiWb9QrEv5hWuYGZ1tSmtmhw_fMRLat61kAi_9JUodhpCuJ0MDkGDmvS5j8YtTpMxFurncLx-xcIA9MPHtrD26PKPigZ7j6Hs4YWbZhx",
+    "cid": "5596445491850527657",
+    "fid": "0x89e406258e8b013b:0x4daa91860a9643a9",
+    "placeId": "ChIJOwGLjiUG5IkRqUOWCoaRqk0"
+}

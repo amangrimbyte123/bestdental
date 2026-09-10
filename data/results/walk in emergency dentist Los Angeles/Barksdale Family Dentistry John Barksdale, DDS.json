@@ -1,0 +1,33 @@
+{
+    "position": 18,
+    "title": "Barksdale Family Dentistry: John Barksdale, DDS",
+    "address": "12045 Coursey Blvd, Baton Rouge, LA 70816",
+    "latitude": 30.4119976,
+    "longitude": -91.0458046,
+    "rating": 4.9,
+    "ratingCount": 49,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service"
+    ],
+    "website": "http://jbarksdale.com/",
+    "phoneNumber": "(225) 292-8783",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=7lwuqB-6U9nYRBhj28cMzA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=339.30374&pitch=0&thumbfov=100",
+    "cid": "9902054818216479589",
+    "fid": "0x8626bb46e687ec91:0x896b2a64d23d0b65",
+    "placeId": "ChIJkeyH5ka7JoYRZQs90mQqa4k"
+}

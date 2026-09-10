@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Donlands Family Dentistry",
+    "address": "415 Donlands Ave, East York, ON M4J 3S2, Canada",
+    "latitude": 43.6943407,
+    "longitude": -79.3427746,
+    "rating": 4.9,
+    "ratingCount": 300,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist"
+    ],
+    "website": "https://www.donlandsfamilydentistry.ca/",
+    "phoneNumber": "+1 416-551-5224",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.donlandsfamilydentistry.ca/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlsU5-xKCr-4MGF4ktU2MuA3gVWXtj7sKKGkfDQlFzY9mqCX7gsiROIUyyafmIXQM-_VMKFBxQNdK6li7IrHqbNCgzrIRGOP5qLTvtWNALf6dw2PR8V1fZOWy-f-gbbK5m4egaB",
+    "cid": "10601645421638796553",
+    "fid": "0x89d4cdfd64a91841:0x93209c574f6d4509",
+    "placeId": "ChIJQRipZP3N1IkRCUVtT1ecIJM"
+}

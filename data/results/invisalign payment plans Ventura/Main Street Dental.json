@@ -1,0 +1,29 @@
+{
+    "position": 16,
+    "title": "Main Street Dental",
+    "address": "99 S Main St, Memphis, TN 38103",
+    "latitude": 35.14253,
+    "longitude": -90.0540479,
+    "rating": 5,
+    "ratingCount": 184,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://msdmemphis.com/",
+    "phoneNumber": "(901) 527-0716",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–5 PM",
+        "Friday": "7:30 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7QlXmJBX12alsiUYxBQrHqjTXxBlZXR0w6yDz1IkfjT8FnrRVewCY02MtBQP0NMY8L7Q8d_Sws9BeZfA8bTAyyjjgFlw8UtOzeaPkDZNfsQ34dE4RzBje432mjobxkEZL1upm",
+    "cid": "8091191563572500592",
+    "fid": "0x87d57e966ff7700b:0x7049afdbac605870",
+    "placeId": "ChIJC3D3b5Z-1YcRcFhgrNuvSXA"
+}

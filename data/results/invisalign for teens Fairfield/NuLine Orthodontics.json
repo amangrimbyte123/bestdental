@@ -1,0 +1,32 @@
+{
+    "position": 18,
+    "title": "NuLine Orthodontics",
+    "address": "2359 Murphy Woods Rd B, Beloit, WI 53511",
+    "latitude": 42.539768099999996,
+    "longitude": -88.9998323,
+    "rating": 4.8,
+    "ratingCount": 341,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.nulineortho.com/",
+    "phoneNumber": "(608) 362-6969",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.nulineortho.com/appointments.html#apptreq"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl2jkY_13d5WT0uGfo4WRgiRnGny9xWTJZnzq7MEVGK3waaKuLquB24oX5ls9tjWrUqZeEuPXSZjd4Y7l9FKDhUp35XVAp8vd07edgbi2EOPJmumkQ7rFQB7bt5jgFeYK_DEDI9BQ",
+    "cid": "6628487315720202548",
+    "fid": "0x8808a75da9aa49c5:0x5bfd1e182baf6934",
+    "placeId": "ChIJxUmqqV2nCIgRNGmvKxge_Vs"
+}

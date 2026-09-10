@@ -1,0 +1,34 @@
+{
+    "position": 8,
+    "title": "Den Pediatrik",
+    "address": "Av 20 de Noviembre, Barrio de Mexicanos, 29240 San Cristóbal de las Casas, Chis., Mexico",
+    "latitude": 16.7406418,
+    "longitude": -92.6379496,
+    "rating": 4.3,
+    "ratingCount": 12,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist",
+        "Dental clinic",
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.facebook.com/denpediatrik",
+    "phoneNumber": "+52 967 631 6201",
+    "openingHours": {
+        "Tuesday": "10 AM–1:30 PM, 4–8 PM",
+        "Wednesday": "10 AM–1:30 PM, 4–8 PM",
+        "Thursday": "10 AM–1:30 PM, 4–8 PM",
+        "Friday": "10 AM–1:30 PM, 4–8 PM",
+        "Saturday": "10 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–1:30 PM, 4–8 PM"
+    },
+    "bookingLinks": [
+        "http://bit.ly/CitaDenPediatrik"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkz2uTM8jfMzsVOWoN8TIhyKj4OzGm7C7JBDoRh1DhYoLW9se9XjTwXBLE8oldVXff3eJYHIuJIEKUmb1hdd9jtPgenpHgL2aPhAAK0IFDGkxiYN2Bsq9wgvHXHYXglD4DaNLrR1A",
+    "cid": "15851001194045780284",
+    "fid": "0x85ed453d6eebd42d:0xdbfa119a9164313c",
+    "placeId": "ChIJLdTrbj1F7YURPDFkkZoR-ts"
+}

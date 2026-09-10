@@ -1,0 +1,39 @@
+{
+    "position": 5,
+    "title": "Best Smiles",
+    "address": "5007 Brook Rd, Richmond, VA 23227",
+    "latitude": 37.599776399999996,
+    "longitude": -77.4535855,
+    "rating": 4.8,
+    "ratingCount": 378,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://bestsmilesdentist.com/north-side-va/",
+    "phoneNumber": "(804) 294-4227",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/bnorthside?rwg_token=AE37R_gTqois3sm6-UkU-aWzns-mU3_q7J_Svh9idD4cHNenJHyyD6CZbzFC_CSPc7jjf-qAtKixSLnBCR5EV9quC98jRlRpw80OjDGsc9pB2Q5v1AX0n0M%3D",
+        "https://book.allinone.dental/best-smiles-north-side?rwg_token=AE37R_jc7CDBLI14qnRoN-FrgZtI8qPeOnqrYVNQwdFlcWmfR1C3c5SJ3DEL0P_MmEaPfW_p68mrxxHCXiYYJBiWR3t0ffD2Pssp5suhotYBlwheQLlkHPw%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlED83pQjFwmR0s29vGvhgGEtXiC3lOapLmYcjxeLvphPc0mMN9l4rsrvDKmA7BnW3lXkJPGP0cxDx_zEZBaNLtd_4jhYRY61vGWwkhlch9TuFxa23ViuejwZXR1J206ULg8Px0SM_B1j4q",
+    "cid": "2442600553652414282",
+    "fid": "0x89b1176e25e16951:0x21e5dc43189fe74a",
+    "placeId": "ChIJUWnhJW4XsYkRSuefGEPc5SE"
+}

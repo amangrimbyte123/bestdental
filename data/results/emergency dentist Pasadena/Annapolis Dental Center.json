@@ -1,0 +1,38 @@
+{
+    "position": 14,
+    "title": "Annapolis Dental Center",
+    "address": "161 B Jennifer Rd, Annapolis, MD 21401",
+    "latitude": 38.987946,
+    "longitude": -76.5404688,
+    "rating": 4.8,
+    "ratingCount": 114,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://annapolisdentalcenter.com/",
+    "phoneNumber": "(410) 571-5014",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://annapolisdentalcenter.com/contact/appointment-form/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl44HsNfAQdEhxhO45gFweT-sIyx99jtoXQ6zxDkCNNPTLbexogMQatxi6FSA84sUE1wNCcCyQcGIyHm43-OLtJvnOvw0EX0VW6T69k1J-_tFBJcySge0S-kTSse307tGatIPLz0Q",
+    "cid": "12397176109973434613",
+    "fid": "0x89b7f6d15b2cf46d:0xac0b9dfd2cecf0f5",
+    "placeId": "ChIJbfQsW9H2t4kR9fDsLP2dC6w"
+}

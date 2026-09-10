@@ -1,0 +1,31 @@
+{
+    "position": 11,
+    "title": "East Side Smiles",
+    "address": "7 N 10th St, Nashville, TN 37206",
+    "latitude": 36.178629099999995,
+    "longitude": -86.7516534,
+    "rating": 4.9,
+    "ratingCount": 501,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.eastsidesmiles.net/",
+    "phoneNumber": "(615) 237-1360",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/Imagen-Dental-Partners?lid=134689&rwg_token=AE37R_jf26WwE3ApfwezG7hnCb66u8GIYQ3lBmjM7KbWgPDG6sbRANKRHS_yChSS6fl4bwraQeA4xQZhg02LLa4Hwd9BFN9WAA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBHcabIxTjwvkGYZ2vxEpXYUhDK5Xuanf-D443US6ArmgSmjk1X-gliZ4999KiYOPNBmuzQeL8LJEfqBFVOTp5XQrjm6swcsGNssj4ytADfIAXUTF5DXny1idfCTCl5-lpvIe1",
+    "cid": "9336808603324773276",
+    "fid": "0x886467d27f899753:0x819301f4c8fbf39c",
+    "placeId": "ChIJU5eJf9JnZIgRnPP7yPQBk4E"
+}

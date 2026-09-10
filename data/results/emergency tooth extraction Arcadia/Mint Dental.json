@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "Mint Dental",
+    "address": "190 Riverwind E Dr Ste 201, Pearl, MS 39208",
+    "latitude": 32.2686383,
+    "longitude": -90.1313402,
+    "rating": 4.9,
+    "ratingCount": 530,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://mintdentalpearl.com/",
+    "phoneNumber": "(601) 882-5600",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mintdentalpearl.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkfDnKqeEOZaZZ-nD8SQOC_uQWJRy7WcC3hdzNiaMg4qV9kKwl28ktorUVfWImzENK3gJLkEs_jWawcHl1ClU-yH5KMctRma--gx_Px5FCUg0k2FVipQT_c2ZI77It22-NPyRtWVrjs6wY",
+    "cid": "2680426018592224170",
+    "fid": "0x86282d68b6ce6677:0x2532c9432ce773aa",
+    "placeId": "ChIJd2bOtmgtKIYRqnPnLEPJMiU"
+}

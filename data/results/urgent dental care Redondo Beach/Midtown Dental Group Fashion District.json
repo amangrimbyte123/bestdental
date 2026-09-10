@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Midtown Dental Group Fashion District",
+    "address": "241 W 37th St Ground Floor, New York, NY 10018",
+    "latitude": 40.7538706,
+    "longitude": -73.9909457,
+    "rating": 4.9,
+    "ratingCount": 752,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.midtowndentalgroup.com/",
+    "phoneNumber": "(212) 730-4440",
+    "openingHours": {
+        "Tuesday": "9 AM–6:45 PM",
+        "Wednesday": "9 AM–5:45 PM",
+        "Thursday": "9 AM–5:45 PM",
+        "Friday": "9 AM–4:45 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:45 PM"
+    },
+    "bookingLinks": [
+        "https://nexhealth.info/book/appt/midtowndentalgroup?lid=324823&rwg_token=AE37R_jDqkzA6-sWPg3M4sxP3NCNfulCBwzv7oUD71LpGWbzpFB20LrWuwU5upYeuXUg1SphkiFdmjUVVDt44sqCKXdbIOwgDg%3D%3D",
+        "https://app.nexhealth.com/appt/midtowndentalgroup?lid=324823"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlfdITVSCuwRiCNcdhJ0jSSj1yCOvfn-Z4e1Y0f29RqTUsvoSsxBiORpQICL059075a0Iur6J52lITPTIthxHusD0I7N4x2-DVdVYrRtNfw75nRTA1O6nfJTfZ37NeRFMt3fc4Umw",
+    "cid": "5213801500433973236",
+    "fid": "0x89c259acf6490b4f:0x485b24d73ac3fff4",
+    "placeId": "ChIJTwtJ9qxZwokR9P_DOtckW0g"
+}

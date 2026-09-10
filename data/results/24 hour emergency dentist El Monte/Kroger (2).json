@@ -1,0 +1,30 @@
+{
+    "position": 19,
+    "title": "Kroger",
+    "address": "4633 Suder Ave, Toledo, OH 43611",
+    "latitude": 41.7056415,
+    "longitude": -83.50075989999999,
+    "rating": 4.2,
+    "ratingCount": 799,
+    "type": "Grocery store",
+    "types": [
+        "Grocery store",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/oh/toledo/suder-avenue/016/00617?cid=loc_01600617_gmb",
+    "phoneNumber": "(419) 727-2640",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "7 AM–10 PM",
+        "Wednesday": "7 AM–10 PM",
+        "Thursday": "7 AM–10 PM",
+        "Friday": "7 AM–10 PM",
+        "Saturday": "7 AM–10 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmjF9vRaGvJisckAWG7NV0QMb9CjA28JXrb9MtAlPNFRecrKzbwEkPGhEpdqxuwnatvniQkqvDjDqPJPvT7um521NAYINSjSR_3i628iu37IZBp6S5HdztfBFOlCHUV43wq",
+    "cid": "3297569231250404335",
+    "fid": "0x883b822f613c0ee7:0x2dc351be9af033ef",
+    "placeId": "ChIJ5w48YS-CO4gR7zPwmr5Rwy0"
+}

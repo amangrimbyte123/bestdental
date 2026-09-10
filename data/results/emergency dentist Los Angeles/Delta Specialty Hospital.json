@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Delta Specialty Hospital",
+    "address": "3000 Getwell Rd, Memphis, TN 38118",
+    "latitude": 35.066930299999996,
+    "longitude": -89.93131939999999,
+    "rating": 2.1,
+    "ratingCount": 117,
+    "type": "Mental health service",
+    "types": [
+        "Mental health service",
+        "Mental health clinic",
+        "Psychiatric hospital"
+    ],
+    "website": "https://www.deltaspecialtyhospital.com/",
+    "phoneNumber": "(901) 672-6238",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmuQToIJfR2KDg9JCLiL5iRdAe93n5fFOh_yUos6tvNJsH40d3nqhRkYOgtPn18N_syEEekdTztco4rwMJ03z_IrGya0bGdLzY3UCWod5_OlYpwL80nHLCSaNXLD9Nj8ydjp5w9",
+    "cid": "4673463987557899828",
+    "fid": "0x887f8671599e7d3b:0x40db7abc50f81e34",
+    "placeId": "ChIJO32eWXGGf4gRNB74ULx620A"
+}

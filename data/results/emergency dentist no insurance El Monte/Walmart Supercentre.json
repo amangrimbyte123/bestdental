@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercentre",
+    "address": "1500 Dundas St E, Mississauga, ON L4X 1L4, Canada",
+    "latitude": 43.609080399999996,
+    "longitude": -79.5773485,
+    "rating": 3.9,
+    "ratingCount": 1883,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Appliance store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Supermarket",
+        "Toy store",
+        "Video game store"
+    ],
+    "website": "https://www.walmart.ca/en/store/1126?utm_source=local&utm_medium=listings&utm_campaign=sc&cmpid=gmb",
+    "phoneNumber": "+1 905-615-1018",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkXK5lV9EbEipt4_OD9NyddtqMfqSXshqmhJrdkJ72AFQmK-rGkT2vnzVIXEtUHLWAnh-9vbHS3HS6YqnhPzC7GxMcLfWW3D_tUGOV8JwgtPG2sg5B9kda0ETLZT9-aiU5QxLBERg",
+    "cid": "7058757079091045594",
+    "fid": "0x882b479423a3c551:0x61f5be2a1efee4da",
+    "placeId": "ChIJUcWjI5RHK4gR2uT-Hiq-9WE"
+}

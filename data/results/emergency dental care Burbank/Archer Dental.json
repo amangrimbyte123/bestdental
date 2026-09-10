@@ -1,0 +1,36 @@
+{
+    "position": 11,
+    "title": "Archer Dental",
+    "address": "5200 S Archer Ave #3, Chicago, IL 60632",
+    "latitude": 41.800228,
+    "longitude": -87.73473899999999,
+    "rating": 4.9,
+    "ratingCount": 719,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.archerdental.org/",
+    "phoneNumber": "(773) 581-1345",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.archerdental.org/contact"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkHXfjKOkBg1ab5wxYeSN8ICaRhB__rVUvtMQZ417j7-ExyN03Zq6HtN9jZVDVwVAnQg_be4bRXqaNMgS9pHBw1xdWU4CggpMEKEBGhhwbiXIoUA_b2Bw_rl5rrryEi_C5L_ZM",
+    "cid": "272454530812376419",
+    "fid": "0x880e319f079693c1:0x3c7f3f3c6847563",
+    "placeId": "ChIJwZOWB58xDogRY3WExvPzxwM"
+}

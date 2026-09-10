@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Arcadia Health Pharmacy",
+    "address": "42-35 Main St, Flushing, NY 11355",
+    "latitude": 40.754671699999996,
+    "longitude": -73.827544,
+    "rating": 2.5,
+    "ratingCount": 49,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy"
+    ],
+    "website": "http://arcadiahealthpharmacy.com/",
+    "phoneNumber": "(718) 878-6999",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–6 PM",
+        "Sunday": "9 AM–6 PM",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlBEEka9Dvh3lJTgF4YIawlsO1EbKrXYhpDJWjoindKkYAju2lhSJI1Ydsx3kGKN1ZKaTUzS7A-dzodIhIRtGM8uVU2AT9G2TD9ZxTc1cWwzBZ57XyGGHdgMIpfFfEXwkRNzdMq",
+    "cid": "14085318619310448578",
+    "fid": "0x89c26012e5759df9:0xc3791aa83431dfc2",
+    "placeId": "ChIJ-Z115RJgwokRwt8xNKgaecM"
+}

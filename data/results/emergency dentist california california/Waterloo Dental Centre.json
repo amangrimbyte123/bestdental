@@ -1,0 +1,35 @@
+{
+    "position": 18,
+    "title": "Waterloo Dental Centre",
+    "address": "Unit #7, 258 King St N, Waterloo, ON N2J 2Y9, Canada",
+    "latitude": 43.476853,
+    "longitude": -80.5247043,
+    "rating": 4.8,
+    "ratingCount": 203,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.waterloodentistoffice.ca/",
+    "phoneNumber": "+1 519-883-0505",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.waterloodentistoffice.ca/waterloo-emergency-dental-centre/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWme-B5YbbBwHMtbU8bL6YxGd1onW22aRN8QSVUWI5FTiRJlT3Yf2u9ZNPSp_jz0sT7ZHgD6fnKGQMCqdmkJvEZjxdhrn74nrMppGpH01lWY4wSU50jNwBR6K69eFPsiOsY5PDW9Zw",
+    "cid": "17630986483796724147",
+    "fid": "0x882bf3f450d12b5f:0xf4add8cb466ac9b3",
+    "placeId": "ChIJXyvRUPTzK4gRs8lqRsvYrfQ"
+}

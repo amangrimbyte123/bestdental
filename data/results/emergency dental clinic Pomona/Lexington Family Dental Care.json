@@ -1,0 +1,39 @@
+{
+    "position": 13,
+    "title": "Lexington Family Dental Care",
+    "address": "230 Lowes Blvd, Lexington, NC 27292",
+    "latitude": 35.7938614,
+    "longitude": -80.26147809999999,
+    "rating": 4.8,
+    "ratingCount": 862,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Endodontist",
+        "Oral surgeon",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "phoneNumber": "(336) 243-8670",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.lexingtonfamilydentalcare.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlOSsUB-u-FQfF9lJQzoBfnRJTQjJP9lGh8DE7jsTPu-WsZM6Ewta2dMSlbPwSNo10AExmm5pKS1pV3MDt3LFWNhs225K5Zg9PZ7e87t2P1ykwjybEKlS6U6fqB-IVTttjUZ0mOyosWTtA",
+    "cid": "10653993040383257218",
+    "fid": "0x885399f1e07b8af7:0x93da963913872a82",
+    "placeId": "ChIJ94p74PGZU4gRgiqHEzmW2pM"
+}

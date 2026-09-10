@@ -1,0 +1,33 @@
+{
+    "position": 1,
+    "title": "Wyda Dental",
+    "address": "1679 Crooked Oak Dr, Lancaster, PA 17601",
+    "latitude": 40.0700474,
+    "longitude": -76.29135749999999,
+    "rating": 5,
+    "ratingCount": 17,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://wydadental.com/",
+    "phoneNumber": "(717) 569-0474",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–12:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=A5SsmqvbgsMtd9r3xPJkiQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=182.96829&pitch=0&thumbfov=100",
+    "cid": "10366710367438150501",
+    "fid": "0x89c623cd02ecd619:0x8fddf4276c829b65",
+    "placeId": "ChIJGdbsAs0jxokRZZuCbCf03Y8"
+}

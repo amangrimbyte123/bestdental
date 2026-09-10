@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "1500 B Cornerside Blvd, Vienna, VA 22182",
+    "latitude": 38.929849,
+    "longitude": -77.24535999999999,
+    "rating": 4.2,
+    "ratingCount": 5546,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5936-vienna-va/?veh=seo_loc",
+    "phoneNumber": "(571) 623-3300",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnQVsIEWYyIV9YixJgUyZXTq3xVQdoq5dhsFyY0U4giDVsu56FSdEqfr_BemtXggEmHvD8hgRYPQvVCYLwwDOpRnF-DjjnZeOlC9_o1zqaNF67lsJYq-3p9hx19_7M9F203TIos",
+    "cid": "867360207267137537",
+    "fid": "0x89b64a60bdf74015:0xc097b8356778801",
+    "placeId": "ChIJFUD3vWBKtokRAYh3VoN7CQw"
+}

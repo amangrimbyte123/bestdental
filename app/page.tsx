@@ -43,6 +43,7 @@ export default async function Home() {
       <HeroSection basicInfo={siteData} cities={heroCities} topics={heroTopics} stats={{
         listingCount: Number(stats.listingCount) || undefined,
         cityCount: Number(stats.cityCount) || undefined,
+        stateCount: Number(stats.stateCount) || undefined,
       }} />
       <RecentSearches basicInfo={siteData} examples={exampleSearches} />
       <PopularTreatments basicInfo={siteData} topics={topics} />
@@ -51,7 +52,12 @@ export default async function Home() {
       <HowItWorks basicInfo={siteData} />
       <WhyBestDental basicInfo={siteData} />
       <Testimonials basicInfo={siteData} />
-      <DentalFAQ basicInfo={siteData} />
+      <DentalFAQ basicInfo={siteData} coverage={{
+        cityCount: Number(stats.cityCount) || undefined,
+        stateCount: Number(stats.stateCount) || undefined,
+        // city slugs end in the state code (`new-york-ny`) — short labels read better here
+        topCities: cities.slice(0, 3).map((c) => `${c.name}, ${c.slug.slice(-2).toUpperCase()}`),
+      }} />
       <HomeCTA basicInfo={siteData} />
     </div>
   );

@@ -1,0 +1,32 @@
+{
+    "position": 3,
+    "title": "UConn School of Dental Medicine",
+    "address": "300 UConn Health Blvd, Farmington, CT 06030",
+    "latitude": 41.730608499999995,
+    "longitude": -72.7902824,
+    "rating": 3.2,
+    "ratingCount": 258,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental school"
+    ],
+    "website": "https://health.uconn.edu/dental",
+    "phoneNumber": "(860) 679-7600",
+    "openingHours": {
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://health.uconn.edu/request-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCLd8KwdDjzq_qtpN6W5PkKH7i7spg-E1c0nZt67Dl-DKKwNOilfZ_9lxTLXoBCgiVXLfK09MeJIttwiaqEshYUbJtxjpm-AVt_I95eu--JblquN3T92duoCRhQmmUszwI90GINF_6NzeA",
+    "cid": "1856846295946141822",
+    "fid": "0x89e7addcfd9bae99:0x19c4d7de405ea07e",
+    "placeId": "ChIJma6b_dyt54kRfqBeQN7XxBk"
+}

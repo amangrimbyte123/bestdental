@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Yoshikane Orthodontics",
+    "address": "477 N El Camino Real # B203, Encinitas, CA 92024",
+    "latitude": 33.0571185,
+    "longitude": -117.26153869999999,
+    "rating": 5,
+    "ratingCount": 19,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.dryoshikane.com/",
+    "phoneNumber": "(760) 942-1132",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncUfjz010NWZiougd3CRdegnlvylPMId5oRjrxx-fsY2OI8y1v8KKkVeoW15NjtBCFw0wyH5FKhew3QZjG24LKj8MD36qmb1zf8rkIbrIwV1u_BhWR5OmzwCZQldFn4Atvb7mS",
+    "cid": "5909819352883647129",
+    "fid": "0x80dc0b85e340fd51:0x5203e563cf5bd299",
+    "placeId": "ChIJUf1A44UL3IARmdJbz2PlA1I"
+}

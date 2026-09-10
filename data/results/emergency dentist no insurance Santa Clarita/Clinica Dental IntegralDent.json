@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Clinica Dental IntegralDent",
+    "address": "Portón Principal Del Colegio San Francisco 75 varas al oeste. Estelí-Nic Semáforo viejo 75 varas al Este, Estelí 31000, Nicaragua",
+    "latitude": 13.0967667,
+    "longitude": -86.3558339,
+    "rating": 4.6,
+    "ratingCount": 17,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://www.facebook.com/integralDent.Rogersanders",
+    "phoneNumber": "+505 8716 7995",
+    "openingHours": {
+        "Tuesday": "8 AM–5:30 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–5:30 PM",
+        "Friday": "8 AM–5:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "http://wa.link/u81mft"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHHHCM9FHEqxTWZizkBFjrHCK3HeemdDVqXMHD7gO-h0Mr8eNjs83rKMMlALdRBKKSNqPG_pIqAIq4D9kr97-Cm1M193DSq1i53nvSdK7MgAKbeV5xNWzJfwrf4SThxvMrLYKb",
+    "cid": "7381220255731779593",
+    "fid": "0x8f718c60d3fa7a0f:0x666f5cb717cf8809",
+    "placeId": "ChIJD3r602CMcY8RCYjPF7dcb2Y"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 15,
+    "title": "Boca Family Dental",
+    "address": "7025 Beracasa Way Ste 203, Boca Raton, FL 33433",
+    "latitude": 26.351144299999998,
+    "longitude": -80.1550255,
+    "rating": 4.9,
+    "ratingCount": 126,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dentist",
+        "Denture care center",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.bocafamilydentalcare.com/",
+    "phoneNumber": "(561) 299-4579",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bocafamilydentalcare.com?rwg_token=AE37R_gfmlExg-iXW6CAMPkV70VC1ge_rlBV7q5VAn71XSyN-Lg3H1rmerbIrLQ2qXVFxlxQujj2uESIuBI8hRgV0IZfF5cP1l7iynuXIX20m6iaH8HWhMU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpm4xCo2fKVyxO1l0uBibmdorLemcAjBJKI-ampjG-oir4pXogRVp8QKcsbu8S38d3br50h2muNktZvFqXYiupVw9sqYn6cAQgV1QESkbmiRQVaj7yXZduEwLaQDaYL3HBd7sqtQ",
+    "cid": "2378577852493503713",
+    "fid": "0x88d8e12a3ce41f79:0x210267f4607c9ce1",
+    "placeId": "ChIJeR_kPCrh2IgR4Zx8YPRnAiE"
+}

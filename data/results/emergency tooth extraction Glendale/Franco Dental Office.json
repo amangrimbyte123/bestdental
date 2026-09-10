@@ -1,0 +1,32 @@
+{
+    "position": 19,
+    "title": "Franco Dental Office",
+    "address": "1124 Bloomingdale Rd, Glendale Heights, IL 60139",
+    "latitude": 41.9008974,
+    "longitude": -88.0829225,
+    "rating": 3.4,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "phoneNumber": "(630) 260-9898",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XNYvP7_wDUe22B3OZbsLQA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=291.66208&pitch=0&thumbfov=100",
+    "cid": "4178657468451011166",
+    "fid": "0x880e5352486631df:0x39fd92d3fd0e3a5e",
+    "placeId": "ChIJ3zFmSFJTDogRXjoO_dOS_Tk"
+}

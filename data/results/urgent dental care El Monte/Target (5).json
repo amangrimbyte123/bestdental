@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "2235 Springfield Ave, Vauxhall, NJ 07088",
+    "latitude": 40.715686,
+    "longitude": -74.2857064,
+    "rating": 3.9,
+    "ratingCount": 1807,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/union-north/2141",
+    "phoneNumber": "(908) 622-9002",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWldYAkr2jwOlPvRjsIgpXkJWNJn-0FKGNZhIeeBB4MyXYqrVRUYoKRm3yWuj0yGsZEwThv-jEio1YnpSaF8dE-tv8k-rczy7tjcio0fsY4kliwmjzd8F3X7tWuVr_4UeJ4T_prL",
+    "cid": "2398703552786878909",
+    "fid": "0x89c3adb4fe293a9b:0x2149e82c215451bd",
+    "placeId": "ChIJmzop_rStw4kRvVFUISzoSSE"
+}

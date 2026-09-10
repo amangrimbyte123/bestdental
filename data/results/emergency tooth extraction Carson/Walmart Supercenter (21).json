@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "1629 Creswell Ln, Opelousas, LA 70570",
+    "latitude": 30.520528799999997,
+    "longitude": -92.0654871,
+    "rating": 4,
+    "ratingCount": 2956,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/543-opelousas-la/?veh=seo_loc",
+    "phoneNumber": "(337) 942-9853",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkypyEobaseNTO7a8Gi7ZdGB4rYhRp_kcTk877evLufffs8wGHx1ME8YQK2R0wqIia_ZkPpU98kuD5R9m17Ct9UNr3KpwXyKnv-zo3j9wse8XoiYZOxUuso8ammT-Oba1clkyU",
+    "cid": "8195074703664678253",
+    "fid": "0x8624eb56c13b1f5b:0x71bac1060bb9056d",
+    "placeId": "ChIJWx87wVbrJIYRbQW5CwbBunE"
+}

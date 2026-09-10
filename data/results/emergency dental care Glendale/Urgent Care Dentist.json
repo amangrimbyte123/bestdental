@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Urgent Care Dentist",
+    "address": "2120 37th St NW, Washington, DC 20007",
+    "latitude": 38.9188763,
+    "longitude": -77.07320829999999,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(866) 332-0931",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn6PophUH-AtwsbKmI5pej6NHlEwj7Qd1imh6_0AReVtj4tZzD2wINQoDc-OWwmjdaawGDYCJ3WVBFaSQgyVDOwd56R3LqTV15F6Pm7_swm1jIUy7LiCm1v2ox0QxTpUlpN3MEcFkjT2tPt",
+    "cid": "15264399896978802874",
+    "fid": "0x89b7b7ceae4bca09:0xd3d60ad500ee48ba",
+    "placeId": "ChIJCcpLrs63t4kRukjuANUK1tM"
+}

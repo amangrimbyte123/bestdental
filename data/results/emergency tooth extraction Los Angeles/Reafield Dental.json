@@ -1,0 +1,40 @@
+{
+    "position": 15,
+    "title": "Reafield Dental",
+    "address": "9925 Rea Rd Ste 104, Waxhaw, NC 28173",
+    "latitude": 35.0196101,
+    "longitude": -80.8065495,
+    "rating": 5,
+    "ratingCount": 86,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://reafielddental.com/",
+    "phoneNumber": "(980) 998-1629",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://rwl.io/424LP2e"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmgX8jZ_Qcfxn3lVugeBXFw4pfmF6cTWjbDscc0lt4k-CeEilwQ1RGfdkl11tXJ_2yeVpd1Vl-nDKQVU8yinTlzbIYhhIq49aBZfbG_pGQUm7Lh9rVIlm0Dx3tfz-SSysaTa0qO",
+    "cid": "14466527529115751089",
+    "fid": "0x885429fd026f4d13:0xc8c36e240a5a92b1",
+    "placeId": "ChIJE01vAv0pVIgRsZJaCiRuw8g"
+}

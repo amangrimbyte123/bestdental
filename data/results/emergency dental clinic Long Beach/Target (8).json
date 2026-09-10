@@ -1,0 +1,38 @@
+{
+    "position": 15,
+    "title": "Target",
+    "address": "1628 Highwoods Blvd, Greensboro, NC 27410",
+    "latitude": 36.1139419,
+    "longitude": -79.8760585,
+    "rating": 4.2,
+    "ratingCount": 711,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/greensboro-new-garden/2108",
+    "phoneNumber": "(336) 455-9900",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–11 PM",
+        "Wednesday": "8 AM–11 PM",
+        "Thursday": "8 AM–11 PM",
+        "Friday": "8 AM–11 PM",
+        "Saturday": "8 AM–11 PM",
+        "Sunday": "8 AM–11 PM",
+        "Monday": "8 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnkR00jKJMVpkPnymmhK5jUvmZ0NJY8iKK0kUx38exw4Vfizz15ST8MKjqSs0yhAMIT-fQ-NxTgVSv2VXx0cITJpX_q9qaMRcVhU8B6KM-dKm94UeJDKXQQCOj8MfuRTZ-qPJyPSA",
+    "cid": "4510245902291429104",
+    "fid": "0x88531c8b0acf0351:0x3e979cc077bde6f0",
+    "placeId": "ChIJUQPPCoscU4gR8Oa9d8Cclz4"
+}

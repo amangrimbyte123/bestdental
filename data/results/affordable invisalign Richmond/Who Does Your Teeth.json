@@ -1,0 +1,39 @@
+{
+    "position": 15,
+    "title": "Who Does Your Teeth",
+    "address": "2215 Pump Rd, Henrico, VA 23233",
+    "latitude": 37.6232256,
+    "longitude": -77.6065309,
+    "rating": 4.9,
+    "ratingCount": 162,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Dentist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.whodoesyourteeth.com/",
+    "phoneNumber": "(804) 447-1435",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–12 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.whodoesyourteeth.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlaD4ASsstxZAibX5pEnlvOHdbV9HtXUvyQN3SnGGJ7wE-tYPqXnNoWFs1EBgZnL6FZaCfaf8p84WBjP9VPGRNleDnVWBnBoMTUTFH0xKFBuWslEFWOYkhQbHfM6RBUWYYV9D0uM8UlsTv8",
+    "cid": "1063417473124331660",
+    "fid": "0x89b16aff42c154ad:0xec2048ebd84f08c",
+    "placeId": "ChIJrVTBQv9qsYkRjPCEvY4Ewg4"
+}

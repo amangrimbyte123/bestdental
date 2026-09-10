@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Walmart Supercenter",
+    "address": "3501 20th Ave, Valley, AL 36854",
+    "latitude": 32.8351551,
+    "longitude": -85.1788784,
+    "rating": 3.8,
+    "ratingCount": 2946,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/733-valley-al/?veh=seo_loc",
+    "phoneNumber": "(334) 768-2118",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkg8CVcfv4QSGx5WVW8KvLK4Z-oxrCOPym9bLTKRbF4PgC55s4JMB1BlrA9NI8QDF3CWESZOrpX5CTqiWups-3RJRVF03XLwz3GKfG5RfSrRXPhqagpngX5tSD85LK0pZnEnff8",
+    "cid": "5503370028523126264",
+    "fid": "0x888cbb236f4c8cfd:0x4c5fe5e201a6fdf8",
+    "placeId": "ChIJ_YxMbyO7jIgR-P2mAeLlX0w"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 20,
+    "title": "Union Hospital Regional",
+    "address": "3901 S 7th St, Terre Haute, IN 47802",
+    "latitude": 39.4195846,
+    "longitude": -87.4086512,
+    "rating": 4.2,
+    "ratingCount": 1278,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.union.health/regional",
+    "phoneNumber": "(812) 232-0021",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkqTEkKtxs-qXOi__ZNqchIbA6fUP3YzTYKWrWea5SD7T6CcpnW4nxWLu8zoZ-IZSE3eaDPX-1gJObLE-R4GMSNX4dTd_ElkI0T0pGr5tybn9rX6sGCgjvEsb1deauu3Hl9OoNi",
+    "cid": "9161860878963345266",
+    "fid": "0x886d7af7043f613d:0x7f2577ed84288772",
+    "placeId": "ChIJPWE_BPd6bYgRcocohO13JX8"
+}

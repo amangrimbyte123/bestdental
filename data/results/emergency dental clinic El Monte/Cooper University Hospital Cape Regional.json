@@ -1,0 +1,29 @@
+{
+    "position": 3,
+    "title": "Cooper University Hospital Cape Regional",
+    "address": "2 Stone Harbor Blvd, Cape May Court House, NJ 08210",
+    "latitude": 39.0875407,
+    "longitude": -74.8169302,
+    "rating": 2.5,
+    "ratingCount": 364,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "General hospital"
+    ],
+    "website": "https://www.cooperhealth.org/locations/cooper-university-hospital-cape-regional",
+    "phoneNumber": "(609) 463-2273",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl7zOiGilrda_owpqtx_u50Gj6RSS5EBJyZaHy3gAEkzB8UIsx2QP3Un89lq5Q-zNn-wFPwvwrAdS83S6WFDLeBaMy6L5wmMJ_XdetrCh2qGUxuzTGcgS56jPusiZeSXssQNk0",
+    "cid": "13894969951677228925",
+    "fid": "0x89c0af19ce2dc4a3:0xc0d4d98d6672a77d",
+    "placeId": "ChIJo8QtzhmvwIkRfadyZo3Z1MA"
+}

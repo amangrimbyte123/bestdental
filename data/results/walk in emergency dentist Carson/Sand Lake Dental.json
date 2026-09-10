@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "Sand Lake Dental",
+    "address": "7932 W Sand Lake Rd Ste 301, Orlando, FL 32819",
+    "latitude": 28.4486577,
+    "longitude": -81.4911104,
+    "rating": 4.9,
+    "ratingCount": 640,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.sandlakedental.com/",
+    "phoneNumber": "(407) 355-0608",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "10 AM–7 PM",
+        "Friday": "9 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://bookmydentistnow.com/OnlineScheduling/Filter/0f74d10f-0c15-4d1a-99a3-d5515835d205",
+        "https://sandlakedental.com/contact-us/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmxW_LsEKWP-1yRGm3fk9yvB-OuOZPDEANBbSX72q-wg0L_iA3V7qFWtxIUjR8rHb8-yYjiRFZmTgh40ujQzkrwLTr4rIv-IaQittz121Y1XDh7oLe9WfHPuNNMtAd7yfFBsggl",
+    "cid": "17572231056578774428",
+    "fid": "0x88e77fb611d7eb4f:0xf3dd1b0b5677059c",
+    "placeId": "ChIJT-vXEbZ_54gRnAV3Vgsb3fM"
+}

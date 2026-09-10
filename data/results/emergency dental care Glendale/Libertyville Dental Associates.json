@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Libertyville Dental Associates",
+    "address": "1641 N Milwaukee Ave Ste 3, Libertyville, IL 60048",
+    "latitude": 42.303163399999995,
+    "longitude": -87.9592117,
+    "rating": 5,
+    "ratingCount": 476,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://libertyvilledental.com/",
+    "phoneNumber": "(847) 367-6360",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8:30 AM–7 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/libertyville-dental"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnPVmAf80Y3RvXrdPZQgjwKOnEX0e58-GIxNoh--NNcw0lCjpQGm_706lCMu0E-WLjDS1jq6uS82Gq0peA5kr5vU-D8raoHytJmMvF_DT2uzv6E2ykDcBe3x7C8qABGALxFprm_",
+    "cid": "12771793396354602817",
+    "fid": "0x880f913136bb1d1d:0xb13e866d16655741",
+    "placeId": "ChIJHR27NjGRD4gRQVdlFm2GPrE"
+}

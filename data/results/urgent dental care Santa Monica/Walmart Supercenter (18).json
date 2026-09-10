@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart Supercenter",
+    "address": "3795 Buford Dr, Buford, GA 30519",
+    "latitude": 34.0884752,
+    "longitude": -83.9899961,
+    "rating": 4,
+    "ratingCount": 4963,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1314-buford-ga/?veh=seo_loc",
+    "phoneNumber": "(770) 271-8210",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9DUtXilK_FKVhX4xi6wpvwJaYFRc4lCm0nKuRvPm4olulL8r-Ga59wMCCPTxrGdXIR_sKouTSwgOHqDNQayRZ_T7g7Um47Bkl4fSvz8f4TbIV0vfZ4oonwmOmolQh54yGuCyixg",
+    "cid": "2706025387807216191",
+    "fid": "0x88f5947217917443:0x258dbbc0c970123f",
+    "placeId": "ChIJQ3SRF3KU9YgRPxJwycC7jSU"
+}

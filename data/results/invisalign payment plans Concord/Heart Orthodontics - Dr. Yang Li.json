@@ -1,0 +1,33 @@
+{
+    "position": 12,
+    "title": "Heart Orthodontics - Dr. Yang Li",
+    "address": "1732 Main St Ste C1A, Concord, MA 01742",
+    "latitude": 42.4528703,
+    "longitude": -71.4099698,
+    "rating": 5,
+    "ratingCount": 53,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "https://heartorthodontics.com/",
+    "phoneNumber": "(978) 341-8586",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "10 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "http://heartorthodontics.com/make-an-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmtWjS8Kz7jIOoyxXRu-BOsQSIdK4KL22oF8CmE9sBNJ4ntxAKrhp2imYyfPKK3Nu2VmiPMN9UXuoXZ1G5yPYvm1MhEG09jIxJBeauoa94NrhWRc9v5lrfpuNLV7G6k14NlrkQi1Q",
+    "cid": "1181882805867056323",
+    "fid": "0x89e390f44540b1e1:0x1066e42669d90cc3",
+    "placeId": "ChIJ4bFARfSQ44kRwwzZaSbkZhA"
+}

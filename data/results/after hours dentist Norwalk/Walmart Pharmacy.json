@@ -1,0 +1,32 @@
+{
+    "position": 15,
+    "title": "Walmart Pharmacy",
+    "address": "650 Main Ave, Norwalk, CT 06851",
+    "latitude": 41.159118299999996,
+    "longitude": -73.4175793,
+    "rating": 4.9,
+    "ratingCount": 26,
+    "type": "Pharmacy",
+    "types": [
+        "Pharmacy",
+        "Herbal medicine store",
+        "Medical supply store",
+        "Parapharmacy",
+        "Vitamin & supplements store"
+    ],
+    "website": "https://www.walmart.com/store/2954-norwalk-ct/pharmacy/?veh=seo_loc",
+    "phoneNumber": "(203) 846-8365",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–7 PM",
+        "Sunday": "10 AM–6 PM",
+        "Monday": "9 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEkj-1_sLYAzRsRQpiVu6AtkAS-xzYW4iiBiYbskdTD5TBtNwsnBf4OrVDUC1jLEXtGYg45eekmMadZuoBS7Kk8P5XVeARfYQ12tJ-05laQ8DbWwRm25WwbEOUzVXBxGtLr89Nag",
+    "cid": "17036279601954759766",
+    "fid": "0x89e81d1d017f0145:0xec6d060930bf2456",
+    "placeId": "ChIJRQF_AR0d6IkRViS_MAkGbew"
+}

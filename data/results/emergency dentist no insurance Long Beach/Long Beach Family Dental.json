@@ -1,0 +1,28 @@
+{
+    "position": 7,
+    "title": "Long Beach Family Dental",
+    "address": "303 E Park Ave C, Long Beach, NY 11561",
+    "latitude": 40.5889288,
+    "longitude": -73.6550231,
+    "rating": 4.7,
+    "ratingCount": 15,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.longbeachfamilydental.com/",
+    "phoneNumber": "(516) 431-5913",
+    "openingHours": {
+        "Tuesday": "10 AM–4 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "10 AM–6 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=M_d_YQD3NwwZchItyDoZIw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=30.351606&pitch=0&thumbfov=100",
+    "cid": "4545269943560868102",
+    "fid": "0x89c26ffff30ebfbf:0x3f140aee8a349106",
+    "placeId": "ChIJv78O8_9vwokRBpE0iu4KFD8"
+}

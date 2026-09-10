@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Endeavor Health Evanston Hospital",
+    "address": "2650 Ridge Ave, Evanston, IL 60201",
+    "latitude": 42.0655467,
+    "longitude": -87.6843736,
+    "rating": 3,
+    "ratingCount": 453,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Doctor"
+    ],
+    "website": "https://www.endeavorhealth.org/locations/evanston-hospital",
+    "phoneNumber": "(847) 570-2000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnL66QJUc95gpS9GabvUdRAYqfoX-jTLxUkz1Lb0lmzBfkHaJNaTEdP4Ue_1BIi21QN6exLgVYSjPaBUU5hCxsFu4hlfcjEynRnRD8ir74jwlrt4LT6VxkD6DFWvEtG__Bx0HTzOti0w6Yi",
+    "cid": "14795878253498711156",
+    "fid": "0x880fd1335e138603:0xcd5584e12fb7bc74",
+    "placeId": "ChIJA4YTXjPRD4gRdLy3L-GEVc0"
+}

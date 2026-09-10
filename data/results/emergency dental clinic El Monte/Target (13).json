@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Target",
+    "address": "5800 S University Dr, Davie, FL 33328",
+    "latitude": 26.048294,
+    "longitude": -80.2498474,
+    "rating": 4.2,
+    "ratingCount": 1212,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/davie/2022",
+    "phoneNumber": "(954) 377-0041",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–12 AM",
+        "Wednesday": "7 AM–12 AM",
+        "Thursday": "7 AM–12 AM",
+        "Friday": "7 AM–12 AM",
+        "Saturday": "7 AM–12 AM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–12 AM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnT-JH-nj-GDs04ExeHqhADH0bshUFGI3AkcCsIpjWTSmf9VY1-oZXwdAOA6kuNuA7NDT1ZVgKb-JH1yQ0QGJOJQLm5npUCIREos1G5t5PPK_SZPn3DhtdiiW50Z2mLI7_CNvTyhQ",
+    "cid": "6816344828192586487",
+    "fid": "0x88d9a85c1d999dcf:0x5e988581b6fd7af7",
+    "placeId": "ChIJz52ZHVyo2YgR93r9toGFmF4"
+}

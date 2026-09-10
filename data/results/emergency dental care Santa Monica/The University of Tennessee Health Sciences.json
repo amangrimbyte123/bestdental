@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "The University of Tennessee Health Sciences",
+    "address": "855 Monroe Ave, Memphis, TN 38163",
+    "latitude": 35.1387441,
+    "longitude": -90.03270979999999,
+    "rating": 2,
+    "ratingCount": 1,
+    "type": "University",
+    "types": [
+        "University"
+    ],
+    "website": "http://www.uthsc.edu/",
+    "phoneNumber": "(901) 448-5500",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHtH0UmaJFUAdWQzVAF7qJglA5_RFawbHrhrZ1968kbLlC_MVmG8qJjoHK_5WH68IiItwhG11UJGQ42kAKW6b1aB-EgtXPCve1DtSI0xSL_GkYwfWd8GqCDcsUdcnsrdraXJUA",
+    "cid": "12760461938769056330",
+    "fid": "0x87d57e64a009f567:0xb11644868638d24a",
+    "placeId": "ChIJZ_UJoGR-1YcRStI4hoZEFrE"
+}

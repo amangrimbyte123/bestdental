@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "William Fessler Family Dentistry",
+    "address": "116 East Ave, Norwalk, CT 06851",
+    "latitude": 41.1144756,
+    "longitude": -73.4080955,
+    "rating": 4.8,
+    "ratingCount": 52,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://www.wfesslerdds.com/",
+    "phoneNumber": "(203) 838-3939",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–1 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpuaIulynP7DwmU9DT1Wek_lSDJXEkGDzkbu78XaTGKKO2T9tKu34hSemoxEY9SF2oARghHqgx93QPGLb9d4u0aflztwyDgMeTQKH29RGUAB11mdEv6hCJwuSkUrliB9mLuhQp",
+    "cid": "6065231883127642960",
+    "fid": "0x89e81c2fe810cbe9:0x542c084342325b50",
+    "placeId": "ChIJ6csQ6C8c6IkRUFsyQkMILFQ"
+}

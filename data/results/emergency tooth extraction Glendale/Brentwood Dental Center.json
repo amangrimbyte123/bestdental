@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Brentwood Dental Center",
+    "address": "104 E Park Dr #201, Brentwood, TN 37027",
+    "latitude": 36.036105299999996,
+    "longitude": -86.79044789999999,
+    "rating": 5,
+    "ratingCount": 161,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "http://www.brentwooddentaltn.com/",
+    "phoneNumber": "(615) 373-8307",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/1157ab36-9296-4312-b3d2-1d137d7ffcb7?rwg_token=AE37R_jnW8kKdMnbzUkPAyYD3CRPiNSzoDHtY0a1SIBjKATYwKmBpJojBv9hsc8igbSD3CoYj2oKVY_Y7cguXFLrdOy47Yon0Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnfj_T90Ca8iPue7aSb1DwZz-2j_BoM6FY_iLiZ4jvPRgcZboSyf0v4hoMw25DzXygBHwdQp5A7mItdpIb2yyKI2UCed5gF8-q92IhOthMsBo_4DEdF904HMMV-EVsATyAt4R0",
+    "cid": "2671609339302244149",
+    "fid": "0x88647b2f8be3a10b:0x2513768a0fb9ef35",
+    "placeId": "ChIJC6Hjiy97ZIgRNe-5D4p2EyU"
+}

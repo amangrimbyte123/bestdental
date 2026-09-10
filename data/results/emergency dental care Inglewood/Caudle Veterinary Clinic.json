@@ -1,0 +1,31 @@
+{
+    "position": 10,
+    "title": "Caudle Veterinary Clinic",
+    "address": "3607 Gallatin Pike, Nashville, TN 37216",
+    "latitude": 36.2124166,
+    "longitude": -86.7323085,
+    "rating": 4.4,
+    "ratingCount": 380,
+    "type": "Animal hospital",
+    "types": [
+        "Animal hospital",
+        "Pet boarding service",
+        "Pet groomer",
+        "Veterinarian"
+    ],
+    "website": "http://www.caudlevetclinic.com/",
+    "phoneNumber": "(615) 227-6230",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "8:30 AM–2:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-bsPn2ywdVNMA411b4fJfo7Zgz51w82Xk5_XkGFz14s4oyGOs1DZjBbovPbIF-HaXNy0g9mqWGVjGgKOzq7gJmp13MHz7m40tOh-XxVEu0zCMy5Cp4Gl8LTpbmMXMLOx1F53Ycw",
+    "cid": "2198340312373860458",
+    "fid": "0x88646804ba82abff:0x1e8212dde677186a",
+    "placeId": "ChIJ_6uCugRoZIgRahh35t0Sgh4"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Dental Center of Florence",
+    "address": "8076 US-42, Florence, KY 41042",
+    "latitude": 38.9832825,
+    "longitude": -84.645281,
+    "rating": 4.6,
+    "ratingCount": 2322,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.dcof.com/?y_source=1_MjAxMjkzOTc2NC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+    "phoneNumber": "(859) 282-9741",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.neuralityhealth.ai/scheduler/83c112ab-9d69-427f-9c35-f88de20aa6f7"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn5PqKSmQUq051BLjOhQZtiQo800sMfdzrseqgHqs80SbdobxZ9waVr_EIECJO-UirszAb7A0yViXVR7KOtYHeKfUOp5SoXs1SjUjvrZe8BldfrNx_lYRFvD7cvw5EwR-5GEvG-ow",
+    "cid": "1911311173697203822",
+    "fid": "0x8841c703bbc55f39:0x1a865762cb74ee6e",
+    "placeId": "ChIJOV_FuwPHQYgRbu50y2JXhho"
+}

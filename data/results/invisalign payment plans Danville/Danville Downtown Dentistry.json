@@ -1,0 +1,29 @@
+{
+    "position": 12,
+    "title": "Danville Downtown Dentistry",
+    "address": "94 S Tennessee St, Danville, IN 46122",
+    "latitude": 39.7600401,
+    "longitude": -86.5217388,
+    "rating": 4.8,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist"
+    ],
+    "website": "https://danvilledowntowndentistry.com/",
+    "phoneNumber": "(317) 745-1400",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmw53LmWxhcEaaTe9N3RfdqPzfZO1okyHzeT6elLOxKmp-h-sWI7c7aI72yWbU6U6v9BFqabai-DG7eqIzjYdZo18krl2Zk-GOaOPagr-wK-dwlHqO3iz7bjukolS9ZLYuyhed5",
+    "cid": "13496529294957123342",
+    "fid": "0x886cb92443b09d39:0xbb4d4de2d692970e",
+    "placeId": "ChIJOZ2wQyS5bIgRDpeS1uJNTbs"
+}

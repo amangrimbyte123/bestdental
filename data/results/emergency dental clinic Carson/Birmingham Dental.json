@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Birmingham Dental",
+    "address": "1021 19th St S, Birmingham, AL 35205",
+    "latitude": 33.5005936,
+    "longitude": -86.797884,
+    "rating": 4.9,
+    "ratingCount": 257,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "https://birminghamdental.com/",
+    "phoneNumber": "(205) 324-1323",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/birmingham-dental/g/google-schedule-link?rwg_token=AE37R_gSfyqgSX7hPMOZ7syQST7h6qMPbTL_ZEqN7MUvFnF1MFgc6cZElmV_uISdBgoRARzEkewKiB4ekOoOn8d9Zwk-l6LhhUy23WdvszR32P0tUgfVekc%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmpsAaZbyEHRj1X7EgnhzVTDBsNZVfk0lZClIhuyubEha-5H1ed9Aibi15AJfUh1bDf-fHKH6ysYmg88rHyOKjHR9Tl6ixKhdOj3H3DrSnlf-Zarzn6Qt6ERMFyJ5UaipCcERWSvQ",
+    "cid": "17062634036017033465",
+    "fid": "0x88891bc3742b3da5:0xeccaa7410948f0f9",
+    "placeId": "ChIJpT0rdMMbiYgR-fBICUGnyuw"
+}

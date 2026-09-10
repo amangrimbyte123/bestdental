@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "South Carolina Department of Health & Human Services",
+    "address": "Jefferson Square, 1801 Main St, Columbia, SC 29201",
+    "latitude": 34.0097058,
+    "longitude": -81.0376723,
+    "rating": 2.3,
+    "ratingCount": 45,
+    "type": "Social services organization",
+    "types": [
+        "Social services organization",
+        "Government"
+    ],
+    "website": "https://www.scdhhs.gov/",
+    "phoneNumber": "(803) 898-2500",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=bUsqxAx2oMXCBwkSaV5mjg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=256.2812&pitch=0&thumbfov=100",
+    "cid": "7187066711903631750",
+    "fid": "0x88f8a4d158bce959:0x63bd9718840cf986",
+    "placeId": "ChIJWem8WNGk-IgRhvkMhBiXvWM"
+}

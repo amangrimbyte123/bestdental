@@ -1,0 +1,32 @@
+{
+    "position": 16,
+    "title": "Apex CliniCare: Urgent Care and Wellness Center",
+    "address": "4936 Wunnenberg Way, West Chester Township, OH 45069",
+    "latitude": 39.345501999999996,
+    "longitude": -84.45776599999999,
+    "rating": 4.9,
+    "ratingCount": 581,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Wellness center"
+    ],
+    "website": "http://www.apexclinicare.com/",
+    "phoneNumber": "(513) 805-4361",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.apexclinicare.com/book-an-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkkCedZKkThjjwa0zjNHny2Z2PC6Bx6Rr_On-P5t9XAFAML8NffwGmCY5CF0kjE4s8myG1xoJfpP22l1S78YyV-nHPFuSgpp9rZZ0pefCW-EhfuCvi5M-Gr8gxojdfMhX6Q4rHU",
+    "cid": "7351944609509217968",
+    "fid": "0x88404f8a906408fb:0x66075aab8a2516b0",
+    "placeId": "ChIJ-whkkIpPQIgRsBYliqtaB2Y"
+}

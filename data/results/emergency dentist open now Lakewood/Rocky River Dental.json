@@ -1,0 +1,35 @@
+{
+    "position": 17,
+    "title": "Rocky River Dental",
+    "address": "21851 Center Ridge Rd Ste 506, Rocky River, OH 44116",
+    "latitude": 41.458594,
+    "longitude": -81.861704,
+    "rating": 4.8,
+    "ratingCount": 85,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.rockyriverdental.com/",
+    "phoneNumber": "(440) 331-3211",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.rockyriverdental.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkrOD7Sw6KthYeyXEYQs_NpbGrFkudMZmWsa_RQZxxV2LQ2Tfh_VOGP1Y4fyFwmOhwg10YrLlHEQIirBML67ckUzSH7n2GPQ70bz-McUBa7BGby8zUEhsYqEPOnu3WxlfdCynwdDA",
+    "cid": "3669817778577611624",
+    "fid": "0x8830ed4c117d786d:0x32edcfd37a881b68",
+    "placeId": "ChIJbXh9EUztMIgRaBuIetPP7TI"
+}

@@ -1,0 +1,36 @@
+{
+    "position": 15,
+    "title": "Loudoun Smile Center",
+    "address": "20405 Exchange St #201, Ashburn, VA 20147",
+    "latitude": 39.0514637,
+    "longitude": -77.4542338,
+    "rating": 4.9,
+    "ratingCount": 1183,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.loudounsmilecenter.com/",
+    "phoneNumber": "(703) 297-4407",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.loudounsmilecenter.com/",
+        "https://book.modento.io/loudoun-smile-center/g/google-schedule-link?rwg_token=AE37R_jjWX4NbePqjBcD29NVYE8ofX3gV_EG6OzY40qitsBr1nn5GSuhka5mGZ6CVihIc4uIEXYTJdDIkrp8xymaO6WK0EV7pg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl-ioRuUfJi5wMNAt791ZmMHW-trsc1zqQKD0DU9i9q05XVyNwaXzr3UUt5fiMppmA44v6QvyM_InnhBewGts63MokkM7-UBTpfQuEzLsn2Z-aVdWAQ8JkJkRE0-npevYjd_74",
+    "cid": "6421921722201973696",
+    "fid": "0x89b639593f0acd61:0x591f3fc81336a3c0",
+    "placeId": "ChIJYc0KP1k5tokRwKM2E8g_H1k"
+}

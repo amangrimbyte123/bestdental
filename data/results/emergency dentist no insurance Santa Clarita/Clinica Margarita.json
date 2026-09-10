@@ -1,0 +1,29 @@
+{
+    "position": 6,
+    "title": "Clinica Margarita",
+    "address": "C. Isla Margarita, 29, 35109 El Tablero, Las Palmas, Spain",
+    "latitude": 27.7684321,
+    "longitude": -15.6051819,
+    "rating": 4.9,
+    "ratingCount": 90,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "website": "https://clinicamargarita.com/",
+    "phoneNumber": "+34 635 87 91 27",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmUauZ1f6-j63RGEPzwz-r8syTsrI_OQoWvG50uzMHAAKa7Vf1krYZEDNOIhknQUXbcTokYDK6WA9_ZarbB8wL0C1qLWRD6YoC50tpIcUl74ywwvu5xINg3NqygZXOGoSzr4C7GF426n_5e",
+    "cid": "15110300412745899565",
+    "fid": "0xc3f7d508f13e359:0xd1b2922ae7285e2d",
+    "placeId": "ChIJWeMTj1B9PwwRLV4o5yqSstE"
+}

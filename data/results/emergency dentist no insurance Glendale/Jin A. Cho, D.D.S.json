@@ -1,0 +1,26 @@
+{
+    "position": 6,
+    "title": "Jin A. Cho, D.D.S",
+    "address": "6202 Evanston Ave, Indianapolis, IN 46220",
+    "latitude": 39.8690195,
+    "longitude": -86.1272114,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.chofamilydentalcare.com/",
+    "phoneNumber": "(317) 251-0085",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=dESQE7g3_YTiCpKiquMuvg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=238.95387&pitch=0&thumbfov=100",
+    "cid": "209175531302332571",
+    "fid": "0x886b52511c2093f5:0x2e7240996faa89b",
+    "placeId": "ChIJ9ZMgHFFSa4gRm6j6lgkk5wI"
+}

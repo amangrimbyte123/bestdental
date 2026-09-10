@@ -1,0 +1,30 @@
+{
+    "position": 4,
+    "title": "Chelsea Orthodontics",
+    "address": "131 Arlington St, Chelsea, MA 02150",
+    "latitude": 42.3934141,
+    "longitude": -71.0384594,
+    "rating": 5,
+    "ratingCount": 361,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist"
+    ],
+    "website": "http://smilesforchelsea.com/",
+    "phoneNumber": "(617) 889-1990",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–2 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–2 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnWFA7x-3uLesJKKIdKGZzkvez2y8jXpQ22LOgsT0RcIqtoEzU_nd0tmmTySY77Yk4mn9b6_0RAwTRACZx3cRFQP87WqK1JoLmeY8gZemNmtyJt30T7n9I8ZQDPj87ltjsM9ZZd",
+    "cid": "3050738943906434194",
+    "fid": "0x89e371ae259e0f85:0x2a5666e7edfe4c92",
+    "placeId": "ChIJhQ-eJa5x44kRkkz-7edmVio"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 2,
+    "title": "Shore Medical Center",
+    "address": "100 Medical Center Way, Somers Point, NJ 08244",
+    "latitude": 39.314344899999995,
+    "longitude": -74.59312,
+    "rating": 3.1,
+    "ratingCount": 333,
+    "type": "General hospital",
+    "types": [
+        "General hospital",
+        "Hospital"
+    ],
+    "website": "http://www.shoremedicalcenter.org/",
+    "phoneNumber": "(609) 653-3500",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlkRhmRJslHXHvi-bTtwv54AlyLAISEFNwl2bAFR3WEKUs8W2pzD7onbLdlWo9xudgyCccIJ9mXbIwzSo-hMbiBaW4Jm9YwyEj49sccaBcSTnb033rbEFIAimT_HyWw8e6cF5-D",
+    "cid": "1644211543876649805",
+    "fid": "0x89c0ea81e0113557:0x16d169b0105d434d",
+    "placeId": "ChIJVzUR4IHqwIkRTUNdELBp0RY"
+}

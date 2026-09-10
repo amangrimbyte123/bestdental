@@ -1,0 +1,42 @@
+{
+    "position": 4,
+    "title": "Sheridan Community Hospital",
+    "address": "301 N Main St, Sheridan, MI 48884",
+    "latitude": 43.215921,
+    "longitude": -85.073668,
+    "rating": 2.8,
+    "ratingCount": 80,
+    "type": "Hospital",
+    "types": [
+        "Hospital",
+        "Emergency care physician",
+        "Emergency room",
+        "Family practice physician",
+        "General hospital",
+        "General practitioner",
+        "Hospital department",
+        "Internist",
+        "Laboratory",
+        "Physician referral service",
+        "Rehabilitation center",
+        "Surgeon",
+        "Urgent care center",
+        "Walk-in clinic",
+        "X-ray lab"
+    ],
+    "website": "http://www.sheridanhospital.com/",
+    "phoneNumber": "(989) 291-3261",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk3PhJxyh0rt4PtIQ9xhTaixr9Jd9Jl8q8ajPyN2bUBKFNh-hyYCvluZnFy2QyWavRaXGI2yBI6zLc4Wcavqzr3gna7CsRM0wblNc31pLnpcSoAfAcgLFht2uGQc-1-QZtWKw4i",
+    "cid": "16320546693995913074",
+    "fid": "0x8818852fb0e34b39:0xe27e3abf8bcd5f72",
+    "placeId": "ChIJOUvjsC-FGIgRcl_Ni786fuI"
+}

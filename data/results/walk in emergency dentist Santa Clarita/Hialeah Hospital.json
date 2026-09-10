@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Hialeah Hospital",
+    "address": "651 E 25th St, Hialeah, FL 33013",
+    "latitude": 25.845578699999997,
+    "longitude": -80.2685412,
+    "rating": 4,
+    "ratingCount": 1833,
+    "type": "General hospital",
+    "types": [
+        "General hospital"
+    ],
+    "website": "https://www.hialeahhosp.org/",
+    "phoneNumber": "(305) 693-6100",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkK8s2865GIBDVPZYvBzKisWbFK5fGr9DMs3ekbgMRlpWgZ7t8QsN7dy1e-9Pt__z2Ftki26IacXceBtFnxLYGWfptW113LKpFEbtas_3jLSqs7vlUtOol7DiS9NbxQiscs6kk",
+    "cid": "14508159000135462235",
+    "fid": "0x88d9b0851fb825ab:0xc95755be3bf5ed5b",
+    "placeId": "ChIJqyW4H4Ww2YgRW-31O75VV8k"
+}

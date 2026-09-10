@@ -1,0 +1,37 @@
+{
+    "position": 11,
+    "title": "Dr Beshar Dentistry",
+    "address": "25 Central Prk W Apt 1C, New York, NY 10023",
+    "latitude": 40.770703399999995,
+    "longitude": -73.98085449999999,
+    "rating": 5,
+    "ratingCount": 278,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Orthodontist",
+        "Sleep clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.drbeshar.com/",
+    "phoneNumber": "(212) 753-2240",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.drbeshar.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmf5pxucFgHt45IceLT51PCnyWpbG2K29JOMmXRsmDC5vkv7N5YVfJAnOjovowziGj7rJjnYHoqR0azDlQHZcG5B69bXeHWb4k1s9iPRtGC4UTk4pOg7J9_uygKF2ZF9ooKsfiB",
+    "cid": "973467129907918017",
+    "fid": "0x89c258f0bc8387ad:0xd8273326eae34c1",
+    "placeId": "ChIJrYeDvPBYwokRwTSubjJzgg0"
+}

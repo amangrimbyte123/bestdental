@@ -1,0 +1,39 @@
+{
+    "position": 6,
+    "title": "Fenway Health",
+    "address": "1340 Boylston St, Boston, MA 02215",
+    "latitude": 42.3440746,
+    "longitude": -71.0989723,
+    "rating": 3.5,
+    "ratingCount": 517,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Community health center",
+        "Medical Center",
+        "Dermatologist",
+        "Eye care center",
+        "HIV testing center",
+        "Medical clinic",
+        "Mental health clinic",
+        "Pharmacy"
+    ],
+    "website": "https://fenwayhealth.org/",
+    "phoneNumber": "(617) 267-0900",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–7 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://fenwayhealth.org/info/services/scheduling-appointments/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksnLioGdP6iMzEUjVFx7OvaZlz6yPieeD3UXLtFXKdVPo4sqsw0AQg2mcanTbj75P-sZH62WLh5lhCBxXOlQX26w-UBM1wsbjwy7uiP7ZXNEc3Y-vc84x3O0EUnl_N8pIOwYIB",
+    "cid": "16173736768130750854",
+    "fid": "0x89e379f5c19d8ab1:0xe074a7e6031b9986",
+    "placeId": "ChIJsYqdwfV544kRhpkbA-andOA"
+}

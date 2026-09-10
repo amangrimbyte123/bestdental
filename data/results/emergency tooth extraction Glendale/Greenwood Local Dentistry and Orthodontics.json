@@ -1,0 +1,35 @@
+{
+    "position": 8,
+    "title": "Greenwood Local Dentistry and Orthodontics",
+    "address": "1112 Gallatin Ave, Nashville, TN 37206",
+    "latitude": 36.1903192,
+    "longitude": -86.74580279999999,
+    "rating": 4.9,
+    "ratingCount": 445,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Orthodontist"
+    ],
+    "website": "https://greenwoodlocal.com/",
+    "phoneNumber": "(615) 761-9015",
+    "openingHours": {
+        "Tuesday": "7 AM–4 PM",
+        "Wednesday": "7 AM–4 PM",
+        "Thursday": "7 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://book2.getweave.com/c3a3bb8f-60ce-4c71-a324-fb3095fc7d25/request-appointment?source=GOOGLE_BUSINESS_PROFILE",
+        "https://greenwoodlocal.com/request-appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEyzbaubkA6DUvaCdkVoey3KaRA3R-VhpLGyPFIdasE7duTlyRQ_1sEj_3dWDJabmp-zEsxdH2BNxjQ9DBAmDcZhvCzIPYMzp_SCMMEzH3qbRBaO3d3pnqOf1FGz1HoDvvQiQewg",
+    "cid": "11776118042944315317",
+    "fid": "0x886467792077f8ef:0xa36d2cf7aec39fb5",
+    "placeId": "ChIJ7_h3IHlnZIgRtZ_DrvcsbaM"
+}

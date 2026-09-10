@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Hudec Dental",
+    "address": "3329 Broadview Rd, Cleveland, OH 44109",
+    "latitude": 41.4410734,
+    "longitude": -81.7043356,
+    "rating": 4.5,
+    "ratingCount": 1062,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.hudecdental.com/",
+    "phoneNumber": "(216) 398-8900",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5:30 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5:30 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/broadview/g/google-schedule-link?rwg_token=AE37R_g-hjJi4Dd29QbBrLso50l8_0CQd1c-k9Jmxy73mGsEPvAxwYdSedCZ-UsDG-8sE3WExWEhyBNaXP5HLImLuGT8D-VBcQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlhgKAg0GEI9-nK5x2vSY8ktriHU_Qzf2-qR9o1xhGlNWU39u7ImihdcRr8BrmGJuTzJOXZAu_N3P6ZDVU-SzNUi0aYy0FzZBpkoOygLDKCtJgcvwh-v69vZfb_x2exKlD86Pr0",
+    "cid": "3464968870912781462",
+    "fid": "0x8830ef92d084af43:0x30160ad4748aec96",
+    "placeId": "ChIJQ6-E0JLvMIgRluyKdNQKFjA"
+}

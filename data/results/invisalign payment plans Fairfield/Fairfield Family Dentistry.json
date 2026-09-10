@@ -1,0 +1,33 @@
+{
+    "position": 3,
+    "title": "Fairfield Family Dentistry",
+    "address": "1817 Black Rock Tpke #207, Fairfield, CT 06825",
+    "latitude": 41.1797379,
+    "longitude": -73.2468249,
+    "rating": 4.9,
+    "ratingCount": 60,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Denture care center",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://fairfielddmd.com/",
+    "phoneNumber": "(203) 335-8830",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnwXaXgcAGF8PQlE-Cb7QF355nLwTUIkmPU0jz9BdbaU7l3MEASmfbVXyqE6mbx-a_TovoAFzk8VGxIcq_WIERDxJDwSqAGdFu4khyOedNvlN0Wh8zlxVHwxZKl8o7S8223r-ZL1w",
+    "cid": "8397433219653410243",
+    "fid": "0x89e80fb8b6698db7:0x7489ad0592819dc3",
+    "placeId": "ChIJt41ptrgP6IkRw52BkgWtiXQ"
+}

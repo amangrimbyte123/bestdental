@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Haack Orthodontics",
+    "address": "15569 Railroad St, Hayward, WI 54843",
+    "latitude": 46.0161987,
+    "longitude": -91.4757077,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dentist"
+    ],
+    "website": "http://www.haackortho.com/",
+    "phoneNumber": "(715) 634-4644",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl0HVvoYnb-DP2YbbjEJiZ_nW_8VnCDFRjXUOgnB5zm2eJllHvEYsWkYoWHpPFE-3bG-gYhI0KL-Wgkvd01D34yGw93RvYR9km3MAJ_qA52AoFtNw1De-ya01gk_WUuGnfN448b7WqWrc8",
+    "cid": "6576721975799579413",
+    "fid": "0x52ac10dd79518645:0x5b4535cac20a0315",
+    "placeId": "ChIJRYZRed0QrFIRFQMKwso1RVs"
+}

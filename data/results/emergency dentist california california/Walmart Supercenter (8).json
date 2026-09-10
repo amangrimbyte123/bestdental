@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "9570 SW State Rd 200, Ocala, FL 34481",
+    "latitude": 29.056724499999998,
+    "longitude": -82.2764892,
+    "rating": 4,
+    "ratingCount": 7000,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Pharmacy",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5326-ocala-fl/?veh=seo_loc",
+    "phoneNumber": "(352) 291-7512",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXzn4kz6f8eLp02RatPaWPajfIMpfwqxHwmfIogoFsS8Iarjk2jollqLM5GCXlB51QM_j_0xsFn7v40s7EgC_yXP8NVXjVPyz7XeGoRCcK0hUNuoNeAk8je20iAhNAdRnNQ8yq",
+    "cid": "7727961184257232482",
+    "fid": "0x88e8790a79473e7d:0x6b3f3bc0a9a8ce62",
+    "placeId": "ChIJfT5HeQp56IgRYs6oqcA7P2s"
+}

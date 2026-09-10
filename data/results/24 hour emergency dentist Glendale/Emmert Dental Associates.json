@@ -1,0 +1,36 @@
+{
+    "position": 20,
+    "title": "Emmert Dental Associates",
+    "address": "2404 Oxford Dr, Bethel Park, PA 15102",
+    "latitude": 40.3447749,
+    "longitude": -80.0510194,
+    "rating": 2.6,
+    "ratingCount": 136,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.emmertdental.com/",
+    "phoneNumber": "(412) 851-5060",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.emmertdental.com/request-appointment-20.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnE-5Ic9HuYhgcEJST0DCtPy8TOAl_p2t60ZGKkKNhn_ZAN4mL8JC2N4CdQDoIGXKvRK_cjnZkVolESzbhioyL9Av1Jap1Bl_YYU9CWWmmXyxGGY3Qb1auyf7wqaZSvsvLRCQ3iwA",
+    "cid": "16375733964313942742",
+    "fid": "0x8834f9b4339b7541:0xe3424b47373b5ad6",
+    "placeId": "ChIJQXWbM7T5NIgR1lo7N0dLQuM"
+}

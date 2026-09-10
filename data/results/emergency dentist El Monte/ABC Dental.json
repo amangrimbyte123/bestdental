@@ -1,0 +1,35 @@
+{
+    "position": 7,
+    "title": "ABC Dental",
+    "address": "4608 W Diversey Ave, Chicago, IL 60639",
+    "latitude": 41.9322383,
+    "longitude": -87.7423037,
+    "rating": 4.9,
+    "ratingCount": 1941,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Orthodontist",
+        "Pediatric dentist"
+    ],
+    "website": "https://abcdentalchicago.com/",
+    "phoneNumber": "(773) 481-2200",
+    "openingHours": {
+        "Tuesday": "11 AM–7 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://abcdentalchicago.com/appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkJOMmrWtIK8rBJEyQRxKN1hcQk-oF6XJKOF0Dg5Xp_2ZRYUC-FkMn1XJLGzEF7e9JkNQtHiw8sDIGuL42xTXVQRanF7MGkWAaYoMsHnNV9gO9V9yuJrDsz5jAcERGy_sHV3WD4",
+    "cid": "15432128381283172886",
+    "fid": "0x880fccfbf78be167:0xd629eefff69b8216",
+    "placeId": "ChIJZ-GL9_vMD4gRFoKb9v_uKdY"
+}

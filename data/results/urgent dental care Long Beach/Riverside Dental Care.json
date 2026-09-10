@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Riverside Dental Care",
+    "address": "4400 Mc Innis Ave, Moss Point, MS 39563",
+    "latitude": 30.4122791,
+    "longitude": -88.5372695,
+    "rating": 4.9,
+    "ratingCount": 180,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.riversidedocs.com/",
+    "phoneNumber": "(228) 475-0005",
+    "openingHours": {
+        "Tuesday": "8:30 AM–3:30 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8:30 AM–3:30 PM",
+        "Friday": "8:30 AM–3:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–3:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkKv1Wj11V7IA6qWWyLERZJZhg32xpmeLFmQadNcChfiiFXQTd9mRGKctgWLeSCzZYedGduisjIb4uR4-m9VFn71kJdwhQ5LVUiHXfcS08NEerSYQKR7tGwc9Ff_e5_BqUO4R496w",
+    "cid": "13647567801763124643",
+    "fid": "0x889be94276f5d1f1:0xbd65e69b982655a3",
+    "placeId": "ChIJ8dH1dkLpm4gRo1UmmJvmZb0"
+}

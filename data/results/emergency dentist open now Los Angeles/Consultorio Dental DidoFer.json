@@ -1,0 +1,40 @@
+{
+    "position": 2,
+    "title": "Consultorio Dental DidoFer",
+    "address": "Edificio Evelyn Loca C Consultorio DidoFer, Av. Pdte. Medina, con Av. Guayana, Caracas 1011, Distrito Capital, Venezuela",
+    "latitude": 10.4843715,
+    "longitude": -66.8972859,
+    "rating": 4.9,
+    "ratingCount": 21,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Beautician",
+        "Dental clinic",
+        "Dental laboratory",
+        "Dentist",
+        "Endodontist",
+        "Oral and maxillofacial surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://didofer.com/",
+    "phoneNumber": "+58 212-6615088",
+    "openingHours": {
+        "Tuesday": "9 AM–4 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://f2d73be981fe5be08420b9ee84a21d83de01562e.agenda.softwaredentalink.com/agendas/agendamiento"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmbVVup3pJEClUBzAThGZoUbl9NJB1uwjsez8IqCWaPtWHhHbMeqLpW5HmorSDcWxLIZPzXh8Q4AQoL6FjJ0owE-a0pKy24k_lexcRPWww9oBnC1vqa2rmqauurhKGLnY8Ae8M7Qg",
+    "cid": "7891616866634072477",
+    "fid": "0x8c2a58ce760ca90b:0x6d84a7ba8734819d",
+    "placeId": "ChIJC6kMds5YKowRnYE0h7qnhG0"
+}

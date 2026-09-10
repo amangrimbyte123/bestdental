@@ -1,0 +1,33 @@
+{
+    "position": 17,
+    "title": "Le Dentiste Ville Mont Royal",
+    "address": "1234 Beaumont Ave, Mount Royal, Quebec H3P 3E5, Canada",
+    "latitude": 45.5213642,
+    "longitude": -73.6233013,
+    "rating": 4.6,
+    "ratingCount": 637,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://ledentiste.com/town-of-mount-royal/?utm_source=GMB_Listing&utm_medium=organic&utm_campaign=GMB",
+    "phoneNumber": "+1 514-343-9198",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://ledentiste.com/town-of-mount-royal/?cc=book&utm_source=GMB_Listing&utm_medium=organic&utm_campaign=Appointment_GMB"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmlM2YtlceNg8fKaVfUubPO6nNH8LOSPTjfjehbgWcfnWCUYLmewSKRJ4EyUDD3XBC02f9hbQXd-5lKQQbJOq_z0rBLsay67R7S9bkqVS79ao3tr187YWDs3F14B3ar7QMtILLf1Q",
+    "cid": "1341080900223277894",
+    "fid": "0x4cc919a100af51cd:0x129c79f930de9b46",
+    "placeId": "ChIJzVGvAKEZyUwRRpveMPl5nBI"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 4,
+    "title": "Walmart Supercenter",
+    "address": "174 Passaic St, Garfield, NJ 07026",
+    "latitude": 40.8666623,
+    "longitude": -74.1010551,
+    "rating": 4.1,
+    "ratingCount": 11392,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5752-garfield-nj/?veh=seo_loc",
+    "phoneNumber": "(973) 330-3550",
+    "openingHours": {
+        "Tuesday": "6 AM–10 PM",
+        "Wednesday": "6 AM–10 PM",
+        "Thursday": "6 AM–10 PM",
+        "Friday": "6 AM–10 PM",
+        "Saturday": "6 AM–10 PM",
+        "Sunday": "6 AM–10 PM",
+        "Monday": "6 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjt5WUMXRvzXSVm_gwGhUJ0sm2g3j3gjVk3SH7LljPTZZ5hxiPIM9KAnzc6YOjPfP0i8a1JHAGpDcUKLC9mOj8Q0_C0hnjr6ENCpeTlpoi4P7ySFdjv5dih2EnmJK2JkAwiOTj",
+    "cid": "595799459239248446",
+    "fid": "0x89c2f915903c3897:0x844b4739553423e",
+    "placeId": "ChIJlzg8kBX5wokRPkJTlXO0RAg"
+}

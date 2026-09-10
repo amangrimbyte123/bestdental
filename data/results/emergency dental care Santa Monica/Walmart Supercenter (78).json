@@ -1,0 +1,37 @@
+{
+    "position": 13,
+    "title": "Walmart Supercenter",
+    "address": "301 Towne Center Blvd, Van Wert, OH 45891",
+    "latitude": 40.889089,
+    "longitude": -84.5787165,
+    "rating": 3.8,
+    "ratingCount": 2682,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1333-van-wert-oh/?veh=seo_loc",
+    "phoneNumber": "(419) 238-5662",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqi_9pR-lz3dM--fAplEiI-WyCWEwKIKgRw8vPKw4YScjEnIKI0oidpo6iGp2ikLtIWos9Tpgw7fkrbCKRi__SslG9eN4cbKtkd7cOTHeiHHmlrvXuhXLMkf3r1ZPQ8FO9ePav",
+    "cid": "15733832330921430533",
+    "fid": "0x883e6b20380da297:0xda59cd24c020ce05",
+    "placeId": "ChIJl6INOCBrPogRBc4gwCTNWdo"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Beam Orthodontics",
+    "address": "355 Santa Fe Dr Suite 100, Encinitas, CA 92024",
+    "latitude": 33.0358002,
+    "longitude": -117.28435119999999,
+    "rating": 5,
+    "ratingCount": 190,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.smilesbeam.com/",
+    "phoneNumber": "(760) 390-6000",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmspCdkN-fDnH4PiXnlcftjBotCoP4LjnbECsBDhhUj9waoYkG5cTG6h7Dlra2nJMCSqiyk_H1XURC75EphLJnniG3WoCsO0IHq5OBkTTT8S9H2vO8SEmUfwyD0-MfC2oGJkHEfLQ",
+    "cid": "14121336088960472569",
+    "fid": "0x80dc0c13e50ef135:0xc3f9105ad86495f9",
+    "placeId": "ChIJNfEO5RMM3IAR-ZVk2FoQ-cM"
+}

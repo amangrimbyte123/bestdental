@@ -1,0 +1,29 @@
+{
+    "position": 5,
+    "title": "East Flatbush Emergency Dentist",
+    "address": "5221 Church Ave Ste S32, Brooklyn, NY 11203",
+    "latitude": 40.6524973,
+    "longitude": -73.9278173,
+    "rating": 5,
+    "ratingCount": 32,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://dentalofficebrooklyn.com/about/emergency-dentist/",
+    "phoneNumber": "(917) 341-2594",
+    "openingHours": {
+        "Tuesday": "12–5:30 PM",
+        "Wednesday": "12–5:30 PM",
+        "Thursday": "12–5:30 PM",
+        "Friday": "12–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "12–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSCwGnDd03Fi7lPQ05G0uRlc3-40bfNnkCetO9UVycog2p7nNDAMpXXGlhpElZZuDzsOlbzdnDbzTTPYPzYvHVbXQFlICS3oTL9ZIFrMe9FkXLmd5Iemaqw4Ubd0T3WnNt-9Do9oB6JcjP",
+    "cid": "10026782446753632937",
+    "fid": "0x6981de796eb71a6b:0x8b264982dadf52a9",
+    "placeId": "ChIJaxq3bnnegWkRqVLf2oJJJos"
+}

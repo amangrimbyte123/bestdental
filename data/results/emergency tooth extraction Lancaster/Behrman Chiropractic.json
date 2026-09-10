@@ -1,0 +1,32 @@
+{
+    "position": 14,
+    "title": "Behrman Chiropractic",
+    "address": "1382 Harrisburg Pike, Lancaster, PA 17601",
+    "latitude": 40.0576527,
+    "longitude": -76.3343147,
+    "rating": 4.8,
+    "ratingCount": 37,
+    "type": "Chiropractor",
+    "types": [
+        "Chiropractor",
+        "Massage therapist",
+        "Physical therapy clinic",
+        "Rehabilitation center",
+        "Sports medicine physician"
+    ],
+    "website": "http://www.behrmanchiro.com/",
+    "phoneNumber": "(717) 291-1133",
+    "openingHours": {
+        "Tuesday": "2–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–6 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Ka1rX_3DK_I8STdu2sgqhg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=247.23035&pitch=0&thumbfov=100",
+    "cid": "3682706256906318082",
+    "fid": "0x89c6240b218bef03:0x331b99d42f027102",
+    "placeId": "ChIJA--LIQskxokRAnECL9SZGzM"
+}

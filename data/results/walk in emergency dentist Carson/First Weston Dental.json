@@ -1,0 +1,37 @@
+{
+    "position": 16,
+    "title": "First Weston Dental",
+    "address": "2239 N Commerce Pkwy Ste 1, Weston, FL 33326",
+    "latitude": 26.093460999999998,
+    "longitude": -80.369444,
+    "rating": 5,
+    "ratingCount": 612,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Sleep clinic",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.firstwestondental.com/",
+    "phoneNumber": "(954) 349-4004",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.firstwestondental.com/appointment"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngpeCYQGMT9SeaVCCwl8Hoq3cu_5Yx750pmU540o3kPXkw8cmiuu-5x5y3YgGIWRlIz3oUNoV6NSFWa5de74hg8g_CZ5Ynvdax0-25Ie1aocP1rFU6ce618bh0qdtnJGm1-Dc",
+    "cid": "12710477992034611084",
+    "fid": "0x88d9a0abb23adf1f:0xb064b06408a4af8c",
+    "placeId": "ChIJH986squg2YgRjK-kCGSwZLA"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "VA Dental Clinic",
+    "address": "250 N Arcadia Ave, Decatur, GA 30030",
+    "latitude": 33.7822242,
+    "longitude": -84.2786575,
+    "rating": 1.8,
+    "ratingCount": 54,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.va.gov/",
+    "phoneNumber": "(844) 578-1789",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmNv1V0TPCbOuluZw2RGiA8QAsEo_MTepqekv8wN6zhmEeTa3_37xaFjQ-exVgdcC_8OpG9LGndVq4kAskDeKaeDPBDm6VdOUWMQ1u41wX0vZE_IKWVhYmGHTD9CRJe4ixsjcI",
+    "cid": "12905750023553034361",
+    "fid": "0x88f507642f254b69:0xb31a6f44d1de2879",
+    "placeId": "ChIJaUslL2QH9YgReSje0URvGrM"
+}

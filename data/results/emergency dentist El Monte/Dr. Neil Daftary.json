@@ -1,0 +1,28 @@
+{
+    "position": 5,
+    "title": "Dr. Neil Daftary",
+    "address": "803 Russell Ave suite 3b, Gaithersburg, MD 20879",
+    "latitude": 39.155323599999996,
+    "longitude": -77.2101325,
+    "rating": 5,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://lakeforestdentalsmiles.com/?utm_source=local&utm_medium=organic&utm_campaign=gmb&utm_term=home",
+    "phoneNumber": "(301) 330-8787",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=A6sE8zXiz9r6vF36bGflpQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=252.155&pitch=0&thumbfov=100",
+    "cid": "4119557209024369617",
+    "fid": "0x89b62cd9694d2f09:0x392b9b748bcc13d1",
+    "placeId": "ChIJCS9NadkstokR0RPMi3SbKzk"
+}

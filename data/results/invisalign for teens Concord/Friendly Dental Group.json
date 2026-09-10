@@ -1,0 +1,32 @@
+{
+    "position": 20,
+    "title": "Friendly Dental Group",
+    "address": "2482 Wonder Drive Northeast, Kannapolis, NC 28083",
+    "latitude": 35.4643216,
+    "longitude": -80.5901122,
+    "rating": 4.6,
+    "ratingCount": 510,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://friendlydentalgroup.com/locations/kannapolis/",
+    "phoneNumber": "(704) 786-7007",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_oOv4hEDQ-kH7NJ-VT70abEI29pnjQSwqnbFCdNOwuVBrpeoaOaVbk8mddYmkTli_h2xEuHiDTIVOJTsJVKqlwRdLftLDsDoOFcw1ce2LHgUpCiZYWqPYn6ZPactrtT4lQB0x",
+    "cid": "2558632609315975760",
+    "fid": "0x885408d5b816a4dd:0x238216cd4d027250",
+    "placeId": "ChIJ3aQWuNUIVIgRUHICTc0WgiM"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 14,
+    "title": "Bright Smile Dental",
+    "address": "2245 E Colorado Blvd Ste 201, Pasadena, CA 91107",
+    "latitude": 34.1466564,
+    "longitude": -118.103718,
+    "rating": 5,
+    "ratingCount": 5,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "http://www.brightsmilepasadena.com/",
+    "phoneNumber": "(626) 449-3367",
+    "openingHours": {
+        "Tuesday": "6 AM–3 PM",
+        "Wednesday": "6 AM–3 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "6 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Rd5pxLTyFU6_S6SN29q71A&cb_client=search.gws-prod.gps&w=80&h=92&yaw=29.508047&pitch=0&thumbfov=100",
+    "cid": "9431547640545162464",
+    "fid": "0x80c2dca9040c2e9b:0x82e3969bccde34e0",
+    "placeId": "ChIJmy4MBKncwoAR4DTezJuW44I"
+}

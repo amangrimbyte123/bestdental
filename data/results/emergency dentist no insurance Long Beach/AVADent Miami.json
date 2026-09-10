@@ -1,0 +1,41 @@
+{
+    "position": 2,
+    "title": "AVADent Miami",
+    "address": "3765 NE 163rd St, North Miami Beach, FL 33160",
+    "latitude": 25.9316095,
+    "longitude": -80.1343248,
+    "rating": 4.7,
+    "ratingCount": 79,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental radiology",
+        "Dental clinic",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://avadentllc.com/",
+    "phoneNumber": "(305) 600-5454",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.avadentllc.com/",
+        "https://www.facebook.com/profile.php?id=61565760935460#",
+        "https://www.instagram.com/avadentmiami"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm5r3Ze_T10Q6wsdjd9i9jDbbBZZK6lnMZwu_Gud5rbF1orOq2SIZDyK1nmUKQ6Vjy3Q-Y2I3a9WjgUJ-wjn8WJtFaI3f9B8WoIHRwP_nIHY98dH80OQ3hTSfJy5Aa9S-L5daO4Aa6WqxJH",
+    "cid": "3669001378188170573",
+    "fid": "0x88d9ad05411c838d:0x32eae9507353154d",
+    "placeId": "ChIJjYMcQQWt2YgRTRVTc1Dp6jI"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 8,
+    "title": "Walmart Supercenter",
+    "address": "934 NJ-73, Mt Laurel Township, NJ 08054",
+    "latitude": 39.9312506,
+    "longitude": -74.963807,
+    "rating": 4.1,
+    "ratingCount": 4992,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5944-mount-laurel-nj/?veh=seo_loc",
+    "phoneNumber": "(856) 372-6130",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmF8ZkO-ew4sEbJb5KknAUl-vmPsKi-lGdQ5iOL6SqSEEp07SdhGeU65smzKL2AXfCLVC-3QRHjOYRQglQERqMMMASzWppUhwpc9EQzz7sRapf0HFZY_u6yNm2Vlii9Y7P8gchprQN4cpLN",
+    "cid": "198461612332972006",
+    "fid": "0x89c134d5e9bba45f:0x2c113c8f0a877e6",
+    "placeId": "ChIJX6S76dU0wYkR5neo8MgTwQI"
+}

@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "20908 Frederick Rd, Germantown, MD 20876",
+    "latitude": 39.198377799999996,
+    "longitude": -77.2489569,
+    "rating": 4.1,
+    "ratingCount": 832,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/germantown/1046",
+    "phoneNumber": "(301) 515-6882",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkLCjYbzF-XjHh2y1AOjhItW13efyweSST-5ecsqZM5wdPIeYaPBTTMdtDpY-4A0FyFY3wL5ygk1mRcUz5fx_1RMrUhJVfuccTIkPgwyhYmYseMqn1wZFNkNo8koIG8LMLy3rIMDQ",
+    "cid": "10968047806285619700",
+    "fid": "0x89b62b8145460cf5:0x9836555e5d2821f4",
+    "placeId": "ChIJ9QxGRYErtokR9CEoXV5VNpg"
+}

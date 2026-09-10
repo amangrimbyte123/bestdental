@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "Baptist Medical Center",
+    "address": "14546 Old St Augustine Rd, Jacksonville, FL 32258",
+    "latitude": 30.138658099999997,
+    "longitude": -81.5352863,
+    "rating": 2.7,
+    "ratingCount": 3,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "https://www.baptistjax.com/locations/baptist-medical-center-jacksonville",
+    "phoneNumber": "(904) 720-0799",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=elWvP52OhbAov72XygqpXQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=234.1155&pitch=0&thumbfov=100",
+    "cid": "3020394309730583263",
+    "fid": "0x88e5ccc06360e1ff:0x29ea989f391a42df",
+    "placeId": "ChIJ_-FgY8DM5YgR30IaOZ-Y6ik"
+}

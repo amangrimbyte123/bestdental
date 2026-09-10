@@ -1,0 +1,29 @@
+{
+    "position": 20,
+    "title": "Stanley P. Freeman, DDS",
+    "address": "329 Riverside Ave, Westport, CT 06880",
+    "latitude": 41.1285388,
+    "longitude": -73.3694254,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "http://westportdental.com/",
+    "phoneNumber": "(203) 227-3709",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=KMw0GnUUn-okn71Y1lttyw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=22.335087&pitch=0&thumbfov=100",
+    "cid": "15731250844879215276",
+    "fid": "0x89e81b776f497745:0xda50a14bb196daac",
+    "placeId": "ChIJRXdJb3cb6IkRrNqWsUuhUNo"
+}

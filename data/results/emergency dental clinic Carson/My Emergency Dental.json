@@ -1,0 +1,31 @@
+{
+    "position": 19,
+    "title": "My Emergency Dental",
+    "address": "4811 Lower Roswell Rd Ste 108, Marietta, GA 30068",
+    "latitude": 33.9667701,
+    "longitude": -84.4113769,
+    "rating": 4.5,
+    "ratingCount": 563,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://myemergencydental.com/",
+    "phoneNumber": "(470) 523-8118",
+    "openingHours": {
+        "Tuesday": "9 AM–11 PM",
+        "Wednesday": "9 AM–11 PM",
+        "Thursday": "9 AM–11 PM",
+        "Friday": "9 AM–12 AM",
+        "Saturday": "8 AM–12 AM",
+        "Sunday": "8 AM–12 AM",
+        "Monday": "9 AM–11 PM"
+    },
+    "bookingLinks": [
+        "https://hellopatient.tab32.com/v2/bpmpz5Lqz/booking/locations/kUJiXL4m8/services?rwg_token=AE37R_jbrY_3chMaKuFDyRnNzUBCHX2ARbQ-5aUKjbEfDWsttBmNhi9P1CkrMW3Aq-xP7V7KVUfAYgFjBaSeQAgQq4qJZLhul2sCm4Ic_X36tm3Bf6ghJj8%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWndsbhPsZuS5UP6OvOD0dmYb_pTcYQ4hDDQDq0aTTjYIxyYZDBxnokaL3wsnpaPR6YMNvsbvBoswHFJX1T5VpbGTenJVj0uyjAi58jKe1OImvMPOzUrrMmzm3z0R8lOj9d-VqFMgw",
+    "cid": "16486530024131416968",
+    "fid": "0x88f50daf172241e5:0xe4cbebb5232a5388",
+    "placeId": "ChIJ5UEiF68N9YgRiFMqI7Xry-Q"
+}

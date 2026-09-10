@@ -1,0 +1,37 @@
+{
+    "position": 6,
+    "title": "Walmart Supercenter",
+    "address": "300 Greenbriar Dr, Normal, IL 61761",
+    "latitude": 40.5149494,
+    "longitude": -88.9491673,
+    "rating": 3.9,
+    "ratingCount": 4577,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1125-normal-il/?veh=seo_loc",
+    "phoneNumber": "(309) 451-1100",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmF5HowC5WVrrrIWicjtt0_qAmxtVo7kYLjDKtw8vyRPQj2H2hkpwDxejc5JJQ5WMJkNSGajPW0iznluvUVCl0ZkaG61gmrCvHKkMQ4z7wDPnkUdYPw8XLHL_EmFHZg4KSUHeykmw",
+    "cid": "11872952033146180184",
+    "fid": "0x880b7085832a4457:0xa4c532f7f2ee1258",
+    "placeId": "ChIJV0Qqg4VwC4gRWBLu8vcyxaQ"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Pearl Palm Beach Dental",
+    "address": "1151 Royal Palm Beach Blvd, Royal Palm Beach, FL 33411",
+    "latitude": 26.708169299999998,
+    "longitude": -80.23092989999999,
+    "rating": 5,
+    "ratingCount": 225,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants periodontist"
+    ],
+    "website": "https://www.pearlpalmbeach.com/",
+    "phoneNumber": "(561) 798-4200",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "7 AM–3 PM",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/online-schedule/index.html?realm=drcivetti&univers=com",
+        "https://www.pearlpalmbeach.com/contact-us?utm_source=google&utm_medium=organic&utm_campaign=gbp_tracking"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSoGCTCW3mmSxBv90Q-PN_Ee66iKK1OM6s2LMIR0Us2aeou5dE6bwd0MMsm4hZ-qMpLOfOyAlQMilCTq2OBFk2vwgp__bG4tymSwD2ofDoqLxPovYbTVKiO1KDr_P6MRCKH4KS",
+    "cid": "18432883428740321867",
+    "fid": "0x88d92da0f6c5396b:0xffcec1d11c40524b",
+    "placeId": "ChIJaznF9qAt2YgRS1JAHNHBzv8"
+}

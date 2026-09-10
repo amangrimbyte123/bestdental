@@ -1,0 +1,31 @@
+{
+    "position": 3,
+    "title": "Concord Mills Family Dentistry",
+    "address": "6438 Nolensville Pk, Antioch, TN 37013",
+    "latitude": 36.0104191,
+    "longitude": -86.7015895,
+    "rating": 5,
+    "ratingCount": 251,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Periodontist"
+    ],
+    "website": "https://kendrickdentalgroup.com/our-practice/",
+    "phoneNumber": "(615) 941-1157",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=54UNwGaxyks9IdDtB5_M2g&cb_client=search.gws-prod.gps&w=80&h=92&yaw=38.19024&pitch=0&thumbfov=100",
+    "cid": "1856349661855304912",
+    "fid": "0x886471acb813bb4f:0x19c3142e9dcd4cd0",
+    "placeId": "ChIJT7sTuKxxZIgR0EzNnS4Uwxk"
+}

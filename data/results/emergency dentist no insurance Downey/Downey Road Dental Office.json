@@ -1,0 +1,28 @@
+{
+    "position": 1,
+    "title": "Downey Road Dental Office",
+    "address": "115 Downey Rd #6, Guelph, ON N1C 1A2, Canada",
+    "latitude": 43.4994328,
+    "longitude": -80.23749,
+    "rating": 5,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://downeyroaddental.com/",
+    "phoneNumber": "+1 519-829-3710",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–4 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm3cNzByyR8bSxo_ikic-pqRGpFVhjKWHIrPq53eGwFMqmVKaLw9skooCnRGkDvwtG3ZOafxYIgi6hkkP4wqrs13IC38O0L7_IDNDwR55C9hHL_gs_YFgBS-WtKtvNuVBS6YveP",
+    "cid": "3597738429717877408",
+    "fid": "0x882b851c7fde3c53:0x31edbc0a4a1b12a0",
+    "placeId": "ChIJUzzefxyFK4gRoBIbSgq87TE"
+}

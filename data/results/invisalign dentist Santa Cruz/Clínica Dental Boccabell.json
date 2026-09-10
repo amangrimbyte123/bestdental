@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Clínica Dental Boccabell",
+    "address": "C.C. Radazul, Bajo Planta 1, local 7, 38109, Santa Cruz de Tenerife, Spain",
+    "latitude": 28.4026572,
+    "longitude": -16.323297099999998,
+    "rating": 4.8,
+    "ratingCount": 36,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental implants periodontist",
+        "Dental clinic",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist"
+    ],
+    "website": "https://boccabell.com/",
+    "phoneNumber": "+34 922 68 26 96",
+    "openingHours": {
+        "Tuesday": "10 AM–2 PM, 3–6:45 PM",
+        "Wednesday": "10 AM–2 PM, 3–6:45 PM",
+        "Thursday": "10 AM–2 PM, 3–6:45 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–2 PM, 3–6:45 PM"
+    },
+    "bookingLinks": [
+        "https://boccabell.com/cita"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlevFQHxufmbZnPyFFkZBacvG4tbvBxGyd5-SRPkiTFFmURo60MHOzjiN7PMnz6D1GjSPlWyVJ3SQbvADtPVzCyu9C6IBY7l63wKWo6HqXTg8rP8IqguDqm65d0uslONr8_I39W",
+    "cid": "4943506725146788334",
+    "fid": "0xc4033c36cfecb5d:0x449add2cb92101ee",
+    "placeId": "ChIJXcv-bMMzQAwR7gEhuSzdmkQ"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 7,
+    "title": "Horsey Orthodontics",
+    "address": "4106 E Parham Rd, Richmond, VA 23228",
+    "latitude": 37.6318377,
+    "longitude": -77.5111692,
+    "rating": 4.9,
+    "ratingCount": 703,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://horseyorthodontics.com/",
+    "phoneNumber": "(804) 672-3030",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://horseyorthodontics.com/lp/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk7ccSxDpmnjijhfC98EDqrQkyJPjrWRTk0uioTxjJxlwm0y5sO1a1KAShtj_dIkctwULtzGGf3JWbf1xp7oLwZEYUecIDI5Rloo95SC6TdskHLNwYskwPD-ZPxqsQnveibenU",
+    "cid": "16030180373433126160",
+    "fid": "0x89b1159f3a43109d:0xde76a41e3beb8d10",
+    "placeId": "ChIJnRBDOp8VsYkREI3rOx6kdt4"
+}

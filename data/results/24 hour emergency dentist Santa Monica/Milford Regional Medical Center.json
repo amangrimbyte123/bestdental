@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Milford Regional Medical Center",
+    "address": "14 Prospect St, Milford, MA 01757",
+    "latitude": 42.1334308,
+    "longitude": -71.5286311,
+    "rating": 2.6,
+    "ratingCount": 502,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "https://www.ummhealth.org/milford-regional",
+    "phoneNumber": "(508) 473-1190",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlB1bcbleAQpkgh9vXcRmXLiNaPg6_J36KZY9LG1GFatItVugWq5Y3VVB1UnZ22Cv9yDq5NSPPJKkzIx6xEzC643DwQrcwMUOzEPsCYwfAwjwaEUrRXhGmmSROq98JfJOcSj5Ox",
+    "cid": "5126654746299435303",
+    "fid": "0x89e4728656f554f9:0x472589545f3f8927",
+    "placeId": "ChIJ-VT1VoZy5IkRJ4k_X1SJJUc"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 9,
+    "title": "McNeil Dental LLC",
+    "address": "1330 Freeport Rd, Pittsburgh, PA 15238",
+    "latitude": 40.4889711,
+    "longitude": -79.8753321,
+    "rating": 4.9,
+    "ratingCount": 425,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.mcneildental.com/",
+    "phoneNumber": "(412) 963-8630",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–2 PM",
+        "Thursday": "8 AM–2 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngKk3Uhvk6fRa2t2NaN3puzV8xH_fzOY9y9sCnBI2vuBI_CwRsc89EjOVAQpZug7NlRWG-qc87Dl9NjZSII7lpJ--KXlQvD-1KHOUXTVOAMWxzPCihVDRdT02RumO80Z-Lgx4qOw",
+    "cid": "5325863387478053153",
+    "fid": "0x8834ed1e0877856f:0x49e9448884e35121",
+    "placeId": "ChIJb4V3CB7tNIgRIVHjhIhE6Uk"
+}

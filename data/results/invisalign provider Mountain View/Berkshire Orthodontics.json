@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Berkshire Orthodontics",
+    "address": "435 South St, Pittsfield, MA 01201",
+    "latitude": 42.4355729,
+    "longitude": -73.2568063,
+    "rating": 5,
+    "ratingCount": 188,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "http://www.berkshireorthodontics.com/",
+    "phoneNumber": "(413) 443-0644",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmE-TVKNhDePHA01ttGG2unzZMQvKrqMmen9WNlmEW7-SITjRKeKt3OoV7jfCKAVNKdAZheRp_Fw_EkTFNmPpkDhKS2fKGzSEumU_rRM6NqYwzm7g6uu2CX_phzcFDz8BxhTGU",
+    "cid": "3822120005758918475",
+    "fid": "0x89e74fcaf8b60eaf:0x350ae5e5102c9f4b",
+    "placeId": "ChIJrw62-MpP54kRS58sEOXlCjU"
+}

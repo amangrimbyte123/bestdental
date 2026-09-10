@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "The Mount Sinai Hospital - Neurosurgery",
+    "address": "8th Floor Annenberg Building, 1468 Madison Ave, New York, NY 10029",
+    "latitude": 40.7897205,
+    "longitude": -73.9526224,
+    "rating": 4.9,
+    "ratingCount": 7,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic"
+    ],
+    "website": "http://www.mountsinai.org/locations/mount-sinai/care/neurosurgery",
+    "phoneNumber": "(212) 241-2377",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=1a-BWEQruG_wICUQ-nSExg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=235.7488&pitch=0&thumbfov=100",
+    "cid": "11548789992668390113",
+    "fid": "0x89c258a744ef4dff:0xa0458b4f6a95e2e1",
+    "placeId": "ChIJ_03vRKdYwokR4eKVak-LRaA"
+}

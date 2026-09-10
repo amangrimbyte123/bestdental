@@ -1,0 +1,38 @@
+{
+    "position": 16,
+    "title": "Target",
+    "address": "1200 Branson Hills Pkwy, Branson, MO 65616",
+    "latitude": 36.673831899999996,
+    "longitude": -93.22560469999999,
+    "rating": 4.2,
+    "ratingCount": 663,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/branson/2098",
+    "phoneNumber": "(417) 243-4500",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzj_pjwreTLaEPhBOClX-dc04OiL8bFtVX0GKsgr9YTPBmbzSgH8P-icq2pILwqMpy4ULQ3wxylbMOurHuJVTIqMx5qnwjpW-SVfPlid0KQY-xWybFCtXf9xMjwdT82sHvZRFH",
+    "cid": "2394192013453122899",
+    "fid": "0x87cf04e97fd9ed79:0x2139e0f385f35d53",
+    "placeId": "ChIJee3Zf-kEz4cRU13zhfPgOSE"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "UShine Dental",
+    "address": "2200 Rutherford Rd, Vaughan, ON L4K 5V2, Canada",
+    "latitude": 43.836928799999995,
+    "longitude": -79.50725109999999,
+    "rating": 5,
+    "ratingCount": 88,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service"
+    ],
+    "website": "https://ushinedental.ca/",
+    "phoneNumber": "+1 905-303-9355",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "Closed",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://ushinedental.ca/request-a-maple-dentist-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm4bBA5v_5igVYaRsPIyt6nm5jBkMRZ9BEXqYqfgK9GAQcnXM4n09UKh-YFJo7KtNcgeome1punjoGCkkIUx-gcy452cOBAqocGzNNNgyA98x2UTvGRWSr2AqvoSVcIZ7Pqrw8rW5ce6hJe",
+    "cid": "2652448421039135749",
+    "fid": "0x882b2ed233308f05:0x24cf63c921155c05",
+    "placeId": "ChIJBY8wM9IuK4gRBVwVIcljzyQ"
+}

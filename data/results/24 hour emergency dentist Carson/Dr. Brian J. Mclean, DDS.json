@@ -1,0 +1,27 @@
+{
+    "position": 4,
+    "title": "Dr. Brian J. Mclean, DDS",
+    "address": "1435 Walton Blvd., Rochester Hills, MI 48309",
+    "latitude": 42.681066799999996,
+    "longitude": -83.15849539999999,
+    "rating": 4.5,
+    "ratingCount": 10,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://rochesterhillsmichigandentistry.com/",
+    "phoneNumber": "(248) 650-3434",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "8 AM–1 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "cid": "12322704924074250876",
+    "fid": "0x8824e98c8da34861:0xab030ad70767127c",
+    "placeId": "ChIJYUijjYzpJIgRfBJnB9cKA6s"
+}

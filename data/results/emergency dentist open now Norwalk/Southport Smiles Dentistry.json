@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Southport Smiles Dentistry",
+    "address": "8 John St, Southport, CT 06890",
+    "latitude": 41.138073399999996,
+    "longitude": -73.2865217,
+    "rating": 5,
+    "ratingCount": 189,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "http://www.southportsmiles.com/",
+    "phoneNumber": "(203) 319-1300",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "7 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnd7q36wbdzF7Sdj718_fdZ2p1Feuao0ksE2CnIGvmjB2sZr96NgBBfAFtvCjiWyS7Udi51TOBdAUh6CLo2HXxfRYqt5A0eRlnHN5SLMTvrGdfVtkZ8hXm_DNYCLdgG8F5vnRCT",
+    "cid": "223595181648187253",
+    "fid": "0x89e81a9af6537d57:0x31a5ea20fa10f75",
+    "placeId": "ChIJV31T9poa6IkRdQ-hD6JeGgM"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Dentalogix",
+    "address": "999 Summer St Ste 300, Stamford, CT 06905",
+    "latitude": 41.0602026,
+    "longitude": -73.54019989999999,
+    "rating": 4.8,
+    "ratingCount": 28,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic"
+    ],
+    "phoneNumber": "(203) 588-9059",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlpknbSRlbyLmiz7QogzOPuYrcLhm-Au3qRt8oj4iJ0ulZ7qKceg7Bss0jNvw_ktjxVTHNJWthYJhJbS6QsSClD82kxkRZ84admbvjCO12_onUr5_jrUQJhorG48C7j4nEgpD4XQQ",
+    "cid": "16088934925839567388",
+    "fid": "0x89c2a1e95deb7f07:0xdf4761127d0b0a1c",
+    "placeId": "ChIJB3_rXemhwokRHAoLfRJhR98"
+}

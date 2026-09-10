@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "SmileExtension",
+    "address": "7963 Meridian Dr, Pasadena, MD 21122",
+    "latitude": 39.1353947,
+    "longitude": -76.5119247,
+    "rating": 5,
+    "ratingCount": 19,
+    "type": "Repair service",
+    "types": [
+        "Repair service"
+    ],
+    "website": "https://www.smileextension.com/",
+    "phoneNumber": "(443) 618-7965",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl5Aux58xok6wOCaPyos41tUIcvx1uVEpt0Yngq034PJY96cncy-swYHDM9g_taGM9y9uK29CGlP89BWyi2ZHHj12tGGlCrpT8k8fMkfPsI0tBTj35xEJJxjVYL9BvSZSfS6jjZ",
+    "cid": "17250573047799322092",
+    "fid": "0x89b7fe9ecc7b270d:0xef6658ca1e0195ec",
+    "placeId": "ChIJDSd7zJ7-t4kR7JUBHspYZu8"
+}

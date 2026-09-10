@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Lakefront Family Dental",
+    "address": "2128 Old Lakeshore Rd, Burlington, ON L7R 1A3, Canada",
+    "latitude": 43.3267415,
+    "longitude": -79.7906629,
+    "rating": 4.9,
+    "ratingCount": 220,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://lakefrontfamilydental.com/",
+    "phoneNumber": "+1 905-635-1100",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–4 PM",
+        "Thursday": "9 AM–4 PM",
+        "Friday": "9 AM–4 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://lakefrontfamilydental.com/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk0npFwbPL7La2akAL48xR7TFWTL0Ga9HmGkA3P0U-0FnJhF73v03mYaKwrjarXkzQCp3Dq6Zt5r6qnUPI_gTf6hEKxmmkV3r39qlMzMZPQj5DTbT5YRzNKLVW3MIp9BN23fqRY",
+    "cid": "10713583510352764279",
+    "fid": "0x882c9e2e789fad89:0x94ae4b708e0f1d77",
+    "placeId": "ChIJia2feC6eLIgRdx0PjnBLrpQ"
+}

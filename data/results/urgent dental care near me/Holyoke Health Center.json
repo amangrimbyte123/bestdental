@@ -1,0 +1,31 @@
+{
+    "position": 17,
+    "title": "Holyoke Health Center",
+    "address": "230 Maple St, Holyoke, MA 01040",
+    "latitude": 42.2071537,
+    "longitude": -72.6085183,
+    "rating": 3.9,
+    "ratingCount": 475,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Community health center",
+        "Medical Center",
+        "Pharmacy"
+    ],
+    "website": "http://www.hhcinc.org/",
+    "phoneNumber": "(413) 420-2200",
+    "openingHours": {
+        "Tuesday": "8:30 AM–4:30 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–4:30 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmiUYdQnyCl8rGQv9x5RVB20g6lFeH5TIRiLPFk56chHv9ol7Cb7M6SOQFYYjG_VxktVGrkyWZQxs0h5AZ88WP4mptKBiagtQfBHMX_Rym60o9FE3D88a-2r_EvNL1AHGlCjCUpqw",
+    "cid": "5094750244724588622",
+    "fid": "0x89e6dc1928540891:0x46b4305abc24c04e",
+    "placeId": "ChIJkQhUKBnc5okRTsAkvFowtEY"
+}

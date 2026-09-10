@@ -1,0 +1,27 @@
+{
+    "position": 6,
+    "title": "Emergency Dental",
+    "address": "322 Linden Ave, Oaklyn, NJ 08107",
+    "latitude": 39.9150171,
+    "longitude": -75.0943758,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "phoneNumber": "(855) 629-1574",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlnwqzevnuaaew8dBPhXb2MDf2cX3l_rYc8Vo98sn-aGthWmXROVPc3wv4DD0KU_5CRNfRWeR6i2iasqXoYn0nxqwbsRFcDWTSG2h5ishSBqxpUzTMOso3qpeUM749gLd9QrrkEVFCMD6t1",
+    "cid": "14223091146227550763",
+    "fid": "0x89c6c9e93d349e3d:0xc562920a52e58a2b",
+    "placeId": "ChIJPZ40PenJxokRK4rlUgqSYsU"
+}

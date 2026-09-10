@@ -1,0 +1,29 @@
+{
+    "position": 17,
+    "title": "Emergency Dentist of Hawthorne NJ",
+    "address": "625 Lafayette Ave #200, Hawthorne, NJ 07506",
+    "latitude": 40.9597404,
+    "longitude": -74.1553655,
+    "rating": 5,
+    "ratingCount": 26,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://emergencydentisthawthornenj.com/",
+    "phoneNumber": "(973) 323-2235",
+    "openingHours": {
+        "Tuesday": "10 AM–7 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6mRqqU0Q9MilXZM7NvuyNg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=58.82589&pitch=0&thumbfov=100",
+    "cid": "14114375247854377986",
+    "fid": "0x89c2fd70d3a67bfd:0xc3e05581baed1c02",
+    "placeId": "ChIJ_Xum03D9wokRAhztuoFV4MM"
+}

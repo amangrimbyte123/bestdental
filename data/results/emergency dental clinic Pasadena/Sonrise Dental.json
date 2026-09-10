@@ -1,0 +1,31 @@
+{
+    "position": 13,
+    "title": "Sonrise Dental",
+    "address": "2525 Pasadena Ave S Ste A, South Pasadena, FL 33707",
+    "latitude": 27.750605399999998,
+    "longitude": -82.7437899,
+    "rating": 4.9,
+    "ratingCount": 666,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://sonrisedental.com/",
+    "phoneNumber": "(727) 591-7005",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.sonrisedental.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkEQIx0lY1PK0enCBYrjlx5XA9TUfL4vGnmxG83Ci-2SnlMPL7b7lp8_NEjTspAFudAUrqPiQigsvt1otSuCYkI9gJIPHRA-WAQ4A9zDqJgMZfyJUD7hHjmK9nVvEE2abTc_BL7vKeErr5j",
+    "cid": "7969436941060152354",
+    "fid": "0x88c2e32ebbcfd16f:0x6e9920ac8bc41c22",
+    "placeId": "ChIJb9HPuy7jwogRIhzEi6wgmW4"
+}

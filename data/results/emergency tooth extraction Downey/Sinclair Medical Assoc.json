@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Sinclair Medical Assoc",
+    "address": "99 Sinclair Ave, Georgetown, ON L7G 5G1, Canada",
+    "latitude": 43.6486598,
+    "longitude": -79.8947651,
+    "rating": 3.5,
+    "ratingCount": 33,
+    "type": "Doctor",
+    "types": [
+        "Doctor"
+    ],
+    "phoneNumber": "+1 905-873-3344",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "8:30 AM–5 PM",
+        "Thursday": "8:30 AM–5 PM",
+        "Friday": "8:30 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sXNVTKmMbtHXWtBTxjKovw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=350.08783&pitch=0&thumbfov=100",
+    "cid": "7953229272128696461",
+    "fid": "0x882b12cad62a93e9:0x6e5f8be28e78308d",
+    "placeId": "ChIJ6ZMq1soSK4gRjTB4juKLX24"
+}

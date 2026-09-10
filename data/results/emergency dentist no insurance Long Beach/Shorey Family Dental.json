@@ -1,0 +1,27 @@
+{
+    "position": 18,
+    "title": "Shorey Family Dental.",
+    "address": "8325 E Southport Rd #180, Indianapolis, IN 46259",
+    "latitude": 39.6660567,
+    "longitude": -86.01966019999999,
+    "rating": 4.4,
+    "ratingCount": 34,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(317) 862-9800",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmCqoSzS6FoHYBo1KkrNlzZ0lgudhhM1yOBZR_RujkIyJhNhnt1MoWIiqyhC0TTop_fLxGs820unFLrbyLlOIn7w1dIrT2CJOrYVH-rP57XXFINZImadsMpCD9B_sApVBYa5_Jn",
+    "cid": "11154412653019186527",
+    "fid": "0x886b43f881f81511:0x9acc6f359554c55f",
+    "placeId": "ChIJERX4gfhDa4gRX8VUlTVvzJo"
+}

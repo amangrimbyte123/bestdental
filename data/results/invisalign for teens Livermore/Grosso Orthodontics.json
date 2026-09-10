@@ -1,0 +1,32 @@
+{
+    "position": 6,
+    "title": "Grosso Orthodontics",
+    "address": "624 Front St, Georgetown, SC 29440",
+    "latitude": 33.3656175,
+    "longitude": -79.2816489,
+    "rating": 5,
+    "ratingCount": 119,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "http://www.grossoorthodontics.com/",
+    "phoneNumber": "(843) 970-3202",
+    "openingHours": {
+        "Tuesday": "8 AM–4:30 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.grossoorthodontics.com/new-patient-online-scheduling/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmu3V5wz_bJWd0RdZr1olBKkkLU3s4NUqKLwKR-bMfudFwFtfFOXrJ5RO4Q68QLwrXGyCP14o6NvxYpoyT4tSAecao0cazzKEI37QdwGL656ke-ecGEDucny0pEpNVlsvoV1TwVgItaOIw",
+    "cid": "8151162540825928464",
+    "fid": "0x89002d7ea2520c21:0x711ebf24e8666310",
+    "placeId": "ChIJIQxSon4tAIkREGNm6CS_HnE"
+}

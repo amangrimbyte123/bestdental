@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "Midgette Dentistry",
+    "address": "8133 Forest Hill Ave #201, Richmond, VA 23235",
+    "latitude": 37.531439999999996,
+    "longitude": -77.5477525,
+    "rating": 4.9,
+    "ratingCount": 565,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dentist",
+        "Periodontist"
+    ],
+    "website": "http://midgettedentistry.com/",
+    "phoneNumber": "(804) 210-2956",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "7:30 AM–4:30 PM",
+        "Friday": "7:30 AM–12:30 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://flexbook.me/midgette?rwg_token=AE37R_gVysGHyQlPy_38pV-Ei5XeVLJsTJMtxh_eQXUqIuJEbc0DJCsvFhblj-nwq__3GsH9_YfyGKnUuYtY7IDUzogxFbVimw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlD2PP2xxrkQ8py7rddxQzZ5joc-6ykSj61APHwG-0fe_3_h3zrbKFJHhABviptQ008JMWjbYehfT0BG3vbbe97NArdwTWgMbI49gSo-EpfpxAZBXQELVNvkNZ8DwqFGy2FzsKy__UkVj8K",
+    "cid": "11812380302723024841",
+    "fid": "0x89b1132700b99e6b:0xa3ee014cf7a087c9",
+    "placeId": "ChIJa565ACcTsYkRyYeg90wB7qM"
+}

@@ -1,0 +1,34 @@
+{
+    "position": 8,
+    "title": "Smile Squad Pediatric Dentistry",
+    "address": "355 W Main St, Leola, PA 17540",
+    "latitude": 40.085691,
+    "longitude": -76.21643,
+    "rating": 4.9,
+    "ratingCount": 250,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Laser cutting service"
+    ],
+    "website": "https://www.smilesquad.kids/",
+    "phoneNumber": "(717) 884-8807",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://mychart.myoryx.com/patient/#/auth/onlineschedule?realm=smilesquadpd&univers=com"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk_chKXAjH8LfbM-b_eHLiUzHYQoWEzAnOvziqQhuagbiDvwrqfvYSoHFc9SPw2rDr4VU_ZkWyPEfyhQu5Kmm_oNMDTryihybHCyQvRttQbVC7nMfLRSmMuXsmGPqhxhciCSugRIxir2tcZ",
+    "cid": "3063570162661048887",
+    "fid": "0x89c63d787a171ed1:0x2a83fcd4d9e5c237",
+    "placeId": "ChIJ0R4Xeng9xokRN8Ll2dT8gyo"
+}

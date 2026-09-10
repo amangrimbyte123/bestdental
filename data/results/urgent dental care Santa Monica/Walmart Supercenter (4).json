@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "3s100 IL-53, Glen Ellyn, IL 60137",
+    "latitude": 41.828476599999995,
+    "longitude": -88.0567674,
+    "rating": 3.9,
+    "ratingCount": 4628,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1848-glen-ellyn-il/?veh=seo_loc",
+    "phoneNumber": "(630) 545-1060",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlbCetxAbids6qEYaqt4fnH1m1UsH0bXBF4mPvHTlGHz2JoMxYO5FcfziHEqarVr5ff_q408sefgX9CepIxZStb1KBN78AOWVjBqjDU7ZHfOC3LP4-RcFc0HSALnpwSw7CLlwg5",
+    "cid": "13822939969124930700",
+    "fid": "0x880e53d38b539d41:0xbfd4f2aa333d948c",
+    "placeId": "ChIJQZ1Ti9NTDogRjJQ9M6ry1L8"
+}

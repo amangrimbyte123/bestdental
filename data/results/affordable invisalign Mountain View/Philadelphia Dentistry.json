@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Philadelphia Dentistry",
+    "address": "1601 Walnut St #1302, Philadelphia, PA 19102",
+    "latitude": 39.950052,
+    "longitude": -75.167593,
+    "rating": 4.7,
+    "ratingCount": 1051,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Dental radiology",
+        "Emergency dental service"
+    ],
+    "website": "https://www.phillydentistry.com/?utm_campaign=gmb",
+    "phoneNumber": "(215) 607-7886",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/philadelphia-dentistry/g/google-schedule-link?rwg_token=AE37R_j6eYsN4L2t7H63z3RyKXVfEqJyuYIcK1P2RdwLcaQSrNVoBnw6U4ACHZnEA_77IJgdwkk8PFr1S3Kudv08CBCzeEMOCQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlHsa3kgPbs51FU7B27vZ5Oa3dkjGtjcMJzMzHCQ7FDvddQ3QHxSfZsB3r9xNuzYuCXe91QU5BOAUzJy0d0_a7jEeTgN1mSVDKvAGGLzqR1tTNv8MH_HbFORkeAc4-jg1ttVfbZ",
+    "cid": "16772134438163265271",
+    "fid": "0x89c6c6300ca3b681:0xe8c29768afd136f7",
+    "placeId": "ChIJgbajDDDGxokR9zbRr2iXwug"
+}

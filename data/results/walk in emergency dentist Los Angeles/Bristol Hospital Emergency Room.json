@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Bristol Hospital : Emergency Room",
+    "address": "0 Newell Rd, Bristol, CT 06010",
+    "latitude": 41.6765048,
+    "longitude": -72.9376448,
+    "rating": 1.9,
+    "ratingCount": 89,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "http://www.bristolhospital.org/",
+    "phoneNumber": "(860) 585-3000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktXgK1j54kB-q4PyJCIxul7PgvYOD5-8QkMA-3Rc0WOILftCHZlCfl6fDXX7B2Fvtclm2uvpr8cEvM65v2rBrAJntPcsEe-c-ThZHrEHiDP4orU5BBaDsFWlqyP_N15PMQJFk",
+    "cid": "5193740634367961902",
+    "fid": "0x89e7ba37e8463ea1:0x4813df96df03ab2e",
+    "placeId": "ChIJoT5G6De654kRLqsD35bfE0g"
+}

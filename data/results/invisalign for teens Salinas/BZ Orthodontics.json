@@ -1,0 +1,32 @@
+{
+    "position": 10,
+    "title": "BZ Orthodontics",
+    "address": "456 E Hancock St, Lansdale, PA 19446",
+    "latitude": 40.231594699999995,
+    "longitude": -75.2806858,
+    "rating": 5,
+    "ratingCount": 935,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://bzortho.com/",
+    "phoneNumber": "(215) 855-7717",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "8 AM–5:30 PM",
+        "Thursday": "8 AM–6:30 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://bzortho.com/free-consult/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8utzyUxeOZYyAGw71-Fvh8ymPWBkQYssBuu-_0VvzFUlk7ZwUoSpr8bSQeKboDc0LN6lAib4jSYRT6tnMxhVYATwR9ZiC_1H3H1PG3RufEO4FeJMSGa5vuoiojVg6gRjc3TKIJ4KdXpzU",
+    "cid": "3916567537062272445",
+    "fid": "0x89c6a3b9963f310f:0x365a716c916c5dbd",
+    "placeId": "ChIJDzE_lrmjxokRvV1skWxxWjY"
+}

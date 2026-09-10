@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "AdventHealth Polk",
+    "address": "101 Hospital Dr, Columbus, NC 28722",
+    "latitude": 35.239623,
+    "longitude": -82.2128254,
+    "rating": 4.5,
+    "ratingCount": 761,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.adventhealth.com/st-lukes-hospital-will-soon-be-adventhealth-polk",
+    "phoneNumber": "(828) 894-3311",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnjnHYqE9fE6WcyGoyzHVvDw_f3k4duYYSc_b35AJvV8Z1V2z2-coE-eWlWBdmKLMOORyDA01EW9SIkQYyXAkmAZFsdvqGwj1AI6SIqU_Sx7KAtEn66GE64u-Jy5PJ1pv00BTY",
+    "cid": "7440441952776404337",
+    "fid": "0x885761e2dc93be45:0x6741c288ef26bd71",
+    "placeId": "ChIJRb6T3OJhV4gRcb0m74jCQWc"
+}

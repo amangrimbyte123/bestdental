@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "1226 US-331, Defuniak Springs, FL 32435",
+    "latitude": 30.7044972,
+    "longitude": -86.12499799999999,
+    "rating": 3.9,
+    "ratingCount": 3996,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1134-defuniak-springs-fl/?veh=seo_loc",
+    "phoneNumber": "(850) 892-3138",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnR2i0nZWu1RJRpE8Fk3DHeRNZZkYKl9C-tn2GGMLjiMELLN55vd3jKoexThqpAUxXKFp8dfVAef3Ak1DtceTRO_tPifsRe70MWLfoVEcQtxLZ236Wgzl9NjXcUt8_Uoe3_36LtEkdRpD6-",
+    "cid": "3578746458360085943",
+    "fid": "0x8893dda7362f1757:0x31aa42f15fbd7db7",
+    "placeId": "ChIJVxcvNqfdk4gRt329X_FCqjE"
+}

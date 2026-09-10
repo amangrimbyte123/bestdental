@@ -1,0 +1,27 @@
+{
+    "position": 19,
+    "title": "Dr Jane A Russo",
+    "address": "841 Stratfield Rd, Fairfield, CT 06825",
+    "latitude": 41.1952205,
+    "longitude": -73.2308592,
+    "rating": 5,
+    "ratingCount": 11,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(203) 333-3381",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9Zw7prOevIxzxAiDFn-9JSMf2Q67I-0MCU28QDnSbMjIan3LhESaYLhvc319AIzDpdhYilUUgUnkcyiHv4snvqunhFaBSuP_MIWTLsdG0zK7aBGuxNa2gxGa2RJagG2uXNeI",
+    "cid": "5097383466623408241",
+    "fid": "0x89e80f2fae7568c9:0x46bd8b417c099871",
+    "placeId": "ChIJyWh1ri8P6IkRcZgJfEGLvUY"
+}

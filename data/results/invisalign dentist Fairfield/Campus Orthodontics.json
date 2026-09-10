@@ -1,0 +1,31 @@
+{
+    "position": 12,
+    "title": "Campus Orthodontics",
+    "address": "5294 Park Ave, Bridgeport, CT 06604",
+    "latitude": 41.224479699999996,
+    "longitude": -73.2418529,
+    "rating": 4.8,
+    "ratingCount": 26,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.campusortho.com/",
+    "phoneNumber": "(203) 212-3200",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.kristalsmiles.com/appointment-request"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnp1SuMTeUnUZ-afmLSaV08jHrfWr4CDRoD4VF_sY4Z2C6XZ1bgt3-cLt3We9i_k-eUhEfQM9yCBGWjr6WhJPm7PriuNvDbkQQSzhqj_B2Nun2hYC4pvikL3Q0iMdqw5YvJrf8T",
+    "cid": "10961331703517018914",
+    "fid": "0x89e7e083011cecd9:0x981e791bd55bfb22",
+    "placeId": "ChIJ2ewcAYPg54kRIvtb1Rt5Hpg"
+}

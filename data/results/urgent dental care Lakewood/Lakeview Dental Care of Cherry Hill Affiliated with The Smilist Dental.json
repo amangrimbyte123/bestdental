@@ -1,0 +1,34 @@
+{
+    "position": 13,
+    "title": "Lakeview Dental Care of Cherry Hill Affiliated with The Smilist Dental",
+    "address": "101 E Marlton Pike, Cherry Hill Township, NJ 08034",
+    "latitude": 39.913097199999996,
+    "longitude": -75.0082173,
+    "rating": 4.8,
+    "ratingCount": 1082,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service"
+    ],
+    "website": "https://www.lakeviewdentalcare.com/location/cherry-hill/",
+    "phoneNumber": "(856) 424-3335",
+    "openingHours": {
+        "Tuesday": "7:30 AM–7:30 PM",
+        "Wednesday": "7:30 AM–7:30 PM",
+        "Thursday": "7:30 AM–7:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–7:30 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/thesmilist?lid=150534",
+        "https://nexhealth.info/book/appt/thesmilist?lid=150534&rwg_token=AE37R_iKTCCcrSi3huTt1H_xqr2JoYCXBat8zPqLM-JKFfC7MTL8F8A_jZyP8sXtWkwfbEJZHSK5azZrUC7cms3IKBTDok-C9Q%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWksjwW2-_8zShD2vx9Z3ud4L4-Gebi1yTt7y-R5czjLbw1tIk22KVN3LJ4FBAQg0a0YfWDuN8yNrk8LdUBmOYRBqIp4-JvJWCb0HYOfgxu3pFdFRYw-rtTZA9h0MUJIAPIqpQ8t",
+    "cid": "6922613676716925911",
+    "fid": "0x89c134a1447366ab:0x601210761df923d7",
+    "placeId": "ChIJq2ZzRKE0wYkR1yP5HXYQEmA"
+}

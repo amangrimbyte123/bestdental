@@ -1,0 +1,37 @@
+{
+    "position": 2,
+    "title": "Walmart",
+    "address": "40 Drury Dr, La Plata, MD 20646",
+    "latitude": 38.5506477,
+    "longitude": -76.98294059999999,
+    "rating": 4,
+    "ratingCount": 3783,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Clothing store",
+        "Craft store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2853-la-plata-md?veh=seo_loc",
+    "phoneNumber": "(301) 392-9112",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnyVQhf_3BmjIThwkUkEy6OHQFpyeOK8XXXM3YTmShkBH5o-yPqlrV5rK43LZh0umDQ6egKMzCbfH_9v2bYdESIdnX0VSLXOx7O1BXh7-rPBIRVnhDFIZ1xCACSZLhjQG1P7sY",
+    "cid": "7356059260202463476",
+    "fid": "0x89b7085f68c3456b:0x6615f8ec4f1730f4",
+    "placeId": "ChIJa0XDaF8It4kR9DAXT-z4FWY"
+}

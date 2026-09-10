@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walmart Supercenter",
+    "address": "100 S High Cross Rd, Urbana, IL 61802",
+    "latitude": 40.1118216,
+    "longitude": -88.1593274,
+    "rating": 4,
+    "ratingCount": 3011,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/5403-urbana-il/?veh=seo_loc",
+    "phoneNumber": "(217) 344-6148",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlCacguZX1OC_zhhIULQvh4sio-E8mniT8ZLLgK8-hHzfPdaDz9ZykylEBB_pR2Plh8TSiU-3jXd1LnasfUaC14DklXrRBaDtMq7S0Cq0F0-pFfwM8SU_QAQ93gClQCx1Bi--L_",
+    "cid": "1427433241697038497",
+    "fid": "0x880d2818439de4af:0x13cf42f86fefb0a1",
+    "placeId": "ChIJr-SdQxgoDYgRobDvb_hCzxM"
+}

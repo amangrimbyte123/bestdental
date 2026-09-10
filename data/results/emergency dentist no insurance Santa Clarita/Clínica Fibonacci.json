@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Clínica Fibonacci",
+    "address": "C.C. Beverly Center, Piso 01, L2-24, Valencia 2001, Carabobo, Venezuela",
+    "latitude": 10.211387499999999,
+    "longitude": -68.01405489999999,
+    "rating": 5,
+    "ratingCount": 10,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Spa and health club"
+    ],
+    "website": "https://www.instagram.com/fibonacci_val",
+    "phoneNumber": "+58 424-4229368",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlrIzUSP7EpElrc9hKLCjoBWuVmqgJ7rkR6hIUesj6Ig4xJydMDqtHmSy8EkX_4rOhfcAVNhwKnmBX19jB3jrdNwP1mbchMtxxhWlJ0jc0JByFg90Zk8M_SwtbPr3OVUUKP0BLrgHwI7so",
+    "cid": "8203444870752300408",
+    "fid": "0x8e805d7ba50adb31:0x71d87da56fb0ed78",
+    "placeId": "ChIJMdsKpXtdgI4ReO2wb6V92HE"
+}

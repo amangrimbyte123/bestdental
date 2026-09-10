@@ -1,0 +1,41 @@
+{
+    "position": 13,
+    "title": "Urgent Care Center of Westmont",
+    "address": "29 N Cass Ave Ste A, Westmont, IL 60559",
+    "latitude": 41.7970646,
+    "longitude": -87.9752165,
+    "rating": 4.9,
+    "ratingCount": 3138,
+    "type": "Urgent care center",
+    "types": [
+        "Urgent care center",
+        "Blood testing service",
+        "Doctor",
+        "Medical clinic",
+        "Medical diagnostic imaging center",
+        "Medical laboratory",
+        "Sports medicine clinic",
+        "STD clinic",
+        "STD testing service",
+        "Walk-in clinic"
+    ],
+    "website": "https://www.immediatecarewestmont.com/",
+    "phoneNumber": "(630) 324-6825",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–6 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "9 AM–5 PM",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.immediatecarewestmont.com/check-in-online/",
+        "https://www.solvhealth.com/urgent-care-center-of-westmont-westmont-il-gZmkXp?utm_source=gmb_reserve&utm_medium=booking-times&utm_campaign=solv-5p518p&rwg_token=AE37R_iabr9uOXhkIKIsIpYF1eqPcGbzgYz1YEIJWtbl2pHCGvWTCnOErCZ51CH66SNY4X8eGRnhwjVwLAf4BPVEaTGRNp8tfFJj6gAE_w56Dc_I9Z-k-f0%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkzrVknDsli2bXBvvFte3tEyjaKR8tzkQdvm7aNkzWRDJBUCoOPWHNtqovDxqi8_79Yy4gg_SSpGVUuQXmBChOm78G_yZweq7IvbgX-XD8iti8yGlNCqerSsUJ9jSWZNINlA2k",
+    "cid": "5957144903782994026",
+    "fid": "0x880e4e5928464afb:0x52ac07ba4983906a",
+    "placeId": "ChIJ-0pGKFlODogRapCDSboHrFI"
+}

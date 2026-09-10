@@ -1,0 +1,31 @@
+{
+    "position": 9,
+    "title": "Mansfield Orthodontics",
+    "address": "660 East St Unit 1, Mansfield, MA 02048",
+    "latitude": 42.031828499999996,
+    "longitude": -71.1886741,
+    "rating": 4.9,
+    "ratingCount": 161,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.mansfieldorthodonticsma.com/",
+    "phoneNumber": "(508) 964-4800",
+    "openingHours": {
+        "Tuesday": "7:30 AM–4:30 PM",
+        "Wednesday": "7:30 AM–4:30 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8:30 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://booking.one.getdeardoc.com/?location_id=eeb43bae-a773-4146-9e76-f74607644e3f"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl53TShA9ssVyLsRbQl9uxVxu1rcvxFIRtHiF6gz8wiGfFhWfXV_jOLxPcQ-wUsPev4a4CVknU-4JajNGnmQEdTm67h3iZrCAWDsqJCcnzstJJ17WjQHYHalMQzCh_nZXLLi9Gn6w",
+    "cid": "17604954418386246030",
+    "fid": "0x89e489b9835d68a7:0xf4515cc4badb198e",
+    "placeId": "ChIJp2hdg7mJ5IkRjhnbusRcUfQ"
+}

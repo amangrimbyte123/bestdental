@@ -1,0 +1,38 @@
+{
+    "position": 5,
+    "title": "Target",
+    "address": "2050 Lime Kiln Rd, Green Bay, WI 54311",
+    "latitude": 44.4658018,
+    "longitude": -87.9863013,
+    "rating": 4.3,
+    "ratingCount": 601,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/bellevue/1483",
+    "phoneNumber": "(920) 406-0755",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl_deJTO7dhMguwbD3VtDU3JFq2Uc-9kJI6pIL2ssbyC5eyUcYuH_rGdb6IotAmTz5BPVXxXYZx-owMT-jRkgt1FgZGPQ7STfKvV-uag9AGK94nceA32scIW7YoCzwGwAtigwDqSqy02HRI",
+    "cid": "9126788024046463067",
+    "fid": "0x8802e49a6c38f975:0x7ea8dd5a2194285b",
+    "placeId": "ChIJdfk4bJrkAogRWyiUIVrdqH4"
+}

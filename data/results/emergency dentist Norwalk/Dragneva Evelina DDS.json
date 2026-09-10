@@ -1,0 +1,26 @@
+{
+    "position": 8,
+    "title": "Dragneva Evelina DDS",
+    "address": "1500 Summer St, Stamford, CT 06905",
+    "latitude": 41.062928899999996,
+    "longitude": -73.54277689999999,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://dentalcarestamford.com/",
+    "phoneNumber": "(203) 883-4433",
+    "openingHours": {
+        "Tuesday": "7 AM–8 PM",
+        "Wednesday": "7 AM–8 PM",
+        "Thursday": "7 AM–8 PM",
+        "Friday": "7 AM–8 PM",
+        "Saturday": "7 AM–8 PM",
+        "Sunday": "7 AM–8 PM",
+        "Monday": "7 AM–8 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=O1pRpDJ-KkWwflxq_R9iFQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=240.09758&pitch=0&thumbfov=100",
+    "cid": "4589575220995250740",
+    "fid": "0x89c2a1ec6370e7f9:0x3fb17258cd5b5a34",
+    "placeId": "ChIJ-edwY-yhwokRNFpbzVhysT8"
+}

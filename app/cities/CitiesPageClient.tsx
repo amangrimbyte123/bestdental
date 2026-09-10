@@ -27,7 +27,7 @@ export default function CitiesPageClient({
       <div className="pt-[112px] pb-12 text-white" style={{ background: `linear-gradient(135deg, ${primaryColor}, ${primaryColor}cc)` }}>
         <div className="container mx-auto px-4">
           <h1 className="text-3xl md:text-5xl font-extrabold mb-3">Find a Dentist by City</h1>
-          <p className="text-white/90 mb-6">{cities.length.toLocaleString()} California cities in the directory.</p>
+          <p className="text-white/90 mb-6">{cities.length.toLocaleString()} cities in the directory.</p>
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}

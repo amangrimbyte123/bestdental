@@ -1,0 +1,28 @@
+{
+    "position": 12,
+    "title": "Emory Saint Joseph's Hospital Emergency Room",
+    "address": "5665 Peachtree Dunwoody Rd NE, Atlanta, GA 30342",
+    "latitude": 33.908649499999996,
+    "longitude": -84.35072249999999,
+    "rating": 3.7,
+    "ratingCount": 456,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room"
+    ],
+    "website": "https://www.emoryhealthcare.org/locations/hospitals/emory-saint-josephs-hospital/emergency.html",
+    "phoneNumber": "(678) 843-7001",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm9FFSJy72P3NGdhCanP-yo6OJtx1AUy5gxSmdtBZChxq-QKhnui-M62n412hnHwuStme2oXVQt8stV8F1ig_fQCEWqubPsalrbHT9CPVG5ZZcXrt1XXg5SHBAun_K-v3GF0iDICdhRwrM",
+    "cid": "4388425153973124432",
+    "fid": "0x88f509343d7811db:0x3ce6d16d39f4fd50",
+    "placeId": "ChIJ2xF4PTQJ9YgRUP30OW3R5jw"
+}

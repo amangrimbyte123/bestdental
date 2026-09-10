@@ -1,0 +1,30 @@
+{
+    "position": 2,
+    "title": "Connections Dental",
+    "address": "391 Washington Ave, Oakmont, PA 15139",
+    "latitude": 40.516265499999996,
+    "longitude": -79.8410043,
+    "rating": 5,
+    "ratingCount": 299,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic"
+    ],
+    "website": "https://dentistinoakmont.com/",
+    "phoneNumber": "(412) 828-6400",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5:30 PM",
+        "Wednesday": "7:30 AM–5:30 PM",
+        "Thursday": "7:30 AM–5:30 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkU8sasBY8RvqsNRUMYnEkgop41FlgbrsEqjsW_JLi6NYRGyA7QoqlNMVUNYIVkigPmW3J06ABtvu6uD0XtseLY4PSTnvEq2OQsoRI5LMiRZxZIYyvPMUqAZwahp_uvgsKxmy_2",
+    "cid": "16888968257032976113",
+    "fid": "0x8834934da7fa06a1:0xea61ab25ef4c76f1",
+    "placeId": "ChIJoQb6p02TNIgR8XZM7yWrYeo"
+}

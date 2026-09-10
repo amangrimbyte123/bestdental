@@ -1,0 +1,37 @@
+{
+    "position": 19,
+    "title": "Walmart Supercenter",
+    "address": "1780 S Lake Dr, Lexington, SC 29073",
+    "latitude": 33.9106011,
+    "longitude": -81.230415,
+    "rating": 3.7,
+    "ratingCount": 5999,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/4521-lexington-sc/?veh=seo_loc",
+    "phoneNumber": "(803) 957-2557",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJxBIxN4enwlBrfVWwYptSAYaNwS44AsANyAiXEn8MLg4bbrnD3QN4W5fEm2OAA0tYWIZy4kle8IAbnRclfqvI5HHnFJFVklgujw2OdaKTaMLRRReQCe2FIfBi8KW-YIcQo3uPtQ",
+    "cid": "1288271341619103674",
+    "fid": "0x88f8943c49fdf0d1:0x11e0dbf5ab85c7ba",
+    "placeId": "ChIJ0fD9STyU-IgRuseFq_Xb4BE"
+}

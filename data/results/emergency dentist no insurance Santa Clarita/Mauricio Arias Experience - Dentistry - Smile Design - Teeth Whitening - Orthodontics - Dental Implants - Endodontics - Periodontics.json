@@ -1,0 +1,40 @@
+{
+    "position": 8,
+    "title": "Mauricio Arias Experience - Dentistry - Smile Design - Teeth Whitening - Orthodontics - Dental Implants - Endodontics - Periodontics",
+    "address": "Cra. 76 #32D 31 Ofi 102, Laureles - Estadio, Medellín, Belén, Medellín, Antioquia, Colombia",
+    "latitude": 6.2369951,
+    "longitude": -75.5967654,
+    "rating": 4.9,
+    "ratingCount": 497,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dental clinic",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://mauricioariasexperience.com/",
+    "phoneNumber": "+57 304 6705124",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–1 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://api.whatsapp.com/send?phone=573046705124&text=Hola,%20quiero%20m%C3%A1s%20informaci%C3%B3n"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlQAaEKWbjVFe6pEvCwfG9KMAgMlv7_-FDEGw8i-yZ6bxbaN2v-uuj-dYrGt1SI4m3QGKxKuniAqSW-MiDTkWTkIRjKkvzqp6daMZsSt13kSmO4UPpk6xaUng9V7kqnKKKWojCf",
+    "cid": "4609269391654661403",
+    "fid": "0x8e4429be0c8c4bc1:0x3ff76a173ba82d1b",
+    "placeId": "ChIJwUuMDL4pRI4RGy2oOxdq9z8"
+}

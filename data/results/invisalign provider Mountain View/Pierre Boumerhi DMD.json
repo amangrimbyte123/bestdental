@@ -1,0 +1,28 @@
+{
+    "position": 10,
+    "title": "Pierre Boumerhi DMD",
+    "address": "220 N Front St, Philipsburg, PA 16866",
+    "latitude": 40.8977359,
+    "longitude": -78.22369189999999,
+    "rating": 3.5,
+    "ratingCount": 62,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic"
+    ],
+    "website": "https://www.boumerhidental.com/",
+    "phoneNumber": "(814) 378-7006",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "8:30 AM–4:30 PM",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:15 AM–12:45 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmBRfxKytmHvU5HUtVzc2iPtk48NgNCZys_N5uiqkpQSi-txs4hNyE_AZoT8Cj0xfiQQjcGUz2yP6XPph5pyJpCh3SDJpeAN0zEzklJd8F59DXKZfXQmFN4D4soZ64vFSm-BkmqDEw3EGs",
+    "cid": "9456265179453020940",
+    "fid": "0x89cc725c1010cdd3:0x833b67144b315b0c",
+    "placeId": "ChIJ080QEFxyzIkRDFsxSxRnO4M"
+}

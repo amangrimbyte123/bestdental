@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "University of Michigan Health-Sparrow Eaton",
+    "address": "321 E Harris St, Charlotte, MI 48813",
+    "latitude": 42.5654901,
+    "longitude": -84.8318656,
+    "rating": 3,
+    "ratingCount": 159,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "General hospital",
+        "Hospital",
+        "Surgical center"
+    ],
+    "website": "https://www.uofmhealthsparrow.org/our-hospitals-services/sparrow-hospitals/sparrow-eaton-hospital",
+    "phoneNumber": "(517) 543-1050",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnvjDPUUhJv9Zg1KIalF6c2UoFFJtjYPb61cEHjMf-Ucia7uUkf6FxqhK-ROX1noqqdNSl1M8MSzgb_p9nzHD9PGjmfJ8NlFBQFIO8-jO1DQ0uV6SxBPHa5Jv94Psr_NM3Fqn1g",
+    "cid": "14921197422923053165",
+    "fid": "0x8822af16955766a1:0xcf12be0010cd786d",
+    "placeId": "ChIJoWZXlRavIogRbXjNEAC-Es8"
+}

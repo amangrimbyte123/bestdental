@@ -1,0 +1,34 @@
+{
+    "position": 3,
+    "title": "OP Smiles",
+    "address": "373 Boone Heights Dr, Boone, NC 28607",
+    "latitude": 36.2024636,
+    "longitude": -81.6568561,
+    "rating": 4.8,
+    "ratingCount": 385,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dental clinic",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://www.opsmiles.com/",
+    "phoneNumber": "(828) 264-0110",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.opsmiles.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmSP-j1xtH3UoSueXBAErnNsqT4IeQFJ87PHmGdkMBrJYNlK2iSAkow4Qy-LdJ7wOZxFctTWY8rWTBS_jGcEbFD32d2ZZMUcPOpkSeZBtl7JB2Sc2olOYc21teRC6ytKKvCwdjFHQ",
+    "cid": "18203406827797379712",
+    "fid": "0x8850fa4f0ee57993:0xfc9f7e1068c87a80",
+    "placeId": "ChIJk3nlDk_6UIgRgHrIaBB-n_w"
+}

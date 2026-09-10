@@ -1,0 +1,27 @@
+{
+    "position": 9,
+    "title": "Dr. Rawle F. Philbert, DDS",
+    "address": "234 E 149th St, Bronx, NY 10451",
+    "latitude": 40.817374,
+    "longitude": -73.9240962,
+    "rating": 2.3,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(718) 579-5957",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "9 AM–5 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=yXSe5WxP1DkmXI0244Tqxg&cb_client=search.gws-prod.gps&w=80&h=92&yaw=239.94974&pitch=0&thumbfov=100",
+    "cid": "16954352462225998943",
+    "fid": "0x89c2f5cfd778a1e7:0xeb49f5bc83c0045f",
+    "placeId": "ChIJ56F418_1wokRXwTAg7z1Ses"
+}

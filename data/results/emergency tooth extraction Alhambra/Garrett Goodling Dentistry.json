@@ -1,0 +1,34 @@
+{
+    "position": 20,
+    "title": "Garrett Goodling Dentistry",
+    "address": "2601 Annand Dr #2, Wilmington, DE 19808",
+    "latitude": 39.715776,
+    "longitude": -75.6749911,
+    "rating": 5,
+    "ratingCount": 158,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider"
+    ],
+    "website": "https://www.wilmingtondedentist.com/",
+    "phoneNumber": "(302) 295-2799",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.wilmingtondedentist.com/book-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWngNbx46HLoHh9lp_oJt86Kv3oku-rN584rdGEZ2e49E717kjeVhoy9G892XiYJEjcFaHpdlq2E_7LhKGV7IOJu4enPoYjY3p9RX64UE5g6lAZv8JY3qYXzkFYDAfaGwJ4wL82m5g",
+    "cid": "16029453903237514960",
+    "fid": "0x89c7017dc999d829:0xde740f65b5f886d0",
+    "placeId": "ChIJKdiZyX0Bx4kR0Ib4tWUPdN4"
+}

@@ -1,0 +1,29 @@
+{
+    "position": 15,
+    "title": "Clínica Dental Monte Horeb",
+    "address": "Calle 8, Guanacaste Province, Liberia, 50101, Costa Rica",
+    "latitude": 10.629830799999999,
+    "longitude": -85.4417868,
+    "rating": 5,
+    "ratingCount": 33,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Dental hygienist",
+        "Medical Center"
+    ],
+    "phoneNumber": "+506 2665 3965",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "9–11 AM",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmirCGV09vIGSKmKME2c_DAclSBhylK4Li35uDjK50dgTVOpCIWHnK0aPi_gdqn96l4rpIMwOVVknDQ1XcboTIOv9HATBJ1siOsqvNQHAmD97d3f6XldPJkh7d3l3WA2uqa5Ffh",
+    "cid": "9150737914783442767",
+    "fid": "0x8f757d2a3954a207:0x7efdf3a69b5da74f",
+    "placeId": "ChIJB6JUOSp9dY8RT6ddm6bz_X4"
+}

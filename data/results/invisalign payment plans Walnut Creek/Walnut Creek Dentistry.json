@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Walnut Creek Dentistry",
+    "address": "2962 OH-39, Millersburg, OH 44654",
+    "latitude": 40.542280999999996,
+    "longitude": -81.7283022,
+    "rating": 4.8,
+    "ratingCount": 191,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental supply store",
+        "Denture care center",
+        "Emergency dental service"
+    ],
+    "website": "https://www.walnutcreeksmile.com/",
+    "phoneNumber": "(330) 893-3363",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://schedule.jarvisanalytics.com/frame?eoid=8209&elid=8000000001030&rwg_token=AE37R_gDXvbdZ6xypvqhH3Dl3GA_UnQdIbik_vaEb7VLPuHrVzxJYfVeg8lwvKovZ6UmaayRF8O63N0F9aJM97jCmMbLViV1UQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWktpqkWaTi8DkklpPw5ANjjjGRlohg1H8EGM_3lJUp_wlPoEf5n0-cG1qYaEOvjxfwt-AUhvezrQPtquCR6vnUUV8MdpzWCQ0-8PJV-lO_52jAw0yjBSTek9proeCLNsWYfyf14NH5q8gpB",
+    "cid": "7276358074764855111",
+    "fid": "0x883710fee204c0a5:0x64fad11e00e78747",
+    "placeId": "ChIJpcAE4v4QN4gRR4fnAB7R-mQ"
+}

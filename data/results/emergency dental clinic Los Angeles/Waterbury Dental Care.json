@@ -1,0 +1,35 @@
+{
+    "position": 11,
+    "title": "Waterbury Dental Care",
+    "address": "558 Chase Ave, Waterbury, CT 06704",
+    "latitude": 41.584829299999996,
+    "longitude": -73.0401171,
+    "rating": 4.9,
+    "ratingCount": 466,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Dentist",
+        "Pediatric dentist"
+    ],
+    "website": "https://waterburydental.net/",
+    "phoneNumber": "(203) 756-9900",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "9 AM–5 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://waterburydental.net/contact/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWklZK5o5uXjDLzk7_q64IqtGv73kxo-CG9dpRQyfRuGYgaAeHQz1LmutPLRMThXBMK4fwBNp89pSNuq6xgGQKPG-ir9Rz5sXEEzVX3OTRRkSk9Ue9OTEyUpvdjeGJ9eS205m9ZEFv2EePU",
+    "cid": "11052962611493664271",
+    "fid": "0x89e7c06282aa4b71:0x996402ef1dc0f60f",
+    "placeId": "ChIJcUuqgmLA54kRD_bAHe8CZJk"
+}

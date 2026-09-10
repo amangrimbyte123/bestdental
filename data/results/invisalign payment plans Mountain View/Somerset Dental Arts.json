@@ -1,0 +1,37 @@
+{
+    "position": 15,
+    "title": "Somerset Dental Arts",
+    "address": "279 E Main St, Somerville, NJ 08876",
+    "latitude": 40.5659742,
+    "longitude": -74.5998979,
+    "rating": 4.7,
+    "ratingCount": 59,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.somersetdentalarts.com/",
+    "phoneNumber": "(908) 722-2999",
+    "openingHours": {
+        "Tuesday": "8:30 AM–7 PM",
+        "Wednesday": "8:30 AM–5:30 PM",
+        "Thursday": "9 AM–6 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "10 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.somersetdentalarts.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlE1NBTVqLpvsmiluLuUcV-4lihRvvuCKgGwyLECRWq-iRK6ibIs2_in_qA76xrjVVAZ3WbVVcZzJd31W-qkRL8OzbDfr2NG_zIemPqny4Yg60O8c0KvtMZRVes27g42Q8PBvFg",
+    "cid": "9273775602126070127",
+    "fid": "0x89c395539d3e7b45:0x80b311c68b68a16f",
+    "placeId": "ChIJRXs-nVOVw4kRb6Foi8YRs4A"
+}

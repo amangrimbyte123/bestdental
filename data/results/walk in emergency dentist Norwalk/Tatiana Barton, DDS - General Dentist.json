@@ -1,0 +1,29 @@
+{
+    "position": 4,
+    "title": "Tatiana Barton, DDS - General Dentist",
+    "address": "144 Morgan St #6, Stamford, CT 06905",
+    "latitude": 41.0625545,
+    "longitude": -73.5362195,
+    "rating": 4.8,
+    "ratingCount": 37,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.tatianabartonddsstamfordct.com/",
+    "phoneNumber": "(203) 327-7390",
+    "openingHours": {
+        "Tuesday": "7 AM–3 PM",
+        "Wednesday": "Closed",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "7 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3 PM"
+    },
+    "cid": "13891681344950083159",
+    "fid": "0x89c2a1ea6ec226dd:0xc0c92a94faab9e57",
+    "placeId": "ChIJ3SbCbuqhwokRV56r-pQqycA"
+}

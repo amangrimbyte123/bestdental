@@ -1,0 +1,28 @@
+{
+    "position": 4,
+    "title": "HCA Florida St. Petersburg Hospital",
+    "address": "6500 38th Ave N, St. Petersburg, FL 33710",
+    "latitude": 27.805324199999998,
+    "longitude": -82.72601829999999,
+    "rating": 4.3,
+    "ratingCount": 2242,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://www.stpetegeneral.com/",
+    "phoneNumber": "(727) 384-1414",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWltoT5AMLc2ZWjjPv8JXweVk3zLb5B5MgZI-Z1GcbxGp_lCQ0pVrMv-0YwVfLtlQ7jeGPfbNappRrN69E6OMg_6Zig9k6g_7lvE2Ivt72s8OHRTjQb07TtDAxjWMBGcTEY9VSI-1Q",
+    "cid": "9820408110998811067",
+    "fid": "0x88c2e34849f0ce37:0x884919256d72f1bb",
+    "placeId": "ChIJN87wSUjjwogRu_FybSUZSYg"
+}

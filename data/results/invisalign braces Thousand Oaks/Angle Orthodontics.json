@@ -1,0 +1,29 @@
+{
+    "position": 1,
+    "title": "Angle Orthodontics",
+    "address": "1207 Egypt Rd, Oaks, PA 19456",
+    "latitude": 40.1332352,
+    "longitude": -75.4595097,
+    "rating": 4.8,
+    "ratingCount": 91,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Dentist"
+    ],
+    "website": "https://www.ilovestraightteeth.com/",
+    "phoneNumber": "(610) 650-7775",
+    "openingHours": {
+        "Tuesday": "9 AM–6 PM",
+        "Wednesday": "10 AM–7 PM",
+        "Thursday": "8:30 AM–5:30 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkuzRxnOIln9PLS0zGK_siX4tV1T-i2Ce-BO_RrNqc2scFFcJsaE1KhWp2jzsm6E6oAqgf6_pHcZGWoc7EScPDQdUoDptrlzr4-8d5c920q2zTQe8yQXSidG7WsHE2U1BbSaRfe_ug7ltAH",
+    "cid": "17636824046312442365",
+    "fid": "0x89c6916a2141a0f3:0xf4c29606b68549fd",
+    "placeId": "ChIJ86BBIWqRxokR_UmFtgaWwvQ"
+}

@@ -1,0 +1,28 @@
+{
+    "position": 17,
+    "title": "Emily Driesman",
+    "address": "22 Imperial Ave, Westport, CT 06880",
+    "latitude": 41.1404904,
+    "longitude": -73.3583894,
+    "rating": 4.8,
+    "ratingCount": 5,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://www.westportortho.com/dr-emily-driesman/",
+    "phoneNumber": "(203) 227-6061",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlprhJfEZzxWfO3wHK4qAK1erD5jM5hO1IwxyRM6dD8q0ML_zqBBgZU-MIOT7zk_1s8NtmxItD6gnHE686fVKM_ABUFsQe3GI_JO18KREf-D8Vv7O0pR5vQe5zRd3zVOG4d1vANag",
+    "cid": "576860334923729951",
+    "fid": "0x89e81b775cee160d:0x8016b6b14244c1f",
+    "placeId": "ChIJDRbuXHcb6IkRH0wkFGtrAQg"
+}

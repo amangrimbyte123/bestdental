@@ -1,0 +1,37 @@
+{
+    "position": 9,
+    "title": "Walmart Supercenter",
+    "address": "3657 E Main St, Whitehall, OH 43213",
+    "latitude": 39.9534659,
+    "longitude": -82.9002284,
+    "rating": 3.5,
+    "ratingCount": 8217,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/3447-whitehall-oh/?veh=seo_loc",
+    "phoneNumber": "(614) 239-7509",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmXkPNTPiTXqF7qx2-pmqK4ZxwVbkuz6H8BDwFkuiNmPVNNVTYTo0q42j4vdsmlEjdiVPGslVZYKRZOqQ1cnCnoVVQ5PMwqW8pMCe1-h9HNx9IqO6O0OdWiPZD2Y1sLxev8KBpSRw",
+    "cid": "3440112981864352845",
+    "fid": "0x8838629ba9d856ed:0x2fbdbc87cf3c0c4d",
+    "placeId": "ChIJ7VbYqZtiOIgRTQw8z4e8vS8"
+}

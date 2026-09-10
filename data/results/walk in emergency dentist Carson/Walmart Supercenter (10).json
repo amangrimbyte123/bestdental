@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Walmart Supercenter",
+    "address": "10991 San Jose Blvd #1, Jacksonville, FL 32223",
+    "latitude": 30.1771149,
+    "longitude": -81.62509709999999,
+    "rating": 4,
+    "ratingCount": 4050,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1082-jacksonville-fl/?veh=seo_loc",
+    "phoneNumber": "(904) 260-4402",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlwhV9RvbnwZ977w8ASLU3v_hUoZYh76ZNzo9dGeH6Q0geN81OiAa3IgzU2iGUsiaaSZ_yl5pJ_VGOIvoMaS_GkUgM6SZgZKG1H_XUDv5cG9J_YD42IqnrFk9WgSnsO8-MRc-Z52g",
+    "cid": "9408502495581989887",
+    "fid": "0x88e5c9365e3f820b:0x8291b72bdd8a6bff",
+    "placeId": "ChIJC4I_XjbJ5YgR_2uK3Su3kYI"
+}

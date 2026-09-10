@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "New Canaan Dental",
+    "address": "116 South Ave, New Canaan, CT 06840",
+    "latitude": 41.1429987,
+    "longitude": -73.49178739999999,
+    "rating": 4.9,
+    "ratingCount": 13,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.newcanaandentalcare.com/contact-us/",
+    "phoneNumber": "(203) 966-9696",
+    "openingHours": {
+        "Tuesday": "7:15 AM–4:15 PM",
+        "Wednesday": "8 AM–6 PM",
+        "Thursday": "7:15 AM–2 PM",
+        "Friday": "Closed",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Zg4-jlp7tGwHpyfHGeoSlA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=93.45374&pitch=0&thumbfov=100",
+    "cid": "8658051663898924197",
+    "fid": "0x89c2a7130a47ea39:0x7827941db1acd4a5",
+    "placeId": "ChIJOepHChOnwokRpdSssR2UJ3g"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "2701 Louisville Ave, Monroe, LA 71201",
+    "latitude": 32.5258529,
+    "longitude": -92.0987023,
+    "rating": 3.9,
+    "ratingCount": 4414,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/1193-monroe-la/?veh=seo_loc",
+    "phoneNumber": "(318) 324-0016",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlJUu1KbGqzvXcDoQRESfrQlwRbIlc0zntlhPc17xQNAh4eUm0X0OfIzJRpybc9tcoJWk5754cz_NzZMBs_gK64arWqTvWdo8l2Wm5rE1Yri6eerdRvUVaSYtQfkxUPU-zJ7yDO",
+    "cid": "6713823233389505533",
+    "fid": "0x862e4628a1993e87:0x5d2c4aa8cef22bfd",
+    "placeId": "ChIJhz6ZoShGLoYR_SvyzqhKLF0"
+}

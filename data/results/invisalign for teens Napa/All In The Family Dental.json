@@ -1,0 +1,39 @@
+{
+    "position": 16,
+    "title": "All In The Family Dental",
+    "address": "1212 Lincoln Ave, Evansville, IN 47714",
+    "latitude": 37.970444199999996,
+    "longitude": -87.5429822,
+    "rating": 4.9,
+    "ratingCount": 570,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.allinthefamilydental.com/",
+    "phoneNumber": "(812) 423-6113",
+    "openingHours": {
+        "Tuesday": "7 AM–3:30 PM",
+        "Wednesday": "7 AM–3:30 PM",
+        "Thursday": "7 AM–3:30 PM",
+        "Friday": "7 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–3:30 PM"
+    },
+    "bookingLinks": [
+        "https://www.allinthefamilydental.com/contact",
+        "https://patientportal.carestack.com/?dn=allinthefamily#/authenticate"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlTymD1U1w9gaDrQlb8sZndyLG_Xbr24cZFzSF7VjBOM5lgRfYJOM4Cu4FIbNVcmFVuGB7yqtW8Ta1QjkLTr9WJ89aCJRkuJCmkGScWaI0Bc-BUtdJA6EceTBl2qgj-uNhX4Yf3CDAzlBR5",
+    "cid": "3517961959510152125",
+    "fid": "0x8871d55eebd3393b:0x30d24fc361f093bd",
+    "placeId": "ChIJOznT617VcYgRvZPwYcNP0jA"
+}

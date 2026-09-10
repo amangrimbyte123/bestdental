@@ -1,0 +1,33 @@
+{
+    "position": 4,
+    "title": "Sam's Club",
+    "address": "930 Hanes Mall Blvd, Winston-Salem, NC 27103",
+    "latitude": 36.066586799999996,
+    "longitude": -80.3119656,
+    "rating": 4.3,
+    "ratingCount": 1825,
+    "type": "Warehouse club",
+    "types": [
+        "Warehouse club",
+        "Electronics store",
+        "Liquor store",
+        "Produce wholesaler",
+        "Wholesale grocer"
+    ],
+    "website": "https://www.samsclub.com/club/8228-winston-salem-nc",
+    "phoneNumber": "(336) 765-3590",
+    "description": "Membership-only warehouse chain selling a variety of bulk grocery items, electronics & home goods.",
+    "openingHours": {
+        "Tuesday": "9 AM–8 PM",
+        "Wednesday": "9 AM–8 PM",
+        "Thursday": "9 AM–8 PM",
+        "Friday": "9 AM–8 PM",
+        "Saturday": "9 AM–8 PM",
+        "Sunday": "9 AM–8 PM",
+        "Monday": "9 AM–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmU24kuMd0chJ6UF3Jtuj0u_VhU9UHCqcZCVIQ6FezN9RhlV-g1A96eeHVG9_HRA0k1TO6LPxSukJMWJl32cvZjMZqsBtCQ4TVHFwLI0rLpaccebd9mt95FR3tMvdO_X8to0w9A",
+    "cid": "16920184998498688496",
+    "fid": "0x8853b05d7ab57c11:0xead0929bf1685df0",
+    "placeId": "ChIJEXy1el2wU4gR8F1o8ZuS0Oo"
+}

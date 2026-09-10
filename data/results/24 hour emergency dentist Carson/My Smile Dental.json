@@ -1,0 +1,36 @@
+{
+    "position": 3,
+    "title": "My Smile Dental",
+    "address": "119 Clifford St #106, Newark, NJ 07105",
+    "latitude": 40.719709099999996,
+    "longitude": -74.1629608,
+    "rating": 3.8,
+    "ratingCount": 50,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://mysmiledental.org/",
+    "phoneNumber": "(973) 465-7737",
+    "openingHours": {
+        "Tuesday": "Closed",
+        "Wednesday": "Closed",
+        "Thursday": "9 AM–6:30 PM",
+        "Friday": "Closed",
+        "Saturday": "9 AM–3:30 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–6:30 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkbDHOny1t9mnjEepmjI4RRW6iSpF_JN3g_aWhI75DNKKOoOk9Nee8Gn77GSKV4KoWKfT4_l1WeHPLsFb-dlTA6b5EpnTF8kv5vKOt8ufuTo6LSobKRwz76ypgWtdkhp75JAxvt",
+    "cid": "7269077646092662065",
+    "fid": "0x89c253a242a6aaad:0x64e0f39b1c15f531",
+    "placeId": "ChIJraqmQqJTwokRMfUVHJvz4GQ"
+}

@@ -1,0 +1,37 @@
+{
+    "position": 1,
+    "title": "Walmart Supercenter",
+    "address": "2767 W US Hwy 90, Lake City, FL 32055",
+    "latitude": 30.181397399999998,
+    "longitude": -82.67770879999999,
+    "rating": 3.6,
+    "ratingCount": 7454,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/767-lake-city-fl/?veh=seo_loc",
+    "phoneNumber": "(386) 755-2427",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWncEnFpKR4DXfVb8hp1w3eLoVeb2WXQw_vmg46GtGOJszOhEfdqJ8EOAFmXwrCEWeDlDSuWgFcy1TRbFZIUXUVsB70SVbQcsLnm4gZQ2CUnnNCVmFwl-0oD7yqbfgfGvB8GJM2Df6CnoDb_",
+    "cid": "6145599123668096339",
+    "fid": "0x88ef3a4c4f2bea19:0x55498dd79a305553",
+    "placeId": "ChIJGeorT0w674gRU1UwmteNSVU"
+}

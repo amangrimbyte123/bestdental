@@ -1,0 +1,29 @@
+{
+    "position": 13,
+    "title": "Cornell University Veterinary Specialists",
+    "address": "880 Canal St, Stamford, CT 06902",
+    "latitude": 41.0426498,
+    "longitude": -73.53182269999999,
+    "rating": 4.3,
+    "ratingCount": 469,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Emergency veterinarian service"
+    ],
+    "website": "http://www.cuvs.org/",
+    "phoneNumber": "(203) 595-2777",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnTCyZmFWgypkge_wWZNrwba2WFWwyfh_XDtuu5apXAX99DdnCfVCzNs9ISDJWWdy_ZFj2ytss0s_BSqpXrf4iS6_-KZski3FqH4cmT7jvDACgW4izzBLKgqxQUnJaiHMGIdNM_",
+    "cid": "3414760968335138876",
+    "fid": "0x89c29f61b004133b:0x2f63ab022e7c203c",
+    "placeId": "ChIJOxMEsGGfwokRPCB8LgKrYy8"
+}

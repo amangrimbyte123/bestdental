@@ -1,0 +1,28 @@
+{
+    "position": 2,
+    "title": "Joseph P Suarez DDS",
+    "address": "153 East Ave Unit 23, Norwalk, CT 06851",
+    "latitude": 41.110638099999996,
+    "longitude": -73.4070476,
+    "rating": 5,
+    "ratingCount": 3,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.josephsuarezdds.com/",
+    "phoneNumber": "(203) 838-9997",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM",
+        "Thursday": "8 AM–1 PM, 2–5 PM",
+        "Friday": "8 AM–1 PM, 2–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=F9Dn4nSQac53bSqfP8Tqgw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=190.43564&pitch=0&thumbfov=100",
+    "cid": "13059749248301019447",
+    "fid": "0x89e81c2f6a6e3523:0xb53d8cbf70a83137",
+    "placeId": "ChIJIzVuai8c6IkRNzGocL-MPbU"
+}

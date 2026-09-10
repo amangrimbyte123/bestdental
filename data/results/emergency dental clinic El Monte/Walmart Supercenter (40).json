@@ -1,0 +1,38 @@
+{
+    "position": 11,
+    "title": "Walmart Supercenter",
+    "address": "355 Walmart Dr, Uniontown, PA 15401",
+    "latitude": 39.9141832,
+    "longitude": -79.7563911,
+    "rating": 3.8,
+    "ratingCount": 3925,
+    "type": "Hypermarket",
+    "types": [
+        "Hypermarket",
+        "Bakery",
+        "Clothing store",
+        "Department store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/2019-uniontown-pa/?veh=seo_loc",
+    "phoneNumber": "(724) 438-3344",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkI8KxKByj_tLu-7Zkp5mvUf0FovLu78Ewt_vShWgkQC_F9WUV8xWrpWjJwyxqLivgY7HX-dksi1HJWwDv9f8jJqEakGbGX7lJRcPlbIC3PsvJXcl-qgKBa6vZUMKvIkVGjxi20",
+    "cid": "17283774902362238337",
+    "fid": "0x89c38ae0386b2915:0xefdc4db3491ced81",
+    "placeId": "ChIJFSlrOOCKw4kRge0cSbNN3O8"
+}

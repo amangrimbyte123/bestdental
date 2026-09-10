@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Dr. Jason Herres",
+    "address": "620 Delp Rd, Lancaster, PA 17601",
+    "latitude": 40.0862061,
+    "longitude": -76.3397817,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider"
+    ],
+    "website": "https://www.dentistryforlife.com/dental-implants.html",
+    "phoneNumber": "(717) 569-3911",
+    "openingHours": {
+        "Tuesday": "8 AM–6 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "Closed"
+    },
+    "bookingLinks": [
+        "https://www.dentistryforlife.com/request-an-appointment.html"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Hkzf9Z24SIlTQtJCOcFEGA&cb_client=search.gws-prod.gps&w=80&h=92&yaw=121.80714&pitch=0&thumbfov=100",
+    "cid": "2954710143062678120",
+    "fid": "0x89c62395580bffff:0x29013d386b7e9a68",
+    "placeId": "ChIJ__8LWJUjxokRaJp-azg9ASk"
+}

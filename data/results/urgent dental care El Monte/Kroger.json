@@ -1,0 +1,30 @@
+{
+    "position": 6,
+    "title": "Kroger",
+    "address": "1585 Georgesville Square Dr, Columbus, OH 43228, United States",
+    "latitude": 39.9201915,
+    "longitude": -83.1213436,
+    "rating": 3.9,
+    "ratingCount": 728,
+    "type": "Supermarket",
+    "types": [
+        "Supermarket",
+        "Propane supplier"
+    ],
+    "website": "https://www.kroger.com/stores/grocery/oh/columbus/georgesville/016/00519?cid=loc_01600519_gmb",
+    "phoneNumber": "+1 614-878-1332",
+    "description": "Large supermarket chain with deli & bakery departments, plus health & beauty products.",
+    "openingHours": {
+        "Tuesday": "6 am–10 pm",
+        "Wednesday": "6 am–10 pm",
+        "Thursday": "6 am–10 pm",
+        "Friday": "6 am–10 pm",
+        "Saturday": "6 am–10 pm",
+        "Sunday": "6 am–10 pm",
+        "Monday": "6 am–10 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmln-TA4EJI-ace68l5sJapQ03zJpzUkBLRrmshZe7N8ISAZQca7rWJT6uV8KBA9XV9PfrYpJCSTZY7K89l3SWwJlereJNmBoqwarw0SC8_J4b7ifiY_a8s-mJ3LFE2W1Sed-vp",
+    "cid": "10285964297790268295",
+    "fid": "0x88389af51e860745:0x8ebf16080e23a387",
+    "placeId": "ChIJRQeGHvWaOIgRh6MjDggWv44"
+}

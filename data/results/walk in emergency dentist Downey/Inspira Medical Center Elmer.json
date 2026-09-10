@@ -1,0 +1,32 @@
+{
+    "position": 2,
+    "title": "Inspira Medical Center Elmer",
+    "address": "501 Front St, Elmer, NJ 08318",
+    "latitude": 39.587905,
+    "longitude": -75.180734,
+    "rating": 3.2,
+    "ratingCount": 184,
+    "type": "Emergency room",
+    "types": [
+        "Emergency room",
+        "General hospital",
+        "Hospital",
+        "Medical Center",
+        "Rehabilitation center"
+    ],
+    "website": "https://www.inspirahealthnetwork.org/?id=5281&sid=1",
+    "phoneNumber": "(856) 363-1000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmeSOqHkTnaDwxl2XcdhkK5ptRPLxsIMV71OpnW2d2AsNzYzRpiVpuLflVY_5beVQNjIO21ZoTBqG-0xl8B5ROYqDVrfxaZU80KB6OlhrUDmIMa7dAM7FioR98sX2XWTMjlVQV-",
+    "cid": "715519531866969025",
+    "fid": "0x89c725c2caae6c87:0x9ee093926c8d3c1",
+    "placeId": "ChIJh2yuysIlx4kRwdPIJjkJ7gk"
+}

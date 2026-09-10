@@ -1,0 +1,38 @@
+{
+    "position": 18,
+    "title": "Target",
+    "address": "G3515 Miller Rd, Flint, MI 48507",
+    "latitude": 42.983508199999996,
+    "longitude": -83.74863189999999,
+    "rating": 4.3,
+    "ratingCount": 887,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/flint/350",
+    "phoneNumber": "(810) 230-7310",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–10 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8YIOVUKNE2rw4arlgfTHc5fGQQdXooIW-y5rEaLNT2eMr9z0TqTydmpLDu0NYXqqdQm4pTjhTdts8UoZh0kFhDDhgTC0lOhsWbkOKiygEaJq-1Ews-veQPfT44CUzJJdLrCv0Zw",
+    "cid": "8303929870850385675",
+    "fid": "0x882378212de2fbe1:0x733d7c38afcae70b",
+    "placeId": "ChIJ4fviLSF4I4gRC-fKrzh8PXM"
+}

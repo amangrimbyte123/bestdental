@@ -1,0 +1,35 @@
+{
+    "position": 5,
+    "title": "NAPA Auto Parts - Antigonish Auto Parts Ltd",
+    "address": "52 St Andrews St, Antigonish, NS B2G 2H1, Canada",
+    "latitude": 45.6233874,
+    "longitude": -61.983351799999994,
+    "rating": 4.5,
+    "ratingCount": 19,
+    "type": "Auto parts store",
+    "types": [
+        "Auto parts store",
+        "Auto parts market",
+        "Car accessories store",
+        "Car battery store",
+        "Racing car parts store",
+        "Tool store",
+        "Truck accessories store",
+        "Truck parts supplier"
+    ],
+    "website": "https://www.napacanada.com/en/ns/antigonish/store/1001258?utm_source=G&utm_medium=local&utm_campaign=google-local",
+    "phoneNumber": "+1 902-863-6111",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZDf13FF8YwLzgWr2Z3ZFXQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=247.76506&pitch=0&thumbfov=100",
+    "cid": "6292352046282105223",
+    "fid": "0x4b5c4513891d791f:0x5752ecd90858e187",
+    "placeId": "ChIJH3kdiRNFXEsRh-FYCNnsUlc"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 15,
+    "title": "Atlantic Smiles",
+    "address": "4301 Ventnor Ave #1, Atlantic City, NJ 08401",
+    "latitude": 39.3484414,
+    "longitude": -74.4615154,
+    "rating": 4.7,
+    "ratingCount": 69,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Emergency dental service"
+    ],
+    "website": "http://www.atlanticsmiles.com/",
+    "phoneNumber": "(609) 344-1900",
+    "openingHours": {
+        "Tuesday": "9 AM–5 PM",
+        "Wednesday": "9 AM–5 PM",
+        "Thursday": "9 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkET_UPhsGY0IZ9gElv4dF6-N_1NRsYIcXQBnAhdPGfxGaI2R2uUlnZHZJ66Ba_U7F8Pwzt029n4LFBewL2WiU9K_xoW2yCTTMiPptfrBhoCJfSwSe34xkJdiB_ORQZuqBPRyNi",
+    "cid": "2621229828173612711",
+    "fid": "0x89c0ef87b5f3e949:0x24607aa40ef246a7",
+    "placeId": "ChIJSenztYfvwIkRp0byDqR6YCQ"
+}

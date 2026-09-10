@@ -1,0 +1,28 @@
+{
+    "position": 9,
+    "title": "Jennifer Epstein DMD",
+    "address": "1478 Post Rd, Fairfield, CT 06824",
+    "latitude": 41.1412759,
+    "longitude": -73.25757639999999,
+    "rating": 5,
+    "ratingCount": 1,
+    "type": "Pediatric dentist",
+    "types": [
+        "Pediatric dentist"
+    ],
+    "website": "http://www.kidsfirstdentistry.com/",
+    "phoneNumber": "(203) 255-6851",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0Qpx_RQbb7C01sWtAz8kOw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=15.332998&pitch=0&thumbfov=100",
+    "cid": "4913346098896656355",
+    "fid": "0x89e8106b4baf8089:0x442fb63eb34957e3",
+    "placeId": "ChIJiYCvS2sQ6IkR41dJsz62L0Q"
+}

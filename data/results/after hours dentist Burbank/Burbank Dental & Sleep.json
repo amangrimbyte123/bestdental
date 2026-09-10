@@ -1,0 +1,28 @@
+{
+    "position": 13,
+    "title": "Burbank Dental & Sleep",
+    "address": "500 E Olive Ave #640, Burbank, CA 91501",
+    "latitude": 34.1843506,
+    "longitude": -118.3045786,
+    "rating": 5,
+    "ratingCount": 115,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.burbankdentalandsleep.com/",
+    "phoneNumber": "(818) 842-0709",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "7 AM–3 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmqSHQwrkRekUZgkn6JttWNG66B4PCBgcmGHflO4y88Boz_ZvywJLul46fye80X9hLU0yShwZLzGmFPSkFp71hPUHMfIrLT92AESigS3jmn6cPss5MnwyI9TO5PKxbIePNeL3v0HfauSDI",
+    "cid": "683513251748803370",
+    "fid": "0x80c2955222d00001:0x97c53ae59c2732a",
+    "placeId": "ChIJAQDQIlKVwoARKnPCWa5TfAk"
+}

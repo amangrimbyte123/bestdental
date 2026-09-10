@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Advanced Endodontics of Chicago",
+    "address": "1624 W Division St Unit b, Chicago, IL 60622",
+    "latitude": 41.9037303,
+    "longitude": -87.6684861,
+    "rating": 4.8,
+    "ratingCount": 99,
+    "type": "Endodontist",
+    "types": [
+        "Endodontist"
+    ],
+    "website": "https://www.aechicago.com/",
+    "phoneNumber": "(312) 291-9571",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=6mBrmOGiIOzwELQ8gRZbpw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=192.77533&pitch=0&thumbfov=100",
+    "cid": "2470747683325837230",
+    "fid": "0x880fd31282800d15:0x2249dbed6a417fae",
+    "placeId": "ChIJFQ2AghLTD4gRrn9Bau3bSSI"
+}

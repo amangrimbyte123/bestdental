@@ -1,0 +1,38 @@
+{
+    "position": 7,
+    "title": "Target",
+    "address": "5115 Leesburg Pike, Falls Church, VA 22041",
+    "latitude": 38.8446068,
+    "longitude": -77.11848739999999,
+    "rating": 3.8,
+    "ratingCount": 1088,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/skyline/1893",
+    "phoneNumber": "(703) 253-0021",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–10 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlGPDY3O5N9MU0c0gOMqW02FYubeFL_f_xZpQFCesnp3krEDVV2wswhqIQjsIG4fAHONnlUq4pRH1z4MwOzaW-syqlyQFrpT4MlqIsnDuhWYsbq2xstIUAsg2Fd4PWmFymO2Vvz",
+    "cid": "13394888193984913815",
+    "fid": "0x89b7b3f1acd454f9:0xb9e433d7e08b6197",
+    "placeId": "ChIJ-VTUrPGzt4kRl2GL4Ncz5Lk"
+}

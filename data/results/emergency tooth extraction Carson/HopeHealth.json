@@ -1,0 +1,40 @@
+{
+    "position": 2,
+    "title": "HopeHealth",
+    "address": "360 N Irby St, Florence, SC 29501",
+    "latitude": 34.2023486,
+    "longitude": -79.7681353,
+    "rating": 4.3,
+    "ratingCount": 734,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center",
+        "Chiropractor",
+        "Diabetes center",
+        "Endocrinologist",
+        "Family practice physician",
+        "HIV testing center",
+        "Medical clinic",
+        "Women's health clinic",
+        "Pediatrician",
+        "Pharmacy"
+    ],
+    "website": "https://www.hope-health.org/",
+    "phoneNumber": "(843) 667-9414",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://healow.com/apps/practice/hopehealth-inc-florence-sc-16011?v=2&t=2&rwg_token=AE37R_jDjxsHZjp-QrU322sir-l0rRn0zlGFqzeIEYKVmQKEFtNokv_p5m4jM1CB3atbkq6AVHe2rNwdjqyuK6eoTlMIX9OrOw%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnRgDeZAQUmRfJN3Ib01Oy4_aqIFR7lkyjaEgV7Wqha0CcRtfWsnkvR-q-7wzoEFdW1_yLdJ-KR5AQh4Cc3Q4v_QG1p0CTMRQGZAz_PpZVLQWmL-xa0kSCoXsITadFsz7zACOc",
+    "cid": "18421917675916384534",
+    "fid": "0x8855676bb04aad55:0xffa7cc85d27c5916",
+    "placeId": "ChIJVa1KsGtnVYgRFll80oXMp_8"
+}

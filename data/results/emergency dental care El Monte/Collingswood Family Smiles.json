@@ -1,0 +1,39 @@
+{
+    "position": 8,
+    "title": "Collingswood Family Smiles",
+    "address": "831 Haddon Ave, Collingswood, NJ 08108",
+    "latitude": 39.9154586,
+    "longitude": -75.0655945,
+    "rating": 4.9,
+    "ratingCount": 162,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist",
+        "Oral surgeon",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Periodontist",
+        "Teeth whitening service"
+    ],
+    "website": "https://collingswoodsmiles.com/",
+    "phoneNumber": "(856) 377-1900",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://www.patientviewer.com/?RSID=3338373930&CID=30&C=1358"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk-i8wqeiKHEScxZW3z3DQSCH0aP143tSpcQuZ4PB71r3CJfxIad2-fCFMCnjA024L4LmVMai3fdnhm1NaajS4F0RjXosqAVi1ZP9X6cfmz_5o6ZRvs2BUWiUAp5yQ16myRkLfzRA",
+    "cid": "9806299502386947065",
+    "fid": "0x89c6c95742893313:0x8816f97100dd23f9",
+    "placeId": "ChIJEzOJQlfJxokR-SPdAHH5Fog"
+}

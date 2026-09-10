@@ -1,0 +1,35 @@
+{
+    "position": 4,
+    "title": "Vibe Dental of Antioch",
+    "address": "5357 Mt View Rd, Antioch, TN 37013",
+    "latitude": 36.04835,
+    "longitude": -86.64652559999999,
+    "rating": 4.3,
+    "ratingCount": 249,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Emergency dental service",
+        "Pediatric dentist"
+    ],
+    "website": "https://vibeantioch.com/",
+    "phoneNumber": "(615) 731-8960",
+    "openingHours": {
+        "Tuesday": "8 AM–1 PM, 2–5 PM",
+        "Wednesday": "8 AM–1 PM, 2–5 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–1 PM, 2–5 PM"
+    },
+    "bookingLinks": [
+        "http://vibedentalgroup.com/?fbclid=IwAR2hTmXPvDg3ri1IQxfjvnSz3P9jOUVgciSXBIrnXlMHlKVxbSWmoEkkFsQ"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm57s9gZbwLpOxc0RavBe64n0U3pYjuEmJ0ahBmgBNJ-kh0v0agOSM3RlGamA7bctuy37bh6_L5Jfh_wvbXDNg9JA5GgRG8HOnMyNDstzqHaoLD0IKI1lqnc0L5otT-e9LQPkfz",
+    "cid": "7096633122460977871",
+    "fid": "0x88646df0edc420e1:0x627c4e39ad8ecacf",
+    "placeId": "ChIJ4SDE7fBtZIgRz8qOrTlOfGI"
+}

@@ -1,0 +1,31 @@
+{
+    "position": 1,
+    "title": "Smyrna Dental Smiles",
+    "address": "3240 S Cobb Dr SE #900, Smyrna, GA 30080",
+    "latitude": 33.8762308,
+    "longitude": -84.5334613,
+    "rating": 4.7,
+    "ratingCount": 373,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://smyrnadentalsmiles.com/",
+    "phoneNumber": "(770) 801-1641",
+    "openingHours": {
+        "Tuesday": "8 AM–4 PM",
+        "Wednesday": "8 AM–4 PM",
+        "Thursday": "8 AM–4 PM",
+        "Friday": "8 AM–4 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–4 PM"
+    },
+    "bookingLinks": [
+        "https://book.modento.io/smyrna-dental-smiles/g/google-schedule-link?rwg_token=AE37R_itjeXvEcdvDD7nABnphI7SjU2CVTktV__adpJAf5TkkttSip0lO_6edTsrt0ezR8CFFTKyRo1IKfkKPXUayBZq7liYkA%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmkGo-m7OKtTi1jHjJf2PbSyAp3a21qg-B91rplvWiI1KtiX1OksFez6d8PIN1cyxIU_r55L_6Nm8BXL8X1X2Y2AiNHdxFBeNqMrbprV2Vv5dgsT7v5Kk_T2uy6IYNzNJd3Heg66A",
+    "cid": "18086969945228319931",
+    "fid": "0x88f517289e0e62d1:0xfb01d35618801cbb",
+    "placeId": "ChIJ0WIOnigX9YgRuxyAGFbTAfs"
+}

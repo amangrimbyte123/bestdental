@@ -1,0 +1,28 @@
+{
+    "position": 18,
+    "title": "Dr. Patrick Lancaster.",
+    "address": "1806 W 5th St, Sedalia, MO 65301",
+    "latitude": 38.7078573,
+    "longitude": -93.25092409999999,
+    "rating": 4,
+    "ratingCount": 4,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Practitioner service location"
+    ],
+    "phoneNumber": "(660) 826-0146",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=XskvC8TnharE94maXD138w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=351.8344&pitch=0&thumbfov=100",
+    "cid": "16718156654614667542",
+    "fid": "0x87c385f3d4a280b3:0xe802d2e699a3e116",
+    "placeId": "ChIJs4Ci1POFw4cRFuGjmebSAug"
+}

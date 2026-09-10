@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Clínica Salinero",
+    "address": "Cam. Gámez, 26, 38750 El Paso, Santa Cruz de Tenerife, Spain",
+    "latitude": 28.643113699999997,
+    "longitude": -17.8870133,
+    "rating": 4.9,
+    "ratingCount": 146,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Specialized clinic",
+        "Emergency dental service",
+        "Orthodontist",
+        "Podiatrist"
+    ],
+    "website": "https://clinicasalinero.com/",
+    "phoneNumber": "+34 663 36 99 69",
+    "openingHours": {
+        "Tuesday": "8:30 AM–8 PM",
+        "Wednesday": "8:30 AM–8 PM",
+        "Thursday": "8:30 AM–8 PM",
+        "Friday": "8:30 AM–8 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "4–8 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkWdq0DUtC-99ee-NytwUZJo8sJJr3y1hfJSUEL3550DtdxC0eCHE7b4jEaVQd65YTPXPE4o__76XnoOz1oLq550jT7g-3fIrk4nqgFUvTsDIymg5hLBzjSan0ComrJnBLMOt2XwA",
+    "cid": "15164108169811850442",
+    "fid": "0xc6bec157a8e1a95:0xd271bc099d3bf4ca",
+    "placeId": "ChIJlRqOehXsawwRyvQ7nQm8cdI"
+}

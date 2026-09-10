@@ -1,0 +1,33 @@
+{
+    "position": 11,
+    "title": "Indiana Emergency Dental",
+    "address": "7015 US 31 S Ste c, Indianapolis, IN 46227",
+    "latitude": 39.663537,
+    "longitude": -86.14588189999999,
+    "rating": 4.7,
+    "ratingCount": 380,
+    "type": "Emergency dental service",
+    "types": [
+        "Emergency dental service",
+        "Dental implants provider",
+        "Dentist"
+    ],
+    "website": "http://www.indianaemergencydental.com/",
+    "phoneNumber": "(463) 276-0541",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "Closed",
+        "Friday": "8 AM–8 PM",
+        "Saturday": "8 AM–8 PM",
+        "Sunday": "8 AM–8 PM",
+        "Monday": "8 AM–8 PM"
+    },
+    "bookingLinks": [
+        "https://bccsmiles.com/request-appointment/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWl13V1rdCxkYHuaLmeOoLi0XDboPQruowQTZynk4kwZSMif2NJ5ktBTuEPPydq7mdhxgFkwL5F6XfNzwEwNhITnhZizZmRFsBMBv7rdqzwbhIjYrz8RUYS88o9OxRbgcfDemMyWJA",
+    "cid": "17961942438411063409",
+    "fid": "0x886b5d869f4c85d9:0xf945a37b35815071",
+    "placeId": "ChIJ2YVMn4Zda4gRcVCBNXujRfk"
+}

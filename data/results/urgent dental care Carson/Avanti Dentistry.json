@@ -1,0 +1,40 @@
+{
+    "position": 18,
+    "title": "Avanti Dentistry",
+    "address": "1500 Cornerside Blvd #500, Tysons, VA 22182",
+    "latitude": 38.930053,
+    "longitude": -77.24486499999999,
+    "rating": 4.8,
+    "ratingCount": 765,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental hygienist",
+        "Dental implants periodontist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Endodontist",
+        "Oral surgeon",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.avantidentistry.com/",
+    "phoneNumber": "(703) 952-0663",
+    "openingHours": {
+        "Tuesday": "8 AM–3 PM",
+        "Wednesday": "10 AM–6 PM",
+        "Thursday": "8 AM–3 PM",
+        "Friday": "8 AM–3 PM",
+        "Saturday": "8 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "11 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://booking.adit.com/aaba6713-5ade-4b92-ab03-a5f42a7799a1"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnEaeXG0V562Mdu7D826vNJo98W5hJFgUR3uXT0ECgSyTl3va0o9Thpyfiom49EWTIY169jNbV-7VaxNzG0Rq7UvFTF6QbJl9_CFRlyTgR1MJRUEe6HhS7R7YmXs-b2tS3VvtA",
+    "cid": "6050212320743406429",
+    "fid": "0x89b64ae56cb65613:0x53f6ac0ce19a3b5d",
+    "placeId": "ChIJE1a2bOVKtokRXTua4Qys9lM"
+}

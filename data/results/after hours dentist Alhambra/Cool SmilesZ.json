@@ -1,0 +1,28 @@
+{
+    "position": 11,
+    "title": "Cool SmilesZ",
+    "address": "385 Alhambra Cir, Coral Gables, FL 33134",
+    "latitude": 25.7521478,
+    "longitude": -80.26238359999999,
+    "rating": 5,
+    "ratingCount": 6,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist"
+    ],
+    "website": "https://coolorthosmiles.com/",
+    "phoneNumber": "(786) 384-6455",
+    "openingHours": {
+        "Tuesday": "9 AM–5:30 PM",
+        "Wednesday": "9 AM–5:30 PM",
+        "Thursday": "9 AM–5:30 PM",
+        "Friday": "9 AM–5:30 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–5:30 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Ky-mVGQjPWT4dm4tTfXR9w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=8.613518&pitch=0&thumbfov=100",
+    "cid": "17377847516456970007",
+    "fid": "0x88d9b788d3abf7d1:0xf12a843e93526717",
+    "placeId": "ChIJ0fer04i32YgRF2dSkz6EKvE"
+}

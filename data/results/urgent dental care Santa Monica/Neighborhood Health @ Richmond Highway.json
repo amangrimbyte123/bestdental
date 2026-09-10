@@ -1,0 +1,35 @@
+{
+    "position": 6,
+    "title": "Neighborhood Health @ Richmond Highway",
+    "address": "6677 Richmond Hwy, Alexandria, VA 22306",
+    "latitude": 38.7734927,
+    "longitude": -77.0805188,
+    "rating": 4.5,
+    "ratingCount": 565,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Community health center",
+        "Medical clinic",
+        "Mental health service",
+        "Non-profit organization"
+    ],
+    "website": "http://www.neighborhoodhealthva.org/",
+    "phoneNumber": "(703) 535-5568",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–4:30 PM",
+        "Thursday": "8 AM–4:30 PM",
+        "Friday": "8 AM–4:30 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://patient.lumahealth.io/survey?patientFormTemplate=692754f268c803d94b2513f9&user=62508139f5219300137c3853&source=google&facility=6258350f0dd3f40023b7b142&createPatientOnLookupFailure=true&forceAppointmentTypeDuration=false&hoursAheadToShowAvailability=2&maxAvailablitiesToRender=4&maxDaysToShow=30&minimumIntervalRequiredForBooking=0&reschedulerRespectsSchedulerRules=false&rwg_token=AE37R_ibWQCvV-1_6xuI8I1fKSBW1YTn-dxH3i4AD_ix494Fkm5GToWY8o4R2HWBC9AvKYpPWl35ew_wBu1WoxYFZZxJkIj_FvsbqY5bMdc6bfjSuK2mDAU%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWk2joj_XLP7LQxx9neCu2tsZFrZGLQBEQZ0G4m8Vg16qmCESg2PzQVb8Cb3iRZuOGC3ZzzL9L8unnYfNYdqOKcqiOq_r8Vzwdk2WtfFSnB1ZawQzikNH6UTUze1C0RMK15P7OhZfA",
+    "cid": "9097006658361779413",
+    "fid": "0x89b7b1e743c40e47:0x7e3f0f5b970464d5",
+    "placeId": "ChIJRw7EQ-ext4kR1WQEl1sPP34"
+}

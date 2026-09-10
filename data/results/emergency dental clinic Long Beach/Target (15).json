@@ -1,0 +1,38 @@
+{
+    "position": 17,
+    "title": "Target",
+    "address": "143 W Franklin St #120, Chapel Hill, NC 27516",
+    "latitude": 35.911857399999995,
+    "longitude": -79.0581741,
+    "rating": 3.9,
+    "ratingCount": 139,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/unc-franklin-st/3241",
+    "phoneNumber": "(919) 590-4925",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 AM–11 PM",
+        "Wednesday": "7 AM–11 PM",
+        "Thursday": "7 AM–11 PM",
+        "Friday": "7 AM–11 PM",
+        "Saturday": "7 AM–11 PM",
+        "Sunday": "7 AM–11 PM",
+        "Monday": "7 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWku2MEyUp_9dG2qkeZFCaORweN_R2FjrU533sFsBYDcN3cNzyZ57PVYoCcAtO-OmKYaqVYfvXj2HXjaqfKgF9jPfibrtmgFhrrj8z6aJYM88gBW_HOlYiFSLNrqgl4B6HZEE4acwA",
+    "cid": "6391176430850949423",
+    "fid": "0x89acc2e72de3c12d:0x58b2051a19b8412f",
+    "placeId": "ChIJLcHjLefCrIkRL0G4GRoFslg"
+}

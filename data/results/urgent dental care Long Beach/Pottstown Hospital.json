@@ -1,0 +1,28 @@
+{
+    "position": 15,
+    "title": "Pottstown Hospital",
+    "address": "1600 E High St, Pottstown, PA 19464",
+    "latitude": 40.2426719,
+    "longitude": -75.6121704,
+    "rating": 3.1,
+    "ratingCount": 627,
+    "type": "Hospital",
+    "types": [
+        "Hospital"
+    ],
+    "website": "https://towerhealth.org/locations/pottstown-hospital",
+    "phoneNumber": "(610) 327-7000",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkodTsrMRIPgaU0JEh1cfcuZ2dVV8jgu-SXMxnybdw0vFLlG-y6NVYx4jO05dVeNfLFy02YAy6URhINxt0_e59qGWzK905ehg93Ei30l-Kxm-6LezY8etV0GIhQPhq2R7X7s7Q4tw",
+    "cid": "10594659352548128736",
+    "fid": "0x89c686510bd6cbe5:0x9307ca8c58e6b7e0",
+    "placeId": "ChIJ5cvWC1GGxokR4LfmWIzKB5M"
+}

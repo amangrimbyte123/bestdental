@@ -1,0 +1,27 @@
+{
+    "position": 13,
+    "title": "Dentista Dr. Edward Guzman Rivera",
+    "address": "1238 Av. Muñoz Rivera, Ponce, 00717, Puerto Rico",
+    "latitude": 18.0003513,
+    "longitude": -66.6208094,
+    "rating": 3.4,
+    "ratingCount": 40,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "+1 787-840-2153",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlI6C-ATEh-W8UDvpSXrayuug74gqNdVZX-qDZEdd-YM4fquLhKiq8bOKwKZk7ZUszGyC-kN6PnYl4_NqyGlGzh6FM06WqqUT0GgLH8m4oO5vILkWy9-zFuojVcC4bX8c9UYg13DA",
+    "cid": "1093722943665668442",
+    "fid": "0x8c1d2a0bcd43b16d:0xf2daf38f3e3015a",
+    "placeId": "ChIJbbFDzQsqHYwRWgHj8zivLQ8"
+}

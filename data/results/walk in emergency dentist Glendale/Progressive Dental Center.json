@@ -1,0 +1,35 @@
+{
+    "position": 18,
+    "title": "Progressive Dental Center",
+    "address": "830 N Theatre Rd, Marion, IN 46952",
+    "latitude": 40.5732265,
+    "longitude": -85.6820738,
+    "rating": 4.9,
+    "ratingCount": 946,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental hygienist",
+        "Endodontist",
+        "Orthodontist"
+    ],
+    "website": "https://www.pdcmarion.com/",
+    "phoneNumber": "(765) 664-0028",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–5 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "8 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://bookit.dentrixascend.com/v1/view/organization/7073/index.html?mode=externalLink#/perspectives/3"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlZ3TfMzzT_PH6zn3GLKra_360WTox_7huXb9IuWrJ7g41ujHe-4op-GXB8FRL9XJoEIMTcCx21mBZAFKneiFef8V0pX8KoA8RUpCggiGZpQyPO25TmzJ7jZjAlfNT2YJXHT45N4w",
+    "cid": "7750464075343727192",
+    "fid": "0x881455ed1c7475bf:0x6b8f2e03474a0a58",
+    "placeId": "ChIJv3V0HO1VFIgRWApKRwMuj2s"
+}

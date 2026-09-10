@@ -1,0 +1,37 @@
+{
+    "position": 5,
+    "title": "Walmart Supercenter",
+    "address": "3670 W Oak St, Jena, LA 71342",
+    "latitude": 31.692674399999998,
+    "longitude": -92.14044299999999,
+    "rating": 4,
+    "ratingCount": 911,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Bakery",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Grocery store",
+        "Hardware store",
+        "Home goods store",
+        "Sporting goods store",
+        "Toy store"
+    ],
+    "website": "https://www.walmart.com/store/498-jena-la/?veh=seo_loc",
+    "phoneNumber": "(318) 992-1351",
+    "openingHours": {
+        "Tuesday": "6 AM–11 PM",
+        "Wednesday": "6 AM–11 PM",
+        "Thursday": "6 AM–11 PM",
+        "Friday": "6 AM–11 PM",
+        "Saturday": "6 AM–11 PM",
+        "Sunday": "6 AM–11 PM",
+        "Monday": "6 AM–11 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnh-xSM2RhzLXsftSNLFszPzphegDLuKpd28i1SasbIMAZUHtvpMkdi4k2jyfH0koqswxoFeduFCogv0CDv_LMaNcWQxKVitgS9H2mvJTGp30-JZRIY3W5wW0hxNq8DGbtS_Sqt",
+    "cid": "7588901084361512516",
+    "fid": "0x862f8b4e6b322993:0x6951315418f1d644",
+    "placeId": "ChIJkykya06LL4YRRNbxGFQxUWk"
+}

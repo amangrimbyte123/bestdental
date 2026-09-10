@@ -1,0 +1,35 @@
+{
+    "position": 3,
+    "title": "Smile Parlor, LLC",
+    "address": "2714 GA-155 S, Locust Grove, GA 30248",
+    "latitude": 33.3663703,
+    "longitude": -84.1811268,
+    "rating": 4.9,
+    "ratingCount": 664,
+    "type": "Dental clinic",
+    "types": [
+        "Dental clinic",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Emergency dental service",
+        "Oral surgeon"
+    ],
+    "website": "https://www.smile-parlor.com/",
+    "phoneNumber": "(470) 431-5736",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://patient.portal.archy.com/self-booking/f7a95ee3-19c4-44c6-91ee-ec3a7a26365c?rwg_token=AE37R_iM1pgkcA_nF_0jHajS9ClJ0ycNrjy9fL7T8dIJ92OPmnmyYPRBnNjjlqC7sH80xmmR8oyPEm0Qe9OaAI460KmjFL-E0fdDH15cVtrZedtr--7BdHY%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmdqeMCTYi30gjv8k3TuF8_D_eHVtwqD542AspkVv3YwHkcEqIZ-sxoQI0asvf8xahuNxdl7ED-rKeOsfOfTQEd-3yY2pkcE19D_JWAFCsr5Dw3e-XxauKC4gIh3M2PNhjsJQ0peH025gc",
+    "cid": "757934137551557703",
+    "fid": "0x88f45dd4ec8479f5:0xa84b91517e71447",
+    "placeId": "ChIJ9XmE7NRd9IgRRxTnFxW5hAo"
+}

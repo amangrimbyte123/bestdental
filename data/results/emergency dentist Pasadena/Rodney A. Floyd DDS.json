@@ -1,0 +1,27 @@
+{
+    "position": 17,
+    "title": "Rodney A. Floyd DDS",
+    "address": "1017 Generals Hwy, Crownsville, MD 21032",
+    "latitude": 39.0540638,
+    "longitude": -76.6196678,
+    "rating": 5,
+    "ratingCount": 44,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "phoneNumber": "(410) 923-2586",
+    "openingHours": {
+        "Tuesday": "7:30 AM–5 PM",
+        "Wednesday": "7:30 AM–5 PM",
+        "Thursday": "7:30 AM–3 PM",
+        "Friday": "Closed",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "7:30 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ualvmev5s7FAVtFhLDJ78w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=37.724136&pitch=0&thumbfov=100",
+    "cid": "8347858776118849429",
+    "fid": "0x89b7fabd385e4d15:0x73d98d53f9b0ef95",
+    "placeId": "ChIJFU1eOL36t4kRle-w-VON2XM"
+}

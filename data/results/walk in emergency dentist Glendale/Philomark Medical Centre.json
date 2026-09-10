@@ -1,0 +1,27 @@
+{
+    "position": 15,
+    "title": "Philomark Medical Centre",
+    "address": "4120 Dixie Rd, Mississauga, ON L4W 4V8, Canada",
+    "latitude": 43.6242673,
+    "longitude": -79.6065875,
+    "rating": 4.2,
+    "ratingCount": 74,
+    "type": "Medical Center",
+    "types": [
+        "Medical Center"
+    ],
+    "phoneNumber": "+1 905-614-0112",
+    "openingHours": {
+        "Tuesday": "10 AM–5 PM",
+        "Wednesday": "10 AM–5 PM",
+        "Thursday": "10 AM–5 PM",
+        "Friday": "10 AM–5 PM",
+        "Saturday": "9:30 AM–12 PM",
+        "Sunday": "Closed",
+        "Monday": "10 AM–5 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=19AxhQUvgZKATcJ_7gveow&cb_client=search.gws-prod.gps&w=80&h=92&yaw=220.22932&pitch=0&thumbfov=100",
+    "cid": "11777504802703801904",
+    "fid": "0x882b388061bc2fc7:0xa3721a37d99dfe30",
+    "placeId": "ChIJxy-8YYA4K4gRMP6d2TcacqM"
+}

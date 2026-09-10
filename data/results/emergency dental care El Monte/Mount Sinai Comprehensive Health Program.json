@@ -1,0 +1,37 @@
+{
+    "position": 18,
+    "title": "Mount Sinai Comprehensive Health Program",
+    "address": "275 7th Ave, New York, NY 10011",
+    "latitude": 40.745613399999996,
+    "longitude": -73.9941716,
+    "rating": 3.5,
+    "ratingCount": 33,
+    "type": "Medical clinic",
+    "types": [
+        "Medical clinic",
+        "Heart hospital",
+        "HIV testing center",
+        "Mammography service",
+        "Wellness program",
+        "Medical diagnostic imaging center",
+        "Ophthalmology clinic",
+        "Otolaryngology clinic",
+        "Physical examination center",
+        "X-ray lab"
+    ],
+    "website": "http://www.mountsinai.org/patient-care/service-areas/hiv-aids/areas-of-care/mschp-downtown",
+    "phoneNumber": "(212) 604-1701",
+    "openingHours": {
+        "Tuesday": "8 AM–8 PM",
+        "Wednesday": "8 AM–8 PM",
+        "Thursday": "8 AM–8 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlSKoGEnjRvFpkMTAVspB4XBckPWu-_pBoqp0p8O9gLUbaG1DQJS98L1q66Hs5Q9mTtDxqsHkTUvpyEpmz5k_zHNaYE6EJ6XemdqZU8_-wKVb23jjh6PYMQxhC0oH2BSnFCn0Bd",
+    "cid": "5372829503697201793",
+    "fid": "0x89c259c655555555:0x4a901ff7969c2a81",
+    "placeId": "ChIJVVVVVcZZwokRgSqclvcfkEo"
+}

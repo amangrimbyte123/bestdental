@@ -1,0 +1,35 @@
+{
+    "position": 15,
+    "title": "Fairfield Dental Associates",
+    "address": "1979 Post Rd, Fairfield, CT 06824",
+    "latitude": 41.1406748,
+    "longitude": -73.266612,
+    "rating": 4.5,
+    "ratingCount": 57,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.fairfielddentalassociates.com/",
+    "phoneNumber": "(203) 255-2841",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "8 AM–5 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "8 AM–5 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "http://www.fairfielddentalassociates.com/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlP35MMzcY9d0eeS4fP0LmkOS73fQMBtel6Vz0UiKGNLWk8nk4PKAsiofQX4VXx4j5Tjtp4WqlPPFd5I45QZsY_TbrR-shxwmOkkT-dTPN2yPVaM79omYCRAEBe8pGTk3g7E6g",
+    "cid": "9335401299806403865",
+    "fid": "0x89e81072f1c294dd:0x818e020566ae3d19",
+    "placeId": "ChIJ3ZTC8XIQ6IkRGT2uZgUCjoE"
+}

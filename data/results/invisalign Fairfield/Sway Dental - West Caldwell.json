@@ -1,0 +1,36 @@
+{
+    "position": 13,
+    "title": "Sway Dental - West Caldwell",
+    "address": "185 Fairfield Ave Ste 1B, West Caldwell, NJ 07006",
+    "latitude": 40.8599275,
+    "longitude": -74.285099,
+    "rating": 5,
+    "ratingCount": 316,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Teeth whitening service"
+    ],
+    "website": "https://swaydental.com/",
+    "phoneNumber": "(973) 228-2335",
+    "openingHours": {
+        "Tuesday": "8 AM–5 PM",
+        "Wednesday": "9 AM–6 PM",
+        "Thursday": "8 AM–5 PM",
+        "Friday": "9 AM–1 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–5 PM"
+    },
+    "bookingLinks": [
+        "https://app.nexhealth.com/appt/sway-dental?lid=336791",
+        "https://nexhealth.info/book/appt/sway-dental?lid=336791&rwg_token=AE37R_jYmmWYlpg9vnAY11xJHP8ALMrzm0szzIaavXVHbxLbYuIA8VEmKqE5yedY5Wukq9U7361VxXmNCooMPoxO2nPMlh3-BQI2hdCLXEsZR73TtNSbqT4%3D",
+        "https://patientportal-cs4.carestack.com/?dn=truyou/#/online-appointments"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkSBZFFE_XAbgyLumxd2wovNlUyvltXRcUy0GcUotWs1O6qncV7yCzL1WeZOE6EiApAPiAxI4OjEnzW6zQywH9O0v58GwCbczfnVpCjT5-ETqLAK-hlAmelhOr45kDaNunZ9nkjzk59KdAJ",
+    "cid": "9635895070232984501",
+    "fid": "0x89c301a85cb31bc3:0x85b99383622cbbb5",
+    "placeId": "ChIJwxuzXKgBw4kRtbssYoOTuYU"
+}

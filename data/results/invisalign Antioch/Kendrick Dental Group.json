@@ -1,0 +1,30 @@
+{
+    "position": 3,
+    "title": "Kendrick Dental Group",
+    "address": "5518 Old Hickory Blvd, Hermitage, TN 37076",
+    "latitude": 36.1828279,
+    "longitude": -86.6051833,
+    "rating": 4.9,
+    "ratingCount": 50,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Emergency dental service",
+        "Periodontist"
+    ],
+    "phoneNumber": "(844) 817-0343",
+    "openingHours": {
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours",
+        "Monday": "Open 24 hours"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnCE3QqqcZdV-T5ui4V5G51kQobBL70xYqrcghP_eCrPLPwK6xq-O7rkeYmNCn75VZhlVxYYNNPtiuKlVlLfQl8ujQXYfsipS68fTPCTMU7QvHiozYoH9rP-1iMWIm8h2cIFdtuj6p-jTil",
+    "cid": "779223266379598966",
+    "fid": "0x88646ae6bdbcfc75:0xad05b6ea9468c76",
+    "placeId": "ChIJdfy8veZqZIgRdoxGqW5b0Ao"
+}

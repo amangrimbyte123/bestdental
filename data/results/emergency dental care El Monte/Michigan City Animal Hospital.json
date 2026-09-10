@@ -1,0 +1,37 @@
+{
+    "position": 7,
+    "title": "Michigan City Animal Hospital",
+    "address": "2525 E Michigan Blvd, Michigan City, IN 46360",
+    "latitude": 41.7078564,
+    "longitude": -86.8680323,
+    "rating": 4.8,
+    "ratingCount": 578,
+    "type": "Veterinarian",
+    "types": [
+        "Veterinarian",
+        "Animal hospital",
+        "Emergency veterinarian service",
+        "Pet boarding service",
+        "Pet groomer",
+        "Veterinary pharmacy"
+    ],
+    "website": "https://mcanimalhospital.com/?utm_source=gmb&utm_medium=organic",
+    "phoneNumber": "(219) 872-4191",
+    "openingHours": {
+        "Tuesday": "7 AM–6 PM",
+        "Wednesday": "7 AM–6 PM",
+        "Thursday": "7 AM–6 PM",
+        "Friday": "7 AM–6 PM",
+        "Saturday": "8 AM–12 PM",
+        "Sunday": "1–7 PM",
+        "Monday": "7 AM–6 PM"
+    },
+    "bookingLinks": [
+        "https://www.mcanimalhospital.com/make-an-appointment?utm_source=gmb&utm_medium=organic&utm_campaign=appointment_link",
+        "https://us.vetstoria.com/booking/63998c3b386ee?r=8&rwg_token=AE37R_jPV7UXSIuVlv9X1qjm931K-Twtan3dkxG37t8XWm27-UJ4i94ZzQRqVL5_Ry3nFlAIaXdlF4xpU6pm0aRsY-FZSjzApg%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnFKqHtY3S5po_hmqDo_bl_u4wa6VFWc6s7-5CgJTwe2b8iRinZTe8a9RWG7oB05YV2MW4n6amDNJ3O7yNY88olGTVf2r5GOT7hXSuR2clqVXNrbnLoGb7Rd0yRvA8fa5SJ8hkRxA",
+    "cid": "1976706541610885811",
+    "fid": "0x88110864b33c334b:0x1b6eac2065e862b3",
+    "placeId": "ChIJSzM8s2QIEYgRs2LoZSCsbhs"
+}

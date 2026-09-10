@@ -1,0 +1,38 @@
+{
+    "position": 13,
+    "title": "Target",
+    "address": "3401 Raleigh Rd Pkwy W Ste 1A, Wilson, NC 27896",
+    "latitude": 35.7400622,
+    "longitude": -77.9654901,
+    "rating": 4.2,
+    "ratingCount": 392,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby store",
+        "Clothing store",
+        "Electronics store",
+        "Furniture store",
+        "Home goods store",
+        "Office supply store",
+        "Outdoor furniture store",
+        "Shoe store",
+        "Toy store"
+    ],
+    "website": "https://www.target.com/sl/wilson/2168",
+    "phoneNumber": "(252) 265-4500",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "8 AM–10 PM",
+        "Wednesday": "8 AM–10 PM",
+        "Thursday": "8 AM–10 PM",
+        "Friday": "8 AM–10 PM",
+        "Saturday": "8 AM–10 PM",
+        "Sunday": "8 AM–9 PM",
+        "Monday": "8 AM–10 PM"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn8rHpn6d9ayLoL7vaPpLZj4BypK-toNNDe4KPWoAgIG5BkGWymc6H0yXAOd7dlFc8EpZGCGcLsGAuXeeTdOKx_cOCirQqzu0uw6UYqHFy9EMkBCmX2JcgaM24QB01NNahljGkhLg",
+    "cid": "1505840382666227559",
+    "fid": "0x89ac20cd78321113:0x14e5d1d989423f67",
+    "placeId": "ChIJExEyeM0grIkRZz9CidnR5RQ"
+}

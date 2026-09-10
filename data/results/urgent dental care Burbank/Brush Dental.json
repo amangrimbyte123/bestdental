@@ -1,0 +1,31 @@
+{
+    "position": 18,
+    "title": "Brush Dental",
+    "address": "411 Ben Hur Rd G, Baton Rouge, LA 70820",
+    "latitude": 30.3871802,
+    "longitude": -91.1574406,
+    "rating": 4.9,
+    "ratingCount": 436,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "http://www.brushdentalbr.com/",
+    "phoneNumber": "(225) 960-6447",
+    "openingHours": {
+        "Tuesday": "8 AM–7 PM",
+        "Wednesday": "8 AM–7 PM",
+        "Thursday": "8 AM–7 PM",
+        "Friday": "8 AM–2 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "8 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.localmed.com/widgets/c501db9c-96c1-4536-8621-bb518473f194/"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkhnAGu6DP53_teJ7_5VxO7VZtKtzDPtumLNJsoMltgBBs27AZLJrmC9q7TmH3Sd85dqCPUauBEXX38tujL0a-w0rPvH9a0_h8tqRHK_9UNtT6eVR7erKbePXFQJZJaURnwdKhK",
+    "cid": "15630819462319636726",
+    "fid": "0x8626a721dadcd47f:0xd8ebd37c3fd300f6",
+    "placeId": "ChIJf9Tc2iGnJoYR9gDTP3zT69g"
+}

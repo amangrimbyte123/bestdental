@@ -1,0 +1,35 @@
+{
+    "position": 10,
+    "title": "Solución Dental",
+    "address": "Ak 15 #124 91 CONSULTORIO 501, Usaquén, Bogotá, Colombia",
+    "latitude": 4.7034343,
+    "longitude": -74.04311679999999,
+    "rating": 5,
+    "ratingCount": 2,
+    "type": "Orthodontist",
+    "types": [
+        "Orthodontist",
+        "Cosmetic dentist",
+        "Dental implants periodontist",
+        "Emergency dental service",
+        "Teeth whitening service"
+    ],
+    "website": "https://soluciondental.com.co/",
+    "phoneNumber": "+57 310 2775425",
+    "openingHours": {
+        "Tuesday": "7 AM–7 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–7 PM",
+        "Friday": "7 AM–7 PM",
+        "Saturday": "9 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://soluciondental.com.co/citas/"
+    ],
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZxkNjDaIkh7uzWhkqbvwEQ&cb_client=search.gws-prod.gps&w=80&h=92&yaw=269.7922&pitch=0&thumbfov=100",
+    "cid": "13663131005872525716",
+    "fid": "0x8e3f9ab28a6ecb45:0xbd9d31426ca85194",
+    "placeId": "ChIJRctuirKaP44RlFGobEIxnb0"
+}

@@ -1,0 +1,40 @@
+{
+    "position": 12,
+    "title": "Branchview Dental Care",
+    "address": "1020 Lee-Ann Dr NE, Concord, NC 28025",
+    "latitude": 35.4436732,
+    "longitude": -80.5982054,
+    "rating": 4.9,
+    "ratingCount": 2079,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Pediatric dentist",
+        "Periodontist",
+        "Prosthodontist",
+        "Teeth whitening service"
+    ],
+    "website": "http://www.branchviewdentalcare.com/",
+    "phoneNumber": "(980) 370-2894",
+    "openingHours": {
+        "Tuesday": "7 AM–5 PM",
+        "Wednesday": "7 AM–7 PM",
+        "Thursday": "7 AM–5 PM",
+        "Friday": "7 AM–3 PM",
+        "Saturday": "8 AM–2 PM",
+        "Sunday": "Closed",
+        "Monday": "7 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.branchviewdentalcare.com/appointment-request",
+        "https://www.patientsreach.io/schedule/6ad2348e-a03c-11ef-be67-02812e505b51/patient_types/?avoid_skipping_pages=true&rwg_token=AE37R_gf68jWuO6MJUqsNgqQPMLGvnOJ8lc-bIbDvAbhW81sEa_DnUKsN_W-BPr8DbHiZX0bCoRfiDHbp-ggrUMeTgvFIfoUxQ%3D%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWn2Mh0FKiMhUwyDgyZe4BZq76H5ErqfSwHb8NI-xatSHyCJBTOviUf1Fk695Ng58_vsI0VrN4eftkmCQiNVzMhbBudNURjLaajWG6iunU35FaEOQPKzfVLcYOr9H0wmfOXW9oV-",
+    "cid": "3443507406647101552",
+    "fid": "0x88540f2341146fb7:0x2fc9cbbdeaa08870",
+    "placeId": "ChIJt28UQSMPVIgRcIig6r3LyS8"
+}

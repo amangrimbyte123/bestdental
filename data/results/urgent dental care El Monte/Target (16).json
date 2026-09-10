@@ -1,0 +1,38 @@
+{
+    "position": 20,
+    "title": "Target",
+    "address": "630 N La Salle Dr, Chicago, IL 60654, United States",
+    "latitude": 41.8933672,
+    "longitude": -87.6329227,
+    "rating": 4.1,
+    "ratingCount": 147,
+    "type": "Department store",
+    "types": [
+        "Department store",
+        "Baby shop",
+        "Clothing Shop",
+        "Electronics Retail and Repair Shop",
+        "Home Furniture Shop",
+        "Homewares Shop",
+        "Office supplies shop",
+        "Outdoor furniture shop",
+        "Shoe Shop",
+        "Toy Shop"
+    ],
+    "website": "https://www.target.com/sl/chicago-river-north/3402",
+    "phoneNumber": "+1 312-260-9201",
+    "description": "Retail chain offering home goods, clothing, electronics & more, plus exclusive designer collections.",
+    "openingHours": {
+        "Tuesday": "7 am–10 pm",
+        "Wednesday": "7 am–10 pm",
+        "Thursday": "7 am–10 pm",
+        "Friday": "7 am–10 pm",
+        "Saturday": "8 am–10 pm",
+        "Sunday": "8 am–10 pm",
+        "Monday": "7 am–10 pm"
+    },
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWm7Pap2XwS48QScr52D9UXLZtde3_coyEDdmozSWL1ojjk6T1Rm7QNXsZC8cQdIQESRQqSkhnzcQ4e4NW5DaYcYvFwRV-t7OkMkL26OzS4K5KVpaJFP6VOdATromZL_v2wOAPMj",
+    "cid": "9534827345270677804",
+    "fid": "0x880e2d103ab37b61:0x845282f3ed8a212c",
+    "placeId": "ChIJYXuzOhAtDogRLCGK7fOCUoQ"
+}

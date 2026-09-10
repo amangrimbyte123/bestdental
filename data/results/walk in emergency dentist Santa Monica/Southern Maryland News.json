@@ -1,0 +1,28 @@
+{
+    "position": 3,
+    "title": "Southern Maryland News",
+    "address": "204 Washington Ave #104, La Plata, MD 20646",
+    "latitude": 38.5320551,
+    "longitude": -76.9779283,
+    "rating": 4.6,
+    "ratingCount": 5,
+    "type": "Newspaper publisher",
+    "types": [
+        "Newspaper publisher"
+    ],
+    "website": "https://www.somdnews.com/",
+    "phoneNumber": "(410) 770-4005",
+    "openingHours": {
+        "Tuesday": "9 AM–3 PM",
+        "Wednesday": "9 AM–3 PM",
+        "Thursday": "9 AM–3 PM",
+        "Friday": "9 AM–12 PM",
+        "Saturday": "Closed",
+        "Sunday": "Closed",
+        "Monday": "9 AM–3 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=NxrBs3Mi_dUwFiLy3OM0Uw&cb_client=search.gws-prod.gps&w=80&h=92&yaw=34.92752&pitch=0&thumbfov=100",
+    "cid": "13413078369167263188",
+    "fid": "0x89b7a767572f79d5:0xba24d3b612b0c5d4",
+    "placeId": "ChIJ1XkvV2ent4kR1MWwErbTJLo"
+}

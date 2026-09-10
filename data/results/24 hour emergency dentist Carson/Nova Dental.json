@@ -1,0 +1,41 @@
+{
+    "position": 4,
+    "title": "Nova Dental",
+    "address": "539 Bloomfield Ave Ste 3, Newark, NJ 07107",
+    "latitude": 40.773783699999996,
+    "longitude": -74.1851657,
+    "rating": 4.7,
+    "ratingCount": 389,
+    "type": "Dentist",
+    "types": [
+        "Dentist",
+        "Cosmetic dentist",
+        "Dental clinic",
+        "Dental implants provider",
+        "Denture care center",
+        "Emergency dental service",
+        "Endodontist",
+        "Orthodontist",
+        "Pediatric dentist",
+        "Teeth whitening service"
+    ],
+    "website": "https://www.novadentalnj.com/",
+    "phoneNumber": "(973) 604-1600",
+    "openingHours": {
+        "Tuesday": "9 AM–7 PM",
+        "Wednesday": "9 AM–7 PM",
+        "Thursday": "9 AM–7 PM",
+        "Friday": "9 AM–7 PM",
+        "Saturday": "9 AM–3 PM",
+        "Sunday": "Closed",
+        "Monday": "9 AM–7 PM"
+    },
+    "bookingLinks": [
+        "https://www.novadentalnj.com/",
+        "https://www.tebra.com/care/practice/nova-dental-459044?lid=1982110889&rwg_token=AE37R_htEw1Xpdx2eDQmVlGz3oG-qAWCsnN2jM2BkfWI6KEeVD5QbKT0BKNRewxhIOiQ8TVDblfxPw8H8_qf1b7xC54RyKLe1hj0APsz7GqfjoguT3dsUag%3D"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWkERZSndEQeI2vZ-wdBO6rcd91Ps0es6IBOi7tIfjkH7nqBljL_c24DXi-UGvGqhSi_g2w70xg32KPNHTqvy-JmD8P5KfhXW2YMUU1z_sviuFUp0oq2C7gcO2sY5JCXkloDghQs8Q",
+    "cid": "4234928299545637582",
+    "fid": "0x89c25510ba988c91:0x3ac57cd9cfaab2ce",
+    "placeId": "ChIJkYyYuhBVwokRzrKqz9l8xTo"
+}

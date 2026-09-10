@@ -1,0 +1,28 @@
+{
+    "position": 6,
+    "title": "Arundel Dental Group",
+    "address": "Arundel Medical Building, 7573 Ritchie Hwy, Glen Burnie, MD 21061",
+    "latitude": 39.1586463,
+    "longitude": -76.61782869999999,
+    "rating": 3.1,
+    "ratingCount": 30,
+    "type": "Dentist",
+    "types": [
+        "Dentist"
+    ],
+    "website": "https://www.arundeldentalgroup.com/",
+    "phoneNumber": "(410) 761-2499",
+    "openingHours": {
+        "Tuesday": "8:30 AM–5 PM",
+        "Wednesday": "Closed",
+        "Thursday": "8:30 AM–4:30 PM",
+        "Friday": "8:30 AM–3:30 PM",
+        "Saturday": "8 AM–6 PM",
+        "Sunday": "Closed",
+        "Monday": "8 AM–6 PM"
+    },
+    "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lk-qBaUBkqratQ4J_A0h6w&cb_client=search.gws-prod.gps&w=80&h=92&yaw=34.448605&pitch=0&thumbfov=100",
+    "cid": "1484355943834195545",
+    "fid": "0x89b7fcdd7fa9dcb9:0x14997dddd07a1659",
+    "placeId": "ChIJudypf938t4kRWRZ60N19mRQ"
+}

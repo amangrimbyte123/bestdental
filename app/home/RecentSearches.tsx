@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { useSyncExternalStore } from 'react';
 import type { BasicInfo, ExampleSearch } from '../lib/database';
+import SearchSuggest from './SearchSuggest';
 import {
   subscribeRecentSearches,
   getRecentSearchesSnapshot,
@@ -41,8 +42,6 @@ export default function RecentSearches({ basicInfo, examples }: Props) {
     getRecentSearchesServerSnapshot,
   );
 
-  if (!examples.length) return null;
-
   const hasRecent = recent.length > 0;
   const usedHrefs = new Set(recent.map((r) => r.href));
   const filler = examples.filter((e) => !usedHrefs.has(e.href)).slice(0, hasRecent ? 8 : 12);
@@ -57,8 +56,8 @@ export default function RecentSearches({ basicInfo, examples }: Props) {
             </h2>
             <p className="text-gray-600 text-sm mt-1">
               {hasRecent
-                ? 'Pick up where you left off, or try one of the popular searches below.'
-                : 'Jump straight to a results page — these are some of the most searched right now.'}
+                ? 'Search for anything below, pick up where you left off, or try a popular search.'
+                : 'Search any treatment, city or practice — or jump straight to one of the most searched pages.'}
             </p>
           </div>
           {hasRecent && (
@@ -71,6 +70,13 @@ export default function RecentSearches({ basicInfo, examples }: Props) {
             </button>
           )}
         </div>
+
+        <SearchSuggest
+          primaryColor={primaryColor}
+          secondaryColor={secondaryColor}
+          treatmentHint={examples[0]?.topic}
+          cityHint={examples.find((e) => e.city)?.city || undefined}
+        />
 
         {hasRecent && (
           <div className="flex flex-wrap gap-3 mb-5">

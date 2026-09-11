@@ -409,3 +409,40 @@ export async function searchListings(query: string, limit = 20): Promise<Listing
     .sort(byRating)
     .slice(0, limit);
 }
+
+/* ------------------------------------------------------------------ search index */
+
+/**
+ * Compact, client-shippable index behind the homepage suggest box.
+ *
+ * Tuples instead of objects, because this ships to the browser: the four data
+ * sets together are ~18k rows and object keys would roughly double the payload.
+ * Shape is [kind, label, sub, href, count] — see SearchEntry in lib/search.ts.
+ * Served statically from /search-index.json and fetched lazily on first focus.
+ */
+export type SearchIndexRow = [kind: 's' | 'c' | 'd', label: string, sub: string, href: string, count: number];
+
+/** `new-york-ny` -> `NY`; the generator always suffixes the state code. */
+const stateCodeFromSlug = (slug: string) => slug.slice(-2).toUpperCase();
+
+export async function getSearchIndex(): Promise<SearchIndexRow[]> {
+  const s = store();
+  const rows: SearchIndexRow[] = [];
+
+  const byCount = (a: { listingCount: number }, b: { listingCount: number }) => b.listingCount - a.listingCount;
+
+  for (const k of [...s.keywords].sort(byCount)) {
+    rows.push(['s', k.name, k.topic, `/${k.slug}`, k.listingCount || 0]);
+  }
+  for (const c of [...s.cities].sort(byCount)) {
+    rows.push(['c', `${c.name}, ${stateCodeFromSlug(c.slug)}`, c.state, `/cities/${c.slug}`, c.listingCount || 0]);
+  }
+  // pre-sorted so equal-scoring matches surface the best-rated practice first
+  for (const l of [...s.listings].sort(byRating)) {
+    // state slugs are full names (`florida`); the city slug is what carries the code
+    const sub = [l.city, l.citySlug ? stateCodeFromSlug(l.citySlug) : null].filter(Boolean).join(', ');
+    // `count` doubles as the rating for dentists — it only ever drives sorting.
+    rows.push(['d', l.title, sub, `/dentist/${l.slug}`, Math.round((l.rating || 0) * 10) / 10]);
+  }
+  return rows;
+}

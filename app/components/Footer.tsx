@@ -9,7 +9,7 @@ export default async function Footer() {
 
   const siteName = basicInfo?.siteName || 'Best Dental';
   const tagline = basicInfo?.tagline || 'Find a Trusted Dentist Near You';
-  const supportEmail = basicInfo?.supportEmail || 'hello@bestdental.example.com';
+  const supportEmail = basicInfo?.supportEmail || 'info@bestdentalca.com';
   const businessAddress = basicInfo?.businessAddress || 'United States';
   const footerText = basicInfo?.footerText || `© ${new Date().getFullYear()} ${siteName}. All rights reserved.`;
   const primaryColor = basicInfo?.primaryColor || '#0E7C7B';

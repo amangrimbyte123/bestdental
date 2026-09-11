@@ -644,7 +644,7 @@ if (!fs.existsSync(SITE_FILE)) {
     favicon: '/favicon.ico',
     primaryColor: '#0E7C7B',
     secondaryColor: '#F4A259',
-    supportEmail: 'hello@bestdental.example.com',
+    supportEmail: 'info@bestdentalca.com',
     contactPhone: '(000) 000-0000',
     metaTitle: `${BRAND} — Find a Trusted Dentist Near You`,
     metaDescription: `${BRAND} helps you find and compare trusted dentists across the United States — Invisalign, same-day crowns, emergency dental care, implants and more. Reviews, hours and direct booking.`,

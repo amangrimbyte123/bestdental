@@ -5,7 +5,6 @@ import type { BasicInfo } from '../lib/database';
 
 interface Coverage {
   cityCount?: number;
-  stateCount?: number;
   topCities?: string[];
 }
 
@@ -15,9 +14,9 @@ export default function DentalFAQ({ basicInfo, coverage }: { basicInfo: Partial<
   const siteName = basicInfo?.siteName || 'Best Dental';
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
-  const where = coverage?.stateCount
-    ? `${coverage.stateCount} states, with directory pages for ${coverage.cityCount?.toLocaleString() || 'hundreds of'} cities`
-    : 'cities across the United States';
+  const where = coverage?.cityCount
+    ? `California, with directory pages for ${coverage.cityCount.toLocaleString()} California cities`
+    : 'cities across California';
   const busiest = coverage?.topCities?.length
     ? ` Coverage is deepest in ${coverage.topCities.join(' · ')}.`
     : '';

@@ -9,7 +9,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const basicInfo = await getBasicInfo();
   return {
     title: `About | ${basicInfo?.siteName || 'Best Dental'}`,
-    description: 'Best Dental is a free directory of dental practices across the United States — reviews, hours and services in one place.',
+    description: 'Best Dental is a free directory of dental practices across California — reviews, hours and services in one place.',
     alternates: { canonical: '/about' },
   };
 }
@@ -61,7 +61,7 @@ export default async function AboutPage() {
           <p className="text-gray-700 leading-relaxed mb-4">
             {siteName} collects publicly available information about dental practices — name, address, phone,
             website, Google rating and opening hours — and organizes it so you can find and compare dentists
-            by treatment and city. Coverage spans cities nationwide and grows each time the directory is refreshed.
+            by treatment and city. Coverage spans cities across California and grows each time the directory is refreshed.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
             We are a directory, not a booking platform or a dental practice. We don&apos;t take appointments,

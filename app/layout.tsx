@@ -21,7 +21,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     description:
       basicInfo?.metaDescription ||
-      "Best Dental helps you find and compare trusted dentists across the US — same-day crowns, Invisalign, emergency dental care, implants and more.",
+      "Best Dental helps you find and compare trusted dentists across California — same-day crowns, Invisalign, emergency dental care, implants and more.",
     keywords: basicInfo?.metaKeywords,
     applicationName: basicInfo?.siteName || "Best Dental",
     openGraph: {

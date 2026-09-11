@@ -8,7 +8,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const basicInfo = await getBasicInfo();
   return {
     title: `Dental Treatments & Searches | ${basicInfo?.siteName || 'Best Dental'}`,
-    description: 'Browse every dental treatment and local search on Best Dental — same-day crowns, Invisalign, CEREC, emergency dentistry, implants and more, nationwide.',
+    description: 'Browse every dental treatment and local search on Best Dental — same-day crowns, Invisalign, CEREC, emergency dentistry, implants and more, across California.',
     alternates: { canonical: '/treatments' },
   };
 }

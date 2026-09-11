@@ -43,7 +43,7 @@ export default async function CityPage({ params }: PageProps) {
   if (!city) notFound();
 
   const basicInfo = await getBasicInfo();
-  // nationwide data puts 100+ practices in the larger metros; match the keyword
+  // the larger metros carry 100+ practices; match the keyword
   // pages so the list never shows fewer than the count in the city header.
   const listings = await getListingsByCityId(city.slug, 500);
   const primaryColor = basicInfo?.primaryColor || '#0E7C7B';

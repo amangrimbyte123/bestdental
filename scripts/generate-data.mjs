@@ -3,7 +3,7 @@
  *
  * Reads the raw Google-Maps scrape under  bestdental/data/results/<keyword>/<business>.json
  * and produces clean, deduped JSON under  bestdental/data/generated/
- * (scope is controlled by SCOPE_STATE_CODES below — nationwide by default) :
+ * (scope is controlled by SCOPE_STATE_CODES below — California only) :
  *
  *   listings.json  — every unique dental business (deduped by Google placeId)
  *   cities.json    — one row per city+state that has >=1 listing
@@ -33,12 +33,11 @@ const CSV_FILES = [
 /* pipeline run date — build/commit time, passed in via env for reproducible sitemaps */
 const RUN_DATE = (process.env.DATA_RUN_DATE || '2026-09-10').slice(0, 10);
 
-/* Directory scope. null = nationwide: every listing with a parseable US address is
-   kept, and cities/states/keywords roll up from all of them. Set this to a Set of
-   state codes (e.g. new Set(['CA'])) to narrow the directory to those states —
-   anything outside is dropped, and a California-only run additionally seeds the CSV
-   plan's cities so the narrowed directory stays browsable. */
-const SCOPE_STATE_CODES = null;
+/* Directory scope. The site is a California-only directory: anything outside these
+   state codes is dropped, and a California run additionally seeds the CSV plan's
+   cities so the directory stays browsable where the scrape came back empty. Set to
+   null to go nationwide — every listing with a parseable US address is then kept. */
+const SCOPE_STATE_CODES = new Set(['CA']);
 
 /* Brand name — kept here so the generated copy stays in sync with site.json. */
 const BRAND = 'Best Dental';
@@ -496,6 +495,9 @@ if (seedPlannedCaCities) {
     const g = guessTargetCity(folder);
     if (g) seedCityNames.add(g);
   }
+  /* folders like "invisalign california california" guess the state as their city —
+     drop names that are the state, not a place in it. */
+  for (const bogus of ['California', 'CA', 'Near Me', 'USA', 'United States']) seedCityNames.delete(bogus);
   for (const cityName of seedCityNames) {
     const citySlug = `${slugify(cityName)}-ca`;
     if (!cityMap.has(citySlug)) {

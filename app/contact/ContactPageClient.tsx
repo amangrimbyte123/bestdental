@@ -6,7 +6,7 @@ import type { BasicInfo } from '../lib/database';
 export default function ContactPageClient({ basicInfo }: { basicInfo: Partial<BasicInfo> | null }) {
   const siteName = basicInfo?.siteName || 'Best Dental';
   const supportEmail = basicInfo?.supportEmail || 'info@bestdentalca.com';
-  const businessAddress = basicInfo?.businessAddress || 'United States';
+  const businessAddress = basicInfo?.businessAddress || 'California, United States';
   const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
   const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
 

@@ -96,7 +96,37 @@ export interface Keyword {
   seoDescription: string;
   h1Title: string;
   introText: string;
+  /* set on pages generated from california_keyword_city_services.csv */
+  service?: string | null;
+  serviceName?: string | null;
+  citySlug?: string | null;
+  listingSlugs?: string[];
   $id?: string;
+}
+
+export interface Service {
+  name: string;
+  slug: string;
+  topic: string;
+  description: string;
+  listingCount: number;
+  cityCount: number;
+  seoTitle: string;
+  seoDescription: string;
+  h1Title: string;
+  introText: string;
+  listingSlugs: string[];
+  $id?: string;
+}
+
+/** One CSV keyword row, pointing at its keyword page (new, or a scrape page that already existed). */
+export interface ServiceLink {
+  slug: string;
+  name: string;
+  service: string | null;
+  citySlug: string | null;
+  targetCity: string | null;
+  listingCount: number;
 }
 
 export interface Listing {
@@ -159,6 +189,15 @@ interface DataStore {
   listingsByStateSlug: Map<string, Listing[]>;
   listingsByKeywordSlug: Map<string, Listing[]>;
   citiesByStateSlug: Map<string, City[]>;
+  services: Service[];
+  serviceBySlug: Map<string, Service>;
+  serviceLinks: ServiceLink[];
+}
+
+interface CsvPages {
+  services: Service[];
+  keywords: Keyword[];
+  existing: Omit<ServiceLink, 'listingCount'>[];
 }
 
 let _store: DataStore | null = null;
@@ -169,14 +208,30 @@ function store(): DataStore {
   const site = readJson<BasicInfo | null>('site.json', null);
   const states = readJson<State[]>('states.json', []);
   const cities = readJson<City[]>('cities.json', []);
-  const keywords = readJson<Keyword[]>('keywords.json', []);
+  const scrapeKeywords = readJson<Keyword[]>('keywords.json', []);
   const listings = readJson<Listing[]>('listings.json', []);
   const stats = readJson<Record<string, number | string | null>>('stats.json', {});
+  const csv = readJson<CsvPages>('csv-pages.json', { services: [], keywords: [], existing: [] });
 
   const stateBySlug = new Map(states.map((s) => [s.slug, s]));
   const cityBySlug = new Map(cities.map((c) => [c.slug, c]));
+  // CSV keyword pages never replace a scrape keyword page with the same slug
+  const scrapeSlugs = new Set(scrapeKeywords.map((k) => k.slug));
+  const csvKeywords = csv.keywords.filter((k) => !scrapeSlugs.has(k.slug));
+  const keywords = [...scrapeKeywords, ...csvKeywords];
   const keywordBySlug = new Map(keywords.map((k) => [k.slug, k]));
   const listingBySlug = new Map(listings.map((l) => [l.slug, l]));
+
+  const services = csv.services;
+  const serviceBySlug = new Map(services.map((s) => [s.slug, s]));
+  const serviceLinks: ServiceLink[] = [...csvKeywords, ...csv.existing].map((k) => ({
+    slug: k.slug,
+    name: k.name,
+    service: k.service ?? null,
+    citySlug: k.citySlug ?? null,
+    targetCity: k.targetCity ?? null,
+    listingCount: keywordBySlug.get(k.slug)?.listingCount || 0,
+  }));
 
   const listingsByCitySlug = new Map<string, Listing[]>();
   const listingsByStateSlug = new Map<string, Listing[]>();
@@ -185,6 +240,12 @@ function store(): DataStore {
     if (l.citySlug) push(listingsByCitySlug, l.citySlug, l);
     if (l.stateSlug) push(listingsByStateSlug, l.stateSlug, l);
     for (const ks of l.keywordSlugs || []) push(listingsByKeywordSlug, ks, l);
+  }
+  for (const k of csvKeywords) {
+    for (const ls of k.listingSlugs || []) {
+      const l = listingBySlug.get(ls);
+      if (l) push(listingsByKeywordSlug, k.slug, l);
+    }
   }
 
   const citiesByStateSlug = new Map<string, City[]>();
@@ -195,6 +256,7 @@ function store(): DataStore {
     site, states, cities, keywords, listings, stats,
     stateBySlug, cityBySlug, keywordBySlug, listingBySlug,
     listingsByCitySlug, listingsByStateSlug, listingsByKeywordSlug, citiesByStateSlug,
+    services, serviceBySlug, serviceLinks,
   };
   return _store;
 }
@@ -266,10 +328,42 @@ export async function getListingsByKeywordSlug(slug: string, limit = 500): Promi
   return (store().listingsByKeywordSlug.get(slug) || []).slice().sort(byRating).slice(0, limit);
 }
 
+/* ------------------------------------------------------------------ services (CSV plan) */
+
+export async function getServices(): Promise<Service[]> {
+  return store().services;
+}
+
+export async function getServiceBySlug(slug: string): Promise<Service | null> {
+  return store().serviceBySlug.get(slug) || null;
+}
+
+export async function getListingsByServiceSlug(slug: string, limit = 500): Promise<Listing[]> {
+  const s = store();
+  const service = s.serviceBySlug.get(slug);
+  if (!service) return [];
+  return service.listingSlugs
+    .map((ls) => s.listingBySlug.get(ls))
+    .filter((l): l is Listing => Boolean(l))
+    .sort(byRating)
+    .slice(0, limit);
+}
+
+/**
+ * CSV keyword pages, optionally narrowed to one service and/or one city.
+ * `service: null` selects the general (no-service) searches; omit it to get all.
+ */
+export async function getServiceLinks(filter: { service?: string | null; citySlug?: string | null } = {}): Promise<ServiceLink[]> {
+  return store().serviceLinks.filter((l) =>
+    (filter.service === undefined || l.service === filter.service) &&
+    (filter.citySlug === undefined || l.citySlug === filter.citySlug));
+}
+
 /** Preferred display order for treatment topics; unlisted topics sort after. */
 const TOPIC_ORDER = [
   'Invisalign', 'Clear Aligners', 'Same-Day Crowns', 'CEREC Crowns', 'Emergency Dentistry',
-  'Dental Implants', 'Veneers', 'Teeth Whitening', 'Dentures', 'Orthodontics', 'General Dentistry',
+  'Dental Implants', 'All-on-4 Implants', 'Cosmetic Dentistry', 'Veneers', 'Smile Makeover',
+  'Teeth Whitening', 'Dentures', 'Orthodontics', 'General Dentistry',
 ];
 const topicRank = (t: string) => {
   const i = TOPIC_ORDER.indexOf(t);

@@ -34,6 +34,7 @@ export default function Header({ basicInfo }: HeaderProps) {
 
   const navLinks = [
     { href: '/', label: 'Home' },
+    { href: '/services', label: 'Services' },
     { href: '/treatments', label: 'Treatments' },
     { href: '/cities', label: 'Cities' },
     { href: '/about', label: 'About' },

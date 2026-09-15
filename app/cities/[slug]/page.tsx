@@ -1,4 +1,4 @@
-import { getCityBySlug, getCities, getBasicInfo, getListingsByCityId } from '@/app/lib/database';
+import { getCityBySlug, getCities, getBasicInfo, getListingsByCityId, getServices, getServiceLinks } from '@/app/lib/database';
 import { getSiteUrl } from '@/app/lib/site';
 import JsonLd, { breadcrumbList, itemList } from '@/app/components/JsonLd';
 import { notFound } from 'next/navigation';
@@ -12,6 +12,7 @@ import CityListings from '@/app/components/cities/CityListings';
 import CityWhyChoose from '@/app/components/cities/CityWhyChoose';
 import CityFAQ from '@/app/components/cities/CityFAQ';
 import CityCTA from '@/app/components/cities/CityCTA';
+import CityServices from '@/app/components/cities/CityServices';
 
 export const dynamicParams = true;
 export const revalidate = false;
@@ -46,6 +47,7 @@ export default async function CityPage({ params }: PageProps) {
   // the larger metros carry 100+ practices; match the keyword
   // pages so the list never shows fewer than the count in the city header.
   const listings = await getListingsByCityId(city.slug, 500);
+  const [services, serviceLinks] = await Promise.all([getServices(), getServiceLinks({ citySlug: city.slug })]);
   const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
   const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
   const siteUrl = await getSiteUrl();
@@ -67,6 +69,7 @@ export default async function CityPage({ params }: PageProps) {
             <Breadcrumb city={city} />
             <CityAbout city={city} />
             <CityListings listings={listings} city={city} primaryColor={primaryColor} />
+            <CityServices city={city} services={services} links={serviceLinks} primaryColor={primaryColor} />
             <CityStats city={city} listings={listings} primaryColor={primaryColor} secondaryColor={secondaryColor} />
             <div className="my-12">
               <Link href="/cities" className="text-sm font-semibold hover:underline" style={{ color: primaryColor }}>

@@ -1,4 +1,4 @@
-import { getKeywordBySlug, getKeywords, getListingsByKeywordSlug, getBasicInfo } from '@/app/lib/database';
+import { getKeywordBySlug, getKeywords, getListingsByKeywordSlug, getBasicInfo, getServiceBySlug, getServiceLinks, getCityBySlug } from '@/app/lib/database';
 import { getSiteUrl } from '@/app/lib/site';
 import JsonLd, { breadcrumbList, itemList } from '@/app/components/JsonLd';
 import ListingsWithFilters from '@/app/components/listings/ListingsWithFilters';
@@ -41,9 +41,25 @@ export default async function KeywordPage({ params }: PageProps) {
   const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
   const siteUrl = await getSiteUrl();
 
-  const related = (await getKeywords(5000))
-    .filter((k) => k.topic === kw.topic && k.slug !== kw.slug)
-    .slice(0, 8);
+  const service = kw.service ? await getServiceBySlug(kw.service) : null;
+  const city = kw.citySlug ? await getCityBySlug(kw.citySlug) : null;
+  const isCsvPage = Boolean(kw.listingSlugs);
+
+  // CSV plan pages link sideways: the same city's other searches, and this service in other cities
+  const related = isCsvPage
+    ? []
+    : (await getKeywords(5000))
+      .filter((k) => k.topic === kw.topic && k.slug !== kw.slug)
+      .slice(0, 8);
+  const sameCity = isCsvPage && kw.citySlug
+    ? (await getServiceLinks({ citySlug: kw.citySlug })).filter((l) => l.slug !== kw.slug).slice(0, 16)
+    : [];
+  const otherCities = isCsvPage
+    ? (await getServiceLinks({ service: kw.service ?? null }))
+      .filter((l) => l.slug !== kw.slug && l.citySlug !== kw.citySlug)
+      .filter((l, i, arr) => arr.findIndex((x) => x.citySlug === l.citySlug) === i)
+      .slice(0, 16)
+    : [];
 
   return (
     <div className="min-h-screen bg-white">
@@ -73,6 +89,18 @@ export default async function KeywordPage({ params }: PageProps) {
               <ol className="flex items-center gap-2 text-gray-600">
                 <li><Link href="/" className="hover:text-black">Home</Link></li>
                 <li>/</li>
+                {service && (
+                  <>
+                    <li><Link href={`/services/${service.slug}`} className="hover:text-black">{service.name}</Link></li>
+                    <li>/</li>
+                  </>
+                )}
+                {!service && city && (
+                  <>
+                    <li><Link href={`/cities/${city.slug}`} className="hover:text-black">{city.name}</Link></li>
+                    <li>/</li>
+                  </>
+                )}
                 <li className="text-black font-medium">{kw.h1Title}</li>
               </ol>
             </nav>
@@ -94,6 +122,39 @@ export default async function KeywordPage({ params }: PageProps) {
                     <Link key={k.slug} href={`/${k.slug}`} className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
                       {k.name}
                       {k.listingCount > 0 && <span className="text-gray-400"> ({k.listingCount})</span>}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {sameCity.length > 0 && (
+              <div className="mt-16">
+                <h2 className="text-2xl font-bold text-black mb-6">More Dental Searches in {kw.targetCity}</h2>
+                <div className="flex flex-wrap gap-3">
+                  {sameCity.map((l) => (
+                    <Link key={l.slug} href={`/${l.slug}`} className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
+                      {l.name}
+                      {l.listingCount > 0 && <span className="text-gray-400"> ({l.listingCount})</span>}
+                    </Link>
+                  ))}
+                </div>
+                {city && (
+                  <Link href={`/cities/${city.slug}`} className="inline-block mt-6 text-sm font-semibold hover:underline" style={{ color: primaryColor }}>
+                    All dentists in {city.name} →
+                  </Link>
+                )}
+              </div>
+            )}
+
+            {otherCities.length > 0 && (
+              <div className="mt-16">
+                <h2 className="text-2xl font-bold text-black mb-6">{service ? `${service.name} in Other California Cities` : 'Dentists in Other California Cities'}</h2>
+                <div className="flex flex-wrap gap-3">
+                  {otherCities.map((l) => (
+                    <Link key={l.slug} href={`/${l.slug}`} className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
+                      {l.name}
+                      {l.listingCount > 0 && <span className="text-gray-400"> ({l.listingCount})</span>}
                     </Link>
                   ))}
                 </div>

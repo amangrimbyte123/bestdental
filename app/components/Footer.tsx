@@ -18,6 +18,7 @@ export default async function Footer() {
 
   const quickLinks = [
     { href: '/', label: 'Home' },
+    { href: '/services', label: 'Services' },
     { href: '/treatments', label: 'Treatments' },
     { href: '/cities', label: 'Cities' },
     { href: '/about', label: 'About' },

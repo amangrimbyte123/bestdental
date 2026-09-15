@@ -133,7 +133,7 @@ function slugify(s) {
 }
 
 const RESERVED_SLUGS = new Set([
-  '', 'about', 'contact', 'cities', 'states', 'dentist', 'treatments', 'privacy', 'terms',
+  '', 'about', 'contact', 'cities', 'states', 'dentist', 'treatments', 'services', 'privacy', 'terms',
   'cookies', 'api', 'sitemap', 'sitemap.xml', 'robots', 'robots.txt', '_next', 'favicon.ico',
   'manifest.webmanifest', 'opengraph-image', 'search',
 ]);

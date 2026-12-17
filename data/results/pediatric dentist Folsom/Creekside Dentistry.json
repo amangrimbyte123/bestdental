@@ -1,0 +1,32 @@
+{
+  "position": 7,
+  "title": "Creekside Dentistry",
+  "address": "825 E Bidwell St, Folsom, CA 95630",
+  "latitude": 38.6704684,
+  "longitude": -121.1581976,
+  "rating": 4.9,
+  "ratingCount": 350,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Internal medicine ward"
+  ],
+  "website": "http://creeksidedentistry.com/",
+  "phoneNumber": "(916) 983-8777",
+  "openingHours": {
+    "Monday": "8:30 AM–5:30 PM",
+    "Tuesday": "8:30 AM–5:30 PM",
+    "Wednesday": "8:30 AM–5:30 PM",
+    "Thursday": "8:30 AM–5:30 PM",
+    "Friday": "9 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.zocdoc.com/practice/creekside-dentistry-174602?LocIdent=398246&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt__zNX8wjiEE2UtBFhgj2Zmw-lo_LoWDXp9_AkiavGjoYx8iUw-entity&rwg_token=ALcMQYbnRA9-vwBInitPBnApsueIEDR8iG1qRl9YYygHeaff-2_2g97iaVvmxoWBtyU7qxtffvmDSbGZxf9QopJhCJA4Rb5-2g%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeB7htaIkYmmO2FT5BR887wmxOGc8HoNFRDxHPup1fZF8BNfeLgW_XjgwjxdWfMpzWtSAVrXBo45tREMmN5AobZk7wXxz1aSh4694Fn3OfVcCne3Fe6nLw9gbjqEo53hdTy7MxDlA",
+  "cid": "10675756895037576278",
+  "fid": "0x809ae46b1f1dbbad:0x9427e8555d245456",
+  "placeId": "ChIJrbsdH2vkmoARVlQkXVXoJ5Q"
+}

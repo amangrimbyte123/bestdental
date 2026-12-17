@@ -1,0 +1,37 @@
+{
+  "position": 11,
+  "title": "Wackford Dental",
+  "address": "9045 Bruceville Rd, Elk Grove, CA 95758",
+  "latitude": 38.4292733,
+  "longitude": -121.4169278,
+  "rating": 4.9,
+  "ratingCount": 879,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants periodontist",
+    "Emergency dental service",
+    "Orthodontist",
+    "Pediatric dentist"
+  ],
+  "website": "https://www.wackforddental.com/",
+  "phoneNumber": "(916) 683-3841",
+  "openingHours": {
+    "Monday": "7 AM–6 PM",
+    "Tuesday": "7 AM–6 PM",
+    "Wednesday": "7 AM–6 PM",
+    "Thursday": "7 AM–6 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.wackforddental.com/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuqnrcdWO9sw_zNGL_kdBZ-y7MFTAW8rgDu_9QVGe6GuC98hsynjk8mJKXUzDR4RksMuX8Sx1Rdk4wjcndmd44wLV-ZQ1_aCNxFdwwIB9MpaNrBhsI1H1JZcAdC6AQTAEmdBXu",
+  "cid": "5685129570977097647",
+  "fid": "0x809ac64678396881:0x4ee5a3394428a7af",
+  "placeId": "ChIJgWg5eEbGmoARr6coRDmj5U4"
+}

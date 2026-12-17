@@ -1,0 +1,31 @@
+{
+  "position": 15,
+  "title": "Summit Dental",
+  "address": "1851 Iron Point Rd Ste 100, Folsom, CA 95630",
+  "latitude": 38.644729,
+  "longitude": -121.146113,
+  "rating": 4.9,
+  "ratingCount": 22,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Emergency dental service",
+    "Pediatric dentist"
+  ],
+  "website": "http://summitdentalpractice.com/",
+  "phoneNumber": "(916) 355-8400",
+  "openingHours": {
+    "Monday": "Closed",
+    "Tuesday": "8:30 AM–6 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5d-oNsxNyCN4bgtUqT2yUQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=125.44423&pitch=0.72376084&thumbfov=100",
+  "cid": "10839413711007462149",
+  "fid": "0x809ae47e26fd97e7:0x966d55572a193305",
+  "placeId": "ChIJ55f9Jn7kmoARBTMZKldVbZY"
+}

@@ -1,0 +1,29 @@
+{
+  "position": 18,
+  "title": "Dr. Kenneth F. Fat, DDS",
+  "address": "99 Scripps Dr #100, Sacramento, CA 95825",
+  "latitude": 38.571729999999995,
+  "longitude": -121.4092654,
+  "rating": 5,
+  "ratingCount": 44,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "http://www.fatdentistry.com/",
+  "phoneNumber": "(916) 925-9222",
+  "openingHours": {
+    "Monday": "6 AM–11:30 PM",
+    "Tuesday": "6 AM–11:30 PM",
+    "Wednesday": "6 AM–11:30 PM",
+    "Thursday": "6 AM–11:30 PM",
+    "Friday": "6 AM–11:30 PM",
+    "Saturday": "6 AM–11:30 PM",
+    "Sunday": "6 AM–11:30 PM"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid",
+  "cid": "12593875009374960036",
+  "fid": "0x809adaf8701a1ddb:0xaec66e988776b9a4",
+  "placeId": "ChIJ2x0acPjamoARpLl2h5huxq4"
+}

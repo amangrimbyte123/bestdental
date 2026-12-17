@@ -1,0 +1,28 @@
+{
+  "position": 8,
+  "title": "ABC Dental Group",
+  "address": "2828 Mills Park Dr # C, Rancho Cordova, CA 95670",
+  "latitude": 38.5927868,
+  "longitude": -121.29789249999999,
+  "rating": 4.9,
+  "ratingCount": 212,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "http://www.abc-dental.org/",
+  "phoneNumber": "(916) 363-3216",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–3 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–2 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzDyqpcyfnDYLS66N8cIMHfz-HnVHfgxziBDUh6m1Z0_0a-Q9bKLMAL4fPJe2qMXfN6J90OuSH9UieLpIKD9qK3YvdEFIBXV6NEVwV-UciGZoYgxYrMZDnjju1NLLQRbHtAoaU4nQoIm5e",
+  "cid": "3037848492387763516",
+  "fid": "0x809add1a6f6c1c85:0x2a289b1bce3a853c",
+  "placeId": "ChIJhRxsbxrdmoARPIU6zhubKCo"
+}

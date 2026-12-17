@@ -1,0 +1,29 @@
+{
+  "position": 5,
+  "title": "Dr. Andrea Cervantes",
+  "address": "8835 Sheldon Rd Ste 140, Elk Grove, CA 95624",
+  "latitude": 38.4395325,
+  "longitude": -121.3715489,
+  "rating": 4.9,
+  "ratingCount": 80,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "http://www.sheldongrovefamilydental.com/",
+  "phoneNumber": "(844) 505-0934",
+  "openingHours": {
+    "Monday": "Open 24 hours",
+    "Tuesday": "Open 24 hours",
+    "Wednesday": "Open 24 hours",
+    "Thursday": "Open 24 hours",
+    "Friday": "Open 24 hours",
+    "Saturday": "Open 24 hours",
+    "Sunday": "Open 24 hours"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=N3o-7YdnqLbnhalMSiQl_Q&cb_client=search.gws-prod.grass&w=80&h=92&yaw=12.079084&pitch=0&thumbfov=100",
+  "cid": "13540702157860605127",
+  "fid": "0x809ac6dd1274aeb3:0xbbea3cdef0a58cc7",
+  "placeId": "ChIJs650Et3GmoARx4yl8N486rs"
+}

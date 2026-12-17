@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Public_Sans } from "next/font/google";
 import "./globals.css";
+import "./bd.css";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import { getBasicInfo } from "./lib/database";
@@ -8,6 +9,7 @@ import { getSiteUrl } from "./lib/site";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
+const publicSans = Public_Sans({ variable: "--font-public", subsets: ["latin"], weight: ["400", "600", "700", "800"] });
 
 export async function generateMetadata(): Promise<Metadata> {
   const basicInfo = await getBasicInfo();
@@ -45,7 +47,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
 
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased flex flex-col min-h-screen`}>
+      <body className={`${geistSans.variable} ${geistMono.variable} ${publicSans.variable} antialiased flex flex-col min-h-screen`}>
         <Header basicInfo={basicInfo || undefined} />
         <main className="flex-1">{children}</main>
         <Footer />

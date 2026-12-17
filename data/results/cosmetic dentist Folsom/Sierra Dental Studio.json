@@ -1,0 +1,40 @@
+{
+  "position": 12,
+  "title": "Sierra Dental Studio",
+  "address": "1671 Creekside Dr #101, Folsom, CA 95630",
+  "latitude": 38.6715581,
+  "longitude": -121.1452307,
+  "rating": 5,
+  "ratingCount": 114,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants periodontist",
+    "Emergency dental service",
+    "Endodontist",
+    "Orthodontist",
+    "Periodontist",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.sierradentalstudio.com/",
+  "phoneNumber": "(916) 983-9909",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "Closed",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "8 AM–4 PM",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://onlineappointment.carestack.com/?dn=alozanodds&ln=1&rwg_token=ALcMQYYbpEYS3Tb0DeYfgyiGC1usF-UEJcheqTl-mJOgfnzS0-B3KPKxVntIIIAJwmwpbFd3p64YzYqAlgUFC0ng4XaiDVvojQ%3D%3D#/select-reason",
+    "https://www.sierradentalstudio.com/appointments/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLenhlaAJ5KGFE1cGk0JFxErFPmcyJ9uuN4CS99gspL5FZxp8h6BaMspIE5JKvedxF9elqwGRffIaHoiSPnXPwL3zqwj_wY1rKpSZM7WXpuqUPWlp-wLSNP_NN4ie_9tBWSUXbbWFVEuer8l",
+  "cid": "8873098827766200239",
+  "fid": "0x809ae545791054c5:0x7b23945f45f077af",
+  "placeId": "ChIJxVQQeUXlmoARr3fwRV-UI3s"
+}

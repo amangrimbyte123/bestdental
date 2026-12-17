@@ -1,0 +1,28 @@
+{
+  "position": 4,
+  "title": "Galt Dental Group",
+  "address": "1067 C St #125, Galt, CA 95632",
+  "latitude": 38.2543175,
+  "longitude": -121.29502389999999,
+  "rating": 2.3,
+  "ratingCount": 46,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "http://smiledentalservices.com/",
+  "phoneNumber": "(209) 744-0463",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=JhP25ieSn78qSq5WHMKpXg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=61.073353&pitch=-0.88127613&thumbfov=100",
+  "cid": "11916311862629846946",
+  "fid": "0x809aa2cf8bb5cf27:0xa55f3e80f4d34fa2",
+  "placeId": "ChIJJ8-1i8-imoARok_T9IA-X6U"
+}

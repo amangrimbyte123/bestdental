@@ -1,0 +1,28 @@
+{
+  "position": 19,
+  "title": "Artisan Dentistry",
+  "address": "3319 J St, Sacramento, CA 95816",
+  "latitude": 38.572217699999996,
+  "longitude": -121.4620212,
+  "rating": 5,
+  "ratingCount": 423,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://artisandentistry.com/",
+  "phoneNumber": "(916) 452-2002",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "7 AM–4 PM",
+    "Thursday": "7 AM–4 PM",
+    "Friday": "8 AM–1 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeSYrUHVIHso4M3C-OnmUhC5JPNw7PDcMHAEljV5c_6JFCIUZ_tF1gCvJIeG5eK9Lmx9pVsxI2ZcOKktARgdBhpOZ2s-OA0aLfRiJa_CO5gyLdASzFn80YAgTsEGp5NEpwUBYZXhXpkvAvh",
+  "cid": "6303571054568921185",
+  "fid": "0x809ad0f1bff0fcab:0x577ac879f403d861",
+  "placeId": "ChIJq_zwv_HQmoARYdgD9HnIelc"
+}

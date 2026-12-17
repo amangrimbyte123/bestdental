@@ -1,0 +1,36 @@
+{
+  "position": 9,
+  "title": "Dynamic Dental",
+  "address": "3336 Bradshaw Rd #220, Sacramento, CA 95827",
+  "latitude": 38.5628009,
+  "longitude": -121.3366276,
+  "rating": 4.9,
+  "ratingCount": 298,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Denture care center",
+    "Emergency dental service",
+    "Oral surgeon",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.dynamicdentist.com/",
+  "phoneNumber": "(916) 256-2500",
+  "openingHours": {
+    "Monday": "8:30 AM–5 PM",
+    "Tuesday": "8:30 AM–5 PM",
+    "Wednesday": "8:30 AM–5 PM",
+    "Thursday": "8:30 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://yapiapp.io/sched/mp2/?guid={878CAB17-C977-415F-AF15-529E77C71917}"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfT-0NqyPSuhBiao9wRY_XBz0eZlFKHR-sUTf7ZIzEZze5yDV9h2yUTVVj5WnKxPiZ5xK1NtL1jrPx-PcEEs1GsoGHLD8zoPuXYCxQZeL9wB59jbn3Edl1HhfeKlfXQOVU4IQl5VCwFoQZE",
+  "cid": "8285285320428447763",
+  "fid": "0x809adcc0565612dd:0x72fb3f1a02e56813",
+  "placeId": "ChIJ3RJWVsDcmoARE2jlAho_-3I"
+}

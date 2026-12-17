@@ -1,0 +1,39 @@
+{
+  "position": 17,
+  "title": "Samuel Dental Care",
+  "address": "2525 K St #207, Sacramento, CA 95816",
+  "latitude": 38.573805,
+  "longitude": -121.4728631,
+  "rating": 4.9,
+  "ratingCount": 51,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental implants periodontist",
+    "Dental implants provider",
+    "Denture care center",
+    "Emergency dental service",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.samueldentalcare.com/",
+  "phoneNumber": "(916) 446-7722",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://samueldentalcare.com/contact-us?utm_source=GMB&utm_medium=organic&utm_campaign=DevOptimization&utm_content=AppointmentRequest"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbyFzBD85GEb5plP0Y59k5Iaa0wwAp7AizDl19XtOgKsP3eZZyFmS6QK-DI712kFsmLhPSSncOHXMDhfNYXdabyKq7wzyVJ1wDhKLwR8WlEY7i-T-mZRYGRPwmiJenlmkBL2z4Ba-Q2Iry",
+  "cid": "7611116975880720218",
+  "fid": "0x809ad1334a6fa9a5:0x69a01e906b50cf5a",
+  "placeId": "ChIJpalvSjPRmoARWs9Qa5AeoGk"
+}

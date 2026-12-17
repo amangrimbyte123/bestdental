@@ -1,51 +1,35 @@
-import { getServiceBySlug, getServices, getServiceLinks, getListingsByServiceSlug, getBasicInfo } from '@/app/lib/database';
-import { getSiteUrl } from '@/app/lib/site';
-import JsonLd, { breadcrumbList, itemList } from '@/app/components/JsonLd';
-import ListingsWithFilters from '@/app/components/listings/ListingsWithFilters';
-import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
+import { getServiceBySlug, getServices, getServiceLinks, getListingsByServiceSlug } from '@/app/lib/database';
+import { getSiteUrl } from '@/app/lib/site';
+import { ranked } from '@/app/lib/rank';
+import { cityStats, plural } from '@/app/lib/directory';
+import JsonLd, { breadcrumbList, itemList } from '@/app/components/JsonLd';
+import ListingCard from '@/app/components/bd/ListingCard';
+import LeadForm from '@/app/components/bd/LeadForm';
 
-export const dynamicParams = true;
+export const dynamicParams = false;
 export const revalidate = false;
-
-interface PageProps {
-  params: Promise<{ slug: string }>;
-}
+interface PageProps { params: Promise<{ slug: string }> }
 
 export async function generateStaticParams() {
-  const services = await getServices();
-  return services.map((s) => ({ slug: s.slug }));
+  return (await getServices()).map((s) => ({ slug: s.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-  const { slug } = await params;
-  const service = await getServiceBySlug(slug);
-  if (!service) return { title: 'Service Not Found' };
-  return {
-    title: service.seoTitle,
-    description: service.seoDescription,
-    alternates: { canonical: `/services/${service.slug}` },
-    openGraph: { title: service.h1Title, description: service.seoDescription },
-  };
+  const service = await getServiceBySlug((await params).slug);
+  if (!service) return { title: 'Service not found' };
+  return { title: service.seoTitle, description: service.seoDescription, alternates: { canonical: `/services/${service.slug}` }, openGraph: { title: service.h1Title, description: service.seoDescription } };
 }
 
 export default async function ServicePage({ params }: PageProps) {
-  const { slug } = await params;
-  const service = await getServiceBySlug(slug);
+  const service = await getServiceBySlug((await params).slug);
   if (!service) notFound();
+  const [raw, links, services, siteUrl] = await Promise.all([getListingsByServiceSlug(service.slug, 500), getServiceLinks({ service: service.slug }), getServices(), getSiteUrl()]);
+  const list = ranked(raw);
+  const s = cityStats(list);
 
-  const basicInfo = await getBasicInfo();
-  const [listings, links, services] = await Promise.all([
-    getListingsByServiceSlug(service.slug, 500),
-    getServiceLinks({ service: service.slug }),
-    getServices(),
-  ]);
-  const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
-  const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
-  const siteUrl = await getSiteUrl();
-
-  // group this service's keyword pages by city; statewide rows (no city) come first
   const groups = new Map<string, { name: string; citySlug: string | null; items: typeof links }>();
   for (const l of links) {
     const key = l.citySlug || 'california';
@@ -53,89 +37,56 @@ export default async function ServicePage({ params }: PageProps) {
     g.items.push(l);
     groups.set(key, g);
   }
-  const cityGroups = [...groups.values()].sort((a, b) => Number(!!a.citySlug) - Number(!!b.citySlug));
+  const cityGroups = [...groups.values()].sort((a, b) => Number(!!a.citySlug) - Number(!!b.citySlug) || a.name.localeCompare(b.name));
 
   return (
-    <div className="min-h-screen bg-white">
-      <JsonLd data={breadcrumbList([
-        { name: 'Home', url: `${siteUrl}/` },
-        { name: 'Services', url: `${siteUrl}/services` },
-        { name: service.name, url: `${siteUrl}/services/${service.slug}` },
-      ])} />
-      <JsonLd data={itemList(service.h1Title, listings.slice(0, 25).map((l) => `${siteUrl}/dentist/${l.slug}`))} />
-
-      <section className="relative pt-[112px] pb-14 overflow-hidden" style={{ background: `linear-gradient(135deg, ${primaryColor}, ${primaryColor}cc 60%, ${secondaryColor}cc)` }}>
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl">
-            <p className="inline-block px-3 py-1 rounded-full text-xs font-bold text-white/90 border border-white/30 mb-4">Dental Service</p>
-            <h1 className="text-3xl md:text-5xl font-extrabold text-white mb-3">{service.h1Title}</h1>
-            <p className="text-lg text-white/90 max-w-2xl">{service.introText}</p>
+    <div className="bd bd-page">
+      <JsonLd data={breadcrumbList([{ name: 'Home', url: `${siteUrl}/` }, { name: 'Services', url: `${siteUrl}/services` }, { name: service.name, url: `${siteUrl}/services/${service.slug}` }])} />
+      <JsonLd data={itemList(service.h1Title, list.slice(0, 25).map((l) => `${siteUrl}/dentist/${l.slug}`))} />
+      <div className="w">
+        <div className="crumb"><Link href="/">Home</Link> / <Link href="/services">Services</Link> / {service.name}</div>
+        <h1>{service.h1Title}</h1>
+        <p className="lede">{service.introText}</p>
+        {s.n > 0 && (
+          <div className="chips">
+            <div className="chip"><b>{s.n}</b><span>{plural(s.n, 'Practice', 'Practices')}</span></div>
+            <div className="chip"><b>{s.avg.toFixed(1)}</b><span>Avg Google rating</span></div>
+            <div className="chip"><b>{s.top45}</b><span>Rated 4.5+</span></div>
+            <div className="chip"><b>{s.total.toLocaleString('en-US')}</b><span>Google reviews</span></div>
           </div>
-        </div>
-      </section>
-
-      <section className="py-12">
-        <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <nav className="mb-8 text-sm">
-              <ol className="flex items-center gap-2 text-gray-600">
-                <li><Link href="/" className="hover:text-black">Home</Link></li>
-                <li>/</li>
-                <li><Link href="/services" className="hover:text-black">Services</Link></li>
-                <li>/</li>
-                <li className="text-black font-medium">{service.name}</li>
-              </ol>
-            </nav>
-
-            {cityGroups.length > 0 && (
-              <div className="mb-14">
-                <h2 className="text-2xl font-bold text-black mb-6">{service.name} by City</h2>
-                <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-                  {cityGroups.map((g) => (
-                    <div key={g.citySlug || 'california'} className="rounded-xl border border-gray-200 p-5">
-                      <h3 className="text-lg font-semibold text-black mb-3">
-                        {g.citySlug ? <Link href={`/cities/${g.citySlug}`} className="hover:underline">{g.name}</Link> : 'All of California'}
-                      </h3>
-                      <ul className="space-y-2">
-                        {g.items.map((l) => (
-                          <li key={l.slug}>
-                            <Link href={`/${l.slug}`} className="text-sm hover:underline" style={{ color: primaryColor }}>
-                              {l.name}
-                            </Link>
-                            {l.listingCount > 0 && <span className="text-sm text-gray-400"> ({l.listingCount})</span>}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            <h2 className="text-2xl font-bold text-black mb-6">{service.name} Dentists in California</h2>
-            {listings.length > 0 ? (
-              <ListingsWithFilters listings={listings} primaryColor={primaryColor} cityName="California" />
+        )}
+        <div className="grid">
+          <main>
+            {s.n > 0 ? (
+              <>
+                <h2>Top-ranked practices for {service.name.toLowerCase()}</h2>
+                {list.slice(0, 50).map((l, i) => <ListingCard key={l.slug} l={l} rank={i + 1} eager={i < 3} showCity />)}
+              </>
             ) : (
-              <div className="bg-gray-50 rounded-xl p-12 text-center">
-                <h2 className="text-xl font-semibold text-black mb-2">We&apos;re Expanding Coverage for {service.name}</h2>
-                <p className="text-gray-600">No practices are listed for {service.name.toLowerCase()} yet. Try a city page or another service below.</p>
+              <div className="box">
+                <h2>Practices for {service.name.toLowerCase()} are coming soon</h2>
+                <p>No practices are listed for this service yet. Try a city page or another service below.</p>
               </div>
             )}
-
-            <div className="mt-16">
-              <h2 className="text-2xl font-bold text-black mb-6">Other Dental Services</h2>
-              <div className="flex flex-wrap gap-3">
-                {services.filter((s) => s.slug !== service.slug).map((s) => (
-                  <Link key={s.slug} href={`/services/${s.slug}`} className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
-                    {s.name}
-                    {s.listingCount > 0 && <span className="text-gray-400"> ({s.listingCount})</span>}
-                  </Link>
+            {cityGroups.length > 0 && (
+              <div className="box">
+                <h2>{service.name} by city</h2>
+                {cityGroups.map((g) => (
+                  <div key={g.citySlug || 'california'}>
+                    <h3>{g.citySlug ? <Link href={`/cities/${g.citySlug}`}>{g.name}</Link> : 'All of California'}</h3>
+                    <div className="links">{g.items.map((l) => <Link key={l.slug} href={`/${l.slug}`}>{l.name}{l.listingCount > 0 ? ` (${l.listingCount})` : ''}</Link>)}</div>
+                  </div>
                 ))}
               </div>
+            )}
+            <div className="box">
+              <h2>Other dental services</h2>
+              <div className="links">{services.filter((x) => x.slug !== service.slug).map((x) => <Link key={x.slug} href={`/services/${x.slug}`}>{x.name}</Link>)}</div>
             </div>
-          </div>
+          </main>
+          <aside><LeadForm citySlug="california" cityName="California" count={Math.max(s.n, 3)} /></aside>
         </div>
-      </section>
+      </div>
     </div>
   );
 }

@@ -1,0 +1,31 @@
+{
+  "position": 10,
+  "title": "Dentistry For Children",
+  "address": "9045 Bruceville Rd Ste 180, Elk Grove, CA 95758",
+  "latitude": 38.4292733,
+  "longitude": -121.41692789999999,
+  "rating": 3.3,
+  "ratingCount": 7,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Orthodontist",
+    "Pediatric dentist"
+  ],
+  "phoneNumber": "(916) 683-7336",
+  "openingHours": {
+    "Monday": "6:30 AM–3:30 PM",
+    "Tuesday": "6:30 AM–3:30 PM",
+    "Wednesday": "6:30 AM–3:30 PM",
+    "Thursday": "6:30 AM–3:30 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcbDTYmnvkFZeNEFfsCErv-jtqnlXMIrwwdevtY7IHPXMuJiNmptVPqqdAu7fntPdPUdWVP7ymjRBWMpmhJifhOxJHt-0naKcILsP7vP_GhWWjTqX-DWJ1ICJxE9eHcW5zqYJDrxA",
+  "cid": "3807997469637087887",
+  "fid": "0x809ac645d826bacb:0x34d8b985e34e128f",
+  "placeId": "ChIJy7om2EXGmoARjxJO44W52DQ"
+}

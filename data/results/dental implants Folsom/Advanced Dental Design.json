@@ -1,0 +1,28 @@
+{
+  "position": 12,
+  "title": "Advanced Dental Design",
+  "address": "6865, 750 Oak Ave Pkwy Ste 150, Folsom, CA 95630",
+  "latitude": 38.6656903,
+  "longitude": -121.1364674,
+  "rating": 5,
+  "ratingCount": 36,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "http://advancedentaldesign.com/",
+  "phoneNumber": "(916) 984-8100",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqQY9z-JPFXim0qgKZ2gX4-gPhhAlVkdrpcrku742h2P6siy0Nlu7Lt8KjauhzhCeHhmhk3_v3V58ODfhxY9YFBAF4szMgJG4o444pfGytYVZwpCMNvxx7njvtWfoalThu4L0",
+  "cid": "14006963899867738313",
+  "fid": "0x809ae45b2fc1c573:0xc262bb74715630c9",
+  "placeId": "ChIJc8XBL1vkmoARyTBWcXS7YsI"
+}

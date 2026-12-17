@@ -1,0 +1,28 @@
+{
+  "position": 18,
+  "title": "Benjamin Radlein, DDS",
+  "address": "7915 Laguna Blvd #150, Elk Grove, CA 95758",
+  "latitude": 38.4225852,
+  "longitude": -121.41013679999999,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Emergency dental service"
+  ],
+  "website": "https://www.lagunavistadental.com/provider/benjamin-radlein-dds",
+  "phoneNumber": "(916) 269-6085",
+  "openingHours": {
+    "Monday": "8 AM–4:30 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=qRZwfg2VzEHe6I6UFxckiQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=332.7997&pitch=0&thumbfov=100",
+  "cid": "9270717673246027941",
+  "fid": "0x809ac7640e05b809:0x80a8349afec3f0a5",
+  "placeId": "ChIJCbgFDmTHmoARpfDD_po0qIA"
+}

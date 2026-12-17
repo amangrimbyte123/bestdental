@@ -1,0 +1,32 @@
+{
+  "position": 6,
+  "title": "Oshetski Orthodontics",
+  "address": "9327 Laguna Springs Dr #100, Elk Grove, CA 95758",
+  "latitude": 38.4195023,
+  "longitude": -121.3962964,
+  "rating": 5,
+  "ratingCount": 309,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist"
+  ],
+  "website": "http://www.oshetski.com/",
+  "phoneNumber": "(916) 684-0520",
+  "openingHours": {
+    "Monday": "7:30 AM–5 PM",
+    "Tuesday": "7:30 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–1 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.oshetski.com/appointment-request",
+    "https://edgebooking.ortho2.com/search?catalog=8617b0c4-ab5d-407e-8adb-9003756685c4&code=comnvt"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEUOmad5nJvYM6v7cGh93lRMfHLDPlEHqH8dng7mLBm7AGarNwlovjdkpM39fEAWUqutdcHPE8kICeWHtl4T-0J7-f2H2h5iNwUY5bsLXr2dKxyGQsU8WG_6T7yug82I1ay9P8",
+  "cid": "10650151750148497472",
+  "fid": "0x809ac705d2686113:0x93ccf096ff9b2040",
+  "placeId": "ChIJE2Fo0gXHmoARQCCb_5bwzJM"
+}

@@ -1,25 +1,18 @@
-import { getCityBySlug, getCities, getBasicInfo, getListingsByCityId, getServices, getServiceLinks } from '@/app/lib/database';
+import { getCityBySlug, getCities, getCitiesByStateSlug, getServiceLinks } from '@/app/lib/database';
 import { getSiteUrl } from '@/app/lib/site';
+import { rankedCity, cityStats, plural, stateCode, digits, opensSaturday, hoursOf, typeList, domainOf } from '@/app/lib/directory';
 import JsonLd, { breadcrumbList, itemList } from '@/app/components/JsonLd';
+import LeadForm from '@/app/components/bd/LeadForm';
+import ElkGroveHub from '@/app/components/bd/ElkGroveHub';
+import { EG_CITY } from '@/app/lib/elkgrove';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import CityHero from '@/app/components/cities/CityHero';
-import Breadcrumb from '@/app/components/cities/Breadcrumb';
-import CityAbout from '@/app/components/cities/CityAbout';
-import CityStats from '@/app/components/cities/CityStats';
-import CityListings from '@/app/components/cities/CityListings';
-import CityWhyChoose from '@/app/components/cities/CityWhyChoose';
-import CityFAQ from '@/app/components/cities/CityFAQ';
-import CityCTA from '@/app/components/cities/CityCTA';
-import CityServices from '@/app/components/cities/CityServices';
 
-export const dynamicParams = true;
+export const dynamicParams = false;
 export const revalidate = false;
 
-interface PageProps {
-  params: Promise<{ slug: string }>;
-}
+interface PageProps { params: Promise<{ slug: string }> }
 
 export async function generateStaticParams() {
   const cities = await getCities(5000);
@@ -29,7 +22,7 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const city = await getCityBySlug(slug);
-  if (!city) return { title: 'City Not Found' };
+  if (!city) return { title: 'City not found' };
   return {
     title: city.seoTitle,
     description: city.seoDescription,
@@ -38,50 +31,123 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   };
 }
 
+const satPhrase = (sat: number, n: number) =>
+  sat === 0 ? 'none lists Saturday hours' : sat === n && n > 1 ? 'all list Saturday hours' : `${sat} ${sat === 1 ? 'lists' : 'list'} Saturday hours`;
+
 export default async function CityPage({ params }: PageProps) {
   const { slug } = await params;
   const city = await getCityBySlug(slug);
   if (!city) notFound();
+  if (slug === EG_CITY) return ElkGroveHub({ page: 1 });
 
-  const basicInfo = await getBasicInfo();
-  // the larger metros carry 100+ practices; match the keyword
-  // pages so the list never shows fewer than the count in the city header.
-  const listings = await getListingsByCityId(city.slug, 500);
-  const [services, serviceLinks] = await Promise.all([getServices(), getServiceLinks({ citySlug: city.slug })]);
-  const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
-  const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
+  const list = await rankedCity(city.slug);
   const siteUrl = await getSiteUrl();
+  const st = stateCode(city.stateSlug, city.state);
+  const s = cityStats(list);
+  const serviceLinks = (await getServiceLinks({ citySlug: city.slug })).slice(0, 30);
+  const nearby = s.n === 0 ? (await getCitiesByStateSlug(city.stateSlug)).filter((c) => c.listingCount > 0 && c.slug !== city.slug).slice(0, 8) : [];
+  const top = list[0];
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="bd bd-page">
       <JsonLd data={breadcrumbList([
         { name: 'Home', url: `${siteUrl}/` },
         { name: 'Cities', url: `${siteUrl}/cities` },
         { name: city.name, url: `${siteUrl}/cities/${city.slug}` },
       ])} />
-      <JsonLd data={itemList(city.h1Title, listings.slice(0, 25).map((l) => `${siteUrl}/dentist/${l.slug}`))} />
+      {s.n > 0 && <JsonLd data={itemList(city.h1Title, list.slice(0, 25).map((l) => `${siteUrl}/dentist/${l.slug}`))} />}
+      <div className="w">
+        <div className="crumb"><Link href="/">Home</Link> / <Link href="/cities">Cities</Link> / {city.name}</div>
 
-      <CityHero city={city} primaryColor={primaryColor} />
-
-      <section className="py-14">
-        <div className="container mx-auto px-4">
-          <div className="max-w-6xl mx-auto">
-            <Breadcrumb city={city} />
-            <CityAbout city={city} />
-            <CityListings listings={listings} city={city} primaryColor={primaryColor} />
-            <CityServices city={city} services={services} links={serviceLinks} primaryColor={primaryColor} />
-            <CityStats city={city} listings={listings} primaryColor={primaryColor} secondaryColor={secondaryColor} />
-            <div className="my-12">
-              <Link href="/cities" className="text-sm font-semibold hover:underline" style={{ color: primaryColor }}>
-                ← All cities
-              </Link>
+        {s.n === 0 ? (
+          <>
+            <h1>Dentists in {city.name}, {st}</h1>
+            <p className="lede">We are adding dental practices in {city.name}. Browse a nearby city or a treatment page in the meantime.</p>
+            {nearby.length > 0 && (
+              <div className="box">
+                <h2>Nearby cities with listings</h2>
+                <div className="links">{nearby.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name} ({c.listingCount})</Link>)}</div>
+              </div>
+            )}
+          </>
+        ) : (
+          <>
+            <h1>Dentists in {city.name}, {st}: {s.n} {plural(s.n, 'practice', 'practices')}, reviews and hours</h1>
+            <p className="lede">
+              {s.n === 1
+                ? `${city.name} has 1 dental practice in our directory. It holds ${s.avg.toFixed(1)} stars across ${s.total.toLocaleString('en-US')} Google reviews.`
+                : `${s.n} dental practices in ${city.name}. The average practice holds ${s.avg.toFixed(1)} stars across ${s.total.toLocaleString('en-US')} Google reviews; ${s.top45} ${plural(s.top45, 'is', 'are')} rated 4.5 or higher and ${satPhrase(s.sat, s.n)}. Ranked by rating, adjusted for review count.`}
+            </p>
+            <div className="chips">
+              <div className="chip"><b>{s.n}</b><span>{plural(s.n, 'Practice', 'Practices')}</span></div>
+              <div className="chip"><b>{s.avg.toFixed(1)}</b><span>Avg Google rating</span></div>
+              <div className="chip"><b>{s.top45}</b><span>Rated 4.5+</span></div>
+              <div className="chip"><b>{s.sat}</b><span>Open Saturdays</span></div>
+              <div className="chip"><b>{s.total.toLocaleString('en-US')}</b><span>Google reviews</span></div>
             </div>
-            <CityWhyChoose city={city} primaryColor={primaryColor} />
-            <CityFAQ city={city} primaryColor={primaryColor} />
-            <CityCTA secondaryColor={secondaryColor} />
-          </div>
-        </div>
-      </section>
+            <a className="btn" href="#match">Get matched with a dentist</a>{' '}
+            {top?.phone && <a className="btn o" href={`tel:${digits(top.phone)}`}>Call top-rated: {top.title}</a>}
+
+            <div className="grid">
+              <main>
+                <h2>Top-ranked {city.name} dentists</h2>
+                {list.slice(0, 100).map((l, i) => {
+                  const h = hoursOf(l);
+                  return (
+                    <div className="card" key={l.slug}>
+                      <Link href={`/dentist/${l.slug}`}>
+                        {l.thumbnail ? /* eslint-disable-next-line @next/next/no-img-element */ <img className="ph" src={l.thumbnail} alt={`${l.title} exterior`} loading={i < 3 ? 'eager' : 'lazy'} width={150} height={110} /> : <div className="ph" />}
+                      </Link>
+                      <div>
+                        <span className="rank">#{i + 1}</span>
+                        <h3><Link href={`/dentist/${l.slug}`}>{l.title}</Link></h3>
+                        {l.rating ? <span className="rt">{l.rating.toFixed(1)} ★ <small>({(l.ratingCount || 0).toLocaleString('en-US')} Google reviews)</small></span> : null}
+                        <div className="kv"><b>{(l.address || '').split(',')[0]}</b>{l.phone ? ` · ${l.phone}` : ''}</div>
+                        {h && <div className="kv">{h[0][0]}: <b>{h[0][1]}</b> · {opensSaturday(l) ? 'Open Saturday' : 'Closed Saturday'}</div>}
+                        <div>{typeList(l).slice(0, 4).map((t) => <span className="tag" key={t}>{t}</span>)}</div>
+                        <div className="act">{l.phone && <a href={`tel:${digits(l.phone)}`}>Call</a>}<Link href={`/dentist/${l.slug}`}>Reviews, hours &amp; details</Link></div>
+                      </div>
+                    </div>
+                  );
+                })}
+
+                {s.n > 1 && (
+                  <div className="box">
+                    <h2>Compare the top {Math.min(8, s.n)}</h2>
+                    <table>
+                      <thead><tr><th>Practice</th><th>Rating</th><th>Reviews</th><th>Saturday</th><th>Website</th></tr></thead>
+                      <tbody>
+                        {list.slice(0, 8).map((l, i) => (
+                          <tr key={l.slug}>
+                            <td>{i + 1}. <Link href={`/dentist/${l.slug}`}>{l.title}</Link></td>
+                            <td>{l.rating ? l.rating.toFixed(1) : ''}</td>
+                            <td>{(l.ratingCount || 0).toLocaleString('en-US')}</td>
+                            <td>{opensSaturday(l) ? 'Yes' : 'No'}</td>
+                            <td>{domainOf(l.website)}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+
+                {serviceLinks.length > 0 && (
+                  <div className="box">
+                    <h2>Dental services in {city.name}</h2>
+                    <div className="links">{serviceLinks.map((x) => <Link key={x.slug} href={`/${x.slug}`}>{x.name}</Link>)}</div>
+                  </div>
+                )}
+
+                <div className="claimbar">
+                  <div><b>Run a practice in {city.name}?</b><br /><span style={{ fontSize: 14 }}>Owners and licensed dentists can confirm their details here, free.</span></div>
+                  <Link className="btn o" href="/update-listing">Update your listing</Link>
+                </div>
+              </main>
+              <aside><LeadForm citySlug={city.slug} cityName={city.name} count={s.n} /></aside>
+            </div>
+          </>
+        )}
+      </div>
     </div>
   );
 }

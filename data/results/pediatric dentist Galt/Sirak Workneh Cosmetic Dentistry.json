@@ -1,0 +1,28 @@
+{
+  "position": 10,
+  "title": "Sirak Workneh Cosmetic Dentistry",
+  "address": "430 Pine St, Galt, CA 95632",
+  "latitude": 38.2520223,
+  "longitude": -121.29437879999999,
+  "rating": 4.6,
+  "ratingCount": 10,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "phoneNumber": "(209) 744-9917",
+  "openingHours": {
+    "Monday": "9 AM–1 PM",
+    "Tuesday": "9 AM–1 PM",
+    "Wednesday": "9 AM–6 PM",
+    "Thursday": "9 AM–1 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=lzHybiDId41H5OXWWk-cMA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=220.93475&pitch=1.3451189&thumbfov=100",
+  "cid": "12362513218119595526",
+  "fid": "0x809aa2c4fe047485:0xab907845c116f606",
+  "placeId": "ChIJhXQE_sSimoARBvYWwUV4kKs"
+}

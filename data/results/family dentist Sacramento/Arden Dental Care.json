@@ -1,0 +1,30 @@
+{
+  "position": 15,
+  "title": "Arden Dental Care",
+  "address": "1832 Avondale Ave #1, Sacramento, CA 95825",
+  "latitude": 38.5976457,
+  "longitude": -121.3949509,
+  "rating": 4.9,
+  "ratingCount": 178,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Teeth whitening service"
+  ],
+  "website": "http://www.ardendentalcare.com/",
+  "phoneNumber": "(916) 481-2001",
+  "openingHours": {
+    "Monday": "7:30 AM–4:30 PM",
+    "Tuesday": "7:30 AM–4:30 PM",
+    "Wednesday": "7:30 AM–4:30 PM",
+    "Thursday": "7:30 AM–4:30 PM",
+    "Friday": "9 AM–2 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJmOfC4JVyQZQMLwAOBKt2RBF1jTEY4KXK7Hfc95mx7L_4CA2oIkI7WieKA_1lA6wa5JwkpjqrIoH-LHl1mgl5vPS3zzkOXHrmc5Yt_qzkERhg9ptA3jbftElHK7XSmh2lmqqnXQ",
+  "cid": "9002022574484792996",
+  "fid": "0x809adbca31bd19ab:0x7ced9bd63436a6a4",
+  "placeId": "ChIJqxm9McrbmoARpKY2NNab7Xw"
+}

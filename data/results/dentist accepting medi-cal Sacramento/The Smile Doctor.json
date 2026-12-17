@@ -1,0 +1,40 @@
+{
+  "position": 1,
+  "title": "The Smile Doctor",
+  "address": "3000 L St #104, Sacramento, CA 95816",
+  "latitude": 38.5706371,
+  "longitude": -121.4673201,
+  "rating": 4.8,
+  "ratingCount": 397,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental implants periodontist",
+    "Denture care center",
+    "Emergency dental service",
+    "Sleep clinic",
+    "Teeth whitening service"
+  ],
+  "website": "https://dentistinsacramento.com/",
+  "phoneNumber": "(916) 426-9512",
+  "openingHours": {
+    "Monday": "10 AM–7 PM",
+    "Tuesday": "10 AM–7 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://dentistinsacramento.com/book-my-appointment/",
+    "https://nexhealth.info/book/appt/inna-shturman-dds?lid=115977&rwg_token=ALcMQYbk4e0Qkorbh-KKafm_1Xvz-8CWHs-Fx2g6zsQYEdjqpGvLaEKuAJCjiXPvqNf839cSrTq7VGcttEhxgUh3GDKl4fEezQ%3D%3D",
+    "https://www.zocdoc.com/practice/the-smile-doctor-180660?LocIdent=413941&utm_source=reservewithgoogle&utm_medium=seosynd&utm_campaign=hai&entity_id=pt_JQ8mk17k_k6q4ds4uihZXA-lo_KOxHCwFS3UqaQZNiAYcGSQ-entity&rwg_token=ALcMQYaj2q5twhNkUpYsIJqOMvLX0SsrNaOgo1Qjj4rpqkYV_ZgvuOKN_1DBfXMl2AzJVkdPd6XyjKufffdPQnbOk2zuMDCqdQ%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLclHnQSqYD4bPnOlhbwUegbnKJYQidh_hvMtCxI0gG8NodOJOBwDLfsqvQUHOPd0arpNM-WuPc2LsMdLrd-oYMKDfU-6rk14gV84_Dcn27qDclChYQItS-AS0RMPN5ZbAMkDWvlUA",
+  "cid": "918702217907858562",
+  "fid": "0x809ad094c3f9ae2b:0xcbfe2ccb8c2ec82",
+  "placeId": "ChIJK675w5TQmoARguzCuMzivww"
+}

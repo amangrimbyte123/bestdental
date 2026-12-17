@@ -1,0 +1,39 @@
+{
+  "position": 20,
+  "title": "Smile Time Dental",
+  "address": "2260 E Bidwell St Ste 110, Folsom, CA 95630",
+  "latitude": 38.668365,
+  "longitude": -121.143076,
+  "rating": 4.3,
+  "ratingCount": 537,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental implants periodontist",
+    "Emergency dental service",
+    "Orthodontist",
+    "Periodontist",
+    "Teeth whitening service"
+  ],
+  "website": "https://smiletimedental.com/folsom-dentist/",
+  "phoneNumber": "(916) 984-4224",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://myhhub.com/auth?company=smiletimedental"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3GrZmO5UXA7uAEsvA_iAkNHMZvqAYdRBRdgE1FDcLq3ZIqnyrSR87ur6ly12D-MisnWaLvbyV-CiQMfjGSXK1y37nDt5lNWkB5uodWgT8KnWjyvAuXPgF65wGio_x52IDNsrCjQ",
+  "cid": "6025873999705377678",
+  "fid": "0x809ae43fc804c8d3:0x53a03479edb38b8e",
+  "placeId": "ChIJ08gEyD_kmoARjouz7Xk0oFM"
+}

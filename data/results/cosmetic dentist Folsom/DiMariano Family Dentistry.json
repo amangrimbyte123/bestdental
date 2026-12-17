@@ -1,0 +1,35 @@
+{
+  "position": 16,
+  "title": "DiMariano Family Dentistry",
+  "address": "2370 E Bidwell St Ste 110, Folsom, CA 95630",
+  "latitude": 38.6656646,
+  "longitude": -121.13956449999999,
+  "rating": 5,
+  "ratingCount": 154,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Orthodontist",
+    "Pediatric dentist",
+    "Teeth whitening service"
+  ],
+  "website": "http://www.myfolsomdentist.com/",
+  "phoneNumber": "(916) 983-6655",
+  "openingHours": {
+    "Monday": "8:30 AM–4:30 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "8 AM–4 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://flexbook.me/folsomdds?rwg_token=ALcMQYZM9mOMgHXth594OnNnhhTjketefUYVRJ5LwVDwzSQ_Cbl2SYcme696i6AjQYl35C69g36WKBoeRP71crsHdjvzvUmQuw%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLewb-x3EsJgFfvu2ER7Ft9qK8ppNR_hreGjqhrCl0UHFuRxJmEwvS0E90SUYpEErLvSZHUYCAB5X6qPagEjVM8T6Dbinb2tQ0cFBUDf8uc-7MmpzTOb9MYabSNuP6uS4uJ9flw",
+  "cid": "4822857495189488421",
+  "fid": "0x809ae4172c7618ad:0x42ee3b56db198325",
+  "placeId": "ChIJrRh2LBfkmoARJYMZ21Y77kI"
+}

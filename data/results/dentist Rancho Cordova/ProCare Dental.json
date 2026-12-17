@@ -1,0 +1,32 @@
+{
+  "position": 1,
+  "title": "ProCare Dental",
+  "address": "11050 Coloma Rd Ste 17, Rancho Cordova, CA 95670",
+  "latitude": 38.616777,
+  "longitude": -121.27409399999999,
+  "rating": 3.7,
+  "ratingCount": 63,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Dental clinic"
+  ],
+  "website": "https://pro-care-dental.com/",
+  "phoneNumber": "(916) 635-9800",
+  "openingHours": {
+    "Monday": "8 AM–12:30 PM, 1:30–4 PM",
+    "Tuesday": "8 AM–12:30 PM, 1:30–4 PM",
+    "Wednesday": "8 AM–12:30 PM, 1:30–4 PM",
+    "Thursday": "8 AM–12:30 PM, 1:30–4 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://pro-care-dental.com?rwg_token=ALcMQYZN0OEf2X6Ptqa_AUIf9aSaLKquhc-pEo9CRBe7_-qKZ1KTr6UeNCwCrsQsCfodcIh-anRG1sYLjnY1t5dZOXMWHWzhqw%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbEZ8Hqoo5OrA8QV6WXFjr6wAhByCqiQyMt-YJ5syOLNDcvXe9J-_nOSUy8_P91LXC-BN1rVyLLYAxb9Uuke0oLXzMORQhPn3_pYnucth48jG5HcFKFZQIJHX19N7XjWbmF5FZCg",
+  "cid": "6475217371060938861",
+  "fid": "0x809add9cacb398c9:0x59dc97e44d86a86d",
+  "placeId": "ChIJyZizrJzdmoARbaiGTeSX3Fk"
+}

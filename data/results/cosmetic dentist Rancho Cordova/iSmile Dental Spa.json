@@ -1,0 +1,33 @@
+{
+  "position": 18,
+  "title": "iSmile Dental Spa",
+  "address": "6227 Fair Oaks Blvd, Carmichael, CA 95608",
+  "latitude": 38.6143003,
+  "longitude": -121.329059,
+  "rating": 4.8,
+  "ratingCount": 173,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Orthodontist"
+  ],
+  "website": "https://www.ismiledentalspa.com/",
+  "phoneNumber": "(916) 241-4191",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "9 AM–6 PM",
+    "Thursday": "9 AM–6 PM",
+    "Friday": "9 AM–2 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.ismiledentalspa.com/contact/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd3ptCdJydJxcPiprcBtRyUyX5XHZn79p87fke65ilWH4c7YYT3Z71aUu5FP4TvDNNw3h-h9rc6BgM4aiIp_xPRvjrI1lW45HENEmvNBPTA2O6OVrc69aeNgJFTPwPyBLGFj5qc6w",
+  "cid": "16224024609391985613",
+  "fid": "0x809adc40659dc5ab:0xe127506c760143cd",
+  "placeId": "ChIJq8WdZUDcmoARzUMBdmxQJ-E"
+}

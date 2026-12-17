@@ -1,0 +1,27 @@
+{
+  "position": 2,
+  "title": "Snyder James M DDS",
+  "address": "2001 Zinfandel Dr # A5, Rancho Cordova, CA 95670",
+  "latitude": 38.611773,
+  "longitude": -121.2715236,
+  "rating": 5,
+  "ratingCount": 20,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "phoneNumber": "(916) 638-5050",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcjkkQpcRX9fg62N4ZD68IHt6A6wi6yGLnE5DYUGOGF9bn85WRzCJ2me0JAL2NePJhhTrYoVObfq2PoGEhF_JgAOjHhLLObSbbIVM7YnL8eFhV-ZBXbVTqZgbIppEpx6IlU9LZb",
+  "cid": "14514306092145412220",
+  "fid": "0x809add785e9f85db:0xc96d2c7d9f9d887c",
+  "placeId": "ChIJ24WfXnjdmoARfIidn30sbck"
+}

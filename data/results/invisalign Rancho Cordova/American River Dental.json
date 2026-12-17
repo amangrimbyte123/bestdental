@@ -1,0 +1,36 @@
+{
+  "position": 4,
+  "title": "American River Dental",
+  "address": "10350 Coloma Rd, Rancho Cordova, CA 95670",
+  "latitude": 38.5958928,
+  "longitude": -121.30451099999999,
+  "rating": 4.9,
+  "ratingCount": 737,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist",
+    "Dental implants periodontist",
+    "Oral surgeon",
+    "Dentist",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.americanriverdental.com/",
+  "phoneNumber": "(916) 226-4604",
+  "openingHours": {
+    "Monday": "7 AM–5 PM",
+    "Tuesday": "7 AM–5 PM",
+    "Wednesday": "7 AM–5 PM",
+    "Thursday": "7 AM–5 PM",
+    "Friday": "7 AM–2 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://book.modento.io/american-river-dental/patient-details",
+    "https://americanriverdental.com/book-my-appointment/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCazZdZv3Nbv1rDZP6tZ4jDEZrU6KJDFYNG4dPo0pIsqAXtWwoVColOEMj9Q75RSHXaM1uRo1zImAu14R5T-fpjfAhJF7dkqWSq9czcV6RJlhJB_DK-BdTwFtcwwYghjmOdiYU",
+  "cid": "294587468538019117",
+  "fid": "0x809add030e602b87:0x41695bde97d7d2d",
+  "placeId": "ChIJhytgDgPdmoARLX196b2VFgQ"
+}

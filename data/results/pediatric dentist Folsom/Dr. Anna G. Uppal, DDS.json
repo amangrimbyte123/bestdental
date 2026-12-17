@@ -1,0 +1,35 @@
+{
+  "position": 12,
+  "title": "Dr. Anna G. Uppal, DDS",
+  "address": "1568 Creekside Dr #101, Folsom, CA 95630",
+  "latitude": 38.666967899999996,
+  "longitude": -121.15028459999999,
+  "rating": 5,
+  "ratingCount": 67,
+  "type": "Pediatric dentist",
+  "types": [
+    "Pediatric dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental implants periodontist",
+    "Orthodontist",
+    "Dentist",
+    "Prosthodontist",
+    "Teeth whitening service"
+  ],
+  "phoneNumber": "(916) 983-1999",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=t-GdImqemwBXucLF_mxyEQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=309.00665&pitch=0&thumbfov=100",
+  "cid": "10622533952367577671",
+  "fid": "0x809ae43fc89e774d:0x936ad2595d654a47",
+  "placeId": "ChIJTXeeyD_kmoARR0plXVnSapM"
+}

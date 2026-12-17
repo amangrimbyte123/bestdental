@@ -1,0 +1,30 @@
+{
+  "position": 11,
+  "title": "Arden Oaks Dental Care",
+  "address": "1741 Professional Dr, Sacramento, CA 95825",
+  "latitude": 38.5974899,
+  "longitude": -121.3872954,
+  "rating": 4.8,
+  "ratingCount": 604,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Orthodontist"
+  ],
+  "website": "http://www.ardenoaksdentalcare.com/",
+  "phoneNumber": "(916) 485-5539",
+  "openingHours": {
+    "Monday": "7 AM–4 PM",
+    "Tuesday": "7 AM–5 PM",
+    "Wednesday": "7 AM–5 PM",
+    "Thursday": "7 AM–5 PM",
+    "Friday": "7 AM–3:30 PM",
+    "Saturday": "7 AM–3:30 PM",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdYdgAmshEV24yDDyuDG58lDEdHspL941h39Ytv0QOeA2lDicq9diepPPB4NwEl8QD3752vGZFTrLuG2Rt6HPiFQ13rVpH1f4TZS-M8YBOvpw8wT75RE9GHv3jDmtm5Hy0x_w",
+  "cid": "7177782534603505189",
+  "fid": "0x809adbb80c99c645:0x639c9b2f8a0b7e25",
+  "placeId": "ChIJRcaZDLjbmoARJX4Lii-bnGM"
+}

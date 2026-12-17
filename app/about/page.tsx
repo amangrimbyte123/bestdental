@@ -1,91 +1,40 @@
-import { getBasicInfo, getStats } from '../lib/database';
 import Link from 'next/link';
-import Image from 'next/image';
 import type { Metadata } from 'next';
+import { computeStats } from '../lib/stats';
 
 export const revalidate = false;
-
-export async function generateMetadata(): Promise<Metadata> {
-  const basicInfo = await getBasicInfo();
-  return {
-    title: `About | ${basicInfo?.siteName || 'Best Dental'}`,
-    description: 'Best Dental is a free directory of dental practices across California — reviews, hours and services in one place.',
-    alternates: { canonical: '/about' },
-  };
-}
+export const metadata: Metadata = {
+  title: 'About | Best Dental',
+  description: 'Best Dental is a free directory of dental practices across California: reviews, hours and services in one place.',
+  alternates: { canonical: '/about' },
+};
 
 export default async function AboutPage() {
-  const [basicInfo, stats] = await Promise.all([getBasicInfo(), getStats()]);
-  const siteName = basicInfo?.siteName || 'Best Dental';
-  const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
-  const secondaryColor = basicInfo?.secondaryColor || '#F4A259';
-  const aboutImage = basicInfo?.aboutImage || basicInfo?.bannerImage || '';
-
-  const statCards = [
-    { number: Number(stats.listingCount || 0).toLocaleString(), label: 'Dental Practices' },
-    { number: Number(stats.cityCount || 0).toLocaleString(), label: 'Cities Covered' },
-    { number: `${stats.avgRating || '—'}★`, label: 'Average Rating' },
-  ];
-
+  const s = await computeStats();
   return (
-    <div className="min-h-screen bg-white">
-      <section className="relative overflow-hidden pt-[128px] pb-20 text-white text-center" style={{ background: `linear-gradient(135deg, ${primaryColor}, ${primaryColor}dd 50%, ${secondaryColor})` }}>
-        {aboutImage && (
-          <>
-            <Image src={aboutImage} alt="" fill sizes="100vw" className="object-cover" unoptimized />
-            <div className="absolute inset-0" style={{ background: `linear-gradient(135deg, ${primaryColor}f2, ${primaryColor}e0 50%, ${secondaryColor}e6)` }} />
-          </>
-        )}
-        <div className="container mx-auto px-4 max-w-3xl relative z-10">
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">About {siteName}</h1>
-          <p className="text-xl text-white/90">A Free, No-Nonsense Directory for Finding a Dentist Near You.</p>
+    <div className="bd bd-page">
+      <div className="w n">
+        <div className="crumb"><Link href="/">Home</Link> / About</div>
+        <h1>About Best Dental</h1>
+        <p className="lede">A free, no-nonsense directory for finding a dentist in California.</p>
+        <div className="chips">
+          <div className="chip"><b>{s.n}</b><span>Practices</span></div>
+          <div className="chip"><b>{s.citiesWithPractices}</b><span>Cities covered</span></div>
+          <div className="chip"><b>{s.avg.toFixed(1)}</b><span>Avg Google rating</span></div>
         </div>
-      </section>
-
-      <section className="py-14 -mt-10">
-        <div className="container mx-auto px-4 max-w-5xl">
-          <div className="grid grid-cols-3 gap-4">
-            {statCards.map((s) => (
-              <div key={s.label} className="text-center p-6 rounded-2xl bg-white shadow-lg border border-gray-100">
-                <div className="text-2xl md:text-3xl font-bold mb-1" style={{ color: primaryColor }}>{s.number}</div>
-                <div className="text-gray-600 text-sm">{s.label}</div>
-              </div>
-            ))}
-          </div>
+        <div className="prose">
+          <h2>What we do</h2>
+          <p>Best Dental collects publicly available information about dental practices, such as name, address, phone number, website, Google rating and opening hours. We organize it so you can compare dentists by city and treatment.</p>
+          <p>We are a directory, not a booking platform or a dental practice. We do not take appointments or charge patients, and no practice can pay for a higher place in the ranking. When you find a practice you like, you contact it directly.</p>
+          <h2>How we rank</h2>
+          <p>Practices are ranked by rating, adjusted for the number of reviews. Read the <Link href="/methodology">methodology</Link> for the details.</p>
+          <h2>Accuracy</h2>
+          <p>Listings can be incomplete or out of date. Confirm hours, services, insurance and availability with the practice before you visit. If something on a page is wrong, <Link href="/report-correction">report a correction</Link> and we will review it.</p>
+          <h2>For practices</h2>
+          <p>Owners and licensed dentists can confirm the details on their page, free. <Link href="/update-listing">Update your listing</Link>.</p>
         </div>
-      </section>
-
-      <section className="py-14 bg-gray-50">
-        <div className="container mx-auto px-4 max-w-3xl prose prose-lg">
-          <h2 className="text-3xl font-bold text-black mb-4">What We Do</h2>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            {siteName} collects publicly available information about dental practices — name, address, phone,
-            website, Google rating and opening hours — and organizes it so you can find and compare dentists
-            by treatment and city. Coverage spans cities across California and grows each time the directory is refreshed.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            We are a directory, not a booking platform or a dental practice. We don&apos;t take appointments,
-            charge patients, or accept payment from practices for placement. When you find a practice you like,
-            you contact it directly.
-          </p>
-          <h2 className="text-3xl font-bold text-black mb-4 mt-10">Accuracy</h2>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            Listing data is aggregated from third-party sources and can be incomplete or out of date. Always
-            confirm hours, services, insurance and availability with the practice before you visit. If you spot
-            an error, email us and we&apos;ll review it.
-          </p>
-        </div>
-      </section>
-
-      <section className="py-16 text-center">
-        <div className="container mx-auto px-4 max-w-2xl">
-          <h2 className="text-3xl font-bold text-black mb-4">Find a Dentist Now</h2>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/cities" className="px-8 py-4 rounded-full font-semibold text-white" style={{ backgroundColor: primaryColor }}>Browse cities</Link>
-            <Link href="/contact" className="px-8 py-4 rounded-full font-semibold text-white" style={{ backgroundColor: secondaryColor }}>Contact us</Link>
-          </div>
-        </div>
-      </section>
+        <p><Link className="btn" href="/cities">Browse cities</Link>{' '}<Link className="btn o" href="/contact">Contact us</Link></p>
+      </div>
     </div>
   );
 }

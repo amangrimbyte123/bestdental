@@ -1,0 +1,30 @@
+{
+  "position": 6,
+  "title": "Holt Orthodontics",
+  "address": "2605 Eastern Ave #3, Sacramento, CA 95821",
+  "latitude": 38.6122063,
+  "longitude": -121.36493499999999,
+  "rating": 4.9,
+  "ratingCount": 531,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist",
+    "Dental clinic",
+    "Dentist"
+  ],
+  "website": "https://bracesbyholt.com/",
+  "phoneNumber": "(916) 481-6424",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFDvIljO14pEJ3Dn8gaXDbHWzsQMCHz9sjPHdjTobe3GKS7jLMhseLDqRnoLtBizivRzikOy1Ar4Ih-lUiXo6xs3qzox-sZjV_I2mHUn324rIdpvPf5cAljrfy0NtNYhvRmtHXe7Oc-5I",
+  "cid": "13920982793492717162",
+  "fid": "0x809adbf03c907ecb:0xc13144181a755e6a",
+  "placeId": "ChIJy36QPPDbmoARal51GhhEMcE"
+}

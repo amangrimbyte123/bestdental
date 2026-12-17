@@ -1,0 +1,30 @@
+{
+  "position": 7,
+  "title": "Sacramento Community Clinic",
+  "address": "3030 Explorer Dr, Sacramento, CA 95827",
+  "latitude": 38.563409,
+  "longitude": -121.33247399999999,
+  "rating": 2.3,
+  "ratingCount": 109,
+  "type": "Medical clinic",
+  "types": [
+    "Medical clinic",
+    "Community health center"
+  ],
+  "website": "http://www.halocares.org/",
+  "phoneNumber": "(916) 642-1867",
+  "openingHours": {
+    "Monday": "8:30 AM–4:40 PM",
+    "Tuesday": "8:30 AM–4:40 PM",
+    "Wednesday": "8:30 AM–4:40 PM",
+    "Thursday": "8:30 AM–4:40 PM",
+    "Friday": "8:30 AM–4:40 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcAMHtXkuJ9WLJ2WZ-I3OwC3vVj2-a8qFLSUFY-xibvF2QEprC08dmOc_LGSSv2cyMBSGawtHp3br2fO1AUbhJdwfEI49-eRzVNLTg6zjeVxWhfTzzg8rA6mib18Rm91YPlvaI51g",
+  "cid": "8864443643450028593",
+  "fid": "0x809adcb639160437:0x7b04d487234ef231",
+  "placeId": "ChIJNwQWObbcmoARMfJOI4fUBHs"
+}

@@ -1,0 +1,31 @@
+{
+  "position": 12,
+  "title": "Dr. Oleg Oliferuk, DDS",
+  "address": "241 Blue Ravine Rd, Folsom, CA 95630",
+  "latitude": 38.655795999999995,
+  "longitude": -121.16976919999999,
+  "rating": 4.9,
+  "ratingCount": 77,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "http://www.olegdds.com/",
+  "phoneNumber": "(916) 294-0770",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "9 AM–6 PM",
+    "Thursday": "9 AM–6 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://schedule.jarvisanalytics.com/frame/oleg-oliferuk?location_id=10909&rwg_token=ALcMQYbrRJvDhrcjbbjTJXksXjuMj9Bk4PEWsHbxPPDcgUoFV3IJERrpnlmWQyFLIqu7tEHnKP4yE24hG6KxYvqn_NwyuVYA-Q%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdyBqw1F2mkm2Ia3QIQAf2YvqOJGo_klPKRG0YMuONEgnXYqWBSDEjiqu80GzVtbqHmXRfosAlbIM9RBMr6Qt6bTz2izK57nK8caOH7GEEuVXz3rUf5RsnFcLCIFDlhmTrd-baqrQ",
+  "cid": "6790519716227307854",
+  "fid": "0x809ae4274240b867:0x5e3cc5b44603d94e",
+  "placeId": "ChIJZ7hAQifkmoARTtkDRrTFPF4"
+}

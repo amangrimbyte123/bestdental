@@ -1,0 +1,29 @@
+{
+  "position": 3,
+  "title": "Dr. George S. Mayweather, DDS",
+  "address": "8013 Laguna Blvd #1, Elk Grove, CA 95758",
+  "latitude": 38.4227176,
+  "longitude": -121.40911829999999,
+  "rating": 4.9,
+  "ratingCount": 32,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist",
+    "Dentist"
+  ],
+  "website": "http://www.drmayweather.com/",
+  "phoneNumber": "(916) 683-3015",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "1–6 PM",
+    "Thursday": "8 AM–4:30 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=sQISuZhXgdjWDvLmRGSfmQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=353.35922&pitch=0&thumbfov=100",
+  "cid": "16730373211084308493",
+  "fid": "0x809ac652f5c6763f:0xe82e39cb4e64400d",
+  "placeId": "ChIJP3bG9VLGmoARDUBkTss5Lug"
+}

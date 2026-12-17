@@ -1,0 +1,35 @@
+{
+  "position": 4,
+  "title": "Exceldent Dentistry",
+  "address": "1831 Exposition Blvd #200, Sacramento, CA 95815",
+  "latitude": 38.5956073,
+  "longitude": -121.42701509999999,
+  "rating": 4.9,
+  "ratingCount": 242,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental implants provider",
+    "Denture care center",
+    "Emergency dental service",
+    "Orthodontist"
+  ],
+  "website": "http://www.exceldent-dentistry.com/",
+  "phoneNumber": "(916) 330-0358",
+  "openingHours": {
+    "Monday": "8 AM–4:30 PM",
+    "Tuesday": "8 AM–4:30 PM",
+    "Wednesday": "8 AM–4:30 PM",
+    "Thursday": "8 AM–4:30 PM",
+    "Friday": "8 AM–1 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVuabnQw9QPf77Vmf5awNzT6lvSUlJ8gdhvrvQBNecm2qbdmcKXoBjZ62Q4JRtGGRm-4cw-MU9hoVaD7EwNU9k5_XXgEbKmAkb5y66QqgQqgtSm0v6tUYkk-UmJEs8m4iP_7PxVHNizgHi",
+  "cid": "6191424260727576351",
+  "fid": "0x809adb16de3183e5:0x55ec5b8fc267171f",
+  "placeId": "ChIJ5YMx3hbbmoARHxdnwo9b7FU"
+}

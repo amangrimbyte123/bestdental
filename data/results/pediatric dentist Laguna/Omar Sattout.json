@@ -1,0 +1,33 @@
+{
+  "position": 5,
+  "title": "Omar Sattout",
+  "address": "7440 Laguna Blvd #105, Elk Grove, CA 95758",
+  "latitude": 38.422382899999995,
+  "longitude": -121.4156172,
+  "rating": 5,
+  "ratingCount": 1,
+  "type": "Cosmetic dentist",
+  "types": [
+    "Cosmetic dentist",
+    "Dental hygienist",
+    "Dental implants periodontist",
+    "Dentist",
+    "Orthodontist",
+    "Periodontist"
+  ],
+  "website": "https://lagunapaviliondental.com/",
+  "phoneNumber": "(916) 520-4270",
+  "openingHours": {
+    "Monday": "8:30 AM–5:30 PM",
+    "Tuesday": "8:30 AM–5:30 PM",
+    "Wednesday": "8:30 AM–5:30 PM",
+    "Thursday": "8:30 AM–5:30 PM",
+    "Friday": "8:30 AM–5:30 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=L3q_n2QBP2Zwob1Sk6Ln2w&cb_client=search.gws-prod.grass&w=80&h=92&yaw=354.05252&pitch=0&thumbfov=100",
+  "cid": "366163442447326967",
+  "fid": "0x809ac64c3d80a7f5:0x514dfb5fcce9ef7",
+  "placeId": "ChIJ9aeAPUzGmoAR957O_LXfFAU"
+}

@@ -1,0 +1,32 @@
+{
+  "position": 20,
+  "title": "Orangevale Dental Group",
+  "address": "8851 Greenback Ln, Orangevale, CA 95662",
+  "latitude": 38.679914,
+  "longitude": -121.2281948,
+  "rating": 5,
+  "ratingCount": 300,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental implants periodontist",
+    "Emergency dental service",
+    "Sleep clinic"
+  ],
+  "website": "http://ovsmile.com/",
+  "phoneNumber": "(916) 988-5559",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "9 AM–6 PM",
+    "Thursday": "9 AM–6 PM",
+    "Friday": "9 AM–6 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_UKkKi5ALe4Nt7gLrsDOG5YpmxGlVlk0TzxuoocK_z45arhVpomAegIU36LYHQndB_qdrW_3fhTwMjdpNgfzLlhUESIR6P6jPayouf13pUo3yUiznCmQ931KGUNbmNKY-Ycao6A",
+  "cid": "6959965143634765600",
+  "fid": "0x809ae0dcac5db85b:0x6096c36c33736720",
+  "placeId": "ChIJW7hdrNzgmoARIGdzM2zDlmA"
+}

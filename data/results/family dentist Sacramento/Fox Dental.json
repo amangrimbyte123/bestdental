@@ -1,0 +1,28 @@
+{
+  "position": 7,
+  "title": "Fox Dental",
+  "address": "5340 Elvas Ave #400, Sacramento, CA 95819",
+  "latitude": 38.574912999999995,
+  "longitude": -121.4346389,
+  "rating": 5,
+  "ratingCount": 7,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://www.fox-dental.net/",
+  "phoneNumber": "(916) 451-2002",
+  "openingHours": {
+    "Monday": "8:30 AM–5 PM",
+    "Tuesday": "8:30 AM–5 PM",
+    "Wednesday": "8:30 AM–5 PM",
+    "Thursday": "8:30 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=-m0LIAcGM1hMjxluOqzarg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=262.83862&pitch=0&thumbfov=100",
+  "cid": "6237817395847906204",
+  "fid": "0x809ada701a9b3515:0x56912ddf4544439c",
+  "placeId": "ChIJFTWbGnDamoARnENERd8tkVY"
+}

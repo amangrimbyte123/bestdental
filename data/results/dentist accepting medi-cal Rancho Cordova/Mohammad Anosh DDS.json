@@ -1,0 +1,29 @@
+{
+  "position": 12,
+  "title": "Mohammad Anosh DDS",
+  "address": "11050 Coloma Rd Ste 17, Rancho Cordova, CA 95670",
+  "latitude": 38.6170796,
+  "longitude": -121.2742751,
+  "rating": 5,
+  "ratingCount": 6,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://www.pro-care-dental.com/",
+  "phoneNumber": "(916) 635-9800",
+  "openingHours": {
+    "Monday": "Closed",
+    "Tuesday": "7:30 AM–3:30 PM",
+    "Wednesday": "7:30 AM–3:30 PM",
+    "Thursday": "7:30 AM–3:30 PM",
+    "Friday": "7:30 AM–1 PM",
+    "Saturday": "7:30 AM–3:30 PM",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=47BHd8-MjdpbdSbbhDO80A&cb_client=search.gws-prod.grass&w=80&h=92&yaw=281.02237&pitch=0&thumbfov=100",
+  "cid": "2586994932464918715",
+  "fid": "0x809add9cacb398c9:0x23e6da2f414ea0bb",
+  "placeId": "ChIJyZizrJzdmoARu6BOQS_a5iM"
+}

@@ -1,0 +1,35 @@
+{
+  "position": 17,
+  "title": "Arden Park Dental Care",
+  "address": "4360 Arden Wy Suite 3, Sacramento, CA 95864",
+  "latitude": 38.5952193,
+  "longitude": -121.36213889999999,
+  "rating": 4.7,
+  "ratingCount": 278,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental implants periodontist",
+    "Endodontist",
+    "Prosthodontist"
+  ],
+  "website": "http://sacramentocosmeticdentist.com/",
+  "phoneNumber": "(916) 280-0988",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.sacramentocosmeticdentist.com/request-an-appointment/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZU7JZxYftE-Tz1Dk9E0mqEyGt7KMVVcSxBqjw65I4pVHg1e69SUqkZ-EjzldQplTNM-JA5vQRtE7CtLMI7PaXgH_sV4moVvkpRFTCQ4lW8MO3_KiwZUxICtthdbCky171ayCz",
+  "cid": "3213801253293755591",
+  "fid": "0x809adb858f74a67d:0x2c99b73661478cc7",
+  "placeId": "ChIJfaZ0j4XbmoARx4xHYTa3mSw"
+}

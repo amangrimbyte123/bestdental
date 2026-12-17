@@ -1,0 +1,39 @@
+{
+  "position": 1,
+  "title": "DNTL Hub Galt",
+  "address": "10360 Twin Cities Rd #10, Galt, CA 95632",
+  "latitude": 38.2897872,
+  "longitude": -121.3093109,
+  "rating": 4.7,
+  "ratingCount": 426,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental implants periodontist",
+    "Dental implants provider",
+    "Emergency dental service",
+    "Orthodontist",
+    "Pediatric dentist",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.dntlhub.com/",
+  "phoneNumber": "(209) 916-1000",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–4 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://nexhealth.info/book/appt/ora-dentistry?lid=333454&rwg_token=ALcMQYapGLy7OB6z0PkxbT8GYoQKA_znST9rzHFrZjbITYGcRRXXlAUySnWfmWD-ppzlAhMe4UPUmT4__EMOxxZwVVRNrSt3Og%3D%3D",
+    "https://www.localmed.com/widgets/5aeff6dc-5572-4a60-be85-5f83de6d0b7d/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfERmbtsFX04h8B2NoB6XB8kBrG33ylsXdtFp97ZA4JVMpHnb6mBslau7m0zd11iuaTMyhnlBQiyEIp_Vn-myg7U8mCBeBoxS5Fj2T0Onw_av_8XuO_LUzfpSHyKyt8rU4iOSk",
+  "cid": "9660511622611810414",
+  "fid": "0x809abd437fed6a91:0x861108231e4f386e",
+  "placeId": "ChIJkWrtf0O9moARbjhPHiMIEYY"
+}

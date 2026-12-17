@@ -48,3 +48,6 @@ data/results/**/*.jpeg
 data/results/**/*.png
 data/results/**/*.webp
 data/results/**/*.gif
+
+# form submissions (staging)
+/data/submissions/

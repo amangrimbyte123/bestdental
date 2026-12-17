@@ -1,0 +1,35 @@
+{
+  "position": 13,
+  "title": "RC Dental Group",
+  "address": "11180 Sun Center Dr, Rancho Cordova, CA 95670",
+  "latitude": 38.596579,
+  "longitude": -121.26776969999999,
+  "rating": 3.5,
+  "ratingCount": 175,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental",
+    "Endodontist",
+    "Oral surgeon",
+    "Orthodontist",
+    "Pediatric dentist",
+    "Teeth whitening service"
+  ],
+  "website": "http://www.rcdentalgroup.com/",
+  "phoneNumber": "(916) 368-0440",
+  "openingHours": {
+    "Monday": "7 AM–4 PM",
+    "Tuesday": "7 AM–4 PM",
+    "Wednesday": "7 AM–4 PM",
+    "Thursday": "7 AM–4 PM",
+    "Friday": "7 AM–4 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHRV9CIFFjNKdDs3698qcQGGKyQXVVLvHaHaZ4iXfMWTuCS-t7leW7r5Qe7XiDfJF7sYF86hMuOmJ0gMyQ-3SN9ta-BbGVVHRxg_BFYC3pUenHQrI8HT1dfoMnShkAc-WS0Fw4",
+  "cid": "17280132958874278786",
+  "fid": "0x809add030a46bed1:0xefcf5d5f3d389b82",
+  "placeId": "ChIJ0b5GCgPdmoARgps4PV9dz-8"
+}

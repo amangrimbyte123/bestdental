@@ -15,7 +15,7 @@ export default function Privacy() {
       <h2>Practice Listings</h2>
       <p>Business information shown in listings — name, address, phone, website, rating and hours — is aggregated from public sources. It is not personal data about you.</p>
       <h2>Your Choices</h2>
-      <p>To request removal of a message you sent us, or to ask a question about this policy, email the address in the site footer.</p>
+      <p>To request removal of a message you sent us, or to ask a question about this policy, use the Contact page.</p>
     </LegalPage>
   );
 }

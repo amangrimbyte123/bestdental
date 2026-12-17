@@ -1,0 +1,28 @@
+{
+  "position": 1,
+  "title": "D2O Dental",
+  "address": "1816 L St, Sacramento, CA 95811",
+  "latitude": 38.574711199999996,
+  "longitude": -121.48306219999999,
+  "rating": 5,
+  "ratingCount": 686,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://d2odental.com/",
+  "phoneNumber": "(916) 442-7000",
+  "openingHours": {
+    "Monday": "8 AM–6 PM",
+    "Tuesday": "8 AM–7 PM",
+    "Wednesday": "8 AM–7 PM",
+    "Thursday": "8 AM–6 PM",
+    "Friday": "9 AM–2 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcw9fWQ0aTonzBlQb3eyXLXNrdsGoihvCrh75cV-H3KRAOwa4DEubna4Zrq6KK_HbOMJ9QqQ_i51XB3YjDcr6c5Bq9DFpi2tj84FDpNKIrpX-pibBXXETkejQ38lkyklOX9zoc",
+  "cid": "604099144916395404",
+  "fid": "0x809ad0db9cf7548d:0x86230f8bddbe58c",
+  "placeId": "ChIJjVT3nNvQmoARjOXbvfgwYgg"
+}

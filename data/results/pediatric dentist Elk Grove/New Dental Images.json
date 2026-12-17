@@ -1,0 +1,36 @@
+{
+  "position": 1,
+  "title": "New Dental Images",
+  "address": "9275 E Stockton Blvd #200, Elk Grove, CA 95624",
+  "latitude": 38.4204177,
+  "longitude": -121.39020529999999,
+  "rating": 4.9,
+  "ratingCount": 148,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants periodontist",
+    "Orthodontist",
+    "Pediatric dentist"
+  ],
+  "website": "https://www.newdentalimages.com/",
+  "phoneNumber": "(916) 688-1990",
+  "openingHours": {
+    "Monday": "8:30 AM–4:30 PM",
+    "Tuesday": "Closed",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "8:30 AM–4:30 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.newdentalimages.com/office-hours.php"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdxnbbfDVCa621TGwGQhhhNLgfbqNtnXY4M41lNVny0m6g7Vt32DxF5I_jhqXpenisJI-6SdprZop8iQSlrah-k1NfB7RkgHqlUh2ER8tmefnaolv9jJILLJ3GB1UIpULWFHZID",
+  "cid": "18123372298889975328",
+  "fid": "0x809ac5eb3e708291:0xfb832715877dd620",
+  "placeId": "ChIJkYJwPuvFmoARINZ9hxUng_s"
+}

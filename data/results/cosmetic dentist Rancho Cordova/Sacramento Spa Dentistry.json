@@ -1,0 +1,35 @@
+{
+  "position": 20,
+  "title": "Sacramento Spa Dentistry",
+  "address": "2441 Garfield Ave, Carmichael, CA 95608",
+  "latitude": 38.6096587,
+  "longitude": -121.3371414,
+  "rating": 4.8,
+  "ratingCount": 98,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental implants provider",
+    "Emergency dental service",
+    "Teeth whitening service"
+  ],
+  "website": "http://www.sacspadentistry.com/",
+  "phoneNumber": "(916) 484-1160",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5:30 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "http://www.sacspadentistry.com/?code=FIky4l&svc=exam-cleaning&rwg_token=ALcMQYaXVVZFkcaFX8Lk9SbHu4nFHDX76la-kyjDog2aJgPzmzvbWk1jIAHHRezONaT0w2fuP_xMqq9KCORR9JB2uX6WXjKeuQ%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_ftdDGeCKD5NtHPPEHNJgDlwqOW0DGT5pmJ6mZPHRbvjh7Df9sf2rh2ZPosMwyiVwJrkB7O1CVC1oJJGevnp2L4Xfah9RHnI-IvL4tQnD202pmht5ZS1LO6LubymvQIXMaHiY6iRjrq8",
+  "cid": "7266950375697551221",
+  "fid": "0x809adc6c765aff23:0x64d964dd5fd80f75",
+  "placeId": "ChIJI_9admzcmoARdQ_YX91k2WQ"
+}

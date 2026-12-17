@@ -1,0 +1,29 @@
+{
+  "position": 11,
+  "title": "Bidwell Dental",
+  "address": "1831 Iron Point Rd Ste 180, Folsom, CA 95630",
+  "latitude": 38.644241099999995,
+  "longitude": -121.14626009999999,
+  "rating": 5,
+  "ratingCount": 27,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist"
+  ],
+  "website": "http://www.bidwelldental.com/",
+  "phoneNumber": "(916) 983-2800",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdzfsmTAuK0B0sK_t0Fc9G-tLEu7i8q9uU_X6gZqyy732ob7eKxH-VkV-FXYiUookyWhHuIL354vgZlA--CZHF3orU6Zzc7bYT0XW3GJV4ZEn_2eUhmFpwYtMdNJgf0K_oMZ7Kd",
+  "cid": "5273923065257951393",
+  "fid": "0x809ae41a7999760f:0x4930bd15dd7080a1",
+  "placeId": "ChIJD3aZeRrkmoARoYBw3RW9MEk"
+}

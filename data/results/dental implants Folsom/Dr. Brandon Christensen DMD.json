@@ -1,0 +1,30 @@
+{
+  "position": 15,
+  "title": "Dr. Brandon Christensen DMD",
+  "address": "2170 E Bidwell St, Folsom, CA 95630",
+  "latitude": 38.6673216,
+  "longitude": -121.14359999999999,
+  "rating": 5,
+  "ratingCount": 9,
+  "type": "Oral surgeon",
+  "types": [
+    "Oral surgeon",
+    "Dental implants periodontist",
+    "Dentist"
+  ],
+  "website": "https://www.sierrafoothillsoralsurgery.com/",
+  "phoneNumber": "(916) 983-5552",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–1 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=TwufV6_GeQOUYDf6kzn2Iw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=121.33369&pitch=0&thumbfov=100",
+  "cid": "6881751776245017864",
+  "fid": "0x809ae54d40fb0c5b:0x5f80e4c7877f6d08",
+  "placeId": "ChIJWwz7QE3lmoARCG1_h8fkgF8"
+}

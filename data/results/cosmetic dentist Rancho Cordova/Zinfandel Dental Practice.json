@@ -1,0 +1,26 @@
+{
+  "position": 6,
+  "title": "Zinfandel Dental Practice",
+  "address": "2001 Zinfandel Dr # B5, Rancho Cordova, CA 95670",
+  "latitude": 38.6117959,
+  "longitude": -121.27144759999999,
+  "rating": 3.4,
+  "ratingCount": 18,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "phoneNumber": "(916) 638-5833",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–2 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "cid": "2212734371923700836",
+  "fid": "0x809add785e9f85db:0x1eb536300ccf2c64",
+  "placeId": "ChIJ24WfXnjdmoARZCzPDDA2tR4"
+}

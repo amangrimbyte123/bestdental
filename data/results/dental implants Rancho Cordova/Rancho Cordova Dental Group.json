@@ -1,0 +1,36 @@
+{
+  "position": 5,
+  "title": "Rancho Cordova Dental Group",
+  "address": "10910 Olson Dr #100, Rancho Cordova, CA 95670",
+  "latitude": 38.594504,
+  "longitude": -121.283484,
+  "rating": 4.2,
+  "ratingCount": 383,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental hygienist",
+    "Oral surgeon",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.ranchocordovadental.com/?sc_cid=GBP%3AO%3AGP%3A93%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_MTEwMjY5NC03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+  "phoneNumber": "(916) 638-3780",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–4 PM",
+    "Saturday": "8 AM–3 PM",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.RanchoCordovaDental.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:93:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_MTEwMjY5NC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs&rwg_token=ALcMQYaxMX_A-4p55pKOJ0QMdADFMLFZqpP9yXjzaAiZyBLgEAH8oRMJBbOik3D1XxQd5wWdZ5M0BB20sU7u9tYG73yp6S4umg%3D%3D",
+    "https://www.ranchocordovadental.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A93%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_MTEwMjY5NC03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeYvVqcdXmnKiUsGzVsuPW8J7UlfH99MmikSmMukB5ihXgXg8aRkf-CvSbrj6XnWaAuv0UQd3E9DhfRHymhDcHqD70I8zkkEJgs8LbW0i5n4q-DU1QDtXoUtnLs8_JgtXmnV51V",
+  "cid": "2229498362738241767",
+  "fid": "0x809add6b12c6449b:0x1ef0c4f2d253f0e7",
+  "placeId": "ChIJm0TGEmvdmoAR5_BT0vLE8B4"
+}

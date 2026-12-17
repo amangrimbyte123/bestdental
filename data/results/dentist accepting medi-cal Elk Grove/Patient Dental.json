@@ -1,0 +1,29 @@
+{
+  "position": 18,
+  "title": "Patient Dental",
+  "address": "9180 Harbour Point Dr STE 101, Elk Grove, CA 95758",
+  "latitude": 38.424258099999996,
+  "longitude": -121.48141659999999,
+  "rating": 5,
+  "ratingCount": 211,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist"
+  ],
+  "website": "http://www.patientdental.com/",
+  "phoneNumber": "(916) 478-0101",
+  "openingHours": {
+    "Monday": "7 AM–5 PM",
+    "Tuesday": "7 AM–5 PM",
+    "Wednesday": "7 AM–12 PM, 1:30–5 PM",
+    "Thursday": "7 AM–5 PM",
+    "Friday": "8 AM–12 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXt1YLvenknX43_PnVr7iQLSauK2NX0_8LdA5TIioJveJDovKzFyuo5cJSwvwLHtJ0vwJwmPGWRma0fhv_v9ksVF9jECgWRTxDCytF13lckQ4PSXAYX6Vo_CqMixj-KybM8iIBnw",
+  "cid": "12479026117072502225",
+  "fid": "0x809ace229778722d:0xad2e682302edbdd1",
+  "placeId": "ChIJLXJ4lyLOmoAR0b3tAiNoLq0"
+}

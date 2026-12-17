@@ -1,0 +1,40 @@
+{
+  "position": 5,
+  "title": "Lakeside Dental Folsom",
+  "address": "183 Blue Ravine Rd, Folsom, CA 95630",
+  "latitude": 38.6542082,
+  "longitude": -121.1832589,
+  "rating": 4.9,
+  "ratingCount": 478,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants periodontist",
+    "Dental implants provider",
+    "Emergency dental service",
+    "Endodontist",
+    "Oral surgeon",
+    "Orthodontist",
+    "Teeth whitening service"
+  ],
+  "website": "https://folsomlakesidedental.com/",
+  "phoneNumber": "(916) 983-8870",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://dental4.me/lakesidedental/1"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLda6h6qkEgcPo0M1C9lpLR-odmVNJQ0q_oc1B4RvfKYLpUgTeDszQMXULBD_c6WoUgrn1_UW7j4dju2a_Ftg-ulA5qIBT3bQzy9tPv1dW8EWHFcE0C069Eyav1ZVIvox5EjDzLe",
+  "cid": "17517638236687818725",
+  "fid": "0x809ae6974363d4db:0xf31b2729f193dfe5",
+  "placeId": "ChIJ29RjQ5fmmoAR5d-T8SknG_M"
+}

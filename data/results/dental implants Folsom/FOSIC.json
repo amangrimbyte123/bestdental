@@ -1,0 +1,33 @@
+{
+  "position": 4,
+  "title": "FOSIC",
+  "address": "2370 E Bidwell St Ste 130, Folsom, CA 95630",
+  "latitude": 38.665641699999995,
+  "longitude": -121.1394729,
+  "rating": 4.4,
+  "ratingCount": 21,
+  "type": "Oral surgeon",
+  "types": [
+    "Oral surgeon",
+    "Dental implants periodontist",
+    "Emergency dental service"
+  ],
+  "website": "http://www.folsomdentalimplants.com/",
+  "phoneNumber": "(916) 983-6637",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.folsomdentalimplants.com/request_an_appointment/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCR5mrz9BRRsfty2cyehLq2DYLLWGNhix1aJTrm8iYEcDipO4QW0IXq70vNd7MyLjINgkgdZ5tr2kLl6aCXxj-J9CT5syFpUzi03B26iUg4daM7cdkTBarQybbUiaW3ISaUBZt",
+  "cid": "7604395014521323196",
+  "fid": "0x809ae444897cb6d3:0x69883cf9d44b7ebc",
+  "placeId": "ChIJ07Z8iUTkmoARvH5L1Pk8iGk"
+}

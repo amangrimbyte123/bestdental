@@ -1,66 +1,41 @@
-import { getKeywords, getTopics, getBasicInfo } from '@/app/lib/database';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { getKeywords, getTopics } from '@/app/lib/database';
 
 export const revalidate = false;
-
-export async function generateMetadata(): Promise<Metadata> {
-  const basicInfo = await getBasicInfo();
-  return {
-    title: `Dental Treatments & Searches | ${basicInfo?.siteName || 'Best Dental'}`,
-    description: 'Browse every dental treatment and local search on Best Dental — same-day crowns, Invisalign, CEREC, emergency dentistry, implants and more, across California.',
-    alternates: { canonical: '/treatments' },
-  };
-}
+export const metadata: Metadata = {
+  title: 'Dental Treatments and Searches | Best Dental',
+  description: 'Browse every dental treatment and local search on Best Dental: same-day crowns, Invisalign, emergency dentistry, implants and more, across California.',
+  alternates: { canonical: '/treatments' },
+};
 
 export default async function TreatmentsPage() {
-  const basicInfo = await getBasicInfo();
   const [topics, keywords] = await Promise.all([getTopics(), getKeywords(5000)]);
-  const primaryColor = basicInfo?.primaryColor || '#0E7C7B';
-
   const byTopic = new Map<string, typeof keywords>();
   for (const k of keywords) {
-    const arr = byTopic.get(k.topic) || [];
-    arr.push(k);
-    byTopic.set(k.topic, arr);
+    const arr = byTopic.get(k.topic);
+    if (arr) arr.push(k); else byTopic.set(k.topic, [k]);
   }
-
   return (
-    <div className="min-h-screen bg-white">
-      <section className="pt-[112px] pb-12 text-white" style={{ background: `linear-gradient(135deg, ${primaryColor}, ${primaryColor}cc)` }}>
-        <div className="container mx-auto px-4">
-          <h1 className="text-3xl md:text-5xl font-extrabold mb-3">Dental Treatments &amp; Searches</h1>
-          <p className="text-white/90 max-w-2xl">{keywords.length.toLocaleString()} local searches across {topics.length} treatment {topics.length === 1 ? 'category' : 'categories'}.</p>
-        </div>
-      </section>
-
-      <section className="py-12">
-        <div className="container mx-auto px-4 max-w-5xl space-y-12">
-          {topics.map((t) => {
-            const list = byTopic.get(t.topic) || [];
-            return (
-              <div key={t.slug}>
-                <h2 className="text-2xl font-bold text-black mb-1">{t.topic}</h2>
-                <p className="text-sm text-gray-500 mb-4">
-                  {list.length.toLocaleString()} {list.length === 1 ? 'search' : 'searches'}
-                  {t.listingCount > 0 && ` · ${t.listingCount.toLocaleString()} listings`}
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {list.slice(0, 72).map((k) => (
-                    <Link key={k.slug} href={`/${k.slug}`} className="px-3 py-1.5 rounded-lg border border-gray-200 text-sm hover:border-gray-400 transition-colors" style={{ color: primaryColor }}>
-                      {k.name}
-                      {k.listingCount > 0 && <span className="text-gray-400"> ({k.listingCount})</span>}
-                    </Link>
-                  ))}
-                  {list.length > 72 && (
-                    <span className="px-3 py-1.5 text-sm text-gray-400">+{(list.length - 72).toLocaleString()} more</span>
-                  )}
-                </div>
+    <div className="bd bd-page">
+      <div className="w">
+        <div className="crumb"><Link href="/">Home</Link> / Treatments</div>
+        <h1>Dental treatments and searches</h1>
+        <p className="lede">{keywords.length.toLocaleString('en-US')} local searches across {topics.length} treatment {topics.length === 1 ? 'category' : 'categories'}. Numbers in brackets show how many practices each page lists.</p>
+        {topics.map((t) => {
+          const list = (byTopic.get(t.topic) || []).slice().sort((a, b) => b.listingCount - a.listingCount || a.name.localeCompare(b.name));
+          return (
+            <section className="sec" key={t.slug}>
+              <h2>{t.topic}</h2>
+              <p className="fine">{list.length.toLocaleString('en-US')} {list.length === 1 ? 'search' : 'searches'}</p>
+              <div className="links">
+                {list.slice(0, 72).map((k) => <Link key={k.slug} href={`/${k.slug}`}>{k.name}{k.listingCount > 0 ? ` (${k.listingCount})` : ''}</Link>)}
               </div>
-            );
-          })}
-        </div>
-      </section>
+              {list.length > 72 && <p className="fine">and {(list.length - 72).toLocaleString('en-US')} more</p>}
+            </section>
+          );
+        })}
+      </div>
     </div>
   );
 }

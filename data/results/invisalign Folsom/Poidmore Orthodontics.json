@@ -1,0 +1,32 @@
+{
+  "position": 1,
+  "title": "Poidmore Orthodontics",
+  "address": "2310 E Bidwell St #250, Folsom, CA 95630",
+  "latitude": 38.6667779,
+  "longitude": -121.14218109999999,
+  "rating": 5,
+  "ratingCount": 611,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist",
+    "Dental clinic"
+  ],
+  "website": "http://www.poidmoreortho.com/",
+  "phoneNumber": "(916) 988-1744",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–4 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://forms.formlync.com/ideal/poidmore"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLelGfkS7vh9ar_Q2_0xf0lF8qIstk2vEuiHfJ1u7EJ6hudqCqbzEfFFYufHEaTF0dKXg5Aoa1EI2V5ljnq-UmZTZ49F1U83WSKfrMx3vq4vaVlqN-e10m07JbRVxt1JcbKqAuLCk6Rfw2Q8",
+  "cid": "5259092367942612830",
+  "fid": "0x809ae4415e83ee05:0x48fc0ca5102ff75e",
+  "placeId": "ChIJBe6DXkHkmoARXvcvEKUM_Eg"
+}

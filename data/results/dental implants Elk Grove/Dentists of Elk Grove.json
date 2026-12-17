@@ -1,0 +1,36 @@
+{
+  "position": 11,
+  "title": "Dentists of Elk Grove",
+  "address": "4711 Laguna Blvd #101, Elk Grove, CA 95758",
+  "latitude": 38.423637,
+  "longitude": -121.44980299999999,
+  "rating": 4.9,
+  "ratingCount": 231,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental hygienist",
+    "Oral surgeon",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.dentistsofelkgrove.com/?sc_cid=GBP%3AO%3AGP%3A1170%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_MTA0NTEyMjAzNi03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D",
+  "phoneNumber": "(916) 318-0676",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.DentistsofElkGrove.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:1170:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_MTA0NTEyMjAzNi03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs&rwg_token=ALcMQYYBd95KiOvpjtauvAgGvtxg0cHNLe_KjBd4OKzznGbWSfwDe9yussa5m1EFkpSkST8jhd-w6uC_teXCBcwv-84od65Usw%3D%3D",
+    "https://www.dentistsofelkgrove.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A1170%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_MTA0NTEyMjAzNi03MTUtbG9jYXRpb24ucmVzZXJ2YXRpb25fdXJs"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0chs_hzFqG1bokD90J41tlu4HAiZN4K4lb9pVoVibetoHvkifRBkYMOgJXplsbxC0lnp0OFFW2lleNC8bcWraEhxI5RkVpbCCWnIjopPX6WK-gj1C4tU4smMmNH2NAlFddmmY",
+  "cid": "10590688288108814316",
+  "fid": "0x809ac94c578aace1:0x92f9aee2db9d9fec",
+  "placeId": "ChIJ4ayKV0zJmoAR7J-d2-Ku-ZI"
+}

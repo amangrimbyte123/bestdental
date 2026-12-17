@@ -1,0 +1,39 @@
+{
+  "position": 12,
+  "title": "Smile Time Dental",
+  "address": "9184 E Stockton Blvd Ste b, Elk Grove, CA 95624",
+  "latitude": 38.4245421,
+  "longitude": -121.3911067,
+  "rating": 4.3,
+  "ratingCount": 539,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental implants periodontist",
+    "Emergency dental service",
+    "Orthodontist",
+    "Periodontist",
+    "Teeth whitening service"
+  ],
+  "website": "https://smiletimedental.com/elk-grove-dentist/",
+  "phoneNumber": "(916) 686-1101",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://myhhub.com/auth?company=smiletimedental"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc1XTEE51AhRzQhlWh50z-_SlqlDKsXZpaBk9h93E_SpNRjTtao74dmieQSwyGC1UWn02TxKSr1hlEES56sr0V5D4TM26fgsK31B56pYrVyJdoyUFWaWkj2SiqAvvP3z2P7NUMZwA",
+  "cid": "12350492535436657280",
+  "fid": "0x809ac7028b5e4bad:0xab65c38677d0c280",
+  "placeId": "ChIJrUteiwLHmoARgMLQd4bDZas"
+}

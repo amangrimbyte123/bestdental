@@ -1,0 +1,30 @@
+{
+  "position": 2,
+  "title": "Holt Orthodontics",
+  "address": "1568 Creekside Dr #104, Folsom, CA 95630",
+  "latitude": 38.6669676,
+  "longitude": -121.1502561,
+  "rating": 4.9,
+  "ratingCount": 582,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist",
+    "Dental clinic",
+    "Dentist"
+  ],
+  "website": "https://www.bracesbyholt.com/",
+  "phoneNumber": "(916) 983-5321",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcsAkK1YwP2iXghR4PveEEHbyAfJKU8Ck2iEorGgOmS5351xkS3_AZEKWtHlG5iU4xhvEiwEELWLujUTWTdGUtnGZGfB8b6yRZhKMDSWqj_vVpaHwPaJ02MuzuKfym9EC5AkChoTEPOSFbC",
+  "cid": "5985451345213971770",
+  "fid": "0x809ae43fc804c647:0x5310984943dcdd3a",
+  "placeId": "ChIJR8YEyD_kmoAROt3cQ0mYEFM"
+}

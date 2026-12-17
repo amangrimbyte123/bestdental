@@ -1,0 +1,29 @@
+{
+  "position": 16,
+  "title": "Howe Dental Care",
+  "address": "650 Howe Ave #1000, Sacramento, CA 95825",
+  "latitude": 38.5773817,
+  "longitude": -121.41362319999999,
+  "rating": 4.9,
+  "ratingCount": 53,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "General practitioner"
+  ],
+  "website": "http://howedentalcare.com/",
+  "phoneNumber": "(916) 929-8928",
+  "openingHours": {
+    "Monday": "8 AM–1 PM",
+    "Tuesday": "8 AM–12 PM, 1–5 PM",
+    "Wednesday": "8 AM–12 PM, 1–5 PM",
+    "Thursday": "8 AM–12 PM, 1–5 PM",
+    "Friday": "8 AM–12 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeXv6XQjpZNruRHKGcS2ZqpybSUUU7JnOuR4NXBRXpByMoXcXSQTDAcT2L9ZbGYGTRkJCYz6xUn4KJpSqrdoBWITWvksWKtQ8tXMuVqb8qWYfTAD422zwGoAzjO6JvEgxGgbPIdh05b1P88",
+  "cid": "1609157667589770660",
+  "fid": "0x809ada5b091a9ebd:0x1654e05f7c48cda4",
+  "placeId": "ChIJvZ4aCVvamoARpM1IfF_gVBY"
+}

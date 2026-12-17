@@ -1,0 +1,29 @@
+{
+  "position": 14,
+  "title": "Sacramento Periodontics",
+  "address": "79 Scripps Dr #203, Sacramento, CA 95825",
+  "latitude": 38.57299,
+  "longitude": -121.41024209999999,
+  "rating": 4.9,
+  "ratingCount": 103,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "http://www.sacramentoperiodontics.com/",
+  "phoneNumber": "(916) 923-3931",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–4 PM",
+    "Wednesday": "Closed",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "7:30 AM–3:30 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=MBgp6I5EZDzWJZwP-hNB6g&cb_client=search.gws-prod.grass&w=80&h=92&yaw=56.230682&pitch=0&thumbfov=100",
+  "cid": "2150792718111933678",
+  "fid": "0x809ada57ed0bb287:0x1dd92694ec8f04ee",
+  "placeId": "ChIJh7IL7VfamoAR7gSP7JQm2R0"
+}

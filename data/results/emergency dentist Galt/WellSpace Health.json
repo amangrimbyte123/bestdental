@@ -1,0 +1,30 @@
+{
+  "position": 7,
+  "title": "WellSpace Health",
+  "address": "216 N Lincoln Way Ste 10, Galt, CA 95632",
+  "latitude": 38.257579799999995,
+  "longitude": -121.3008041,
+  "rating": 3.1,
+  "ratingCount": 10,
+  "type": "Dental clinic",
+  "types": [
+    "Dental clinic",
+    "Community health center"
+  ],
+  "website": "http://wellspacehealth.org/",
+  "phoneNumber": "(209) 259-2090",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuRZPfoA9WNlh74Mix-ZCBGQO_rKOI3fn0N7MlFQeOjobDRJSUbqFvUr78SKulKPO15SfSqqSNW4s05wXrhc9Mgs2uTKdo4y7yB80E_vn-AOuvSeovPUm4nWjtu8vvuGtCAfEt8xPg6B4",
+  "cid": "13093161917215126689",
+  "fid": "0x809aa3528ff9f627:0xb5b44164a647b4a1",
+  "placeId": "ChIJJ_b5j1KjmoARobRHpmRBtLU"
+}

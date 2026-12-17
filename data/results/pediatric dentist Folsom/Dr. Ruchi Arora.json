@@ -1,0 +1,31 @@
+{
+  "position": 10,
+  "title": "Dr. Ruchi Arora",
+  "address": "2405 Iron Point Rd #100, Folsom, CA 95630",
+  "latitude": 38.6450539,
+  "longitude": -121.12198029999999,
+  "rating": 5,
+  "ratingCount": 1,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://www.mkdfolsomhills.com/?sc_cid=GBP%3AO%3AKD%3A167A%3AOrganic_Search%3AGeneral%3AProvider&y_source=1_MTUzNzM3MzEtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+  "phoneNumber": "(916) 983-5437",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "9 AM–1 PM",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.mkdfolsomhills.com/contact/dentist-appointment/?sc_cid=GBP%3AO%3AKD%3A167%3AOrganic_Search%3AProvider%3Ana&y_source=1_MTUzNzM3MzEtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+  ],
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=0dRH8qn5Z8AneT4YJ6dkhA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=348.6965&pitch=0&thumbfov=100",
+  "cid": "11925992402492956158",
+  "fid": "0x809ae5bc10ff6945:0xa581a2e748999dfe",
+  "placeId": "ChIJRWn_ELzlmoAR_p2ZSOeigaU"
+}

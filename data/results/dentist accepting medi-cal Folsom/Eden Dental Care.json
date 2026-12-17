@@ -1,0 +1,27 @@
+{
+  "position": 4,
+  "title": "Eden Dental Care",
+  "address": "1747 Creekside Dr #100, Folsom, CA 95630",
+  "latitude": 38.672367,
+  "longitude": -121.138515,
+  "rating": 3.8,
+  "ratingCount": 74,
+  "type": "Dental clinic",
+  "types": [
+    "Dental clinic"
+  ],
+  "phoneNumber": "(916) 467-7020",
+  "openingHours": {
+    "Monday": "Closed",
+    "Tuesday": "9 AM–2 PM",
+    "Wednesday": "Closed",
+    "Thursday": "1–6 PM",
+    "Friday": "9 AM–12 PM, 1–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLckHALjkayH7NyVwwfLtvcFP526dt8dIpvS0WZXK5BDeVqYwkuefajM-TMqWgikD65McSSy5h7487UqCxj8HlE48iv_owiIuMlnHMv4OZK-1Kw2E0FoYuxGd4KzSZ8vSjmlz4i-uiqvVKSP",
+  "cid": "3531869773605588121",
+  "fid": "0x809ae46839466565:0x3103b8d8b0b34c99",
+  "placeId": "ChIJZWVGOWjkmoARmUyzsNi4AzE"
+}

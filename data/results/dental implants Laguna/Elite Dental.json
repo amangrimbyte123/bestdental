@@ -1,0 +1,30 @@
+{
+  "position": 18,
+  "title": "Elite Dental",
+  "address": "9303 Laguna Springs Dr Ste 100, Elk Grove, CA 95758",
+  "latitude": 38.4199516,
+  "longitude": -121.39580339999999,
+  "rating": 4.1,
+  "ratingCount": 16,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Dental clinic"
+  ],
+  "website": "http://elitedentalelkgrove.com/",
+  "phoneNumber": "(916) 683-8020",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "7 AM–3 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "7 AM–3 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Fkj1IA-jd_DcdhWv1XFnvA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=269.0781&pitch=0&thumbfov=100",
+  "cid": "15459540360955745204",
+  "fid": "0x809ac7012c12bb19:0xd68b520cd594d3b4",
+  "placeId": "ChIJGbsSLAHHmoARtNOU1QxSi9Y"
+}

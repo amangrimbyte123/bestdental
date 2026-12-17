@@ -1,0 +1,35 @@
+{
+  "position": 17,
+  "title": "Premier Dentistry",
+  "address": "2 Scripps Dr #102, Sacramento, CA 95825",
+  "latitude": 38.572564799999995,
+  "longitude": -121.41201459999999,
+  "rating": 4.8,
+  "ratingCount": 105,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental implants provider",
+    "Denture care center",
+    "Teeth whitening service"
+  ],
+  "website": "http://premierdentistrysacramento.com/",
+  "phoneNumber": "(916) 929-9222",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://form.jotform.com/253541593431456"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf8528XoogtpmbxIktBi7JAn_F3I4DdFPjJqPRTbh9mQB8bY37akHurfhaReJRdInp4SHarx6q3g72gr_dCqZQo0m2JxRFiL5XVXWxmjPxT2AFrbq_9WBGymY4ayURyWv4xQi7wYqMeeB8w",
+  "cid": "9730495894556061815",
+  "fid": "0x809ada58174a8dc9:0x8709aa7633693077",
+  "placeId": "ChIJyY1KF1jamoARdzBpM3aqCYc"
+}

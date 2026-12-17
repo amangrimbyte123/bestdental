@@ -1,0 +1,31 @@
+{
+  "position": 4,
+  "title": "Dr. Jeong Jun",
+  "address": "10910 Olson Dr #100, Rancho Cordova, CA 95670",
+  "latitude": 38.5943052,
+  "longitude": -121.2835736,
+  "rating": 4.3,
+  "ratingCount": 6,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://www.ranchocordovadental.com/?sc_cid=GBP%3AO%3AGP%3A93A%3AOrganic_Search%3AGeneral%3AProvider&y_source=1_MTUzNzQwMzItNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+  "phoneNumber": "(916) 638-3780",
+  "openingHours": {
+    "Monday": "8 AM–7 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "7 AM–4 PM",
+    "Saturday": "8 AM–3 PM",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.ranchocordovadental.com/contact/dentist-appointment/?sc_cid=GBP%3AO%3AGP%3A93%3AOrganic_Search%3AProvider%3Ana&y_source=1_MTUzNzQwMzItNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+  ],
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=22ny2-GavNN-Nx1HiNThFw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=220.70148&pitch=0&thumbfov=100",
+  "cid": "6457511267320673096",
+  "fid": "0x809add1fb7a01419:0x599db048c5bb3348",
+  "placeId": "ChIJGRSgtx_dmoARSDO7xUiwnVk"
+}

@@ -1,0 +1,29 @@
+{
+  "position": 7,
+  "title": "Justin L Reich Inc",
+  "address": "9135 Elk Grove Blvd, Elk Grove, CA 95624",
+  "latitude": 38.409486,
+  "longitude": -121.3608792,
+  "rating": 5,
+  "ratingCount": 158,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://www.justinlreichdds.com/",
+  "phoneNumber": "(844) 901-3491",
+  "openingHours": {
+    "Monday": "Open 24 hours",
+    "Tuesday": "Open 24 hours",
+    "Wednesday": "Open 24 hours",
+    "Thursday": "Open 24 hours",
+    "Friday": "Open 24 hours",
+    "Saturday": "Open 24 hours",
+    "Sunday": "Open 24 hours"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=rLKU9o5_uJWh9vGKXA7cCQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=355.91165&pitch=0&thumbfov=100",
+  "cid": "11902971294468692860",
+  "fid": "0x809ac74e91236557:0xa52fd953e27a5b7c",
+  "placeId": "ChIJV2UjkU7HmoARfFt64lPZL6U"
+}

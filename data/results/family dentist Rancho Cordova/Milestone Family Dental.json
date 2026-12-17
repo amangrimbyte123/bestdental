@@ -1,0 +1,35 @@
+{
+  "position": 12,
+  "title": "Milestone Family Dental",
+  "address": "3604 Fair Oaks Blvd Ste 100, Sacramento, CA 95864",
+  "latitude": 38.5744571,
+  "longitude": -121.3804751,
+  "rating": 4.9,
+  "ratingCount": 407,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Emergency dental service",
+    "Orthodontist"
+  ],
+  "website": "https://www.milestonefamilydental.com/",
+  "phoneNumber": "(916) 920-3572",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "9 AM–1 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://mychart.myoryx.com/online-schedule/index.html?realm=milestonefamilydental&univers=com"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOJfkYCVp1eJVr1dXFZuxIA-BlLC6QS7OhimETVvNR6rkvcxZSaiPmgq5Q-wl4C7lYpxW0ntZoJe_wyZ-bX8lJqHczR5xFl5s8RYuzjJL3EkID0Cb501_NIvhS4PHJUlEfup14",
+  "cid": "6253454845488773293",
+  "fid": "0x809ada583d192e69:0x56c8bc0cbc4db8ad",
+  "placeId": "ChIJaS4ZPVjamoARrbhNvAy8yFY"
+}

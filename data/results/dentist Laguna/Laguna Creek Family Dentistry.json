@@ -1,0 +1,32 @@
+{
+  "position": 11,
+  "title": "Laguna Creek Family Dentistry",
+  "address": "5030 Laguna Blvd #108, Elk Grove, CA 95758",
+  "latitude": 38.4218942,
+  "longitude": -121.4471701,
+  "rating": 3.5,
+  "ratingCount": 8,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Emergency dental service",
+    "Teeth whitening service"
+  ],
+  "website": "http://lagunacreekdentistry.com/",
+  "phoneNumber": "(916) 684-4888",
+  "openingHours": {
+    "Monday": "Closed",
+    "Tuesday": "8 AM–6 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–6 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "cid": "7355281340427458936",
+  "fid": "0x809ac89dbe5514df:0x66133568bf3cd978",
+  "placeId": "ChIJ3xRVvp3ImoAReNk8v2g1E2Y"
+}

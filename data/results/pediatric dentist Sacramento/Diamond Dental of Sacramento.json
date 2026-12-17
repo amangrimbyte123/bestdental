@@ -1,0 +1,40 @@
+{
+  "position": 20,
+  "title": "Diamond Dental of Sacramento",
+  "address": "2711 Watt Ave, Sacramento, CA 95821",
+  "latitude": 38.6146872,
+  "longitude": -121.383388,
+  "rating": 4.8,
+  "ratingCount": 39,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants periodontist",
+    "Dental implants provider",
+    "Emergency dental service",
+    "Endodontist",
+    "Orthodontist",
+    "Periodontist",
+    "Teeth whitening service"
+  ],
+  "website": "http://www.diamonddentalofsacramento.com/",
+  "phoneNumber": "(916) 483-5900",
+  "openingHours": {
+    "Monday": "8 AM–4 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.diamonddentalofsacramento.com/appointments/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeMVQuThfD1dorOx0Jgq6UasVOm_FvO_tGt3IT43g7gzEvcTsR5Vz9HXZvFXq6YAvc5aG52gsd-0n1wJWBaTsy6h3tLn-xkBp1IRmlCqdVSyw2UVqUROaY1R0ZkgzWjggfb7QV",
+  "cid": "377076101978463119",
+  "fid": "0x809adbd9313ad22f:0x53ba4b787b71b8f",
+  "placeId": "ChIJL9I6MdnbmoARjxu3h7ekOwU"
+}

@@ -1,0 +1,28 @@
+{
+  "position": 16,
+  "title": "Campus Commons Periodontics",
+  "address": "99 Scripps Dr STE 200, Sacramento, CA 95825",
+  "latitude": 38.571774999999995,
+  "longitude": -121.40936699999999,
+  "rating": 5,
+  "ratingCount": 9,
+  "type": "Dental clinic",
+  "types": [
+    "Dental clinic"
+  ],
+  "website": "http://www.sacperio.com/",
+  "phoneNumber": "(916) 929-5050",
+  "openingHours": {
+    "Monday": "7 AM–4 PM",
+    "Tuesday": "7 AM–4 PM",
+    "Wednesday": "7 AM–4 PM",
+    "Thursday": "7 AM–4 PM",
+    "Friday": "7 AM–4 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=5V47qhDxw4ExiZt1Qb1_HA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=2.6716697&pitch=0&thumbfov=100",
+  "cid": "7106893146909113084",
+  "fid": "0x809adaf8701a1ddb:0x62a0c1a9c62cfafc",
+  "placeId": "ChIJ2x0acPjamoAR_PosxqnBoGI"
+}

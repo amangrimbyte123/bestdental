@@ -1,0 +1,37 @@
+{
+  "position": 3,
+  "title": "The Folsom Dentist",
+  "address": "785 Hana Way Ste 201, Folsom, CA 95630",
+  "latitude": 38.6677639,
+  "longitude": -121.1453488,
+  "rating": 5,
+  "ratingCount": 528,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants provider",
+    "Denture care center",
+    "Emergency dental service",
+    "Teeth whitening service"
+  ],
+  "website": "https://thefolsomdentist.com/",
+  "phoneNumber": "(916) 675-7533",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://onlineappointment.carestack.com/?dn=thefolsomdentist"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeZ4BNaDIUNDzEw9J-SzfisheUGZMnzplZA4-Ky6hb9wIqL5zjbTHbvVM9VYNRIF3lcY281DPo8aKaXcP2tUFMzdHh9_nQ0QOCyfFXFmqjMDCgVK0q1BoU8c2xDHqnIeTo95luDK59ksh3G",
+  "cid": "4057819708939304314",
+  "fid": "0x809ae4404ccc9ffb:0x38504586a9e7fd7a",
+  "placeId": "ChIJ-5_MTEDkmoARev3nqYZFUDg"
+}

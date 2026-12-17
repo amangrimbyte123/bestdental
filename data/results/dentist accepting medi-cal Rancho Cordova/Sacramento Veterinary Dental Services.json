@@ -1,0 +1,28 @@
+{
+  "position": 18,
+  "title": "Sacramento Veterinary Dental Services",
+  "address": "2939 Mather Field Rd #2, Rancho Cordova, CA 95670",
+  "latitude": 38.5832675,
+  "longitude": -121.3092442,
+  "rating": 4.4,
+  "ratingCount": 10,
+  "type": "Veterinarian",
+  "types": [
+    "Veterinarian"
+  ],
+  "phoneNumber": "(916) 368-7626",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=ZUTWxln35HUx3wutUTJ-lA&cb_client=search.gws-prod.grass&w=80&h=92&yaw=103.58389&pitch=0&thumbfov=100",
+  "cid": "32197001580922822",
+  "fid": "0x809adce00f06eb23:0x7263009a1047c6",
+  "placeId": "ChIJI-sGD-DcmoARxkcQmgBjcgA"
+}

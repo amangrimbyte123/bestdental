@@ -1,0 +1,29 @@
+{
+  "position": 16,
+  "title": "Croft Dental Care",
+  "address": "118 Natoma St, Folsom, CA 95630",
+  "latitude": 38.6794134,
+  "longitude": -121.167581,
+  "rating": 5,
+  "ratingCount": 266,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Dental clinic"
+  ],
+  "website": "http://www.croftdentalcare.com/",
+  "phoneNumber": "(916) 985-3571",
+  "openingHours": {
+    "Monday": "7:30 AM–5 PM",
+    "Tuesday": "7:30 AM–5 PM",
+    "Wednesday": "7:30 AM–5 PM",
+    "Thursday": "7:30 AM–5 PM",
+    "Friday": "9 AM–1 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdCvbJY82ZNEuAWMUsNC-OA3_8xhBQsS-AXFcJVqodJElyD-xzDIueBwmcDMT8xlCBRjbb1Mk1gzal3LrytewNmvsEBDDEZq5_T2LgqWi0EoaRHeVKNkxXygTHy8cADUS4r1-U",
+  "cid": "15765206128882130455",
+  "fid": "0x809ae40103285329:0xdac9437252d49e17",
+  "placeId": "ChIJKVMoAwHkmoARF57UUnJDydo"
+}

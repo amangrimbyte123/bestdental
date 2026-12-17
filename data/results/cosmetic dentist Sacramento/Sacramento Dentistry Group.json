@@ -1,0 +1,37 @@
+{
+  "position": 5,
+  "title": "Sacramento Dentistry Group",
+  "address": "1105 E St, Sacramento, CA 95814",
+  "latitude": 38.585651999999996,
+  "longitude": -121.48929899999999,
+  "rating": 4.5,
+  "ratingCount": 464,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants periodontist",
+    "Emergency dental service",
+    "Oral surgeon",
+    "Orthodontist"
+  ],
+  "website": "https://sacramentodentistry.com/",
+  "phoneNumber": "(916) 538-6900",
+  "openingHours": {
+    "Monday": "8 AM–4 PM",
+    "Tuesday": "10 AM–6 PM",
+    "Wednesday": "8 AM–4 PM",
+    "Thursday": "10 AM–6 PM",
+    "Friday": "8 AM–4 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://nexhealth.info/book/appt/Sacramento_Dentistry_Group?lid=70899&rwg_token=ALcMQYb7VPA38HRFP0DBN7hLKoTvotwupmGlvNDOQzy_-digjuH8Dilb4JiDLkgmRtDEjQ6i5efBopvqtoPFXciUf5bK5nBdcQ%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdV08pn-PGeyQKEMmRXYxYgdSWbmUbjv3Zv0cyiJwswH5blh9ds69v94l2oezPJFp_LfUBvLOLp8x2wXfBMmEEkfGAlKcLQdee0bRV_Rtm5Sdl6KiEuOJXA4UM-quosH43_YkKZ9w",
+  "cid": "14505274738397533818",
+  "fid": "0x809ad0d53aecd585:0xc94d1685b7a1d67a",
+  "placeId": "ChIJhdXsOtXQmoARetaht4UWTck"
+}

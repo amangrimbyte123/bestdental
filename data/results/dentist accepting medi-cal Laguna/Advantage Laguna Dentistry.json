@@ -1,0 +1,28 @@
+{
+  "position": 20,
+  "title": "Advantage Laguna Dentistry",
+  "address": "9230 Bruceville Rd #5, Elk Grove, CA 95758",
+  "latitude": 38.4222483,
+  "longitude": -121.41863409999999,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Dental clinic"
+  ],
+  "website": "http://www.advantagelagunadentistry.com/",
+  "phoneNumber": "(916) 691-1000",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "9 AM–6 PM",
+    "Thursday": "9 AM–6 PM",
+    "Friday": "9 AM–6 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aFeci96Ruo44DLa0W9YTlw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=345.72635&pitch=0&thumbfov=100",
+  "cid": "15736165516786316703",
+  "fid": "0x809ac64bde03fcf9:0xda621729eaccb59f",
+  "placeId": "ChIJ-fwD3kvGmoARn7XM6ikXYto"
+}

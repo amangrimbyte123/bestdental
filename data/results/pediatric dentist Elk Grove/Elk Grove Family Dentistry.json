@@ -1,0 +1,32 @@
+{
+  "position": 12,
+  "title": "Elk Grove Family Dentistry",
+  "address": "9727 Elk Grove Florin Rd #270, Elk Grove, CA 95624",
+  "latitude": 38.404533,
+  "longitude": -121.3709839,
+  "rating": 5,
+  "ratingCount": 385,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist"
+  ],
+  "website": "http://www.elkgrovedds.com/",
+  "phoneNumber": "(916) 685-2105",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "7 AM–2 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.elkgrovedds.com/appointment-request/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAt1LZZcR9_R3DXgWHeNFahByCq3o9IsZdPL8wHUxWNHsGgb5Bu016xYmiAV80HTCa1MxQRnGD0E9X9LG1va2XL21TR0antBHuuEqaAlXp5RHt8lGhq2GRRJ1-oos4zx6oEREf",
+  "cid": "5270985522345817246",
+  "fid": "0x809ac744989d3fab:0x49264d67dba6349e",
+  "placeId": "ChIJqz-dmETHmoARnjSm22dNJkk"
+}

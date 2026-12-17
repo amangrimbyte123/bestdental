@@ -1,0 +1,36 @@
+{
+  "position": 9,
+  "title": "Sacramento Valley Dental Specialists",
+  "address": "2277 Fair Oaks Blvd Unit 330, Sacramento, CA 95825",
+  "latitude": 38.5753445,
+  "longitude": -121.41187559999999,
+  "rating": 4.9,
+  "ratingCount": 398,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental implants provider",
+    "Endodontist",
+    "Oral and maxillofacial surgeon"
+  ],
+  "website": "http://sacvalleyspecialists.com/",
+  "phoneNumber": "(916) 514-8368",
+  "openingHours": {
+    "Monday": "7:30 AM–4:30 PM",
+    "Tuesday": "7:30 AM–4:30 PM",
+    "Wednesday": "7:30 AM–4:30 PM",
+    "Thursday": "7:30 AM–4:30 PM",
+    "Friday": "7:30 AM–4:30 PM",
+    "Saturday": "8 AM–2 PM",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://sacvalleyspecialists.com/contact/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDM3fmHfqtHvc2k9SnPj_m000ivfwXB9X46UQfqf_hXKP2NyQuKF9U7lc8WKCiiRfouTTcUTMDF-9LN_Ylaeja0qJ0L6qAY8CuZyqYgwDabu3Bo2ESkIGbyq3Jk_oaFp5XHjWEXg",
+  "cid": "12937880952994676726",
+  "fid": "0x809ada59e5c4ae47:0xb38c962dcd8a3ff6",
+  "placeId": "ChIJR67E5VnamoAR9j-KzS2WjLM"
+}

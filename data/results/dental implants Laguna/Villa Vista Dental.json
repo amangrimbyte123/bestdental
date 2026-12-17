@@ -1,0 +1,35 @@
+{
+  "position": 16,
+  "title": "Villa Vista Dental",
+  "address": "2471 Elk Grove Blvd #190, Elk Grove, CA 95758",
+  "latitude": 38.4093178,
+  "longitude": -121.4791362,
+  "rating": 4.9,
+  "ratingCount": 303,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Emergency dental service",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.elkgrovedentist.com/",
+  "phoneNumber": "(916) 691-6800",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "7 AM–4 PM",
+    "Thursday": "7 AM–4 PM",
+    "Friday": "7 AM–1 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://flexbook.me/vvd?rwg_token=ALcMQYbRcZyh0jebZS6NuJcvHU2Q0hXlCcqn09EJQk322sySwpHihQxCYe-HKg1DSiDNns8MJuIlUsaPsvx-P1sk-e2qfIRWwA%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvgtfwpVdda7DmlsMJF1g9pnrR96uNVHEKr7OxO-u3yvg5pmBPEIWTKPlCiKJrrVHTN2aqvW7iMBUhe49eMEHJAlMeED6W71FPTMfsK5MgwvHJpAqLE8tZIpG7mO_4L9UphtoqEOQIndEV",
+  "cid": "34467939696279980",
+  "fid": "0x809ac8efe2becd91:0x7a746895bc81ac",
+  "placeId": "ChIJkc2-4u_ImoARrIG8lWh0egA"
+}

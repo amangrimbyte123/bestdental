@@ -1,0 +1,36 @@
+{
+  "position": 6,
+  "title": "Dentists of Arden",
+  "address": "3521 Arden Wy Ste 101, Sacramento, CA 95864",
+  "latitude": 38.5963382,
+  "longitude": -121.38122229999999,
+  "rating": 4.5,
+  "ratingCount": 183,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental hygienist",
+    "Oral surgeon",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.dentistsofarden.com/?sc_cid=GBP%3AO%3AGP%3A333%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp&y_source=1_MTIwMzA0NDYtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+  "phoneNumber": "(916) 241-0873",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "8:30 AM–5 PM",
+    "Wednesday": "8:30 AM–5 PM",
+    "Thursday": "8:30 AM–5 PM",
+    "Friday": "8:30 AM–3 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.DentistsofArden.com/about-us/dentist-appointment/?sc_cid=GBP_reserve:O:GP:333:Organic_Search:General:na&_vsrefdom=organic_gbp_reserve&y_source=1_MTIwMzA0NDYtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D&rwg_token=ALcMQYZY2NQAMcwGytuKXiP2Nnd3CGbuoXxatDMC5YrdZylS1gfEwwKlW5nQ0BSS--V97hA4J3eAn9_CJrbTSRcoFFzy95v5qw%3D%3D",
+    "https://www.dentistsofarden.com/about-us/dentist-appointment/?sc_cid=GBP_reserve%3AO%3AGP%3A333%3AOrganic_Search%3AGeneral%3Ana&_vsrefdom=organic_gbp_reserve&y_source=1_MTIwMzA0NDYtNzE1LWxvY2F0aW9uLnJlc2VydmF0aW9uX3VybA%3D%3D"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc2APYS1-Y6HQPQXAmhiiphsnXZ7HvxP2vknQ7wXuaTPUDy4ub7ngwBLdu5rzo4qBI8IErFbINHKvXqemy1Pek3-7n0T__C1ujRpKlTPu7wX5_3fpEm6OM2Z0LeOGNaYVf9S__SUg",
+  "cid": "11941234003435082144",
+  "fid": "0x809adb0b5065c3eb:0xa5b7c90f0a9051a0",
+  "placeId": "ChIJ68NlUAvbmoARoFGQCg_Jt6U"
+}

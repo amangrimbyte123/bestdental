@@ -1,0 +1,28 @@
+{
+  "position": 19,
+  "title": "Scripps Family Dental",
+  "address": "103 Scripps Dr #8, Sacramento, CA 95825",
+  "latitude": 38.572291,
+  "longitude": -121.409109,
+  "rating": 5,
+  "ratingCount": 168,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://www.scrippsfamilydental.com/",
+  "phoneNumber": "(916) 929-1156",
+  "openingHours": {
+    "Monday": "7 AM–3 PM",
+    "Tuesday": "7 AM–3 PM",
+    "Wednesday": "7 AM–3 PM",
+    "Thursday": "7 AM–3 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdoB7tLycHvwWuU9m0x7mkpEUTjb1zNlWxCrdFTTdtyKVJ1pc63-AmTj7tPpfxMnCSuwxWHiiF5aiWOFUQbrduSMvP3PT8isutEGy2JTYRzapIgJM5d6sbLG-y1sM1tvGKyChIv",
+  "cid": "7066866221183835351",
+  "fid": "0x809adaf87849059d:0x62128d62e4de9cd7",
+  "placeId": "ChIJnQVJePjamoAR15ze5GKNEmI"
+}

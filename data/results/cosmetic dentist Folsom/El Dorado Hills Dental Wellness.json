@@ -1,0 +1,39 @@
+{
+  "position": 20,
+  "title": "El Dorado Hills Dental Wellness",
+  "address": "2222 Francisco Dr Ste 460, El Dorado Hills, CA 95762",
+  "latitude": 38.709857,
+  "longitude": -121.0865807,
+  "rating": 4.9,
+  "ratingCount": 94,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental clinic",
+    "Dental hygienist",
+    "Dental implants periodontist",
+    "Emergency dental service",
+    "Oral surgeon",
+    "Orthodontist",
+    "Teeth whitening service"
+  ],
+  "website": "https://eldoradohillsdentalwellness.com/",
+  "phoneNumber": "(916) 933-3011",
+  "openingHours": {
+    "Monday": "8:30 AM–5 PM",
+    "Tuesday": "8:30 AM–5 PM",
+    "Wednesday": "8:30 AM–5 PM",
+    "Thursday": "8:30 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://dental4.me/dentalwellness/1"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeyD74UpbgoXchTaGuhaodvCSrPFBEf5nyO-apjSm3ycFQyoXv0xmNYIVFyPB2pnE4hD1d0GsS6HVOA7adulDOBR6sF8YWbhEfdUT94YreaHSz4M6-VKUpmUbCqGBoPWet58wT4",
+  "cid": "669560006424297451",
+  "fid": "0x809ae356b5bbb311:0x94ac14742ba7feb",
+  "placeId": "ChIJEbO7tVbjmoAR63-6QkfBSgk"
+}

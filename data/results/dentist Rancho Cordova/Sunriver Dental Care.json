@@ -1,0 +1,31 @@
+{
+  "position": 8,
+  "title": "Sunriver Dental Care",
+  "address": "2200 Sunrise Blvd #100, Gold River, CA 95670",
+  "latitude": 38.6228833,
+  "longitude": -121.2672533,
+  "rating": 4.8,
+  "ratingCount": 81,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://sunriverdentalcare.com/",
+  "phoneNumber": "(916) 635-1191",
+  "openingHours": {
+    "Monday": "7:30 AM–4:30 PM",
+    "Tuesday": "7:30 AM–4:30 PM",
+    "Wednesday": "7:30 AM–4:30 PM",
+    "Thursday": "7:30 AM–4:30 PM",
+    "Friday": "7:30 AM–1 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.sunriverdentalcare.com/appointments/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdqzoZHI1ChGVv2Z9-mlBvLzd5nGW0kOmKku8OSAJFiFpOz_A7l_6XtlHgxhoyR2JoDxUbcOKzb2CNlZhQ6osClxPtZhQEk5pwD6X6Rz4VNnDUoWKeL4XicWyQgqE13DR0UQKDF",
+  "cid": "9712870018709921860",
+  "fid": "0x809add86147f9a97:0x86cb0bd22ebf2044",
+  "placeId": "ChIJl5p_FIbdmoARRCC_LtILy4Y"
+}

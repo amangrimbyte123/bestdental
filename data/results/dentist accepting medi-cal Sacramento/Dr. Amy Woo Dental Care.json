@@ -1,0 +1,31 @@
+{
+  "position": 5,
+  "title": "Dr. Amy Woo Dental Care",
+  "address": "2627 K St, Sacramento, CA 95816",
+  "latitude": 38.5733306,
+  "longitude": -121.4713427,
+  "rating": 5,
+  "ratingCount": 294,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist",
+    "Dental implants provider",
+    "Teeth whitening service"
+  ],
+  "website": "https://www.dramywoo.com/",
+  "phoneNumber": "(916) 443-8955",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRuMKgEEpqBSTyzdkBfT3pACwqt8mWndJqbwNTJuTDUvsFk3_XyjZjf4EtiA11mhOQpZpAgwTQRHGvcegtC2LBsR8aBSzgG6D909oK6FdFv9qqYb0yrKpZVNboi4B5degcNionKQ",
+  "cid": "3449658611062646192",
+  "fid": "0x809ad0c032f90b81:0x2fdfa63accc1a5b0",
+  "placeId": "ChIJgQv5MsDQmoARsKXBzDqm3y8"
+}

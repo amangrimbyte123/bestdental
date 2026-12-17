@@ -1,0 +1,28 @@
+{
+  "position": 3,
+  "title": "Therese L OBrien DDS Inc.",
+  "address": "2409 L St #2, Sacramento, CA 95816",
+  "latitude": 38.573195399999996,
+  "longitude": -121.47509559999999,
+  "rating": 4.9,
+  "ratingCount": 33,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist"
+  ],
+  "phoneNumber": "(916) 447-3600",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=cneAY-FZ2ZBPmC5jjs-Rvw&cb_client=search.gws-prod.grass&w=80&h=92&yaw=359.14972&pitch=0&thumbfov=100",
+  "cid": "17613319721396534641",
+  "fid": "0x809ad0c23b2938eb:0xf46f14f79d38fd71",
+  "placeId": "ChIJ6zgpO8LQmoARcf04nfcUb_Q"
+}

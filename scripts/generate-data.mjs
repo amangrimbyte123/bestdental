@@ -636,7 +636,7 @@ if (!fs.existsSync(SITE_FILE)) {
   fs.writeFileSync(SITE_FILE, JSON.stringify({
     siteName: BRAND,
     tagline: 'Find a Trusted Dentist Near You',
-    domain: 'bestdental.example.com',
+    domain: 'bestdentalca.com',
     logo: '',
     logoMark: '/logo-mark.png',
     logoAlt: BRAND,
@@ -644,8 +644,8 @@ if (!fs.existsSync(SITE_FILE)) {
     bannerAlt: 'Bright, modern dental office reception area',
     aboutImage: '/about.jpg',
     favicon: '/favicon.ico',
-    primaryColor: '#0E7C7B',
-    secondaryColor: '#F4A259',
+    primaryColor: '#0b6b66',
+    secondaryColor: '#0b6b66',
     supportEmail: 'info@bestdentalca.com',
     contactPhone: '(000) 000-0000',
     metaTitle: `${BRAND} — Find a Trusted Dentist Near You`,
@@ -663,7 +663,7 @@ if (!fs.existsSync(SITE_FILE)) {
     schemaOrgType: 'Dentist',
     businessName: BRAND,
     businessAddress: 'United States',
-    footerText: `© ${RUN_DATE.slice(0, 4)} ${BRAND}. All rights reserved. Listings are aggregated from public sources; contact each practice to confirm details.`,
+    footerText: `© ${RUN_DATE.slice(0, 4)} ${BRAND}. All rights reserved.`,
     isLive: true,
     generatedAt: RUN_DATE,
   }, null, 2));

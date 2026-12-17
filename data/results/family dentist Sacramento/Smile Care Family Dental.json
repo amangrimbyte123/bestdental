@@ -1,0 +1,27 @@
+{
+  "position": 19,
+  "title": "Smile Care Family Dental",
+  "address": "1824 Avondale Ave Ste B, Sacramento, CA 95825",
+  "latitude": 38.5975351,
+  "longitude": -121.3954306,
+  "rating": 3.8,
+  "ratingCount": 21,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "phoneNumber": "(916) 481-0594",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=Ecz7UHWYGxcHjMZKtMCUxQ&cb_client=search.gws-prod.grass&w=80&h=92&yaw=309.88297&pitch=0&thumbfov=100",
+  "cid": "8421505832436394183",
+  "fid": "0x809adb859a94e95b:0x74df32ef804068c7",
+  "placeId": "ChIJW-mUmoXbmoARx2hAgO8y33Q"
+}

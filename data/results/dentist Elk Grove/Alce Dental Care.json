@@ -1,0 +1,28 @@
+{
+  "position": 15,
+  "title": "Alce Dental Care",
+  "address": "9320 Elk Grove Blvd #170, Elk Grove, CA 95624",
+  "latitude": 38.4082302,
+  "longitude": -121.35189589999999,
+  "rating": 4.5,
+  "ratingCount": 265,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://www.alce.dental/",
+  "phoneNumber": "(916) 714-5422",
+  "openingHours": {
+    "Monday": "9 AM–6 PM",
+    "Tuesday": "9 AM–6 PM",
+    "Wednesday": "9 AM–6 PM",
+    "Thursday": "9 AM–6 PM",
+    "Friday": "9 AM–6 PM",
+    "Saturday": "8 AM–3 PM",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcoxUPTh2GZ70lQiPXK78WMCZeYQzHX9pwWVFavS3EL6IGASREdFGzXj6QwMBG3V5QSuzxxzSPSv6tCtMxZfeSczbXPjLeA61eW5zfW8r54h03gd_1wY6yNsHlL9vzPDaO7ej8",
+  "cid": "15213156999972469289",
+  "fid": "0x809ac16451cad68d:0xd31ffdb04f9b3a29",
+  "placeId": "ChIJjdbKUWTBmoARKTqbT7D9H9M"
+}

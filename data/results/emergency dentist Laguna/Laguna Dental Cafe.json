@@ -1,0 +1,28 @@
+{
+  "position": 6,
+  "title": "Laguna Dental Cafe",
+  "address": "9108 Laguna Main St STE 2A, Elk Grove, CA 95758",
+  "latitude": 38.4266678,
+  "longitude": -121.47076,
+  "rating": 4.9,
+  "ratingCount": 42,
+  "type": "Dental clinic",
+  "types": [
+    "Dental clinic"
+  ],
+  "website": "http://www.dentalcafe.net/",
+  "phoneNumber": "(916) 478-9810",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "Closed",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe4l48jF0m-lt28kpu26ElNsd0bM2RMJl-PS9zhxrGdZKZqxnF5alZTiCWjZBBV-YEJkbHmaCmzNMtqjqoEmJykTzszxI0U3afJpwpw95cJUYE1L6UK2-pRaEy1gN5fexXJ0dcNAqeC-3hL",
+  "cid": "12035777432724421059",
+  "fid": "0x809ac918d9e5167d:0xa707abce8933b9c3",
+  "placeId": "ChIJfRbl2RjJmoARw7kzic6rB6c"
+}

@@ -1,0 +1,27 @@
+{
+  "position": 12,
+  "title": "Dunbar Orthodontics - J. Patrick Dunbar, D.D.S.",
+  "address": "785 Hana Way #104, Folsom, CA 95630",
+  "latitude": 38.667770399999995,
+  "longitude": -121.1453512,
+  "rating": 4.9,
+  "ratingCount": 82,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist"
+  ],
+  "phoneNumber": "(916) 983-2434",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–4 PM",
+    "Wednesday": "8 AM–4 PM",
+    "Thursday": "8 AM–4 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdPL7JltTZKszTvDzq1g-wGGXwhXjWREVkoE0J27eisPq4epqpX-jyaqgC3i18ovdZia2FD8TXB0Zi9TIVW0papwILza0AVmRe2ykPrtu0hlZuzXwEfMz9uyEznQ-p2CzbjIbRQ",
+  "cid": "17460075058786304853",
+  "fid": "0x809ae4404ccc9ffb:0xf24ea5c22e9d8355",
+  "placeId": "ChIJ-5_MTEDkmoARVYOdLsKlTvI"
+}

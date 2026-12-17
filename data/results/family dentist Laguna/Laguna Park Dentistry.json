@@ -1,0 +1,33 @@
+{
+  "position": 1,
+  "title": "Laguna Park Dentistry",
+  "address": "4827 Laguna Park Dr #1, Elk Grove, CA 95758",
+  "latitude": 38.4288902,
+  "longitude": -121.4475863,
+  "rating": 2.9,
+  "ratingCount": 15,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Cosmetic dentist"
+  ],
+  "website": "https://www.lagunaparkdentistry.com/",
+  "phoneNumber": "(916) 376-7106",
+  "openingHours": {
+    "Monday": "9 AM–5 PM",
+    "Tuesday": "9 AM–5 PM",
+    "Wednesday": "9 AM–5 PM",
+    "Thursday": "9 AM–5 PM",
+    "Friday": "9 AM–5 PM",
+    "Saturday": "9 AM–5 PM",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.lagunaparkdentistry.com/contact"
+  ],
+  "isUnclaimedListing": true,
+  "thumbnailUrl": "https://streetviewpixels-pa.googleapis.com/v1/thumbnail?panoid=aB-u7WlmflmNigIHol0ijg&cb_client=search.gws-prod.grass&w=80&h=92&yaw=220.70068&pitch=-1.9264009&thumbfov=100",
+  "cid": "9721154786375619286",
+  "fid": "0x809ac64678396881:0x86e87ac5f881d2d6",
+  "placeId": "ChIJgWg5eEbGmoAR1tKB-MV66IY"
+}

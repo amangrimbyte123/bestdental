@@ -1,0 +1,32 @@
+{
+  "position": 16,
+  "title": "Elk Grove Dental Care",
+  "address": "9105 Bruceville Rd Ste 8A, Elk Grove, CA 95758",
+  "latitude": 38.4268479,
+  "longitude": -121.4172966,
+  "rating": 4.7,
+  "ratingCount": 33,
+  "type": "Dentist",
+  "types": [
+    "Dentist",
+    "Dental implants periodontist",
+    "Dental clinic",
+    "Endodontist",
+    "Oral surgeon",
+    "Pediatric dentist"
+  ],
+  "phoneNumber": "(916) 478-2521",
+  "openingHours": {
+    "Monday": "9 AM–4 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "8 AM–5 PM",
+    "Sunday": "Closed"
+  },
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcBj6H2dyVmqMiEkSEXTPN7sWYPrSWWVHEoIXHEbArtmxFtnkuKRwqgkXW7QSH7w0nSH7-_GQkiaxryEutIxGbTsrqGQutBkIsSxVvfeo9M3keAao2S5Ad6ZswB3EiFUAwBPglU",
+  "cid": "7141042887454593686",
+  "fid": "0x809ac648b31f78c3:0x631a14abd88f9296",
+  "placeId": "ChIJw3gfs0jGmoARlpKP2KsUGmM"
+}

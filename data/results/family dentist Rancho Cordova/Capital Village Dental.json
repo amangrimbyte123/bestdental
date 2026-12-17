@@ -1,0 +1,31 @@
+{
+  "position": 9,
+  "title": "Capital Village Dental",
+  "address": "2366 Gold Meadow Way #110, Gold River, CA 95670",
+  "latitude": 38.621976499999995,
+  "longitude": -121.2620506,
+  "rating": 4.8,
+  "ratingCount": 127,
+  "type": "Dentist",
+  "types": [
+    "Dentist"
+  ],
+  "website": "https://capitalvillagedental.com/",
+  "phoneNumber": "(916) 859-0766",
+  "openingHours": {
+    "Monday": "8 AM–5 PM",
+    "Tuesday": "8 AM–5 PM",
+    "Wednesday": "8 AM–5 PM",
+    "Thursday": "8 AM–5 PM",
+    "Friday": "8 AM–5 PM",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://capitalvillagedental.net/"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLflW-ggAxioi_AprCzMHJG7lcXUFfMwwB368yk1GSlRpfrQqmFu-9x269pEqMHRqy523P-loWjG5HVS1ToKn2V6ZUxxsu8eMuRQc2ipCssA-91j6mSX5U4gfI5aYs3NPC-lfl62gQP89MM",
+  "cid": "17586534933869685531",
+  "fid": "0x809add471557df85:0xf40fec584b4ceb1b",
+  "placeId": "ChIJhd9XFUfdmoARG-tMS1jsD_Q"
+}

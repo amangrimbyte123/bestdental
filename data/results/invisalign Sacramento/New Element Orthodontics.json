@@ -1,0 +1,31 @@
+{
+  "position": 1,
+  "title": "New Element Orthodontics",
+  "address": "2525 K St #106, Sacramento, CA 95816",
+  "latitude": 38.573755899999995,
+  "longitude": -121.4729023,
+  "rating": 4.9,
+  "ratingCount": 136,
+  "type": "Orthodontist",
+  "types": [
+    "Orthodontist"
+  ],
+  "website": "http://www.newelementortho.com/",
+  "phoneNumber": "(916) 441-3925",
+  "openingHours": {
+    "Monday": "7:30 AM–5 PM",
+    "Tuesday": "7:30 AM–5 PM",
+    "Wednesday": "7 AM–4 PM",
+    "Thursday": "7 AM–4 PM",
+    "Friday": "Closed",
+    "Saturday": "Closed",
+    "Sunday": "Closed"
+  },
+  "bookingLinks": [
+    "https://www.newelementortho.com/appointment-request"
+  ],
+  "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdQa1mMQxt76XuWGeBeFwpeXI_jcDz2dG_ufK3_FfFsiEy_w5MPgsu5ppIRbLczgIJkXn1mcdP9C1Drb1kDvmavoeJG1CcQyXGNPhxBF471tCTQmI_GAmB_eP6DwKQKJbHQm9Tr_FH3AHT",
+  "cid": "12673070479819185830",
+  "fid": "0x809ad0c197a31c4f:0xafdfca74e31c9ea6",
+  "placeId": "ChIJTxyjl8HQmoARpp4c43TK368"
+}

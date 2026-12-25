@@ -8,6 +8,9 @@ import { EG_CITY } from '@/app/lib/elkgrove';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import ShowMore from '@/app/components/bd/ShowMore';
+import CitySections from '@/app/components/bd/CitySections';
+import { getCityContent } from '@/app/lib/cityContent';
 
 export const dynamicParams = false;
 export const revalidate = false;
@@ -23,11 +26,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { slug } = await params;
   const city = await getCityBySlug(slug);
   if (!city) return { title: 'City not found' };
+  const content = getCityContent(city.slug);
+  const n = city.listingCount;
+  const st = stateCode(city.stateSlug, city.state);
+  const title = content ? `Dentists in ${city.name}, ${st}: Directory, Reviews & Hours | Best Dental` : city.seoTitle;
+  const description = content
+    ? `Directory of ${n} ${plural(n, 'dentist', 'dentists')} in ${city.name}, ${st} with Google ratings, hours and locations, plus emergency care, typical costs, Denti-Cal info and ZIP coverage.`
+    : city.seoDescription;
   return {
-    title: city.seoTitle,
-    description: city.seoDescription,
+    title,
+    description,
     alternates: { canonical: `/cities/${city.slug}` },
-    openGraph: { title: city.h1Title, description: city.seoDescription },
+    openGraph: { title: content ? `Dentists in ${city.name}, ${st}` : city.h1Title, description },
   };
 }
 
@@ -47,6 +57,7 @@ export default async function CityPage({ params }: PageProps) {
   const serviceLinks = (await getServiceLinks({ citySlug: city.slug })).slice(0, 30);
   const nearby = s.n === 0 ? (await getCitiesByStateSlug(city.stateSlug)).filter((c) => c.listingCount > 0 && c.slug !== city.slug).slice(0, 8) : [];
   const top = list[0];
+  const content = getCityContent(city.slug);
 
   return (
     <div className="bd bd-page">
@@ -72,9 +83,9 @@ export default async function CityPage({ params }: PageProps) {
           </>
         ) : (
           <>
-            <h1>Dentists in {city.name}, {st}: {s.n} {plural(s.n, 'practice', 'practices')}, reviews and hours</h1>
+            <h1>{content ? `Dentists in ${city.name}, ${st}` : `Dentists in ${city.name}, ${st}: ${s.n} ${plural(s.n, 'practice', 'practices')}, reviews and hours`}</h1>
             <p className="lede">
-              {s.n === 1
+              {content ? content.lede : s.n === 1
                 ? `${city.name} has 1 dental practice in our directory. It holds ${s.avg.toFixed(1)} stars across ${s.total.toLocaleString('en-US')} Google reviews.`
                 : `${s.n} dental practices in ${city.name}. The average practice holds ${s.avg.toFixed(1)} stars across ${s.total.toLocaleString('en-US')} Google reviews; ${s.top45} ${plural(s.top45, 'is', 'are')} rated 4.5 or higher and ${satPhrase(s.sat, s.n)}. Ranked by rating, adjusted for review count.`}
             </p>
@@ -90,8 +101,9 @@ export default async function CityPage({ params }: PageProps) {
 
             <div className="grid">
               <main>
-                <h2>Top-ranked {city.name} dentists</h2>
-                {list.slice(0, 100).map((l, i) => {
+                <h2>Top Rated Dentists in {city.name}</h2>
+                <p className="method"><b>How this directory is ordered:</b> by Google rating adjusted for review count, so practices with a strong record of reviews appear first. Listings use public Google data and are not paid placements. <Link href="/methodology">Full methodology</Link></p>
+                <ShowMore label="Load more dentists" items={list.map((l, i) => {
                   const h = hoursOf(l);
                   return (
                     <div className="card" key={l.slug}>
@@ -109,7 +121,7 @@ export default async function CityPage({ params }: PageProps) {
                       </div>
                     </div>
                   );
-                })}
+                })} />
 
                 {s.n > 1 && (
                   <div className="box">
@@ -131,10 +143,12 @@ export default async function CityPage({ params }: PageProps) {
                   </div>
                 )}
 
+                {content && <CitySections city={city} list={list} />}
+
                 {serviceLinks.length > 0 && (
                   <div className="box">
                     <h2>Dental services in {city.name}</h2>
-                    <div className="links">{serviceLinks.map((x) => <Link key={x.slug} href={`/${x.slug}`}>{x.name}</Link>)}</div>
+                    <ShowMore as="links" className="links" step={12} label="Load more services" items={serviceLinks.map((x) => <Link key={x.slug} href={`/${x.slug}`}>{x.name}</Link>)} />
                   </div>
                 )}
 

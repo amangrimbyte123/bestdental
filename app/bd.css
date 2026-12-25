@@ -140,5 +140,6 @@ main:has(> .bd-page){background:#faf9f6}
 .bd .faq[open] summary::after{content:"–"}
 .bd .faq p{margin:0 0 14px;color:var(--mute)}
 .bd .more{scroll-margin-top:140px}
+.bd .more .mi{display:contents}.bd .more .mi[hidden]{display:none}
 .bd .morebtn{text-align:center;margin:18px 0}
 @media(max-width:620px){.bd .cols{grid-template-columns:1fr}}

@@ -1,0 +1,132 @@
+{
+  "cost": [
+    {
+      "treatment": "New-patient exam + X-rays",
+      "price": "$75-$250"
+    },
+    {
+      "treatment": "Routine cleaning",
+      "price": "$100-$200"
+    },
+    {
+      "treatment": "Filling (one tooth)",
+      "price": "$150-$400"
+    },
+    {
+      "treatment": "Crown",
+      "price": "$1,000-$2,000"
+    },
+    {
+      "treatment": "Single dental implant",
+      "price": "$3,500-$6,000"
+    },
+    {
+      "treatment": "Invisalign (full)",
+      "price": "$4,000-$7,000"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are these dentists accepting new patients, and how do I book?",
+      "a": "Most {city} offices accept new patients and let you book by phone or through their website. When you call, ask how soon the next appointment is, whether they offer same-day visits for emergencies, and whether new-patient forms can be completed online before you arrive."
+    },
+    {
+      "q": "Will I get a treatment plan and price estimate before any work starts?",
+      "a": "You should. Ask for a written treatment plan listing the total cost, what each step involves, how many visits it takes, and whether there are lower-cost alternatives, before you agree to anything. For major work like implants, crowns or braces, it's reasonable to get a second opinion."
+    },
+    {
+      "q": "How much does a dental visit cost in {city} without insurance?",
+      "a": "In California, a new-patient exam with X-rays typically runs $75-$250 and a cleaning $100-$200, though a first visit can cost more if treatment is needed. Prices vary by office, so ask for a quote when you book, and ask about any cash or new-patient discount."
+    },
+    {
+      "q": "Do {city} dentists offer payment plans or financing?",
+      "a": "Many do. Offices commonly offer in-house membership plans for uninsured patients, interest-free payment plans, or third-party financing such as CareCredit for larger treatments. Ask what's available when you receive your estimate so you can spread the cost."
+    },
+    {
+      "q": "Which insurance do {city} dentists accept?",
+      "a": "Most accept major PPO plans such as Delta Dental, Cigna, MetLife and Guardian, and many will file the claim for you. Accepted plans vary from office to office, so confirm your specific plan, and whether they're in-network, when you book."
+    },
+    {
+      "q": "Do {city} dentists accept Denti-Cal (Medi-Cal)?",
+      "a": "Some do, but participation and open panels change often, so call the office and ask if they currently accept Denti-Cal and have openings. You can also use Medi-Cal Dental's \"Find a Dentist\" tool. We don't mark it per practice because availability changes too often to list reliably."
+    },
+    {
+      "q": "What should I do in a dental emergency?",
+      "a": "Call a dentist that offers emergency or same-day care and describe what happened so they can triage you. For a knocked-out tooth, keep it moist and try to be seen within the hour. Severe swelling or trouble breathing or swallowing is a medical emergency, so go to the ER."
+    }
+  ],
+  "cities": {
+    "anaheim-ca": {
+      "lede": "Anaheim's 20 listed dentists lean heavily toward cosmetic work, and 12 of them open on Saturdays, which is unusually good for weekend appointments. 7 Day Dental has by far the most reviews, and Brilliance Dental of Anaheim tops the list on rating. The city average is a strong 4.8 stars. Look through them and call to sort out insurance before you go."
+    },
+    "beverly-hills-ca": {
+      "lede": "There is just one Beverly Hills dentist on the site right now: Christina Samra DDS, which carries a clean five star record for general, cosmetic and implant care. Everything you need to reach them, from reviews to opening hours, is below. It is worth a quick call to confirm they are taking patients and to ask about insurance. We will list more Beverly Hills offices as we verify them."
+    },
+    "burbank-ca": {
+      "lede": "Burbank has 18 dental offices, a few of which list emergency dental service for same day problems. Coastland Dental has the most reviews, and BB Dental Care sits at the top of the ratings. Seven practices open on Saturdays. Have a look through the list and call to confirm hours and insurance before booking."
+    },
+    "cameron-park-ca": {
+      "lede": "Cameron Park Family Dentistry is the single office listed in Cameron Park so far, a 4.9 star practice offering general, cosmetic and implant treatment. You can see its reviews, address, phone number and hours further down the page. Call ahead to check they can fit you in and to sort out insurance. More Cameron Park dentists will appear here as we verify them."
+    },
+    "carlsbad-ca": {
+      "lede": "Carlsbad has two dental offices listed so far, including Camino Real Orthodontics in La Costa if you are after braces or aligners. Both are highly rated, and one keeps Saturday hours. It is a short list for now, so call to check availability and whether they take your plan. We add more Carlsbad practices as we verify them."
+    },
+    "carmichael-ca": {
+      "lede": "Carmichael has 13 dental offices at a solid 4.8 average. Parish Family Dental has the deepest set of reviews, and Mission Dental earns a top rating from its patients. Only a couple open on Saturdays, so weekdays are your best bet. Shortlist a few nearby and call to check they are accepting patients and take your insurance."
+    },
+    "citrus-heights-ca": {
+      "lede": "The one Citrus Heights office listed so far is a 24 hour emergency dentist, handy if you are dealing with sudden pain or a broken tooth at an odd hour. You will find its details and hours below. Call first so they can tell you what to do and how soon they can see you. We add more Citrus Heights practices as we verify them."
+    },
+    "el-dorado-hills-ca": {
+      "lede": "El Dorado Hills has 18 dentists at a high 4.8 average, with a good number of family and pediatric options for kids. Lyons Orthodontics is the most reviewed name in town. None currently list Saturday hours, so plan on a weekday visit and call early since slots fill up. Check they take your insurance when you book."
+    },
+    "elk-grove-ca": {
+      "lede": "Elk Grove is one of the larger lists here, 111 dentists covering everything from family and cosmetic care to orthodontics and implants. Sacramento Valley Dental Specialists has the most reviews by far, and a couple of offices, including Justin L Reich Inc, even list 24 hour availability. Twenty seven practices open on Saturdays. Find a few near you and call to check they are taking new patients and take your insurance.",
+      "areas": "Laguna, Laguna West, East Franklin and Sheldon",
+      "nearby": [
+        "sacramento-ca",
+        "rancho-cordova-ca",
+        "galt-ca"
+      ]
+    },
+    "encinitas-ca": {
+      "lede": "Encinitas scores a 4.9 average across 18 offices, and orthodontists are especially well represented if you are looking into braces or aligners. McElroy Smiles leads on review count. There are no Saturday listings at the moment, so aim for a weekday appointment. Call to confirm the office handles what you need and takes your plan."
+    },
+    "fair-oaks-ca": {
+      "lede": "Fair Oaks has two dentists listed, led by Madison Family Dental Group, which also handles younger patients. Both sit around a 4.8 rating. Neither lists Saturday hours right now, so plan a weekday appointment and call ahead. More Fair Oaks offices will be added as we verify them."
+    },
+    "folsom-ca": {
+      "lede": "Folsom punches above its size, 71 dentists at a 4.8 average, which is one of the highest in the area. Smile & Co. stands out with a 5.0 rating from more than 1,100 reviews, and there is a healthy mix of family dentists, cosmetic offices and orthodontists. Nine practices list Saturday hours if weekdays are tight. Have a look, then call to confirm availability and insurance."
+    },
+    "galt-ca": {
+      "lede": "Galt has 18 dental offices, most of them general and family practices rather than specialists. DNTL Hub Galt has the most reviews, while Dry Creek Family Dental holds a perfect rating. It is a smaller market, so call ahead since weekday slots and Saturday availability are limited. Ask about insurance when you phone."
+    },
+    "gold-river-ca": {
+      "lede": "Gold River is a small market with 7 dental offices, but they are well rated at a 4.9 average, including a couple of options for children. Gold River Smiles has the most reviews locally. There are no Saturday listings, so plan a weekday visit. Call ahead to confirm availability and insurance."
+    },
+    "orangevale-ca": {
+      "lede": "Orangevale has three dental practices, and between them they cover general, cosmetic and even endodontic care. Thomas Family Dentistry and Orangevale Dental Group are neck and neck on reviews, both well rated. One office opens on Saturday. With only a few choices, it is worth calling each to see who fits your needs and insurance."
+    },
+    "pasadena-ca": {
+      "lede": "Pasadena's 14 dentists skew toward cosmetic and implant work, and one office, Pasadena Smiles, even lists 24 hour availability for emergencies. Hastings Ranch Dental Group has the most reviews, and Legacy Dental tops the ratings. Four practices open on Saturdays. Look through them and call to confirm hours and insurance."
+    },
+    "rancho-cordova-ca": {
+      "lede": "Rancho Cordova has 30 dental practices, including several oral surgeons and a couple of offices that offer emergency care. Sun Center Dentistry leads on rating, while Sunrise Orthodontics has the most reviews in town. Eight offices open on Saturdays. Pick a few close to you and call to check they are taking new patients and accept your plan."
+    },
+    "sacramento-ca": {
+      "lede": "Sacramento is the biggest market on the site, with 149 dental offices and more than 30,000 Google reviews between them. They range from large downtown clinics to small neighborhood practices, and a few list emergency dental service if you are in pain. D2O Dental sits at the top of the list, but scroll through and you will find a well rated office in most parts of the city. Check hours and whether they take your insurance before you book."
+    },
+    "san-diego-ca": {
+      "lede": "San Diego's 20 offices average a high 4.9 stars, among the best on the site, and almost every one does cosmetic and implant work. Mesa Dental carries the most reviews with over 1,800, and Libby Dental leads on rating. Weekend options are thin though, with just one Saturday office, so book weekdays where you can. Call ahead to confirm the treatment you need and your insurance."
+    },
+    "san-jose-ca": {
+      "lede": "San Jose's list runs 20 dentists deep, and nearly all of them offer cosmetic treatments alongside general care. Willow Glen Dental is both the top rated and the most reviewed office in the city. Seven practices keep Saturday hours. Shortlist the ones near you, then call to check availability and whether they are in your insurance network."
+    },
+    "south-pasadena-ca": {
+      "lede": "South Pasadena has two dental offices, with Huntington Dental Excellence leading on reviews and covering cosmetic work, whitening and emergency visits. Ratings are strong at around 4.7. There are no Saturday listings yet, so aim for a weekday. Call to confirm the service you need and your insurance; we add more offices as we verify them."
+    },
+    "west-sacramento-ca": {
+      "lede": "If you are in West Sacramento, Dentists of West Sacramento is the one office listed here for now, covering routine care plus cosmetic work and whitening. Scroll down for its rating, reviews, address, phone and hours. A quick call will confirm availability and whether they take your plan. We are adding more West Sacramento practices as we verify them."
+    }
+  }
+}

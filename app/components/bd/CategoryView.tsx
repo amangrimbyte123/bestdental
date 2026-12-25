@@ -5,6 +5,7 @@ import { getSiteUrl } from '@/app/lib/site';
 import { digits, plural, listJoin } from '@/app/lib/directory';
 import { facts, fmt, existingCategories, existingZips, EG_NAME, EG_CITY, MIN_REVIEWS, type CategoryData } from '@/app/lib/elkgrove';
 import type { Listing } from '@/app/lib/database';
+import ShowMore from '@/app/components/bd/ShowMore';
 
 const BASE = `/cities/${EG_CITY}`;
 
@@ -104,7 +105,7 @@ export async function CategoryView({ d }: { d: CategoryData }) {
               <>
                 <h2 id="also">Also offering {cat.offer}</h2>
                 <p className="fine">These practices qualify but are outside the top {N}{also.some((m) => (m.l.ratingCount || 0) < MIN_REVIEWS) ? `, or have fewer than ${MIN_REVIEWS} Google reviews` : ''}.</p>
-                {also.map((m, i) => <CatCard key={m.l.slug} l={m.l} rank={N + i + 1} evidence={cat.insurance || m.via === 'website' ? m.evidence : undefined} evLabel={evLabel} />)}
+                <ShowMore label="Load more dentists" items={also.map((m, i) => <CatCard key={m.l.slug} l={m.l} rank={N + i + 1} evidence={cat.insurance || m.via === 'website' ? m.evidence : undefined} evLabel={evLabel} />)} />
               </>
             )}
             <Faq items={faq} />

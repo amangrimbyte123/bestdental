@@ -68,7 +68,7 @@ export default async function ServicePage({ params }: PageProps) {
               <>
                 <h2>{c?.listHeading ?? `Top-ranked practices for ${service.name.toLowerCase()}`}</h2>
                 {c && <p className="method"><b>How we rank these:</b> {c.method} <Link href="/methodology">Full methodology</Link></p>}
-                <ShowMore label="More dentists" items={list.slice(0, 50).map((l, i) => <ListingCard key={l.slug} l={l} rank={i + 1} eager={i < 3} showCity />)} />
+                <ShowMore label="Load more dentists" items={list.slice(0, 50).map((l, i) => <ListingCard key={l.slug} l={l} rank={i + 1} eager={i < 3} showCity />)} />
               </>
             ) : (
               <div className="box">
@@ -80,12 +80,12 @@ export default async function ServicePage({ params }: PageProps) {
             {cityGroups.length > 0 && (
               <div className="box">
                 <h2>{service.name} by city</h2>
-                {cityGroups.map((g) => (
+                <ShowMore step={4} label="Load more cities" items={cityGroups.map((g) => (
                   <div key={g.citySlug || 'california'}>
                     <h3>{g.citySlug ? <Link href={`/cities/${g.citySlug}`}>{g.name}</Link> : 'All of California'}</h3>
                     <div className="links">{g.items.map((l) => <Link key={l.slug} href={`/${l.slug}`}>{l.name}{l.listingCount > 0 ? ` (${l.listingCount})` : ''}</Link>)}</div>
                   </div>
-                ))}
+                ))} />
               </div>
             )}
             <div className="box">

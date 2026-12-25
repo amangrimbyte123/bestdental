@@ -1,9 +1,11 @@
+import { Fragment } from 'react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { computeStats, pct } from '@/app/lib/stats';
 import { getSiteUrl } from '@/app/lib/site';
 import { getBasicInfo } from '@/app/lib/database';
 import JsonLd, { breadcrumbList } from '@/app/components/JsonLd';
+import ShowMore from '@/app/components/bd/ShowMore';
 
 export const revalidate = false;
 export const metadata: Metadata = {
@@ -42,20 +44,18 @@ export default async function Statistics() {
 
         <div className="box">
           <h2>Practices by city</h2>
-          <table>
-            <thead><tr><th>City</th><th className="num">Practices</th><th className="num">Avg rating</th><th className="num">Google reviews</th><th className="num">Open Saturday</th></tr></thead>
-            <tbody>
-              {s.rows.map((r) => (
-                <tr key={r.slug}>
+          <ShowMore as="rows" step={10} label="Load more cities"
+            head={<thead><tr><th>City</th><th className="num">Practices</th><th className="num">Avg rating</th><th className="num">Google reviews</th><th className="num">Open Saturday</th></tr></thead>}
+            items={s.rows.map((r) => (
+                <Fragment key={r.slug}>
                   <td><Link href={`/cities/${r.slug}`}>{r.name}</Link></td>
                   <td className="num">{r.n}</td>
                   <td className="num">{r.avg.toFixed(1)}</td>
                   <td className="num">{r.reviews.toLocaleString('en-US')}</td>
                   <td className="num">{r.sat} of {r.n}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+                </Fragment>
+            ))}
+          />
         </div>
 
         <div className="box">

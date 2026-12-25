@@ -6,6 +6,7 @@ import { getSiteUrl } from '@/app/lib/site';
 import { digits, plural } from '@/app/lib/directory';
 import { facts, fmt, EG_NAME, EG_CITY, MIN_REVIEWS } from '@/app/lib/elkgrove';
 import type { Listing } from '@/app/lib/database';
+import ShowMore from '@/app/components/bd/ShowMore';
 
 const BASE = `/cities/${EG_CITY}`;
 
@@ -39,7 +40,7 @@ export async function ZipView({ zip, top, rest, all, N }: { zip: string; top: Li
               <>
                 <h2 id="more">More dentists in {zip}</h2>
                 <p className="fine">Practices outside the top {N}, or with fewer than {MIN_REVIEWS} Google reviews.</p>
-                {rest.map((l, i) => <CatCard key={l.slug} l={l} rank={N + i + 1} />)}
+                <ShowMore label="Load more dentists" items={rest.map((l, i) => <CatCard key={l.slug} l={l} rank={N + i + 1} />)} />
               </>
             )}
             <Faq items={faq} />

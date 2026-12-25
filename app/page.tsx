@@ -5,6 +5,7 @@ import { computeStats } from './lib/stats';
 import { guides } from './lib/guides';
 import JsonLd from './components/JsonLd';
 import HomeSearch from './components/bd/HomeSearch';
+import ShowMore from '@/app/components/bd/ShowMore';
 
 export const revalidate = false;
 
@@ -44,9 +45,7 @@ export default async function Home() {
 
         <section className="sec">
           <h2>Find a dentist by city</h2>
-          <div className="idx">
-            {s.rows.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name}<span>{c.n} {c.n === 1 ? 'practice' : 'practices'}</span></Link>)}
-          </div>
+          <ShowMore as="links" className="idx" step={12} label="Load more cities" items={s.rows.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name}<span>{c.n} {c.n === 1 ? 'practice' : 'practices'}</span></Link>)} />
           <p className="fine"><Link href="/cities">Browse all {s.citiesTotal} California cities</Link>. We are adding practices to more of them.</p>
         </section>
 

@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getKeywords, getTopics } from '@/app/lib/database';
+import ShowMore from '@/app/components/bd/ShowMore';
 
 export const revalidate = false;
 export const metadata: Metadata = {
@@ -28,10 +29,7 @@ export default async function TreatmentsPage() {
             <section className="sec" key={t.slug}>
               <h2>{t.topic}</h2>
               <p className="fine">{list.length.toLocaleString('en-US')} {list.length === 1 ? 'search' : 'searches'}</p>
-              <div className="links">
-                {list.slice(0, 72).map((k) => <Link key={k.slug} href={`/${k.slug}`}>{k.name}{k.listingCount > 0 ? ` (${k.listingCount})` : ''}</Link>)}
-              </div>
-              {list.length > 72 && <p className="fine">and {(list.length - 72).toLocaleString('en-US')} more</p>}
+              <ShowMore as="links" className="links" step={12} more={96} label="Load more searches" items={list.map((k) => <Link key={k.slug} href={`/${k.slug}`}>{k.name}{k.listingCount > 0 ? ` (${k.listingCount})` : ''}</Link>)} />
             </section>
           );
         })}

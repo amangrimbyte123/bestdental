@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getCities } from '../lib/database';
+import ShowMore from '@/app/components/bd/ShowMore';
 
 export const revalidate = false;
 export const metadata: Metadata = {
@@ -21,15 +22,13 @@ export default async function CitiesPage() {
         <p className="lede">{withList.length} California {withList.length === 1 ? 'city has' : 'cities have'} practices listed so far, and we are adding more.</p>
         <section className="sec">
           <h2>Cities with practices</h2>
-          <div className="idx">
-            {withList.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name}<span>{c.listingCount} {c.listingCount === 1 ? 'practice' : 'practices'}</span></Link>)}
-          </div>
+          <ShowMore as="links" className="idx" step={12} label="Load more cities" items={withList.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name}<span>{c.listingCount} {c.listingCount === 1 ? 'practice' : 'practices'}</span></Link>)} />
         </section>
         {rest.length > 0 && (
           <section className="sec">
             <h2>More California cities</h2>
             <p className="fine">Practices in these cities are coming soon.</p>
-            <div className="pills">{rest.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name}</Link>)}</div>
+            <ShowMore as="links" className="pills" step={24} label="Load more cities" items={rest.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name}</Link>)} />
           </section>
         )}
       </div>

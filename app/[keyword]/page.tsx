@@ -8,6 +8,7 @@ import { cityStats, plural } from '@/app/lib/directory';
 import JsonLd, { breadcrumbList, itemList } from '@/app/components/JsonLd';
 import ListingCard from '@/app/components/bd/ListingCard';
 import LeadForm from '@/app/components/bd/LeadForm';
+import ShowMore from '@/app/components/bd/ShowMore';
 
 export const dynamicParams = false;
 export const revalidate = false;
@@ -66,7 +67,7 @@ export default async function KeywordPage({ params }: PageProps) {
             {s.n > 0 ? (
               <>
                 <h2>Top-ranked practices</h2>
-                {list.slice(0, 50).map((l, i) => <ListingCard key={l.slug} l={l} rank={i + 1} eager={i < 3} showCity />)}
+                <ShowMore label="Load more dentists" items={list.slice(0, 50).map((l, i) => <ListingCard key={l.slug} l={l} rank={i + 1} eager={i < 3} showCity />)} />
               </>
             ) : (
               <div className="box">
@@ -77,20 +78,20 @@ export default async function KeywordPage({ params }: PageProps) {
             {related.length > 0 && (
               <div className="box">
                 <h2>Related {kw.topic} searches</h2>
-                <div className="links">{related.map((k) => <Link key={k.slug} href={`/${k.slug}`}>{k.name}{k.listingCount > 0 ? ` (${k.listingCount})` : ''}</Link>)}</div>
+                <ShowMore as="links" className="links" step={8} label="Load more searches" items={related.map((k) => <Link key={k.slug} href={`/${k.slug}`}>{k.name}{k.listingCount > 0 ? ` (${k.listingCount})` : ''}</Link>)} />
               </div>
             )}
             {sameCity.length > 0 && (
               <div className="box">
                 <h2>More dental searches in {kw.targetCity}</h2>
-                <div className="links">{sameCity.map((l) => <Link key={l.slug} href={`/${l.slug}`}>{l.name}{l.listingCount > 0 ? ` (${l.listingCount})` : ''}</Link>)}</div>
+                <ShowMore as="links" className="links" step={8} label="Load more searches" items={sameCity.map((l) => <Link key={l.slug} href={`/${l.slug}`}>{l.name}{l.listingCount > 0 ? ` (${l.listingCount})` : ''}</Link>)} />
                 {city && <p><Link href={`/cities/${city.slug}`}>All dentists in {city.name}</Link></p>}
               </div>
             )}
             {otherCities.length > 0 && (
               <div className="box">
                 <h2>{service ? `${service.name} in other California cities` : 'Dentists in other California cities'}</h2>
-                <div className="links">{otherCities.map((l) => <Link key={l.slug} href={`/${l.slug}`}>{l.name}{l.listingCount > 0 ? ` (${l.listingCount})` : ''}</Link>)}</div>
+                <ShowMore as="links" className="links" step={8} label="Load more cities" items={otherCities.map((l) => <Link key={l.slug} href={`/${l.slug}`}>{l.name}{l.listingCount > 0 ? ` (${l.listingCount})` : ''}</Link>)} />
               </div>
             )}
           </main>

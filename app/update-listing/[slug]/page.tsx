@@ -32,7 +32,7 @@ export default async function UpdateListing({ params }: PageProps) {
       <div className="w n">
         <div className="crumb"><Link href="/">Home</Link> / <Link href={`/dentist/${l.slug}`}>{l.title}</Link> / Update listing</div>
         <h1>Update your practice listing, free</h1>
-        <p className="lede">We encourage practice owners and decision-makers to fill this in: the dentist who owns the practice, or whoever makes the final call on how it appears to patients. Marketing agencies and SEO teams cannot claim a listing. If you work for an agency, please ask the owner to complete this page, or use the invite form below. Updating lets you confirm your hours, insurance, services and photos. It does not change your position in the list, and nobody can pay to rank higher.</p>
+        <p className="lede">We encourage practice owners and decision makers to fill this in: the dentist who owns the practice, or whoever makes the final call on how it appears to patients. Marketing agencies and SEO teams cannot claim a listing. If you work for an agency, please ask the owner to complete this page, or use the invite form below. Updating lets you confirm your hours, insurance, services and photos. It does not change your position in the list, and nobody can pay to rank higher.</p>
         <div className="box"><b>Updating:</b> {l.title}, {l.address}<br /><Link href="/update-listing" style={{ fontSize: 13 }}>Not your practice? Search again</Link></div>
 
         <form className="box" action="/api/claim" method="post">
@@ -48,7 +48,7 @@ export default async function UpdateListing({ params }: PageProps) {
             <option value="manager">Practice manager or front desk</option>
             <option value="agency">I work for a marketing agency</option>
           </select>
-          <p className="fine">Only owners and dentist-owners can claim. For other roles, use the invite form in step 2b.</p>
+          <p className="fine">Only owners and dentist owners can claim. For other roles, use the invite form in step 2b.</p>
           <label htmlFor="c-email">Work email{dom ? ` (at your practice's website)` : ''}</label>
           <input id="c-email" name="email" type="email" placeholder={dom ? `jane@${dom}` : 'jane@yourpractice.com'} required maxLength={120} />
           <label htmlFor="c-mobile">Mobile (for a one-time code)</label>
@@ -91,7 +91,7 @@ export default async function UpdateListing({ params }: PageProps) {
 
         <div className="box">
           <h2>3. After you are verified</h2>
-          <p><b>Free:</b> an owner-verified badge, editing of hours, insurance, services, languages and photos, answers in the &quot;what patients ask&quot; section, and a monthly report of how many people viewed your page and tapped call or directions.</p>
+          <p><b>Free:</b> an owner verified badge, editing of hours, insurance, services, languages and photos, answers in the &quot;what patients ask&quot; section, and a monthly report of how many people viewed your page and tapped call or directions.</p>
           <p><b>Optional, paid:</b> a labeled Featured slot above the ranked list in your city. It never changes your rank or your rating, and slots per city are limited. The price is shown only after you are verified.</p>
         </div>
       </div>

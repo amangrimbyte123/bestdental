@@ -16,7 +16,7 @@ export default async function AboutPage() {
       <div className="w n">
         <div className="crumb"><Link href="/">Home</Link> / About</div>
         <h1>About Best Dental</h1>
-        <p className="lede">A free, no-nonsense directory for finding a dentist in California.</p>
+        <p className="lede">A free, no nonsense directory for finding a dentist in California.</p>
         <div className="chips">
           <div className="chip"><b>{s.n}</b><span>Practices</span></div>
           <div className="chip"><b>{s.citiesWithPractices}</b><span>Cities covered</span></div>

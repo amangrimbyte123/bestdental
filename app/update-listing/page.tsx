@@ -15,7 +15,7 @@ export default async function UpdateIndex() {
       <div className="w n">
         <div className="crumb"><Link href="/">Home</Link> / For practices</div>
         <h1>Update your practice listing, free</h1>
-        <p className="lede">We encourage practice owners and decision-makers to confirm their details. Open your city, find your practice and choose &quot;Claim this listing&quot;.</p>
+        <p className="lede">We encourage practice owners and decision makers to confirm their details. Open your city, find your practice and choose &quot;Claim this listing&quot;.</p>
         <div className="box">
           <h2>Find your city</h2>
           <div className="links">{cities.map((c) => <Link key={c.slug} href={`/cities/${c.slug}`}>{c.name} ({c.listingCount})</Link>)}</div>

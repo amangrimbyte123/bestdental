@@ -19,7 +19,7 @@ export default async function GuidesIndex() {
       <div className="w n">
         <div className="crumb"><Link href="/">Home</Link> / Guides</div>
         <h1>Dental guides</h1>
-        <p className="lede">Short, plain-English guides for choosing a dentist and getting ready for a visit.</p>
+        <p className="lede">Short, plain English guides for choosing a dentist and getting ready for a visit.</p>
         <div className="stack">
           {guides.map((g) => (
             <div className="box" key={g.slug}>

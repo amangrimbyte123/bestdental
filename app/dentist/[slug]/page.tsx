@@ -54,7 +54,7 @@ export default async function DentistPage({ params }: PageProps) {
   const near = others.slice(0, 5);
 
   const summary = [
-    `${l.title} is a dental practice${l.city ? ` in ${l.city}` : ''}${street ? ` at ${street}` : ''}${l.rating ? `, with ${reviewsTxt} Google reviews and a ${l.rating.toFixed(1)}-star average` : ''}${l.rating && s.n > 1 ? `, the city average being ${s.avg.toFixed(1)}` : ''}.`,
+    `${l.title} is a dental practice${l.city ? ` in ${l.city}` : ''}${street ? ` at ${street}` : ''}${l.rating ? `, with ${reviewsTxt} Google reviews and a ${l.rating.toFixed(1)} star average` : ''}${l.rating && s.n > 1 ? `, the city average being ${s.avg.toFixed(1)}` : ''}.`,
     l.rating && others.length ? `It has more reviews than ${moreReviews} of the other ${others.length} ${plural(others.length, 'practice', 'practices')} we list.` : '',
     types.length ? `It is listed under ${listJoin(types.map(lc))}.` : '',
     weekendLine(l),
@@ -63,7 +63,7 @@ export default async function DentistPage({ params }: PageProps) {
   const faq: [string, string][] = [];
   if (hours) {
     const open = hours.filter(([, t]) => !/^closed$/i.test(t.trim()));
-    faq.push([`What are ${l.title}'s opening hours?`, `${open.map(([d, t]) => `${d.slice(0, 3)} ${t}`).join('; ')}. ${weekendLine(l)}`]);
+    faq.push([`What are ${l.title}'s opening hours?`, `${open.map(([d, t]) => `${d.slice(0, 3)} ${t.replace(/\s*[–—-]\s*/g, ' to ')}`).join('; ')}. ${weekendLine(l)}`]);
     faq.push([`Is ${l.title} open on Saturday?`, opensSaturday(l) ? 'Yes, it is open on Saturday. Check the hours above for the times.' : `No, it is closed on Saturday.${otherSat === 1 ? ` Another practice in ${l.city} is open on Saturdays.` : otherSat > 1 ? ` Other practices in ${l.city} are open on Saturdays.` : ''}`]);
   }
   if (types.length) faq.push([`What does ${l.title} treat?`, `It is listed under ${listJoin(types.map(lc))}.`]);

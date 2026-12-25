@@ -10,7 +10,7 @@ export default function Terms() {
       <h2>Directory, Not Advice</h2>
       <p>Best Dental is an informational directory. It does not provide dental or medical advice, does not endorse any practice, and does not book appointments. Always consult a licensed dentist for care decisions.</p>
       <h2>Accuracy of Listings</h2>
-      <p>Listing information is aggregated from third-party sources and may be incomplete or out of date. Confirm all details directly with the practice. Best Dental is not liable for reliance on listing information.</p>
+      <p>Listing information is aggregated from third party sources and may be incomplete or out of date. Confirm all details directly with the practice. Best Dental is not liable for reliance on listing information.</p>
       <h2>Acceptable Use</h2>
       <p>Do not scrape, resell, or misuse the directory, and do not use it to send unsolicited communications to listed practices.</p>
       <h2>Changes</h2>

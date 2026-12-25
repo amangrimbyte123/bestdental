@@ -38,26 +38,26 @@ export default async function CitySections({ city, list, dataFaq = [], emergency
         <h2>Emergency &amp; 24-hour dentists in {name}</h2>
         <p className="method">
           {h24.length > 0 ? (
-            <>{h24.length} {name} {plural(h24.length, 'practice lists', 'practices list')} 24-hour opening on Google: {h24.map((l, i) => <Fragment key={l.slug}>{i > 0 && (i === h24.length - 1 ? ' and ' : ', ')}<Link href={`/dentist/${l.slug}`}>{l.title}</Link></Fragment>)}. </>
-          ) : `No ${name} practice currently lists 24-hour opening on Google. `}
+            <>{h24.length} {name} {plural(h24.length, 'practice lists', 'practices list')} 24 hour opening on Google: {h24.map((l, i) => <Fragment key={l.slug}>{i > 0 && (i === h24.length - 1 ? ' and ' : ', ')}<Link href={`/dentist/${l.slug}`}>{l.title}</Link></Fragment>)}. </>
+          ) : `No ${name} practice currently lists 24 hour opening on Google. `}
           {urgent > 0 && <>{emergency ? <Link href={emergency.href}>{urgent} {plural(urgent, 'office', 'offices')}</Link> : `${urgent} ${plural(urgent, 'office', 'offices')}`} {plural(urgent, 'lists', 'list')} emergency dental service. </>}
-          For severe pain, a knocked-out tooth or swelling, call ahead so they can triage you.
+          For severe pain, a knocked out tooth or swelling, call ahead so they can triage you.
         </p>
         <ul className="ticks">
-          <li>Call first. &ldquo;Emergency&rdquo; hours vary and same-day slots fill fast.</li>
-          <li>For a knocked-out tooth, keep it moist and aim to be seen within the hour.</li>
+          <li>Call first. &ldquo;Emergency&rdquo; hours vary and same day slots fill fast.</li>
+          <li>For a knocked out tooth, keep it moist and aim to be seen within the hour.</li>
           <li>Severe facial swelling or trouble breathing or swallowing is an ER visit, not a dental one.</li>
         </ul>
       </div>
 
       <div className="box">
         <h2>What a dentist costs in {name}</h2>
-        <p className="method">Without insurance, a new-patient exam with X-rays in California typically runs <b>{cityCosts[0].price}</b>, and most offices quote fees over the phone. Here are typical ranges:</p>
+        <p className="method">Without insurance, a new patient exam with X-rays in California typically runs <b>{cityCosts[0].price.replace('-', ' to ')}</b>, and most offices quote fees over the phone. Here are typical ranges:</p>
         <table>
           <thead><tr><th scope="col">Treatment</th><th scope="col">Typical cost (no insurance)</th></tr></thead>
           <tbody>{cityCosts.map((c) => <tr key={c.treatment}><td>{c.treatment}</td><td><b>{c.price}</b></td></tr>)}</tbody>
         </table>
-        <p className="fine">Ranges are typical California prices for comparison, not quotes. Many offices offer cash discounts or in-house membership plans, so ask when you call.</p>
+        <p className="fine">Ranges are typical California prices for comparison, not quotes. Many offices offer cash discounts or in house membership plans, so ask when you call.</p>
       </div>
 
       <div className="box">

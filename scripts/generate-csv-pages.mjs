@@ -102,11 +102,11 @@ const IMPLANT_TYPES = ['Dental implants provider', 'Dental implants periodontist
 const SERVICE_DEFS = {
   'Dental Implants': {
     topic: 'Dental Implants', types: IMPLANT_TYPES, re: /implant/i,
-    blurb: 'Replace missing teeth with permanent, natural-looking dental implants placed by experienced implant dentists, periodontists and oral surgeons.',
+    blurb: 'Replace missing teeth with permanent, natural looking dental implants placed by experienced implant dentists, periodontists and oral surgeons.',
   },
   'All-on-4 Implants': {
     topic: 'All-on-4 Implants', types: IMPLANT_TYPES, re: /all[\s-]*on[\s-]*(4|four)|full[\s-]*arch|implant/i,
-    blurb: 'Restore a full arch of teeth on as few as four implants — a fixed alternative to traditional dentures, often completed in a single day.',
+    blurb: 'Restore a full arch of teeth on as few as four implants, a fixed alternative to traditional dentures, often completed in a single day.',
   },
   'Cosmetic Dentistry': {
     topic: 'Cosmetic Dentistry', types: ['Cosmetic dentist', 'Teeth whitening service'], re: /cosmetic|aesthetic|esthetic/i,
@@ -122,11 +122,11 @@ const SERVICE_DEFS = {
   },
   'Emergency Dentist': {
     topic: 'Emergency Dentistry', types: ['Emergency dental service'], re: /emergenc|24\s*h(ou)?rs?/i, keywordRe: /emergency/,
-    blurb: 'Get urgent care for toothaches, broken teeth, lost fillings and dental injuries — including same-day and after-hours appointments.',
+    blurb: 'Get urgent care for toothaches, broken teeth, lost fillings and dental injuries, including same day and after hours appointments.',
   },
   Dentures: {
     topic: 'Dentures', types: ['Denture care center', 'Prosthodontist'], re: /denture/i,
-    blurb: 'Full, partial and implant-supported dentures fitted by denture clinics and prosthodontists.',
+    blurb: 'Full, partial and implant supported dentures fitted by denture clinics and prosthodontists.',
   },
   'Smile Makeover': {
     topic: 'Smile Makeover', types: ['Cosmetic dentist', 'Teeth whitening service'], re: /smile makeover|cosmetic|veneer/i,
@@ -159,7 +159,7 @@ const open24 = (l) => {
 const MODIFIERS = [
   { re: /open on saturday/i, filter: (l) => openOn(l, 'Saturday'), note: 'with Saturday hours' },
   { re: /open on sunday/i, filter: (l) => openOn(l, 'Sunday'), note: 'with Sunday hours' },
-  { re: /24 hour/i, filter: (l) => open24(l) || matchesService(l, SERVICE_DEFS['Emergency Dentist']), note: 'offering 24-hour or emergency care' },
+  { re: /24 hour/i, filter: (l) => open24(l) || matchesService(l, SERVICE_DEFS['Emergency Dentist']), note: 'offering 24 hour or emergency care' },
   { re: /open now/i, filter: (l) => Boolean(hours(l)), note: 'with published opening hours' },
   { re: /\b(best|top rated|top)\b/i, filter: (l) => (l.rating || 0) >= 4.5, note: 'rated 4.5 stars or higher' },
   { re: /emergency/i, filter: (l) => matchesService(l, SERVICE_DEFS['Emergency Dentist']), note: 'offering emergency care' },
@@ -167,11 +167,11 @@ const MODIFIERS = [
 ];
 const UNVERIFIABLE = [
   [/medi-cal|denti-cal/i, 'Medi-Cal / Denti-Cal acceptance'],
-  [/no insurance/i, 'self-pay pricing'],
+  [/no insurance/i, 'self pay pricing'],
   [/insurance/i, 'your insurance plan'],
   [/payment plan/i, 'payment plan options'],
-  [/walk in/i, 'walk-in availability'],
-  [/spanish/i, 'Spanish-speaking staff'],
+  [/walk in/i, 'walk in availability'],
+  [/spanish/i, 'Spanish speaking staff'],
   [/new patients/i, 'that they are accepting new patients'],
   [/affordable/i, 'pricing'],
 ];
@@ -243,7 +243,7 @@ for (const r of rows) {
   let intro = count
     ? `Compare ${count} dental ${practices} in ${place}${what ? ` ${what}` : ''}. Check ratings, reviews and opening hours, then contact the practice directly.`
     : `We're adding dental practices${what ? ` ${what}` : ''} in ${place}. Explore related services and nearby searches below while our coverage grows.`;
-  if (isCost && count) intro += ` Prices depend on your treatment plan — ask each practice for a quote.`;
+  if (isCost && count) intro += ` Prices depend on your treatment plan, so ask each practice for a quote.`;
   if (confirm && count) intro += ` Call ahead to confirm ${confirm}.`;
 
   keywords.push({

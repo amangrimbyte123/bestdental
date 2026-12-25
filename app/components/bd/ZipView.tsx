@@ -46,7 +46,7 @@ export async function ZipView({ zip, top, rest, all, N }: { zip: string; top: Li
             <Faq items={faq} />
             {await Siblings({})}
           </main>
-          <aside><div className="side"><h3>Need help choosing?</h3><p className="s">Call the top-ranked practice in {zip}, or browse every {EG_NAME} dentist.</p>{top[0]?.phone && <a className="btn full" href={`tel:${digits(top[0].phone)}`}>Call {top[0].title}</a>}<br /><Link className="btn o full" href={BASE}>All {EG_NAME} dentists</Link></div></aside>
+          <aside><div className="side"><h3>Need help choosing?</h3><p className="s">Call the top ranked practice in {zip}, or browse every {EG_NAME} dentist.</p>{top[0]?.phone && <a className="btn full" href={`tel:${digits(top[0].phone)}`}>Call {top[0].title}</a>}<br /><Link className="btn o full" href={BASE}>All {EG_NAME} dentists</Link></div></aside>
         </div>
       </div>
     </div>

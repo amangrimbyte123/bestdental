@@ -118,3 +118,27 @@ main:has(> .bd-page){background:#faf9f6}
 .bd .pager{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0;align-items:center}
 .bd .pager a,.bd .pager .cur{display:inline-block;min-width:38px;text-align:center;padding:6px 12px;border:1px solid var(--rule);background:var(--card);text-decoration:none;font-weight:700}
 .bd .pager .cur{background:var(--acc);border-color:var(--acc);color:#fff}
+
+/* service pages: editorial sections */
+.bd .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.bd .opt{border:1px solid var(--rule);padding:13px 14px}
+.bd .opt b{display:block;margin-bottom:3px}.bd .opt span{font-size:14px;color:var(--mute)}
+.bd .method{border-left:3px solid var(--acc);background:var(--acc2);padding:12px 14px;font-size:14px;margin:0 0 14px}
+.bd .ticks{list-style:none;padding:0;margin:0}
+.bd .ticks li{position:relative;padding:5px 0 5px 26px;font-size:15px}
+.bd .ticks li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:800}
+.bd .ticks.no li::before{content:"✕";color:var(--warn)}
+.bd .proc{counter-reset:p;list-style:none;padding:0;margin:0}
+.bd .proc li{counter-increment:p;position:relative;padding:10px 0 10px 42px;border-bottom:1px solid var(--rule);font-size:15px}
+.bd .proc li:last-child{border-bottom:0}
+.bd .proc li::before{content:counter(p);position:absolute;left:0;top:11px;width:28px;height:28px;background:var(--acc2);color:var(--acc);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.bd .proc b{display:block}
+.bd .faq{border-bottom:1px solid var(--rule)}.bd .faq:last-child{border-bottom:0}
+.bd .faq summary{cursor:pointer;padding:12px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.bd .faq summary::-webkit-details-marker{display:none}
+.bd .faq summary::after{content:"+";color:var(--acc);font-weight:800}
+.bd .faq[open] summary::after{content:"–"}
+.bd .faq p{margin:0 0 14px;color:var(--mute)}
+.bd .more{scroll-margin-top:140px}
+.bd .morebtn{text-align:center;margin:18px 0}
+@media(max-width:620px){.bd .cols{grid-template-columns:1fr}}

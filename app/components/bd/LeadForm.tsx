@@ -1,4 +1,4 @@
-export default function LeadForm({ citySlug, cityName, count }: { citySlug: string; cityName: string; count: number }) {
+export default function LeadForm({ citySlug, cityName, count, need }: { citySlug: string; cityName: string; count: number; need?: string }) {
   return (
     <form className="side" id="match" action="/api/lead" method="post">
       <h3>Get matched with a dentist</h3>
@@ -9,6 +9,7 @@ export default function LeadForm({ citySlug, cityName, count }: { citySlug: stri
       <input id="lead-zip" name="zip" inputMode="numeric" pattern="[0-9]{5}" maxLength={5} placeholder="92101" required />
       <label htmlFor="lead-need">What do you need?</label>
       <select id="lead-need" name="need" required>
+        {need && <option>{need}</option>}
         <option>Checkup or cleaning</option><option>Emergency or toothache</option><option>Invisalign or braces</option><option>Implants or dentures</option><option>Cosmetic (veneers, whitening)</option>
       </select>
       <label htmlFor="lead-ins">Insurance</label>

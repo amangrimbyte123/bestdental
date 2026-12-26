@@ -10,7 +10,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import ShowMore from '@/app/components/bd/ShowMore';
 import CitySections from '@/app/components/bd/CitySections';
-import { getCityContent } from '@/app/lib/cityContent';
+import { cityUpdated, getCityContent } from '@/app/lib/cityContent';
 
 export const dynamicParams = false;
 export const revalidate = false;
@@ -89,6 +89,7 @@ export default async function CityPage({ params }: PageProps) {
                 ? `${city.name} has 1 dental practice in our directory. It holds ${s.avg.toFixed(1)} stars across ${s.total.toLocaleString('en-US')} Google reviews.`
                 : `${s.n} dental practices in ${city.name}. The average practice holds ${s.avg.toFixed(1)} stars across ${s.total.toLocaleString('en-US')} Google reviews; ${s.top45} ${plural(s.top45, 'is', 'are')} rated 4.5 or higher and ${satPhrase(s.sat, s.n)}. Ranked by rating, adjusted for review count.`}
             </p>
+            {content && <p className="fine">{cityUpdated}</p>}
             <div className="chips">
               <div className="chip"><b>{s.n}</b><span>{plural(s.n, 'Practice', 'Practices')}</span></div>
               <div className="chip"><b>{s.avg.toFixed(1)}</b><span>Avg Google rating</span></div>

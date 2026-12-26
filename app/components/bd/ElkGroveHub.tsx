@@ -10,7 +10,7 @@ import { digits, plural } from '@/app/lib/directory';
 import { facts, fmt, egListings, eligible, existingCategories, existingZips, EG_NAME, EG_CITY, PAGE_SIZE } from '@/app/lib/elkgrove';
 import ShowMore from '@/app/components/bd/ShowMore';
 import CitySections from '@/app/components/bd/CitySections';
-import { getCityContent } from '@/app/lib/cityContent';
+import { cityUpdated, getCityContent } from '@/app/lib/cityContent';
 
 const BASE = `/cities/${EG_CITY}`;
 
@@ -46,6 +46,7 @@ export default async function ElkGroveHub({ page }: { page: number }) {
           {page === 1 && content ? content.lede : `${f.n} dental practices in ${EG_NAME}. The average practice holds ${f.avg.toFixed(1)} stars across ${fmt(f.total)} Google reviews; ${all.filter((l) => (l.rating || 0) >= 4.5).length} are rated 4.5 or higher and ${f.sat.length} ${plural(f.sat.length, 'lists', 'list')} Saturday hours. `}
           {!(page === 1 && content) && f.most ? `${f.most.title} has the most reviews (${fmt(f.most.ratingCount || 0)}).` : ''}
         </p>
+        {page === 1 && content && <p className="fine">{cityUpdated}</p>}
         <div className="chips">
           <div className="chip"><b>{f.n}</b><span>Practices</span></div>
           <div className="chip"><b>{f.avg.toFixed(1)}</b><span>Avg Google rating</span></div>

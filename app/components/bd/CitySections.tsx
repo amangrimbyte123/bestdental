@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 import Link from 'next/link';
 import JsonLd from '@/app/components/JsonLd';
 import { getCities, type Listing } from '@/app/lib/database';
-import { hoursOf, listJoin, opensSaturday, plural, typeList } from '@/app/lib/directory';
+import { hoursOf, listJoin, opensEarly, opensSaturday, plural, typeList } from '@/app/lib/directory';
 import { cityCosts, cityFaq, getCityContent } from '@/app/lib/cityContent';
 
 interface Props {
@@ -24,6 +24,7 @@ export default async function CitySections({ city, list, dataFaq = [], emergency
   const urgent = emergency?.count ?? list.filter((l) => typeList(l).includes('Emergency dental service')).length;
   const withHours = list.filter((l) => hoursOf(l)).length;
   const sat = list.filter(opensSaturday).length;
+  const early = list.filter(opensEarly).length;
 
   const zipCounts = new Map<string, number>();
   for (const l of list) if (l.zip) zipCounts.set(l.zip, (zipCounts.get(l.zip) || 0) + 1);
@@ -64,8 +65,8 @@ export default async function CitySections({ city, list, dataFaq = [], emergency
         <h2>Saturday &amp; after-hours dentists</h2>
         <p className="method">
           {sat > 0
-            ? `${withHours === 1 ? `The ${name} practice with hours on file lists` : `${sat} of the ${withHours} ${name} practices with hours on file ${plural(sat, 'lists', 'list')}`} Saturday opening. Weekend slots book up first, so call early in the week.`
-            : `No ${name} practice lists Saturday hours on Google right now. If you need a weekend or evening appointment, call and ask what they can offer.`}
+            ? `${withHours === 1 ? `The ${name} practice with hours on file lists` : `${sat} of the ${withHours} ${name} practices with hours on file ${plural(sat, 'lists', 'list')}`} Saturday opening${early > 2 ? ', and several open early on weekdays for before work visits' : ''}. Weekend slots book up first, so call early in the week.`
+            : `No ${name} practice lists Saturday hours on Google right now${early > 2 ? ', though several open early on weekdays for before work visits' : ''}. If you need a weekend or evening appointment, call and ask what they can offer.`}
         </p>
       </div>
 
@@ -88,7 +89,7 @@ export default async function CitySections({ city, list, dataFaq = [], emergency
 
       <JsonLd data={{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }} />
       <div className="box">
-        <h2>Frequently asked questions</h2>
+        <h2>Frequently Asked Questions</h2>
         {faq.map(([q, a], i) => <details className="faq" key={q} open={i === 0}><summary>{q}</summary><p>{a}</p></details>)}
       </div>
     </>

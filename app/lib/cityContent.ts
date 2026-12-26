@@ -14,5 +14,7 @@ const cities = data.cities as Record<string, CityContent>;
 
 export const getCityContent = (slug: string): CityContent | null => cities[slug] ?? null;
 export const cityCosts = data.cost;
+/** Month of the last listings refresh, shown under each city intro. Change it when the data is refreshed. */
+export const cityUpdated = `Updated monthly from public Google data · Last updated ${data.updated}`;
 export const cityFaq = (city: string): [string, string][] =>
   data.faq.map(({ q, a }) => [q.replaceAll('{city}', city), a.replaceAll('{city}', city)]);

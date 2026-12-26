@@ -74,3 +74,7 @@ export function completeness(l: Listing): [string, boolean][] {
 }
 
 export function rankIn(list: Listing[], l: Listing) { return list.findIndex((x) => x.slug === l.slug) + 1; }
+
+/** True when a practice opens before 8 AM on at least one weekday. */
+export const opensEarly = (l: Listing) =>
+  hoursOf(l)?.some(([day, t]) => !/^s(at|un)/i.test(day) && /^[5-7](:\d\d)?(\s*AM|\s*[–-][^,]*AM)/i.test(t)) ?? false;
